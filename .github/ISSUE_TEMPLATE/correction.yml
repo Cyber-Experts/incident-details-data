@@ -1,0 +1,62 @@
+name: Report a problem with a record
+description: Something on an incident record is wrong or missing.
+title: "INC-YYYY-NNNNN: "
+labels: ["correction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. One record per issue, please. If you can, propose the change yourself as a pull request
+        (see [CONTRIBUTING.md](https://github.com/Cyber-Experts/incident-details-data/blob/main/CONTRIBUTING.md)): it is applied faster.
+  - type: input
+    id: incident
+    attributes:
+      label: Incident identifier
+      placeholder: INC-2026-00042
+    validations:
+      required: true
+  - type: dropdown
+    id: field
+    attributes:
+      label: What is wrong or missing
+      multiple: true
+      options:
+        - Victim (wrong organisation, or several organisations named as one)
+        - Third party or supplier through which the victim was hit
+        - Threat actor or attribution
+        - Dates (disclosed, began, confirmed)
+        - Figures (records, people affected, loss, ransom)
+        - Sector or country
+        - Entry vector, impact or motive
+        - Confidence (confirmed, reported, claimed, disputed)
+        - Vulnerabilities (CVE), malware, techniques or indicators
+        - A missing source
+        - Same incident as another record
+        - Not a cyber incident
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What the record says, and what it should say
+      description: Quote the record and give the correct value.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources
+      description: |
+        One link per line. A statement by the victim, a regulator's filing, a court document or a law-enforcement
+        notice weigh most; press reporting is welcome too. Without a source nothing can be changed.
+      placeholder: https://
+    validations:
+      required: true
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Licence
+      options:
+        - label: I agree that what I write here may be published under CC BY 4.0, like the rest of the data.
+          required: true
