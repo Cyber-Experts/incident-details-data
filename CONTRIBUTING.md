@@ -25,7 +25,7 @@ corrections/INC-2024-00006/2026-11-30-disclosure-date.json
 - **`sources`** must support every change. Weighed most: a statement by the victim, a regulator's filing,
   a court document, a law-enforcement notice. Credible press reporting is welcome too.
 - **`note`** says in a sentence or two, in your own words, what the sources show.
-- Run `node scripts/check.mjs corrections/<id>/<file>.json` before you push, or let the pull request's check run it.
+- Your editor can check the file against `schema/correction.schema.json`; Incident Details checks it again when the correction is applied.
 
 ## Fields
 
@@ -42,7 +42,7 @@ corrections/INC-2024-00006/2026-11-30-disclosure-date.json
 | `responseStatus` | ongoing, contained, resolved | `classification.responseStatus` |
 | `recordsAffected`, `peopleAffected` | a number a source gives, never an estimate, or `null` | `impact.recordsAffected`, `impact.peopleAffected` |
 | `figureBasis` | `stated` (by the victim, an authority or someone who examined the data) or `claimed` (by the attacker alone) | `impact.countBasis` |
-| `sectors` | the victim's own sectors | `victim.sectors` |
+| `sectors` | the victim's NAICS 2022 sectors, e.g. `["healthcare"]` (list in schema/vocabulary.json) | `victim.sectors` |
 | `countries` | ISO 3166-1 alpha-2 codes, e.g. `["FR"]` | `victim.countries` |
 | `references` | adds a source URL (`"add"`) | `references` |
 | `cves` | adds a CVE exploited in the incident (`"add"`) | `vulnerabilities` |
