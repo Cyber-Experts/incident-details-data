@@ -1,0 +1,26 @@
+name: Check corrections
+on:
+  pull_request:
+    paths: ["corrections/**", "schema/**", "scripts/**"]
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check the files this change adds or edits
+        if: github.event_name == 'pull_request'
+        run: |
+          git diff --name-only --diff-filter=AM "origin/${{ github.base_ref }}...HEAD" -- 'corrections/*.json' 'corrections/**/*.json' > changed.txt
+          cat changed.txt
+          if [ -s changed.txt ]; then xargs node scripts/check.mjs < changed.txt; else echo "No correction file changed."; fi
+      - name: Check every file's shape
+        run: node scripts/check.mjs --offline

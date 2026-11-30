@@ -1,0 +1,44 @@
+name: Report a missing incident
+description: A cyber incident that has no record yet.
+title: "Missing: "
+labels: ["missing-incident"]
+body:
+  - type: markdown
+    attributes:
+      value: Search https://www.incidentdetails.com first; the incident may be on record under the victim's legal name.
+  - type: input
+    id: victim
+    attributes:
+      label: Victim organisation
+      description: Its legal name if you know it. Several organisations hit through one supplier? Name them all and the supplier below.
+    validations:
+      required: true
+  - type: input
+    id: disclosed
+    attributes:
+      label: When it became public
+      placeholder: YYYY-MM-DD
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: In your own words; please do not paste articles. Actor, entry vector, data taken, figures, supplier involved, if known.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources
+      description: One link per line. A victim statement, regulator filing, court document or law-enforcement notice weigh most.
+      placeholder: https://
+    validations:
+      required: true
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Licence
+      options:
+        - label: I agree that what I write here may be published under CC BY 4.0, like the rest of the data.
+          required: true
