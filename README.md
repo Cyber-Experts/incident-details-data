@@ -18,7 +18,6 @@ index.csv                            one line per record
 |---|---|
 | `records/<year>/INC-<year>-<n>.json` | Every published record, exactly as the API serves it (`/api/v1/incidents/<id>`). The year is the year of the ID. |
 | `index.csv` | One line per record: ID, title, victim, dates, confidence, ISS score and level, vector, URL. |
-| `schema/` | The schema and vocabulary of correction files. The IRF schema itself is in the [standards](https://github.com/Incident-Details/incident-details-standards/tree/main/schema). |
 
 Each record says how well it is established, in `classification.confidence`:
 
@@ -56,7 +55,6 @@ The standards the data follows (INC ID, ISS, ICE, IRF) are public domain, in
 
 ## Corrections
 
-Found something wrong or missing? Every record page has **Report a problem** (an issue here) and **Propose an
-edit** (a pull request with a small correction file in `corrections/`). Bring a source. Accepted corrections are
-applied at the next publication and then show in the record's file here. How to write one:
-[CONTRIBUTING.md](CONTRIBUTING.md).
+Found something wrong or missing? Every record page has **Report a problem**, which opens an issue here. One record
+per issue, with a source. Accepted corrections are made at the next publication and then show in the record's file.
+The records' format is defined by the [IRF schema](https://github.com/Incident-Details/incident-details-standards/tree/main/schema).
