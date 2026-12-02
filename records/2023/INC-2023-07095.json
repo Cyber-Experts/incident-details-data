@@ -1,0 +1,194 @@
+{
+  "irf": "1.0",
+  "marking": "TLP:CLEAR",
+  "id": "INC-2023-07095",
+  "url": "https://www.incidentdetails.com/en/incident/inc-2023-07095",
+  "state": "published",
+  "lang": "en",
+  "title": "British Airways: staff payroll data taken through Zellis's MOVEit Transfer server",
+  "summary": "British Airways said it was one of the companies affected by the cybersecurity incident at its payroll provider Zellis, whose MOVEit Transfer server was exploited through a zero-day vulnerability, and that it had notified the colleagues whose personal information was compromised. Press reports said the data included names, contact details, National Insurance numbers, salaries and bank sort codes and account numbers, and that around 34,000 UK staff were contacted. BA reported the incident to the UK Information Commissioner's Office; Microsoft attributed the MOVEit attacks to Cl0p.",
+  "dates": {
+    "disclosed": "2023-06-05",
+    "occurred": null,
+    "confirmed": null,
+    "published": "2026-12-02T18:45:47.914Z",
+    "updated": "2026-12-02T18:45:47.915Z"
+  },
+  "claim": null,
+  "classification": {
+    "vector": "supply-chain",
+    "impact": "data-theft",
+    "motive": "financial",
+    "causes": [
+      "ICE-401"
+    ],
+    "confidence": "confirmed",
+    "actorType": "criminal",
+    "responseStatus": "unknown"
+  },
+  "severity": {
+    "system": "ISS",
+    "version": "1.0",
+    "score": 1.9,
+    "base": 1.9,
+    "level": "low",
+    "unscored": null,
+    "parties": {
+      "people": 1.4,
+      "organisations": 0.6,
+      "society": 0
+    },
+    "harms": [
+      {
+        "party": "people",
+        "kind": "PRI",
+        "severity": 2
+      }
+    ],
+    "assurance": "C",
+    "supplemental": {
+      "AC": "O",
+      "SP": "C"
+    },
+    "rated": false,
+    "vector": "ISS:1.0/PB:U/PS:2/OB:L/OS:U/SB:U/SS:U/H:P-PRI2/AS:C/AC:O/SP:C"
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial",
+    "secrets": null,
+    "integrity": null,
+    "disrupted": null,
+    "safety": null,
+    "service": null,
+    "reach": null,
+    "downstreamOrgs": null
+  },
+  "victim": {
+    "id": "ORG-00471",
+    "name": "British Airways",
+    "slug": "british-airways",
+    "sectors": [
+      "transportation"
+    ],
+    "naics": [
+      "48-49"
+    ],
+    "countries": [
+      "GB"
+    ],
+    "sameEvent": [
+      "INC-2023-00039",
+      "INC-2023-07092",
+      "INC-2023-07093",
+      "INC-2023-07094",
+      "INC-2023-07096",
+      "INC-2023-07097",
+      "INC-2023-07098",
+      "INC-2023-07099",
+      "INC-2023-07100",
+      "INC-2023-07101",
+      "INC-2023-07102",
+      "INC-2023-07103",
+      "INC-2023-07104",
+      "INC-2023-07105",
+      "INC-2023-07106",
+      "INC-2023-07107",
+      "INC-2023-07108",
+      "INC-2023-07109",
+      "INC-2023-07110",
+      "INC-2023-07111",
+      "INC-2023-07112",
+      "INC-2023-07113",
+      "INC-2023-07114",
+      "INC-2023-07115",
+      "INC-2023-07116",
+      "INC-2023-07117",
+      "INC-2023-07118"
+    ],
+    "annualRevenueUsd": null,
+    "employees": null
+  },
+  "actors": [
+    {
+      "id": "ACT-00070",
+      "name": "Clop",
+      "slug": "clop",
+      "aliases": [
+        "Cl0p"
+      ],
+      "attribution": {
+        "basis": "vendor-report",
+        "certainty": "stated"
+      }
+    }
+  ],
+  "individuals": [],
+  "malware": [],
+  "products": [
+    {
+      "name": "MOVEit Transfer",
+      "slug": "moveit-transfer"
+    }
+  ],
+  "campaigns": [],
+  "thirdParties": [
+    {
+      "id": "ORG-48219",
+      "name": "Zellis",
+      "slug": "zellis"
+    }
+  ],
+  "supplyChain": {
+    "role": "second-order",
+    "origins": [
+      "INC-2023-00039"
+    ],
+    "downstream": [],
+    "downstreamTotal": 0,
+    "affected": []
+  },
+  "impact": {
+    "recordsAffected": null,
+    "peopleAffected": null,
+    "countBasis": "stated",
+    "lossUsd": null,
+    "ransomDemandedUsd": null,
+    "ransomPaidUsd": null,
+    "downtimeHours": null
+  },
+  "vulnerabilities": [
+    "CVE-2023-34362"
+  ],
+  "techniques": [],
+  "indicators": [],
+  "timeline": [
+    {
+      "date": "2023-05-31",
+      "event": "Progress Software discloses the MOVEit Transfer zero-day exploited at Zellis."
+    },
+    {
+      "date": "2023-06-05",
+      "event": "British Airways confirms it is affected and notifies affected staff."
+    }
+  ],
+  "references": [
+    "https://therecord.media/bbc-british-airways-hit-by-zellis-zero-day",
+    "https://travelweekly.co.uk/news/air/british-airways-staff-suffer-cyber-attack-targeting-bank-details",
+    "https://www.theregister.com/2023/06/05/british_airways_boots_moveit/"
+  ],
+  "crosswalk": {},
+  "veris": {
+    "action": [
+      "hacking"
+    ],
+    "attribute": [
+      "confidentiality"
+    ],
+    "actor": {
+      "variety": "external",
+      "motive": "Financial"
+    }
+  },
+  "license": "CC-BY-4.0"
+}

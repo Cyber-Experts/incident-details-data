@@ -12,12 +12,19 @@
     "occurred": "2023-05-28",
     "confirmed": null,
     "published": "2026-11-28T16:59:28.928Z",
-    "updated": "2026-11-28T18:09:44.554Z"
+    "updated": "2026-12-02T18:46:19.128Z"
   },
-  "claim": null,
+  "claim": {
+    "claimedOn": "2023-06-27",
+    "victimResponse": null,
+    "responseOn": null,
+    "responseSource": null,
+    "checkedOn": null,
+    "checkMethod": null
+  },
   "classification": {
     "vector": "unknown",
-    "impact": "unknown",
+    "impact": "extortion",
     "motive": "unknown",
     "causes": [],
     "confidence": "confirmed",
@@ -27,25 +34,31 @@
   "severity": {
     "system": "ISS",
     "version": "1.0",
-    "score": 0.6,
-    "base": 0.6,
+    "score": 1.2,
+    "base": 1.2,
     "level": "low",
     "unscored": null,
     "parties": {
-      "people": 0,
+      "people": 0.6,
       "organisations": 0.6,
       "society": 0
     },
-    "harms": [],
+    "harms": [
+      {
+        "party": "people",
+        "kind": "PRI",
+        "severity": 1
+      }
+    ],
     "assurance": "C",
     "supplemental": {
       "AC": "U"
     },
     "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:L/OS:U/SB:U/SS:U/AS:C/AC:U"
+    "vector": "ISS:1.0/PB:U/PS:1/OB:L/OS:U/SB:U/SS:U/H:P-PRI1/AS:C/AC:U"
   },
   "harm": {
-    "data": null,
+    "data": "stolen",
     "sensitivity": null,
     "secrets": null,
     "integrity": null,
@@ -69,7 +82,20 @@
     "annualRevenueUsd": null,
     "employees": null
   },
-  "actors": [],
+  "actors": [
+    {
+      "id": "ACT-00070",
+      "name": "Clop",
+      "slug": "clop",
+      "aliases": [
+        "Cl0p"
+      ],
+      "attribution": {
+        "basis": "self-claimed",
+        "certainty": "stated"
+      }
+    }
+  ],
   "individuals": [],
   "malware": [],
   "products": [],
@@ -96,14 +122,19 @@
   "indicators": [],
   "timeline": [],
   "references": [
-    "https://oag.ca.gov/privacy/databreach/list"
+    "https://oag.ca.gov/privacy/databreach/list",
+    "https://www.ransomlook.io/group/clop",
+    "https://www.ransomlook.io/group/clop%20torrents"
   ],
   "crosswalk": {},
   "veris": {
     "action": [
-      "unknown"
+      "malware"
     ],
-    "attribute": [],
+    "attribute": [
+      "availability",
+      "confidentiality"
+    ],
     "actor": {
       "variety": "external",
       "motive": "Unknown"

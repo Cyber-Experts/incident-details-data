@@ -6,7 +6,7 @@ every fact. Free to use under CC BY 4.0.
 
 | Records | Confirmed | Reported | Claimed by an attacker | Disputed | Years |
 |---:|---:|---:|---:|---:|---|
-| 51,589 | 18,061 | 938 | 32,585 | 5 | 2007–2026 |
+| 51,669 | 18,157 | 943 | 32,564 | 5 | 2007–2026 |
 
 Counts as of 2026-12-02, the last publication.
 
@@ -67,9 +67,9 @@ For incidents only, leave the claims out.
 
 Each established record carries an [ISS](https://github.com/Incident-Details/incident-details-standards/blob/main/iss.md) score from 0 to 10, from who was harmed
 (people, organisations, society), how many and how badly, with a vector anyone can recompute:
-`ISS:1.0/PB:M/PS:2/OB:L/OS:3/SB:H/SS:3/H:P-PRI2+O-FUN3+S-FUN3/AS:C`. Of the 19,004
-established records: 3 critical, 26 high, 306 medium,
-18,473 low.
+`ISS:1.0/PB:M/PS:2/OB:L/OS:3/SB:H/SS:3/H:P-PRI2+O-FUN3+S-FUN3/AS:C`. Of the 19,105
+established records: 3 critical, 29 high, 329 medium,
+18,548 low.
 
 The highest scored:
 

@@ -1,0 +1,203 @@
+{
+  "irf": "1.0",
+  "marking": "TLP:CLEAR",
+  "id": "INC-2023-07092",
+  "url": "https://www.incidentdetails.com/en/incident/inc-2023-07092",
+  "state": "published",
+  "lang": "en",
+  "title": "Government of Nova Scotia: payroll files of public-sector and health employees stolen from its MOVEit server",
+  "summary": "The Province of Nova Scotia used MOVEit Transfer to move employee payroll information; its forensic investigation found that files were stolen from the server on 30 and 31 May 2023, before it learned of the vulnerability. The stolen files concerned employees of the public service, Nova Scotia Health and the IWK Health Centre and included social insurance numbers and banking details for some of them; personal health information of some members of the public was also taken. The province estimates about 100,000 people were affected, sent 166,529 notification letters (plus 1,923 for health information) and puts the cost at about CAD 1 million in third-party support (about USD 740,000).",
+  "dates": {
+    "disclosed": "2023-06-04",
+    "occurred": "2023-05-30",
+    "confirmed": null,
+    "published": "2026-12-02T18:45:47.512Z",
+    "updated": "2026-12-02T18:45:47.513Z"
+  },
+  "claim": null,
+  "classification": {
+    "vector": "zero-day",
+    "impact": "data-theft",
+    "motive": "financial",
+    "causes": [
+      "ICE-202"
+    ],
+    "confidence": "confirmed",
+    "actorType": "criminal",
+    "responseStatus": "unknown"
+  },
+  "severity": {
+    "system": "ISS",
+    "version": "1.0",
+    "score": 5.4,
+    "base": 5.4,
+    "level": "medium",
+    "unscored": null,
+    "parties": {
+      "people": 4.9,
+      "organisations": 0.9,
+      "society": 0
+    },
+    "harms": [
+      {
+        "party": "people",
+        "kind": "PRI",
+        "severity": 3
+      }
+    ],
+    "assurance": "C",
+    "supplemental": {
+      "AC": "A",
+      "CO": "5",
+      "SP": "O"
+    },
+    "rated": false,
+    "vector": "ISS:1.0/PB:H/PS:3/OB:M/OS:1/SB:U/SS:U/H:P-PRI3/AS:C/AC:A/CO:5/SP:O"
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "special",
+    "secrets": null,
+    "integrity": null,
+    "disrupted": null,
+    "safety": null,
+    "service": null,
+    "reach": null,
+    "downstreamOrgs": null
+  },
+  "victim": {
+    "id": "ORG-48215",
+    "name": "Government of Nova Scotia",
+    "slug": "government-of-nova-scotia",
+    "sectors": [
+      "public-administration"
+    ],
+    "naics": [
+      "92"
+    ],
+    "countries": [
+      "CA"
+    ],
+    "sameEvent": [
+      "INC-2023-00039",
+      "INC-2023-07093",
+      "INC-2023-07094",
+      "INC-2023-07095",
+      "INC-2023-07096",
+      "INC-2023-07097",
+      "INC-2023-07098",
+      "INC-2023-07099",
+      "INC-2023-07100",
+      "INC-2023-07101",
+      "INC-2023-07102",
+      "INC-2023-07103",
+      "INC-2023-07104",
+      "INC-2023-07105",
+      "INC-2023-07106",
+      "INC-2023-07107",
+      "INC-2023-07108",
+      "INC-2023-07109",
+      "INC-2023-07110",
+      "INC-2023-07111",
+      "INC-2023-07112",
+      "INC-2023-07113",
+      "INC-2023-07114",
+      "INC-2023-07115",
+      "INC-2023-07116",
+      "INC-2023-07117",
+      "INC-2023-07118"
+    ],
+    "annualRevenueUsd": null,
+    "employees": null
+  },
+  "actors": [
+    {
+      "id": "ACT-00070",
+      "name": "Clop",
+      "slug": "clop",
+      "aliases": [
+        "Cl0p"
+      ]
+    }
+  ],
+  "individuals": [],
+  "malware": [],
+  "products": [
+    {
+      "name": "MOVEit Transfer",
+      "slug": "moveit-transfer"
+    }
+  ],
+  "campaigns": [],
+  "thirdParties": [],
+  "supplyChain": {
+    "role": "second-order",
+    "origins": [
+      "INC-2023-00039"
+    ],
+    "downstream": [],
+    "downstreamTotal": 0,
+    "affected": [
+      {
+        "id": "ORG-48217",
+        "name": "IWK Health Centre",
+        "slug": "iwk-health-centre"
+      },
+      {
+        "id": "ORG-48216",
+        "name": "Nova Scotia Health",
+        "slug": "nova-scotia-health"
+      }
+    ]
+  },
+  "impact": {
+    "recordsAffected": null,
+    "peopleAffected": 100000,
+    "countBasis": "stated",
+    "lossUsd": 740000,
+    "ransomDemandedUsd": null,
+    "ransomPaidUsd": null,
+    "downtimeHours": null
+  },
+  "vulnerabilities": [
+    "CVE-2023-34362"
+  ],
+  "techniques": [],
+  "indicators": [],
+  "timeline": [
+    {
+      "date": "2023-05-30",
+      "event": "Files are stolen from the province's MOVEit server (30–31 May)."
+    },
+    {
+      "date": "2023-06-01",
+      "event": "The province takes MOVEit offline after Progress Software's warning."
+    },
+    {
+      "date": "2023-06-04",
+      "event": "The province announces the breach."
+    },
+    {
+      "date": "2023-06-16",
+      "event": "First notification letters are sent."
+    }
+  ],
+  "references": [
+    "https://news.novascotia.ca/en/2023/06/06/update-moveit-global-security-breach",
+    "https://novascotia.ca/privacy-breach/docs/cyber-security-attack-moveit-public-report.pdf"
+  ],
+  "crosswalk": {},
+  "veris": {
+    "action": [
+      "hacking"
+    ],
+    "attribute": [
+      "confidentiality"
+    ],
+    "actor": {
+      "variety": "external",
+      "motive": "Financial"
+    }
+  },
+  "license": "CC-BY-4.0"
+}

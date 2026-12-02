@@ -1,0 +1,212 @@
+{
+  "irf": "1.0",
+  "marking": "TLP:CLEAR",
+  "id": "INC-2020-02015",
+  "url": "https://www.incidentdetails.com/en/incident/inc-2020-02015",
+  "state": "published",
+  "lang": "en",
+  "title": "FireEye: red team tools stolen by the SolarWinds intruders, whose campaign it then uncovered",
+  "summary": "FireEye disclosed on 8 December 2020 that a highly sophisticated state-sponsored attacker had stolen its red team tools, the scripts and frameworks it uses to test customers' defences, which contained no zero-day exploits; it published hundreds of countermeasures. Its investigation traced the earliest evidence of compromise to a SolarWinds Orion server, which led to the discovery of the trojanised Orion update. Its chief executive told the Senate Intelligence Committee in February 2021 that the attackers had bypassed two-factor authentication with stolen credentials and gone after email and documents. The United States attributed the campaign to Russia's foreign intelligence service (SVR) in April 2021.",
+  "dates": {
+    "disclosed": "2020-12-08",
+    "occurred": null,
+    "confirmed": "2020-12-08",
+    "published": "2026-12-02T18:45:46.545Z",
+    "updated": "2026-12-02T18:45:46.545Z"
+  },
+  "claim": null,
+  "classification": {
+    "vector": "supply-chain",
+    "impact": "data-theft",
+    "motive": "espionage",
+    "causes": [
+      "ICE-402"
+    ],
+    "confidence": "confirmed",
+    "actorType": "state",
+    "responseStatus": "unknown"
+  },
+  "severity": {
+    "system": "ISS",
+    "version": "1.0",
+    "score": 2.1,
+    "base": 2.1,
+    "level": "low",
+    "unscored": null,
+    "parties": {
+      "people": 0,
+      "organisations": 2.1,
+      "society": 0
+    },
+    "harms": [
+      {
+        "party": "organisations",
+        "kind": "PRI",
+        "severity": 3
+      }
+    ],
+    "assurance": "C",
+    "supplemental": {
+      "AC": "A",
+      "SP": "C"
+    },
+    "rated": true,
+    "vector": "ISS:1.0/PB:N/PS:0/OB:L/OS:3/SB:N/SS:0/H:O-PRI3/AS:C/AC:A/SP:C"
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials",
+    "secrets": null,
+    "integrity": null,
+    "disrupted": null,
+    "safety": null,
+    "service": null,
+    "reach": null,
+    "downstreamOrgs": null
+  },
+  "victim": {
+    "id": "ORG-48205",
+    "name": "FireEye",
+    "slug": "fireeye",
+    "sectors": [
+      "information"
+    ],
+    "naics": [
+      "51"
+    ],
+    "countries": [
+      "US"
+    ],
+    "sameEvent": [
+      "INC-2020-00112",
+      "INC-2020-02016",
+      "INC-2020-02017",
+      "INC-2020-02018",
+      "INC-2020-02019",
+      "INC-2021-03846",
+      "INC-2021-03847",
+      "INC-2021-03848",
+      "INC-2021-03849",
+      "INC-2021-03853"
+    ],
+    "stateAttributions": [
+      {
+        "by": "US",
+        "basis": "government-attribution",
+        "source": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2021/04/15/fact-sheet-imposing-costs-for-harmful-foreign-activities-by-the-russian-government/",
+        "country": "RU",
+        "certainty": "stated"
+      }
+    ],
+    "annualRevenueUsd": null,
+    "employees": null
+  },
+  "actors": [
+    {
+      "id": "ACT-00087",
+      "name": "APT29",
+      "slug": "apt29",
+      "aliases": [
+        "Group 100",
+        "COZY BEAR",
+        "The Dukes",
+        "Minidionis",
+        "SeaDuke",
+        "YTTRIUM",
+        "IRON HEMLOCK",
+        "Grizzly Steppe",
+        "ATK7",
+        "Cloaked Ursa",
+        "TA421",
+        "Blue Kitsune",
+        "ITG11",
+        "BlueBravo",
+        "Nobelium",
+        "UAC-0029",
+        "Midnight Blizzard",
+        "UNC2452",
+        "DarkHalo",
+        "StellarParticle",
+        "Solar Phoenix"
+      ],
+      "externalIds": {
+        "misp": "b2056ff0-00b9-482e-b11c-c771daa5f28a",
+        "mitre": "G0016",
+        "malpedia": "APT29"
+      },
+      "attribution": {
+        "basis": "government-attribution",
+        "certainty": "stated",
+        "source": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2021/04/15/fact-sheet-imposing-costs-for-harmful-foreign-activities-by-the-russian-government/"
+      }
+    }
+  ],
+  "individuals": [],
+  "malware": [
+    {
+      "name": "SUNBURST",
+      "slug": "sunburst"
+    }
+  ],
+  "products": [],
+  "campaigns": [],
+  "thirdParties": [],
+  "supplyChain": {
+    "role": "second-order",
+    "origins": [
+      "INC-2020-00112"
+    ],
+    "downstream": [],
+    "downstreamTotal": 0,
+    "affected": []
+  },
+  "impact": {
+    "recordsAffected": null,
+    "peopleAffected": null,
+    "countBasis": "stated",
+    "lossUsd": null,
+    "ransomDemandedUsd": null,
+    "ransomPaidUsd": null,
+    "downtimeHours": null
+  },
+  "vulnerabilities": [],
+  "techniques": [],
+  "indicators": [],
+  "timeline": [
+    {
+      "date": "2020-12-08",
+      "event": "FireEye discloses the theft of its red team tools; CISA issues an alert."
+    },
+    {
+      "date": "2020-12-13",
+      "event": "FireEye publishes its analysis of the SUNBURST backdoor in SolarWinds Orion."
+    },
+    {
+      "date": "2021-02-23",
+      "event": "FireEye's chief executive testifies before the Senate Intelligence Committee."
+    },
+    {
+      "date": "2021-04-15",
+      "event": "The United States names the SVR as the author of the campaign."
+    }
+  ],
+  "references": [
+    "https://cloud.google.com/blog/topics/threat-intelligence/unauthorized-access-of-fireeye-red-team-tools",
+    "https://cisa.gov/news-events/alerts/2020/12/08/theft-fireeye-red-team-tools",
+    "https://www.govinfo.gov/content/pkg/CHRG-117shrg45485/html/CHRG-117shrg45485.htm"
+  ],
+  "crosswalk": {},
+  "veris": {
+    "action": [
+      "hacking"
+    ],
+    "attribute": [
+      "confidentiality"
+    ],
+    "actor": {
+      "variety": "external",
+      "motive": "Espionage"
+    }
+  },
+  "license": "CC-BY-4.0"
+}

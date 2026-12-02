@@ -1,0 +1,164 @@
+{
+  "irf": "1.0",
+  "marking": "TLP:CLEAR",
+  "id": "INC-2024-07819",
+  "url": "https://www.incidentdetails.com/en/incident/inc-2024-07819",
+  "state": "published",
+  "lang": "en",
+  "title": "Pure Storage: customer support telemetry accessed in one of its Snowflake workspaces",
+  "summary": "Storage company Pure Storage said on 10 June 2024 that a third party had temporarily gained unauthorised access to a single Snowflake data analytics workspace holding telemetry it uses for customer support: company names, LDAP usernames, email addresses and Purity software version numbers. It said the workspace held no array access credentials or data stored on customer systems, that it had blocked further access, and that it saw no malicious activity elsewhere in its infrastructure. Mandiant attributes the campaign against Snowflake customer accounts to UNC5537, a financially motivated actor that logged in with credentials stolen by infostealer malware to accounts without multi-factor authentication, then sold the data or extorted the victims; it found no breach of Snowflake's own environment.",
+  "dates": {
+    "disclosed": "2024-06-10",
+    "occurred": null,
+    "confirmed": "2024-06-10",
+    "published": "2026-12-02T18:45:50.631Z",
+    "updated": "2026-12-02T18:45:50.632Z"
+  },
+  "claim": null,
+  "classification": {
+    "vector": "credential-abuse",
+    "impact": "data-theft",
+    "motive": "financial",
+    "causes": [
+      "ICE-403"
+    ],
+    "confidence": "confirmed",
+    "actorType": "criminal",
+    "responseStatus": "unknown"
+  },
+  "severity": {
+    "system": "ISS",
+    "version": "1.0",
+    "score": 1.2,
+    "base": 1.2,
+    "level": "low",
+    "unscored": null,
+    "parties": {
+      "people": 0.6,
+      "organisations": 0.6,
+      "society": 0
+    },
+    "harms": [
+      {
+        "party": "people",
+        "kind": "PRI",
+        "severity": 1
+      }
+    ],
+    "assurance": "C",
+    "supplemental": {
+      "AC": "O",
+      "SP": "C"
+    },
+    "rated": false,
+    "vector": "ISS:1.0/PB:U/PS:1/OB:L/OS:U/SB:U/SS:U/H:P-PRI1/AS:C/AC:O/SP:C"
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic",
+    "secrets": null,
+    "integrity": null,
+    "disrupted": null,
+    "safety": null,
+    "service": null,
+    "reach": null,
+    "downstreamOrgs": null
+  },
+  "victim": {
+    "id": "ORG-48245",
+    "name": "Pure Storage",
+    "slug": "pure-storage",
+    "sectors": [
+      "manufacturing"
+    ],
+    "naics": [
+      "31-33"
+    ],
+    "countries": [
+      "US"
+    ],
+    "sameEvent": [
+      "INC-2024-00029",
+      "INC-2024-00044",
+      "INC-2024-00048",
+      "INC-2024-00067",
+      "INC-2024-07815",
+      "INC-2024-07820",
+      "INC-2024-07821"
+    ],
+    "annualRevenueUsd": null,
+    "employees": null
+  },
+  "actors": [
+    {
+      "id": "ACT-00174",
+      "name": "UNC5537",
+      "slug": "unc5537",
+      "externalIds": {
+        "misp": "b8c6da46-4c9a-4075-b9f3-3b5ef7bd3534",
+        "malpedia": "UNC5537"
+      },
+      "attribution": {
+        "basis": "vendor-report",
+        "certainty": "suspected",
+        "source": "https://cloud.google.com/blog/topics/threat-intelligence/unc5537-snowflake-data-theft-extortion"
+      }
+    }
+  ],
+  "individuals": [],
+  "malware": [],
+  "products": [],
+  "campaigns": [],
+  "thirdParties": [
+    {
+      "id": "ORG-03658",
+      "name": "Snowflake",
+      "slug": "snowflake"
+    }
+  ],
+  "supplyChain": {
+    "role": "second-order",
+    "origins": [
+      "INC-2024-00044"
+    ],
+    "downstream": [],
+    "downstreamTotal": 0,
+    "affected": []
+  },
+  "impact": {
+    "recordsAffected": null,
+    "peopleAffected": null,
+    "countBasis": "stated",
+    "lossUsd": null,
+    "ransomDemandedUsd": null,
+    "ransomPaidUsd": null,
+    "downtimeHours": null
+  },
+  "vulnerabilities": [],
+  "techniques": [],
+  "indicators": [],
+  "timeline": [
+    {
+      "date": "2024-06-10",
+      "event": "Pure Storage discloses unauthorised access to one of its Snowflake workspaces; Mandiant publishes its report on UNC5537."
+    }
+  ],
+  "references": [
+    "https://www.bleepingcomputer.com/news/security/pure-storage-confirms-data-breach-after-snowflake-account-hack/",
+    "https://cloud.google.com/blog/topics/threat-intelligence/unc5537-snowflake-data-theft-extortion"
+  ],
+  "crosswalk": {},
+  "veris": {
+    "action": [
+      "hacking"
+    ],
+    "attribute": [
+      "confidentiality"
+    ],
+    "actor": {
+      "variety": "external",
+      "motive": "Financial"
+    }
+  },
+  "license": "CC-BY-4.0"
+}
