@@ -1,0 +1,225 @@
+{
+  "irf": "1.0",
+  "marking": "TLP:CLEAR",
+  "id": "INC-2022-00013",
+  "url": "https://www.incidentdetails.com/en/incident/inc-2022-00013",
+  "state": "published",
+  "lang": "en",
+  "title": "Viasat KA-SAT AcidRain wiper",
+  "summary": "One hour before Russia's invasion of Ukraine, Sandworm operators deployed the AcidRain wiper against Viasat KA-SAT satellite modems, bricking ~30,000 European terminals and 5,800 German wind turbines and disabling Ukrainian military command-and-control.",
+  "dates": {
+    "disclosed": "2022-02-24",
+    "occurred": "2022-02-23",
+    "confirmed": null,
+    "published": "2022-02-24T12:00:00.000Z",
+    "updated": "2026-11-30T20:59:10.057Z"
+  },
+  "claim": null,
+  "classification": {
+    "vector": "unknown",
+    "impact": "destruction",
+    "motive": "sabotage",
+    "causes": [],
+    "confidence": "confirmed",
+    "actorType": "unknown",
+    "responseStatus": "contained"
+  },
+  "severity": {
+    "system": "ISS",
+    "version": "1.0",
+    "score": 8,
+    "base": 8,
+    "level": "high",
+    "unscored": null,
+    "parties": {
+      "people": 2.3,
+      "organisations": 3.2,
+      "society": 6.3
+    },
+    "harms": [
+      {
+        "party": "people",
+        "kind": "FUN",
+        "severity": 2
+      },
+      {
+        "party": "organisations",
+        "kind": "FUN",
+        "severity": 3
+      },
+      {
+        "party": "organisations",
+        "kind": "SEC",
+        "severity": 2
+      },
+      {
+        "party": "organisations",
+        "kind": "PRO",
+        "severity": 2
+      },
+      {
+        "party": "society",
+        "kind": "SEC",
+        "severity": 3
+      },
+      {
+        "party": "society",
+        "kind": "FUN",
+        "severity": 2
+      }
+    ],
+    "assurance": "C",
+    "supplemental": {
+      "AC": "U",
+      "CO": "8"
+    },
+    "rated": true,
+    "vector": "ISS:1.0/PB:M/PS:2/OB:M/OS:3/SB:V/SS:3/H:P-FUN2+O-FUN3+O-SEC2+O-PRO2+S-SEC3+S-FUN2/AS:C/AC:U/CO:8"
+  },
+  "harm": {
+    "data": null,
+    "sensitivity": null,
+    "secrets": null,
+    "integrity": "destroyed",
+    "disrupted": true,
+    "safety": null,
+    "service": null,
+    "reach": null,
+    "downstreamOrgs": null
+  },
+  "victim": {
+    "id": "ORG-00838",
+    "name": "Viasat KA-SAT",
+    "slug": "viasat-ka-sat",
+    "sectors": [
+      "information",
+      "utilities",
+      "public-administration"
+    ],
+    "naics": [
+      "51",
+      "22",
+      "92"
+    ],
+    "countries": [
+      "UA",
+      "DE",
+      "FR",
+      "IT",
+      "PL"
+    ],
+    "annualRevenueUsd": null,
+    "employees": null
+  },
+  "actors": [
+    {
+      "id": "ACT-00047",
+      "name": "GRU Unit 74455",
+      "slug": "gru-unit-74455"
+    },
+    {
+      "id": "ACT-00900",
+      "name": "Sandworm",
+      "slug": "sandworm",
+      "aliases": [
+        "Quedagh",
+        "VOODOO BEAR",
+        "TEMP.Noble",
+        "IRON VIKING",
+        "ELECTRUM",
+        "TeleBots",
+        "IRIDIUM",
+        "Blue Echidna",
+        "FROZENBARENTS",
+        "UAC-0113",
+        "Seashell Blizzard",
+        "UAC-0082",
+        "APT44",
+        "BE2",
+        "PHANTOM",
+        "BlackEnergy Lite"
+      ],
+      "externalIds": {
+        "misp": "f512de42-f76b-40d2-9923-59e7dbdfec35",
+        "mitre": "G0034",
+        "malpedia": "Sandworm"
+      }
+    }
+  ],
+  "individuals": [],
+  "malware": [],
+  "products": [],
+  "campaigns": [],
+  "thirdParties": [],
+  "supplyChain": {
+    "role": null,
+    "origins": [],
+    "downstream": [],
+    "downstreamTotal": 0,
+    "affected": []
+  },
+  "impact": {
+    "recordsAffected": null,
+    "peopleAffected": 30000,
+    "countBasis": "stated",
+    "lossUsd": 100000000,
+    "ransomDemandedUsd": null,
+    "ransomPaidUsd": null,
+    "downtimeHours": 168
+  },
+  "vulnerabilities": [],
+  "techniques": [],
+  "indicators": [],
+  "timeline": [
+    {
+      "date": "2022-02-23",
+      "event": "Sandworm operators authenticate to KA-SAT's management network via a misconfigured VPN appliance at Skylogic, the Viasat ground-segment operator in Turin, Italy."
+    },
+    {
+      "date": "2022-02-24",
+      "event": "AcidRain wiper deployed via the KA-SAT management plane to subscriber modems across Europe. Approximately 30,000 SATCOM modems are bricked within minutes — one hour before Russian forces enter Ukrainian territory."
+    },
+    {
+      "date": "2022-02-24",
+      "event": "Russian forces begin the full-scale invasion of Ukraine. Ukrainian military command-and-control units that depend on KA-SAT for forward communications lose connectivity at the moment of invasion."
+    },
+    {
+      "date": "2022-02-24",
+      "event": "German wind farm operator Enercon discovers ~5,800 wind turbines have lost remote monitoring capability. Turbines continue to generate, but Enercon cannot perform remote maintenance or response."
+    },
+    {
+      "date": "2022-02-28",
+      "event": "Viasat acknowledges 'a network outage' affecting European subscribers."
+    },
+    {
+      "date": "2022-03-30",
+      "event": "SentinelOne Labs publishes analysis identifying AcidRain — a previously-unseen wiper — as the payload."
+    },
+    {
+      "date": "2022-05-10",
+      "event": "EU, U.K., U.S., Canada, Australia, New Zealand, and Estonia jointly attribute the KA-SAT attack to the Russian government."
+    }
+  ],
+  "references": [
+    "https://www.viasat.com/about/newsroom/blog/ka-sat-network-cyber-attack-overview/",
+    "https://www.sentinelone.com/labs/acidrain-a-modem-wiper-rains-down-on-europe/",
+    "https://www.consilium.europa.eu/en/press/press-releases/2022/05/10/russian-cyber-operations-against-ukraine-declaration-by-the-high-representative-on-behalf-of-the-european-union/"
+  ],
+  "crosswalk": {
+    "cyberbreaches": "viasat-ka-sat-2022"
+  },
+  "veris": {
+    "action": [
+      "malware"
+    ],
+    "attribute": [
+      "availability",
+      "integrity"
+    ],
+    "actor": {
+      "variety": "external",
+      "motive": "Grudge"
+    }
+  },
+  "license": "CC-BY-4.0"
+}

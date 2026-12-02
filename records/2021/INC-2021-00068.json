@@ -1,0 +1,190 @@
+{
+  "irf": "1.0",
+  "marking": "TLP:CLEAR",
+  "id": "INC-2021-00068",
+  "url": "https://www.incidentdetails.com/en/incident/inc-2021-00068",
+  "state": "published",
+  "lang": "en",
+  "title": "Coop Sweden Kaseya supply-chain shutdown",
+  "summary": "REvil's ransomware attack on Kaseya VSA cascaded through an MSP to Coop Sweden's checkout systems, forcing the supermarket cooperative to close around 800 stores nationwide for days.",
+  "dates": {
+    "disclosed": "2021-07-03",
+    "occurred": "2021-07-02",
+    "confirmed": null,
+    "published": "2021-07-03T12:00:00.000Z",
+    "updated": "2026-11-28T10:30:34.483Z"
+  },
+  "claim": null,
+  "classification": {
+    "vector": "supply-chain",
+    "impact": "extortion",
+    "motive": "unknown",
+    "causes": [
+      "ICE-402"
+    ],
+    "confidence": "reported",
+    "actorType": "unknown",
+    "responseStatus": "resolved"
+  },
+  "severity": {
+    "system": "ISS",
+    "version": "1.0",
+    "score": 1.7,
+    "base": 1.9,
+    "level": "low",
+    "unscored": null,
+    "parties": {
+      "people": 0.6,
+      "organisations": 1.4,
+      "society": 0
+    },
+    "harms": [
+      {
+        "party": "people",
+        "kind": "PRI",
+        "severity": 1
+      },
+      {
+        "party": "organisations",
+        "kind": "FUN",
+        "severity": 2
+      }
+    ],
+    "assurance": "R",
+    "supplemental": {
+      "AC": "A",
+      "SP": "C"
+    },
+    "rated": false,
+    "vector": "ISS:1.0/PB:U/PS:1/OB:L/OS:2/SB:U/SS:U/H:P-PRI1+O-FUN2/AS:R/AC:A/SP:C"
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": null,
+    "secrets": null,
+    "integrity": null,
+    "disrupted": null,
+    "safety": null,
+    "service": null,
+    "reach": null,
+    "downstreamOrgs": null
+  },
+  "victim": {
+    "id": "ORG-00774",
+    "name": "Coop Sweden",
+    "slug": "coop-sweden",
+    "sectors": [
+      "retail"
+    ],
+    "naics": [
+      "44-45"
+    ],
+    "countries": [
+      "SE"
+    ],
+    "sameEvent": [
+      "INC-2021-00067"
+    ],
+    "annualRevenueUsd": null,
+    "employees": null
+  },
+  "actors": [
+    {
+      "id": "ACT-00072",
+      "name": "REvil",
+      "slug": "revil",
+      "aliases": [
+        "Sodinokibi"
+      ]
+    }
+  ],
+  "individuals": [],
+  "malware": [],
+  "products": [
+    {
+      "name": "Kaseya Virtual System/Server Administrator (VSA)",
+      "slug": "kaseya-virtual-system-server-administrator-vsa"
+    }
+  ],
+  "campaigns": [],
+  "thirdParties": [
+    {
+      "id": "ORG-03633",
+      "name": "Kaseya",
+      "slug": "kaseya",
+      "externalIds": {
+        "lei": "254900MISXMLRZ63NH46",
+        "wikidata": "Q107420131"
+      }
+    }
+  ],
+  "supplyChain": {
+    "role": "second-order",
+    "origins": [
+      "INC-2021-00067"
+    ],
+    "downstream": [],
+    "downstreamTotal": 0,
+    "affected": []
+  },
+  "impact": {
+    "recordsAffected": null,
+    "peopleAffected": null,
+    "countBasis": "stated",
+    "lossUsd": null,
+    "ransomDemandedUsd": 70000000,
+    "ransomPaidUsd": null,
+    "downtimeHours": 144
+  },
+  "vulnerabilities": [
+    "CVE-2021-30116"
+  ],
+  "techniques": [],
+  "indicators": [],
+  "timeline": [
+    {
+      "date": "2021-07-02",
+      "event": "REvil exploits a zero-day in Kaseya VSA to push ransomware to managed service providers and their downstream clients worldwide."
+    },
+    {
+      "date": "2021-07-02",
+      "event": "Coop's MSP Visma Esscom, which manages Coop's point-of-sale software, is hit, disabling Coop's cash registers and self-checkout kiosks."
+    },
+    {
+      "date": "2021-07-03",
+      "event": "Coop closes around 800 of its roughly 800 stores across Sweden because customers cannot be charged."
+    },
+    {
+      "date": "2021-07-04",
+      "event": "REvil publicly demands $70 million in bitcoin for a universal decryptor for all Kaseya victims."
+    },
+    {
+      "date": "2021-07-08",
+      "event": "Coop reopens its stores after a workaround restores point-of-sale functionality."
+    }
+  ],
+  "references": [
+    "https://www.bleepingcomputer.com/news/security/coop-supermarket-closes-500-stores-after-kaseya-ransomware-attack/",
+    "https://therecord.media/supermarket-chain-coop-closes-800-stores-following-kaseya-ransomware-attack",
+    "https://www.thelocal.se/20210706/what-do-we-know-about-the-cyberattack-that-forced-hundreds-of-swedish-supermarkets-to-close",
+    "https://www.truesec.com/why-truesec/cases/coop-back-in-business-after-the-largest-ransomware-attack-of-all-time"
+  ],
+  "crosswalk": {
+    "cyberbreaches": "coop-sweden-2021"
+  },
+  "veris": {
+    "action": [
+      "hacking",
+      "malware"
+    ],
+    "attribute": [
+      "availability",
+      "confidentiality"
+    ],
+    "actor": {
+      "variety": "external",
+      "motive": "Unknown"
+    }
+  },
+  "license": "CC-BY-4.0"
+}

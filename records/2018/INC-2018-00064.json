@@ -1,0 +1,191 @@
+{
+  "irf": "1.0",
+  "marking": "TLP:CLEAR",
+  "id": "INC-2018-00064",
+  "url": "https://www.incidentdetails.com/en/incident/inc-2018-00064",
+  "state": "published",
+  "lang": "en",
+  "title": "British Airways Magecart card-skimming",
+  "summary": "Magecart operators injected card-skimming JavaScript into British Airways' payment page, stealing card details on 380,000 transactions over 15 days. UK ICO initially proposed a £183.4M GDPR fine — later reduced to £20M after Covid-impact mitigation arguments.",
+  "dates": {
+    "disclosed": "2018-09-06",
+    "occurred": "2018-08-21",
+    "confirmed": "2018-11-21",
+    "published": "2018-09-06T12:00:00.000Z",
+    "updated": "2026-11-30T20:58:56.352Z"
+  },
+  "claim": null,
+  "classification": {
+    "vector": "supply-chain",
+    "impact": "unknown",
+    "motive": "unknown",
+    "causes": [],
+    "confidence": "confirmed",
+    "actorType": "criminal",
+    "responseStatus": "resolved"
+  },
+  "severity": {
+    "system": "ISS",
+    "version": "1.0",
+    "score": 3.6,
+    "base": 3.6,
+    "level": "low",
+    "unscored": null,
+    "parties": {
+      "people": 3.2,
+      "organisations": 0.6,
+      "society": 0
+    },
+    "harms": [
+      {
+        "party": "people",
+        "kind": "PRI",
+        "severity": 2
+      },
+      {
+        "party": "organisations",
+        "kind": "PRO",
+        "severity": 1
+      }
+    ],
+    "assurance": "C",
+    "supplemental": {
+      "AC": "U",
+      "CO": "7"
+    },
+    "rated": true,
+    "vector": "ISS:1.0/PB:H/PS:2/OB:L/OS:1/SB:N/SS:0/H:P-PRI2+O-PRO1/AS:C/AC:U/CO:7"
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": null,
+    "secrets": null,
+    "integrity": null,
+    "disrupted": null,
+    "safety": null,
+    "service": null,
+    "reach": null,
+    "downstreamOrgs": null
+  },
+  "victim": {
+    "id": "ORG-00471",
+    "name": "British Airways",
+    "slug": "british-airways",
+    "sectors": [
+      "transportation",
+      "retail"
+    ],
+    "naics": [
+      "48-49",
+      "44-45"
+    ],
+    "countries": [
+      "GB"
+    ],
+    "annualRevenueUsd": null,
+    "employees": null
+  },
+  "actors": [
+    {
+      "id": "ACT-00549",
+      "name": "FIN6",
+      "slug": "fin6",
+      "aliases": [
+        "SKELETON SPIDER",
+        "ITG08",
+        "MageCart Group 6",
+        "White Giant",
+        "GOLD FRANKLIN",
+        "ATK88",
+        "Camouflage Tempest",
+        "TA4557",
+        "Storm-0538",
+        "TAAL"
+      ],
+      "externalIds": {
+        "misp": "647894f6-1723-4cba-aba4-0ef0966d5302",
+        "mitre": "G0037",
+        "malpedia": "FIN6"
+      },
+      "attribution": {
+        "basis": "vendor-report",
+        "certainty": "stated"
+      }
+    }
+  ],
+  "individuals": [],
+  "malware": [],
+  "products": [],
+  "campaigns": [],
+  "thirdParties": [],
+  "supplyChain": {
+    "role": null,
+    "origins": [],
+    "downstream": [],
+    "downstreamTotal": 0,
+    "affected": []
+  },
+  "impact": {
+    "recordsAffected": 429000,
+    "peopleAffected": 429000,
+    "countBasis": "stated",
+    "lossUsd": 35000000,
+    "ransomDemandedUsd": null,
+    "ransomPaidUsd": null,
+    "downtimeHours": null
+  },
+  "vulnerabilities": [],
+  "techniques": [],
+  "indicators": [],
+  "timeline": [
+    {
+      "date": "2018-08-21",
+      "event": "Magecart operators inject malicious JavaScript into British Airways' baggage-claim information script — a third-party JavaScript loaded on the BA payment page. The script captures card data entered into the payment form and exfiltrates it to a typosquat domain (baways.com)."
+    },
+    {
+      "date": "2018-08-21",
+      "event": "Card-skimming runs for 15 days. Approximately 380,000 transactions captured. The BA mobile app, which loaded the same compromised JavaScript, is also affected."
+    },
+    {
+      "date": "2018-09-05",
+      "event": "British Airways detects the malicious script during routine security review. The compromised script is removed."
+    },
+    {
+      "date": "2018-09-06",
+      "event": "British Airways publicly discloses the breach via a statement from CEO Alex Cruz. Customers notified directly."
+    },
+    {
+      "date": "2019-07-08",
+      "event": "UK ICO announces intent to fine British Airways £183.4 million — at the time the largest GDPR penalty proposed by any EU regulator."
+    },
+    {
+      "date": "2020-10-16",
+      "event": "ICO final penalty: £20 million. Reduction cites BA's COVID-19 financial position, voluntary remediation, and BA's failure to challenge the underlying findings (rather than the quantum)."
+    },
+    {
+      "date": "2022-07-22",
+      "event": "BA and the ICO close a separate class action with a confidential per-claimant settlement covering most affected customers."
+    }
+  ],
+  "references": [
+    "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2020/10/ico-fines-british-airways-20m-for-data-breach-affecting-more-than-400-000-customers/",
+    "https://www.riskiq.com/blog/labs/magecart-british-airways-breach/",
+    "https://www.bbc.com/news/business-45446529",
+    "https://oag.ca.gov/privacy/databreach/list",
+    "https://data.wa.gov/Consumer-Protection/Data-Breach-Notifications-Affecting-Washington-Res/sb4j-ca4h"
+  ],
+  "crosswalk": {
+    "cyberbreaches": "british-airways-magecart-2018"
+  },
+  "veris": {
+    "action": [
+      "hacking"
+    ],
+    "attribute": [],
+    "actor": {
+      "variety": "external",
+      "motive": "Unknown"
+    }
+  },
+  "license": "CC-BY-4.0"
+}

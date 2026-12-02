@@ -1,0 +1,206 @@
+{
+  "irf": "1.0",
+  "marking": "TLP:CLEAR",
+  "id": "INC-2022-00028",
+  "url": "https://www.incidentdetails.com/en/incident/inc-2022-00028",
+  "state": "published",
+  "lang": "en",
+  "title": "Conti ransomware attack on the Government of Costa Rica",
+  "summary": "Conti encrypted 27 Costa Rican government institutions including the Ministry of Finance, paralyzing tax collection and customs for months. President Chaves declared a national emergency — the first cyber-incident state of emergency in history.",
+  "dates": {
+    "disclosed": "2022-04-17",
+    "occurred": "2022-04-11",
+    "confirmed": null,
+    "published": "2022-04-17T12:00:00.000Z",
+    "updated": "2026-11-30T20:59:10.686Z"
+  },
+  "claim": null,
+  "classification": {
+    "vector": "unknown",
+    "impact": "extortion",
+    "motive": "financial",
+    "causes": [],
+    "confidence": "confirmed",
+    "actorType": "criminal",
+    "responseStatus": "contained"
+  },
+  "severity": {
+    "system": "ISS",
+    "version": "1.0",
+    "score": 8.8,
+    "base": 8.8,
+    "level": "high",
+    "unscored": null,
+    "parties": {
+      "people": 0,
+      "organisations": 4.2,
+      "society": 8
+    },
+    "harms": [
+      {
+        "party": "organisations",
+        "kind": "FUN",
+        "severity": 3
+      },
+      {
+        "party": "society",
+        "kind": "FUN",
+        "severity": 4
+      }
+    ],
+    "assurance": "C",
+    "supplemental": {
+      "AC": "U",
+      "CO": "8"
+    },
+    "rated": true,
+    "vector": "ISS:1.0/PB:U/PS:U/OB:H/OS:3/SB:H/SS:4/H:O-FUN3+S-FUN4/AS:C/AC:U/CO:8"
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": null,
+    "secrets": null,
+    "integrity": null,
+    "disrupted": null,
+    "safety": null,
+    "service": null,
+    "reach": null,
+    "downstreamOrgs": null
+  },
+  "victim": {
+    "id": "ORG-00853",
+    "name": "Government of Costa Rica",
+    "slug": "government-of-costa-rica",
+    "sectors": [
+      "public-administration"
+    ],
+    "naics": [
+      "92"
+    ],
+    "countries": [
+      "CR"
+    ],
+    "annualRevenueUsd": null,
+    "employees": null
+  },
+  "actors": [
+    {
+      "id": "ACT-00100",
+      "name": "Conti",
+      "slug": "conti"
+    },
+    {
+      "id": "ACT-00101",
+      "name": "WIZARD SPIDER",
+      "slug": "wizard-spider",
+      "aliases": [
+        "TEMP.MixMaster",
+        "GOLD BLACKBURN",
+        "FIN12",
+        "Periwinkle Tempest",
+        "DEV-0193",
+        "Storm-0193",
+        "Trickbot LLC",
+        "UNC2053",
+        "Pistachio Tempest",
+        "DEV-0237",
+        "Storm-0230"
+      ],
+      "externalIds": {
+        "misp": "bdf4fe4f-af8a-495f-a719-cf175cecda1f",
+        "malpedia": "WIZARD SPIDER"
+      }
+    }
+  ],
+  "individuals": [],
+  "malware": [],
+  "products": [
+    {
+      "name": "Atlassian Confluence Server/Data Center",
+      "slug": "atlassian-confluence-server-data-center"
+    }
+  ],
+  "campaigns": [],
+  "thirdParties": [],
+  "supplyChain": {
+    "role": null,
+    "origins": [],
+    "downstream": [],
+    "downstreamTotal": 0,
+    "affected": []
+  },
+  "impact": {
+    "recordsAffected": null,
+    "peopleAffected": null,
+    "countBasis": "stated",
+    "lossUsd": 130000000,
+    "ransomDemandedUsd": 20000000,
+    "ransomPaidUsd": null,
+    "downtimeHours": 4320
+  },
+  "vulnerabilities": [
+    "CVE-2022-26134"
+  ],
+  "techniques": [],
+  "indicators": [],
+  "timeline": [
+    {
+      "date": "2022-04-11",
+      "event": "Conti operators establish initial access in the Costa Rican Ministry of Finance network via stolen VPN credentials. The credentials had no MFA."
+    },
+    {
+      "date": "2022-04-17",
+      "event": "Conti detonates ransomware across Ministry of Finance systems. Tax collection, customs processing, treasury operations halted."
+    },
+    {
+      "date": "2022-04-18",
+      "event": "Conti publishes the Ministry of Finance on its leak site. Initial ransom demand: $10M."
+    },
+    {
+      "date": "2022-04 / ",
+      "event": "Attack spreads to 26 additional Costa Rican government institutions including Social Security (CCSS), Ministry of Science, the Costa Rican Institute of Meteorology, and multiple ministries."
+    },
+    {
+      "date": "2022-05-08",
+      "event": "Newly inaugurated President Rodrigo Chaves declares a national emergency in response to the cyberattack — the first cyber-incident state of emergency by any government in history."
+    },
+    {
+      "date": "2022-05-11",
+      "event": "Conti raises ransom demand to $20M and threatens to overthrow the government via further attacks."
+    },
+    {
+      "date": "2022-05-19",
+      "event": "Conti formally announces its shutdown, with infrastructure going offline. The Costa Rica attack is widely understood as a final reputational play before brand retirement, possibly in response to the Conti Leaks (February 2022) that had identified personnel."
+    },
+    {
+      "date": "2022-05-31",
+      "event": "A second wave of attacks against the Costa Rican Social Security Fund (CCSS) is carried out — this time by Hive ransomware (a Conti spinoff)."
+    },
+    {
+      "date": "2022-09-30",
+      "event": "Costa Rica gradually restores most affected systems over several months. Tax collection backlog clears by Q4 2022; some lower-priority systems remain offline into 2023."
+    }
+  ],
+  "references": [
+    "https://www.presidencia.go.cr/comunicados/2022/05/declaratoria-de-emergencia-nacional-por-ataque-cibernetico/",
+    "https://www.bleepingcomputer.com/news/security/conti-ransomware-shuts-down-operation-rebrands-into-smaller-units/",
+    "https://home.treasury.gov/news/press-releases/jy0840"
+  ],
+  "crosswalk": {
+    "cyberbreaches": "conti-costa-rica-2022"
+  },
+  "veris": {
+    "action": [
+      "malware"
+    ],
+    "attribute": [
+      "availability",
+      "confidentiality"
+    ],
+    "actor": {
+      "variety": "external",
+      "motive": "Financial"
+    }
+  },
+  "license": "CC-BY-4.0"
+}

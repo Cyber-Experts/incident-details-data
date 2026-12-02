@@ -1,0 +1,212 @@
+{
+  "irf": "1.0",
+  "marking": "TLP:CLEAR",
+  "id": "INC-2017-00034",
+  "url": "https://www.incidentdetails.com/en/incident/inc-2017-00034",
+  "state": "published",
+  "lang": "en",
+  "title": "WannaCry ransomware worm",
+  "summary": "A North Korean ransomware worm that exploited the EternalBlue SMB vulnerability to spread to ~200,000 systems across 150 countries in 24 hours. Paralysed the U.K.'s NHS and crippled manufacturing globally.",
+  "dates": {
+    "disclosed": "2017-05-12",
+    "occurred": "2017-03-14",
+    "confirmed": null,
+    "published": "2017-05-12T12:00:00.000Z",
+    "updated": "2026-11-30T20:58:52.037Z"
+  },
+  "claim": null,
+  "classification": {
+    "vector": "vulnerability-exploit",
+    "impact": "extortion",
+    "motive": "financial",
+    "causes": [],
+    "confidence": "confirmed",
+    "actorType": "criminal",
+    "responseStatus": "contained"
+  },
+  "severity": {
+    "system": "ISS",
+    "version": "1.0",
+    "score": 7.7,
+    "base": 7.7,
+    "level": "high",
+    "unscored": null,
+    "parties": {
+      "people": 2.3,
+      "organisations": 4.5,
+      "society": 4.5
+    },
+    "harms": [
+      {
+        "party": "people",
+        "kind": "LIF",
+        "severity": 2
+      },
+      {
+        "party": "organisations",
+        "kind": "FUN",
+        "severity": 2
+      },
+      {
+        "party": "society",
+        "kind": "FUN",
+        "severity": 2
+      }
+    ],
+    "assurance": "C",
+    "supplemental": {
+      "AC": "U",
+      "CO": "9",
+      "RN": "P"
+    },
+    "rated": true,
+    "vector": "ISS:1.0/PB:M/PS:2/OB:X/OS:2/SB:X/SS:2/H:P-LIF2+O-FUN2+S-FUN2/AS:C/AC:U/CO:9/RN:P"
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": null,
+    "secrets": null,
+    "integrity": null,
+    "disrupted": null,
+    "safety": null,
+    "service": null,
+    "reach": null,
+    "downstreamOrgs": null
+  },
+  "victim": {
+    "name": "~200,000 organizations worldwide",
+    "kind": "group",
+    "slug": null,
+    "sectors": [
+      "healthcare",
+      "manufacturing",
+      "information",
+      "transportation"
+    ],
+    "naics": [
+      "62",
+      "31-33",
+      "51",
+      "48-49"
+    ],
+    "countries": [
+      "GB",
+      "ES",
+      "US",
+      "DE",
+      "RU",
+      "CN"
+    ],
+    "annualRevenueUsd": null,
+    "employees": null
+  },
+  "actors": [
+    {
+      "id": "ACT-00020",
+      "name": "DPRK RGB",
+      "slug": "dprk-rgb"
+    },
+    {
+      "id": "ACT-00022",
+      "name": "Lazarus Group",
+      "slug": "lazarus-group",
+      "aliases": [
+        "APT38",
+        "Hidden Cobra",
+        "Zinc",
+        "TraderTraitor",
+        "Stardust Chollima"
+      ]
+    }
+  ],
+  "individuals": [],
+  "malware": [],
+  "products": [
+    {
+      "name": "Microsoft SMBv1",
+      "slug": "microsoft-smbv1"
+    }
+  ],
+  "campaigns": [],
+  "thirdParties": [],
+  "supplyChain": {
+    "role": null,
+    "origins": [],
+    "downstream": [],
+    "downstreamTotal": 0,
+    "affected": []
+  },
+  "impact": {
+    "recordsAffected": null,
+    "peopleAffected": null,
+    "countBasis": "stated",
+    "lossUsd": 6000000000,
+    "ransomDemandedUsd": 300,
+    "ransomPaidUsd": 140000,
+    "downtimeHours": 96
+  },
+  "vulnerabilities": [
+    "CVE-2017-0144",
+    "CVE-2017-0145"
+  ],
+  "techniques": [],
+  "indicators": [],
+  "timeline": [
+    {
+      "date": "2017-03-14",
+      "event": "Microsoft releases MS17-010, patching the SMBv1 vulnerabilities later weaponized in WannaCry."
+    },
+    {
+      "date": "2017-04-14",
+      "event": "Shadow Brokers publicly release the EternalBlue exploit (CVE-2017-0144) leaked from the NSA."
+    },
+    {
+      "date": "2017-05-12",
+      "event": "Around 07:44 UTC, WannaCry begins spreading. Within hours it has infected systems on six continents."
+    },
+    {
+      "date": "2017-05-12",
+      "event": "U.K. NHS hospitals begin diverting ambulances and cancelling appointments as imaging systems, EMR terminals, and surgical schedulers encrypt."
+    },
+    {
+      "date": "2017-05-12",
+      "event": "Security researcher Marcus Hutchins (MalwareTech) registers an unregistered domain found in the binary, accidentally activating a kill switch that halts propagation."
+    },
+    {
+      "date": "2017-05-12",
+      "event": "Telefónica, Renault, Deutsche Bahn, FedEx, Nissan, Honda, Hitachi, and roughly 200,000 other organizations confirm infections."
+    },
+    {
+      "date": "2017-12-19",
+      "event": "U.S., U.K., Canada, Australia, Japan, New Zealand, and Denmark jointly attribute WannaCry to North Korea."
+    },
+    {
+      "date": "2018-09-06",
+      "event": "U.S. DOJ unseals indictment of Lazarus operator Park Jin Hyok for Sony Pictures (2014), Bangladesh Bank SWIFT (2016), and WannaCry (2017)."
+    }
+  ],
+  "references": [
+    "https://www.justice.gov/opa/press-release/file/1092091/dl",
+    "https://www.gov.uk/government/news/cyber-attack-on-the-nhs",
+    "https://www.malwaretech.com/2017/05/how-to-accidentally-stop-a-global-cyber-attacks.html",
+    "https://www.cisa.gov/news-events/cybersecurity-advisories/aa17-132a"
+  ],
+  "crosswalk": {
+    "cyberbreaches": "wannacry-2017"
+  },
+  "veris": {
+    "action": [
+      "hacking",
+      "malware"
+    ],
+    "attribute": [
+      "availability",
+      "confidentiality"
+    ],
+    "actor": {
+      "variety": "external",
+      "motive": "Financial"
+    }
+  },
+  "license": "CC-BY-4.0"
+}

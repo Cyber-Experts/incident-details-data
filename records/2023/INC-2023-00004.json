@@ -1,0 +1,201 @@
+{
+  "irf": "1.0",
+  "marking": "TLP:CLEAR",
+  "id": "INC-2023-00004",
+  "url": "https://www.incidentdetails.com/en/incident/inc-2023-00004",
+  "state": "published",
+  "lang": "en",
+  "title": "Royal Mail LockBit ransomware",
+  "summary": "LockBit affiliates encrypted Royal Mail's international export systems, halting all overseas postal services from the U.K. for six weeks. Royal Mail publicly refused the £65.7M ransom demand; LockBit progressively leaked exfiltrated data.",
+  "dates": {
+    "disclosed": "2023-01-10",
+    "occurred": null,
+    "confirmed": null,
+    "published": "2023-01-10T12:00:00.000Z",
+    "updated": "2026-11-30T20:59:13.514Z"
+  },
+  "claim": null,
+  "classification": {
+    "vector": "unknown",
+    "impact": "extortion",
+    "motive": "financial",
+    "causes": [],
+    "confidence": "confirmed",
+    "actorType": "criminal",
+    "responseStatus": "contained"
+  },
+  "severity": {
+    "system": "ISS",
+    "version": "1.0",
+    "score": 6.5,
+    "base": 6.5,
+    "level": "medium",
+    "unscored": null,
+    "parties": {
+      "people": 0,
+      "organisations": 2.1,
+      "society": 5.6
+    },
+    "harms": [
+      {
+        "party": "organisations",
+        "kind": "FUN",
+        "severity": 3
+      },
+      {
+        "party": "organisations",
+        "kind": "PRO",
+        "severity": 1
+      },
+      {
+        "party": "organisations",
+        "kind": "PRI",
+        "severity": 1
+      },
+      {
+        "party": "society",
+        "kind": "FUN",
+        "severity": 3
+      }
+    ],
+    "assurance": "C",
+    "supplemental": {
+      "AC": "U",
+      "CO": "7"
+    },
+    "rated": true,
+    "vector": "ISS:1.0/PB:U/PS:U/OB:L/OS:3/SB:H/SS:3/H:O-FUN3+O-PRO1+O-PRI1+S-FUN3/AS:C/AC:U/CO:7"
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": null,
+    "secrets": null,
+    "integrity": null,
+    "disrupted": null,
+    "safety": null,
+    "service": null,
+    "reach": null,
+    "downstreamOrgs": null
+  },
+  "victim": {
+    "id": "ORG-00926",
+    "name": "Royal Mail International",
+    "slug": "royal-mail-international",
+    "sectors": [
+      "transportation",
+      "information"
+    ],
+    "naics": [
+      "48-49",
+      "51"
+    ],
+    "countries": [
+      "GB"
+    ],
+    "annualRevenueUsd": null,
+    "employees": null
+  },
+  "actors": [
+    {
+      "id": "ACT-00135",
+      "name": "LockBit",
+      "slug": "lockbit",
+      "aliases": [
+        "LockBit 2.0",
+        "LockBit 3.0",
+        "LockBit Black",
+        "LockBit Green"
+      ]
+    }
+  ],
+  "individuals": [],
+  "malware": [],
+  "products": [],
+  "campaigns": [
+    {
+      "name": "LockBit ransomware-as-a-service franchise",
+      "slug": "lockbit-ransomware-as-a-service-franchise"
+    }
+  ],
+  "thirdParties": [],
+  "supplyChain": {
+    "role": null,
+    "origins": [],
+    "downstream": [],
+    "downstreamTotal": 0,
+    "affected": []
+  },
+  "impact": {
+    "recordsAffected": null,
+    "peopleAffected": null,
+    "countBasis": "stated",
+    "lossUsd": 60000000,
+    "ransomDemandedUsd": 80000000,
+    "ransomPaidUsd": null,
+    "downtimeHours": 1008
+  },
+  "vulnerabilities": [],
+  "techniques": [],
+  "indicators": [],
+  "timeline": [
+    {
+      "date": "2023-01-10",
+      "event": "Royal Mail discovers ransomware encryption on Distribution and Mailing International (DMI) infrastructure. International export and tracking systems go offline."
+    },
+    {
+      "date": "2023-01-11",
+      "event": "Royal Mail publicly acknowledges a 'cyber incident' affecting international export only; domestic mail unaffected. All overseas-bound packages and tracked items are paused."
+    },
+    {
+      "date": "2023-01-12",
+      "event": "Initial public confusion about attribution; LockBitSupp denies LockBit involvement on Twitter, later attributing the attack to a 'rogue affiliate' using leaked LockBit builder code."
+    },
+    {
+      "date": "2023-01-23",
+      "event": "LockBit chat logs leak, confirming LockBit affiliates were responsible. The negotiator from Royal Mail's side is observed pushing back on a ransom demand of $80M."
+    },
+    {
+      "date": "2023-02-02",
+      "event": "Royal Mail formally refuses to pay the ransom (final demand at this point: $80M / £65.7M)."
+    },
+    {
+      "date": "2023-02-23",
+      "event": "LockBit begins publishing exfiltrated Royal Mail data on its leak site."
+    },
+    {
+      "date": "2023-02-24",
+      "event": "Royal Mail restores international tracked services after six weeks of disruption."
+    },
+    {
+      "date": "2024-02-19",
+      "event": "U.K. NCA-led Operation Cronos seizes LockBit infrastructure."
+    },
+    {
+      "date": "2024-05-07",
+      "event": "Operation Cronos unmasks Dmitry Khoroshev as LockBitSupp. NCA, FBI, and AFP file sanctions and indictment."
+    }
+  ],
+  "references": [
+    "https://www.royalmail.com/cyber-incident",
+    "https://www.bbc.com/news/business-64259003",
+    "https://www.bleepingcomputer.com/news/security/royal-mail-confirms-ransomware-attack-by-lockbit-after-leaked-chats/",
+    "https://www.parliament.uk/business/news/2023/january/royal-mail-cyber-attack/"
+  ],
+  "crosswalk": {
+    "cyberbreaches": "royal-mail-lockbit-2023"
+  },
+  "veris": {
+    "action": [
+      "malware"
+    ],
+    "attribute": [
+      "availability",
+      "confidentiality"
+    ],
+    "actor": {
+      "variety": "external",
+      "motive": "Financial"
+    }
+  },
+  "license": "CC-BY-4.0"
+}

@@ -1,0 +1,176 @@
+{
+  "irf": "1.0",
+  "marking": "TLP:CLEAR",
+  "id": "INC-2026-00644",
+  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00644",
+  "state": "published",
+  "lang": "en",
+  "title": "Estée Lauder data breach via Oracle E-Business Suite (Cl0p campaign)",
+  "summary": "Cosmetics group Estée Lauder disclosed that attackers exploiting an Oracle E-Business Suite flaw accessed its HR system in August 2025, exposing Social Security numbers, passport and bank details, health data and employment records.",
+  "dates": {
+    "disclosed": "2026-07-21",
+    "occurred": "2025-08-09",
+    "confirmed": "2026-07-17",
+    "published": "2026-07-21T12:00:00.000Z",
+    "updated": "2026-11-28T10:30:55.933Z"
+  },
+  "claim": null,
+  "classification": {
+    "vector": "zero-day",
+    "impact": "data-theft",
+    "motive": "unknown",
+    "causes": [],
+    "confidence": "confirmed",
+    "actorType": "unknown",
+    "responseStatus": "contained"
+  },
+  "severity": {
+    "system": "ISS",
+    "version": "1.0",
+    "score": 2.6,
+    "base": 2.6,
+    "level": "low",
+    "unscored": null,
+    "parties": {
+      "people": 2.1,
+      "organisations": 0.6,
+      "society": 0
+    },
+    "harms": [
+      {
+        "party": "people",
+        "kind": "PRI",
+        "severity": 3
+      }
+    ],
+    "assurance": "C",
+    "supplemental": {
+      "AC": "U",
+      "SP": "C"
+    },
+    "rated": true,
+    "vector": "ISS:1.0/PB:U/PS:3/OB:L/OS:U/SB:N/SS:0/H:P-PRI3/AS:C/AC:U/SP:C"
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "special",
+    "secrets": null,
+    "integrity": null,
+    "disrupted": null,
+    "safety": null,
+    "service": null,
+    "reach": null,
+    "downstreamOrgs": null
+  },
+  "victim": {
+    "id": "ORG-03381",
+    "name": "The Estée Lauder Companies Inc.",
+    "slug": "the-estee-lauder-companies-inc",
+    "sectors": [
+      "retail",
+      "manufacturing"
+    ],
+    "naics": [
+      "44-45",
+      "31-33"
+    ],
+    "countries": [
+      "US"
+    ],
+    "sameEvent": [
+      "INC-2025-01547",
+      "INC-2025-01580"
+    ],
+    "annualRevenueUsd": null,
+    "employees": null
+  },
+  "actors": [
+    {
+      "id": "ACT-00070",
+      "name": "Clop",
+      "slug": "clop",
+      "aliases": [
+        "Cl0p"
+      ]
+    }
+  ],
+  "individuals": [],
+  "malware": [],
+  "products": [
+    {
+      "name": "Oracle E-Business Suite",
+      "slug": "oracle-e-business-suite"
+    }
+  ],
+  "campaigns": [
+    {
+      "name": "Cl0p mass-exploitation campaign",
+      "slug": "cl0p-mass-exploitation-campaign"
+    }
+  ],
+  "thirdParties": [],
+  "supplyChain": {
+    "role": "second-order",
+    "origins": [
+      "INC-2025-01547"
+    ],
+    "downstream": [],
+    "downstreamTotal": 0,
+    "affected": []
+  },
+  "impact": {
+    "recordsAffected": null,
+    "peopleAffected": null,
+    "countBasis": "stated",
+    "lossUsd": null,
+    "ransomDemandedUsd": null,
+    "ransomPaidUsd": null,
+    "downtimeHours": null
+  },
+  "vulnerabilities": [
+    "CVE-2025-61882"
+  ],
+  "techniques": [],
+  "indicators": [],
+  "timeline": [
+    {
+      "date": "2025-08-09",
+      "event": "An unauthorized party accesses Estée Lauder's Oracle E-Business Suite environment used for HR management."
+    },
+    {
+      "date": "2025-10-04",
+      "event": "Oracle releases fixes for CVE-2025-61882, the E-Business Suite flaw exploited by Cl0p in its mass data-theft campaign."
+    },
+    {
+      "date": "2026-06-19",
+      "event": "Estée Lauder opens an investigation into the compromise."
+    },
+    {
+      "date": "2026-07-21",
+      "event": "The company discloses the breach, including in a notification filed with California's Attorney General, and offers 24 months of identity monitoring through Kroll."
+    }
+  ],
+  "references": [
+    "https://www.helpnetsecurity.com/2026/07/21/estee-lauder-data-breach-oracle-ebs/",
+    "https://www.gurufocus.com/news/8972264/este-lauder-el-reports-data-security-incident-affecting-customer-information",
+    "https://cloud.google.com/blog/topics/threat-intelligence/oracle-ebusiness-suite-zero-day-exploitation",
+    "https://oag.ca.gov/privacy/databreach/list",
+    "https://data.wa.gov/Consumer-Protection/Data-Breach-Notifications-Affecting-Washington-Res/sb4j-ca4h"
+  ],
+  "crosswalk": {
+    "cyberbreaches": "estee-lauder-2026-07-21"
+  },
+  "veris": {
+    "action": [
+      "hacking"
+    ],
+    "attribute": [
+      "confidentiality"
+    ],
+    "actor": {
+      "variety": "external",
+      "motive": "Unknown"
+    }
+  },
+  "license": "CC-BY-4.0"
+}

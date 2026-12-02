@@ -1,0 +1,159 @@
+{
+  "irf": "1.0",
+  "marking": "TLP:CLEAR",
+  "id": "INC-2019-00052",
+  "url": "https://www.incidentdetails.com/en/incident/inc-2019-00052",
+  "state": "published",
+  "lang": "en",
+  "title": "Bulgarian National Revenue Agency breach",
+  "summary": "A single SQL injection against a rarely-used VAT service let an attacker exfiltrate tax, income, health and pension records on more than 6 million people — almost the entire adult population of Bulgaria.",
+  "dates": {
+    "disclosed": "2019-07-15",
+    "occurred": "2019-06-01",
+    "confirmed": null,
+    "published": "2019-07-15T12:00:00.000Z",
+    "updated": "2026-11-30T20:58:59.410Z"
+  },
+  "claim": null,
+  "classification": {
+    "vector": "vulnerability-exploit",
+    "impact": "data-theft",
+    "motive": "unknown",
+    "causes": [],
+    "confidence": "reported",
+    "actorType": "unknown",
+    "responseStatus": "resolved"
+  },
+  "severity": {
+    "system": "ISS",
+    "version": "1.0",
+    "score": 4.7,
+    "base": 5.2,
+    "level": "medium",
+    "unscored": null,
+    "parties": {
+      "people": 4.9,
+      "organisations": 0.6,
+      "society": 0
+    },
+    "harms": [
+      {
+        "party": "people",
+        "kind": "PRI",
+        "severity": 3
+      }
+    ],
+    "assurance": "R",
+    "supplemental": {
+      "AC": "U",
+      "CO": "6"
+    },
+    "rated": true,
+    "vector": "ISS:1.0/PB:H/PS:3/OB:L/OS:U/SB:N/SS:0/H:P-PRI3/AS:R/AC:U/CO:6"
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "special",
+    "secrets": null,
+    "integrity": null,
+    "disrupted": null,
+    "safety": null,
+    "service": null,
+    "reach": null,
+    "downstreamOrgs": null
+  },
+  "victim": {
+    "id": "ORG-00554",
+    "name": "National Revenue Agency",
+    "slug": "national-revenue-agency",
+    "sectors": [
+      "public-administration"
+    ],
+    "naics": [
+      "92"
+    ],
+    "countries": [
+      "BG"
+    ],
+    "annualRevenueUsd": null,
+    "employees": null
+  },
+  "actors": [],
+  "individuals": [],
+  "malware": [],
+  "products": [],
+  "campaigns": [],
+  "thirdParties": [],
+  "supplyChain": {
+    "role": null,
+    "origins": [],
+    "downstream": [],
+    "downstreamTotal": 0,
+    "affected": []
+  },
+  "impact": {
+    "recordsAffected": 6074140,
+    "peopleAffected": 6074140,
+    "countBasis": "stated",
+    "lossUsd": 2900000,
+    "ransomDemandedUsd": null,
+    "ransomPaidUsd": null,
+    "downtimeHours": null
+  },
+  "vulnerabilities": [],
+  "techniques": [],
+  "indicators": [],
+  "timeline": [
+    {
+      "date": "2019-06",
+      "event": "An attacker exploits a SQL injection flaw in a rarely-used NAP online VAT-refund service and begins extracting database contents."
+    },
+    {
+      "date": "2019-07-15",
+      "event": "An anonymous hacker emails Bulgarian media outlets, attaching samples and claiming the theft of data from servers of the Ministry of Finance."
+    },
+    {
+      "date": "2019-07-16",
+      "event": "NAP confirms the authenticity of the leaked data; police arrest 20-year-old penetration tester Kristian Boykov."
+    },
+    {
+      "date": "2019-07-18",
+      "event": "Boykov is released; charges are later downgraded and the case against him does not result in a conviction."
+    },
+    {
+      "date": "2019-08-29",
+      "event": "The Commission for Personal Data Protection (CPDP) fines NAP 5.1 million BGN (about EUR 2.6 million) for inadequate security measures."
+    },
+    {
+      "date": "2020",
+      "event": "CPDP investigation concludes that personal data of 6,074,140 subjects was breached, including roughly 4.1 million living people and 1.96 million deceased."
+    },
+    {
+      "date": "2021",
+      "event": "Bulgarian courts uphold the 5.1 million BGN GDPR penalty against the agency."
+    }
+  ],
+  "references": [
+    "https://en.wikipedia.org/wiki/2019_Bulgarian_revenue_agency_hack",
+    "https://thehackernews.com/2019/07/bulgaria-nra-data-breach.html",
+    "https://www.wolftheiss.com/insights/bulgaria-fines-in-millions-for-personal-data-breaches/",
+    "https://www.bta.bg/en/news/bulgaria/562392-district-court-upholds-bgn-5-million-fine-for-personal-data-leak-from-nra-system",
+    "https://www.europarl.europa.eu/doceo/document/E-9-2019-002962_EN.html"
+  ],
+  "crosswalk": {
+    "cyberbreaches": "bulgarian-national-revenue-agency-2019"
+  },
+  "veris": {
+    "action": [
+      "hacking"
+    ],
+    "attribute": [
+      "confidentiality"
+    ],
+    "actor": {
+      "variety": "external",
+      "motive": "Unknown"
+    }
+  },
+  "license": "CC-BY-4.0"
+}

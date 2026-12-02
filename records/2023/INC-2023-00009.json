@@ -1,0 +1,151 @@
+{
+  "irf": "1.0",
+  "marking": "TLP:CLEAR",
+  "id": "INC-2023-00009",
+  "url": "https://www.incidentdetails.com/en/incident/inc-2023-00009",
+  "state": "published",
+  "lang": "en",
+  "title": "iRent Taiwan customer data exposure",
+  "summary": "An unsecured, password-free cloud database belonging to Hotai Motor's iRent car-sharing service exposed roughly 4.2 terabytes of data on more than 400,000 customers, including driver's-license photos, selfies, and partial payment-card details.",
+  "dates": {
+    "disclosed": "2023-01-30",
+    "occurred": "2022-05-01",
+    "confirmed": null,
+    "published": "2023-01-30T12:00:00.000Z",
+    "updated": "2026-11-30T20:59:13.676Z"
+  },
+  "claim": null,
+  "classification": {
+    "vector": "misconfiguration",
+    "impact": "exposure",
+    "motive": "unknown",
+    "causes": [],
+    "confidence": "reported",
+    "actorType": "unknown",
+    "responseStatus": "resolved"
+  },
+  "severity": {
+    "system": "ISS",
+    "version": "1.0",
+    "score": 3.2,
+    "base": 3.6,
+    "level": "low",
+    "unscored": null,
+    "parties": {
+      "people": 3.2,
+      "organisations": 0.6,
+      "society": 0
+    },
+    "harms": [
+      {
+        "party": "people",
+        "kind": "PRI",
+        "severity": 2
+      }
+    ],
+    "assurance": "R",
+    "supplemental": {
+      "AC": "U"
+    },
+    "rated": false,
+    "vector": "ISS:1.0/PB:H/PS:2/OB:L/OS:U/SB:U/SS:U/H:P-PRI2/AS:R/AC:U"
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "financial",
+    "secrets": null,
+    "integrity": null,
+    "disrupted": null,
+    "safety": null,
+    "service": null,
+    "reach": null,
+    "downstreamOrgs": null
+  },
+  "victim": {
+    "id": "ORG-00931",
+    "name": "Hotai Motor",
+    "slug": "hotai-motor",
+    "sectors": [
+      "transportation",
+      "information"
+    ],
+    "naics": [
+      "48-49",
+      "51"
+    ],
+    "countries": [
+      "TW"
+    ],
+    "annualRevenueUsd": null,
+    "employees": null
+  },
+  "actors": [],
+  "individuals": [],
+  "malware": [],
+  "products": [],
+  "campaigns": [],
+  "thirdParties": [],
+  "supplyChain": {
+    "role": null,
+    "origins": [],
+    "downstream": [],
+    "downstreamTotal": 0,
+    "affected": []
+  },
+  "impact": {
+    "recordsAffected": 400000,
+    "peopleAffected": 400000,
+    "countBasis": "stated",
+    "lossUsd": null,
+    "ransomDemandedUsd": null,
+    "ransomPaidUsd": null,
+    "downtimeHours": null
+  },
+  "vulnerabilities": [],
+  "techniques": [],
+  "indicators": [],
+  "timeline": [
+    {
+      "date": "2022-05-01",
+      "event": "iRent's customer database is left exposed on an internet-facing, password-free Hotai-owned cloud server."
+    },
+    {
+      "date": "2023-01-30",
+      "event": "Security researcher Anurag Sen discovers the open database; TechCrunch reports the exposure after Hotai is contacted."
+    },
+    {
+      "date": "2023-02-01",
+      "event": "Taiwan's Ministry of Transportation and Communications blocks public access to the exposed database."
+    },
+    {
+      "date": "2023-02-06",
+      "event": "iRent publicly apologizes and pledges to compensate affected users with free rental hours."
+    },
+    {
+      "date": "2023-02-10",
+      "event": "Taiwan's highways division fines iRent NT$200,000 and the Taipei city government imposes its maximum NT$90,000 penalty."
+    }
+  ],
+  "references": [
+    "https://techcrunch.com/2023/01/30/hotai-motor-exposed-irent-customer-data/",
+    "https://techcrunch.com/2023/02/10/taiwan-irent-exposed-data/",
+    "https://www.taipeitimes.com/News/taiwan/archives/2023/02/06/2003793818",
+    "https://thediplomat.com/2023/02/mass-data-leaks-sound-alarm-about-taiwans-cybersecurity/"
+  ],
+  "crosswalk": {
+    "cyberbreaches": "irent-2022"
+  },
+  "veris": {
+    "action": [
+      "error"
+    ],
+    "attribute": [
+      "confidentiality"
+    ],
+    "actor": {
+      "variety": "external",
+      "motive": "Unknown"
+    }
+  },
+  "license": "CC-BY-4.0"
+}

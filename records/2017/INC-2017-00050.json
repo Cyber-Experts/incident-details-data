@@ -1,0 +1,215 @@
+{
+  "irf": "1.0",
+  "marking": "TLP:CLEAR",
+  "id": "INC-2017-00050",
+  "url": "https://www.incidentdetails.com/en/incident/inc-2017-00050",
+  "state": "published",
+  "lang": "en",
+  "title": "Equifax data breach",
+  "summary": "An unpatched Apache Struts vulnerability let attackers exfiltrate Social Security numbers, dates of birth, addresses, and driver's license numbers for 147 million U.S., U.K., and Canadian consumers.",
+  "dates": {
+    "disclosed": "2017-09-07",
+    "occurred": "2017-03-07",
+    "confirmed": "2017-09-07",
+    "published": "2017-09-07T12:00:00.000Z",
+    "updated": "2026-11-28T10:30:31.441Z"
+  },
+  "claim": null,
+  "classification": {
+    "vector": "vulnerability-exploit",
+    "impact": "data-theft",
+    "motive": "unknown",
+    "causes": [],
+    "confidence": "confirmed",
+    "actorType": "state",
+    "responseStatus": "resolved"
+  },
+  "severity": {
+    "system": "ISS",
+    "version": "1.0",
+    "score": 8.5,
+    "base": 8.5,
+    "level": "high",
+    "unscored": null,
+    "parties": {
+      "people": 7,
+      "organisations": 2.1,
+      "society": 3.6
+    },
+    "harms": [
+      {
+        "party": "people",
+        "kind": "PRI",
+        "severity": 3
+      },
+      {
+        "party": "organisations",
+        "kind": "PRO",
+        "severity": 2
+      },
+      {
+        "party": "organisations",
+        "kind": "TRU",
+        "severity": 3
+      },
+      {
+        "party": "society",
+        "kind": "TRU",
+        "severity": 2
+      }
+    ],
+    "assurance": "C",
+    "supplemental": {
+      "AC": "U",
+      "CO": "9"
+    },
+    "rated": true,
+    "vector": "ISS:1.0/PB:X/PS:3/OB:L/OS:3/SB:H/SS:2/H:P-PRI3+O-PRO2+O-TRU3+S-TRU2/AS:C/AC:U/CO:9"
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial",
+    "secrets": null,
+    "integrity": null,
+    "disrupted": null,
+    "safety": null,
+    "service": null,
+    "reach": null,
+    "downstreamOrgs": null
+  },
+  "victim": {
+    "id": "ORG-00389",
+    "name": "Equifax",
+    "slug": "equifax",
+    "sectors": [
+      "finance"
+    ],
+    "naics": [
+      "52"
+    ],
+    "countries": [
+      "US",
+      "GB",
+      "CA"
+    ],
+    "stateAttributions": [
+      {
+        "by": "US",
+        "basis": "government-attribution",
+        "country": "CN",
+        "certainty": "alleged"
+      }
+    ],
+    "annualRevenueUsd": null,
+    "employees": null
+  },
+  "actors": [
+    {
+      "id": "ACT-01253",
+      "name": "PLA 54th Research Institute",
+      "slug": "pla-54th-research-institute",
+      "aliases": [
+        "PLA Unit 54",
+        "54th Research Institute"
+      ],
+      "attribution": {
+        "basis": "government-attribution",
+        "certainty": "alleged"
+      }
+    }
+  ],
+  "individuals": [],
+  "malware": [],
+  "products": [
+    {
+      "name": "Apache Struts",
+      "slug": "apache-struts"
+    }
+  ],
+  "campaigns": [
+    {
+      "name": "Chinese 'Big Four' PII collection campaign",
+      "slug": "chinese-big-four-pii-collection-campaign"
+    }
+  ],
+  "thirdParties": [],
+  "supplyChain": {
+    "role": null,
+    "origins": [],
+    "downstream": [],
+    "downstreamTotal": 0,
+    "affected": []
+  },
+  "impact": {
+    "recordsAffected": 147900000,
+    "peopleAffected": 147900000,
+    "countBasis": "stated",
+    "lossUsd": 1380000000,
+    "ransomDemandedUsd": null,
+    "ransomPaidUsd": null,
+    "downtimeHours": null
+  },
+  "vulnerabilities": [
+    "CVE-2017-5638"
+  ],
+  "techniques": [],
+  "indicators": [],
+  "timeline": [
+    {
+      "date": "2017-03-07",
+      "event": "Apache Software Foundation publicly discloses CVE-2017-5638, a remote code execution vulnerability in Apache Struts 2."
+    },
+    {
+      "date": "2017-03-09",
+      "event": "Equifax's internal CERT receives notice of the vulnerability but the patch is not applied to its consumer-dispute portal."
+    },
+    {
+      "date": "2017-05-13",
+      "event": "Attackers exploit CVE-2017-5638 on Equifax's dispute portal and gain a foothold."
+    },
+    {
+      "date": "2017-05-13",
+      "event": "Over 76 days, attackers run more than 9,000 queries against internal databases and exfiltrate data on roughly 148 million people."
+    },
+    {
+      "date": "2017-07-29",
+      "event": "Equifax detects the breach after renewing an expired TLS certificate on a network monitoring device, restoring inspection of encrypted traffic."
+    },
+    {
+      "date": "2017-09-07",
+      "event": "Equifax publicly discloses the breach. Stock drops 35% over the following days."
+    },
+    {
+      "date": "2019-07-22",
+      "event": "Equifax settles with the FTC, CFPB, and 50 U.S. states/territories for up to $700 million."
+    },
+    {
+      "date": "2020-02-10",
+      "event": "U.S. DOJ indicts four members of China's People's Liberation Army for the intrusion."
+    }
+  ],
+  "references": [
+    "https://www.ftc.gov/enforcement/refunds/equifax-data-breach-settlement",
+    "https://www.justice.gov/opa/pr/chinese-military-personnel-charged-computer-fraud-economic-espionage-and-wire-fraud-hacking",
+    "https://oig.equifax.com/2017-cybersecurity-incident-final-report-october-22-2018/",
+    "https://www.gao.gov/products/gao-18-559",
+    "https://oag.ca.gov/privacy/databreach/list",
+    "https://data.wa.gov/Consumer-Protection/Data-Breach-Notifications-Affecting-Washington-Res/sb4j-ca4h"
+  ],
+  "crosswalk": {
+    "cyberbreaches": "equifax-2017"
+  },
+  "veris": {
+    "action": [
+      "hacking"
+    ],
+    "attribute": [
+      "confidentiality"
+    ],
+    "actor": {
+      "variety": "external",
+      "motive": "Unknown"
+    }
+  },
+  "license": "CC-BY-4.0"
+}

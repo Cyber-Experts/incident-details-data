@@ -1,0 +1,163 @@
+{
+  "irf": "1.0",
+  "marking": "TLP:CLEAR",
+  "id": "INC-2022-00059",
+  "url": "https://www.incidentdetails.com/en/incident/inc-2022-00059",
+  "state": "published",
+  "lang": "en",
+  "title": "LastPass two-stage breach and customer vault theft (2022)",
+  "summary": "An August 2022 source-code theft from one LastPass developer's laptop chained into a November 2022 compromise of a DevOps engineer's personal computer — yielding access to backups of customer password vaults. Federal investigators later linked LastPass-stolen vaults to a $150 million crypto heist.",
+  "dates": {
+    "disclosed": "2022-08-08",
+    "occurred": null,
+    "confirmed": null,
+    "published": "2022-08-08T12:00:00.000Z",
+    "updated": "2026-11-30T20:59:11.825Z"
+  },
+  "claim": null,
+  "classification": {
+    "vector": "unknown",
+    "impact": "data-theft",
+    "motive": "unknown",
+    "causes": [],
+    "confidence": "confirmed",
+    "actorType": "unknown",
+    "responseStatus": "contained"
+  },
+  "severity": {
+    "system": "ISS",
+    "version": "1.0",
+    "score": 5.1,
+    "base": 5.1,
+    "level": "medium",
+    "unscored": null,
+    "parties": {
+      "people": 3.8,
+      "organisations": 2.1,
+      "society": 0
+    },
+    "harms": [
+      {
+        "party": "people",
+        "kind": "PRI",
+        "severity": 2
+      },
+      {
+        "party": "organisations",
+        "kind": "PRI",
+        "severity": 3
+      },
+      {
+        "party": "organisations",
+        "kind": "TRU",
+        "severity": 3
+      }
+    ],
+    "assurance": "C",
+    "supplemental": {
+      "AC": "U"
+    },
+    "rated": true,
+    "vector": "ISS:1.0/PB:V/PS:2/OB:L/OS:3/SB:N/SS:0/H:P-PRI2+O-PRI3+O-TRU3/AS:C/AC:U"
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials",
+    "secrets": "protected",
+    "integrity": null,
+    "disrupted": null,
+    "safety": null,
+    "service": null,
+    "reach": null,
+    "downstreamOrgs": null
+  },
+  "victim": {
+    "id": "ORG-00883",
+    "name": "LastPass",
+    "slug": "lastpass",
+    "sectors": [
+      "information"
+    ],
+    "naics": [
+      "51"
+    ],
+    "countries": [
+      "US"
+    ],
+    "annualRevenueUsd": null,
+    "employees": null
+  },
+  "actors": [],
+  "individuals": [],
+  "malware": [],
+  "products": [],
+  "campaigns": [],
+  "thirdParties": [],
+  "supplyChain": {
+    "role": null,
+    "origins": [],
+    "downstream": [],
+    "downstreamTotal": 0,
+    "affected": []
+  },
+  "impact": {
+    "recordsAffected": null,
+    "peopleAffected": null,
+    "countBasis": "stated",
+    "lossUsd": null,
+    "ransomDemandedUsd": null,
+    "ransomPaidUsd": null,
+    "downtimeHours": null
+  },
+  "vulnerabilities": [],
+  "techniques": [],
+  "indicators": [],
+  "timeline": [
+    {
+      "date": "2022-08-08",
+      "event": "Attackers compromise a LastPass software engineer's corporate laptop to access a cloud-based development environment; 14 of approximately 200 source-code repositories and internal technical documentation are exfiltrated, including an encrypted backup key for customer-data backups stored in Amazon S3."
+    },
+    {
+      "date": "2022-09-15",
+      "event": "LastPass states that the investigation has determined no customer data or password vaults were accessed."
+    },
+    {
+      "date": "2022-09-10",
+      "event": "Using technical knowledge from the August breach, attackers compromise the personal computer of a senior DevOps engineer with a keylogger, capturing credentials that grant access to an internal vault holding production keys."
+    },
+    {
+      "date": "2022-11-30",
+      "event": "LastPass discloses the second, more serious incident: backup database access and exfiltration of customer password vaults — including some unencrypted URLs and encrypted username/password fields."
+    },
+    {
+      "date": "2022-12-22",
+      "event": "LastPass acknowledges customer vaults — encrypted — are in attacker hands; users with weak master passwords are at risk of offline brute-force attacks."
+    },
+    {
+      "date": "2025-03",
+      "event": "U.S. federal investigators publicly link LastPass-stolen vault contents to a $150 million cryptocurrency theft, confirming long-feared downstream impact."
+    }
+  ],
+  "references": [
+    "https://en.wikipedia.org/wiki/2022_LastPass_data_breach",
+    "https://www.cybersecuritydive.com/news/lastpass-cyberattack-timeline/643958/",
+    "https://blog.lastpass.com/posts/notice-of-recent-security-incident",
+    "https://krebsonsecurity.com/2025/03/feds-link-150m-cyberheist-to-2022-lastpass-hacks/"
+  ],
+  "crosswalk": {
+    "cyberbreaches": "lastpass-2022"
+  },
+  "veris": {
+    "action": [
+      "unknown"
+    ],
+    "attribute": [
+      "confidentiality"
+    ],
+    "actor": {
+      "variety": "external",
+      "motive": "Unknown"
+    }
+  },
+  "license": "CC-BY-4.0"
+}

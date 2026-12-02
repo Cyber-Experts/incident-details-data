@@ -1,0 +1,162 @@
+{
+  "irf": "1.0",
+  "marking": "TLP:CLEAR",
+  "id": "INC-2026-00398",
+  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00398",
+  "state": "published",
+  "lang": "en",
+  "title": "DigiCert support portal compromise and misissued EV code signing certificates",
+  "summary": "An attacker posing as a customer infected DigiCert support workstations via chat and harvested EV code signing initialization codes; 60 certificates were revoked, some used to sign Zhong Stealer.",
+  "dates": {
+    "disclosed": "2026-04-18",
+    "occurred": "2026-04-02",
+    "confirmed": null,
+    "published": "2026-04-18T12:00:00.000Z",
+    "updated": "2026-11-30T21:00:48.484Z"
+  },
+  "claim": null,
+  "classification": {
+    "vector": "social-engineering",
+    "impact": "unknown",
+    "motive": "unknown",
+    "causes": [],
+    "confidence": "reported",
+    "actorType": "unknown",
+    "responseStatus": "resolved"
+  },
+  "severity": {
+    "system": "ISS",
+    "version": "1.0",
+    "score": 1.3,
+    "base": 1.4,
+    "level": "low",
+    "unscored": null,
+    "parties": {
+      "people": 0,
+      "organisations": 1.4,
+      "society": 0
+    },
+    "harms": [
+      {
+        "party": "organisations",
+        "kind": "SEC",
+        "severity": 2
+      }
+    ],
+    "assurance": "R",
+    "supplemental": {
+      "AC": "U"
+    },
+    "rated": true,
+    "vector": "ISS:1.0/PB:U/PS:U/OB:L/OS:2/SB:U/SS:U/H:O-SEC2/AS:R/AC:U"
+  },
+  "harm": {
+    "data": null,
+    "sensitivity": null,
+    "secrets": null,
+    "integrity": null,
+    "disrupted": null,
+    "safety": null,
+    "service": null,
+    "reach": null,
+    "downstreamOrgs": null
+  },
+  "victim": {
+    "id": "ORG-03139",
+    "name": "DigiCert, Inc.",
+    "slug": "digicert-inc",
+    "sectors": [
+      "information"
+    ],
+    "naics": [
+      "51"
+    ],
+    "countries": [
+      "US"
+    ],
+    "annualRevenueUsd": null,
+    "employees": null
+  },
+  "actors": [],
+  "individuals": [],
+  "malware": [],
+  "products": [],
+  "campaigns": [],
+  "thirdParties": [],
+  "supplyChain": {
+    "role": null,
+    "origins": [],
+    "downstream": [],
+    "downstreamTotal": 0,
+    "affected": []
+  },
+  "impact": {
+    "recordsAffected": null,
+    "peopleAffected": null,
+    "countBasis": "stated",
+    "lossUsd": null,
+    "ransomDemandedUsd": null,
+    "ransomPaidUsd": null,
+    "downtimeHours": null
+  },
+  "vulnerabilities": [],
+  "techniques": [],
+  "indicators": [],
+  "timeline": [
+    {
+      "date": "2026-04-02",
+      "event": "A threat actor posing as a customer sends ZIP files disguised as screenshots through DigiCert's support chat; a fifth attempt compromises a support analyst's workstation."
+    },
+    {
+      "date": "2026-04-03",
+      "event": "DigiCert's Trust Operations team detects, isolates and cleans the first compromised workstation and considers the incident contained."
+    },
+    {
+      "date": "2026-04-04",
+      "event": "A second analyst workstation is compromised through the same vector; an EDR malfunction leaves it undetected."
+    },
+    {
+      "date": "2026-04-05",
+      "event": "DigiCert receives the first third-party certificate problem report linking one of its code signing certificates to malware."
+    },
+    {
+      "date": "2026-04-14",
+      "event": "DigiCert identifies the second compromised workstation and begins masking initialization codes in proxied support sessions."
+    },
+    {
+      "date": "2026-04-17",
+      "event": "DigiCert revokes the last of 60 affected code signing certificates and cancels pending orders in the window of interest."
+    },
+    {
+      "date": "2026-04-18",
+      "event": "DigiCert files a preliminary incident report on Mozilla Bugzilla (bug 2033170)."
+    },
+    {
+      "date": "2026-04-28",
+      "event": "DigiCert publishes its full incident report, naming the Zhong Stealer malware family."
+    },
+    {
+      "date": "2026-07-09",
+      "event": "DigiCert posts its closure summary stating that all remediation action items are complete."
+    }
+  ],
+  "references": [
+    "https://bugzilla.mozilla.org/show_bug.cgi?id=2033170",
+    "https://www.securityweek.com/digicert-revokes-certificates-after-support-portal-hack/",
+    "https://cyberinsider.com/digicert-suffers-breach-stolen-certificates-used-to-sign-malware/"
+  ],
+  "crosswalk": {
+    "cyberbreaches": "digicert-2026-04-18"
+  },
+  "veris": {
+    "action": [
+      "social"
+    ],
+    "attribute": [],
+    "actor": {
+      "variety": "external",
+      "motive": "Unknown"
+    }
+  },
+  "license": "CC-BY-4.0"
+}

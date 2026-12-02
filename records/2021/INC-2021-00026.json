@@ -1,0 +1,153 @@
+{
+  "irf": "1.0",
+  "marking": "TLP:CLEAR",
+  "id": "INC-2021-00026",
+  "url": "https://www.incidentdetails.com/en/incident/inc-2021-00026",
+  "state": "published",
+  "lang": "en",
+  "title": "Ticketcounter data breach and extortion",
+  "summary": "A Dutch e-ticketing platform left a database backup exposed on an unsecured Azure server; an attacker downloaded the data on 1.9 million people and demanded 7 bitcoin (~$337,000) not to leak it.",
+  "dates": {
+    "disclosed": "2021-02-22",
+    "occurred": "2020-08-01",
+    "confirmed": null,
+    "published": "2021-02-22T12:00:00.000Z",
+    "updated": "2026-11-30T20:59:05.988Z"
+  },
+  "claim": null,
+  "classification": {
+    "vector": "misconfiguration",
+    "impact": "exposure",
+    "motive": "unknown",
+    "causes": [],
+    "confidence": "reported",
+    "actorType": "unknown",
+    "responseStatus": "resolved"
+  },
+  "severity": {
+    "system": "ISS",
+    "version": "1.0",
+    "score": 1.7,
+    "base": 1.9,
+    "level": "low",
+    "unscored": null,
+    "parties": {
+      "people": 1.4,
+      "organisations": 0.6,
+      "society": 0
+    },
+    "harms": [
+      {
+        "party": "people",
+        "kind": "PRI",
+        "severity": 1
+      }
+    ],
+    "assurance": "R",
+    "supplemental": {
+      "AC": "U"
+    },
+    "rated": false,
+    "vector": "ISS:1.0/PB:H/PS:1/OB:L/OS:U/SB:U/SS:U/H:P-PRI1/AS:R/AC:U"
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": null,
+    "secrets": null,
+    "integrity": null,
+    "disrupted": null,
+    "safety": null,
+    "service": null,
+    "reach": null,
+    "downstreamOrgs": null
+  },
+  "victim": {
+    "id": "ORG-00735",
+    "name": "Ticketcounter",
+    "slug": "ticketcounter",
+    "sectors": [
+      "information",
+      "arts-entertainment"
+    ],
+    "naics": [
+      "51",
+      "71"
+    ],
+    "countries": [
+      "NL"
+    ],
+    "annualRevenueUsd": null,
+    "employees": null
+  },
+  "actors": [],
+  "individuals": [],
+  "malware": [],
+  "products": [],
+  "campaigns": [],
+  "thirdParties": [],
+  "supplyChain": {
+    "role": null,
+    "origins": [],
+    "downstream": [],
+    "downstreamTotal": 0,
+    "affected": []
+  },
+  "impact": {
+    "recordsAffected": 1900000,
+    "peopleAffected": 1900000,
+    "countBasis": "stated",
+    "lossUsd": null,
+    "ransomDemandedUsd": 337000,
+    "ransomPaidUsd": null,
+    "downtimeHours": null
+  },
+  "vulnerabilities": [],
+  "techniques": [],
+  "indicators": [],
+  "timeline": [
+    {
+      "date": "2020-08",
+      "event": "Ticketcounter copies a production database to a Microsoft Azure server to test an anonymisation process, but fails to secure it."
+    },
+    {
+      "date": "2021-02",
+      "event": "An attacker discovers the exposed backup and downloads the full database of 1.9 million unique records."
+    },
+    {
+      "date": "2021-02-22",
+      "event": "The attacker contacts Ticketcounter and demands 7 bitcoin (~$337,000) to prevent public release of the data."
+    },
+    {
+      "date": "2021-03-02",
+      "event": "Ticketcounter publicly confirms the breach after the data is offered for sale on a hacking forum."
+    },
+    {
+      "date": "2021-03",
+      "event": "The 1.9 million email addresses and associated personal data circulate on breach forums; Have I Been Pwned ingests the dataset."
+    }
+  ],
+  "references": [
+    "https://www.bleepingcomputer.com/news/security/european-e-ticketing-platform-ticketcounter-extorted-in-data-breach/",
+    "https://haveibeenpwned.com/Breach/Ticketcounter",
+    "https://www.bankinfosecurity.eu/ticketcounter-data-stolen-from-unsecured-server-a-16101",
+    "https://seclists.org/dataloss/2021/q1/143",
+    "https://haveibeenpwned.com/PwnedWebsites#Ticketcounter"
+  ],
+  "crosswalk": {
+    "hibp": "Ticketcounter",
+    "cyberbreaches": "ticketcounter-2021"
+  },
+  "veris": {
+    "action": [
+      "error"
+    ],
+    "attribute": [
+      "confidentiality"
+    ],
+    "actor": {
+      "variety": "external",
+      "motive": "Unknown"
+    }
+  },
+  "license": "CC-BY-4.0"
+}

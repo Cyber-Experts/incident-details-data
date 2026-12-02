@@ -1,0 +1,171 @@
+{
+  "irf": "1.0",
+  "marking": "TLP:CLEAR",
+  "id": "INC-2024-00026",
+  "url": "https://www.incidentdetails.com/en/incident/inc-2024-00026",
+  "state": "published",
+  "lang": "en",
+  "title": "XZ Utils backdoor (CVE-2024-3094)",
+  "summary": "A multi-year social-engineering campaign by a maintainer persona named 'Jia Tan' planted a hidden SSH backdoor in the XZ Utils compression library (liblzma) versions 5.6.0 and 5.6.1, scoring CVSS 10.0 — caught by chance days before it could reach stable Linux releases worldwide.",
+  "dates": {
+    "disclosed": "2024-03-29",
+    "occurred": "2023-01-01",
+    "confirmed": null,
+    "published": "2024-03-29T12:00:00.000Z",
+    "updated": "2026-11-30T20:59:17.631Z"
+  },
+  "claim": null,
+  "classification": {
+    "vector": "supply-chain",
+    "impact": "unknown",
+    "motive": "unknown",
+    "causes": [],
+    "confidence": "reported",
+    "actorType": "unknown",
+    "responseStatus": "contained"
+  },
+  "severity": {
+    "system": "ISS",
+    "version": "1.0",
+    "score": 0.5,
+    "base": 0.6,
+    "level": "low",
+    "unscored": null,
+    "parties": {
+      "people": 0,
+      "organisations": 0.6,
+      "society": 0
+    },
+    "harms": [],
+    "assurance": "R",
+    "supplemental": {
+      "AC": "U"
+    },
+    "rated": false,
+    "vector": "ISS:1.0/PB:U/PS:U/OB:L/OS:U/SB:U/SS:U/AS:R/AC:U"
+  },
+  "harm": {
+    "data": null,
+    "sensitivity": null,
+    "secrets": null,
+    "integrity": null,
+    "disrupted": null,
+    "safety": null,
+    "service": null,
+    "reach": null,
+    "downstreamOrgs": null
+  },
+  "victim": {
+    "id": "ORG-01028",
+    "name": "XZ Utils / Linux open-source ecosystem",
+    "slug": "xz-utils-linux-open-source-ecosystem",
+    "sectors": [
+      "information"
+    ],
+    "naics": [
+      "51"
+    ],
+    "countries": [
+      "US"
+    ],
+    "annualRevenueUsd": null,
+    "employees": null
+  },
+  "actors": [
+    {
+      "id": "ACT-01316",
+      "name": "Jia Tan",
+      "slug": "jia-tan"
+    }
+  ],
+  "individuals": [],
+  "malware": [],
+  "products": [
+    {
+      "name": "Red Hat Enterprise Linux 10",
+      "slug": "red-hat-enterprise-linux-10"
+    }
+  ],
+  "campaigns": [
+    {
+      "name": "jia-tan-xz-backdoor",
+      "slug": "jia-tan-xz-backdoor"
+    }
+  ],
+  "thirdParties": [],
+  "supplyChain": {
+    "role": null,
+    "origins": [],
+    "downstream": [],
+    "downstreamTotal": 0,
+    "affected": []
+  },
+  "impact": {
+    "recordsAffected": null,
+    "peopleAffected": null,
+    "countBasis": "stated",
+    "lossUsd": null,
+    "ransomDemandedUsd": null,
+    "ransomPaidUsd": null,
+    "downtimeHours": null
+  },
+  "vulnerabilities": [
+    "CVE-2024-3094"
+  ],
+  "techniques": [],
+  "indicators": [],
+  "timeline": [
+    {
+      "date": "2021-2022",
+      "event": "A persona named 'Jia Tan' (JiaT75) begins contributing to the XZ Utils project, gradually building trust with the original maintainer over a multi-year campaign."
+    },
+    {
+      "date": "2023",
+      "event": "Amid pressure from sock-puppet accounts pushing the overworked maintainer to add a co-maintainer, Jia Tan is granted commit and release authority over XZ Utils."
+    },
+    {
+      "date": "2024-02-24",
+      "event": "XZ Utils 5.6.0 is released containing obfuscated malicious code hidden in disguised binary test files and a modified build-to-host.m4 in the release tarball."
+    },
+    {
+      "date": "2024-03-09",
+      "event": "XZ Utils 5.6.1 is released, refining the backdoor; the malicious build logic injects into liblzma during compilation on x86-64 glibc/GCC Linux systems."
+    },
+    {
+      "date": "2024-03-29",
+      "event": "Microsoft engineer Andres Freund, investigating ~500 ms SSH login latency and high CPU in liblzma, identifies the backdoor and reports it to the oss-security list."
+    },
+    {
+      "date": "2024-03-29",
+      "event": "CISA issues an alert; Red Hat, SUSE and Debian revert affected packages to safe versions; CVE-2024-3094 is assigned a CVSS 10.0 score."
+    },
+    {
+      "date": "2024-04-03",
+      "event": "Canonical delays the Ubuntu 24.04 LTS beta by a week as a precaution while the ecosystem audits the affected toolchain."
+    },
+    {
+      "date": "2024-05-29",
+      "event": "A clean XZ Utils 5.6.2 release is published; analysis of the multi-year operation and the Jia Tan persona continues across the security community."
+    }
+  ],
+  "references": [
+    "https://www.cisa.gov/news-events/alerts/2024/03/29/reported-supply-chain-compromise-affecting-xz-utils-data-compression-library-cve-2024-3094",
+    "https://nvd.nist.gov/vuln/detail/CVE-2024-3094",
+    "https://en.wikipedia.org/wiki/XZ_Utils_backdoor",
+    "https://www.openwall.com/lists/oss-security/2024/03/29/4"
+  ],
+  "crosswalk": {
+    "cyberbreaches": "xz-utils-2024"
+  },
+  "veris": {
+    "action": [
+      "hacking"
+    ],
+    "attribute": [],
+    "actor": {
+      "variety": "external",
+      "motive": "Unknown"
+    }
+  },
+  "license": "CC-BY-4.0"
+}

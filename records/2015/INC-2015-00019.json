@@ -1,0 +1,208 @@
+{
+  "irf": "1.0",
+  "marking": "TLP:CLEAR",
+  "id": "INC-2015-00019",
+  "url": "https://www.incidentdetails.com/en/incident/inc-2015-00019",
+  "state": "published",
+  "lang": "en",
+  "title": "German Bundestag intrusion (APT28)",
+  "summary": "Russian GRU Unit 26165 (APT28 / Fancy Bear) compromised the Bundestag's parliamentary network, exfiltrating ~16 GB of data including emails from Chancellor Merkel's parliamentary office. Forced a full Bundestag IT estate rebuild.",
+  "dates": {
+    "disclosed": "2015-05-08",
+    "occurred": "2015-04-30",
+    "confirmed": null,
+    "published": "2015-05-08T12:00:00.000Z",
+    "updated": "2026-11-30T20:58:41.778Z"
+  },
+  "claim": null,
+  "classification": {
+    "vector": "unknown",
+    "impact": "data-theft",
+    "motive": "espionage",
+    "causes": [],
+    "confidence": "reported",
+    "actorType": "state",
+    "responseStatus": "resolved"
+  },
+  "severity": {
+    "system": "ISS",
+    "version": "1.0",
+    "score": 1.4,
+    "base": 1.5,
+    "level": "low",
+    "unscored": null,
+    "parties": {
+      "people": 1,
+      "organisations": 0.6,
+      "society": 0
+    },
+    "harms": [
+      {
+        "party": "people",
+        "kind": "PRI",
+        "severity": 1
+      }
+    ],
+    "assurance": "R",
+    "supplemental": {
+      "AC": "U",
+      "CO": "7"
+    },
+    "rated": false,
+    "vector": "ISS:1.0/PB:M/PS:1/OB:L/OS:U/SB:U/SS:U/H:P-PRI1/AS:R/AC:U/CO:7"
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": null,
+    "secrets": null,
+    "integrity": null,
+    "disrupted": null,
+    "safety": null,
+    "service": null,
+    "reach": null,
+    "downstreamOrgs": null
+  },
+  "victim": {
+    "id": "ORG-00164",
+    "name": "Deutscher Bundestag",
+    "slug": "deutscher-bundestag",
+    "sectors": [
+      "public-administration"
+    ],
+    "naics": [
+      "92"
+    ],
+    "countries": [
+      "DE"
+    ],
+    "annualRevenueUsd": null,
+    "employees": null
+  },
+  "actors": [
+    {
+      "id": "ACT-00024",
+      "name": "APT28",
+      "slug": "apt28",
+      "aliases": [
+        "Pawn Storm",
+        "FANCY BEAR",
+        "Sednit",
+        "SNAKEMACKEREL",
+        "Tsar Team",
+        "TG-4127",
+        "STRONTIUM",
+        "Swallowtail",
+        "IRON TWILIGHT",
+        "Group 74",
+        "SIG40",
+        "Grizzly Steppe",
+        "ATK5",
+        "Fighting Ursa",
+        "ITG05",
+        "Blue Athena",
+        "TA422",
+        "T-APT-12",
+        "APT-C-20",
+        "UAC-0028",
+        "UAC-0001",
+        "FROZENLAKE",
+        "Sofacy",
+        "Forest Blizzard",
+        "BlueDelta",
+        "GruesomeLarch",
+        "APT 28",
+        "TsarTeam",
+        "Group-4127",
+        "Grey-Cloud",
+        "ATG2",
+        "Z-Lom Team",
+        "CrisisFour",
+        "HELLFIRE"
+      ],
+      "externalIds": {
+        "misp": "5b4ee3ea-eee3-4c8e-8323-85ae32658754",
+        "mitre": "G0007",
+        "malpedia": "APT28"
+      }
+    }
+  ],
+  "individuals": [],
+  "malware": [],
+  "products": [],
+  "campaigns": [],
+  "thirdParties": [],
+  "supplyChain": {
+    "role": null,
+    "origins": [],
+    "downstream": [],
+    "downstreamTotal": 0,
+    "affected": []
+  },
+  "impact": {
+    "recordsAffected": null,
+    "peopleAffected": 5500,
+    "countBasis": "stated",
+    "lossUsd": 22000000,
+    "ransomDemandedUsd": null,
+    "ransomPaidUsd": null,
+    "downtimeHours": null
+  },
+  "vulnerabilities": [],
+  "techniques": [],
+  "indicators": [],
+  "timeline": [
+    {
+      "date": "2015-04-30",
+      "event": "APT28 operators send spearphishing emails to Bundestag staff with malicious attachments referencing UN sanctions topics. At least one staff member opens the attachment, dropping a Sofacy implant."
+    },
+    {
+      "date": "2015-05-05",
+      "event": "Operators establish persistence, escalate to domain administrator on the Bundestag's parliamentary network."
+    },
+    {
+      "date": "2015-05-08",
+      "event": "Bundestag IT staff detect anomalous traffic. Initial investigation under-estimates scope."
+    },
+    {
+      "date": "2015-05-12",
+      "event": "Cyber Defence Centre (German BfV) and BSI engage. The full scope of the compromise becomes apparent: ~14 servers compromised, ~16 GB of email and data exfiltrated."
+    },
+    {
+      "date": "2015-06-11",
+      "event": "Bundestag publicly confirms the cyberattack. The leaked emails include correspondence from Chancellor Angela Merkel's parliamentary office, opposition leaders, and committee staff."
+    },
+    {
+      "date": "2015-08",
+      "event": "Bundestag's entire parliamentary IT estate is taken offline and rebuilt from scratch. The remediation costs approximately €17 million."
+    },
+    {
+      "date": "2020-05-05",
+      "event": "Germany's Federal Criminal Police Office (BKA) issues an arrest warrant for Russian national Dmitri Sergeyevich Badin, an officer of GRU Unit 26165, for the Bundestag intrusion."
+    },
+    {
+      "date": "2020-10-22",
+      "event": "EU Council adopts cyber sanctions on Badin and two other GRU officers (Aleksey Sergeyvich Morenets, Yevgeniy Mikhaylovich Serebriakov) for the Bundestag operation and other APT28 activities."
+    }
+  ],
+  "references": [
+    "https://www.bundestag.de/dokumente/textarchiv/2015/kw20_pa_innen_cyber_angriff-374176",
+    "https://www.bka.de/SharedDocs/Pressemitteilungen/DE/Presse2020/Presse2020_Kurzmeldungen/200505_HaftbefehleAPT28.html",
+    "https://www.zeit.de/digital/datenschutz/2015-06/bundestag-hack-trojaner-it"
+  ],
+  "crosswalk": {
+    "cyberbreaches": "bundestag-2015"
+  },
+  "veris": {
+    "action": [
+      "unknown"
+    ],
+    "attribute": [
+      "confidentiality"
+    ],
+    "actor": {
+      "variety": "external",
+      "motive": "Espionage"
+    }
+  },
+  "license": "CC-BY-4.0"
+}

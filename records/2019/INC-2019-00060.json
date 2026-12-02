@@ -1,0 +1,177 @@
+{
+  "irf": "1.0",
+  "marking": "TLP:CLEAR",
+  "id": "INC-2019-00060",
+  "url": "https://www.incidentdetails.com/en/incident/inc-2019-00060",
+  "state": "published",
+  "lang": "en",
+  "title": "Capital One cloud misconfiguration breach",
+  "summary": "Former AWS engineer Paige Thompson exploited a misconfigured Web Application Firewall to extract personal data on roughly 106 million Capital One credit-card applicants and customers from S3.",
+  "dates": {
+    "disclosed": "2019-07-29",
+    "occurred": "2019-03-12",
+    "confirmed": null,
+    "published": "2019-07-29T12:00:00.000Z",
+    "updated": "2026-11-28T17:02:59.609Z"
+  },
+  "claim": null,
+  "classification": {
+    "vector": "vulnerability-exploit",
+    "impact": "unknown",
+    "motive": "unknown",
+    "causes": [],
+    "confidence": "confirmed",
+    "actorType": "lone-individual",
+    "responseStatus": "resolved"
+  },
+  "severity": {
+    "system": "ISS",
+    "version": "1.0",
+    "score": 5.2,
+    "base": 5.2,
+    "level": "medium",
+    "unscored": null,
+    "parties": {
+      "people": 4.9,
+      "organisations": 0.6,
+      "society": 0
+    },
+    "harms": [
+      {
+        "party": "people",
+        "kind": "PRI",
+        "severity": 3
+      },
+      {
+        "party": "organisations",
+        "kind": "PRO",
+        "severity": 1
+      }
+    ],
+    "assurance": "C",
+    "supplemental": {
+      "AC": "U",
+      "CO": "8"
+    },
+    "rated": true,
+    "vector": "ISS:1.0/PB:H/PS:3/OB:L/OS:1/SB:N/SS:0/H:P-PRI3+O-PRO1/AS:C/AC:U/CO:8"
+  },
+  "harm": {
+    "data": null,
+    "sensitivity": null,
+    "secrets": null,
+    "integrity": null,
+    "disrupted": null,
+    "safety": null,
+    "service": null,
+    "reach": null,
+    "downstreamOrgs": null
+  },
+  "victim": {
+    "id": "ORG-00558",
+    "name": "Capital One Financial Corporation",
+    "slug": "capital-one-financial-corporation",
+    "sectors": [
+      "finance"
+    ],
+    "naics": [
+      "52"
+    ],
+    "countries": [
+      "US",
+      "CA"
+    ],
+    "annualRevenueUsd": null,
+    "employees": null
+  },
+  "actors": [],
+  "individuals": [],
+  "malware": [],
+  "products": [],
+  "campaigns": [],
+  "thirdParties": [],
+  "supplyChain": {
+    "role": null,
+    "origins": [],
+    "downstream": [],
+    "downstreamTotal": 0,
+    "affected": []
+  },
+  "impact": {
+    "recordsAffected": 106000000,
+    "peopleAffected": 106000000,
+    "countBasis": "stated",
+    "lossUsd": 270000000,
+    "ransomDemandedUsd": null,
+    "ransomPaidUsd": null,
+    "downtimeHours": null
+  },
+  "vulnerabilities": [],
+  "techniques": [],
+  "indicators": [],
+  "timeline": [
+    {
+      "date": "2019-03-12",
+      "event": "Paige Thompson scans the public internet for misconfigured AWS Web Application Firewall instances. She identifies Capital One's WAF as exploitable via SSRF against the EC2 metadata service."
+    },
+    {
+      "date": "2019-03-22",
+      "event": "Thompson uses the SSRF to retrieve temporary IAM credentials from Capital One's WAF and uses them to list and read Capital One S3 objects."
+    },
+    {
+      "date": "2019-03-23",
+      "event": "Thompson exfiltrates personal data on approximately 106 million Capital One credit card applicants and existing customers."
+    },
+    {
+      "date": "2019-04 / ",
+      "event": "Thompson posts about the breach openly on Slack, GitHub, and Twitter under the handle 'erratic'. The exfiltrated bucket names appear in her public GitHub repositories."
+    },
+    {
+      "date": "2019-07-17",
+      "event": "A security researcher who saw Thompson's posts notifies Capital One via the bank's responsible disclosure programme."
+    },
+    {
+      "date": "2019-07-19",
+      "event": "Capital One contacts the FBI."
+    },
+    {
+      "date": "2019-07-29",
+      "event": "Capital One publicly discloses the breach the same day Thompson is arrested at her Seattle residence."
+    },
+    {
+      "date": "2020-08-06",
+      "event": "OCC announces an $80 million civil money penalty against Capital One for unsafe banking practices related to the breach."
+    },
+    {
+      "date": "2021-12-22",
+      "event": "$190 million class action settlement approved."
+    },
+    {
+      "date": "2022-06-17",
+      "event": "Federal jury in W.D. Wash. finds Thompson guilty on 5 of 7 counts."
+    },
+    {
+      "date": "2022-10-04",
+      "event": "Thompson sentenced to time served + 5 years probation."
+    }
+  ],
+  "references": [
+    "https://www.justice.gov/usao-wdwa/pr/seattle-tech-worker-arrested-data-theft-involving-large-financial-services-company",
+    "https://www.occ.treas.gov/news-issuances/news-releases/2020/nr-occ-2020-101.html",
+    "https://krebsonsecurity.com/2019/08/what-we-can-learn-from-the-capital-one-hack/"
+  ],
+  "crosswalk": {
+    "cyberbreaches": "capital-one-2019"
+  },
+  "veris": {
+    "action": [
+      "hacking"
+    ],
+    "attribute": [],
+    "actor": {
+      "variety": "external",
+      "motive": "Unknown"
+    }
+  },
+  "license": "CC-BY-4.0"
+}

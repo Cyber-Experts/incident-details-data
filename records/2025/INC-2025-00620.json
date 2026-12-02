@@ -1,0 +1,214 @@
+{
+  "irf": "1.0",
+  "marking": "TLP:CLEAR",
+  "id": "INC-2025-00620",
+  "url": "https://www.incidentdetails.com/en/incident/inc-2025-00620",
+  "state": "published",
+  "lang": "en",
+  "title": "Bybit cold wallet heist",
+  "summary": "Lazarus operators substituted the implementation contract during a routine Safe multisig transaction, draining ~$1.5 billion in ETH and staked-ETH derivatives from Bybit's Ethereum cold wallet — the largest single cryptocurrency theft in history.",
+  "dates": {
+    "disclosed": "2025-02-21",
+    "occurred": null,
+    "confirmed": null,
+    "published": "2025-02-21T12:00:00.000Z",
+    "updated": "2026-11-30T20:59:50.371Z"
+  },
+  "claim": null,
+  "classification": {
+    "vector": "supply-chain",
+    "impact": "financial-theft",
+    "motive": "unknown",
+    "causes": [],
+    "confidence": "reported",
+    "actorType": "unknown",
+    "responseStatus": "unknown"
+  },
+  "severity": {
+    "system": "ISS",
+    "version": "1.0",
+    "score": 1.9,
+    "base": 2.1,
+    "level": "low",
+    "unscored": null,
+    "parties": {
+      "people": 0,
+      "organisations": 2.1,
+      "society": 0
+    },
+    "harms": [
+      {
+        "party": "organisations",
+        "kind": "PRO",
+        "severity": 3
+      },
+      {
+        "party": "organisations",
+        "kind": "SEC",
+        "severity": 2
+      },
+      {
+        "party": "organisations",
+        "kind": "FUN",
+        "severity": 3
+      }
+    ],
+    "assurance": "R",
+    "supplemental": {
+      "AC": "U",
+      "CO": "9"
+    },
+    "rated": true,
+    "vector": "ISS:1.0/PB:U/PS:U/OB:L/OS:3/SB:N/SS:0/H:O-PRO3+O-SEC2+O-FUN3/AS:R/AC:U/CO:9"
+  },
+  "harm": {
+    "data": null,
+    "sensitivity": null,
+    "secrets": null,
+    "integrity": null,
+    "disrupted": null,
+    "safety": null,
+    "service": null,
+    "reach": null,
+    "downstreamOrgs": null
+  },
+  "victim": {
+    "id": "ORG-01757",
+    "name": "Bybit",
+    "slug": "bybit",
+    "sectors": [
+      "finance",
+      "information"
+    ],
+    "naics": [
+      "52",
+      "51"
+    ],
+    "countries": [
+      "AE"
+    ],
+    "annualRevenueUsd": null,
+    "employees": null
+  },
+  "actors": [
+    {
+      "id": "ACT-00020",
+      "name": "DPRK RGB",
+      "slug": "dprk-rgb"
+    },
+    {
+      "id": "ACT-00022",
+      "name": "Lazarus Group",
+      "slug": "lazarus-group",
+      "aliases": [
+        "APT38",
+        "Hidden Cobra",
+        "Zinc",
+        "TraderTraitor",
+        "Stardust Chollima"
+      ]
+    },
+    {
+      "id": "ACT-01073",
+      "name": "TraderTraitor",
+      "slug": "tradertraitor",
+      "aliases": [
+        "Jade Sleet",
+        "UNC4899",
+        "Pukchong"
+      ],
+      "externalIds": {
+        "misp": "825abfd9-7238-4438-a9e7-c08791f4df4e",
+        "malpedia": "TraderTraitor"
+      }
+    }
+  ],
+  "individuals": [],
+  "malware": [],
+  "products": [],
+  "campaigns": [
+    {
+      "name": "Lazarus cryptocurrency-theft programme",
+      "slug": "lazarus-cryptocurrency-theft-programme"
+    }
+  ],
+  "thirdParties": [],
+  "supplyChain": {
+    "role": null,
+    "origins": [],
+    "downstream": [],
+    "downstreamTotal": 0,
+    "affected": []
+  },
+  "impact": {
+    "recordsAffected": null,
+    "peopleAffected": null,
+    "countBasis": "stated",
+    "lossUsd": 1500000000,
+    "ransomDemandedUsd": null,
+    "ransomPaidUsd": null,
+    "downtimeHours": 240
+  },
+  "vulnerabilities": [],
+  "techniques": [],
+  "indicators": [],
+  "timeline": [
+    {
+      "date": "2024 (mid)",
+      "event": "Lazarus operators establish persistence on a Safe{Wallet} developer's workstation — Safe being the multisig wallet infrastructure used by Bybit (and most institutional crypto custody) for cold wallet management."
+    },
+    {
+      "date": "2025-02-21",
+      "event": "Bybit signers prepare a routine cold-to-hot wallet transfer using their Safe multisig interface. The Safe{Wallet} front-end the signers are using has been compromised; it serves a malicious transaction payload while displaying a legitimate-looking UI."
+    },
+    {
+      "date": "2025-02-21",
+      "event": "Three of three required signers approve the transaction, believing they are signing a routine transfer. The signed transaction is actually a `delegateCall` that overwrites the Safe contract's implementation pointer with attacker-controlled code."
+    },
+    {
+      "date": "2025-02-21",
+      "event": "Lazarus operators immediately drain ~401,000 ETH and ~90,000 stETH/cmETH from the cold wallet to attacker-controlled addresses. Total stolen value at the time: ~$1.5 billion."
+    },
+    {
+      "date": "2025-02-21",
+      "event": "Bybit CEO Ben Zhou publicly confirms the breach via livestream within hours, taking exceptional public-communications steps to reassure depositors."
+    },
+    {
+      "date": "2025-02-22",
+      "event": "Bybit pauses withdrawals briefly, then resumes after confirming the cold-wallet theft did not affect hot-wallet or customer-account balances directly."
+    },
+    {
+      "date": "2025-02-25",
+      "event": "FBI publicly attributes the heist to North Korea's Lazarus Group (specifically the 'TraderTraitor' subset cluster). On-chain tracking firms identify the attacker addresses."
+    },
+    {
+      "date": "2025-02 / ",
+      "event": "Lazarus laundering moves funds through eXch and a long chain of cross-chain bridges. eXch refuses to cooperate with law enforcement and is later sanctioned by U.S. and EU."
+    },
+    {
+      "date": "2025-03",
+      "event": "Bybit covers depositor balances from corporate reserves and a series of OTC bridge-loan arrangements. Operations continue without imposed haircut on customers."
+    }
+  ],
+  "references": [
+    "https://announcements.bybit.com/article/the-truth-about-bybit-s-recent-attack--blt38aae8b3aaab19b1/",
+    "https://www.fbi.gov/news/press-releases/fbi-statement-on-north-korea-responsibility-for-15-billion-bybit-hack",
+    "https://www.chainalysis.com/blog/bybit-hack-february-2025/"
+  ],
+  "crosswalk": {
+    "cyberbreaches": "bybit-2025"
+  },
+  "veris": {
+    "action": [
+      "hacking"
+    ],
+    "attribute": [
+      "integrity"
+    ],
+    "actor": {
+      "variety": "external",
+      "motive": "Unknown"
+    }
+  },
+  "license": "CC-BY-4.0"
+}

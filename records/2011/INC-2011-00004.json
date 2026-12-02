@@ -1,0 +1,176 @@
+{
+  "irf": "1.0",
+  "marking": "TLP:CLEAR",
+  "id": "INC-2011-00004",
+  "url": "https://www.incidentdetails.com/en/incident/inc-2011-00004",
+  "state": "published",
+  "lang": "en",
+  "title": "RSA SecurID seed compromise",
+  "summary": "A spear-phishing email carrying a Flash zero-day gave attackers a foothold inside RSA, from which they exfiltrated data tied to the SecurID two-factor authentication system — data later used in an intrusion attempt against Lockheed Martin.",
+  "dates": {
+    "disclosed": "2011-03-17",
+    "occurred": "2011-03-01",
+    "confirmed": null,
+    "published": "2011-03-17T12:00:00.000Z",
+    "updated": "2026-11-30T20:58:35.162Z"
+  },
+  "claim": null,
+  "classification": {
+    "vector": "zero-day",
+    "impact": "data-theft",
+    "motive": "espionage",
+    "causes": [
+      "ICE-202"
+    ],
+    "confidence": "reported",
+    "actorType": "state",
+    "responseStatus": "resolved"
+  },
+  "severity": {
+    "system": "ISS",
+    "version": "1.0",
+    "score": 1.9,
+    "base": 2.1,
+    "level": "low",
+    "unscored": null,
+    "parties": {
+      "people": 0,
+      "organisations": 2.1,
+      "society": 0
+    },
+    "harms": [
+      {
+        "party": "organisations",
+        "kind": "PRI",
+        "severity": 3
+      }
+    ],
+    "assurance": "R",
+    "supplemental": {
+      "AC": "A",
+      "CO": "7"
+    },
+    "rated": true,
+    "vector": "ISS:1.0/PB:U/PS:U/OB:L/OS:3/SB:U/SS:U/H:O-PRI3/AS:R/AC:A/CO:7"
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": null,
+    "secrets": null,
+    "integrity": null,
+    "disrupted": null,
+    "safety": null,
+    "service": null,
+    "reach": null,
+    "downstreamOrgs": null
+  },
+  "victim": {
+    "id": "ORG-00017",
+    "name": "RSA Security",
+    "slug": "rsa-security",
+    "sectors": [
+      "information",
+      "public-administration"
+    ],
+    "naics": [
+      "51",
+      "92"
+    ],
+    "countries": [
+      "US"
+    ],
+    "stateAttributions": [
+      {
+        "basis": "victim-statement",
+        "country": "CN",
+        "certainty": "suspected"
+      }
+    ],
+    "annualRevenueUsd": null,
+    "employees": null
+  },
+  "actors": [],
+  "individuals": [],
+  "malware": [],
+  "products": [
+    {
+      "name": "Adobe Flash Player",
+      "slug": "adobe-flash-player"
+    }
+  ],
+  "campaigns": [],
+  "thirdParties": [],
+  "supplyChain": {
+    "role": null,
+    "origins": [],
+    "downstream": [],
+    "downstreamTotal": 0,
+    "affected": []
+  },
+  "impact": {
+    "recordsAffected": null,
+    "peopleAffected": 40000000,
+    "countBasis": "stated",
+    "lossUsd": 66000000,
+    "ransomDemandedUsd": null,
+    "ransomPaidUsd": null,
+    "downtimeHours": null
+  },
+  "vulnerabilities": [
+    "CVE-2011-0609"
+  ],
+  "techniques": [],
+  "indicators": [],
+  "timeline": [
+    {
+      "date": "2011-03",
+      "event": "Attackers send spear-phishing emails titled '2011 Recruitment Plan' with a malicious Excel attachment to small groups of RSA employees."
+    },
+    {
+      "date": "2011-03",
+      "event": "An employee opens the attachment, triggering a Flash Player zero-day (CVE-2011-0609) that installs a remote-access tool and gives the attackers an internal foothold."
+    },
+    {
+      "date": "2011-03",
+      "event": "The attackers move laterally, escalate privileges, and exfiltrate data related to RSA's SecurID two-factor authentication product."
+    },
+    {
+      "date": "2011-03-17",
+      "event": "RSA executive chairman Art Coviello publicly discloses the breach in an open letter to customers, warning of reduced SecurID effectiveness."
+    },
+    {
+      "date": "2011-05-21",
+      "event": "Lockheed Martin detects and blocks an intrusion attempt later linked to information stolen in the RSA breach."
+    },
+    {
+      "date": "2011-06-06",
+      "event": "RSA offers to replace SecurID tokens for customers and confirms the SecurID link to the Lockheed Martin attack."
+    },
+    {
+      "date": "2011-07-26",
+      "event": "Parent company EMC reports spending roughly $66 million on breach remediation, largely on token replacement."
+    }
+  ],
+  "references": [
+    "https://www.darkreading.com/cyberattacks-data-breaches/rsa-securid-breach-cost-66-million",
+    "https://www.bankinfosecurity.com/rsa-breach-costs-parent-emc-663-million-a-3913",
+    "https://www.sec.gov/Archives/edgar/data/0000936468/000114420411059333/v237835_ex-99.htm",
+    "https://www.theregister.com/2011/07/27/rsa_security_breach/"
+  ],
+  "crosswalk": {
+    "cyberbreaches": "rsa-securid-2011"
+  },
+  "veris": {
+    "action": [
+      "hacking"
+    ],
+    "attribute": [
+      "confidentiality"
+    ],
+    "actor": {
+      "variety": "external",
+      "motive": "Espionage"
+    }
+  },
+  "license": "CC-BY-4.0"
+}

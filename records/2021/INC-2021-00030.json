@@ -1,0 +1,199 @@
+{
+  "irf": "1.0",
+  "marking": "TLP:CLEAR",
+  "id": "INC-2021-00030",
+  "url": "https://www.incidentdetails.com/en/incident/inc-2021-00030",
+  "state": "published",
+  "lang": "en",
+  "title": "Microsoft Exchange ProxyLogon (Hafnium)",
+  "summary": "China-linked group Hafnium chained four Exchange Server zero-days (ProxyLogon) to plant web shells and steal email; after Microsoft's emergency patch, mass exploitation by multiple groups compromised an estimated 60,000+ organisations worldwide.",
+  "dates": {
+    "disclosed": "2021-03-02",
+    "occurred": "2021-01-03",
+    "confirmed": null,
+    "published": "2021-03-02T12:00:00.000Z",
+    "updated": "2026-11-30T20:59:06.183Z"
+  },
+  "claim": null,
+  "classification": {
+    "vector": "zero-day",
+    "impact": "unknown",
+    "motive": "unknown",
+    "causes": [],
+    "confidence": "confirmed",
+    "actorType": "unknown",
+    "responseStatus": "resolved"
+  },
+  "severity": {
+    "system": "ISS",
+    "version": "1.0",
+    "score": 7.6,
+    "base": 7.6,
+    "level": "high",
+    "unscored": null,
+    "parties": {
+      "people": 0,
+      "organisations": 4.5,
+      "society": 5.6
+    },
+    "harms": [
+      {
+        "party": "organisations",
+        "kind": "SEC",
+        "severity": 2
+      },
+      {
+        "party": "organisations",
+        "kind": "PRI",
+        "severity": 2
+      },
+      {
+        "party": "society",
+        "kind": "SEC",
+        "severity": 3
+      }
+    ],
+    "assurance": "C",
+    "supplemental": {
+      "AC": "U"
+    },
+    "rated": true,
+    "vector": "ISS:1.0/PB:U/PS:U/OB:X/OS:2/SB:H/SS:3/H:O-SEC2+O-PRI2+S-SEC3/AS:C/AC:U"
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": null,
+    "secrets": null,
+    "integrity": null,
+    "disrupted": null,
+    "safety": null,
+    "service": null,
+    "reach": null,
+    "downstreamOrgs": null
+  },
+  "victim": {
+    "name": "Microsoft Exchange Server on-premises customers",
+    "kind": "group",
+    "slug": null,
+    "sectors": [
+      "information",
+      "public-administration"
+    ],
+    "naics": [
+      "51",
+      "92"
+    ],
+    "countries": [
+      "US"
+    ],
+    "annualRevenueUsd": null,
+    "employees": null
+  },
+  "actors": [
+    {
+      "id": "ACT-00627",
+      "name": "HAFNIUM",
+      "slug": "hafnium",
+      "aliases": [
+        "ATK233",
+        "Red Dev 13",
+        "Silk Typhoon",
+        "MURKY PANDA",
+        "timmy"
+      ],
+      "externalIds": {
+        "misp": "4f05d6c1-3fc1-4567-91cd-dd4637cc38b5",
+        "mitre": "G0125",
+        "malpedia": "HAFNIUM"
+      }
+    }
+  ],
+  "individuals": [],
+  "malware": [],
+  "products": [
+    {
+      "name": "Microsoft Exchange Server",
+      "slug": "microsoft-exchange-server"
+    }
+  ],
+  "campaigns": [],
+  "thirdParties": [],
+  "supplyChain": {
+    "role": null,
+    "origins": [],
+    "downstream": [],
+    "downstreamTotal": 0,
+    "affected": []
+  },
+  "impact": {
+    "recordsAffected": null,
+    "peopleAffected": 60000,
+    "countBasis": "stated",
+    "lossUsd": null,
+    "ransomDemandedUsd": null,
+    "ransomPaidUsd": null,
+    "downtimeHours": null
+  },
+  "vulnerabilities": [
+    "CVE-2021-26855",
+    "CVE-2021-26857",
+    "CVE-2021-26858",
+    "CVE-2021-27065"
+  ],
+  "techniques": [],
+  "indicators": [],
+  "timeline": [
+    {
+      "date": "2021-01-03",
+      "event": "Researchers at DEVCORE discover the ProxyLogon SSRF chain (CVE-2021-26855) and begin coordinated disclosure to Microsoft."
+    },
+    {
+      "date": "2021-01-05",
+      "event": "DEVCORE and, independently, Volexity report active exploitation of Exchange zero-days to Microsoft."
+    },
+    {
+      "date": "2021-02",
+      "event": "Hafnium and other actors escalate exploitation, scanning and compromising Internet-facing Exchange servers ahead of a patch."
+    },
+    {
+      "date": "2021-03-02",
+      "event": "Microsoft releases emergency out-of-band patches for the four CVEs and publicly attributes the campaign to the China-based Hafnium group."
+    },
+    {
+      "date": "2021-03-03",
+      "event": "CISA issues Emergency Directive 21-02 ordering U.S. federal agencies to patch or disconnect affected Exchange servers."
+    },
+    {
+      "date": "2021-03",
+      "event": "Mass exploitation by 10+ threat groups follows public disclosure; an estimated 60,000+ organisations worldwide are compromised, many with persistent web shells."
+    },
+    {
+      "date": "2021-03-12",
+      "event": "The DearCry ransomware family is observed exploiting the same Exchange vulnerabilities."
+    },
+    {
+      "date": "2021-04-13",
+      "event": "The U.S. DOJ announces a court-authorised FBI operation to remove malicious web shells from hundreds of compromised U.S. Exchange servers."
+    }
+  ],
+  "references": [
+    "https://www.microsoft.com/en-us/security/blog/2021/03/02/hafnium-targeting-exchange-servers/",
+    "https://www.cisa.gov/news-events/cybersecurity-advisories/aa21-062a",
+    "https://msrc.microsoft.com/blog/2021/03/multiple-security-updates-released-for-exchange-server/",
+    "https://unit42.paloaltonetworks.com/microsoft-exchange-server-attack-timeline/"
+  ],
+  "crosswalk": {
+    "cyberbreaches": "microsoft-exchange-hafnium-2021"
+  },
+  "veris": {
+    "action": [
+      "hacking"
+    ],
+    "attribute": [],
+    "actor": {
+      "variety": "external",
+      "motive": "Unknown"
+    }
+  },
+  "license": "CC-BY-4.0"
+}

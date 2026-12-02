@@ -1,0 +1,175 @@
+{
+  "irf": "1.0",
+  "marking": "TLP:CLEAR",
+  "id": "INC-2022-00071",
+  "url": "https://www.incidentdetails.com/en/incident/inc-2022-00071",
+  "state": "published",
+  "lang": "en",
+  "title": "Uber Lapsus$ social-engineering breach",
+  "summary": "An 18-year-old affiliated with Lapsus$ socially engineered an Uber contractor, defeated MFA through an hour-long push-bombing campaign, then found hardcoded admin credentials on an internal share that unlocked Uber's AWS, G-Suite, Slack, and HackerOne dashboards.",
+  "dates": {
+    "disclosed": "2022-09-15",
+    "occurred": null,
+    "confirmed": null,
+    "published": "2022-09-15T12:00:00.000Z",
+    "updated": "2026-11-30T20:59:12.308Z"
+  },
+  "claim": null,
+  "classification": {
+    "vector": "social-engineering",
+    "impact": "unknown",
+    "motive": "unknown",
+    "causes": [],
+    "confidence": "confirmed",
+    "actorType": "unknown",
+    "responseStatus": "contained"
+  },
+  "severity": {
+    "system": "ISS",
+    "version": "1.0",
+    "score": 1.4,
+    "base": 1.4,
+    "level": "low",
+    "unscored": null,
+    "parties": {
+      "people": 0,
+      "organisations": 1.4,
+      "society": 0
+    },
+    "harms": [
+      {
+        "party": "organisations",
+        "kind": "SEC",
+        "severity": 2
+      }
+    ],
+    "assurance": "C",
+    "supplemental": {
+      "AC": "U"
+    },
+    "rated": true,
+    "vector": "ISS:1.0/PB:N/PS:0/OB:L/OS:2/SB:N/SS:0/H:O-SEC2/AS:C/AC:U"
+  },
+  "harm": {
+    "data": null,
+    "sensitivity": null,
+    "secrets": null,
+    "integrity": null,
+    "disrupted": null,
+    "safety": null,
+    "service": null,
+    "reach": null,
+    "downstreamOrgs": null
+  },
+  "victim": {
+    "id": "ORG-00398",
+    "name": "Uber Technologies, Inc.",
+    "slug": "uber-technologies-inc",
+    "sectors": [
+      "transportation",
+      "information"
+    ],
+    "naics": [
+      "48-49",
+      "51"
+    ],
+    "countries": [
+      "US"
+    ],
+    "annualRevenueUsd": null,
+    "employees": null
+  },
+  "actors": [
+    {
+      "id": "ACT-00122",
+      "name": "LAPSUS",
+      "slug": "lapsus",
+      "aliases": [
+        "LAPSUS$",
+        "DEV-0537",
+        "SLIPPY SPIDER",
+        "Strawberry Tempest",
+        "UNC3661"
+      ],
+      "externalIds": {
+        "misp": "d9e5be22-1a04-4956-af6c-37af02330980",
+        "malpedia": "LAPSUS"
+      }
+    }
+  ],
+  "individuals": [],
+  "malware": [],
+  "products": [],
+  "campaigns": [],
+  "thirdParties": [],
+  "supplyChain": {
+    "role": null,
+    "origins": [],
+    "downstream": [],
+    "downstreamTotal": 0,
+    "affected": []
+  },
+  "impact": {
+    "recordsAffected": null,
+    "peopleAffected": null,
+    "countBasis": "stated",
+    "lossUsd": null,
+    "ransomDemandedUsd": null,
+    "ransomPaidUsd": null,
+    "downtimeHours": null
+  },
+  "vulnerabilities": [],
+  "techniques": [],
+  "indicators": [],
+  "timeline": [
+    {
+      "date": "2022-09-15",
+      "event": "Using credentials likely bought on the dark web, the attacker triggers a barrage of MFA push notifications to an Uber contractor's device."
+    },
+    {
+      "date": "2022-09-15",
+      "event": "Posing as Uber IT support on WhatsApp, the attacker persuades the contractor to approve one of the prompts, gaining access to the contractor's account."
+    },
+    {
+      "date": "2022-09-15",
+      "event": "The attacker finds PowerShell scripts on an internal network share containing hardcoded admin credentials for Uber's privileged access management (Thycotic) system."
+    },
+    {
+      "date": "2022-09-15",
+      "event": "Using those credentials, the attacker accesses AWS, G-Suite, Slack, the HackerOne bug-bounty dashboard, and other internal tools; posts a message to a company-wide Slack channel."
+    },
+    {
+      "date": "2022-09-15",
+      "event": "Uber takes internal tools offline and begins incident response; the attacker also defaces an internal site via OpenDNS reconfiguration."
+    },
+    {
+      "date": "2022-09-19",
+      "event": "Uber publishes its investigation findings, attributing the breach to an actor affiliated with Lapsus$ and confirming no production systems or user data were accessed."
+    },
+    {
+      "date": "2023-08-?",
+      "event": "U.K. teenager Arion Kurtaj, linked to Lapsus$, is found responsible by a London court for a string of 2022 intrusions including Uber."
+    }
+  ],
+  "references": [
+    "https://www.uber.com/newsroom/security-update/",
+    "https://www.bleepingcomputer.com/news/security/uber-links-breach-to-lapsus-group-blames-contractor-for-hack/",
+    "https://www.nytimes.com/2022/09/15/technology/uber-hacking-breach.html",
+    "https://thehackernews.com/2022/09/uber-says-its-internal-systems-were.html",
+    "https://www.theverge.com/2022/9/16/23356213/uber-hack-teen-slack-google-cloud-credentials-powershell"
+  ],
+  "crosswalk": {
+    "cyberbreaches": "uber-2022"
+  },
+  "veris": {
+    "action": [
+      "social"
+    ],
+    "attribute": [],
+    "actor": {
+      "variety": "external",
+      "motive": "Unknown"
+    }
+  },
+  "license": "CC-BY-4.0"
+}

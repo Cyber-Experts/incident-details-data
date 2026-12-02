@@ -1,0 +1,177 @@
+{
+  "irf": "1.0",
+  "marking": "TLP:CLEAR",
+  "id": "INC-2023-00072",
+  "url": "https://www.incidentdetails.com/en/incident/inc-2023-00072",
+  "state": "published",
+  "lang": "en",
+  "title": "ICBC Financial Services LockBit ransomware (2023)",
+  "summary": "LockBit ransomware disrupted the U.S. broker-dealer arm of the world's largest bank, ICBC, jamming settlement of over $9 billion in U.S. Treasury trades. Bank staff sent critical settlement details by USB stick via a messenger across Manhattan. $62 billion of Treasuries failed to deliver in one day.",
+  "dates": {
+    "disclosed": "2023-11-09",
+    "occurred": null,
+    "confirmed": null,
+    "published": "2023-11-09T12:00:00.000Z",
+    "updated": "2026-11-28T01:42:10.417Z"
+  },
+  "claim": null,
+  "classification": {
+    "vector": "unknown",
+    "impact": "extortion",
+    "motive": "financial",
+    "causes": [],
+    "confidence": "reported",
+    "actorType": "criminal",
+    "responseStatus": "contained"
+  },
+  "severity": {
+    "system": "ISS",
+    "version": "1.0",
+    "score": 4.1,
+    "base": 4.5,
+    "level": "medium",
+    "unscored": null,
+    "parties": {
+      "people": 0,
+      "organisations": 1.4,
+      "society": 3.6
+    },
+    "harms": [
+      {
+        "party": "organisations",
+        "kind": "FUN",
+        "severity": 2
+      },
+      {
+        "party": "society",
+        "kind": "FUN",
+        "severity": 2
+      }
+    ],
+    "assurance": "R",
+    "supplemental": {
+      "AC": "U",
+      "CO": "9"
+    },
+    "rated": true,
+    "vector": "ISS:1.0/PB:U/PS:U/OB:L/OS:2/SB:H/SS:2/H:O-FUN2+S-FUN2/AS:R/AC:U/CO:9"
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": null,
+    "secrets": null,
+    "integrity": null,
+    "disrupted": null,
+    "safety": null,
+    "service": null,
+    "reach": null,
+    "downstreamOrgs": null
+  },
+  "victim": {
+    "id": "ORG-00993",
+    "name": "ICBC Financial Services",
+    "slug": "icbc-financial-services",
+    "sectors": [
+      "finance"
+    ],
+    "naics": [
+      "52"
+    ],
+    "countries": [
+      "CN",
+      "US"
+    ],
+    "annualRevenueUsd": null,
+    "employees": null
+  },
+  "actors": [
+    {
+      "id": "ACT-00135",
+      "name": "LockBit",
+      "slug": "lockbit",
+      "aliases": [
+        "LockBit 2.0",
+        "LockBit 3.0",
+        "LockBit Black",
+        "LockBit Green"
+      ]
+    }
+  ],
+  "individuals": [],
+  "malware": [],
+  "products": [
+    {
+      "name": "Citrix NetScaler ADC and NetScaler Gateway",
+      "slug": "citrix-netscaler-adc-and-netscaler-gateway"
+    }
+  ],
+  "campaigns": [],
+  "thirdParties": [],
+  "supplyChain": {
+    "role": null,
+    "origins": [],
+    "downstream": [],
+    "downstreamTotal": 0,
+    "affected": []
+  },
+  "impact": {
+    "recordsAffected": null,
+    "peopleAffected": null,
+    "countBasis": "stated",
+    "lossUsd": 9000000000,
+    "ransomDemandedUsd": null,
+    "ransomPaidUsd": null,
+    "downtimeHours": 96
+  },
+  "vulnerabilities": [
+    "CVE-2023-4966"
+  ],
+  "techniques": [],
+  "indicators": [],
+  "timeline": [
+    {
+      "date": "2023-11-09",
+      "event": "LockBit ransomware detonates against ICBC Financial Services, the U.S. broker-dealer arm of Industrial and Commercial Bank of China. The unit's corporate email and key settlement systems go offline."
+    },
+    {
+      "date": "2023-11-10",
+      "event": "More than $62 billion of U.S. Treasury trades fail to deliver in a single day. ICBC FS staff resort to sending settlement details by USB stick, carried by a messenger physically through Manhattan to counterparties."
+    },
+    {
+      "date": "2023-11-13",
+      "event": "Settlement systems are restored; ICBC parent capital injections cover unsettled trades. The U.S. Treasury market normalises after roughly four trading days of disruption."
+    },
+    {
+      "date": "2023-11",
+      "event": "Researchers attribute the intrusion to LockBit and assess the initial-access vector as exploitation of Citrix Bleed (CVE-2023-4966)."
+    },
+    {
+      "date": "2024-02-20",
+      "event": "The U.S. Department of the Treasury sanctions Ivan Gennadievich Kondratiev — alleged LockBit affiliate and leader of the National Hazard Society sub-group ('Bassterlord', 'Fisheye')."
+    }
+  ],
+  "references": [
+    "https://www.cnbc.com/2023/11/10/icbc-the-worlds-biggest-bank-hit-by-ransomware-cyberattack.html",
+    "https://www.bitdefender.com/en-us/blog/hotforsecurity/worlds-biggest-bank-hit-by-ransomware-forced-to-trade-via-usb-stick",
+    "https://therecord.media/icbc-dealing-with-ransomware-attack",
+    "https://home.treasury.gov/news/press-releases/jy2114",
+    "https://www.bankinfosecurity.com/report-details-aftermath-icbc-lockbit-ransomware-attack-a-23655"
+  ],
+  "crosswalk": {
+    "cyberbreaches": "icbc-lockbit-2023"
+  },
+  "veris": {
+    "action": [
+      "malware"
+    ],
+    "attribute": [
+      "availability",
+      "confidentiality"
+    ],
+    "actor": {
+      "variety": "external",
+      "motive": "Financial"
+    }
+  },
+  "license": "CC-BY-4.0"
+}

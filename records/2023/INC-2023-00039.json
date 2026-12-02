@@ -1,0 +1,189 @@
+{
+  "irf": "1.0",
+  "marking": "TLP:CLEAR",
+  "id": "INC-2023-00039",
+  "url": "https://www.incidentdetails.com/en/incident/inc-2023-00039",
+  "state": "published",
+  "lang": "en",
+  "title": "MOVEit Transfer mass exploitation (Cl0p)",
+  "summary": "Cl0p exploited CVE-2023-34362 in Progress Software's MOVEit Transfer to mass-extort over 2,700 organizations, including the BBC, British Airways, and the U.S. Department of Energy.",
+  "dates": {
+    "disclosed": "2023-05-31",
+    "occurred": "2023-05-27",
+    "confirmed": null,
+    "published": "2023-05-31T12:00:00.000Z",
+    "updated": "2026-11-30T20:59:14.786Z"
+  },
+  "claim": null,
+  "classification": {
+    "vector": "zero-day",
+    "impact": "unknown",
+    "motive": "unknown",
+    "causes": [],
+    "confidence": "confirmed",
+    "actorType": "unknown",
+    "responseStatus": "resolved"
+  },
+  "severity": {
+    "system": "ISS",
+    "version": "1.0",
+    "score": 7.8,
+    "base": 7.8,
+    "level": "high",
+    "unscored": null,
+    "parties": {
+      "people": 6,
+      "organisations": 4.5,
+      "society": 0
+    },
+    "harms": [
+      {
+        "party": "people",
+        "kind": "PRI",
+        "severity": 3
+      },
+      {
+        "party": "organisations",
+        "kind": "TRU",
+        "severity": 2
+      }
+    ],
+    "assurance": "C",
+    "supplemental": {
+      "AC": "U",
+      "CO": "9",
+      "RN": "P"
+    },
+    "rated": true,
+    "vector": "ISS:1.0/PB:V/PS:3/OB:X/OS:2/SB:N/SS:0/H:P-PRI3+O-TRU2/AS:C/AC:U/CO:9/RN:P"
+  },
+  "harm": {
+    "data": null,
+    "sensitivity": null,
+    "secrets": null,
+    "integrity": null,
+    "disrupted": null,
+    "safety": null,
+    "service": null,
+    "reach": null,
+    "downstreamOrgs": null
+  },
+  "victim": {
+    "id": "ORG-00961",
+    "name": "Progress Software MOVEit Transfer",
+    "slug": "progress-software-moveit-transfer",
+    "sectors": [
+      "finance",
+      "public-administration",
+      "information",
+      "education"
+    ],
+    "naics": [
+      "52",
+      "92",
+      "51",
+      "61"
+    ],
+    "countries": [
+      "US",
+      "GB",
+      "CA",
+      "DE"
+    ],
+    "annualRevenueUsd": null,
+    "employees": null
+  },
+  "actors": [
+    {
+      "id": "ACT-00070",
+      "name": "Clop",
+      "slug": "clop",
+      "aliases": [
+        "Cl0p"
+      ]
+    }
+  ],
+  "individuals": [],
+  "malware": [],
+  "products": [
+    {
+      "name": "Progress MOVEit Transfer",
+      "slug": "progress-moveit-transfer"
+    }
+  ],
+  "campaigns": [
+    {
+      "name": "Cl0p mass-exploitation campaign",
+      "slug": "cl0p-mass-exploitation-campaign"
+    }
+  ],
+  "thirdParties": [],
+  "supplyChain": {
+    "role": null,
+    "origins": [],
+    "downstream": [],
+    "downstreamTotal": 0,
+    "affected": []
+  },
+  "impact": {
+    "recordsAffected": 95000000,
+    "peopleAffected": 95000000,
+    "countBasis": "stated",
+    "lossUsd": 12150000000,
+    "ransomDemandedUsd": null,
+    "ransomPaidUsd": 100000000,
+    "downtimeHours": null
+  },
+  "vulnerabilities": [
+    "CVE-2023-34362",
+    "CVE-2023-35036",
+    "CVE-2023-35708"
+  ],
+  "techniques": [],
+  "indicators": [],
+  "timeline": [
+    {
+      "date": "2023-05-27",
+      "event": "Cl0p begins mass exploitation of CVE-2023-34362, an SQL injection zero-day in MOVEit Transfer."
+    },
+    {
+      "date": "2023-05-31",
+      "event": "Progress Software publishes an emergency advisory and patches."
+    },
+    {
+      "date": "2023-06-07",
+      "event": "CISA publishes advisory AA23-158A. Cl0p posts the first victims on its leak site."
+    },
+    {
+      "date": "2023-06-15",
+      "event": "British Airways, the BBC, and Boots disclose impact via Zellis (a UK payroll provider using MOVEit)."
+    },
+    {
+      "date": "2023-07-19",
+      "event": "Maximus, a U.S. federal services contractor, discloses breach of up to 11 million records."
+    },
+    {
+      "date": "2024-12-31",
+      "event": "Final victim count tops 2,700 organizations and ~95 million individuals worldwide."
+    }
+  ],
+  "references": [
+    "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-158a",
+    "https://www.progress.com/security/moveit-transfer-and-moveit-cloud-vulnerability",
+    "https://www.emsisoft.com/en/blog/45044/unpacking-the-moveit-breach-statistics-and-analysis/"
+  ],
+  "crosswalk": {
+    "cyberbreaches": "moveit-cl0p-2023"
+  },
+  "veris": {
+    "action": [
+      "hacking"
+    ],
+    "attribute": [],
+    "actor": {
+      "variety": "external",
+      "motive": "Unknown"
+    }
+  },
+  "license": "CC-BY-4.0"
+}

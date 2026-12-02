@@ -1,0 +1,175 @@
+{
+  "irf": "1.0",
+  "marking": "TLP:CLEAR",
+  "id": "INC-2026-00609",
+  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00609",
+  "state": "published",
+  "lang": "en",
+  "title": "NAIC confirms data breach after Oracle PeopleSoft zero-day exploited by ShinyHunters",
+  "summary": "The National Association of Insurance Commissioners disclosed on 23 June 2026 that attackers exploited an Oracle PeopleSoft zero-day to access part of its environment, and by 25 June the extortion group ShinyHunters had published the stolen data online, claiming more than 3.1 terabytes.",
+  "dates": {
+    "disclosed": "2026-06-23",
+    "occurred": "2026-05-27",
+    "confirmed": null,
+    "published": "2026-06-23T12:00:00.000Z",
+    "updated": "2026-11-30T21:00:56.289Z"
+  },
+  "claim": null,
+  "classification": {
+    "vector": "zero-day",
+    "impact": "data-theft",
+    "motive": "unknown",
+    "causes": [],
+    "confidence": "confirmed",
+    "actorType": "unknown",
+    "responseStatus": "contained"
+  },
+  "severity": {
+    "system": "ISS",
+    "version": "1.0",
+    "score": 1.4,
+    "base": 1.4,
+    "level": "low",
+    "unscored": null,
+    "parties": {
+      "people": 0,
+      "organisations": 1.4,
+      "society": 0
+    },
+    "harms": [
+      {
+        "party": "organisations",
+        "kind": "PRI",
+        "severity": 2
+      }
+    ],
+    "assurance": "C",
+    "supplemental": {
+      "AC": "U"
+    },
+    "rated": true,
+    "vector": "ISS:1.0/PB:N/PS:0/OB:L/OS:2/SB:N/SS:0/H:O-PRI2/AS:C/AC:U"
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": null,
+    "secrets": null,
+    "integrity": null,
+    "disrupted": null,
+    "safety": null,
+    "service": null,
+    "reach": null,
+    "downstreamOrgs": null
+  },
+  "victim": {
+    "id": "ORG-03345",
+    "name": "National Association of Insurance Commissioners",
+    "slug": "national-association-of-insurance-commissioners",
+    "sectors": [
+      "finance",
+      "public-administration"
+    ],
+    "naics": [
+      "52",
+      "92"
+    ],
+    "countries": [
+      "US"
+    ],
+    "annualRevenueUsd": null,
+    "employees": null
+  },
+  "actors": [
+    {
+      "id": "ACT-00173",
+      "name": "ShinyHunters",
+      "slug": "shinyhunters",
+      "externalIds": {
+        "misp": "d4fd0a30-15d4-4dfd-bf98-beff5fe34c33",
+        "malpedia": "ShinyHunters"
+      }
+    },
+    {
+      "id": "ACT-00238",
+      "name": "UNC6240",
+      "slug": "unc6240"
+    }
+  ],
+  "individuals": [],
+  "malware": [],
+  "products": [
+    {
+      "name": "Oracle PeopleSoft Enterprise PeopleTools",
+      "slug": "oracle-peoplesoft-enterprise-peopletools"
+    }
+  ],
+  "campaigns": [],
+  "thirdParties": [],
+  "supplyChain": {
+    "role": null,
+    "origins": [],
+    "downstream": [],
+    "downstreamTotal": 0,
+    "affected": []
+  },
+  "impact": {
+    "recordsAffected": null,
+    "peopleAffected": null,
+    "countBasis": "stated",
+    "lossUsd": null,
+    "ransomDemandedUsd": null,
+    "ransomPaidUsd": null,
+    "downtimeHours": null
+  },
+  "vulnerabilities": [
+    "CVE-2026-35273"
+  ],
+  "techniques": [],
+  "indicators": [],
+  "timeline": [
+    {
+      "date": "2026-05-27",
+      "event": "ShinyHunters begins exploiting an Oracle PeopleSoft zero-day (CVE-2026-35273) in a broad campaign that ultimately compromises more than 100 organizations."
+    },
+    {
+      "date": "2026-06-10",
+      "event": "Oracle releases an out-of-band emergency advisory and patch for CVE-2026-35273, a critical remote code execution flaw in PeopleSoft Enterprise PeopleTools."
+    },
+    {
+      "date": "2026-06-11",
+      "event": "NAIC identifies unauthorized access to a portion of its environment tied to the PeopleSoft exploitation."
+    },
+    {
+      "date": "2026-06-23",
+      "event": "NAIC publicly discloses the security incident, attributing it to the broad zero-day campaign."
+    },
+    {
+      "date": "2026-06-25",
+      "event": "NAIC confirms that data taken in the breach has been published online by ShinyHunters, which claims more than 3.1 TB and over 105,000 files."
+    }
+  ],
+  "references": [
+    "https://www.insurancejournal.com/news/national/2026/06/24/875119.htm",
+    "https://www.insurancejournal.com/news/national/2026/06/25/875334.htm",
+    "https://content.naic.org/about/security-update",
+    "https://cybernews.com/news/naic-breach-shinyhunters-3tb-insurance-systems-data/",
+    "https://www.scworld.com/brief/naic-confirms-cyberattack-after-shinyhunters-claims-3-1tb-data-theft",
+    "https://thehackernews.com/2026/06/shinyhunters-exploits-oracle-peoplesoft.html"
+  ],
+  "crosswalk": {
+    "cyberbreaches": "naic-2026-06-23"
+  },
+  "veris": {
+    "action": [
+      "hacking"
+    ],
+    "attribute": [
+      "confidentiality"
+    ],
+    "actor": {
+      "variety": "external",
+      "motive": "Unknown"
+    }
+  },
+  "license": "CC-BY-4.0"
+}

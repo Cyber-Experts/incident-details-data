@@ -1,0 +1,223 @@
+{
+  "irf": "1.0",
+  "marking": "TLP:CLEAR",
+  "id": "INC-2021-00053",
+  "url": "https://www.incidentdetails.com/en/incident/inc-2021-00053",
+  "state": "published",
+  "lang": "en",
+  "title": "HSE Ireland ransomware (Conti)",
+  "summary": "Conti ransomware paralysed Ireland's Health Service Executive, forcing cancellation of outpatient appointments nationwide for weeks. Conti released the decryptor for free; recovery still cost an estimated €100M+.",
+  "dates": {
+    "disclosed": "2021-05-14",
+    "occurred": "2021-03-18",
+    "confirmed": null,
+    "published": "2021-05-14T12:00:00.000Z",
+    "updated": "2026-11-28T09:35:24.384Z"
+  },
+  "claim": null,
+  "classification": {
+    "vector": "unknown",
+    "impact": "extortion",
+    "motive": "financial",
+    "causes": [],
+    "confidence": "confirmed",
+    "actorType": "criminal",
+    "responseStatus": "contained"
+  },
+  "severity": {
+    "system": "ISS",
+    "version": "1.0",
+    "score": 8.2,
+    "base": 8.2,
+    "level": "high",
+    "unscored": null,
+    "parties": {
+      "people": 4.9,
+      "organisations": 2.1,
+      "society": 5.6
+    },
+    "harms": [
+      {
+        "party": "people",
+        "kind": "FUN",
+        "severity": 3
+      },
+      {
+        "party": "people",
+        "kind": "PRI",
+        "severity": 3
+      },
+      {
+        "party": "organisations",
+        "kind": "FUN",
+        "severity": 3
+      },
+      {
+        "party": "organisations",
+        "kind": "PRO",
+        "severity": 2
+      },
+      {
+        "party": "society",
+        "kind": "FUN",
+        "severity": 3
+      }
+    ],
+    "assurance": "C",
+    "supplemental": {
+      "AC": "U",
+      "CO": "8"
+    },
+    "rated": true,
+    "vector": "ISS:1.0/PB:H/PS:3/OB:L/OS:3/SB:H/SS:3/H:P-FUN3+P-PRI3+O-FUN3+O-PRO2+S-FUN3/AS:C/AC:U/CO:8"
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "special",
+    "secrets": null,
+    "integrity": null,
+    "disrupted": null,
+    "safety": null,
+    "service": null,
+    "reach": null,
+    "downstreamOrgs": null
+  },
+  "victim": {
+    "id": "ORG-00760",
+    "name": "Health Service Executive (HSE) of Ireland",
+    "slug": "health-service-executive-hse-of-ireland",
+    "sectors": [
+      "healthcare"
+    ],
+    "naics": [
+      "62"
+    ],
+    "countries": [
+      "IE"
+    ],
+    "annualRevenueUsd": null,
+    "employees": null
+  },
+  "actors": [
+    {
+      "id": "ACT-00100",
+      "name": "Conti",
+      "slug": "conti"
+    },
+    {
+      "id": "ACT-00101",
+      "name": "WIZARD SPIDER",
+      "slug": "wizard-spider",
+      "aliases": [
+        "TEMP.MixMaster",
+        "GOLD BLACKBURN",
+        "FIN12",
+        "Periwinkle Tempest",
+        "DEV-0193",
+        "Storm-0193",
+        "Trickbot LLC",
+        "UNC2053",
+        "Pistachio Tempest",
+        "DEV-0237",
+        "Storm-0230"
+      ],
+      "externalIds": {
+        "misp": "bdf4fe4f-af8a-495f-a719-cf175cecda1f",
+        "malpedia": "WIZARD SPIDER"
+      }
+    }
+  ],
+  "individuals": [],
+  "malware": [],
+  "products": [],
+  "campaigns": [],
+  "thirdParties": [],
+  "supplyChain": {
+    "role": null,
+    "origins": [],
+    "downstream": [],
+    "downstreamTotal": 0,
+    "affected": []
+  },
+  "impact": {
+    "recordsAffected": 700000,
+    "peopleAffected": 80000,
+    "countBasis": "stated",
+    "lossUsd": 130000000,
+    "ransomDemandedUsd": 20000000,
+    "ransomPaidUsd": null,
+    "downtimeHours": 1440
+  },
+  "vulnerabilities": [],
+  "techniques": [],
+  "indicators": [],
+  "timeline": [
+    {
+      "date": "2021-03-18",
+      "event": "An HSE employee opens a malicious Excel attachment in a spearphishing email. Conti initial-access broker (TA551) drops a Cobalt Strike beacon."
+    },
+    {
+      "date": "2021-03-18",
+      "event": "Eight weeks of dwell time. Conti operators harvest domain credentials, move laterally across HSE's national network (which lacked segmentation between hospitals and central administration), and stage data exfiltration."
+    },
+    {
+      "date": "2021-05-13",
+      "event": "Approximately 700GB of HSE data exfiltrated to attacker-controlled infrastructure."
+    },
+    {
+      "date": "2021-05-14",
+      "event": "Conti detonates ransomware across HSE servers at ~4am local time. Hospitals begin discovering encrypted systems as staff arrive for morning shifts."
+    },
+    {
+      "date": "2021-05-14",
+      "event": "HSE makes the unprecedented decision to take all IT systems offline nationwide to prevent further propagation. Outpatient appointments cancelled nationally."
+    },
+    {
+      "date": "2021-05-15",
+      "event": "Conti demands $20M ransom. Irish Taoiseach Micheál Martin publicly refuses to pay."
+    },
+    {
+      "date": "2021-05-20",
+      "event": "Conti unexpectedly releases the decryption key for free, citing 'humanitarian reasons' after the U.S. and Irish governments publicly demand it."
+    },
+    {
+      "date": "2021-05-27",
+      "event": "Conti begins selectively leaking patient records to pressure HSE despite providing the decryptor."
+    },
+    {
+      "date": "2021-12-10",
+      "event": "PwC's independent review estimates the total impact at €100M+ in direct response and recovery."
+    },
+    {
+      "date": "2023-02-09",
+      "event": "U.S./U.K. OFAC jointly sanction Vitaly Kovalev ('Stern') and six other Conti / TrickBot operators."
+    }
+  ],
+  "references": [
+    "https://www.hse.ie/eng/services/publications/conti-cyber-attack-on-the-hse-full-report.pdf",
+    "https://www.bbc.com/news/world-europe-57184977",
+    "https://www.justice.gov/opa/pr/us-and-uk-disrupt-trickbot-malware",
+    "https://www.cpomagazine.com/cyber-security/irish-healthcare-system-requires-more-than-100-million-to-recover-from-the-conti-ransomware-attack/",
+    "https://www.paubox.com/blog/conti-ransomware-attack-irelands-healthcare-system-cost-100m",
+    "https://www.hhs.gov/sites/default/files/lessons-learned-hse-attack.pdf",
+    "https://en.wikipedia.org/wiki/Health_Service_Executive_ransomware_attack",
+    "https://krebsonsecurity.com/2021/12/inside-irelands-public-healthcare-ransomware-scare/"
+  ],
+  "crosswalk": {
+    "cyberbreaches": "hse-ireland-2021"
+  },
+  "veris": {
+    "action": [
+      "malware"
+    ],
+    "attribute": [
+      "availability",
+      "confidentiality"
+    ],
+    "actor": {
+      "variety": "external",
+      "motive": "Financial"
+    }
+  },
+  "license": "CC-BY-4.0"
+}

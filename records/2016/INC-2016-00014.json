@@ -1,0 +1,196 @@
+{
+  "irf": "1.0",
+  "marking": "TLP:CLEAR",
+  "id": "INC-2016-00014",
+  "url": "https://www.incidentdetails.com/en/incident/inc-2016-00014",
+  "state": "published",
+  "lang": "en",
+  "title": "Bangladesh Bank SWIFT heist",
+  "summary": "Lazarus operators sent fraudulent SWIFT instructions through the New York Fed to wire $951 million out of Bangladesh Bank's reserve account. A typo on one transfer stopped $850M; $81M still escaped to Philippine casinos.",
+  "dates": {
+    "disclosed": "2016-02-04",
+    "occurred": "2015-01-01",
+    "confirmed": null,
+    "published": "2016-02-04T12:00:00.000Z",
+    "updated": "2026-11-30T00:47:15.457Z"
+  },
+  "claim": null,
+  "classification": {
+    "vector": "phishing",
+    "impact": "data-theft",
+    "motive": "espionage",
+    "causes": [],
+    "confidence": "confirmed",
+    "actorType": "state",
+    "responseStatus": "unknown"
+  },
+  "severity": {
+    "system": "ISS",
+    "version": "1.0",
+    "score": 4.9,
+    "base": 4.9,
+    "level": "medium",
+    "unscored": null,
+    "parties": {
+      "people": 0,
+      "organisations": 2.1,
+      "society": 3.6
+    },
+    "harms": [
+      {
+        "party": "organisations",
+        "kind": "PRO",
+        "severity": 2
+      },
+      {
+        "party": "organisations",
+        "kind": "TRU",
+        "severity": 3
+      },
+      {
+        "party": "society",
+        "kind": "TRU",
+        "severity": 2
+      }
+    ],
+    "assurance": "C",
+    "supplemental": {
+      "AC": "U",
+      "CO": "7"
+    },
+    "rated": true,
+    "vector": "ISS:1.0/PB:N/PS:0/OB:L/OS:3/SB:H/SS:2/H:O-PRO2+O-TRU3+S-TRU2/AS:C/AC:U/CO:7"
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": null,
+    "secrets": null,
+    "integrity": null,
+    "disrupted": null,
+    "safety": null,
+    "service": null,
+    "reach": null,
+    "downstreamOrgs": null
+  },
+  "victim": {
+    "id": "ORG-00240",
+    "name": "Bangladesh Bank",
+    "slug": "bangladesh-bank",
+    "sectors": [
+      "finance"
+    ],
+    "naics": [
+      "52"
+    ],
+    "countries": [
+      "BD",
+      "PH",
+      "US"
+    ],
+    "annualRevenueUsd": null,
+    "employees": null
+  },
+  "actors": [
+    {
+      "id": "ACT-00020",
+      "name": "DPRK RGB",
+      "slug": "dprk-rgb"
+    },
+    {
+      "id": "ACT-00022",
+      "name": "Lazarus Group",
+      "slug": "lazarus-group",
+      "aliases": [
+        "APT38",
+        "Hidden Cobra",
+        "Zinc",
+        "TraderTraitor",
+        "Stardust Chollima"
+      ]
+    }
+  ],
+  "individuals": [],
+  "malware": [],
+  "products": [],
+  "campaigns": [
+    {
+      "name": "Lazarus cryptocurrency-theft programme",
+      "slug": "lazarus-cryptocurrency-theft-programme"
+    }
+  ],
+  "thirdParties": [],
+  "supplyChain": {
+    "role": null,
+    "origins": [],
+    "downstream": [],
+    "downstreamTotal": 0,
+    "affected": []
+  },
+  "impact": {
+    "recordsAffected": null,
+    "peopleAffected": null,
+    "countBasis": "stated",
+    "lossUsd": 81000000,
+    "ransomDemandedUsd": null,
+    "ransomPaidUsd": null,
+    "downtimeHours": null
+  },
+  "vulnerabilities": [],
+  "techniques": [],
+  "indicators": [],
+  "timeline": [
+    {
+      "date": "2015-01",
+      "event": "Lazarus operators establish persistence on Bangladesh Bank's SWIFT-connected workstations via spearphishing of bank employees."
+    },
+    {
+      "date": "2016-02-04",
+      "event": "Operators issue 35 SWIFT MT103 transfer instructions totalling $951 million from Bangladesh Bank's account at the Federal Reserve Bank of New York."
+    },
+    {
+      "date": "2016-02-05",
+      "event": "The New York Fed flags 30 of the transfers because the routing instructions misspell 'foundation' as 'fandation'. The remaining 5 transfers totalling $101M proceed."
+    },
+    {
+      "date": "2016-02-05",
+      "event": "Operators deploy malware (BANKSHOT / a custom SWIFT Alliance Access trojan) to delete the local SWIFT message confirmations, delaying detection by the bank."
+    },
+    {
+      "date": "2016-02-06",
+      "event": "Bangladesh Bank discovers the unauthorized transfers when the printer that auto-prints SWIFT confirmations fails to produce expected receipts."
+    },
+    {
+      "date": "2016-02-09",
+      "event": "$20M wired to Sri Lanka is recovered after a typo (Shalika Foundation → Shalika Fandation) triggers a manual review at Deutsche Bank."
+    },
+    {
+      "date": "2016-02-09",
+      "event": "Of $81M routed to RCBC Bank in the Philippines, ~$18M is recovered; the remainder is laundered through Philippine casinos and remains unaccounted for."
+    },
+    {
+      "date": "2018-09-06",
+      "event": "U.S. DOJ indictment of Lazarus operator Park Jin Hyok formalizes attribution to North Korea."
+    }
+  ],
+  "references": [
+    "https://www.justice.gov/opa/press-release/file/1092091/dl",
+    "https://www.bis.org/cpmi/publ/d170.pdf",
+    "https://www.reuters.com/investigates/special-report/cyber-heist-federal/"
+  ],
+  "crosswalk": {
+    "cyberbreaches": "bangladesh-bank-swift-2016"
+  },
+  "veris": {
+    "action": [
+      "social"
+    ],
+    "attribute": [
+      "confidentiality"
+    ],
+    "actor": {
+      "variety": "external",
+      "motive": "Espionage"
+    }
+  },
+  "license": "CC-BY-4.0"
+}

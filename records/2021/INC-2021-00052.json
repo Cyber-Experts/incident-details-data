@@ -1,0 +1,178 @@
+{
+  "irf": "1.0",
+  "marking": "TLP:CLEAR",
+  "id": "INC-2021-00052",
+  "url": "https://www.incidentdetails.com/en/incident/inc-2021-00052",
+  "state": "published",
+  "lang": "en",
+  "title": "Colonial Pipeline ransomware (DarkSide)",
+  "summary": "A reused VPN password let DarkSide encrypt Colonial Pipeline's billing systems. The operator shut down 5,500 miles of fuel pipeline for six days, paid $4.4M, and triggered a federal emergency.",
+  "dates": {
+    "disclosed": "2021-05-07",
+    "occurred": "2021-04-29",
+    "confirmed": null,
+    "published": "2021-05-07T12:00:00.000Z",
+    "updated": "2026-11-30T20:59:06.879Z"
+  },
+  "claim": null,
+  "classification": {
+    "vector": "credential-abuse",
+    "impact": "extortion",
+    "motive": "financial",
+    "causes": [],
+    "confidence": "confirmed",
+    "actorType": "criminal",
+    "responseStatus": "resolved"
+  },
+  "severity": {
+    "system": "ISS",
+    "version": "1.0",
+    "score": 7.3,
+    "base": 7.3,
+    "level": "high",
+    "unscored": null,
+    "parties": {
+      "people": 2.3,
+      "organisations": 2.1,
+      "society": 5.6
+    },
+    "harms": [
+      {
+        "party": "people",
+        "kind": "PRI",
+        "severity": 2
+      },
+      {
+        "party": "organisations",
+        "kind": "FUN",
+        "severity": 3
+      },
+      {
+        "party": "society",
+        "kind": "FUN",
+        "severity": 3
+      }
+    ],
+    "assurance": "C",
+    "supplemental": {
+      "AC": "U",
+      "CO": "6",
+      "RN": "P"
+    },
+    "rated": true,
+    "vector": "ISS:1.0/PB:M/PS:2/OB:L/OS:3/SB:H/SS:3/H:P-PRI2+O-FUN3+S-FUN3/AS:C/AC:U/CO:6/RN:P"
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials",
+    "secrets": null,
+    "integrity": null,
+    "disrupted": null,
+    "safety": null,
+    "service": null,
+    "reach": null,
+    "downstreamOrgs": null
+  },
+  "victim": {
+    "id": "ORG-00759",
+    "name": "Colonial Pipeline Company",
+    "slug": "colonial-pipeline-company",
+    "sectors": [
+      "utilities",
+      "transportation"
+    ],
+    "naics": [
+      "22",
+      "48-49"
+    ],
+    "countries": [
+      "US"
+    ],
+    "annualRevenueUsd": null,
+    "employees": null
+  },
+  "actors": [
+    {
+      "id": "ACT-00099",
+      "name": "DarkSide",
+      "slug": "darkside"
+    }
+  ],
+  "individuals": [],
+  "malware": [],
+  "products": [],
+  "campaigns": [],
+  "thirdParties": [],
+  "supplyChain": {
+    "role": null,
+    "origins": [],
+    "downstream": [],
+    "downstreamTotal": 0,
+    "affected": []
+  },
+  "impact": {
+    "recordsAffected": null,
+    "peopleAffected": null,
+    "countBasis": "stated",
+    "lossUsd": 4400000,
+    "ransomDemandedUsd": 4400000,
+    "ransomPaidUsd": 4400000,
+    "downtimeHours": 144
+  },
+  "vulnerabilities": [],
+  "techniques": [],
+  "indicators": [],
+  "timeline": [
+    {
+      "date": "2021-04-29",
+      "event": "DarkSide operators authenticate to a legacy Colonial Pipeline VPN account using a reused password. The account had no multi-factor authentication."
+    },
+    {
+      "date": "2021-05-06",
+      "event": "About 100 GB of corporate data is exfiltrated from Colonial's network."
+    },
+    {
+      "date": "2021-05-07",
+      "event": "Ransomware is deployed against billing and operational-support systems. Colonial proactively shuts down the pipeline."
+    },
+    {
+      "date": "2021-05-08",
+      "event": "Colonial pays a 75 BTC ransom (≈$4.4M) for a decryptor that proves too slow to use."
+    },
+    {
+      "date": "2021-05-09",
+      "event": "U.S. Department of Transportation issues a regional emergency declaration covering 17 states."
+    },
+    {
+      "date": "2021-05-12",
+      "event": "Pipeline operations resume after six days of shutdown."
+    },
+    {
+      "date": "2021-06-07",
+      "event": "The DOJ announces the seizure of 63.7 BTC (≈$2.3M) of the ransom payment."
+    }
+  ],
+  "references": [
+    "https://www.cisa.gov/news-events/cybersecurity-advisories/aa21-131a",
+    "https://www.justice.gov/opa/pr/department-justice-seizes-23-million-cryptocurrency-paid-ransomware-extortionists-darkside",
+    "https://www.bloomberg.com/news/articles/2021-06-04/hackers-breached-colonial-pipeline-using-compromised-password"
+  ],
+  "crosswalk": {
+    "cyberbreaches": "colonial-pipeline-2021"
+  },
+  "veris": {
+    "action": [
+      "hacking",
+      "malware"
+    ],
+    "attribute": [
+      "availability",
+      "confidentiality"
+    ],
+    "actor": {
+      "variety": "external",
+      "motive": "Financial"
+    }
+  },
+  "license": "CC-BY-4.0"
+}

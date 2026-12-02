@@ -1,0 +1,149 @@
+{
+  "irf": "1.0",
+  "marking": "TLP:CLEAR",
+  "id": "INC-2018-00043",
+  "url": "https://www.incidentdetails.com/en/incident/inc-2018-00043",
+  "state": "published",
+  "lang": "en",
+  "title": "Exactis data exposure",
+  "summary": "Data-marketing firm Exactis left a database of nearly 340 million detailed records on individuals and businesses exposed on a publicly accessible server with no firewall. Each record held up to 400 fields of personal profiling data, from contact details to children's ages, religion, and habits.",
+  "dates": {
+    "disclosed": "2018-06-27",
+    "occurred": "2018-06-01",
+    "confirmed": null,
+    "published": "2018-06-27T12:00:00.000Z",
+    "updated": "2026-11-30T20:58:55.402Z"
+  },
+  "claim": null,
+  "classification": {
+    "vector": "misconfiguration",
+    "impact": "data-theft",
+    "motive": "unknown",
+    "causes": [
+      "ICE-501"
+    ],
+    "confidence": "reported",
+    "actorType": "unknown",
+    "responseStatus": "resolved"
+  },
+  "severity": {
+    "system": "ISS",
+    "version": "1.0",
+    "score": 2.3,
+    "base": 2.5,
+    "level": "low",
+    "unscored": null,
+    "parties": {
+      "people": 2,
+      "organisations": 0.6,
+      "society": 0
+    },
+    "harms": [
+      {
+        "party": "people",
+        "kind": "PRI",
+        "severity": 1
+      }
+    ],
+    "assurance": "R",
+    "supplemental": {
+      "AC": "T"
+    },
+    "rated": true,
+    "vector": "ISS:1.0/PB:X/PS:1/OB:L/OS:U/SB:N/SS:0/H:P-PRI1/AS:R/AC:T"
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "special",
+    "secrets": null,
+    "integrity": null,
+    "disrupted": null,
+    "safety": null,
+    "service": null,
+    "reach": null,
+    "downstreamOrgs": null
+  },
+  "victim": {
+    "id": "ORG-00450",
+    "name": "Exactis LLC",
+    "slug": "exactis-llc",
+    "sectors": [
+      "information"
+    ],
+    "naics": [
+      "51"
+    ],
+    "countries": [
+      "US"
+    ],
+    "annualRevenueUsd": null,
+    "employees": null
+  },
+  "actors": [],
+  "individuals": [],
+  "malware": [],
+  "products": [],
+  "campaigns": [],
+  "thirdParties": [],
+  "supplyChain": {
+    "role": null,
+    "origins": [],
+    "downstream": [],
+    "downstreamTotal": 0,
+    "affected": []
+  },
+  "impact": {
+    "recordsAffected": 340000000,
+    "peopleAffected": 340000000,
+    "countBasis": "stated",
+    "lossUsd": null,
+    "ransomDemandedUsd": null,
+    "ransomPaidUsd": null,
+    "downtimeHours": null
+  },
+  "vulnerabilities": [],
+  "techniques": [],
+  "indicators": [],
+  "timeline": [
+    {
+      "date": "2018-06",
+      "event": "Security researcher Vinny Troia discovers an Exactis database openly accessible on a public server while scanning Shodan for exposed Elasticsearch instances."
+    },
+    {
+      "date": "2018-06",
+      "event": "Troia confirms the database holds close to 340 million records — roughly 230 million on consumers and 110 million on business contacts — and notifies Exactis and the FBI."
+    },
+    {
+      "date": "2018-06-27",
+      "event": "Wired publishes the first report on the exposure; Exactis secures the database and pulls it offline."
+    },
+    {
+      "date": "2018-07",
+      "event": "Class-action lawsuits are filed against Exactis over the exposure of sensitive personal data."
+    }
+  ],
+  "references": [
+    "https://www.wired.com/story/exactis-database-leak-340-million-records/",
+    "https://en.wikipedia.org/wiki/Exactis",
+    "https://haveibeenpwned.com/Breach/Exactis",
+    "https://www.databreachtoday.com/marketing-firm-exposes-340-million-records-on-us-consumers-a-11143",
+    "https://haveibeenpwned.com/PwnedWebsites#Exactis"
+  ],
+  "crosswalk": {
+    "hibp": "Exactis",
+    "cyberbreaches": "exactis-2018"
+  },
+  "veris": {
+    "action": [
+      "error"
+    ],
+    "attribute": [
+      "confidentiality"
+    ],
+    "actor": {
+      "variety": "external",
+      "motive": "Unknown"
+    }
+  },
+  "license": "CC-BY-4.0"
+}

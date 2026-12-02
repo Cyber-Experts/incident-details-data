@@ -1,0 +1,191 @@
+{
+  "irf": "1.0",
+  "marking": "TLP:CLEAR",
+  "id": "INC-2018-00052",
+  "url": "https://www.incidentdetails.com/en/incident/inc-2018-00052",
+  "state": "published",
+  "lang": "en",
+  "title": "SingHealth data breach",
+  "summary": "Chinese state-attributed actors exfiltrated personal and outpatient medication records on 1.5 million SingHealth patients — including Prime Minister Lee Hsien Loong — in Singapore's most serious cyber incident.",
+  "dates": {
+    "disclosed": "2018-07-20",
+    "occurred": "2017-08-01",
+    "confirmed": null,
+    "published": "2018-07-20T12:00:00.000Z",
+    "updated": "2026-11-28T06:02:32.907Z"
+  },
+  "claim": null,
+  "classification": {
+    "vector": "unknown",
+    "impact": "data-theft",
+    "motive": "espionage",
+    "causes": [],
+    "confidence": "reported",
+    "actorType": "state",
+    "responseStatus": "contained"
+  },
+  "severity": {
+    "system": "ISS",
+    "version": "1.0",
+    "score": 7.3,
+    "base": 8.1,
+    "level": "high",
+    "unscored": null,
+    "parties": {
+      "people": 4.9,
+      "organisations": 1.4,
+      "society": 5.6
+    },
+    "harms": [
+      {
+        "party": "people",
+        "kind": "PRI",
+        "severity": 3
+      },
+      {
+        "party": "organisations",
+        "kind": "SEC",
+        "severity": 2
+      },
+      {
+        "party": "society",
+        "kind": "SEC",
+        "severity": 3
+      }
+    ],
+    "assurance": "R",
+    "supplemental": {
+      "AC": "U",
+      "CO": "6"
+    },
+    "rated": true,
+    "vector": "ISS:1.0/PB:H/PS:3/OB:L/OS:2/SB:H/SS:3/H:P-PRI3+O-SEC2+S-SEC3/AS:R/AC:U/CO:6"
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "special",
+    "secrets": null,
+    "integrity": null,
+    "disrupted": null,
+    "safety": null,
+    "service": null,
+    "reach": null,
+    "downstreamOrgs": null
+  },
+  "victim": {
+    "id": "ORG-00459",
+    "name": "Singapore Health Services",
+    "slug": "singapore-health-services",
+    "sectors": [
+      "healthcare"
+    ],
+    "naics": [
+      "62"
+    ],
+    "countries": [
+      "SG"
+    ],
+    "stateAttributions": [
+      {
+        "country": "CN",
+        "certainty": "suspected"
+      }
+    ],
+    "annualRevenueUsd": null,
+    "employees": null
+  },
+  "actors": [
+    {
+      "id": "ACT-01226",
+      "name": "Whitefly",
+      "slug": "whitefly",
+      "externalIds": {
+        "misp": "943f490e-ac7f-40fe-b6f3-33e2623649d2",
+        "malpedia": "Whitefly"
+      }
+    }
+  ],
+  "individuals": [],
+  "malware": [],
+  "products": [],
+  "campaigns": [],
+  "thirdParties": [],
+  "supplyChain": {
+    "role": null,
+    "origins": [],
+    "downstream": [],
+    "downstreamTotal": 0,
+    "affected": []
+  },
+  "impact": {
+    "recordsAffected": 1500000,
+    "peopleAffected": 1500000,
+    "countBasis": "stated",
+    "lossUsd": 7500000,
+    "ransomDemandedUsd": null,
+    "ransomPaidUsd": null,
+    "downtimeHours": null
+  },
+  "vulnerabilities": [],
+  "techniques": [],
+  "indicators": [],
+  "timeline": [
+    {
+      "date": "2017-08",
+      "event": "Initial intrusion into SingHealth's Integrated Health Information Systems (IHiS) network via a compromised end-user workstation."
+    },
+    {
+      "date": "2017-12 / ",
+      "event": "Operators conduct reconnaissance, harvest credentials, and identify the Sunrise Clinical Manager (SCM) database used to store outpatient electronic medical records."
+    },
+    {
+      "date": "2018-06-27",
+      "event": "Operators begin querying the SCM database, focusing on the Prime Minister's medical record. Multiple targeted queries for PM Lee Hsien Loong's data are recovered from logs."
+    },
+    {
+      "date": "2018-07-04",
+      "event": "IHiS database administrator detects unusual queries and disables the compromised account."
+    },
+    {
+      "date": "2018-07-10",
+      "event": "IHiS confirms that data has been exfiltrated."
+    },
+    {
+      "date": "2018-07-20",
+      "event": "Ministry of Health publicly discloses the breach affecting 1.5 million patients, including PM Lee."
+    },
+    {
+      "date": "2018-07-24",
+      "event": "Singapore convenes a Committee of Inquiry (COI), chaired by retired senior judge Richard Magnus."
+    },
+    {
+      "date": "2019-01-10",
+      "event": "COI publishes 454-page final report identifying systemic failures and recommending personnel and process reforms."
+    },
+    {
+      "date": "2019-01-15",
+      "event": "IHiS fined SGD $750,000 and SingHealth SGD $250,000 by the Personal Data Protection Commission (PDPC) — at the time the largest PDPC fines on record."
+    }
+  ],
+  "references": [
+    "https://www.mci.gov.sg/coi-report",
+    "https://www.mha.gov.sg/mediaroom/press-releases/cyber-attack-on-singhealth-database",
+    "https://www.straitstimes.com/singapore/16-things-we-learnt-from-the-coi-report-on-singhealth-attack"
+  ],
+  "crosswalk": {
+    "cyberbreaches": "singhealth-2018"
+  },
+  "veris": {
+    "action": [
+      "unknown"
+    ],
+    "attribute": [
+      "confidentiality"
+    ],
+    "actor": {
+      "variety": "external",
+      "motive": "Espionage"
+    }
+  },
+  "license": "CC-BY-4.0"
+}

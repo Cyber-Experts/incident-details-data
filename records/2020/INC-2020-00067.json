@@ -1,0 +1,222 @@
+{
+  "irf": "1.0",
+  "marking": "TLP:CLEAR",
+  "id": "INC-2020-00067",
+  "url": "https://www.incidentdetails.com/en/incident/inc-2020-00067",
+  "state": "published",
+  "lang": "en",
+  "title": "Garmin WastedLocker ransomware (Evil Corp)",
+  "summary": "Evil Corp deployed the WastedLocker ransomware against Garmin, taking flyGarmin aviation services, Garmin Connect, and inReach satellite messaging offline for five days. Garmin paid an estimated $10M ransom despite OFAC sanctions on Evil Corp.",
+  "dates": {
+    "disclosed": "2020-07-23",
+    "occurred": "2020-06-01",
+    "confirmed": null,
+    "published": "2020-07-23T12:00:00.000Z",
+    "updated": "2026-11-30T20:59:03.185Z"
+  },
+  "claim": null,
+  "classification": {
+    "vector": "unknown",
+    "impact": "extortion",
+    "motive": "financial",
+    "causes": [],
+    "confidence": "confirmed",
+    "actorType": "criminal",
+    "responseStatus": "resolved"
+  },
+  "severity": {
+    "system": "ISS",
+    "version": "1.0",
+    "score": 2.5,
+    "base": 2.5,
+    "level": "low",
+    "unscored": null,
+    "parties": {
+      "people": 1.4,
+      "organisations": 1.4,
+      "society": 0
+    },
+    "harms": [
+      {
+        "party": "people",
+        "kind": "FUN",
+        "severity": 2
+      },
+      {
+        "party": "organisations",
+        "kind": "FUN",
+        "severity": 2
+      },
+      {
+        "party": "organisations",
+        "kind": "PRO",
+        "severity": 1
+      }
+    ],
+    "assurance": "C",
+    "supplemental": {
+      "AC": "U",
+      "CO": "7",
+      "RN": "P"
+    },
+    "rated": true,
+    "vector": "ISS:1.0/PB:U/PS:2/OB:L/OS:2/SB:N/SS:0/H:P-FUN2+O-FUN2+O-PRO1/AS:C/AC:U/CO:7/RN:P"
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": null,
+    "secrets": null,
+    "integrity": null,
+    "disrupted": null,
+    "safety": null,
+    "service": null,
+    "reach": null,
+    "downstreamOrgs": null
+  },
+  "victim": {
+    "id": "ORG-00658",
+    "name": "Garmin Ltd.",
+    "slug": "garmin-ltd",
+    "sectors": [
+      "information",
+      "transportation"
+    ],
+    "naics": [
+      "51",
+      "48-49"
+    ],
+    "countries": [
+      "US"
+    ],
+    "annualRevenueUsd": null,
+    "employees": null
+  },
+  "actors": [
+    {
+      "id": "ACT-00075",
+      "name": "Evil Corp",
+      "slug": "evil-corp",
+      "aliases": [
+        "GOLD DRAKE",
+        "INDRIK SPIDER",
+        "Manatee Tempest",
+        "DEV-0243",
+        "EvilCorp",
+        "UNC2165"
+      ],
+      "externalIds": {
+        "misp": "c30fbdc8-b66d-4242-a02a-e01946bc86d8",
+        "malpedia": "Evil Corp"
+      }
+    },
+    {
+      "id": "ACT-01014",
+      "name": "TA505",
+      "slug": "ta505",
+      "aliases": [
+        "SectorJ04",
+        "SectorJ04 Group",
+        "GRACEFUL SPIDER",
+        "GOLD TAHOE",
+        "Dudear",
+        "ATK103",
+        "Hive0065",
+        "CHIMBORAZO",
+        "Spandex Tempest",
+        "Lace Tempest",
+        "DEV-0950",
+        "FIN11",
+        "MONTY SPIDER"
+      ],
+      "externalIds": {
+        "misp": "03c80674-35f8-4fe0-be2b-226ed0fcd69f",
+        "mitre": "G0092",
+        "malpedia": "TA505"
+      }
+    }
+  ],
+  "individuals": [],
+  "malware": [],
+  "products": [],
+  "campaigns": [],
+  "thirdParties": [],
+  "supplyChain": {
+    "role": null,
+    "origins": [],
+    "downstream": [],
+    "downstreamTotal": 0,
+    "affected": []
+  },
+  "impact": {
+    "recordsAffected": null,
+    "peopleAffected": null,
+    "countBasis": "stated",
+    "lossUsd": 30000000,
+    "ransomDemandedUsd": 10000000,
+    "ransomPaidUsd": 10000000,
+    "downtimeHours": 120
+  },
+  "vulnerabilities": [],
+  "techniques": [],
+  "indicators": [],
+  "timeline": [
+    {
+      "date": "2020-06",
+      "event": "Evil Corp operators establish initial access on Garmin's network via SocGholish (FakeUpdates) social-engineering toolkit."
+    },
+    {
+      "date": "2020-06 / ",
+      "event": "Operators establish persistence with Cobalt Strike, escalate to domain admin via Mimikatz, and stage WastedLocker for deployment."
+    },
+    {
+      "date": "2020-07-23",
+      "event": "WastedLocker detonated across Garmin's environment. flyGarmin, Garmin Connect, inReach satellite messaging, and Garmin's customer call centres go offline simultaneously."
+    },
+    {
+      "date": "2020-07-23",
+      "event": "Pilots reliant on flyGarmin for aviation database updates lose the ability to receive current navigation, weather, and obstacle data — a flight-safety issue with no immediate workaround for many Garmin avionics customers."
+    },
+    {
+      "date": "2020-07-25",
+      "event": "Garmin publicly confirms 'systems outage' affecting most products and services. Refuses to call it a cyber attack."
+    },
+    {
+      "date": "2020-07-27",
+      "event": "Garmin acquires a decryption key — reportedly via a U.S. cybersecurity firm acting as intermediary."
+    },
+    {
+      "date": "2020-07-29",
+      "event": "Most Garmin services restored. Some products' database update lag persists for weeks."
+    },
+    {
+      "date": "2020-08-01",
+      "event": "Multiple press reports indicate Garmin paid Evil Corp approximately $10M for the decryptor, despite the December 2019 OFAC SDN designation of Evil Corp principals making such payment a U.S. sanctions violation."
+    },
+    {
+      "date": "2020-10-01",
+      "event": "U.S. Treasury OFAC issues advisory clarifying that ransom payments to designated entities are sanctions violations regardless of intermediary; advisory is widely interpreted as a direct response to the Garmin case."
+    }
+  ],
+  "references": [
+    "https://www.garmin.com/en-US/blog/general/our-recent-cyber-attack/",
+    "https://krebsonsecurity.com/2020/08/garmin-confirms-cyberattack-impact-on-customers/",
+    "https://home.treasury.gov/news/press-releases/sm845"
+  ],
+  "crosswalk": {
+    "cyberbreaches": "garmin-wastedlocker-2020"
+  },
+  "veris": {
+    "action": [
+      "malware"
+    ],
+    "attribute": [
+      "availability",
+      "confidentiality"
+    ],
+    "actor": {
+      "variety": "external",
+      "motive": "Financial"
+    }
+  },
+  "license": "CC-BY-4.0"
+}

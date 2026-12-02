@@ -1,0 +1,161 @@
+{
+  "irf": "1.0",
+  "marking": "TLP:CLEAR",
+  "id": "INC-2025-00076",
+  "url": "https://www.incidentdetails.com/en/incident/inc-2025-00076",
+  "state": "published",
+  "lang": "en",
+  "title": "Telefónica Hellcat infostealer-to-Jira breach (Spain, 2025)",
+  "summary": "Infostealer malware on the endpoints of 15+ Telefónica employees gave the Hellcat ransomware group credentials into the company's internal Jira ticketing system. Social-engineering escalated the access to SSH. The group did not extort — it publicly published 2.3 GB including 24,000 employee emails, 470,000 internal Jira tickets, and 5,000 internal documents.",
+  "dates": {
+    "disclosed": "2025-01-09",
+    "occurred": "2025-01-08",
+    "confirmed": null,
+    "published": "2025-01-09T12:00:00.000Z",
+    "updated": "2026-11-30T20:59:25.873Z"
+  },
+  "claim": null,
+  "classification": {
+    "vector": "unknown",
+    "impact": "data-theft",
+    "motive": "unknown",
+    "causes": [],
+    "confidence": "reported",
+    "actorType": "unknown",
+    "responseStatus": "contained"
+  },
+  "severity": {
+    "system": "ISS",
+    "version": "1.0",
+    "score": 3.2,
+    "base": 3.6,
+    "level": "low",
+    "unscored": null,
+    "parties": {
+      "people": 3.2,
+      "organisations": 0.6,
+      "society": 0
+    },
+    "harms": [
+      {
+        "party": "people",
+        "kind": "PRI",
+        "severity": 2
+      },
+      {
+        "party": "organisations",
+        "kind": "PRI",
+        "severity": 1
+      }
+    ],
+    "assurance": "R",
+    "supplemental": {
+      "AC": "U"
+    },
+    "rated": false,
+    "vector": "ISS:1.0/PB:H/PS:2/OB:L/OS:1/SB:U/SS:U/H:P-PRI2+O-PRI1/AS:R/AC:U"
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials",
+    "secrets": "internal",
+    "integrity": null,
+    "disrupted": null,
+    "safety": null,
+    "service": null,
+    "reach": null,
+    "downstreamOrgs": null
+  },
+  "victim": {
+    "id": "ORG-00374",
+    "name": "Telefónica",
+    "slug": "telefonica",
+    "sectors": [
+      "information"
+    ],
+    "naics": [
+      "51"
+    ],
+    "countries": [
+      "ES"
+    ],
+    "annualRevenueUsd": null,
+    "employees": null
+  },
+  "actors": [
+    {
+      "id": "ACT-00192",
+      "name": "Hellcat",
+      "slug": "hellcat"
+    }
+  ],
+  "individuals": [],
+  "malware": [],
+  "products": [],
+  "campaigns": [],
+  "thirdParties": [],
+  "supplyChain": {
+    "role": null,
+    "origins": [],
+    "downstream": [],
+    "downstreamTotal": 0,
+    "affected": []
+  },
+  "impact": {
+    "recordsAffected": 500000,
+    "peopleAffected": null,
+    "countBasis": "stated",
+    "lossUsd": null,
+    "ransomDemandedUsd": null,
+    "ransomPaidUsd": null,
+    "downtimeHours": null
+  },
+  "vulnerabilities": [],
+  "techniques": [],
+  "indicators": [],
+  "timeline": [
+    {
+      "date": "2024-2025-",
+      "event": "Infostealer malware (Lumma, Redline, Vidar family) infects the endpoints of 15+ Telefónica employees, capturing credentials including those for the internal Jira ticketing system."
+    },
+    {
+      "date": "2025-01-08",
+      "event": "Hellcat actors authenticate to Telefónica's internal Jira using harvested credentials and begin enumeration."
+    },
+    {
+      "date": "2025-01-09",
+      "event": "Attackers identify two Jira administrators, social-engineer them into revealing the correct server for SSH access, then brute-force SSH credentials to escalate."
+    },
+    {
+      "date": "2025-01-10",
+      "event": "Hellcat publishes 2.3 GB of stolen Telefónica data on a hacking forum without extortion attempt: ~24,000 employee names and emails, ~470,000 internal Jira tickets, ~5,000 internal documents."
+    },
+    {
+      "date": "2025-01",
+      "event": "Telefónica confirms the breach, attributes it to the Hellcat group, and confirms the Jira ticketing system as the compromised internal asset."
+    }
+  ],
+  "references": [
+    "https://hackread.com/hackers-breach-telefonica-network-leak-data-online/",
+    "https://dailysecurityreview.com/security-spotlight/telefonica-breach-exposes-20000-employees-data-and-jira-details-hellcat-ransomwares-infostealer-malware-at-play/",
+    "https://www.securityweek.com/infostealer-infections-lead-to-telefonica-internal-ticketing-system-breach/",
+    "https://www.darkreading.com/cyberattacks-data-breaches/telefonica-breach-exposes-jira-tickets-customer-data",
+    "https://www.infosecurity-magazine.com/news/hellcat-ransomware-humiliation/"
+  ],
+  "crosswalk": {
+    "cyberbreaches": "telefonica-hellcat-2025"
+  },
+  "veris": {
+    "action": [
+      "unknown"
+    ],
+    "attribute": [
+      "confidentiality"
+    ],
+    "actor": {
+      "variety": "external",
+      "motive": "Unknown"
+    }
+  },
+  "license": "CC-BY-4.0"
+}

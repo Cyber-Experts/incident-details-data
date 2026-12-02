@@ -1,0 +1,222 @@
+{
+  "irf": "1.0",
+  "marking": "TLP:CLEAR",
+  "id": "INC-2010-00003",
+  "url": "https://www.incidentdetails.com/en/incident/inc-2010-00003",
+  "state": "published",
+  "lang": "en",
+  "title": "Stuxnet (Operation Olympic Games)",
+  "summary": "U.S. and Israeli intelligence services jointly developed and deployed Stuxnet — the first widely-known cyber weapon to cause physical damage. The worm targeted Iran's Natanz uranium enrichment facility and destroyed approximately 1,000 IR-1 centrifuges over 2009–2010.",
+  "dates": {
+    "disclosed": "2010-06-17",
+    "occurred": "2009-01-01",
+    "confirmed": null,
+    "published": "2010-06-17T12:00:00.000Z",
+    "updated": "2026-11-30T20:58:34.902Z"
+  },
+  "claim": null,
+  "classification": {
+    "vector": "unknown",
+    "impact": "destruction",
+    "motive": "sabotage",
+    "causes": [],
+    "confidence": "reported",
+    "actorType": "unknown",
+    "responseStatus": "resolved"
+  },
+  "severity": {
+    "system": "ISS",
+    "version": "1.0",
+    "score": 5.9,
+    "base": 6.5,
+    "level": "medium",
+    "unscored": null,
+    "parties": {
+      "people": 0,
+      "organisations": 2.1,
+      "society": 5.6
+    },
+    "harms": [
+      {
+        "party": "organisations",
+        "kind": "FUN",
+        "severity": 3
+      },
+      {
+        "party": "organisations",
+        "kind": "PRO",
+        "severity": 3
+      },
+      {
+        "party": "society",
+        "kind": "SEC",
+        "severity": 3
+      }
+    ],
+    "assurance": "R",
+    "supplemental": {
+      "AC": "U",
+      "CO": "8"
+    },
+    "rated": true,
+    "vector": "ISS:1.0/PB:N/PS:0/OB:L/OS:3/SB:H/SS:3/H:O-FUN3+O-PRO3+S-SEC3/AS:R/AC:U/CO:8"
+  },
+  "harm": {
+    "data": null,
+    "sensitivity": null,
+    "secrets": null,
+    "integrity": "destroyed",
+    "disrupted": true,
+    "safety": null,
+    "service": null,
+    "reach": null,
+    "downstreamOrgs": null
+  },
+  "victim": {
+    "id": "ORG-00011",
+    "name": "Natanz uranium enrichment facility",
+    "slug": "natanz-uranium-enrichment-facility",
+    "sectors": [
+      "utilities",
+      "manufacturing",
+      "public-administration"
+    ],
+    "naics": [
+      "22",
+      "31-33",
+      "92"
+    ],
+    "countries": [
+      "IR"
+    ],
+    "annualRevenueUsd": null,
+    "employees": null
+  },
+  "actors": [
+    {
+      "id": "ACT-00536",
+      "name": "Equation Group",
+      "slug": "equation-group",
+      "aliases": [
+        "Tilded Team",
+        "EQGRP"
+      ],
+      "externalIds": {
+        "misp": "7036fb3d-86b7-4d9c-bc66-1e1ead8b7840",
+        "mitre": "G0020",
+        "malpedia": "Equation Group"
+      }
+    },
+    {
+      "id": "ACT-01179",
+      "name": "Unit 8200",
+      "slug": "unit-8200",
+      "aliases": [
+        "Duqu Group"
+      ],
+      "externalIds": {
+        "misp": "e9a6cbd7-ca27-4894-ae20-9d11c06fdc02",
+        "malpedia": "Unit 8200"
+      }
+    }
+  ],
+  "individuals": [],
+  "malware": [],
+  "products": [
+    {
+      "name": "Microsoft Windows",
+      "slug": "microsoft-windows"
+    }
+  ],
+  "campaigns": [
+    {
+      "name": "Operation Olympic Games",
+      "slug": "operation-olympic-games"
+    }
+  ],
+  "thirdParties": [],
+  "supplyChain": {
+    "role": null,
+    "origins": [],
+    "downstream": [],
+    "downstreamTotal": 0,
+    "affected": []
+  },
+  "impact": {
+    "recordsAffected": null,
+    "peopleAffected": null,
+    "countBasis": "stated",
+    "lossUsd": 100000000,
+    "ransomDemandedUsd": null,
+    "ransomPaidUsd": null,
+    "downtimeHours": null
+  },
+  "vulnerabilities": [
+    "CVE-2010-2568",
+    "CVE-2010-2729",
+    "CVE-2010-2772",
+    "CVE-2010-3338"
+  ],
+  "techniques": [],
+  "indicators": [],
+  "timeline": [
+    {
+      "date": "2005-2007",
+      "event": "U.S. NSA (Tailored Access Operations / Equation Group) and Israeli Unit 8200 begin joint development of a cyber capability to delay Iran's nuclear enrichment programme. Codename: 'Olympic Games' (later partial public name)."
+    },
+    {
+      "date": "2008-2009",
+      "event": "Early Stuxnet variants tested against a model centrifuge cascade in a U.S. or Israeli classified facility. The worm is engineered to recognise specific Siemens S7-315 PLCs controlling IR-1 centrifuges."
+    },
+    {
+      "date": "2009",
+      "event": "Stuxnet introduced into Natanz via compromised contractor laptops or USB drives. The air-gapped facility is reached via supply-chain infection of Siemens engineers and contractors."
+    },
+    {
+      "date": "2009-2010",
+      "event": "Stuxnet executes: subtly varies centrifuge rotor speeds outside operational parameters while reporting normal readings to operators. Approximately 1,000 IR-1 centrifuges destroyed over months without operators understanding the cause."
+    },
+    {
+      "date": "2010-06-17",
+      "event": "VirusBlokAda (a Belarussian antivirus firm) identifies a previously unknown worm propagating via USB drives. Initial reports describe it as 'Tmphider'."
+    },
+    {
+      "date": "2010-07-12",
+      "event": "Microsoft publishes MS10-046 (CVE-2010-2568) patching the .lnk-file zero-day Stuxnet uses for USB propagation."
+    },
+    {
+      "date": "2010-09-13",
+      "event": "Symantec and Kaspersky publish first detailed technical analyses. The worm's targeting of Siemens S7-315 PLCs with specific centrifuge-cascade parameters becomes public; the Iran-Natanz target is rapidly inferred."
+    },
+    {
+      "date": "2011-2012",
+      "event": "Multiple confirmed press reports (David Sanger, NYT; Kim Zetter, Wired) detail the joint U.S.-Israeli operation, codename 'Olympic Games', authorised by both Bush and Obama administrations."
+    },
+    {
+      "date": "2013-06",
+      "event": "Stuxnet variants and successor families (Duqu, Flame, Gauss) attributed to the same operational lineage. The Equation Group is publicly identified by Kaspersky in 2015 as the NSA-attributed cluster."
+    }
+  ],
+  "references": [
+    "https://www.nytimes.com/2012/06/01/world/middleeast/obama-ordered-wave-of-cyberattacks-against-iran.html",
+    "https://www.symantec.com/content/en/us/enterprise/media/security_response/whitepapers/w32_stuxnet_dossier.pdf",
+    "https://www.langner.com/wp-content/uploads/2017/03/to-kill-a-centrifuge.pdf"
+  ],
+  "crosswalk": {
+    "cyberbreaches": "stuxnet-2010"
+  },
+  "veris": {
+    "action": [
+      "malware"
+    ],
+    "attribute": [
+      "availability",
+      "integrity"
+    ],
+    "actor": {
+      "variety": "external",
+      "motive": "Grudge"
+    }
+  },
+  "license": "CC-BY-4.0"
+}

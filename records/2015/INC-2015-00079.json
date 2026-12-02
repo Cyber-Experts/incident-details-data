@@ -1,0 +1,201 @@
+{
+  "irf": "1.0",
+  "marking": "TLP:CLEAR",
+  "id": "INC-2015-00079",
+  "url": "https://www.incidentdetails.com/en/incident/inc-2015-00079",
+  "state": "published",
+  "lang": "en",
+  "title": "Ukraine power grid attack — Sandworm BlackEnergy (2015)",
+  "summary": "The Russia-linked Sandworm group used spear-phishing, BlackEnergy3, and KillDisk to remotely flip breakers at three Ukrainian regional electricity distribution companies, cutting power to approximately 230,000 customers for 1–6 hours. It is the first publicly acknowledged successful cyberattack on an electric power grid in history.",
+  "dates": {
+    "disclosed": "2015-12-23",
+    "occurred": null,
+    "confirmed": null,
+    "published": "2015-12-23T12:00:00.000Z",
+    "updated": "2026-11-30T20:58:44.744Z"
+  },
+  "claim": null,
+  "classification": {
+    "vector": "unknown",
+    "impact": "data-theft",
+    "motive": "espionage",
+    "causes": [],
+    "confidence": "confirmed",
+    "actorType": "state",
+    "responseStatus": "contained"
+  },
+  "severity": {
+    "system": "ISS",
+    "version": "1.0",
+    "score": 7,
+    "base": 7,
+    "level": "high",
+    "unscored": null,
+    "parties": {
+      "people": 1.4,
+      "organisations": 2,
+      "society": 5.6
+    },
+    "harms": [
+      {
+        "party": "people",
+        "kind": "FUN",
+        "severity": 1
+      },
+      {
+        "party": "organisations",
+        "kind": "FUN",
+        "severity": 2
+      },
+      {
+        "party": "organisations",
+        "kind": "SEC",
+        "severity": 2
+      },
+      {
+        "party": "society",
+        "kind": "FUN",
+        "severity": 2
+      },
+      {
+        "party": "society",
+        "kind": "SEC",
+        "severity": 3
+      }
+    ],
+    "assurance": "C",
+    "supplemental": {
+      "AC": "U"
+    },
+    "rated": true,
+    "vector": "ISS:1.0/PB:H/PS:1/OB:M/OS:2/SB:H/SS:3/H:P-FUN1+O-FUN2+O-SEC2+S-FUN2+S-SEC3/AS:C/AC:U"
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": null,
+    "secrets": null,
+    "integrity": null,
+    "disrupted": null,
+    "safety": null,
+    "service": null,
+    "reach": null,
+    "downstreamOrgs": null
+  },
+  "victim": {
+    "name": "Ukrainian regional electricity distribution companies",
+    "kind": "group",
+    "slug": null,
+    "sectors": [
+      "utilities",
+      "public-administration"
+    ],
+    "naics": [
+      "22",
+      "92"
+    ],
+    "countries": [
+      "UA"
+    ],
+    "annualRevenueUsd": null,
+    "employees": null
+  },
+  "actors": [
+    {
+      "id": "ACT-00900",
+      "name": "Sandworm",
+      "slug": "sandworm",
+      "aliases": [
+        "Quedagh",
+        "VOODOO BEAR",
+        "TEMP.Noble",
+        "IRON VIKING",
+        "ELECTRUM",
+        "TeleBots",
+        "IRIDIUM",
+        "Blue Echidna",
+        "FROZENBARENTS",
+        "UAC-0113",
+        "Seashell Blizzard",
+        "UAC-0082",
+        "APT44",
+        "BE2",
+        "PHANTOM",
+        "BlackEnergy Lite"
+      ],
+      "externalIds": {
+        "misp": "f512de42-f76b-40d2-9923-59e7dbdfec35",
+        "mitre": "G0034",
+        "malpedia": "Sandworm"
+      }
+    }
+  ],
+  "individuals": [],
+  "malware": [],
+  "products": [],
+  "campaigns": [],
+  "thirdParties": [],
+  "supplyChain": {
+    "role": null,
+    "origins": [],
+    "downstream": [],
+    "downstreamTotal": 0,
+    "affected": []
+  },
+  "impact": {
+    "recordsAffected": null,
+    "peopleAffected": 230000,
+    "countBasis": "stated",
+    "lossUsd": null,
+    "ransomDemandedUsd": null,
+    "ransomPaidUsd": null,
+    "downtimeHours": 6
+  },
+  "vulnerabilities": [],
+  "techniques": [],
+  "indicators": [],
+  "timeline": [
+    {
+      "date": "2015-pre-D",
+      "event": "Sandworm gains initial access to the IT networks of three Ukrainian oblenergos via spear-phishing emails carrying malicious Microsoft Office attachments laced with BlackEnergy3."
+    },
+    {
+      "date": "2015-12-23",
+      "event": "Attackers seize SCADA control at three regional electricity distribution companies and remotely open breakers at substations in Ivano-Frankivsk, Chernivtsi, and Kyiv oblasts. Approximately 225,000–230,000 customers lose power for 1–6 hours."
+    },
+    {
+      "date": "2015-12-23",
+      "event": "The attackers deploy KillDisk to wipe industrial workstations, destroy serial-to-Ethernet converters at substations, disable UPSes, and flood operator phone lines with TDoS calls to delay incident response."
+    },
+    {
+      "date": "2016-02-25",
+      "event": "CISA publishes the formal alert (IR-ALERT-H-16-056-01) confirming the attack on Ukraine's grid."
+    },
+    {
+      "date": "2016-03",
+      "event": "SANS and the Electricity ISAC publish the detailed post-incident analysis; the operation is publicly attributed to Sandworm."
+    }
+  ],
+  "references": [
+    "https://en.wikipedia.org/wiki/2015_Ukraine_power_grid_hack",
+    "https://www.cisa.gov/news-events/ics-alerts/ir-alert-h-16-056-01",
+    "https://attack.mitre.org/campaigns/C0028/",
+    "https://nsarchive.gwu.edu/sites/default/files/documents/3891751/SANS-and-Electricity-Information-Sharing-and.pdf",
+    "https://cloud.google.com/blog/topics/threat-intelligence/ukraine-and-sandworm-team"
+  ],
+  "crosswalk": {
+    "cyberbreaches": "ukraine-power-grid-2015"
+  },
+  "veris": {
+    "action": [
+      "unknown"
+    ],
+    "attribute": [
+      "confidentiality"
+    ],
+    "actor": {
+      "variety": "external",
+      "motive": "Espionage"
+    }
+  },
+  "license": "CC-BY-4.0"
+}

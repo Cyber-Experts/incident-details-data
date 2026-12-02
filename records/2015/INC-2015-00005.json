@@ -1,0 +1,208 @@
+{
+  "irf": "1.0",
+  "marking": "TLP:CLEAR",
+  "id": "INC-2015-00005",
+  "url": "https://www.incidentdetails.com/en/incident/inc-2015-00005",
+  "state": "published",
+  "lang": "en",
+  "title": "Anthem Inc. data breach",
+  "summary": "Chinese state-attributed actors exfiltrated personal data on 78.8 million current and former Anthem health insurance customers — at the time the largest healthcare-sector breach in U.S. history.",
+  "dates": {
+    "disclosed": "2015-02-04",
+    "occurred": "2014-04-01",
+    "confirmed": "2015-02-13",
+    "published": "2015-02-04T12:00:00.000Z",
+    "updated": "2026-11-30T00:47:15.427Z"
+  },
+  "claim": null,
+  "classification": {
+    "vector": "credential-abuse",
+    "impact": "data-theft",
+    "motive": "espionage",
+    "causes": [],
+    "confidence": "confirmed",
+    "actorType": "state",
+    "responseStatus": "resolved"
+  },
+  "severity": {
+    "system": "ISS",
+    "version": "1.0",
+    "score": 6.2,
+    "base": 6.2,
+    "level": "medium",
+    "unscored": null,
+    "parties": {
+      "people": 6,
+      "organisations": 0.6,
+      "society": 0
+    },
+    "harms": [
+      {
+        "party": "people",
+        "kind": "PRI",
+        "severity": 3
+      },
+      {
+        "party": "organisations",
+        "kind": "PRO",
+        "severity": 1
+      }
+    ],
+    "assurance": "C",
+    "supplemental": {
+      "AC": "U",
+      "CO": "8"
+    },
+    "rated": true,
+    "vector": "ISS:1.0/PB:V/PS:3/OB:L/OS:1/SB:N/SS:0/H:P-PRI3+O-PRO1/AS:C/AC:U/CO:8"
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "special",
+    "secrets": null,
+    "integrity": null,
+    "disrupted": null,
+    "safety": null,
+    "service": null,
+    "reach": null,
+    "downstreamOrgs": null
+  },
+  "victim": {
+    "id": "ORG-00150",
+    "name": "Anthem Inc.",
+    "slug": "anthem-inc",
+    "sectors": [
+      "healthcare",
+      "finance"
+    ],
+    "naics": [
+      "62",
+      "52"
+    ],
+    "countries": [
+      "US"
+    ],
+    "stateAttributions": [
+      {
+        "country": "CN",
+        "certainty": "stated"
+      }
+    ],
+    "annualRevenueUsd": null,
+    "employees": null
+  },
+  "actors": [
+    {
+      "id": "ACT-00305",
+      "name": "APT19",
+      "slug": "apt19",
+      "aliases": [
+        "DEEP PANDA",
+        "Codoso",
+        "WebMasters",
+        "KungFu Kittens",
+        "Black Vine",
+        "TEMP.Avengers",
+        "Group 13",
+        "PinkPanther",
+        "Shell Crew",
+        "BRONZE FIRESTONE",
+        "Pupa",
+        "Sunshop Group",
+        "Checkered Typhoon"
+      ],
+      "externalIds": {
+        "misp": "066d25c1-71bd-4bd4-8ca7-edbba00063f4",
+        "mitre": "G0009",
+        "malpedia": "APT19"
+      }
+    }
+  ],
+  "individuals": [],
+  "malware": [],
+  "products": [],
+  "campaigns": [
+    {
+      "name": "Chinese 'Big Four' PII collection campaign",
+      "slug": "chinese-big-four-pii-collection-campaign"
+    }
+  ],
+  "thirdParties": [],
+  "supplyChain": {
+    "role": null,
+    "origins": [],
+    "downstream": [],
+    "downstreamTotal": 0,
+    "affected": []
+  },
+  "impact": {
+    "recordsAffected": 78800000,
+    "peopleAffected": 78800000,
+    "countBasis": "stated",
+    "lossUsd": 260000000,
+    "ransomDemandedUsd": null,
+    "ransomPaidUsd": null,
+    "downtimeHours": null
+  },
+  "vulnerabilities": [
+    "CVE-2014-3566"
+  ],
+  "techniques": [],
+  "indicators": [],
+  "timeline": [
+    {
+      "date": "2014-04",
+      "event": "Initial intrusion via spearphishing of an Anthem subsidiary IT administrator. Stolen credentials grant access to Anthem's enterprise data warehouse."
+    },
+    {
+      "date": "2014-12-10",
+      "event": "Operators begin bulk queries against Anthem's enterprise data warehouse, exfiltrating customer PII at high rate."
+    },
+    {
+      "date": "2015-01-27",
+      "event": "Anthem database administrator notices unusual queries running under their own credentials and reports the activity."
+    },
+    {
+      "date": "2015-02-04",
+      "event": "Anthem publicly discloses the breach affecting 78.8 million current and former members."
+    },
+    {
+      "date": "2015-02-27",
+      "event": "FireEye / Mandiant publicly attributes the operation to Chinese state actors (cluster Black Vine)."
+    },
+    {
+      "date": "2017-06-23",
+      "event": "Anthem settles class action for $115 million — largest U.S. data-breach class settlement at the time."
+    },
+    {
+      "date": "2018-10-15",
+      "event": "Anthem agrees to $16M HHS Office for Civil Rights HIPAA settlement — largest HIPAA penalty in U.S. history."
+    },
+    {
+      "date": "2019-05-09",
+      "event": "U.S. DOJ indicts Fujie Wang and a co-conspirator (named only as 'John Doe') for the Anthem intrusion plus three other corporate breaches between 2014 and 2015."
+    }
+  ],
+  "references": [
+    "https://www.justice.gov/opa/pr/member-sophisticated-china-based-hacking-group-indicted-series-computer-intrusions-including",
+    "https://oag.ca.gov/system/files/attachments/press_releases/AVC%20Anthem%20Final.pdf",
+    "https://www.ftc.gov/news-events/news/press-releases/2018/10/anthem-pay-115-million-largest-data-breach-settlement-history",
+    "https://oag.ca.gov/privacy/databreach/list"
+  ],
+  "crosswalk": {
+    "cyberbreaches": "anthem-2015"
+  },
+  "veris": {
+    "action": [
+      "hacking"
+    ],
+    "attribute": [
+      "confidentiality"
+    ],
+    "actor": {
+      "variety": "external",
+      "motive": "Espionage"
+    }
+  },
+  "license": "CC-BY-4.0"
+}

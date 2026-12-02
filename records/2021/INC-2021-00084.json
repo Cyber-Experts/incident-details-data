@@ -1,0 +1,185 @@
+{
+  "irf": "1.0",
+  "marking": "TLP:CLEAR",
+  "id": "INC-2021-00084",
+  "url": "https://www.incidentdetails.com/en/incident/inc-2021-00084",
+  "state": "published",
+  "lang": "en",
+  "title": "T-Mobile US data breach (Binns)",
+  "summary": "A 21-year-old American living in Turkey, John Binns, claimed to have hacked T-Mobile via an exposed GGSN router and exfiltrated personal data on 76.6 million current, former, and prospective customers.",
+  "dates": {
+    "disclosed": "2021-08-15",
+    "occurred": "2021-07-19",
+    "confirmed": null,
+    "published": "2021-08-15T12:00:00.000Z",
+    "updated": "2026-11-30T20:59:08.092Z"
+  },
+  "claim": null,
+  "classification": {
+    "vector": "unknown",
+    "impact": "data-theft",
+    "motive": "unknown",
+    "causes": [],
+    "confidence": "reported",
+    "actorType": "lone-individual",
+    "responseStatus": "resolved"
+  },
+  "severity": {
+    "system": "ISS",
+    "version": "1.0",
+    "score": 2.3,
+    "base": 2.6,
+    "level": "low",
+    "unscored": null,
+    "parties": {
+      "people": 2.1,
+      "organisations": 0.6,
+      "society": 0
+    },
+    "harms": [
+      {
+        "party": "people",
+        "kind": "PRI",
+        "severity": 3
+      },
+      {
+        "party": "organisations",
+        "kind": "PRO",
+        "severity": 1
+      }
+    ],
+    "assurance": "R",
+    "supplemental": {
+      "AC": "U",
+      "CN": "V",
+      "CO": "8"
+    },
+    "rated": true,
+    "vector": "ISS:1.0/PB:U/PS:3/OB:L/OS:1/SB:N/SS:0/H:P-PRI3+O-PRO1/AS:R/AC:U/CN:V/CO:8"
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic",
+    "secrets": null,
+    "integrity": null,
+    "disrupted": null,
+    "safety": null,
+    "service": null,
+    "reach": null,
+    "downstreamOrgs": null
+  },
+  "victim": {
+    "id": "ORG-00789",
+    "name": "T-Mobile US",
+    "slug": "t-mobile-us",
+    "sectors": [
+      "information"
+    ],
+    "naics": [
+      "51"
+    ],
+    "countries": [
+      "US"
+    ],
+    "annualRevenueUsd": null,
+    "employees": null
+  },
+  "actors": [
+    {
+      "id": "ACT-00173",
+      "name": "ShinyHunters",
+      "slug": "shinyhunters",
+      "externalIds": {
+        "misp": "d4fd0a30-15d4-4dfd-bf98-beff5fe34c33",
+        "malpedia": "ShinyHunters"
+      }
+    }
+  ],
+  "individuals": [],
+  "malware": [],
+  "products": [],
+  "campaigns": [],
+  "thirdParties": [],
+  "supplyChain": {
+    "role": null,
+    "origins": [],
+    "downstream": [],
+    "downstreamTotal": 0,
+    "affected": []
+  },
+  "impact": {
+    "recordsAffected": 76600000,
+    "peopleAffected": 76600000,
+    "countBasis": "claimed",
+    "lossUsd": 500000000,
+    "ransomDemandedUsd": 270000,
+    "ransomPaidUsd": null,
+    "downtimeHours": null
+  },
+  "vulnerabilities": [],
+  "techniques": [],
+  "indicators": [],
+  "timeline": [
+    {
+      "date": "2021-07-19",
+      "event": "John Binns identifies an exposed GGSN (Gateway GPRS Support Node) router on T-Mobile's infrastructure, accessible from the public internet without authentication."
+    },
+    {
+      "date": "2021-07-19",
+      "event": "Binns pivots from the GGSN into T-Mobile's internal Oracle databases and exfiltrates customer records over approximately 27 days."
+    },
+    {
+      "date": "2021-08-13",
+      "event": "Listings appear on a criminal forum offering 30 million T-Mobile customer records (incl. SSNs, drivers' licenses, IMEIs) for 6 BTC (~$270K)."
+    },
+    {
+      "date": "2021-08-15",
+      "event": "T-Mobile publicly confirms the breach. Initial scope: 47.8M records."
+    },
+    {
+      "date": "2021-08-26",
+      "event": "Binns gives an interview to The Wall Street Journal identifying himself by name and location (Turkey), describing T-Mobile's security as 'awful'."
+    },
+    {
+      "date": "2021-08-27",
+      "event": "T-Mobile revises disclosure: 54.6M total affected. Investigation continues."
+    },
+    {
+      "date": "2021-09-13",
+      "event": "T-Mobile expands again: 76.6M current, former, and prospective customers affected."
+    },
+    {
+      "date": "2022-07-22",
+      "event": "$350M class action settlement preliminarily approved."
+    },
+    {
+      "date": "2023-04-19",
+      "event": "T-Mobile US discloses a second, separate breach affecting 37M postpaid customers via API abuse (Jan 2023)."
+    },
+    {
+      "date": "2024-09-30",
+      "event": "FCC fines T-Mobile $15.75M and orders $15.75M in cybersecurity investment, citing this and subsequent T-Mobile incidents."
+    }
+  ],
+  "references": [
+    "https://www.t-mobile.com/news/network/cyberattack-against-tmobile-and-our-customers",
+    "https://www.wsj.com/articles/t-mobile-hacker-who-stole-data-on-50-million-customers-the-carriers-security-is-awful-11629985105",
+    "https://www.fcc.gov/document/fcc-settles-investigations-major-data-breach-tmobile"
+  ],
+  "crosswalk": {
+    "cyberbreaches": "tmobile-2021"
+  },
+  "veris": {
+    "action": [
+      "unknown"
+    ],
+    "attribute": [
+      "confidentiality"
+    ],
+    "actor": {
+      "variety": "external",
+      "motive": "Unknown"
+    }
+  },
+  "license": "CC-BY-4.0"
+}

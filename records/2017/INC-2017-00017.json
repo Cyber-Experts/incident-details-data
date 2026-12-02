@@ -1,0 +1,160 @@
+{
+  "irf": "1.0",
+  "marking": "TLP:CLEAR",
+  "id": "INC-2017-00017",
+  "url": "https://www.incidentdetails.com/en/incident/inc-2017-00017",
+  "state": "published",
+  "lang": "en",
+  "title": "Cloudflare \"Cloudbleed\" memory leak",
+  "summary": "A buffer-overflow bug in Cloudflare's edge servers caused them to leak adjacent chunks of memory — including passwords, cookies, and private messages from other customers — into web pages, where some were cached by search engines. The flaw was active for months before Google's Project Zero discovered it.",
+  "dates": {
+    "disclosed": "2017-02-23",
+    "occurred": "2016-09-22",
+    "confirmed": null,
+    "published": "2017-02-23T12:00:00.000Z",
+    "updated": "2026-11-30T20:58:51.381Z"
+  },
+  "claim": null,
+  "classification": {
+    "vector": "vulnerability-exploit",
+    "impact": "data-theft",
+    "motive": "unknown",
+    "causes": [],
+    "confidence": "reported",
+    "actorType": "unknown",
+    "responseStatus": "resolved"
+  },
+  "severity": {
+    "system": "ISS",
+    "version": "1.0",
+    "score": 1.7,
+    "base": 1.9,
+    "level": "low",
+    "unscored": null,
+    "parties": {
+      "people": 1.4,
+      "organisations": 0.6,
+      "society": 0
+    },
+    "harms": [
+      {
+        "party": "people",
+        "kind": "PRI",
+        "severity": 2
+      }
+    ],
+    "assurance": "R",
+    "supplemental": {
+      "AC": "U"
+    },
+    "rated": false,
+    "vector": "ISS:1.0/PB:U/PS:2/OB:L/OS:U/SB:U/SS:U/H:P-PRI2/AS:R/AC:U"
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials",
+    "secrets": null,
+    "integrity": null,
+    "disrupted": null,
+    "safety": null,
+    "service": null,
+    "reach": null,
+    "downstreamOrgs": null
+  },
+  "victim": {
+    "id": "ORG-00358",
+    "name": "Cloudflare, Inc.",
+    "slug": "cloudflare-inc",
+    "sectors": [
+      "information"
+    ],
+    "naics": [
+      "51"
+    ],
+    "countries": [
+      "US"
+    ],
+    "annualRevenueUsd": null,
+    "employees": null
+  },
+  "actors": [],
+  "individuals": [],
+  "malware": [],
+  "products": [
+    {
+      "name": "OpenSSL",
+      "slug": "openssl"
+    }
+  ],
+  "campaigns": [],
+  "thirdParties": [],
+  "supplyChain": {
+    "role": null,
+    "origins": [],
+    "downstream": [],
+    "downstreamTotal": 0,
+    "affected": []
+  },
+  "impact": {
+    "recordsAffected": null,
+    "peopleAffected": null,
+    "countBasis": "stated",
+    "lossUsd": null,
+    "ransomDemandedUsd": null,
+    "ransomPaidUsd": null,
+    "downtimeHours": null
+  },
+  "vulnerabilities": [
+    "CVE-2014-0160"
+  ],
+  "techniques": [],
+  "indicators": [],
+  "timeline": [
+    {
+      "date": "2016-09-22",
+      "event": "The buffer-overrun bug becomes potentially exploitable — the earliest date from which Cloudflare's edge servers could have leaked memory."
+    },
+    {
+      "date": "2017-02-13",
+      "event": "A new feature (Automatic HTTP Rewrites) using the cf-html parser sharply increases the rate of memory leakage; the period of greatest impact begins."
+    },
+    {
+      "date": "2017-02-17",
+      "event": "Tavis Ormandy of Google's Project Zero notices corrupted, sensitive data in web responses while fuzzing, traces it to Cloudflare, and reports it. Cloudflare disables the affected features within hours."
+    },
+    {
+      "date": "2017-02-18",
+      "event": "Cloudflare globally disables the three features responsible (email obfuscation, Server-Side Excludes, Automatic HTTPS Rewrites); the peak leakage period ends."
+    },
+    {
+      "date": "2017-02-23",
+      "event": "Cloudflare publishes its public incident report, coining the bug's nickname 'Cloudbleed.'"
+    },
+    {
+      "date": "2017-03-01",
+      "event": "Cloudflare and search providers complete a sweep to purge leaked, cached data; investigators report no evidence of malicious exploitation."
+    }
+  ],
+  "references": [
+    "https://blog.cloudflare.com/incident-report-on-memory-leak-caused-by-cloudflare-parser-bug/",
+    "https://en.wikipedia.org/wiki/Cloudbleed",
+    "https://bugs.chromium.org/p/project-zero/issues/detail?id=1139",
+    "https://www.rapid7.com/blog/post/2017/02/24/cloudflare-data-leakage-or-dare-i-saycloudbleed/"
+  ],
+  "crosswalk": {
+    "cyberbreaches": "cloudbleed-2017"
+  },
+  "veris": {
+    "action": [
+      "hacking"
+    ],
+    "attribute": [
+      "confidentiality"
+    ],
+    "actor": {
+      "variety": "external",
+      "motive": "Unknown"
+    }
+  },
+  "license": "CC-BY-4.0"
+}

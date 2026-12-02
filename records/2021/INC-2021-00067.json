@@ -1,0 +1,224 @@
+{
+  "irf": "1.0",
+  "marking": "TLP:CLEAR",
+  "id": "INC-2021-00067",
+  "url": "https://www.incidentdetails.com/en/incident/inc-2021-00067",
+  "state": "published",
+  "lang": "en",
+  "title": "Kaseya VSA supply-chain ransomware (REvil)",
+  "summary": "REvil affiliates exploited a SQL injection zero-day in Kaseya's VSA remote-management platform to push ransomware to ~60 MSPs and through them to ~1,500 downstream organisations. The largest supply-chain ransomware attack on record.",
+  "dates": {
+    "disclosed": "2021-07-02",
+    "occurred": "2021-04-01",
+    "confirmed": null,
+    "published": "2021-07-02T12:00:00.000Z",
+    "updated": "2026-12-02T16:11:57.614Z"
+  },
+  "claim": null,
+  "classification": {
+    "vector": "supply-chain",
+    "impact": "extortion",
+    "motive": "unknown",
+    "causes": [
+      "ICE-402"
+    ],
+    "confidence": "confirmed",
+    "actorType": "unknown",
+    "responseStatus": "contained"
+  },
+  "severity": {
+    "system": "ISS",
+    "version": "1.0",
+    "score": 7,
+    "base": 7,
+    "level": "high",
+    "unscored": null,
+    "parties": {
+      "people": 0,
+      "organisations": 7,
+      "society": 0
+    },
+    "harms": [
+      {
+        "party": "organisations",
+        "kind": "FUN",
+        "severity": 3
+      }
+    ],
+    "assurance": "C",
+    "supplemental": {
+      "AC": "A",
+      "CO": "8",
+      "SP": "O"
+    },
+    "rated": true,
+    "vector": "ISS:1.0/PB:U/PS:U/OB:X/OS:3/SB:N/SS:0/H:O-FUN3/AS:C/AC:A/CO:8/SP:O"
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": null,
+    "secrets": null,
+    "integrity": null,
+    "disrupted": null,
+    "safety": null,
+    "service": null,
+    "reach": null,
+    "downstreamOrgs": null
+  },
+  "victim": {
+    "name": "Kaseya VSA customers",
+    "kind": "group",
+    "slug": null,
+    "sectors": [
+      "information",
+      "retail",
+      "manufacturing"
+    ],
+    "naics": [
+      "51",
+      "44-45",
+      "31-33"
+    ],
+    "countries": [
+      "US",
+      "SE",
+      "DE",
+      "GB"
+    ],
+    "sameEvent": [
+      "INC-2021-00068"
+    ],
+    "annualRevenueUsd": null,
+    "employees": null
+  },
+  "actors": [
+    {
+      "id": "ACT-00072",
+      "name": "REvil",
+      "slug": "revil",
+      "aliases": [
+        "Sodinokibi"
+      ]
+    }
+  ],
+  "individuals": [
+    {
+      "id": "ACT-01267",
+      "name": "Yaroslav Vasinskyi",
+      "slug": "yaroslav-vasinskyi",
+      "aliases": [
+        "Robotnik",
+        "Yaroslav Vasinskiy"
+      ]
+    }
+  ],
+  "malware": [],
+  "products": [
+    {
+      "name": "Kaseya Virtual System/Server Administrator (VSA)",
+      "slug": "kaseya-virtual-system-server-administrator-vsa"
+    }
+  ],
+  "campaigns": [],
+  "thirdParties": [
+    {
+      "id": "ORG-03633",
+      "name": "Kaseya",
+      "slug": "kaseya",
+      "externalIds": {
+        "lei": "254900MISXMLRZ63NH46",
+        "wikidata": "Q107420131"
+      }
+    }
+  ],
+  "supplyChain": {
+    "role": "origin",
+    "origins": [],
+    "downstream": [
+      "INC-2021-00068"
+    ],
+    "downstreamTotal": 1,
+    "affected": []
+  },
+  "impact": {
+    "recordsAffected": null,
+    "peopleAffected": null,
+    "countBasis": "stated",
+    "lossUsd": 200000000,
+    "ransomDemandedUsd": 70000000,
+    "ransomPaidUsd": null,
+    "downtimeHours": 168
+  },
+  "vulnerabilities": [
+    "CVE-2021-30116",
+    "CVE-2021-30117",
+    "CVE-2021-30118"
+  ],
+  "techniques": [],
+  "indicators": [],
+  "timeline": [
+    {
+      "date": "2021-04-01",
+      "event": "Dutch Institute for Vulnerability Disclosure (DIVD) discovers CVE-2021-30116 and CVE-2021-30117 in Kaseya VSA and privately reports them to Kaseya."
+    },
+    {
+      "date": "2021-04 / ",
+      "event": "Kaseya and DIVD coordinate fixes; some patches are deployed but the SQL injection (CVE-2021-30116) remains unpatched as REvil prepares its weaponisation."
+    },
+    {
+      "date": "2021-07-02",
+      "event": "At ~12:30 EDT on Friday afternoon ahead of the U.S. Independence Day long weekend, REvil affiliates exploit CVE-2021-30116 against Kaseya VSA on-prem servers and push the REvil encryptor disguised as a 'VSA hotfix'."
+    },
+    {
+      "date": "2021-07-02",
+      "event": "Kaseya detects the attack and within hours instructs all on-prem VSA customers to shut down servers immediately. ~60 MSPs and ~1,500 downstream organisations are encrypted."
+    },
+    {
+      "date": "2021-07-04",
+      "event": "Coop, Sweden's second-largest grocery chain, closes all 800 stores after their point-of-sale terminals are encrypted via a downstream MSP."
+    },
+    {
+      "date": "2021-07-05",
+      "event": "REvil publishes a single ransom demand on its leak site: $70 million for a universal decryptor."
+    },
+    {
+      "date": "2021-07-13",
+      "event": "REvil's infrastructure mysteriously goes offline. The U.S. government is widely believed to have applied pressure on Russia; the FBI later confirms it had quietly compromised REvil infrastructure during the attack."
+    },
+    {
+      "date": "2021-07-22",
+      "event": "Kaseya obtains a universal decryptor (origin attributed to the FBI's REvil-infrastructure access) and provides it free to affected customers."
+    },
+    {
+      "date": "2021-10-08",
+      "event": "Yaroslav Vasinskyi is arrested at the Polish-Ukrainian border on a U.S. warrant."
+    },
+    {
+      "date": "2024-05-01",
+      "event": "Vasinskyi sentenced to 13 years 7 months and ordered to pay $16M restitution."
+    }
+  ],
+  "references": [
+    "https://www.justice.gov/opa/pr/sodinokibirevil-affiliate-sentenced-role-kaseya-ransomware-attack-affecting-thousands",
+    "https://helpdesk.kaseya.com/hc/en-gb/articles/4403440684689",
+    "https://www.cisa.gov/news-events/cybersecurity-advisories/aa21-209a"
+  ],
+  "crosswalk": {
+    "cyberbreaches": "kaseya-vsa-2021"
+  },
+  "veris": {
+    "action": [
+      "hacking",
+      "malware"
+    ],
+    "attribute": [
+      "availability",
+      "confidentiality"
+    ],
+    "actor": {
+      "variety": "external",
+      "motive": "Unknown"
+    }
+  },
+  "license": "CC-BY-4.0"
+}

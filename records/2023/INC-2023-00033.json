@@ -1,0 +1,176 @@
+{
+  "irf": "1.0",
+  "marking": "TLP:CLEAR",
+  "id": "INC-2023-00033",
+  "url": "https://www.incidentdetails.com/en/incident/inc-2023-00033",
+  "state": "published",
+  "lang": "en",
+  "title": "Microsoft Storm-0558 signing-key theft and US government email access (2023)",
+  "summary": "China-based Storm-0558 forged authentication tokens using a stolen Microsoft consumer signing key and read email at approximately 25 organisations — including the US State Department, the Department of Commerce, and the U.S. Ambassador to China. The 'cascade of errors' that enabled it became a defining case for cloud-provider key custody.",
+  "dates": {
+    "disclosed": "2023-05-15",
+    "occurred": null,
+    "confirmed": null,
+    "published": "2023-05-15T12:00:00.000Z",
+    "updated": "2026-11-30T20:59:14.514Z"
+  },
+  "claim": null,
+  "classification": {
+    "vector": "unknown",
+    "impact": "data-theft",
+    "motive": "espionage",
+    "causes": [],
+    "confidence": "reported",
+    "actorType": "state",
+    "responseStatus": "contained"
+  },
+  "severity": {
+    "system": "ISS",
+    "version": "1.0",
+    "score": 2.3,
+    "base": 2.6,
+    "level": "low",
+    "unscored": null,
+    "parties": {
+      "people": 0.6,
+      "organisations": 2.1,
+      "society": 0
+    },
+    "harms": [
+      {
+        "party": "people",
+        "kind": "PRI",
+        "severity": 1
+      },
+      {
+        "party": "organisations",
+        "kind": "PRI",
+        "severity": 3
+      }
+    ],
+    "assurance": "R",
+    "supplemental": {
+      "AC": "U"
+    },
+    "rated": false,
+    "vector": "ISS:1.0/PB:U/PS:1/OB:L/OS:3/SB:U/SS:U/H:P-PRI1+O-PRI3/AS:R/AC:U"
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": null,
+    "secrets": "protected",
+    "integrity": null,
+    "disrupted": null,
+    "safety": null,
+    "service": null,
+    "reach": null,
+    "downstreamOrgs": null
+  },
+  "victim": {
+    "name": "Microsoft customers",
+    "kind": "group",
+    "slug": null,
+    "sectors": [
+      "information",
+      "public-administration"
+    ],
+    "naics": [
+      "51",
+      "92"
+    ],
+    "countries": [
+      "US",
+      "CN"
+    ],
+    "annualRevenueUsd": null,
+    "employees": null
+  },
+  "actors": [
+    {
+      "id": "ACT-00152",
+      "name": "Storm-0558",
+      "slug": "storm-0558",
+      "externalIds": {
+        "misp": "5b30bcb8-4923-45cc-bc89-29651ca5d54e",
+        "malpedia": "Storm-0558"
+      }
+    }
+  ],
+  "individuals": [],
+  "malware": [],
+  "products": [],
+  "campaigns": [],
+  "thirdParties": [],
+  "supplyChain": {
+    "role": null,
+    "origins": [],
+    "downstream": [],
+    "downstreamTotal": 0,
+    "affected": []
+  },
+  "impact": {
+    "recordsAffected": null,
+    "peopleAffected": null,
+    "countBasis": "stated",
+    "lossUsd": null,
+    "ransomDemandedUsd": null,
+    "ransomPaidUsd": null,
+    "downtimeHours": null
+  },
+  "vulnerabilities": [],
+  "techniques": [],
+  "indicators": [],
+  "timeline": [
+    {
+      "date": "~2021-04",
+      "event": "A Microsoft consumer Account (MSA) signing key is captured in a crash dump produced by a signing-system process. The crash dump, against policy, contains the key. The dump is transferred from a hardened production environment into Microsoft's corporate debugging environment, and is not detected at that boundary."
+    },
+    {
+      "date": "~2022",
+      "event": "Storm-0558 compromises a Microsoft engineer's corporate account. With access to the debugging environment, the actor most likely acquires the leaked MSA signing key. Log retention prevents direct confirmation."
+    },
+    {
+      "date": "2023-05-15",
+      "event": "Storm-0558 begins forging authentication tokens by exploiting a flaw in Azure AD token-validation logic that lets a consumer (MSA) key sign tokens accepted for enterprise (Exchange Online) accounts. The actor reads Outlook Web Access mail at approximately 25 organisations, including the US State Department and Department of Commerce."
+    },
+    {
+      "date": "2023-06-16",
+      "event": "Microsoft is notified by the US State Department of anomalous email-access patterns, identifies the malicious campaign, and begins containment."
+    },
+    {
+      "date": "2023-07-14",
+      "event": "Microsoft publishes its initial analysis of Storm-0558 techniques."
+    },
+    {
+      "date": "2023-09-06",
+      "event": "Microsoft publishes the major technical investigation: the cascade of errors that allowed a single consumer signing key to forge tokens accepted at enterprise scale."
+    },
+    {
+      "date": "2024-04",
+      "event": "U.S. Cyber Safety Review Board publishes a sharply critical report describing the chain as 'a cascade of avoidable errors' inside Microsoft's own engineering and incident-response processes."
+    }
+  ],
+  "references": [
+    "https://www.microsoft.com/en-us/security/blog/2023/07/14/analysis-of-storm-0558-techniques-for-unauthorized-email-access/",
+    "https://www.microsoft.com/en-us/msrc/blog/2023/09/results-of-major-technical-investigations-for-storm-0558-key-acquisition",
+    "https://techcrunch.com/2023/09/08/microsoft-hacker-china-government-storm-0558/",
+    "https://www.helpnetsecurity.com/2024/04/03/microsoft-storm-0558-key/",
+    "https://www.computerweekly.com/news/366551272/Microsoft-finds-Storm-0558-exploited-crash-dump-to-steal-signing-key"
+  ],
+  "crosswalk": {
+    "cyberbreaches": "microsoft-storm-0558-2023"
+  },
+  "veris": {
+    "action": [
+      "unknown"
+    ],
+    "attribute": [
+      "confidentiality"
+    ],
+    "actor": {
+      "variety": "external",
+      "motive": "Espionage"
+    }
+  },
+  "license": "CC-BY-4.0"
+}

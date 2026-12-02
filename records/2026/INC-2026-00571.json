@@ -1,0 +1,187 @@
+{
+  "irf": "1.0",
+  "marking": "TLP:CLEAR",
+  "id": "INC-2026-00571",
+  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00571",
+  "state": "published",
+  "lang": "en",
+  "title": "Baker Distributing ShinyHunters Salesforce data-extortion leak (2026)",
+  "summary": "After negotiations stalled, the ShinyHunters extortion crew published data it claimed to have stolen from Baker Distributing's Salesforce and SharePoint systems, exposing more than 100,000 customer email addresses and contact records.",
+  "dates": {
+    "disclosed": "2026-06-07",
+    "occurred": "2026-05-23",
+    "confirmed": null,
+    "published": "2026-06-07T12:00:00.000Z",
+    "updated": "2026-11-28T17:40:27.252Z"
+  },
+  "claim": null,
+  "classification": {
+    "vector": "unknown",
+    "impact": "data-theft",
+    "motive": "unknown",
+    "causes": [
+      "ICE-403"
+    ],
+    "confidence": "reported",
+    "actorType": "unknown",
+    "responseStatus": "ongoing"
+  },
+  "severity": {
+    "system": "ISS",
+    "version": "1.0",
+    "score": 3.7,
+    "base": 4.1,
+    "level": "low",
+    "unscored": null,
+    "parties": {
+      "people": 3.2,
+      "organisations": 1.4,
+      "society": 0
+    },
+    "harms": [
+      {
+        "party": "people",
+        "kind": "PRI",
+        "severity": 2
+      },
+      {
+        "party": "organisations",
+        "kind": "PRI",
+        "severity": 2
+      }
+    ],
+    "assurance": "R",
+    "supplemental": {
+      "AC": "O",
+      "CN": "H",
+      "SP": "C"
+    },
+    "rated": true,
+    "vector": "ISS:1.0/PB:H/PS:2/OB:L/OS:2/SB:N/SS:0/H:P-PRI2+O-PRI2/AS:R/AC:O/CN:H/SP:C"
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic",
+    "secrets": null,
+    "integrity": null,
+    "disrupted": null,
+    "safety": null,
+    "service": null,
+    "reach": null,
+    "downstreamOrgs": null
+  },
+  "victim": {
+    "id": "ORG-03308",
+    "name": "Baker Distributing Company",
+    "slug": "baker-distributing-company",
+    "sectors": [
+      "retail"
+    ],
+    "naics": [
+      "44-45"
+    ],
+    "countries": [
+      "US"
+    ],
+    "sameEvent": [
+      "INC-2025-01502",
+      "INC-2025-01520",
+      "INC-2025-01529",
+      "INC-2025-05891",
+      "INC-2026-00304",
+      "INC-2026-00358",
+      "INC-2026-00378",
+      "INC-2026-00407",
+      "INC-2026-00560",
+      "INC-2026-00654",
+      "INC-2026-00684"
+    ],
+    "annualRevenueUsd": null,
+    "employees": null
+  },
+  "actors": [
+    {
+      "id": "ACT-00173",
+      "name": "ShinyHunters",
+      "slug": "shinyhunters",
+      "externalIds": {
+        "misp": "d4fd0a30-15d4-4dfd-bf98-beff5fe34c33",
+        "malpedia": "ShinyHunters"
+      }
+    }
+  ],
+  "individuals": [],
+  "malware": [],
+  "products": [],
+  "campaigns": [],
+  "thirdParties": [
+    {
+      "id": "ORG-03660",
+      "name": "Salesforce",
+      "slug": "salesforce"
+    }
+  ],
+  "supplyChain": {
+    "role": "second-order",
+    "origins": [
+      "INC-2025-05891"
+    ],
+    "downstream": [],
+    "downstreamTotal": 0,
+    "affected": []
+  },
+  "impact": {
+    "recordsAffected": 102935,
+    "peopleAffected": null,
+    "countBasis": "claimed",
+    "lossUsd": null,
+    "ransomDemandedUsd": null,
+    "ransomPaidUsd": null,
+    "downtimeHours": null
+  },
+  "vulnerabilities": [],
+  "techniques": [],
+  "indicators": [],
+  "timeline": [
+    {
+      "date": "2026-05-23",
+      "event": "ShinyHunters lists Baker Distributing Company on its 'pay or leak' site, threatening to release over 260,000 Salesforce records unless negotiations begin."
+    },
+    {
+      "date": "2026-05-27",
+      "event": "The negotiation deadline set by ShinyHunters passes without payment."
+    },
+    {
+      "date": "2026-06 (e",
+      "event": "ShinyHunters publishes data it says came from Baker's Salesforce and SharePoint infrastructure, including roughly 103,000 unique email addresses with names, addresses, phone numbers, and support tickets."
+    },
+    {
+      "date": "2026-06-07",
+      "event": "Have I Been Pwned indexes the Baker Distributing breach at 102,935 affected accounts."
+    }
+  ],
+  "references": [
+    "https://cybernews.com/security/baker-distributing-ransomware-salesforce-sharepoint-leak/",
+    "https://haveibeenpwned.com/Breach/BakerDistributing",
+    "https://www.redpacketsecurity.com/baker-distributing-102-935-breached-accounts/",
+    "https://www.dataproof.co.za/index.php/2026/06/07/baker-distributing-102935-breached-accounts/",
+    "https://haveibeenpwned.com/PwnedWebsites#BakerDistributing"
+  ],
+  "crosswalk": {
+    "hibp": "BakerDistributing",
+    "cyberbreaches": "baker-distributing-2026-06-07"
+  },
+  "veris": {
+    "action": [
+      "unknown"
+    ],
+    "attribute": [
+      "confidentiality"
+    ],
+    "actor": {
+      "variety": "external",
+      "motive": "Unknown"
+    }
+  },
+  "license": "CC-BY-4.0"
+}

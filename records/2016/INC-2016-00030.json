@@ -1,0 +1,150 @@
+{
+  "irf": "1.0",
+  "marking": "TLP:CLEAR",
+  "id": "INC-2016-00030",
+  "url": "https://www.incidentdetails.com/en/incident/inc-2016-00030",
+  "state": "published",
+  "lang": "en",
+  "title": "Mexican voter database exposure (Mexico, 2016)",
+  "summary": "A misconfigured MongoDB database left the full Mexican national voter roll — 93.4 million records including names, addresses, birthdates and national ID numbers — publicly accessible on Amazon's cloud with no password, for months.",
+  "dates": {
+    "disclosed": "2016-04-14",
+    "occurred": "2015-09-01",
+    "confirmed": null,
+    "published": "2016-04-14T12:00:00.000Z",
+    "updated": "2026-11-30T20:58:46.459Z"
+  },
+  "claim": null,
+  "classification": {
+    "vector": "unknown",
+    "impact": "data-theft",
+    "motive": "unknown",
+    "causes": [],
+    "confidence": "reported",
+    "actorType": "unknown",
+    "responseStatus": "resolved"
+  },
+  "severity": {
+    "system": "ISS",
+    "version": "1.0",
+    "score": 3.8,
+    "base": 4.2,
+    "level": "low",
+    "unscored": null,
+    "parties": {
+      "people": 3.8,
+      "organisations": 0.6,
+      "society": 0
+    },
+    "harms": [
+      {
+        "party": "people",
+        "kind": "PRI",
+        "severity": 2
+      }
+    ],
+    "assurance": "R",
+    "supplemental": {
+      "AC": "U"
+    },
+    "rated": true,
+    "vector": "ISS:1.0/PB:V/PS:2/OB:L/OS:U/SB:N/SS:0/H:P-PRI2/AS:R/AC:U"
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial",
+    "secrets": null,
+    "integrity": null,
+    "disrupted": null,
+    "safety": null,
+    "service": null,
+    "reach": null,
+    "downstreamOrgs": null
+  },
+  "victim": {
+    "id": "ORG-00256",
+    "name": "Instituto Nacional Electoral (INE) — Mexican voter registry",
+    "slug": "instituto-nacional-electoral-ine-mexican-voter-registry",
+    "sectors": [
+      "public-administration"
+    ],
+    "naics": [
+      "92"
+    ],
+    "countries": [
+      "MX"
+    ],
+    "annualRevenueUsd": null,
+    "employees": null
+  },
+  "actors": [],
+  "individuals": [],
+  "malware": [],
+  "products": [],
+  "campaigns": [],
+  "thirdParties": [],
+  "supplyChain": {
+    "role": null,
+    "origins": [],
+    "downstream": [],
+    "downstreamTotal": 0,
+    "affected": []
+  },
+  "impact": {
+    "recordsAffected": 93400000,
+    "peopleAffected": 93400000,
+    "countBasis": "stated",
+    "lossUsd": null,
+    "ransomDemandedUsd": null,
+    "ransomPaidUsd": null,
+    "downtimeHours": null
+  },
+  "vulnerabilities": [],
+  "techniques": [],
+  "indicators": [],
+  "timeline": [
+    {
+      "date": "2015-09",
+      "event": "The MongoDB instance hosting the Mexican voter roll is configured for public access on Amazon AWS, with no authentication required."
+    },
+    {
+      "date": "2016-04-14",
+      "event": "Researcher Chris Vickery discovers the 132 GB database open on the internet via Shodan and the default MongoDB port 27017."
+    },
+    {
+      "date": "2016-04-15",
+      "event": "Vickery reports the exposure to U.S. authorities, the Mexican Embassy, the INE and Amazon, but the database initially stays online."
+    },
+    {
+      "date": "2016-04-22",
+      "event": "After escalation, the database is taken offline; Mexico's INE confirms the records are authentic and opens an investigation."
+    },
+    {
+      "date": "2016-04-25",
+      "event": "The INE pursues legal action over the unauthorised extraction of voter data, which is classified as strictly confidential under Mexican law."
+    }
+  ],
+  "references": [
+    "https://www.helpnetsecurity.com/2016/04/25/info-93-million-mexican-voters-leaked/",
+    "https://databreaches.net/2016/04/22/personal-info-of-93-4-million-mexicans-exposed-on-amazon/",
+    "https://securityaffairs.com/46588/breaking-news/mexican-voter-records.html",
+    "https://www.theregister.com/2016/04/25/mexico_voter_data_breach/",
+    "https://www.informationweek.com/cloud/infrastructure-as-a-service/93-million-mexican-voter-database-exposed-on-amazon-cloud/d/d-id/1325259"
+  ],
+  "crosswalk": {
+    "cyberbreaches": "mexican-voter-database-2016"
+  },
+  "veris": {
+    "action": [
+      "unknown"
+    ],
+    "attribute": [
+      "confidentiality"
+    ],
+    "actor": {
+      "variety": "external",
+      "motive": "Unknown"
+    }
+  },
+  "license": "CC-BY-4.0"
+}

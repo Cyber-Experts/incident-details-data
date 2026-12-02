@@ -1,0 +1,194 @@
+{
+  "irf": "1.0",
+  "marking": "TLP:CLEAR",
+  "id": "INC-2013-00032",
+  "url": "https://www.incidentdetails.com/en/incident/inc-2013-00032",
+  "state": "published",
+  "lang": "en",
+  "title": "Target POS malware breach",
+  "summary": "Attackers entered Target via stolen credentials from an HVAC contractor, pivoted to the payment network, and stole magstripe data on 40 million credit and debit cards plus PII on 70 million customers.",
+  "dates": {
+    "disclosed": "2013-12-19",
+    "occurred": "2013-09-15",
+    "confirmed": "2013-12-20",
+    "published": "2013-12-19T12:00:00.000Z",
+    "updated": "2026-11-28T10:30:28.939Z"
+  },
+  "claim": null,
+  "classification": {
+    "vector": "supply-chain",
+    "impact": "data-theft",
+    "motive": "unknown",
+    "causes": [
+      "ICE-401"
+    ],
+    "confidence": "confirmed",
+    "actorType": "criminal",
+    "responseStatus": "resolved"
+  },
+  "severity": {
+    "system": "ISS",
+    "version": "1.0",
+    "score": 4.7,
+    "base": 4.7,
+    "level": "medium",
+    "unscored": null,
+    "parties": {
+      "people": 3.8,
+      "organisations": 1.4,
+      "society": 0
+    },
+    "harms": [
+      {
+        "party": "people",
+        "kind": "PRI",
+        "severity": 2
+      },
+      {
+        "party": "organisations",
+        "kind": "PRO",
+        "severity": 1
+      },
+      {
+        "party": "organisations",
+        "kind": "TRU",
+        "severity": 2
+      }
+    ],
+    "assurance": "C",
+    "supplemental": {
+      "AC": "O",
+      "CO": "8",
+      "SP": "C"
+    },
+    "rated": true,
+    "vector": "ISS:1.0/PB:V/PS:2/OB:L/OS:2/SB:N/SS:0/H:P-PRI2+O-PRO1+O-TRU2/AS:C/AC:O/CO:8/SP:C"
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials",
+    "secrets": null,
+    "integrity": null,
+    "disrupted": null,
+    "safety": null,
+    "service": null,
+    "reach": null,
+    "downstreamOrgs": null
+  },
+  "victim": {
+    "id": "ORG-00089",
+    "name": "Target Corporation",
+    "slug": "target-corporation",
+    "sectors": [
+      "retail"
+    ],
+    "naics": [
+      "44-45"
+    ],
+    "countries": [
+      "US"
+    ],
+    "sameEvent": [
+      "INC-2013-00033"
+    ],
+    "annualRevenueUsd": null,
+    "employees": null
+  },
+  "actors": [],
+  "individuals": [],
+  "malware": [],
+  "products": [],
+  "campaigns": [],
+  "thirdParties": [
+    {
+      "id": "ORG-03780",
+      "name": "Fazio Mechanical Services",
+      "slug": "fazio-mechanical-services"
+    }
+  ],
+  "supplyChain": {
+    "role": "second-order",
+    "origins": [
+      "INC-2013-00033"
+    ],
+    "downstream": [],
+    "downstreamTotal": 0,
+    "affected": []
+  },
+  "impact": {
+    "recordsAffected": 110000000,
+    "peopleAffected": 110000000,
+    "countBasis": "stated",
+    "lossUsd": 292000000,
+    "ransomDemandedUsd": null,
+    "ransomPaidUsd": null,
+    "downtimeHours": null
+  },
+  "vulnerabilities": [],
+  "techniques": [],
+  "indicators": [],
+  "timeline": [
+    {
+      "date": "2013-09-15",
+      "event": "Attackers send a Citadel-variant trojan via spearphishing email to Fazio Mechanical Services, a Pennsylvania HVAC contractor servicing Target HVAC systems."
+    },
+    {
+      "date": "2013-11-15",
+      "event": "Attackers use Fazio's compromised credentials to log into Target's external billing portal, then pivot internally to Target's corporate network."
+    },
+    {
+      "date": "2013-11-27",
+      "event": "On the eve of Black Friday, BlackPOS / Kaptoxa malware is deployed across Target's point-of-sale infrastructure. RAM-scraping captures track-1/track-2 magstripe data at checkout."
+    },
+    {
+      "date": "2013-11-30",
+      "event": "FireEye's network monitoring (deployed at Target) detects and alerts on the malware. The alerts are not actioned by Target's SOC in Bangalore."
+    },
+    {
+      "date": "2013-12-12",
+      "event": "U.S. Department of Justice notifies Target of the breach after stolen cards begin appearing on Russian criminal markets ('Rescator' carding store)."
+    },
+    {
+      "date": "2013-12-18",
+      "event": "Brian Krebs publicly breaks the story; Target confirms 40M payment cards stolen."
+    },
+    {
+      "date": "2014-01-10",
+      "event": "Target expands disclosure: 70M additional records (names, addresses, emails) also stolen."
+    },
+    {
+      "date": "2014-03-05",
+      "event": "CIO Beth Jacob resigns."
+    },
+    {
+      "date": "2014-05-05",
+      "event": "CEO Gregg Steinhafel resigns — first U.S. Fortune 500 CEO to leave directly over a cyber incident."
+    },
+    {
+      "date": "2017-05-23",
+      "event": "Target settles with 47 U.S. state attorneys general for $18.5M; total combined settlements + remediation exceed $292M."
+    }
+  ],
+  "references": [
+    "https://krebsonsecurity.com/2014/02/target-hackers-broke-in-via-hvac-company/",
+    "https://www.commerce.senate.gov/services/files/24d3c229-4f2f-405d-b8db-a3a67f183883",
+    "https://www.ftc.gov/news-events/news/press-releases/2017/05/target-pay-185-million-multistate-settlement-2013-data-breach",
+    "https://oag.ca.gov/privacy/databreach/list"
+  ],
+  "crosswalk": {
+    "cyberbreaches": "target-2013"
+  },
+  "veris": {
+    "action": [
+      "hacking"
+    ],
+    "attribute": [
+      "confidentiality"
+    ],
+    "actor": {
+      "variety": "external",
+      "motive": "Unknown"
+    }
+  },
+  "license": "CC-BY-4.0"
+}

@@ -1,0 +1,160 @@
+{
+  "irf": "1.0",
+  "marking": "TLP:CLEAR",
+  "id": "INC-2022-00083",
+  "url": "https://www.incidentdetails.com/en/incident/inc-2022-00083",
+  "state": "published",
+  "lang": "en",
+  "title": "DSB Danish railways shutdown (Supeo supply-chain)",
+  "summary": "A cyberattack on subcontractor Supeo forced it to shut down its servers, disabling a mobile app train drivers rely on for operational data and halting all DSB trains across Denmark for several hours — a textbook supply-chain disruption of critical transport.",
+  "dates": {
+    "disclosed": "2022-11-05",
+    "occurred": null,
+    "confirmed": null,
+    "published": "2022-11-05T12:00:00.000Z",
+    "updated": "2026-11-30T20:59:12.822Z"
+  },
+  "claim": null,
+  "classification": {
+    "vector": "supply-chain",
+    "impact": "disruption",
+    "motive": "unknown",
+    "causes": [
+      "ICE-401"
+    ],
+    "confidence": "reported",
+    "actorType": "unknown",
+    "responseStatus": "resolved"
+  },
+  "severity": {
+    "system": "ISS",
+    "version": "1.0",
+    "score": 0.5,
+    "base": 0.6,
+    "level": "low",
+    "unscored": null,
+    "parties": {
+      "people": 0,
+      "organisations": 0.6,
+      "society": 0
+    },
+    "harms": [
+      {
+        "party": "organisations",
+        "kind": "FUN",
+        "severity": 1
+      }
+    ],
+    "assurance": "R",
+    "supplemental": {
+      "AC": "O",
+      "SP": "C"
+    },
+    "rated": false,
+    "vector": "ISS:1.0/PB:U/PS:U/OB:L/OS:1/SB:U/SS:U/H:O-FUN1/AS:R/AC:O/SP:C"
+  },
+  "harm": {
+    "data": null,
+    "sensitivity": null,
+    "secrets": null,
+    "integrity": null,
+    "disrupted": true,
+    "safety": null,
+    "service": null,
+    "reach": null,
+    "downstreamOrgs": null
+  },
+  "victim": {
+    "id": "ORG-00907",
+    "name": "DSB",
+    "slug": "dsb",
+    "sectors": [
+      "transportation"
+    ],
+    "naics": [
+      "48-49"
+    ],
+    "countries": [
+      "DK"
+    ],
+    "sameEvent": [
+      "INC-2022-00103"
+    ],
+    "annualRevenueUsd": null,
+    "employees": null
+  },
+  "actors": [],
+  "individuals": [],
+  "malware": [],
+  "products": [],
+  "campaigns": [],
+  "thirdParties": [
+    {
+      "id": "ORG-03657",
+      "name": "Supeo",
+      "slug": "supeo"
+    }
+  ],
+  "supplyChain": {
+    "role": "second-order",
+    "origins": [
+      "INC-2022-00103"
+    ],
+    "downstream": [],
+    "downstreamTotal": 0,
+    "affected": []
+  },
+  "impact": {
+    "recordsAffected": null,
+    "peopleAffected": null,
+    "countBasis": "stated",
+    "lossUsd": null,
+    "ransomDemandedUsd": null,
+    "ransomPaidUsd": null,
+    "downtimeHours": 6
+  },
+  "vulnerabilities": [],
+  "techniques": [],
+  "indicators": [],
+  "timeline": [
+    {
+      "date": "2022-11-05",
+      "event": "Supeo, a DSB subcontractor, discovers its test environment has been compromised by criminal hackers and shuts down its servers as a precaution."
+    },
+    {
+      "date": "2022-11-05",
+      "event": "With Supeo's servers offline, the driver app stops working; DSB train drivers lose access to essential operational data and must halt their trains."
+    },
+    {
+      "date": "2022-11-05",
+      "event": "All DSB trains across Denmark are stopped for several hours — one of the country's most visible transport disruptions caused by a cyber incident."
+    },
+    {
+      "date": "2022-11-05",
+      "event": "Service is gradually restored later in the day as workarounds are put in place; DSB characterizes the incident as economic crime, hinting at ransomware."
+    }
+  ],
+  "references": [
+    "https://www.securityweek.com/cyberattack-causes-trains-stop-denmark/",
+    "https://www.bitdefender.com/en-us/blog/hotforsecurity/denmarks-train-network-frozen-due-to-cyberattack-on-subcontractor",
+    "https://cybernews.com/news/cyberattack-paralyzed-danish-railways/",
+    "https://cds.thalesgroup.com/en/node/495",
+    "https://www.microsec.io/posts/attack-on-denmarks-trains-highlights-the-risks-to-ot-systems"
+  ],
+  "crosswalk": {
+    "cyberbreaches": "dsb-2022"
+  },
+  "veris": {
+    "action": [
+      "hacking"
+    ],
+    "attribute": [
+      "availability"
+    ],
+    "actor": {
+      "variety": "external",
+      "motive": "Unknown"
+    }
+  },
+  "license": "CC-BY-4.0"
+}

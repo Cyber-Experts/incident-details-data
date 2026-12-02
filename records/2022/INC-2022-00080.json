@@ -1,0 +1,206 @@
+{
+  "irf": "1.0",
+  "marking": "TLP:CLEAR",
+  "id": "INC-2022-00080",
+  "url": "https://www.incidentdetails.com/en/incident/inc-2022-00080",
+  "state": "published",
+  "lang": "en",
+  "title": "Medibank ransomware (REvil-affiliated)",
+  "summary": "Russian-speaking attackers exfiltrated full health-claim records on 9.7 million current and former Medibank customers, then released them in tranches on the dark web after the Australian insurer refused to pay.",
+  "dates": {
+    "disclosed": "2022-10-13",
+    "occurred": "2022-08-12",
+    "confirmed": null,
+    "published": "2022-10-13T12:00:00.000Z",
+    "updated": "2026-11-30T00:47:15.386Z"
+  },
+  "claim": null,
+  "classification": {
+    "vector": "credential-abuse",
+    "impact": "extortion",
+    "motive": "financial",
+    "causes": [],
+    "confidence": "confirmed",
+    "actorType": "criminal",
+    "responseStatus": "contained"
+  },
+  "severity": {
+    "system": "ISS",
+    "version": "1.0",
+    "score": 5.6,
+    "base": 5.6,
+    "level": "medium",
+    "unscored": null,
+    "parties": {
+      "people": 4.9,
+      "organisations": 1.4,
+      "society": 0
+    },
+    "harms": [
+      {
+        "party": "people",
+        "kind": "PRI",
+        "severity": 3
+      },
+      {
+        "party": "people",
+        "kind": "MIN",
+        "severity": 3
+      },
+      {
+        "party": "organisations",
+        "kind": "PRO",
+        "severity": 2
+      },
+      {
+        "party": "organisations",
+        "kind": "TRU",
+        "severity": 2
+      }
+    ],
+    "assurance": "C",
+    "supplemental": {
+      "AC": "U",
+      "CO": "8"
+    },
+    "rated": true,
+    "vector": "ISS:1.0/PB:H/PS:3/OB:L/OS:2/SB:N/SS:0/H:P-PRI3+P-MIN3+O-PRO2+O-TRU2/AS:C/AC:U/CO:8"
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "special",
+    "secrets": null,
+    "integrity": null,
+    "disrupted": null,
+    "safety": null,
+    "service": null,
+    "reach": null,
+    "downstreamOrgs": null
+  },
+  "victim": {
+    "id": "ORG-00904",
+    "name": "Medibank Private",
+    "slug": "medibank-private",
+    "sectors": [
+      "healthcare",
+      "finance"
+    ],
+    "naics": [
+      "62",
+      "52"
+    ],
+    "countries": [
+      "AU"
+    ],
+    "annualRevenueUsd": null,
+    "employees": null
+  },
+  "actors": [
+    {
+      "id": "ACT-01309",
+      "name": "BlogXX",
+      "slug": "blogxx"
+    },
+    {
+      "id": "ACT-00072",
+      "name": "REvil",
+      "slug": "revil",
+      "aliases": [
+        "Sodinokibi"
+      ]
+    }
+  ],
+  "individuals": [],
+  "malware": [],
+  "products": [],
+  "campaigns": [],
+  "thirdParties": [],
+  "supplyChain": {
+    "role": null,
+    "origins": [],
+    "downstream": [],
+    "downstreamTotal": 0,
+    "affected": []
+  },
+  "impact": {
+    "recordsAffected": 9700000,
+    "peopleAffected": 9700000,
+    "countBasis": "stated",
+    "lossUsd": 250000000,
+    "ransomDemandedUsd": 9700000,
+    "ransomPaidUsd": null,
+    "downtimeHours": null
+  },
+  "vulnerabilities": [],
+  "techniques": [],
+  "indicators": [],
+  "timeline": [
+    {
+      "date": "2022-08-12",
+      "event": "An attacker purchases stolen credentials of a Medibank contractor on a Russian-language criminal forum. The credentials grant VPN access without requiring multi-factor authentication."
+    },
+    {
+      "date": "2022-08-23",
+      "event": "Attackers establish persistence on Medibank's network and begin reconnaissance."
+    },
+    {
+      "date": "2022-10-12",
+      "event": "Approximately 200 GB of customer data exfiltrated, including detailed health-claim records and Medicare numbers."
+    },
+    {
+      "date": "2022-10-13",
+      "event": "Medibank detects anomalous activity and engages incident response."
+    },
+    {
+      "date": "2022-10-19",
+      "event": "Medibank publicly discloses the breach. Initial scope underestimated."
+    },
+    {
+      "date": "2022-10-26",
+      "event": "Attackers post sample data on a Russian-language forum and demand $9.7M ransom ($1 per affected customer)."
+    },
+    {
+      "date": "2022-11-07",
+      "event": "Medibank CEO David Koczkar publicly announces the company will not pay the ransom."
+    },
+    {
+      "date": "2022-11-09",
+      "event": "Attackers release tranches of stolen data on the dark web in stages: 'good-list', 'naughty-list' (categorising customers by perceived sensitivity of their medical history), then full database dumps."
+    },
+    {
+      "date": "2022-11-12",
+      "event": "Australian Federal Police publicly attribute the attack to Russian-based criminals."
+    },
+    {
+      "date": "2023-01-26",
+      "event": "Australian government imposes Magnitsky-style cyber sanctions on a named individual — Aleksandr Ermakov — for the Medibank attack. First-ever Australian cyber sanctions."
+    },
+    {
+      "date": "2024-06-05",
+      "event": "Australian Information Commissioner files civil penalty proceedings against Medibank."
+    }
+  ],
+  "references": [
+    "https://www.medibank.com.au/health-insurance/about/2022-cyber-event/",
+    "https://www.afp.gov.au/news-media/media-releases/afp-confirms-medibank-private-attackers-russia",
+    "https://www.oaic.gov.au/news/media-centre/medibank-cyber-data-breach-civil-penalty-proceedings"
+  ],
+  "crosswalk": {
+    "cyberbreaches": "medibank-2022"
+  },
+  "veris": {
+    "action": [
+      "hacking",
+      "malware"
+    ],
+    "attribute": [
+      "availability",
+      "confidentiality"
+    ],
+    "actor": {
+      "variety": "external",
+      "motive": "Financial"
+    }
+  },
+  "license": "CC-BY-4.0"
+}

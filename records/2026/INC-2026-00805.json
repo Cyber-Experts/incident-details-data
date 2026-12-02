@@ -1,0 +1,148 @@
+{
+  "irf": "1.0",
+  "marking": "TLP:CLEAR",
+  "id": "INC-2026-00805",
+  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00805",
+  "state": "published",
+  "lang": "en",
+  "title": "DigiCert says self-registered accounts read archived customer data, including some identity documents",
+  "summary": "Certificate authority DigiCert reported on 5 November 2026 that an internal system left internet-reachable for about 17 months let self-registered accounts read archived customer records, including some identity documents.",
+  "dates": {
+    "disclosed": "2026-11-05",
+    "occurred": "2025-02-04",
+    "confirmed": null,
+    "published": "2026-11-05T12:00:00.000Z",
+    "updated": "2026-11-30T21:01:04.227Z"
+  },
+  "claim": null,
+  "classification": {
+    "vector": "unknown",
+    "impact": "data-theft",
+    "motive": "unknown",
+    "causes": [],
+    "confidence": "reported",
+    "actorType": "unknown",
+    "responseStatus": "resolved"
+  },
+  "severity": {
+    "system": "ISS",
+    "version": "1.0",
+    "score": 2.3,
+    "base": 2.6,
+    "level": "low",
+    "unscored": null,
+    "parties": {
+      "people": 2.1,
+      "organisations": 0.6,
+      "society": 0
+    },
+    "harms": [
+      {
+        "party": "people",
+        "kind": "PRI",
+        "severity": 3
+      }
+    ],
+    "assurance": "R",
+    "supplemental": {
+      "AC": "U"
+    },
+    "rated": true,
+    "vector": "ISS:1.0/PB:U/PS:3/OB:L/OS:U/SB:N/SS:0/H:P-PRI3/AS:R/AC:U"
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": null,
+    "secrets": null,
+    "integrity": null,
+    "disrupted": null,
+    "safety": null,
+    "service": null,
+    "reach": null,
+    "downstreamOrgs": null
+  },
+  "victim": {
+    "id": "ORG-03139",
+    "name": "DigiCert, Inc.",
+    "slug": "digicert-inc",
+    "sectors": [
+      "information"
+    ],
+    "naics": [
+      "51"
+    ],
+    "countries": [
+      "US"
+    ],
+    "annualRevenueUsd": null,
+    "employees": null
+  },
+  "actors": [],
+  "individuals": [],
+  "malware": [],
+  "products": [],
+  "campaigns": [],
+  "thirdParties": [],
+  "supplyChain": {
+    "role": null,
+    "origins": [],
+    "downstream": [],
+    "downstreamTotal": 0,
+    "affected": []
+  },
+  "impact": {
+    "recordsAffected": null,
+    "peopleAffected": null,
+    "countBasis": "stated",
+    "lossUsd": null,
+    "ransomDemandedUsd": null,
+    "ransomPaidUsd": null,
+    "downtimeHours": null
+  },
+  "vulnerabilities": [],
+  "techniques": [],
+  "indicators": [],
+  "timeline": [
+    {
+      "date": "2025-02-04",
+      "event": "A server migration moves an internal business system from a VPN-restricted segment to an internet-reachable zone and enables a public account-registration feature that was never intended for outside sign-ups."
+    },
+    {
+      "date": "2026-06-18",
+      "event": "DigiCert notices accounts on the system that do not belong to employees; an early review wrongly concludes they cannot reach stored data."
+    },
+    {
+      "date": "2026-07-02",
+      "event": "An authorization fix is deployed, ending the exposure, after an unauthorized account viewed archived records between 27 June and 2 July."
+    },
+    {
+      "date": "2026-10-19",
+      "event": "DigiCert confirms that customer data was in fact accessed."
+    },
+    {
+      "date": "2026-11-05",
+      "event": "DigiCert publishes an incident report on Mozilla's Bugzilla and notifies affected individuals."
+    }
+  ],
+  "references": [
+    "https://oodaloop.com/briefs/cyber/digicert-confirms-data-breach-exposing-archived-customer-data-and-identity-documents/",
+    "https://privacysavvy.com/news/privacy/digicert-customer-identity-records-exposed-17-months/",
+    "https://bleepingcomputer.com/news/security/digicert-data-breach-exposes-customer-information-identity-documents"
+  ],
+  "crosswalk": {
+    "cyberbreaches": "digicert-2026-11-05"
+  },
+  "veris": {
+    "action": [
+      "unknown"
+    ],
+    "attribute": [
+      "confidentiality"
+    ],
+    "actor": {
+      "variety": "external",
+      "motive": "Unknown"
+    }
+  },
+  "license": "CC-BY-4.0"
+}

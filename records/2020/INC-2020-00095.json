@@ -1,0 +1,146 @@
+{
+  "irf": "1.0",
+  "marking": "TLP:CLEAR",
+  "id": "INC-2020-00095",
+  "url": "https://www.incidentdetails.com/en/incident/inc-2020-00095",
+  "state": "published",
+  "lang": "en",
+  "title": "Gravatar data scraping (2020)",
+  "summary": "In October 2020, a researcher disclosed that Gravatar's profile API could be enumerated without rate limiting. 167 million names, usernames, and email-hash records were scraped, and 114 million of the MD5 hashes were cracked to reveal email addresses.",
+  "dates": {
+    "disclosed": "2020-10-03",
+    "occurred": null,
+    "confirmed": null,
+    "published": "2020-10-03T12:00:00.000Z",
+    "updated": "2026-11-30T20:59:04.089Z"
+  },
+  "claim": null,
+  "classification": {
+    "vector": "unknown",
+    "impact": "data-theft",
+    "motive": "unknown",
+    "causes": [],
+    "confidence": "confirmed",
+    "actorType": "unknown",
+    "responseStatus": "resolved"
+  },
+  "severity": {
+    "system": "ISS",
+    "version": "1.0",
+    "score": 2.5,
+    "base": 2.5,
+    "level": "low",
+    "unscored": null,
+    "parties": {
+      "people": 2,
+      "organisations": 0.6,
+      "society": 0
+    },
+    "harms": [
+      {
+        "party": "people",
+        "kind": "PRI",
+        "severity": 1
+      }
+    ],
+    "assurance": "C",
+    "supplemental": {
+      "AC": "U"
+    },
+    "rated": true,
+    "vector": "ISS:1.0/PB:X/PS:1/OB:L/OS:U/SB:N/SS:0/H:P-PRI1/AS:C/AC:U"
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic",
+    "secrets": null,
+    "integrity": null,
+    "disrupted": null,
+    "safety": null,
+    "service": null,
+    "reach": null,
+    "downstreamOrgs": null
+  },
+  "victim": {
+    "id": "ORG-00684",
+    "name": "Gravatar",
+    "slug": "gravatar",
+    "sectors": [
+      "information"
+    ],
+    "naics": [
+      "51"
+    ],
+    "countries": [
+      "US"
+    ],
+    "annualRevenueUsd": null,
+    "employees": null
+  },
+  "actors": [],
+  "individuals": [],
+  "malware": [],
+  "products": [],
+  "campaigns": [],
+  "thirdParties": [],
+  "supplyChain": {
+    "role": null,
+    "origins": [],
+    "downstream": [],
+    "downstreamTotal": 0,
+    "affected": []
+  },
+  "impact": {
+    "recordsAffected": 113990759,
+    "peopleAffected": 113990759,
+    "countBasis": "stated",
+    "lossUsd": null,
+    "ransomDemandedUsd": null,
+    "ransomPaidUsd": null,
+    "downtimeHours": null
+  },
+  "vulnerabilities": [],
+  "techniques": [],
+  "indicators": [],
+  "timeline": [
+    {
+      "date": "2020-10-03",
+      "event": "Security researcher Carlo Di Dato publicly demonstrates that Gravatar profile data can be enumerated via its JSON API with virtually no rate limiting."
+    },
+    {
+      "date": "2020-10",
+      "event": "Gravatar states it has taken steps to close the enumeration vector and limit further bulk downloads."
+    },
+    {
+      "date": "2021-12",
+      "event": "A dataset of roughly 167 million scraped records circulates in the hacking community; 114 million MD5 email hashes are cracked."
+    },
+    {
+      "date": "2021-12",
+      "event": "The 114 million-record dataset is loaded into Have I Been Pwned, prompting renewed public attention."
+    }
+  ],
+  "references": [
+    "https://haveibeenpwned.com/PwnedWebsites#Gravatar",
+    "https://www.bleepingcomputer.com/news/security/online-avatar-service-gravatar-allows-mass-collection-of-user-info/",
+    "https://www.searchenginejournal.com/gravatar-breach/429282/",
+    "https://www.itnews.com.au/news/gravatar-profile-add-on-leaks-data-on-millions-of-users-573607"
+  ],
+  "crosswalk": {
+    "hibp": "Gravatar",
+    "cyberbreaches": "gravatar-2020-hibp"
+  },
+  "veris": {
+    "action": [
+      "unknown"
+    ],
+    "attribute": [
+      "confidentiality"
+    ],
+    "actor": {
+      "variety": "external",
+      "motive": "Unknown"
+    }
+  },
+  "license": "CC-BY-4.0"
+}

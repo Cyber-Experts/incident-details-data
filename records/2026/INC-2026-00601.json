@@ -1,0 +1,159 @@
+{
+  "irf": "1.0",
+  "marking": "TLP:CLEAR",
+  "id": "INC-2026-00601",
+  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00601",
+  "state": "published",
+  "lang": "en",
+  "title": "Klue supply-chain breach exposes customers' Salesforce data",
+  "summary": "A dormant API credential let attackers compromise competitive-intelligence platform Klue and harvest OAuth tokens for customers' connected apps, exfiltrating Salesforce records from firms including Huntress and Recorded Future in a supply-chain attack later tied to the Icarus extortion group.",
+  "dates": {
+    "disclosed": "2026-06-19",
+    "occurred": "2026-06-12",
+    "confirmed": null,
+    "published": "2026-06-19T12:00:00.000Z",
+    "updated": "2026-11-30T21:00:55.964Z"
+  },
+  "claim": null,
+  "classification": {
+    "vector": "supply-chain",
+    "impact": "data-theft",
+    "motive": "unknown",
+    "causes": [],
+    "confidence": "reported",
+    "actorType": "unknown",
+    "responseStatus": "contained"
+  },
+  "severity": {
+    "system": "ISS",
+    "version": "1.0",
+    "score": 2.3,
+    "base": 2.5,
+    "level": "low",
+    "unscored": null,
+    "parties": {
+      "people": 0.6,
+      "organisations": 2,
+      "society": 0
+    },
+    "harms": [
+      {
+        "party": "people",
+        "kind": "PRI",
+        "severity": 1
+      },
+      {
+        "party": "organisations",
+        "kind": "PRI",
+        "severity": 2
+      },
+      {
+        "party": "organisations",
+        "kind": "SEC",
+        "severity": 2
+      }
+    ],
+    "assurance": "R",
+    "supplemental": {
+      "AC": "U"
+    },
+    "rated": true,
+    "vector": "ISS:1.0/PB:U/PS:1/OB:M/OS:2/SB:N/SS:0/H:P-PRI1+O-PRI2+O-SEC2/AS:R/AC:U"
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": null,
+    "secrets": null,
+    "integrity": null,
+    "disrupted": null,
+    "safety": null,
+    "service": null,
+    "reach": null,
+    "downstreamOrgs": null
+  },
+  "victim": {
+    "id": "ORG-03337",
+    "name": "Klue",
+    "slug": "klue",
+    "sectors": [
+      "information"
+    ],
+    "naics": [
+      "51"
+    ],
+    "countries": [
+      "CA",
+      "US"
+    ],
+    "annualRevenueUsd": null,
+    "employees": null
+  },
+  "actors": [
+    {
+      "id": "ACT-00244",
+      "name": "Icarus",
+      "slug": "icarus"
+    }
+  ],
+  "individuals": [],
+  "malware": [],
+  "products": [],
+  "campaigns": [],
+  "thirdParties": [],
+  "supplyChain": {
+    "role": null,
+    "origins": [],
+    "downstream": [],
+    "downstreamTotal": 0,
+    "affected": []
+  },
+  "impact": {
+    "recordsAffected": null,
+    "peopleAffected": null,
+    "countBasis": "stated",
+    "lossUsd": null,
+    "ransomDemandedUsd": null,
+    "ransomPaidUsd": null,
+    "downtimeHours": null
+  },
+  "vulnerabilities": [],
+  "techniques": [],
+  "indicators": [],
+  "timeline": [
+    {
+      "date": "2026-06-12",
+      "event": "Unauthorised activity in Klue's backend infrastructure is detected and contained the same morning; Klue begins notifying customers, deactivates OAuth tokens and disables its third-party integrations."
+    },
+    {
+      "date": "2026-06-17",
+      "event": "Salesforce disables the Klue 'Battlecards' connected app after detecting unusual activity that may have exposed a subset of customer data through the integration."
+    },
+    {
+      "date": "2026-06-19",
+      "event": "Huntress and Recorded Future publicly disclose that their Salesforce data was exfiltrated via the Klue compromise; Huntress attributes the attack with high confidence to the Icarus extortion group."
+    }
+  ],
+  "references": [
+    "https://www.huntress.com/blog/klue-breach-investigation",
+    "https://www.recordedfuture.com/blog/klue-security-incident",
+    "https://www.securityweek.com/cybersecurity-firms-impacted-by-klue-supply-chain-attack/",
+    "https://thehackernews.com/2026/06/salesforce-disables-klue-app.html",
+    "https://www.govinfosecurity.com/attackers-steal-salesforce-data-from-klue-battlecards-users-a-32011"
+  ],
+  "crosswalk": {
+    "cyberbreaches": "klue-2026-06-19"
+  },
+  "veris": {
+    "action": [
+      "hacking"
+    ],
+    "attribute": [
+      "confidentiality"
+    ],
+    "actor": {
+      "variety": "external",
+      "motive": "Unknown"
+    }
+  },
+  "license": "CC-BY-4.0"
+}

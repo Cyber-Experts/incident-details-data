@@ -1,0 +1,172 @@
+{
+  "irf": "1.0",
+  "marking": "TLP:CLEAR",
+  "id": "INC-2026-00616",
+  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00616",
+  "state": "published",
+  "lang": "en",
+  "title": "Nissan Americas discloses employee data breach via Oracle PeopleSoft zero-day",
+  "summary": "Nissan's Americas operations disclosed that attackers exploiting a zero-day in Oracle PeopleSoft accessed sensitive data belonging to current and former employees in the United States, Canada, Mexico and Brazil.",
+  "dates": {
+    "disclosed": "2026-06-29",
+    "occurred": "2026-05-27",
+    "confirmed": null,
+    "published": "2026-06-29T12:00:00.000Z",
+    "updated": "2026-11-28T17:02:59.860Z"
+  },
+  "claim": null,
+  "classification": {
+    "vector": "zero-day",
+    "impact": "data-theft",
+    "motive": "unknown",
+    "causes": [
+      "ICE-202"
+    ],
+    "confidence": "confirmed",
+    "actorType": "unknown",
+    "responseStatus": "contained"
+  },
+  "severity": {
+    "system": "ISS",
+    "version": "1.0",
+    "score": 2.6,
+    "base": 2.6,
+    "level": "low",
+    "unscored": null,
+    "parties": {
+      "people": 2.1,
+      "organisations": 0.6,
+      "society": 0
+    },
+    "harms": [
+      {
+        "party": "people",
+        "kind": "PRI",
+        "severity": 3
+      }
+    ],
+    "assurance": "C",
+    "supplemental": {
+      "AC": "A"
+    },
+    "rated": true,
+    "vector": "ISS:1.0/PB:L/PS:3/OB:L/OS:U/SB:N/SS:0/H:P-PRI3/AS:C/AC:A"
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": null,
+    "secrets": null,
+    "integrity": null,
+    "disrupted": null,
+    "safety": null,
+    "service": null,
+    "reach": null,
+    "downstreamOrgs": null
+  },
+  "victim": {
+    "id": "ORG-03352",
+    "name": "Nissan Americas",
+    "slug": "nissan-americas",
+    "sectors": [
+      "manufacturing"
+    ],
+    "naics": [
+      "31-33"
+    ],
+    "countries": [
+      "US",
+      "CA",
+      "MX",
+      "BR"
+    ],
+    "annualRevenueUsd": null,
+    "employees": null
+  },
+  "actors": [
+    {
+      "id": "ACT-00173",
+      "name": "ShinyHunters",
+      "slug": "shinyhunters",
+      "externalIds": {
+        "misp": "d4fd0a30-15d4-4dfd-bf98-beff5fe34c33",
+        "malpedia": "ShinyHunters"
+      }
+    },
+    {
+      "id": "ACT-00238",
+      "name": "UNC6240",
+      "slug": "unc6240"
+    }
+  ],
+  "individuals": [],
+  "malware": [],
+  "products": [
+    {
+      "name": "Oracle PeopleSoft Enterprise PeopleTools",
+      "slug": "oracle-peoplesoft-enterprise-peopletools"
+    }
+  ],
+  "campaigns": [],
+  "thirdParties": [],
+  "supplyChain": {
+    "role": null,
+    "origins": [],
+    "downstream": [],
+    "downstreamTotal": 0,
+    "affected": []
+  },
+  "impact": {
+    "recordsAffected": null,
+    "peopleAffected": 85,
+    "countBasis": "stated",
+    "lossUsd": null,
+    "ransomDemandedUsd": null,
+    "ransomPaidUsd": null,
+    "downtimeHours": null
+  },
+  "vulnerabilities": [
+    "CVE-2026-35273"
+  ],
+  "techniques": [],
+  "indicators": [],
+  "timeline": [
+    {
+      "date": "2026-05-27",
+      "event": "Earliest observed exploitation of the Oracle PeopleSoft zero-day (CVE-2026-35273) against internet-facing deployments, per Mandiant."
+    },
+    {
+      "date": "2026-06-09",
+      "event": "Exploitation activity against PeopleSoft instances runs through this date before Oracle's advisory is published."
+    },
+    {
+      "date": "2026-06-25",
+      "event": "Nissan begins mailing breach notification letters to affected employees."
+    },
+    {
+      "date": "2026-06-29",
+      "event": "Public reporting details the Nissan Americas employee data breach and its link to the PeopleSoft zero-day."
+    }
+  ],
+  "references": [
+    "https://www.theregister.com/security/2026/06/29/nissan-says-oracle-peoplesoft-break-in-may-have-spilled-payroll-records-ssns/5263534",
+    "https://www.infosecurity-magazine.com/news/nissan-oracle-peoplesoft-zero-day/",
+    "https://www.govinfosecurity.com/nissan-traces-data-breach-to-peoplesoft-zero-day-exploit-a-32113",
+    "https://www.cyberdaily.au/security/13825-hacked-automotive-giant-nissan-discloses-multi-country-data-breach"
+  ],
+  "crosswalk": {
+    "cyberbreaches": "nissan-americas-2026-06-29"
+  },
+  "veris": {
+    "action": [
+      "hacking"
+    ],
+    "attribute": [
+      "confidentiality"
+    ],
+    "actor": {
+      "variety": "external",
+      "motive": "Unknown"
+    }
+  },
+  "license": "CC-BY-4.0"
+}

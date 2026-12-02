@@ -1,0 +1,171 @@
+{
+  "irf": "1.0",
+  "marking": "TLP:CLEAR",
+  "id": "INC-2023-00050",
+  "url": "https://www.incidentdetails.com/en/incident/inc-2023-00050",
+  "state": "published",
+  "lang": "en",
+  "title": "UK Electoral Commission data breach",
+  "summary": "Chinese state-linked hackers exploited unpatched Microsoft Exchange ProxyShell flaws to dwell undetected in the UK Electoral Commission's systems for over a year, accessing electoral-register data on roughly 40 million voters.",
+  "dates": {
+    "disclosed": "2023-08-08",
+    "occurred": "2021-08-01",
+    "confirmed": null,
+    "published": "2023-08-08T12:00:00.000Z",
+    "updated": "2026-11-30T20:59:15.249Z"
+  },
+  "claim": null,
+  "classification": {
+    "vector": "vulnerability-exploit",
+    "impact": "data-theft",
+    "motive": "unknown",
+    "causes": [],
+    "confidence": "reported",
+    "actorType": "state",
+    "responseStatus": "resolved"
+  },
+  "severity": {
+    "system": "ISS",
+    "version": "1.0",
+    "score": 2,
+    "base": 2.2,
+    "level": "low",
+    "unscored": null,
+    "parties": {
+      "people": 1.7,
+      "organisations": 0.6,
+      "society": 0
+    },
+    "harms": [
+      {
+        "party": "people",
+        "kind": "PRI",
+        "severity": 1
+      }
+    ],
+    "assurance": "R",
+    "supplemental": {
+      "AC": "U"
+    },
+    "rated": false,
+    "vector": "ISS:1.0/PB:V/PS:1/OB:L/OS:U/SB:U/SS:U/H:P-PRI1/AS:R/AC:U"
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": null,
+    "secrets": null,
+    "integrity": null,
+    "disrupted": null,
+    "safety": null,
+    "service": null,
+    "reach": null,
+    "downstreamOrgs": null
+  },
+  "victim": {
+    "id": "ORG-00972",
+    "name": "UK Electoral Commission",
+    "slug": "uk-electoral-commission",
+    "sectors": [
+      "public-administration"
+    ],
+    "naics": [
+      "92"
+    ],
+    "countries": [
+      "GB"
+    ],
+    "stateAttributions": [
+      {
+        "by": "GB",
+        "basis": "government-attribution",
+        "country": "CN",
+        "certainty": "stated"
+      }
+    ],
+    "annualRevenueUsd": null,
+    "employees": null
+  },
+  "actors": [],
+  "individuals": [],
+  "malware": [],
+  "products": [
+    {
+      "name": "Microsoft Exchange Server",
+      "slug": "microsoft-exchange-server"
+    }
+  ],
+  "campaigns": [],
+  "thirdParties": [],
+  "supplyChain": {
+    "role": null,
+    "origins": [],
+    "downstream": [],
+    "downstreamTotal": 0,
+    "affected": []
+  },
+  "impact": {
+    "recordsAffected": 40000000,
+    "peopleAffected": 40000000,
+    "countBasis": "stated",
+    "lossUsd": null,
+    "ransomDemandedUsd": null,
+    "ransomPaidUsd": null,
+    "downtimeHours": null
+  },
+  "vulnerabilities": [
+    "CVE-2021-31207",
+    "CVE-2021-34473",
+    "CVE-2021-34523"
+  ],
+  "techniques": [],
+  "indicators": [],
+  "timeline": [
+    {
+      "date": "2021-08",
+      "event": "Hostile actors gain access to the Electoral Commission's network by exploiting the unpatched ProxyShell Microsoft Exchange vulnerability chain."
+    },
+    {
+      "date": "2021-08 / ",
+      "event": "Attackers dwell undetected for over a year, with access to reference copies of the electoral registers and the Commission's email and control systems."
+    },
+    {
+      "date": "2022-10",
+      "event": "The Commission detects suspicious activity on its network and begins working to remove the intruders and harden its systems."
+    },
+    {
+      "date": "2023-08-08",
+      "event": "The Electoral Commission publicly discloses the breach, nearly two years after initial access and ten months after detection."
+    },
+    {
+      "date": "2023-12",
+      "event": "The ICO issues a formal reprimand, finding the Commission failed to patch known vulnerabilities and had weak password practices."
+    },
+    {
+      "date": "2024-03-25",
+      "event": "The UK government attributes the attack to Chinese state-affiliated actors and sanctions a front company and individuals."
+    }
+  ],
+  "references": [
+    "https://www.electoralcommission.org.uk/media-centre/electoral-commission-subject-cyber-attack",
+    "https://ico.org.uk/media2/migrated/4030454/the-electoral-commission-reprimand.pdf",
+    "https://www.bleepingcomputer.com/news/security/uk-govt-links-2021-electoral-commission-breach-to-exchange-server/",
+    "https://techcrunch.com/2023/08/09/parsing-uk-electoral-commission-cyberattack/",
+    "https://www.electoralcommission.org.uk/media-centre/electoral-commission-response-cyber-attack-attribution-0"
+  ],
+  "crosswalk": {
+    "cyberbreaches": "uk-electoral-commission-2021"
+  },
+  "veris": {
+    "action": [
+      "hacking"
+    ],
+    "attribute": [
+      "confidentiality"
+    ],
+    "actor": {
+      "variety": "external",
+      "motive": "Unknown"
+    }
+  },
+  "license": "CC-BY-4.0"
+}

@@ -1,0 +1,197 @@
+{
+  "irf": "1.0",
+  "marking": "TLP:CLEAR",
+  "id": "INC-2023-00080",
+  "url": "https://www.incidentdetails.com/en/incident/inc-2023-00080",
+  "state": "published",
+  "lang": "en",
+  "title": "Kyivstar wiper attack",
+  "summary": "Russia's Sandworm group destroyed thousands of virtual servers and workstations at Kyivstar, Ukraine's largest mobile operator, knocking out service for some 24 million subscribers and disrupting air-raid alerts, banking and payments in the most damaging cyberattack on Ukrainian telecoms since the 2022 invasion.",
+  "dates": {
+    "disclosed": "2023-12-12",
+    "occurred": "2023-05-01",
+    "confirmed": null,
+    "published": "2023-12-12T12:00:00.000Z",
+    "updated": "2026-11-30T20:59:16.483Z"
+  },
+  "claim": null,
+  "classification": {
+    "vector": "credential-abuse",
+    "impact": "destruction",
+    "motive": "sabotage",
+    "causes": [],
+    "confidence": "confirmed",
+    "actorType": "unknown",
+    "responseStatus": "resolved"
+  },
+  "severity": {
+    "system": "ISS",
+    "version": "1.0",
+    "score": 7.9,
+    "base": 7.9,
+    "level": "high",
+    "unscored": null,
+    "parties": {
+      "people": 3.8,
+      "organisations": 2.1,
+      "society": 5.6
+    },
+    "harms": [
+      {
+        "party": "people",
+        "kind": "FUN",
+        "severity": 2
+      },
+      {
+        "party": "organisations",
+        "kind": "FUN",
+        "severity": 3
+      },
+      {
+        "party": "society",
+        "kind": "FUN",
+        "severity": 3
+      },
+      {
+        "party": "society",
+        "kind": "SEC",
+        "severity": 3
+      }
+    ],
+    "assurance": "C",
+    "supplemental": {
+      "AC": "U",
+      "CO": "7"
+    },
+    "rated": true,
+    "vector": "ISS:1.0/PB:V/PS:2/OB:L/OS:3/SB:H/SS:3/H:P-FUN2+O-FUN3+S-FUN3+S-SEC3/AS:C/AC:U/CO:7"
+  },
+  "harm": {
+    "data": null,
+    "sensitivity": null,
+    "secrets": null,
+    "integrity": "destroyed",
+    "disrupted": true,
+    "safety": null,
+    "service": null,
+    "reach": null,
+    "downstreamOrgs": null
+  },
+  "victim": {
+    "id": "ORG-01001",
+    "name": "Kyivstar",
+    "slug": "kyivstar",
+    "sectors": [
+      "information"
+    ],
+    "naics": [
+      "51"
+    ],
+    "countries": [
+      "UA"
+    ],
+    "annualRevenueUsd": null,
+    "employees": null
+  },
+  "actors": [
+    {
+      "id": "ACT-00900",
+      "name": "Sandworm",
+      "slug": "sandworm",
+      "aliases": [
+        "Quedagh",
+        "VOODOO BEAR",
+        "TEMP.Noble",
+        "IRON VIKING",
+        "ELECTRUM",
+        "TeleBots",
+        "IRIDIUM",
+        "Blue Echidna",
+        "FROZENBARENTS",
+        "UAC-0113",
+        "Seashell Blizzard",
+        "UAC-0082",
+        "APT44",
+        "BE2",
+        "PHANTOM",
+        "BlackEnergy Lite"
+      ],
+      "externalIds": {
+        "misp": "f512de42-f76b-40d2-9923-59e7dbdfec35",
+        "mitre": "G0034",
+        "malpedia": "Sandworm"
+      }
+    }
+  ],
+  "individuals": [],
+  "malware": [],
+  "products": [],
+  "campaigns": [],
+  "thirdParties": [],
+  "supplyChain": {
+    "role": null,
+    "origins": [],
+    "downstream": [],
+    "downstreamTotal": 0,
+    "affected": []
+  },
+  "impact": {
+    "recordsAffected": null,
+    "peopleAffected": 24000000,
+    "countBasis": "stated",
+    "lossUsd": 95000000,
+    "ransomDemandedUsd": null,
+    "ransomPaidUsd": null,
+    "downtimeHours": 48
+  },
+  "vulnerabilities": [],
+  "techniques": [],
+  "indicators": [],
+  "timeline": [
+    {
+      "date": "2023-05",
+      "event": "Sandworm operatives gain access to Kyivstar's network, likely via a compromised employee account, and dwell undetected for months."
+    },
+    {
+      "date": "2023-11",
+      "event": "Attackers achieve full access to the operator's infrastructure, positioning for a destructive strike."
+    },
+    {
+      "date": "2023-12-12",
+      "event": "A large-scale wiper attack erases thousands of virtual servers and PCs, taking mobile and Internet service offline for ~24 million subscribers."
+    },
+    {
+      "date": "2023-12-12",
+      "event": "Air-raid alert systems, ATMs, card payments and some retail point-of-sale terminals are disrupted as the outage cascades."
+    },
+    {
+      "date": "2023-12-20",
+      "event": "Kyivstar substantially restores mobile and Internet services after about a week of recovery."
+    }
+  ],
+  "references": [
+    "https://en.wikipedia.org/wiki/2023_Kyivstar_cyberattack",
+    "https://www.bankinfosecurity.com/russian-sandworm-group-snooped-kyivstar-networks-for-months-a-24027",
+    "https://therecord.media/kyivstar-cyberattack-war-crimes-prosecution-ukraine",
+    "https://cyberscoop.com/russia-ukraine-kyivstar-vitiuk/",
+    "https://www.theregister.com/2024/01/05/sandworm_kyivstar_hack/"
+  ],
+  "crosswalk": {
+    "cyberbreaches": "kyivstar-2023"
+  },
+  "veris": {
+    "action": [
+      "hacking",
+      "malware"
+    ],
+    "attribute": [
+      "availability",
+      "integrity"
+    ],
+    "actor": {
+      "variety": "external",
+      "motive": "Grudge"
+    }
+  },
+  "license": "CC-BY-4.0"
+}

@@ -1,0 +1,191 @@
+{
+  "irf": "1.0",
+  "marking": "TLP:CLEAR",
+  "id": "INC-2019-00092",
+  "url": "https://www.incidentdetails.com/en/incident/inc-2019-00092",
+  "state": "published",
+  "lang": "en",
+  "title": "Maastricht University Clop ransomware (Netherlands, 2019)",
+  "summary": "TA505 used Clop ransomware to encrypt 267 Maastricht University servers over Christmas 2019 after two phishing emails on 15–16 October had compromised the network. The university paid 30 BTC (~$220,000). The ransom Bitcoin — later seized from a money mule — was returned and had appreciated, leaving the university ahead by ~$300,000.",
+  "dates": {
+    "disclosed": "2019-12-23",
+    "occurred": "2019-10-15",
+    "confirmed": null,
+    "published": "2019-12-23T12:00:00.000Z",
+    "updated": "2026-11-28T06:14:10.757Z"
+  },
+  "claim": null,
+  "classification": {
+    "vector": "unknown",
+    "impact": "extortion",
+    "motive": "financial",
+    "causes": [],
+    "confidence": "reported",
+    "actorType": "criminal",
+    "responseStatus": "resolved"
+  },
+  "severity": {
+    "system": "ISS",
+    "version": "1.0",
+    "score": 1.1,
+    "base": 1.2,
+    "level": "low",
+    "unscored": null,
+    "parties": {
+      "people": 0.6,
+      "organisations": 0.6,
+      "society": 0
+    },
+    "harms": [
+      {
+        "party": "people",
+        "kind": "PRI",
+        "severity": 1
+      }
+    ],
+    "assurance": "R",
+    "supplemental": {
+      "AC": "U",
+      "CO": "5",
+      "RN": "P"
+    },
+    "rated": false,
+    "vector": "ISS:1.0/PB:U/PS:1/OB:L/OS:U/SB:U/SS:U/H:P-PRI1/AS:R/AC:U/CO:5/RN:P"
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": null,
+    "secrets": null,
+    "integrity": null,
+    "disrupted": null,
+    "safety": null,
+    "service": null,
+    "reach": null,
+    "downstreamOrgs": null
+  },
+  "victim": {
+    "id": "ORG-00590",
+    "name": "Maastricht University",
+    "slug": "maastricht-university",
+    "sectors": [
+      "education"
+    ],
+    "naics": [
+      "61"
+    ],
+    "countries": [
+      "NL"
+    ],
+    "annualRevenueUsd": null,
+    "employees": null
+  },
+  "actors": [
+    {
+      "id": "ACT-00070",
+      "name": "Clop",
+      "slug": "clop",
+      "aliases": [
+        "Cl0p"
+      ]
+    },
+    {
+      "id": "ACT-01014",
+      "name": "TA505",
+      "slug": "ta505",
+      "aliases": [
+        "SectorJ04",
+        "SectorJ04 Group",
+        "GRACEFUL SPIDER",
+        "GOLD TAHOE",
+        "Dudear",
+        "ATK103",
+        "Hive0065",
+        "CHIMBORAZO",
+        "Spandex Tempest",
+        "Lace Tempest",
+        "DEV-0950",
+        "FIN11",
+        "MONTY SPIDER"
+      ],
+      "externalIds": {
+        "misp": "03c80674-35f8-4fe0-be2b-226ed0fcd69f",
+        "mitre": "G0092",
+        "malpedia": "TA505"
+      }
+    }
+  ],
+  "individuals": [],
+  "malware": [],
+  "products": [],
+  "campaigns": [],
+  "thirdParties": [],
+  "supplyChain": {
+    "role": null,
+    "origins": [],
+    "downstream": [],
+    "downstreamTotal": 0,
+    "affected": []
+  },
+  "impact": {
+    "recordsAffected": null,
+    "peopleAffected": null,
+    "countBasis": "stated",
+    "lossUsd": 220000,
+    "ransomDemandedUsd": 220000,
+    "ransomPaidUsd": 220000,
+    "downtimeHours": null
+  },
+  "vulnerabilities": [],
+  "techniques": [],
+  "indicators": [],
+  "timeline": [
+    {
+      "date": "2019-10-15",
+      "event": "Two phishing emails reach Maastricht University staff; one is opened. TA505 establishes initial access."
+    },
+    {
+      "date": "2019-10-15",
+      "event": "Attackers move laterally through the network; on 21 November they gain administrative rights on an unpatched machine."
+    },
+    {
+      "date": "2019-12-23",
+      "event": "Clop ransomware encrypts 267 of the university's Windows servers, including backups."
+    },
+    {
+      "date": "2019-12-30",
+      "event": "After weighing options including rebuilding from scratch, Maastricht pays 30 BTC (~$220,000)."
+    },
+    {
+      "date": "2020-02",
+      "event": "Fox-IT publishes its investigation: a single unpatched server was the pivot point that allowed the malware to spread to all 267 affected machines."
+    },
+    {
+      "date": "2022-07",
+      "event": "A portion of the Bitcoin ransom — earlier seized by Dutch police from a money mule — is returned to the university. Bitcoin appreciation means the university ends up roughly $300,000 ahead of the original payment."
+    }
+  ],
+  "references": [
+    "https://www.bleepingcomputer.com/news/security/ta505-hackers-behind-maastricht-university-ransomware-attack/",
+    "https://www.securityweek.com/netherlands-university-pays-240000-after-targeted-ransomware-attack/",
+    "https://www.bleepingcomputer.com/news/security/maastricht-university-wound-up-earning-money-from-its-ransom-payment/",
+    "https://fortune.com/2022/07/06/university-of-maastricht-recovered-bitcoin-paid-in-ransomware-attackand-worth-510000-twice-value-at-time/",
+    "https://grahamcluley.com/dutch-university-ransomware/"
+  ],
+  "crosswalk": {
+    "cyberbreaches": "maastricht-university-2019"
+  },
+  "veris": {
+    "action": [
+      "malware"
+    ],
+    "attribute": [
+      "availability",
+      "confidentiality"
+    ],
+    "actor": {
+      "variety": "external",
+      "motive": "Financial"
+    }
+  },
+  "license": "CC-BY-4.0"
+}

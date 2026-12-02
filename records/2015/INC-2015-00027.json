@@ -1,0 +1,226 @@
+{
+  "irf": "1.0",
+  "marking": "TLP:CLEAR",
+  "id": "INC-2015-00027",
+  "url": "https://www.incidentdetails.com/en/incident/inc-2015-00027",
+  "state": "published",
+  "lang": "en",
+  "title": "U.S. Office of Personnel Management breach",
+  "summary": "Chinese state operators exfiltrated background-investigation forms (SF-86s) for 21.5 million U.S. federal employees and contractors — the most-damaging intelligence-loss cyber incident in U.S. government history.",
+  "dates": {
+    "disclosed": "2015-06-04",
+    "occurred": "2014-05-01",
+    "confirmed": null,
+    "published": "2015-06-04T12:00:00.000Z",
+    "updated": "2026-11-30T20:58:42.097Z"
+  },
+  "claim": null,
+  "classification": {
+    "vector": "phishing",
+    "impact": "data-theft",
+    "motive": "espionage",
+    "causes": [],
+    "confidence": "confirmed",
+    "actorType": "state",
+    "responseStatus": "resolved"
+  },
+  "severity": {
+    "system": "ISS",
+    "version": "1.0",
+    "score": 9.4,
+    "base": 9.4,
+    "level": "critical",
+    "unscored": null,
+    "parties": {
+      "people": 8.5,
+      "organisations": 1.4,
+      "society": 5.6
+    },
+    "harms": [
+      {
+        "party": "people",
+        "kind": "PRI",
+        "severity": 4
+      },
+      {
+        "party": "organisations",
+        "kind": "TRU",
+        "severity": 2
+      },
+      {
+        "party": "society",
+        "kind": "SEC",
+        "severity": 3
+      }
+    ],
+    "assurance": "C",
+    "supplemental": {
+      "AC": "U",
+      "CO": "8"
+    },
+    "rated": true,
+    "vector": "ISS:1.0/PB:V/PS:4/OB:L/OS:2/SB:H/SS:3/H:P-PRI4+O-TRU2+S-SEC3/AS:C/AC:U/CO:8"
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": null,
+    "secrets": null,
+    "integrity": null,
+    "disrupted": null,
+    "safety": null,
+    "service": null,
+    "reach": null,
+    "downstreamOrgs": null
+  },
+  "victim": {
+    "id": "ORG-00172",
+    "name": "U.S. Office of Personnel Management",
+    "slug": "u-s-office-of-personnel-management",
+    "sectors": [
+      "public-administration"
+    ],
+    "naics": [
+      "92"
+    ],
+    "countries": [
+      "US"
+    ],
+    "stateAttributions": [
+      {
+        "country": "CN",
+        "certainty": "stated"
+      }
+    ],
+    "annualRevenueUsd": null,
+    "employees": null
+  },
+  "actors": [
+    {
+      "id": "ACT-00300",
+      "name": "APT14",
+      "slug": "apt14",
+      "aliases": [
+        "ANCHOR PANDA",
+        "QAZTeam",
+        "ALUMINUM"
+      ],
+      "externalIds": {
+        "misp": "c82c904f-b3b4-40a2-bf0d-008912953104",
+        "malpedia": "APT14"
+      }
+    },
+    {
+      "id": "ACT-00305",
+      "name": "APT19",
+      "slug": "apt19",
+      "aliases": [
+        "DEEP PANDA",
+        "Codoso",
+        "WebMasters",
+        "KungFu Kittens",
+        "Black Vine",
+        "TEMP.Avengers",
+        "Group 13",
+        "PinkPanther",
+        "Shell Crew",
+        "BRONZE FIRESTONE",
+        "Pupa",
+        "Sunshop Group",
+        "Checkered Typhoon"
+      ],
+      "externalIds": {
+        "misp": "066d25c1-71bd-4bd4-8ca7-edbba00063f4",
+        "mitre": "G0009",
+        "malpedia": "APT19"
+      }
+    }
+  ],
+  "individuals": [],
+  "malware": [],
+  "products": [],
+  "campaigns": [
+    {
+      "name": "Chinese 'Big Four' PII collection campaign",
+      "slug": "chinese-big-four-pii-collection-campaign"
+    }
+  ],
+  "thirdParties": [],
+  "supplyChain": {
+    "role": null,
+    "origins": [],
+    "downstream": [],
+    "downstreamTotal": 0,
+    "affected": []
+  },
+  "impact": {
+    "recordsAffected": 21500000,
+    "peopleAffected": 21500000,
+    "countBasis": "stated",
+    "lossUsd": 350000000,
+    "ransomDemandedUsd": null,
+    "ransomPaidUsd": null,
+    "downtimeHours": null
+  },
+  "vulnerabilities": [],
+  "techniques": [],
+  "indicators": [],
+  "timeline": [
+    {
+      "date": "2014-05",
+      "event": "First confirmed Chinese state intrusion into OPM systems detected. Initial scope assessed as limited to administrative data."
+    },
+    {
+      "date": "2014-06",
+      "event": "OPM begins remediation of the initial intrusion. Operators are still resident; they relocate within the network rather than being evicted."
+    },
+    {
+      "date": "2014-09 / ",
+      "event": "Operators access background-investigation databases (e-QIP), exfiltrating SF-86 forms — the detailed personal histories submitted by every federal employee and contractor seeking a security clearance."
+    },
+    {
+      "date": "2015-03",
+      "event": "Operators exfiltrate fingerprint records on 5.6 million individuals."
+    },
+    {
+      "date": "2015-04",
+      "event": "OPM's CyTech-deployed network monitoring detects the active exfiltration after 11 months of dwell time."
+    },
+    {
+      "date": "2015-06-04",
+      "event": "OPM publicly discloses a breach of 4.2 million current and former federal employee personnel records."
+    },
+    {
+      "date": "2015-07-09",
+      "event": "OPM expands disclosure: a second, larger breach of background-investigation records exposed 21.5 million individuals."
+    },
+    {
+      "date": "2015-07-10",
+      "event": "OPM Director Katherine Archuleta resigns."
+    },
+    {
+      "date": "2016-09-07",
+      "event": "House Oversight Committee publishes a 241-page bipartisan report concluding OPM 'has failed to fulfill its role as the personnel security advisor to the federal government' and that the breach 'compromised national security for a generation'."
+    }
+  ],
+  "references": [
+    "https://oig.opm.gov/sites/default/files/reports/2015%20Cybersecurity%20Briefing%20Document_0.pdf",
+    "https://oversight.house.gov/wp-content/uploads/2016/09/The-OPM-Data-Breach-How-the-Government-Jeopardized-Our-National-Security-for-More-than-a-Generation.pdf",
+    "https://www.opm.gov/news/releases/2015/07/opm-announces-steps-to-protect-federal-workers-and-others-from-cyber-threats/"
+  ],
+  "crosswalk": {
+    "cyberbreaches": "opm-2015"
+  },
+  "veris": {
+    "action": [
+      "social"
+    ],
+    "attribute": [
+      "confidentiality"
+    ],
+    "actor": {
+      "variety": "external",
+      "motive": "Espionage"
+    }
+  },
+  "license": "CC-BY-4.0"
+}

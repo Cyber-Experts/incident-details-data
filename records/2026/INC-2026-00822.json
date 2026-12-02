@@ -1,0 +1,155 @@
+{
+  "irf": "1.0",
+  "marking": "TLP:CLEAR",
+  "id": "INC-2026-00822",
+  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00822",
+  "state": "published",
+  "lang": "en",
+  "title": "World Triathlon data breach exposes athlete medical and personal data via Metabase flaw (2026)",
+  "summary": "World Triathlon disclosed that an attacker exploited a critical flaw in its Metabase reporting tool to copy databases holding athletes' personal details, hashed passwords and medical information.",
+  "dates": {
+    "disclosed": "2026-11-13",
+    "occurred": "2026-08-06",
+    "confirmed": null,
+    "published": "2026-11-13T12:00:00.000Z",
+    "updated": "2026-11-30T21:15:47.588Z"
+  },
+  "claim": null,
+  "classification": {
+    "vector": "vulnerability-exploit",
+    "impact": "data-theft",
+    "motive": "unknown",
+    "causes": [],
+    "confidence": "confirmed",
+    "actorType": "unknown",
+    "responseStatus": "contained"
+  },
+  "severity": {
+    "system": "ISS",
+    "version": "1.0",
+    "score": 2.6,
+    "base": 2.6,
+    "level": "low",
+    "unscored": null,
+    "parties": {
+      "people": 2.1,
+      "organisations": 0.6,
+      "society": 0
+    },
+    "harms": [
+      {
+        "party": "people",
+        "kind": "PRI",
+        "severity": 3
+      }
+    ],
+    "assurance": "C",
+    "supplemental": {
+      "AC": "U"
+    },
+    "rated": true,
+    "vector": "ISS:1.0/PB:U/PS:3/OB:L/OS:U/SB:N/SS:0/H:P-PRI3/AS:C/AC:U"
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "special",
+    "secrets": null,
+    "integrity": null,
+    "disrupted": null,
+    "safety": null,
+    "service": null,
+    "reach": null,
+    "downstreamOrgs": null
+  },
+  "victim": {
+    "id": "ORG-03552",
+    "name": "World Triathlon",
+    "slug": "world-triathlon",
+    "sectors": [
+      "other-services"
+    ],
+    "naics": [
+      "81"
+    ],
+    "countries": [
+      "CH"
+    ],
+    "annualRevenueUsd": null,
+    "employees": null
+  },
+  "actors": [],
+  "individuals": [],
+  "malware": [],
+  "products": [
+    {
+      "name": "Metabase",
+      "slug": "metabase"
+    }
+  ],
+  "campaigns": [],
+  "thirdParties": [],
+  "supplyChain": {
+    "role": null,
+    "origins": [],
+    "downstream": [],
+    "downstreamTotal": 0,
+    "affected": []
+  },
+  "impact": {
+    "recordsAffected": null,
+    "peopleAffected": null,
+    "countBasis": "stated",
+    "lossUsd": null,
+    "ransomDemandedUsd": null,
+    "ransomPaidUsd": null,
+    "downtimeHours": null
+  },
+  "vulnerabilities": [
+    "CVE-2026-72898"
+  ],
+  "techniques": [],
+  "indicators": [],
+  "timeline": [
+    {
+      "date": "2026-08-06",
+      "event": "Metabase discloses CVE-2026-72898, an unauthenticated SQL-injection flaw (CVSS 10.0) in its password-reset endpoint."
+    },
+    {
+      "date": "2026-11-06",
+      "event": "An attacker exploits the Metabase flaw and copies complete database tables from World Triathlon's reporting tool."
+    },
+    {
+      "date": "2026-11-07",
+      "event": "A post on a hacking forum offers the stolen data for download."
+    },
+    {
+      "date": "2026-11-08",
+      "event": "World Triathlon identifies the breach, shuts down the affected tool, resets passwords and signs out all users."
+    },
+    {
+      "date": "2026-11-13",
+      "event": "World Triathlon's memo disclosing the incident to national federations is dated, and notification to affected individuals begins."
+    }
+  ],
+  "references": [
+    "https://www.slowtwitch.com/triathlon/world-triathlon-data-breach-exposed-athlete-medical-information-and-more/",
+    "https://the5krunner.com/2026/11/15/quick-read-world-triathlon-breach/",
+    "https://www.triathlonireland.com/news/data-security-incident-at-world-triathlon/"
+  ],
+  "crosswalk": {
+    "cyberbreaches": "world-triathlon-2026-11-13"
+  },
+  "veris": {
+    "action": [
+      "hacking"
+    ],
+    "attribute": [
+      "confidentiality"
+    ],
+    "actor": {
+      "variety": "external",
+      "motive": "Unknown"
+    }
+  },
+  "license": "CC-BY-4.0"
+}

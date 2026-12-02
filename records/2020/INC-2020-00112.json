@@ -1,0 +1,231 @@
+{
+  "irf": "1.0",
+  "marking": "TLP:CLEAR",
+  "id": "INC-2020-00112",
+  "url": "https://www.incidentdetails.com/en/incident/inc-2020-00112",
+  "state": "published",
+  "lang": "en",
+  "title": "SolarWinds SUNBURST supply-chain compromise (Cozy Bear)",
+  "summary": "Russian SVR operators trojanized SolarWinds Orion build infrastructure, distributing a backdoored update to 18,000 customers including the U.S. Treasury, Commerce, DHS, State, and Energy departments. The defining state cyberespionage operation of the decade.",
+  "dates": {
+    "disclosed": "2020-12-13",
+    "occurred": "2019-09-01",
+    "confirmed": null,
+    "published": "2020-12-13T12:00:00.000Z",
+    "updated": "2026-11-30T20:59:04.668Z"
+  },
+  "claim": null,
+  "classification": {
+    "vector": "supply-chain",
+    "impact": "unknown",
+    "motive": "unknown",
+    "causes": [],
+    "confidence": "confirmed",
+    "actorType": "state",
+    "responseStatus": "contained"
+  },
+  "severity": {
+    "system": "ISS",
+    "version": "1.0",
+    "score": 7.4,
+    "base": 7.4,
+    "level": "high",
+    "unscored": null,
+    "parties": {
+      "people": 0,
+      "organisations": 4.2,
+      "society": 5.6
+    },
+    "harms": [
+      {
+        "party": "organisations",
+        "kind": "SEC",
+        "severity": 3
+      },
+      {
+        "party": "organisations",
+        "kind": "PRI",
+        "severity": 3
+      },
+      {
+        "party": "society",
+        "kind": "SEC",
+        "severity": 3
+      }
+    ],
+    "assurance": "C",
+    "supplemental": {
+      "AC": "U",
+      "CO": "9"
+    },
+    "rated": true,
+    "vector": "ISS:1.0/PB:U/PS:U/OB:H/OS:3/SB:H/SS:3/H:O-SEC3+O-PRI3+S-SEC3/AS:C/AC:U/CO:9"
+  },
+  "harm": {
+    "data": null,
+    "sensitivity": null,
+    "secrets": null,
+    "integrity": null,
+    "disrupted": null,
+    "safety": null,
+    "service": null,
+    "reach": null,
+    "downstreamOrgs": null
+  },
+  "victim": {
+    "id": "ORG-00700",
+    "name": "SolarWinds",
+    "slug": "solarwinds",
+    "sectors": [
+      "information",
+      "public-administration",
+      "finance"
+    ],
+    "naics": [
+      "51",
+      "92",
+      "52"
+    ],
+    "countries": [
+      "US"
+    ],
+    "stateAttributions": [
+      {
+        "country": "RU",
+        "certainty": "stated"
+      }
+    ],
+    "annualRevenueUsd": null,
+    "employees": null
+  },
+  "actors": [
+    {
+      "id": "ACT-00087",
+      "name": "APT29",
+      "slug": "apt29",
+      "aliases": [
+        "Group 100",
+        "COZY BEAR",
+        "The Dukes",
+        "Minidionis",
+        "SeaDuke",
+        "YTTRIUM",
+        "IRON HEMLOCK",
+        "Grizzly Steppe",
+        "ATK7",
+        "Cloaked Ursa",
+        "TA421",
+        "Blue Kitsune",
+        "ITG11",
+        "BlueBravo",
+        "Nobelium",
+        "UAC-0029",
+        "Midnight Blizzard",
+        "UNC2452",
+        "DarkHalo",
+        "StellarParticle",
+        "Solar Phoenix"
+      ],
+      "externalIds": {
+        "misp": "b2056ff0-00b9-482e-b11c-c771daa5f28a",
+        "mitre": "G0016",
+        "malpedia": "APT29"
+      },
+      "attribution": {
+        "basis": "vendor-report",
+        "certainty": "stated"
+      }
+    },
+    {
+      "id": "ACT-01298",
+      "name": "Russian Foreign Intelligence Service",
+      "slug": "russian-foreign-intelligence-service"
+    }
+  ],
+  "individuals": [],
+  "malware": [],
+  "products": [],
+  "campaigns": [],
+  "thirdParties": [],
+  "supplyChain": {
+    "role": null,
+    "origins": [],
+    "downstream": [],
+    "downstreamTotal": 0,
+    "affected": []
+  },
+  "impact": {
+    "recordsAffected": null,
+    "peopleAffected": null,
+    "countBasis": "stated",
+    "lossUsd": 100000000000,
+    "ransomDemandedUsd": null,
+    "ransomPaidUsd": null,
+    "downtimeHours": null
+  },
+  "vulnerabilities": [],
+  "techniques": [],
+  "indicators": [],
+  "timeline": [
+    {
+      "date": "2019-09",
+      "event": "SVR-attributed operators compromise SolarWinds' Orion software build environment. Initial access vector remains publicly unconfirmed."
+    },
+    {
+      "date": "2019-10",
+      "event": "Operators conduct reconnaissance and develop the SUNSPOT build-server implant that will inject malicious code into Orion at compile time."
+    },
+    {
+      "date": "2020-02",
+      "event": "SUNBURST backdoor is injected into the legitimate Orion software update. Signed with a valid SolarWinds certificate."
+    },
+    {
+      "date": "2020-03 / ",
+      "event": "Trojanized Orion update distributed to approximately 18,000 SolarWinds customers via the standard update mechanism."
+    },
+    {
+      "date": "2020-06 / ",
+      "event": "Operators selectively activate SUNBURST against ~100 high-value targets, including U.S. federal agencies. Hands-on-keyboard operations follow at FireEye, Microsoft, U.S. Treasury, Commerce, State, DHS, NIH, DoE, DoJ."
+    },
+    {
+      "date": "2020-12-08",
+      "event": "FireEye publicly discloses that they have been breached and their red-team tools stolen. They begin investigating their own intrusion and trace it to a trojanized SolarWinds Orion update."
+    },
+    {
+      "date": "2020-12-13",
+      "event": "FireEye, SolarWinds, and the U.S. government simultaneously publish technical analysis of SUNBURST. CISA issues Emergency Directive 21-01 ordering all federal civilian agencies to disconnect Orion."
+    },
+    {
+      "date": "2020-12-17",
+      "event": "Microsoft publishes their analysis (naming the actor 'Solorigate' and later 'NOBELIUM'). U.S. Treasury and Commerce confirm intrusions."
+    },
+    {
+      "date": "2021-01-05",
+      "event": "CISA, FBI, ODNI, and NSA jointly attribute the operation to 'an Advanced Persistent Threat actor, likely Russian in origin'."
+    },
+    {
+      "date": "2021-04-15",
+      "event": "U.S. formally attributes SolarWinds to the Russian SVR (Foreign Intelligence Service). Executive Order issued imposing sanctions."
+    }
+  ],
+  "references": [
+    "https://www.cisa.gov/news-events/cybersecurity-advisories/aa20-352a",
+    "https://www.microsoft.com/en-us/security/blog/2020/12/18/analyzing-solorigate-the-compromised-dll-file-that-started-a-sophisticated-cyberattack/",
+    "https://www.fireeye.com/blog/threat-research/2020/12/evasive-attacker-leverages-solarwinds-supply-chain-compromises-with-sunburst-backdoor.html",
+    "https://www.gao.gov/products/gao-22-104746"
+  ],
+  "crosswalk": {
+    "cyberbreaches": "solarwinds-sunburst-2020"
+  },
+  "veris": {
+    "action": [
+      "hacking"
+    ],
+    "attribute": [],
+    "actor": {
+      "variety": "external",
+      "motive": "Unknown"
+    }
+  },
+  "license": "CC-BY-4.0"
+}

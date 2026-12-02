@@ -1,0 +1,138 @@
+{
+  "irf": "1.0",
+  "marking": "TLP:CLEAR",
+  "id": "INC-2026-00769",
+  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00769",
+  "state": "published",
+  "lang": "en",
+  "title": "ConnectWise shuts down Cloud Backup after attackers hijack its Microsoft 365 app identity",
+  "summary": "ConnectWise disabled its Cloud Backup service after a compromised credential let attackers authenticate as the application itself and sign in to at least 173 customer Microsoft 365 tenants.",
+  "dates": {
+    "disclosed": "2026-10-17",
+    "occurred": "2026-10-14",
+    "confirmed": null,
+    "published": "2026-10-17T12:00:00.000Z",
+    "updated": "2026-11-30T21:01:02.878Z"
+  },
+  "claim": null,
+  "classification": {
+    "vector": "supply-chain",
+    "impact": "unknown",
+    "motive": "unknown",
+    "causes": [],
+    "confidence": "reported",
+    "actorType": "unknown",
+    "responseStatus": "ongoing"
+  },
+  "severity": {
+    "system": "ISS",
+    "version": "1.0",
+    "score": 1.4,
+    "base": 1.6,
+    "level": "low",
+    "unscored": null,
+    "parties": {
+      "people": 0,
+      "organisations": 1.6,
+      "society": 0
+    },
+    "harms": [
+      {
+        "party": "organisations",
+        "kind": "FUN",
+        "severity": 1
+      }
+    ],
+    "assurance": "R",
+    "supplemental": {
+      "AC": "U"
+    },
+    "rated": true,
+    "vector": "ISS:1.0/PB:U/PS:U/OB:V/OS:1/SB:N/SS:0/H:O-FUN1/AS:R/AC:U"
+  },
+  "harm": {
+    "data": null,
+    "sensitivity": null,
+    "secrets": null,
+    "integrity": null,
+    "disrupted": true,
+    "safety": null,
+    "service": null,
+    "reach": null,
+    "downstreamOrgs": null
+  },
+  "victim": {
+    "id": "ORG-03501",
+    "name": "ConnectWise",
+    "slug": "connectwise",
+    "sectors": [
+      "information"
+    ],
+    "naics": [
+      "51"
+    ],
+    "countries": [
+      "US"
+    ],
+    "annualRevenueUsd": null,
+    "employees": null
+  },
+  "actors": [],
+  "individuals": [],
+  "malware": [],
+  "products": [],
+  "campaigns": [],
+  "thirdParties": [],
+  "supplyChain": {
+    "role": null,
+    "origins": [],
+    "downstream": [],
+    "downstreamTotal": 0,
+    "affected": []
+  },
+  "impact": {
+    "recordsAffected": null,
+    "peopleAffected": null,
+    "countBasis": "stated",
+    "lossUsd": null,
+    "ransomDemandedUsd": null,
+    "ransomPaidUsd": null,
+    "downtimeHours": null
+  },
+  "vulnerabilities": [],
+  "techniques": [],
+  "indicators": [],
+  "timeline": [
+    {
+      "date": "2026-10-14",
+      "event": "A compromised Cloud Backup credential begins pulling Microsoft Graph tokens from customer tenants, according to incident responder Huntress."
+    },
+    {
+      "date": "2026-10-15",
+      "event": "Microsoft confirms unauthorized authentication attempts from a single IP address tied to the activity."
+    },
+    {
+      "date": "2026-10-17",
+      "event": "ConnectWise disables seven application identities, revokes certificates, invalidates shared Cloud Backup credentials, and shuts off Cloud Backup access for partners and customers."
+    }
+  ],
+  "references": [
+    "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-365-tenants-via-connectwise-supply-chain-attack/",
+    "https://thehackernews.com/2026/10/hackers-use-compromised-connectwise.html",
+    "https://www.huntress.com/blog/vendor-credential-enables-unauthorized-access"
+  ],
+  "crosswalk": {
+    "cyberbreaches": "connectwise-cloud-backup-2026-10-17"
+  },
+  "veris": {
+    "action": [
+      "hacking"
+    ],
+    "attribute": [],
+    "actor": {
+      "variety": "external",
+      "motive": "Unknown"
+    }
+  },
+  "license": "CC-BY-4.0"
+}

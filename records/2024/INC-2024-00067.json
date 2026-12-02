@@ -1,0 +1,199 @@
+{
+  "irf": "1.0",
+  "marking": "TLP:CLEAR",
+  "id": "INC-2024-00067",
+  "url": "https://www.incidentdetails.com/en/incident/inc-2024-00067",
+  "state": "published",
+  "lang": "en",
+  "title": "AT&T Snowflake call-records breach",
+  "summary": "AT&T disclosed that attackers used credentials stolen by infostealers to authenticate into its Snowflake cloud-data-warehouse tenant — which lacked MFA — and exfiltrated call and text metadata covering nearly all 110 million AT&T wireless customers.",
+  "dates": {
+    "disclosed": "2024-07-12",
+    "occurred": "2024-04-14",
+    "confirmed": null,
+    "published": "2024-07-12T12:00:00.000Z",
+    "updated": "2026-11-30T20:59:19.353Z"
+  },
+  "claim": null,
+  "classification": {
+    "vector": "credential-abuse",
+    "impact": "data-theft",
+    "motive": "unknown",
+    "causes": [
+      "ICE-403"
+    ],
+    "confidence": "confirmed",
+    "actorType": "unknown",
+    "responseStatus": "resolved"
+  },
+  "severity": {
+    "system": "ISS",
+    "version": "1.0",
+    "score": 5.2,
+    "base": 5.2,
+    "level": "medium",
+    "unscored": null,
+    "parties": {
+      "people": 4.5,
+      "organisations": 1.4,
+      "society": 0
+    },
+    "harms": [
+      {
+        "party": "people",
+        "kind": "PRI",
+        "severity": 2
+      },
+      {
+        "party": "organisations",
+        "kind": "SEC",
+        "severity": 2
+      },
+      {
+        "party": "organisations",
+        "kind": "PRO",
+        "severity": 1
+      }
+    ],
+    "assurance": "C",
+    "supplemental": {
+      "AC": "O",
+      "CO": "8",
+      "RN": "P",
+      "SP": "C"
+    },
+    "rated": true,
+    "vector": "ISS:1.0/PB:X/PS:2/OB:L/OS:2/SB:N/SS:0/H:P-PRI2+O-SEC2+O-PRO1/AS:C/AC:O/CO:8/RN:P/SP:C"
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials",
+    "secrets": null,
+    "integrity": null,
+    "disrupted": null,
+    "safety": null,
+    "service": null,
+    "reach": null,
+    "downstreamOrgs": null
+  },
+  "victim": {
+    "id": "ORG-01067",
+    "name": "AT&T Communications",
+    "slug": "at-and-t-communications",
+    "sectors": [
+      "information"
+    ],
+    "naics": [
+      "51"
+    ],
+    "countries": [
+      "US"
+    ],
+    "sameEvent": [
+      "INC-2024-00029",
+      "INC-2024-00044",
+      "INC-2024-00048"
+    ],
+    "annualRevenueUsd": null,
+    "employees": null
+  },
+  "actors": [
+    {
+      "id": "ACT-00174",
+      "name": "UNC5537",
+      "slug": "unc5537",
+      "externalIds": {
+        "misp": "b8c6da46-4c9a-4075-b9f3-3b5ef7bd3534",
+        "malpedia": "UNC5537"
+      }
+    }
+  ],
+  "individuals": [],
+  "malware": [],
+  "products": [],
+  "campaigns": [
+    {
+      "name": "Snowflake cohort credential-stuffing campaign (2024)",
+      "slug": "snowflake-cohort-credential-stuffing-campaign-2024"
+    }
+  ],
+  "thirdParties": [
+    {
+      "id": "ORG-03658",
+      "name": "Snowflake",
+      "slug": "snowflake"
+    }
+  ],
+  "supplyChain": {
+    "role": "second-order",
+    "origins": [
+      "INC-2024-00044"
+    ],
+    "downstream": [],
+    "downstreamTotal": 0,
+    "affected": []
+  },
+  "impact": {
+    "recordsAffected": 110000000,
+    "peopleAffected": 110000000,
+    "countBasis": "stated",
+    "lossUsd": 200000000,
+    "ransomDemandedUsd": 1000000,
+    "ransomPaidUsd": 370000,
+    "downtimeHours": null
+  },
+  "vulnerabilities": [],
+  "techniques": [],
+  "indicators": [],
+  "timeline": [
+    {
+      "date": "2024-04-14",
+      "event": "Operators authenticate to AT&T's Snowflake tenant using credentials harvested by infostealer malware from a developer or contractor's workstation. AT&T's Snowflake tenant does not require MFA."
+    },
+    {
+      "date": "2024-04-14",
+      "event": "Operators exfiltrate call detail records for nearly all AT&T wireless customers covering 1 May 2022 to 31 October 2022, plus a single day of records from 2 January 2023. Approximately 110 million customers' metadata captured."
+    },
+    {
+      "date": "2024-05-19",
+      "event": "AT&T detects unusual outbound traffic from the Snowflake environment and engages incident response."
+    },
+    {
+      "date": "2024-06-04",
+      "event": "Snowflake publicly discloses that 'a limited number of Snowflake customers' have been compromised via stolen credentials. The cohort is later revealed to be ~165 organisations including AT&T, Ticketmaster, Santander, Advance Auto Parts."
+    },
+    {
+      "date": "2024-07-12",
+      "event": "AT&T publicly discloses its breach. AT&T also confirms that it paid the attackers ~$370,000 in cryptocurrency for assurance of data deletion — a payment that did not prevent subsequent partial public sample releases."
+    },
+    {
+      "date": "2024-10-30",
+      "event": "U.S. and Canadian law enforcement arrest Connor Moucka (Canadian national) in Kitchener, Ontario, on a U.S. warrant for the Snowflake-related extortion campaign."
+    },
+    {
+      "date": "2024-11-04",
+      "event": "U.S. DOJ unseals indictment against Moucka and a co-conspirator John Binns (already in Turkey, previously implicated in the 2021 T-Mobile breach)."
+    }
+  ],
+  "references": [
+    "https://about.att.com/story/2024/addressing-illegal-download.html",
+    "https://services.google.com/fh/files/misc/uncovering-unc5537.pdf",
+    "https://www.justice.gov/usao-wdwa/pr/canadian-charged-fraud-and-extortion-scheme-targeting-three-billion-records-many-major"
+  ],
+  "crosswalk": {
+    "cyberbreaches": "att-snowflake-2024"
+  },
+  "veris": {
+    "action": [
+      "hacking"
+    ],
+    "attribute": [
+      "confidentiality"
+    ],
+    "actor": {
+      "variety": "external",
+      "motive": "Unknown"
+    }
+  },
+  "license": "CC-BY-4.0"
+}

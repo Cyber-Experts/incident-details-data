@@ -1,0 +1,204 @@
+{
+  "irf": "1.0",
+  "marking": "TLP:CLEAR",
+  "id": "INC-2018-00081",
+  "url": "https://www.incidentdetails.com/en/incident/inc-2018-00081",
+  "state": "published",
+  "lang": "en",
+  "title": "Marriott / Starwood guest data breach",
+  "summary": "Chinese state-attributed operators sat undetected on Starwood's guest reservation database from 2014, surviving Marriott's 2016 acquisition. Disclosed 2018: 500 million guest records exposed, including 5.25 million unencrypted passport numbers.",
+  "dates": {
+    "disclosed": "2018-11-30",
+    "occurred": "2014-07-01",
+    "confirmed": null,
+    "published": "2018-11-30T12:00:00.000Z",
+    "updated": "2026-11-30T20:58:57.052Z"
+  },
+  "claim": null,
+  "classification": {
+    "vector": "unknown",
+    "impact": "data-theft",
+    "motive": "espionage",
+    "causes": [],
+    "confidence": "confirmed",
+    "actorType": "state",
+    "responseStatus": "resolved"
+  },
+  "severity": {
+    "system": "ISS",
+    "version": "1.0",
+    "score": 6,
+    "base": 6,
+    "level": "medium",
+    "unscored": null,
+    "parties": {
+      "people": 4.9,
+      "organisations": 2.1,
+      "society": 0
+    },
+    "harms": [
+      {
+        "party": "people",
+        "kind": "PRI",
+        "severity": 3
+      },
+      {
+        "party": "organisations",
+        "kind": "SEC",
+        "severity": 3
+      }
+    ],
+    "assurance": "C",
+    "supplemental": {
+      "AC": "U",
+      "CO": "8"
+    },
+    "rated": true,
+    "vector": "ISS:1.0/PB:H/PS:3/OB:L/OS:3/SB:N/SS:0/H:P-PRI3+O-SEC3/AS:C/AC:U/CO:8"
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial",
+    "secrets": null,
+    "integrity": null,
+    "disrupted": null,
+    "safety": null,
+    "service": null,
+    "reach": null,
+    "downstreamOrgs": null
+  },
+  "victim": {
+    "id": "ORG-00488",
+    "name": "Marriott International / Starwood Hotels & Resorts",
+    "slug": "marriott-international-starwood-hotels-and-resorts",
+    "sectors": [
+      "accommodation-food"
+    ],
+    "naics": [
+      "72"
+    ],
+    "countries": [
+      "US"
+    ],
+    "stateAttributions": [
+      {
+        "country": "CN",
+        "certainty": "stated"
+      }
+    ],
+    "annualRevenueUsd": null,
+    "employees": null
+  },
+  "actors": [
+    {
+      "id": "ACT-00298",
+      "name": "APT10",
+      "slug": "apt10",
+      "aliases": [
+        "STONE PANDA",
+        "Menupass Team",
+        "happyyongzi",
+        "POTASSIUM",
+        "Red Apollo",
+        "CVNX",
+        "HOGFISH",
+        "Cloud Hopper",
+        "BRONZE RIVERSIDE",
+        "ATK41",
+        "Granite Taurus",
+        "TA429",
+        "Cicada",
+        "Purple Typhoon"
+      ],
+      "externalIds": {
+        "misp": "56b37b05-72e7-4a89-ba8a-61ce45269a8c",
+        "mitre": "G0045",
+        "malpedia": "APT10"
+      }
+    }
+  ],
+  "individuals": [],
+  "malware": [],
+  "products": [],
+  "campaigns": [
+    {
+      "name": "Chinese 'Big Four' PII collection campaign",
+      "slug": "chinese-big-four-pii-collection-campaign"
+    }
+  ],
+  "thirdParties": [],
+  "supplyChain": {
+    "role": null,
+    "origins": [],
+    "downstream": [],
+    "downstreamTotal": 0,
+    "affected": []
+  },
+  "impact": {
+    "recordsAffected": 500000000,
+    "peopleAffected": 500000000,
+    "countBasis": "stated",
+    "lossUsd": 200000000,
+    "ransomDemandedUsd": null,
+    "ransomPaidUsd": null,
+    "downtimeHours": null
+  },
+  "vulnerabilities": [],
+  "techniques": [],
+  "indicators": [],
+  "timeline": [
+    {
+      "date": "2014-07",
+      "event": "Initial intrusion into Starwood Hotels' reservation network. Operators install RAT (web shell + MimiKatz + multiple custom implants) and establish persistent access to the central guest reservation database."
+    },
+    {
+      "date": "2014 / 201",
+      "event": "Continuous access to Starwood guest reservations for over four years."
+    },
+    {
+      "date": "2016-09-23",
+      "event": "Marriott completes $13.6B acquisition of Starwood. Marriott begins planning to migrate Starwood reservations onto Marriott's own platform but does not complete the migration before the breach is detected."
+    },
+    {
+      "date": "2018-09-08",
+      "event": "Marriott's threat-detection tool (Accenture-managed) alerts on suspicious internal database query activity from the Starwood environment."
+    },
+    {
+      "date": "2018-11-30",
+      "event": "Marriott publicly discloses the breach. Initial scope: up to 500 million guest records, including 5.25 million unencrypted passport numbers and 8.6 million encrypted payment cards."
+    },
+    {
+      "date": "2018-12-11",
+      "event": "U.S. government (NSA, DHS) and security press attribute the operation to Chinese intelligence services."
+    },
+    {
+      "date": "2020-10-30",
+      "event": "UK ICO fines Marriott £18.4M (~$23.8M USD) — at the time the third-largest GDPR penalty ever issued."
+    },
+    {
+      "date": "2024-10-09",
+      "event": "Marriott agrees to $52M multi-state attorneys general settlement."
+    }
+  ],
+  "references": [
+    "https://news.marriott.com/news/2018/11/30/marriott-announces-starwood-guest-reservation-database-security-incident",
+    "https://www.washingtonpost.com/world/national-security/china-hackers-marriott-breach/2018/12/11/d3082b8e-fcb1-11e8-83c0-b06139e540e5_story.html",
+    "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2020/10/ico-fines-marriott-international-inc-184million-for-failing-to-keep-customers-personal-data-secure/"
+  ],
+  "crosswalk": {
+    "cyberbreaches": "marriott-starwood-2018"
+  },
+  "veris": {
+    "action": [
+      "unknown"
+    ],
+    "attribute": [
+      "confidentiality"
+    ],
+    "actor": {
+      "variety": "external",
+      "motive": "Espionage"
+    }
+  },
+  "license": "CC-BY-4.0"
+}

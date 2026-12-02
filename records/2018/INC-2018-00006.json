@@ -1,0 +1,200 @@
+{
+  "irf": "1.0",
+  "marking": "TLP:CLEAR",
+  "id": "INC-2018-00006",
+  "url": "https://www.incidentdetails.com/en/incident/inc-2018-00006",
+  "state": "published",
+  "lang": "en",
+  "title": "Coincheck NEM heist",
+  "summary": "Tokyo-based cryptocurrency exchange Coincheck lost 523 million NEM tokens (~$530M at the time) from a hot wallet that had no multi-signature protection. The largest single crypto-exchange theft at the time — later attributed to North Korea's Lazarus Group.",
+  "dates": {
+    "disclosed": "2018-01-26",
+    "occurred": null,
+    "confirmed": null,
+    "published": "2018-01-26T12:00:00.000Z",
+    "updated": "2026-11-30T20:58:53.791Z"
+  },
+  "claim": null,
+  "classification": {
+    "vector": "credential-abuse",
+    "impact": "financial-theft",
+    "motive": "financial",
+    "causes": [],
+    "confidence": "reported",
+    "actorType": "criminal",
+    "responseStatus": "unknown"
+  },
+  "severity": {
+    "system": "ISS",
+    "version": "1.0",
+    "score": 4.1,
+    "base": 4.6,
+    "level": "medium",
+    "unscored": null,
+    "parties": {
+      "people": 3.2,
+      "organisations": 2.1,
+      "society": 0
+    },
+    "harms": [
+      {
+        "party": "people",
+        "kind": "PRO",
+        "severity": 2
+      },
+      {
+        "party": "organisations",
+        "kind": "FUN",
+        "severity": 3
+      },
+      {
+        "party": "organisations",
+        "kind": "SEC",
+        "severity": 2
+      }
+    ],
+    "assurance": "R",
+    "supplemental": {
+      "AC": "U",
+      "CO": "8"
+    },
+    "rated": true,
+    "vector": "ISS:1.0/PB:H/PS:2/OB:L/OS:3/SB:N/SS:0/H:P-PRO2+O-FUN3+O-SEC2/AS:R/AC:U/CO:8"
+  },
+  "harm": {
+    "data": null,
+    "sensitivity": null,
+    "secrets": null,
+    "integrity": null,
+    "disrupted": null,
+    "safety": null,
+    "service": null,
+    "reach": null,
+    "downstreamOrgs": null
+  },
+  "victim": {
+    "id": "ORG-00413",
+    "name": "Coincheck Inc.",
+    "slug": "coincheck-inc",
+    "sectors": [
+      "finance",
+      "information"
+    ],
+    "naics": [
+      "52",
+      "51"
+    ],
+    "countries": [
+      "JP"
+    ],
+    "annualRevenueUsd": null,
+    "employees": null
+  },
+  "actors": [
+    {
+      "id": "ACT-00020",
+      "name": "DPRK RGB",
+      "slug": "dprk-rgb"
+    },
+    {
+      "id": "ACT-00022",
+      "name": "Lazarus Group",
+      "slug": "lazarus-group",
+      "aliases": [
+        "APT38",
+        "Hidden Cobra",
+        "Zinc",
+        "TraderTraitor",
+        "Stardust Chollima"
+      ]
+    }
+  ],
+  "individuals": [],
+  "malware": [],
+  "products": [],
+  "campaigns": [
+    {
+      "name": "Lazarus cryptocurrency-theft programme",
+      "slug": "lazarus-cryptocurrency-theft-programme"
+    }
+  ],
+  "thirdParties": [],
+  "supplyChain": {
+    "role": null,
+    "origins": [],
+    "downstream": [],
+    "downstreamTotal": 0,
+    "affected": []
+  },
+  "impact": {
+    "recordsAffected": null,
+    "peopleAffected": 260000,
+    "countBasis": "stated",
+    "lossUsd": 530000000,
+    "ransomDemandedUsd": null,
+    "ransomPaidUsd": null,
+    "downtimeHours": 720
+  },
+  "vulnerabilities": [],
+  "techniques": [],
+  "indicators": [],
+  "timeline": [
+    {
+      "date": "2017-11 / ",
+      "event": "Lazarus operators conduct spearphishing campaign targeting Coincheck engineers via LinkedIn-themed lures and fake job-offer documents."
+    },
+    {
+      "date": "2018-01-26",
+      "event": "Unauthorised outbound transaction of 523,000,000 NEM (XEM) tokens from Coincheck's primary NEM hot wallet to attacker-controlled wallets."
+    },
+    {
+      "date": "2018-01-26",
+      "event": "Coincheck detects the abnormal balance, suspends all NEM withdrawals."
+    },
+    {
+      "date": "2018-01-26",
+      "event": "Coincheck holds press conference confirming the theft. Initial loss estimate: ~58 billion yen (~$530M USD at the time)."
+    },
+    {
+      "date": "2018-01-27",
+      "event": "NEM Foundation tags the stolen wallets and works with major exchanges to flag transactions. The taint mechanism reduces but does not prevent laundering."
+    },
+    {
+      "date": "2018-01-28",
+      "event": "Coincheck commits to compensating all 260,000 affected NEM holders from corporate reserves at a fixed rate."
+    },
+    {
+      "date": "2018-03-08",
+      "event": "Japan's FSA orders Coincheck to improve operations; cites lack of multi-signature wallets and absence of cold storage for the stolen NEM."
+    },
+    {
+      "date": "2018-04-06",
+      "event": "Monex Group acquires Coincheck for ~$33.5M, recapitalising the exchange after the theft."
+    },
+    {
+      "date": "2020-01-16",
+      "event": "U.N. Panel of Experts report on DPRK sanctions formally attributes Coincheck (along with several other crypto-exchange thefts) to North Korean state actors."
+    }
+  ],
+  "references": [
+    "https://corporate.coincheck.com/news/20180127.html",
+    "https://www.fsa.go.jp/en/news/2018/20180129-2.html",
+    "https://www.un.org/press/en/2022/sc14816.doc.htm"
+  ],
+  "crosswalk": {
+    "cyberbreaches": "coincheck-2018"
+  },
+  "veris": {
+    "action": [
+      "hacking"
+    ],
+    "attribute": [
+      "integrity"
+    ],
+    "actor": {
+      "variety": "external",
+      "motive": "Financial"
+    }
+  },
+  "license": "CC-BY-4.0"
+}

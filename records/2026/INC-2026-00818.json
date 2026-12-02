@@ -1,0 +1,165 @@
+{
+  "irf": "1.0",
+  "marking": "TLP:CLEAR",
+  "id": "INC-2026-00818",
+  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00818",
+  "state": "published",
+  "lang": "en",
+  "title": "Stolen Fireworks AI credentials used to push a malicious Claude Code extension on Cursor (2026)",
+  "summary": "Cursor said attackers used credentials stolen from its AI provider Fireworks AI to slip a tampered Claude Code extension into its marketplace cache for about 11 hours.",
+  "dates": {
+    "disclosed": "2026-11-13",
+    "occurred": "2026-10-29",
+    "confirmed": null,
+    "published": "2026-11-13T12:00:00.000Z",
+    "updated": "2026-11-30T21:01:04.747Z"
+  },
+  "claim": null,
+  "classification": {
+    "vector": "supply-chain",
+    "impact": "data-theft",
+    "motive": "unknown",
+    "causes": [
+      "ICE-401"
+    ],
+    "confidence": "reported",
+    "actorType": "unknown",
+    "responseStatus": "contained"
+  },
+  "severity": {
+    "system": "ISS",
+    "version": "1.0",
+    "score": 2.9,
+    "base": 3.2,
+    "level": "low",
+    "unscored": null,
+    "parties": {
+      "people": 1.4,
+      "organisations": 2.1,
+      "society": 0
+    },
+    "harms": [
+      {
+        "party": "people",
+        "kind": "PRI",
+        "severity": 2
+      },
+      {
+        "party": "organisations",
+        "kind": "PRI",
+        "severity": 3
+      },
+      {
+        "party": "organisations",
+        "kind": "FUN",
+        "severity": 3
+      },
+      {
+        "party": "organisations",
+        "kind": "SEC",
+        "severity": 2
+      }
+    ],
+    "assurance": "R",
+    "supplemental": {
+      "AC": "O",
+      "SP": "C"
+    },
+    "rated": true,
+    "vector": "ISS:1.0/PB:U/PS:2/OB:L/OS:3/SB:N/SS:0/H:P-PRI2+O-PRI3+O-FUN3+O-SEC2/AS:R/AC:O/SP:C"
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials",
+    "secrets": null,
+    "integrity": null,
+    "disrupted": null,
+    "safety": null,
+    "service": null,
+    "reach": null,
+    "downstreamOrgs": null
+  },
+  "victim": {
+    "id": "ORG-03548",
+    "name": "Cursor",
+    "slug": "cursor",
+    "sectors": [
+      "information"
+    ],
+    "naics": [
+      "51"
+    ],
+    "countries": [
+      "US"
+    ],
+    "sameEvent": [
+      "INC-2026-00821",
+      "INC-2026-00866"
+    ],
+    "annualRevenueUsd": null,
+    "employees": null
+  },
+  "actors": [],
+  "individuals": [],
+  "malware": [],
+  "products": [],
+  "campaigns": [],
+  "thirdParties": [
+    {
+      "id": "ORG-03676",
+      "name": "Fireworks AI",
+      "slug": "fireworks-ai"
+    }
+  ],
+  "supplyChain": {
+    "role": "second-order",
+    "origins": [
+      "INC-2026-00866"
+    ],
+    "downstream": [],
+    "downstreamTotal": 0,
+    "affected": []
+  },
+  "impact": {
+    "recordsAffected": null,
+    "peopleAffected": null,
+    "countBasis": "stated",
+    "lossUsd": null,
+    "ransomDemandedUsd": null,
+    "ransomPaidUsd": null,
+    "downtimeHours": null
+  },
+  "vulnerabilities": [],
+  "techniques": [],
+  "indicators": [],
+  "timeline": [
+    {
+      "date": "2026-10-29",
+      "event": "Attackers place tampered extension versions 2.1.312 and 2.1.313 in the cache serving Cursor's marketplace, where they remain for about 11 hours before removal."
+    },
+    {
+      "date": "2026-11-13",
+      "event": "Cursor publishes a report confirming the breach originated from a Fireworks AI access key and detailing the exposed data and remediation."
+    }
+  ],
+  "references": [
+    "https://www.bleepingcomputer.com/news/security/cursor-confirms-security-breach-led-to-malicious-claude-code-extension/",
+    "https://www.securityweek.com/notion-customer-data-compromised-in-fireworks-ai-hack/"
+  ],
+  "crosswalk": {
+    "cyberbreaches": "cursor-2026-11-13"
+  },
+  "veris": {
+    "action": [
+      "hacking"
+    ],
+    "attribute": [
+      "confidentiality"
+    ],
+    "actor": {
+      "variety": "external",
+      "motive": "Unknown"
+    }
+  },
+  "license": "CC-BY-4.0"
+}

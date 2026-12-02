@@ -1,0 +1,150 @@
+{
+  "irf": "1.0",
+  "marking": "TLP:CLEAR",
+  "id": "INC-2021-00093",
+  "url": "https://www.incidentdetails.com/en/incident/inc-2021-00093",
+  "state": "published",
+  "lang": "en",
+  "title": "Thailand 106-million traveller database exposure",
+  "summary": "An unsecured Elasticsearch database left the passport numbers, visa data and arrival-card details of more than 106 million foreign visitors to Thailand openly accessible on the internet.",
+  "dates": {
+    "disclosed": "2021-09-21",
+    "occurred": "2021-08-20",
+    "confirmed": null,
+    "published": "2021-09-21T12:00:00.000Z",
+    "updated": "2026-11-30T20:59:08.415Z"
+  },
+  "claim": null,
+  "classification": {
+    "vector": "misconfiguration",
+    "impact": "exposure",
+    "motive": "unknown",
+    "causes": [],
+    "confidence": "reported",
+    "actorType": "unknown",
+    "responseStatus": "resolved"
+  },
+  "severity": {
+    "system": "ISS",
+    "version": "1.0",
+    "score": 4.3,
+    "base": 4.8,
+    "level": "medium",
+    "unscored": null,
+    "parties": {
+      "people": 4.5,
+      "organisations": 0.6,
+      "society": 0
+    },
+    "harms": [
+      {
+        "party": "people",
+        "kind": "PRI",
+        "severity": 2
+      }
+    ],
+    "assurance": "R",
+    "supplemental": {
+      "AC": "U"
+    },
+    "rated": false,
+    "vector": "ISS:1.0/PB:X/PS:2/OB:L/OS:U/SB:U/SS:U/H:P-PRI2/AS:R/AC:U"
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "financial",
+    "secrets": null,
+    "integrity": null,
+    "disrupted": null,
+    "safety": null,
+    "service": null,
+    "reach": null,
+    "downstreamOrgs": null
+  },
+  "victim": {
+    "id": "ORG-00798",
+    "name": "Royal Thai Government",
+    "slug": "royal-thai-government",
+    "sectors": [
+      "public-administration"
+    ],
+    "naics": [
+      "92"
+    ],
+    "countries": [
+      "TH"
+    ],
+    "annualRevenueUsd": null,
+    "employees": null
+  },
+  "actors": [],
+  "individuals": [],
+  "malware": [],
+  "products": [],
+  "campaigns": [],
+  "thirdParties": [],
+  "supplyChain": {
+    "role": null,
+    "origins": [],
+    "downstream": [],
+    "downstreamTotal": 0,
+    "affected": []
+  },
+  "impact": {
+    "recordsAffected": 106000000,
+    "peopleAffected": 106000000,
+    "countBasis": "stated",
+    "lossUsd": null,
+    "ransomDemandedUsd": null,
+    "ransomPaidUsd": null,
+    "downtimeHours": null
+  },
+  "vulnerabilities": [],
+  "techniques": [],
+  "indicators": [],
+  "timeline": [
+    {
+      "date": "2021-08-20",
+      "event": "The 200GB Elasticsearch database is indexed by the Censys search engine, making it publicly discoverable."
+    },
+    {
+      "date": "2021-08-22",
+      "event": "Security researcher Bob Diachenko discovers the open database and finds his own travel record inside it."
+    },
+    {
+      "date": "2021-08-22",
+      "event": "Diachenko notifies the Thai authorities under responsible-disclosure protocol."
+    },
+    {
+      "date": "2021-08-23",
+      "event": "Thai authorities acknowledge the incident and secure the database the following day."
+    },
+    {
+      "date": "2021-09-21",
+      "event": "The exposure is publicly reported, covering records of more than 106 million visitors dating back to 2011."
+    }
+  ],
+  "references": [
+    "https://securityaffairs.com/122418/data-breach/thailand-visitors-leaked-online.html",
+    "https://www.comparitech.com/blog/information-security/thai-traveler-data-leak/",
+    "https://www.infosecurity-magazine.com/news/data-of-106-million-visitors-to/",
+    "https://www.bangkokpost.com/business/2185963/personal-data-of-106m-travellers-exposed-online",
+    "https://www.theregister.com/2021/09/21/thailand_traveler_info/"
+  ],
+  "crosswalk": {
+    "cyberbreaches": "thailand-travelers-2021"
+  },
+  "veris": {
+    "action": [
+      "error"
+    ],
+    "attribute": [
+      "confidentiality"
+    ],
+    "actor": {
+      "variety": "external",
+      "motive": "Unknown"
+    }
+  },
+  "license": "CC-BY-4.0"
+}

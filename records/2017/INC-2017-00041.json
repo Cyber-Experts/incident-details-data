@@ -1,0 +1,228 @@
+{
+  "irf": "1.0",
+  "marking": "TLP:CLEAR",
+  "id": "INC-2017-00041",
+  "url": "https://www.incidentdetails.com/en/incident/inc-2017-00041",
+  "state": "published",
+  "lang": "en",
+  "title": "NotPetya destructive wiper",
+  "summary": "A destructive wiper disguised as ransomware, propagated via a compromised Ukrainian accounting software update. Estimated $10 billion in global damage — the most economically destructive cyberattack in history.",
+  "dates": {
+    "disclosed": "2017-06-27",
+    "occurred": "2017-04-14",
+    "confirmed": null,
+    "published": "2017-06-27T12:00:00.000Z",
+    "updated": "2026-11-30T20:58:52.334Z"
+  },
+  "claim": null,
+  "classification": {
+    "vector": "supply-chain",
+    "impact": "destruction",
+    "motive": "sabotage",
+    "causes": [
+      "ICE-402"
+    ],
+    "confidence": "confirmed",
+    "actorType": "unknown",
+    "responseStatus": "resolved"
+  },
+  "severity": {
+    "system": "ISS",
+    "version": "1.0",
+    "score": 9.1,
+    "base": 9.1,
+    "level": "critical",
+    "unscored": null,
+    "parties": {
+      "people": 0,
+      "organisations": 7,
+      "society": 7
+    },
+    "harms": [
+      {
+        "party": "organisations",
+        "kind": "FUN",
+        "severity": 3
+      },
+      {
+        "party": "organisations",
+        "kind": "PRO",
+        "severity": 3
+      },
+      {
+        "party": "society",
+        "kind": "FUN",
+        "severity": 3
+      }
+    ],
+    "assurance": "C",
+    "supplemental": {
+      "AC": "A",
+      "CO": "9"
+    },
+    "rated": true,
+    "vector": "ISS:1.0/PB:U/PS:U/OB:X/OS:3/SB:X/SS:3/H:O-FUN3+O-PRO3+S-FUN3/AS:C/AC:A/CO:9"
+  },
+  "harm": {
+    "data": null,
+    "sensitivity": null,
+    "secrets": null,
+    "integrity": "destroyed",
+    "disrupted": true,
+    "safety": null,
+    "service": null,
+    "reach": null,
+    "downstreamOrgs": null
+  },
+  "victim": {
+    "name": "M.E.Doc users",
+    "kind": "group",
+    "slug": null,
+    "sectors": [
+      "manufacturing",
+      "transportation",
+      "information",
+      "finance",
+      "healthcare"
+    ],
+    "naics": [
+      "31-33",
+      "48-49",
+      "51",
+      "52",
+      "62"
+    ],
+    "countries": [
+      "UA",
+      "US",
+      "DE",
+      "GB",
+      "FR"
+    ],
+    "annualRevenueUsd": null,
+    "employees": null
+  },
+  "actors": [
+    {
+      "id": "ACT-00047",
+      "name": "GRU Unit 74455",
+      "slug": "gru-unit-74455"
+    },
+    {
+      "id": "ACT-00900",
+      "name": "Sandworm",
+      "slug": "sandworm",
+      "aliases": [
+        "Quedagh",
+        "VOODOO BEAR",
+        "TEMP.Noble",
+        "IRON VIKING",
+        "ELECTRUM",
+        "TeleBots",
+        "IRIDIUM",
+        "Blue Echidna",
+        "FROZENBARENTS",
+        "UAC-0113",
+        "Seashell Blizzard",
+        "UAC-0082",
+        "APT44",
+        "BE2",
+        "PHANTOM",
+        "BlackEnergy Lite"
+      ],
+      "externalIds": {
+        "misp": "f512de42-f76b-40d2-9923-59e7dbdfec35",
+        "mitre": "G0034",
+        "malpedia": "Sandworm"
+      }
+    }
+  ],
+  "individuals": [],
+  "malware": [],
+  "products": [
+    {
+      "name": "Microsoft SMBv1",
+      "slug": "microsoft-smbv1"
+    }
+  ],
+  "campaigns": [],
+  "thirdParties": [],
+  "supplyChain": {
+    "role": null,
+    "origins": [],
+    "downstream": [],
+    "downstreamTotal": 0,
+    "affected": []
+  },
+  "impact": {
+    "recordsAffected": null,
+    "peopleAffected": null,
+    "countBasis": "stated",
+    "lossUsd": 10000000000,
+    "ransomDemandedUsd": 300,
+    "ransomPaidUsd": null,
+    "downtimeHours": 720
+  },
+  "vulnerabilities": [
+    "CVE-2017-0144"
+  ],
+  "techniques": [],
+  "indicators": [],
+  "timeline": [
+    {
+      "date": "2017-04-14",
+      "event": "Shadow Brokers release the EternalBlue SMB exploit (CVE-2017-0144) leaked from the NSA."
+    },
+    {
+      "date": "2017-06-22",
+      "event": "Sandworm operators compromise the update infrastructure of M.E.Doc, a Ukrainian accounting software used by ~80% of Ukrainian businesses for tax filing."
+    },
+    {
+      "date": "2017-06-27",
+      "event": "Malicious M.E.Doc update pushed at 10:30 EEST. Initial infections begin spreading through Ukrainian networks within minutes."
+    },
+    {
+      "date": "2017-06-27",
+      "event": "Maersk's global IT estate is encrypted in roughly 7 minutes via EternalBlue + Mimikatz lateral movement; 4,000 servers and 45,000 workstations destroyed."
+    },
+    {
+      "date": "2017-06-28",
+      "event": "Merck, FedEx-TNT, Mondelez, Saint-Gobain, Reckitt Benckiser, Beiersdorf, and Cadbury disclose impact."
+    },
+    {
+      "date": "2017-07-04",
+      "event": "Cisco Talos and ESET publish analysis showing the ransomware payment scheme was fake — no decryption was possible. Confirmed as a wiper, not ransomware."
+    },
+    {
+      "date": "2018-02-15",
+      "event": "U.S., U.K., Australia, Canada, Denmark and others jointly attribute NotPetya to the Russian military."
+    },
+    {
+      "date": "2020-10-19",
+      "event": "U.S. DOJ unseals indictment of six GRU Unit 74455 officers for NotPetya and other Sandworm operations."
+    }
+  ],
+  "references": [
+    "https://www.justice.gov/opa/pr/six-russian-gru-officers-charged-connection-worldwide-deployment-destructive-malware-and",
+    "https://www.wired.com/story/notpetya-cyberattack-ukraine-russia-code-crashed-the-world/",
+    "https://www.nato.int/cps/en/natohq/news_165039.htm"
+  ],
+  "crosswalk": {
+    "cyberbreaches": "notpetya-2017"
+  },
+  "veris": {
+    "action": [
+      "hacking",
+      "malware"
+    ],
+    "attribute": [
+      "availability",
+      "integrity"
+    ],
+    "actor": {
+      "variety": "external",
+      "motive": "Grudge"
+    }
+  },
+  "license": "CC-BY-4.0"
+}
