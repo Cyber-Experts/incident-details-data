@@ -1,0 +1,20 @@
+# A push to main is a new version of the site: ask Vercel to build it. The build compiles these files into the
+# site's database first and stops if they do not compile, so a broken push never replaces the live version.
+name: Build the site
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+concurrency:
+  group: build-site
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ask Vercel for a new build
+        env:
+          HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK }}
+        run: |
+          test -n "$HOOK" || { echo "The VERCEL_DEPLOY_HOOK secret is not set."; exit 1; }
+          curl -fsS -X POST "$HOOK" -o /dev/null
