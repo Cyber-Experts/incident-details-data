@@ -7,6 +7,8 @@ name: Build the site
 on:
   push:
     branches: [main]
+    # The watch queue, ledger and baselines are the daily session's working state: the site does not read them.
+    paths-ignore: ["watch/**"]
   workflow_dispatch:
 concurrency:
   group: build-site
