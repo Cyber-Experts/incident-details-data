@@ -1,153 +1,117 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2011-00012",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2011-00012",
   "state": "published",
-  "lang": "en",
-  "title": "SK Communications (Nate / Cyworld) breach",
-  "summary": "Hackers using a poisoned software-update channel stole the personal data of about 35 million Nate and Cyworld users — names, resident-registration numbers, phone numbers and encrypted passwords — in what was then South Korea's largest data breach.",
-  "dates": {
-    "disclosed": "2011-07-26",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2011-07-26T12:00:00.000Z",
-    "updated": "2026-11-30T20:58:35.491Z"
+  "source": {
+    "key": "cb:sk-communications-2011",
+    "hash": "76dd68cba340d53e01d030c9a54605e076b191d0149640d7d12d4f0d71d40037"
   },
-  "claim": null,
+  "disclosedOn": "2011-07-26",
   "classification": {
-    "vector": "supply-chain",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "impact": "data-theft",
+    "vector": "supply-chain",
     "responseStatus": "resolved"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 3.8,
-    "base": 4.2,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 3.8,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 2
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:V/PS:2/OB:L/OS:U/SB:N/SS:0/H:P-PRI2/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "credentials",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00025",
-    "name": "SK Communications",
-    "slug": "sk-communications",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "KR"
-    ],
-    "stateAttributions": [
-      {
-        "by": "KR",
-        "basis": "government-attribution",
-        "country": "CN",
-        "certainty": "stated"
-      }
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": 35000000,
-    "peopleAffected": 35000000,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "stateAttributions": [
     {
-      "date": "2011-07-26",
-      "event": "Attackers compromise SK Communications and exfiltrate the personal data of about 35 million Nate and Cyworld users."
-    },
-    {
-      "date": "2011-07-28",
-      "event": "SK Communications publicly discloses the breach; the Korea Communications Commission opens an investigation."
-    },
-    {
-      "date": "2011-08",
-      "event": "Investigators determine the attack used a poisoned update of the ALZip compression tool to plant malware, with traffic traced to Chinese IP addresses."
-    },
-    {
-      "date": "2013-02-18",
-      "event": "A Seoul court orders SK Communications to pay damages to identity-theft victims, finding it failed to detect the staged theft."
+      "by": "KR",
+      "basis": "government-attribution",
+      "country": "CN",
+      "certainty": "stated"
     }
   ],
+  "tags": [
+    "supply-chain",
+    "social-network",
+    "south-korea",
+    "china-attribution",
+    "resident-registration-number",
+    "pii"
+  ],
+  "figures": {
+    "recordsAffected": 35000000,
+    "peopleAffected": 35000000
+  },
+  "rated": "PB:V/PS:2/OB:L/OS:U/SB:N/SS:0/H:P-PRI2",
+  "victim": {
+    "name": "SK Communications",
+    "hq": {
+      "lat": 37.5172,
+      "lng": 127.0473,
+      "city": "Seoul"
+    }
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-00025",
+      "name": "SK Communications"
+    }
+  ],
+  "crosswalk": {
+    "cyberbreaches": "sk-communications-2011"
+  },
   "references": [
     "http://www.koreaherald.com/view.php?ud=20110728000881",
     "https://nakedsecurity.sophos.com/2011/07/28/data-stolen-from-35-million-south-korean-social-networking-users/",
     "https://www.csoonline.com/article/2129187/chinese-hackers-blamed-for-huge-south-korean-database-theft.html",
     "https://databreaches.net/2013/02/18/korean-court-orders-sk-communications-to-pay-damages-to-id-theft-victims/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "sk-communications-2011"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "SK Communications (Nate / Cyworld) breach",
+      "summary": "Hackers using a poisoned software-update channel stole the personal data of about 35 million Nate and Cyworld users — names, resident-registration numbers, phone numbers and encrypted passwords — in what was then South Korea's largest data breach.",
+      "body": "On **26 July 2011**, **SK Communications** — operator of the portal **Nate** and the social-networking giant **Cyworld** — suffered what was then the **largest data breach in South Korean history**, exposing the personal information of roughly **35 million users**, the majority of the country's online population.\n\n## What happened\n\nRather than directly storming SK Communications' servers, the attackers used a **supply-chain technique**. They compromised the **update mechanism of ALZip**, a widely-used Korean file-compression utility, and pushed **malware** to machines inside SK Communications during a routine software check. That foothold let them reach the company's internal databases and exfiltrate user records over the network.\n\nThe **Korea Communications Commission (KCC)** traced the malicious traffic to **IP addresses in China**, and Chinese-based attackers were widely blamed, though no individuals were ever publicly identified or prosecuted abroad.\n\n## What was stolen\n\nThe breach exposed users' **names, resident-registration (national ID) numbers, phone numbers, email addresses, user IDs and passwords**. SK Communications stated that passwords and resident-registration numbers had been protected with **encryption**, but the sheer breadth of exposure — combined with Korea's reliance on resident-registration numbers as universal identifiers — made the leak extremely serious for identity fraud.\n\n## Impact and aftermath\n\n- About **35 million** Nate and Cyworld accounts were affected — at the time placing this among the ten largest breaches ever recorded worldwide.\n- The incident intensified scrutiny of how Korean platforms collected and stored **resident-registration numbers**, accelerating a national shift away from using them for online sign-ups.\n- In **February 2013**, a **Seoul court ordered SK Communications to compensate** identity-theft victims (reported at around **200,000 won each**), ruling that the company had \"completely failed to notice the phased theft\" and had relied on insecure third-party software.\n\n## Why it matters\n\nThe Nate/Cyworld breach is a landmark **supply-chain attack** — years before \"supply chain\" became a mainstream security term — showing how a trusted software-update channel could be weaponised to reach an entire platform. It is also a defining moment in South Korea's privacy history: the scale of the exposure of resident-registration numbers helped push the country to **legally restrict their collection** by online services, reshaping how Korean websites authenticate users to this day.",
+      "timeline": [
+        {
+          "date": "2011-07-26",
+          "event": "Attackers compromise SK Communications and exfiltrate the personal data of about 35 million Nate and Cyworld users."
+        },
+        {
+          "date": "2011-07-28",
+          "event": "SK Communications publicly discloses the breach; the Korea Communications Commission opens an investigation."
+        },
+        {
+          "date": "2011-08",
+          "event": "Investigators determine the attack used a poisoned update of the ALZip compression tool to plant malware, with traffic traced to Chinese IP addresses."
+        },
+        {
+          "date": "2013-02-18",
+          "event": "A Seoul court orders SK Communications to pay damages to identity-theft victims, finding it failed to detect the staged theft."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Violation de SK Communications (Nate / Cyworld)",
+      "summary": "Des pirates exploitant un canal de mise à jour logicielle empoisonné ont volé les données personnelles d'environ 35 millions d'utilisateurs de Nate et Cyworld — noms, numéros d'enregistrement de résident, numéros de téléphone et mots de passe chiffrés — dans ce qui était alors la plus grande violation de données de Corée du Sud.",
+      "body": "Le **26 juillet 2011**, **SK Communications** — exploitant du portail **Nate** et du géant des réseaux sociaux **Cyworld** — a subi ce qui était alors la **plus grande violation de données de l'histoire de la Corée du Sud**, exposant les informations personnelles d'environ **35 millions d'utilisateurs**, soit la majeure partie de la population en ligne du pays.\n\n## Ce qui s'est passé\n\nPlutôt que de s'attaquer directement aux serveurs de SK Communications, les pirates ont employé une **technique de chaîne d'approvisionnement**. Ils ont compromis le **mécanisme de mise à jour d'ALZip**, un utilitaire de compression de fichiers très répandu en Corée, et ont diffusé un **logiciel malveillant** vers des machines internes de SK Communications lors d'une vérification logicielle de routine. Ce point d'appui leur a permis d'atteindre les bases de données internes de l'entreprise et d'exfiltrer les enregistrements d'utilisateurs sur le réseau.\n\nLa **Korea Communications Commission (KCC)** a tracé le trafic malveillant jusqu'à des **adresses IP en Chine**, et des attaquants basés en Chine ont été largement mis en cause, bien qu'aucun individu n'ait jamais été identifié publiquement ni poursuivi à l'étranger.\n\n## Ce qui a été volé\n\nLa violation a exposé les **noms, numéros d'enregistrement de résident (identifiant national), numéros de téléphone, adresses e-mail, identifiants et mots de passe** des utilisateurs. SK Communications a déclaré que les mots de passe et les numéros d'enregistrement de résident avaient été protégés par **chiffrement**, mais l'ampleur de l'exposition — combinée à la dépendance de la Corée aux numéros d'enregistrement de résident comme identifiants universels — rendait la fuite extrêmement grave pour la fraude à l'identité.\n\n## Impact et conséquences\n\n- Environ **35 millions** de comptes Nate et Cyworld ont été touchés — plaçant à l'époque cette violation parmi les dix plus importantes jamais enregistrées dans le monde.\n- L'incident a intensifié l'examen de la manière dont les plateformes coréennes collectaient et stockaient les **numéros d'enregistrement de résident**, accélérant un abandon national de leur usage pour les inscriptions en ligne.\n- En **février 2013**, un **tribunal de Séoul a condamné SK Communications à indemniser** les victimes d'usurpation d'identité (environ **200 000 wons chacune** selon les rapports), estimant que l'entreprise n'avait « absolument pas remarqué le vol échelonné » et s'était appuyée sur un logiciel tiers non sécurisé.\n\n## Pourquoi c'est important\n\nLa violation de Nate/Cyworld est une **attaque de chaîne d'approvisionnement** emblématique — des années avant que le terme « chaîne d'approvisionnement » ne devienne courant en sécurité — montrant comment un canal de mise à jour logicielle de confiance pouvait être détourné pour atteindre toute une plateforme. C'est aussi un moment déterminant de l'histoire de la vie privée en Corée du Sud : l'ampleur de l'exposition des numéros d'enregistrement de résident a contribué à pousser le pays à **restreindre légalement leur collecte** par les services en ligne, transformant durablement la façon dont les sites coréens authentifient leurs utilisateurs.",
+      "timeline": [
+        {
+          "date": "2011-07-26",
+          "event": "Les attaquants compromettent SK Communications et exfiltrent les données personnelles d'environ 35 millions d'utilisateurs de Nate et Cyworld."
+        },
+        {
+          "date": "2011-07-28",
+          "event": "SK Communications révèle publiquement la violation ; la Korea Communications Commission ouvre une enquête."
+        },
+        {
+          "date": "2011-08",
+          "event": "Les enquêteurs déterminent que l'attaque a utilisé une mise à jour empoisonnée de l'outil de compression ALZip pour implanter un logiciel malveillant, le trafic étant tracé jusqu'à des adresses IP chinoises."
+        },
+        {
+          "date": "2013-02-18",
+          "event": "Un tribunal de Séoul condamne SK Communications à indemniser les victimes d'usurpation d'identité, estimant qu'elle n'avait pas détecté le vol échelonné."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2011-07-26T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:25:54.392Z",
+  "updatedAt": "2026-11-30T20:58:35.491Z"
 }

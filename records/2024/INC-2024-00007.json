@@ -1,149 +1,69 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2024-00007",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2024-00007",
   "state": "published",
-  "lang": "en",
-  "title": "Romanian hospitals ransomware wave",
-  "summary": "A Backmydata (Phobos-family) ransomware attack on the shared Hipocrate hospital information system encrypted data at 25 Romanian hospitals and forced about 75 more offline, pushing more than 100 facilities back to paper records.",
-  "dates": {
-    "disclosed": "2024-02-12",
-    "occurred": "2024-02-10",
-    "confirmed": null,
-    "published": "2024-02-12T12:00:00.000Z",
-    "updated": "2026-11-28T06:14:18.693Z"
+  "source": {
+    "key": "cb:romanian-hospitals-2024",
+    "hash": "6ff7a8f86ac6bfb0181634517400f8057da12aac9560a8f57842dc7c729d61a2"
   },
-  "claim": null,
+  "disclosedOn": "2024-02-12",
+  "occurredOn": "2024-02-10",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "criminal",
-    "responseStatus": "resolved"
+    "responseStatus": "resolved",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 6.5,
-    "base": 7.2,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 5.6,
-      "society": 3.6
-    },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 3
-      },
-      {
-        "party": "society",
-        "kind": "FUN",
-        "severity": 2
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:V/OS:3/SB:H/SS:2/H:O-FUN3+S-FUN2/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-01009",
-    "name": "Romanian hospitals",
-    "slug": "romanian-hospitals",
-    "sectors": [
-      "healthcare"
-    ],
-    "naics": [
-      "62"
-    ],
-    "countries": [
-      "RO"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-01313",
-      "name": "Backmydata",
-      "slug": "backmydata"
-    }
+  "sectors": [
+    "healthcare"
   ],
-  "individuals": [],
-  "malware": [
-    {
-      "name": "Phobos",
-      "slug": "phobos"
-    }
+  "countries": [
+    "RO"
   ],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
+  "tags": [
+    "ransomware",
+    "phobos",
+    "backmydata",
+    "healthcare",
+    "supply-chain",
+    "romania"
+  ],
+  "figures": {
     "ransomDemandedUsd": 170000,
-    "ransomPaidUsd": null,
     "downtimeHours": 240
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:U/PS:U/OB:V/OS:3/SB:H/SS:2/H:O-FUN3+S-FUN2",
+  "victim": {
+    "name": "Romanian hospitals",
+    "hq": {
+      "lat": 44.4268,
+      "lng": 26.1025,
+      "city": "Bucharest"
+    }
+  },
+  "actorNames": [
+    "Backmydata"
+  ],
+  "parties": [
     {
-      "date": "2024-02-10",
-      "event": "Symptoms of the intrusion first appear at the Pitesti Pediatric Hospital, the earliest publicly known affected site."
+      "role": "victim",
+      "ref": "ORG-01009",
+      "name": "Romanian hospitals"
     },
     {
-      "date": "2024-02-11",
-      "event": "During the night of 11-12 February, attackers deploy the Backmydata ransomware against production servers of the Hipocrate Information System (HIS)."
+      "role": "actor",
+      "ref": "ACT-01313",
+      "name": "Backmydata"
     },
     {
-      "date": "2024-02-12",
-      "event": "Romania's National Cyber Security Directorate (DNSC) confirms the attack; 25 hospitals have data encrypted and around 75 more disconnect HIS as a precaution."
-    },
-    {
-      "date": "2024-02-12",
-      "event": "Ransom note demands 3.5 BTC (about 157,000 euro / ~170,000 USD) for a decryptor and a promise not to leak data; it contains only an email address, no group name."
-    },
-    {
-      "date": "2024-02-13",
-      "event": "DNSC reports that most affected hospitals hold recent backups (1-3 days old, one 12 days old) and advises against paying the ransom."
-    },
-    {
-      "date": "2024-02-19",
-      "event": "Hospitals progressively restore HIS from backups; facilities continue operating on paper records during recovery."
+      "role": "malware",
+      "ref": "malware/phobos",
+      "name": "Phobos"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "romanian-hospitals-2024"
+  },
   "references": [
     "https://www.bleepingcomputer.com/news/security/ransomware-attack-forces-100-romanian-hospitals-to-go-offline/",
     "https://therecord.media/romanian-hospitals-offline-after-ransomware-attack",
@@ -151,21 +71,71 @@
     "https://www.darkreading.com/application-security/ransomware-epidemic-romanian-hospitals-tied-healthcare-app",
     "https://www.theregister.com/2024/02/14/romanian_hospital_ransomware_crisis/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "romanian-hospitals-2024"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "Romanian hospitals ransomware wave",
+      "summary": "A Backmydata (Phobos-family) ransomware attack on the shared Hipocrate hospital information system encrypted data at 25 Romanian hospitals and forced about 75 more offline, pushing more than 100 facilities back to paper records.",
+      "body": "In the early hours of **12 February 2024**, a ransomware attack struck the **Hipocrate Information System (HIS)** — a hospital management platform used across Romania — encrypting patient and administrative data at **25 hospitals** and forcing roughly **75 more** to pull their systems offline. In total **over 100 healthcare facilities** were affected, in what Romania's cyber authority called one of the most disruptive incidents ever to hit the country's health sector.\n\n## What happened\n\nThe attackers deployed **Backmydata**, a variant of the **Phobos** ransomware family, against the production servers running HIS, software developed and operated by the Romanian vendor **Romanian Soft Company (RSC)**. Because dozens of hospitals shared the same centrally-hosted platform, a single compromise cascaded across the network — a textbook **third-party / supply-chain** failure in critical infrastructure.\n\nSymptoms first surfaced on **10 February** at the **Pitesti Pediatric Hospital**, then spread overnight on 11-12 February. Some 400 computers and servers were encrypted. The ransom note demanded **3.5 BTC** — about **157,000 euro** (roughly 170,000 USD) at the time — for a decryptor and a pledge not to publish stolen data. It carried only an email address and named no group.\n\n## Impact\n\n- **25 hospitals** had data encrypted; about **75 additional** facilities, including cancer, cardiology and pediatric centres, disconnected HIS as a precaution.\n- Affected hospitals reverted to **paper records** for prescriptions, admissions and documentation, slowing care for days.\n- The targeted sites ranged from major Bucharest hospitals to regional and emergency facilities.\n\n## Response\n\nRomania's **National Cyber Security Directorate (DNSC)**, together with national intelligence and police cyber units, led the response. Critically, the DNSC reported that **most affected hospitals held recent backups** — data saved one to three days earlier, with a single outlier at twelve days — which made recovery feasible **without paying the ransom**. Authorities publicly **advised against payment** and against negotiating with the attackers.\n\nThere was **no confirmed exfiltration** of patient data at the time of reporting; the incident was primarily an encryption-and-extortion event rather than a mass data leak. Hospitals restored HIS from backups over the following weeks.\n\n## Why it matters\n\nThe episode is a landmark **national healthcare resilience** case. It showed how a **shared software platform** can turn one ransomware infection into a country-wide outage, and how disciplined **offline backups plus a no-pay policy** can blunt extortion. It accelerated Romanian and EU scrutiny of cybersecurity obligations for healthcare providers and managed software vendors under the **NIS2 Directive**, and became a frequently-cited example of why centralised health-IT systems need segmentation, tested recovery, and vendor accountability.",
+      "timeline": [
+        {
+          "date": "2024-02-10",
+          "event": "Symptoms of the intrusion first appear at the Pitesti Pediatric Hospital, the earliest publicly known affected site."
+        },
+        {
+          "date": "2024-02-11",
+          "event": "During the night of 11-12 February, attackers deploy the Backmydata ransomware against production servers of the Hipocrate Information System (HIS)."
+        },
+        {
+          "date": "2024-02-12",
+          "event": "Romania's National Cyber Security Directorate (DNSC) confirms the attack; 25 hospitals have data encrypted and around 75 more disconnect HIS as a precaution."
+        },
+        {
+          "date": "2024-02-12",
+          "event": "Ransom note demands 3.5 BTC (about 157,000 euro / ~170,000 USD) for a decryptor and a promise not to leak data; it contains only an email address, no group name."
+        },
+        {
+          "date": "2024-02-13",
+          "event": "DNSC reports that most affected hospitals hold recent backups (1-3 days old, one 12 days old) and advises against paying the ransom."
+        },
+        {
+          "date": "2024-02-19",
+          "event": "Hospitals progressively restore HIS from backups; facilities continue operating on paper records during recovery."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Vague de rançongiciel contre les hôpitaux roumains",
+      "summary": "Une attaque par rançongiciel Backmydata (famille Phobos) contre le système d'information hospitalier partagé Hipocrate a chiffré les données de 25 hôpitaux roumains et forcé environ 75 autres à se déconnecter, renvoyant plus de 100 établissements au papier.",
+      "body": "Aux premières heures du **12 février 2024**, une attaque par rançongiciel a frappé le **système d'information hospitalier Hipocrate (HIS)** — une plateforme de gestion utilisée dans toute la Roumanie — chiffrant les données de patients et administratives de **25 hôpitaux** et forçant environ **75 autres** à mettre leurs systèmes hors ligne. Au total, **plus de 100 établissements de santé** ont été touchés, dans ce que l'autorité cyber roumaine a qualifié de l'un des incidents les plus perturbateurs jamais subis par le secteur de la santé du pays.\n\n## Ce qui s'est passé\n\nLes attaquants ont déployé **Backmydata**, une variante de la famille de rançongiciels **Phobos**, contre les serveurs de production de HIS, un logiciel développé et exploité par l'éditeur roumain **Romanian Soft Company (RSC)**. Comme des dizaines d'hôpitaux partageaient la même plateforme hébergée de façon centralisée, une seule compromission s'est propagée à tout le réseau — une défaillance **tiers / chaîne d'approvisionnement** classique dans une infrastructure critique.\n\nLes symptômes sont d'abord apparus le **10 février** à l'**hôpital pédiatrique de Pitesti**, puis se sont propagés dans la nuit du 11 au 12 février. Quelque 400 ordinateurs et serveurs ont été chiffrés. La rançon exigée était de **3,5 BTC** — environ **157 000 euros** (à peu près 170 000 USD) à l'époque — pour un déchiffreur et l'engagement de ne pas publier les données volées. Le message ne comportait qu'une adresse e-mail et ne nommait aucun groupe.\n\n## Impact\n\n- **25 hôpitaux** ont eu des données chiffrées ; environ **75 établissements supplémentaires**, dont des centres d'oncologie, de cardiologie et de pédiatrie, ont déconnecté HIS par précaution.\n- Les hôpitaux touchés sont revenus aux **dossiers papier** pour les ordonnances, les admissions et la documentation, ralentissant les soins pendant plusieurs jours.\n- Les sites concernés allaient de grands hôpitaux de Bucarest à des établissements régionaux et d'urgence.\n\n## Réponse\n\nLa **Direction nationale de la cybersécurité (DNSC)** de Roumanie, avec les unités cyber du renseignement national et de la police, a piloté la réponse. Élément crucial, la DNSC a indiqué que **la plupart des hôpitaux touchés disposaient de sauvegardes récentes** — données enregistrées un à trois jours plus tôt, avec un seul cas à douze jours — ce qui a rendu la reprise possible **sans payer la rançon**. Les autorités ont publiquement **déconseillé le paiement** et toute négociation avec les attaquants.\n\nAucune **exfiltration confirmée** de données de patients n'a été constatée au moment des faits ; l'incident était avant tout un événement de chiffrement-extorsion plutôt qu'une fuite massive de données. Les hôpitaux ont restauré HIS à partir des sauvegardes au cours des semaines suivantes.\n\n## Pourquoi c'est important\n\nCet épisode est un cas emblématique de **résilience nationale du secteur de la santé**. Il a montré comment une **plateforme logicielle partagée** peut transformer une seule infection par rançongiciel en panne à l'échelle d'un pays, et comment des **sauvegardes hors ligne disciplinées et une politique de non-paiement** peuvent neutraliser l'extorsion. Il a accéléré la vigilance roumaine et européenne sur les obligations de cybersécurité des prestataires de santé et des éditeurs de logiciels au titre de la **directive NIS2**, et est devenu un exemple fréquemment cité de la nécessité, pour les systèmes de santé informatisés centralisés, de segmentation, de reprise testée et de responsabilisation des fournisseurs.",
+      "timeline": [
+        {
+          "date": "2024-02-10",
+          "event": "Les premiers symptômes de l'intrusion apparaissent à l'hôpital pédiatrique de Pitesti, le site touché le plus ancien connu publiquement."
+        },
+        {
+          "date": "2024-02-11",
+          "event": "Dans la nuit du 11 au 12 février, les attaquants déploient le rançongiciel Backmydata sur les serveurs de production du système d'information Hipocrate (HIS)."
+        },
+        {
+          "date": "2024-02-12",
+          "event": "La Direction nationale de la cybersécurité (DNSC) confirme l'attaque ; 25 hôpitaux ont des données chiffrées et environ 75 autres déconnectent HIS par précaution."
+        },
+        {
+          "date": "2024-02-12",
+          "event": "La rançon exigée est de 3,5 BTC (environ 157 000 euros / ~170 000 USD) pour un déchiffreur et la promesse de ne pas divulguer les données ; le message ne contient qu'une adresse e-mail, sans nom de groupe."
+        },
+        {
+          "date": "2024-02-13",
+          "event": "La DNSC indique que la plupart des hôpitaux touchés disposent de sauvegardes récentes (1 à 3 jours, une de 12 jours) et déconseille de payer la rançon."
+        },
+        {
+          "date": "2024-02-19",
+          "event": "Les hôpitaux restaurent progressivement HIS à partir des sauvegardes ; les établissements fonctionnent sur dossiers papier pendant la reprise."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2024-02-12T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:12.219Z",
+  "updatedAt": "2026-11-28T06:14:18.693Z"
 }

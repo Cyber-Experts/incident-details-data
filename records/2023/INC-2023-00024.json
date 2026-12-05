@@ -1,166 +1,135 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2023-00024",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2023-00024",
   "state": "published",
-  "lang": "en",
-  "title": "Capita ransomware attack",
-  "summary": "A Black Basta ransomware intrusion into UK outsourcing giant Capita exposed pension and personal data on roughly 6.6 million people, drew a £14 million ICO fine, and cost the company over £25 million.",
-  "dates": {
-    "disclosed": "2023-03-31",
-    "occurred": "2023-03-22",
-    "confirmed": null,
-    "published": "2023-03-31T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:14.182Z"
+  "source": {
+    "key": "cb:capita-2023",
+    "hash": "e3ab31dc0c6b252d3d591c4f0282b095a2f83f645b023711921f8d55fa4d39c9"
   },
-  "claim": null,
+  "disclosedOn": "2023-03-31",
+  "occurredOn": "2023-03-22",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "criminal",
-    "responseStatus": "resolved"
+    "responseStatus": "resolved",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 5.7,
-    "base": 6.3,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 4.9,
-      "organisations": 2.7,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      },
-      {
-        "party": "organisations",
-        "kind": "PRI",
-        "severity": 2
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U",
-      "CO": "7"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:H/PS:3/OB:H/OS:2/SB:N/SS:0/H:P-PRI3+O-PRI2/AS:R/AC:U/CO:7"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "basic",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00946",
-    "name": "Capita",
-    "slug": "capita",
-    "sectors": [
-      "administrative-services"
-    ],
-    "naics": [
-      "56"
-    ],
-    "countries": [
-      "GB"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00150",
-      "name": "Black Basta",
-      "slug": "black-basta"
-    }
+  "sectors": [
+    "administrative-services"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "countries": [
+    "GB"
+  ],
+  "tags": [
+    "ransomware",
+    "black-basta",
+    "outsourcing",
+    "pension-data",
+    "ico-fine"
+  ],
+  "figures": {
     "recordsAffected": 6600000,
     "peopleAffected": 6600000,
-    "countBasis": "stated",
-    "lossUsd": 32000000,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "lossUsd": 32000000
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:H/PS:3/OB:H/OS:2/SB:N/SS:0/H:P-PRI3+O-PRI2",
+  "victim": {
+    "name": "Capita",
+    "hq": {
+      "lat": 51.5079,
+      "lng": -0.1223,
+      "city": "London, England"
+    }
+  },
+  "actorNames": [
+    "Black Basta"
+  ],
+  "parties": [
     {
-      "date": "2023-03-22",
-      "event": "Black Basta attackers gain access to Capita's network; a high-priority security alert fires within 10 minutes but the compromised device is not isolated."
+      "role": "victim",
+      "ref": "ORG-00946",
+      "name": "Capita"
     },
     {
-      "date": "2023-03-31",
-      "event": "Capita publicly confirms a 'cyber incident' after the device is finally quarantined some 58 hours after the initial alert."
-    },
-    {
-      "date": "2023-04",
-      "event": "Black Basta lists Capita on its dark-web leak site and begins publishing stolen data; Capita admits data was exfiltrated."
-    },
-    {
-      "date": "2023-05-11",
-      "event": "Capita confirms personal data was likely compromised and begins notifying pension schemes and corporate clients."
-    },
-    {
-      "date": "2024-03-06",
-      "event": "Capita reports the attack contributed to a £106.6 million annual loss, with direct response costs of about £25.3 million."
-    },
-    {
-      "date": "2025-10-15",
-      "event": "The ICO fines Capita £14 million for failing to secure personal data of roughly 6.6 million people."
+      "role": "actor",
+      "ref": "ACT-00150",
+      "name": "Black Basta"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "capita-2023"
+  },
   "references": [
     "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2025/10/capita-fined-14m-for-data-breach-affecting-over-6m-people/",
     "https://www.computerweekly.com/news/366632591/ICO-fines-Capita-14m-after-ransomware-caused-major-data-breach",
     "https://www.theregister.com/2024/03/06/capita_says_2023_cyberattack_recovery/",
     "https://www.computerweekly.com/news/366537238/Black-Basta-ransomware-attack-to-cost-Capita-over-15m"
   ],
-  "crosswalk": {
-    "cyberbreaches": "capita-2023"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "Capita ransomware attack",
+      "summary": "A Black Basta ransomware intrusion into UK outsourcing giant Capita exposed pension and personal data on roughly 6.6 million people, drew a £14 million ICO fine, and cost the company over £25 million.",
+      "body": "On **31 March 2023**, the UK outsourcing and business-process giant **Capita** confirmed a cyber incident that turned out to be a **Black Basta ransomware** intrusion — one of the most consequential breaches in recent British corporate history given Capita's vast portfolio of government and pension-administration contracts.\n\n## What happened\n\nBlack Basta operators gained access to Capita's network on **22 March 2023**. Capita's monitoring tooling raised a high-priority alert within **10 minutes**, and some automated containment was triggered. But the company failed to quarantine the compromised device for **58 hours**, during which the attackers moved laterally, escalated privileges, and exfiltrated data before deploying ransomware. Capita pulled portions of its infrastructure offline to contain the spread.\n\n## Impact\n\n- Personal data of approximately **6.6 million people** was compromised, including pension records, staff details, and customer data belonging to Capita's clients.\n- **Capita Pension Solutions**, which processes data for over 600 pension schemes, reported that **325 client organisations** were affected. Stolen data types included names, addresses, National Insurance numbers, bank details, passport and driving-licence scans, and criminal-record-check information.\n- Capita reported direct response costs of about **£25.3 million** and said the attack contributed to a **£106.6 million** annual loss for 2023.\n\n## Regulatory action\n\nOn **15 October 2025**, the **Information Commissioner's Office (ICO)** fined Capita **£14 million** — split between Capita plc (£8 million) and Capita Pension Solutions (£6 million) — for failing to ensure the security of personal data. The ICO had initially proposed a **£45 million** penalty, reducing it after Capita demonstrated post-incident security improvements, provided 12 months of credit monitoring to affected individuals, and cooperated with the investigation. The regulator highlighted the **58-hour delay** in isolating the compromised device as a central failing.\n\n## Why it matters\n\nCapita is woven into the fabric of UK public services — running pension schemes, local-authority back-office systems, and central-government contracts. The breach showed how a **single outsourcer** can become a systemic data-protection risk affecting millions of citizens who never chose to share data with it. The ICO's reasoning made detection-to-containment speed, not just prevention, an explicit regulatory expectation, with Capita's 58-hour window held up as the cautionary benchmark.",
+      "timeline": [
+        {
+          "date": "2023-03-22",
+          "event": "Black Basta attackers gain access to Capita's network; a high-priority security alert fires within 10 minutes but the compromised device is not isolated."
+        },
+        {
+          "date": "2023-03-31",
+          "event": "Capita publicly confirms a 'cyber incident' after the device is finally quarantined some 58 hours after the initial alert."
+        },
+        {
+          "date": "2023-04",
+          "event": "Black Basta lists Capita on its dark-web leak site and begins publishing stolen data; Capita admits data was exfiltrated."
+        },
+        {
+          "date": "2023-05-11",
+          "event": "Capita confirms personal data was likely compromised and begins notifying pension schemes and corporate clients."
+        },
+        {
+          "date": "2024-03-06",
+          "event": "Capita reports the attack contributed to a £106.6 million annual loss, with direct response costs of about £25.3 million."
+        },
+        {
+          "date": "2025-10-15",
+          "event": "The ICO fines Capita £14 million for failing to secure personal data of roughly 6.6 million people."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel de Capita",
+      "summary": "Une intrusion du rançongiciel Black Basta chez le géant britannique de l'externalisation Capita a exposé les données de pension et personnelles d'environ 6,6 millions de personnes, entraîné une amende de 14 millions de livres de l'ICO et coûté plus de 25 millions de livres à l'entreprise.",
+      "body": "Le **31 mars 2023**, le géant britannique de l'externalisation et des processus métier **Capita** a confirmé un incident cyber qui s'est révélé être une intrusion du **rançongiciel Black Basta** — l'une des violations les plus lourdes de conséquences de l'histoire récente des entreprises britanniques, compte tenu du vaste portefeuille de contrats gouvernementaux et d'administration de pensions de Capita.\n\n## Ce qui s'est passé\n\nLes opérateurs de Black Basta ont accédé au réseau de Capita le **22 mars 2023**. Les outils de surveillance de Capita ont déclenché une alerte prioritaire en **10 minutes**, et un confinement automatisé a été partiellement amorcé. Mais l'entreprise n'a pas mis en quarantaine l'appareil compromis pendant **58 heures**, durant lesquelles les attaquants se sont déplacés latéralement, ont élevé leurs privilèges et exfiltré des données avant de déployer le rançongiciel. Capita a déconnecté une partie de son infrastructure pour limiter la propagation.\n\n## Impact\n\n- Les données personnelles d'environ **6,6 millions de personnes** ont été compromises, dont des dossiers de pension, des données du personnel et des données clients appartenant aux clients de Capita.\n- **Capita Pension Solutions**, qui traite les données de plus de 600 régimes de pension, a indiqué que **325 organisations clientes** étaient touchées. Les types de données volées comprenaient noms, adresses, numéros d'assurance nationale, coordonnées bancaires, scans de passeports et de permis de conduire, et informations de vérification de casier judiciaire.\n- Capita a déclaré des coûts de réponse directs d'environ **25,3 millions de livres** et indiqué que l'attaque avait contribué à une perte annuelle de **106,6 millions de livres** pour 2023.\n\n## Action réglementaire\n\nLe **15 octobre 2025**, l'**Information Commissioner's Office (ICO)** a infligé à Capita une amende de **14 millions de livres** — répartie entre Capita plc (8 millions) et Capita Pension Solutions (6 millions) — pour défaut de sécurisation des données personnelles. L'ICO avait initialement proposé une sanction de **45 millions de livres**, réduite après que Capita a démontré des améliorations de sécurité post-incident, fourni 12 mois de surveillance de crédit aux personnes concernées et coopéré à l'enquête. Le régulateur a souligné le **délai de 58 heures** pour isoler l'appareil compromis comme un manquement central.\n\n## Pourquoi c'est important\n\nCapita est tissé dans la trame des services publics britanniques — gérant des régimes de pension, des systèmes administratifs des collectivités locales et des contrats du gouvernement central. La violation a montré comment un **seul prestataire d'externalisation** peut devenir un risque systémique de protection des données affectant des millions de citoyens qui n'ont jamais choisi de lui confier leurs données. Le raisonnement de l'ICO a fait de la rapidité de détection-confinement, et non seulement de la prévention, une exigence réglementaire explicite, la fenêtre de 58 heures de Capita servant de référence d'avertissement.",
+      "timeline": [
+        {
+          "date": "2023-03-22",
+          "event": "Les attaquants de Black Basta accèdent au réseau de Capita ; une alerte de sécurité prioritaire se déclenche en 10 minutes mais l'appareil compromis n'est pas isolé."
+        },
+        {
+          "date": "2023-03-31",
+          "event": "Capita confirme publiquement un « incident cyber » après que l'appareil a finalement été mis en quarantaine quelque 58 heures après l'alerte initiale."
+        },
+        {
+          "date": "2023-04",
+          "event": "Black Basta référence Capita sur son site de fuite du dark web et commence à publier les données volées ; Capita reconnaît l'exfiltration de données."
+        },
+        {
+          "date": "2023-05-11",
+          "event": "Capita confirme que des données personnelles ont probablement été compromises et commence à notifier les régimes de pension et les clients entreprises."
+        },
+        {
+          "date": "2024-03-06",
+          "event": "Capita indique que l'attaque a contribué à une perte annuelle de 106,6 millions de livres, avec des coûts de réponse directs d'environ 25,3 millions de livres."
+        },
+        {
+          "date": "2025-10-15",
+          "event": "L'ICO inflige à Capita une amende de 14 millions de livres pour ne pas avoir sécurisé les données personnelles d'environ 6,6 millions de personnes."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2023-03-31T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:10.817Z",
+  "updatedAt": "2026-11-30T20:59:14.182Z"
 }

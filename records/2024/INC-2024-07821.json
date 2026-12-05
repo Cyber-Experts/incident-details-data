@@ -1,167 +1,94 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2024-07821",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2024-07821",
   "state": "published",
-  "lang": "en",
-  "title": "Bausch Health: data including prescribers' DEA numbers stolen and used for extortion",
-  "summary": "Pharmaceutical group Bausch Health confirmed a data breach in July 2024 after a hacker advertised the data for sale and tried to extort the company on an underground forum. The stolen data includes DEA registration numbers, which U.S. prescribers use to order controlled substances. Reporting tied the breach to the compromises of Snowflake customer accounts and to the same hacker as the Ticketmaster breach. Mandiant attributes the campaign against Snowflake customer accounts to UNC5537, a financially motivated actor that logged in with credentials stolen by infostealer malware to accounts without multi-factor authentication, then sold the data or extorted the victims; it found no breach of Snowflake's own environment.",
-  "dates": {
-    "disclosed": "2024-07-30",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2026-12-02T18:45:50.870Z",
-    "updated": "2026-12-02T18:45:50.871Z"
+  "indexable": true,
+  "source": {
+    "key": "id:2024-07-30-bausch-health",
+    "hash": "0b512f1dfa1f6024e007aaa60a60681b8ff73832daadf3dcb9ea737623c8828b"
   },
-  "claim": null,
+  "eventKey": "chain:snowflake-shinyhunters-2024",
+  "disclosedOn": "2024-07-30",
   "classification": {
-    "vector": "credential-abuse",
+    "confidence": "confirmed",
     "impact": "extortion",
+    "vector": "credential-abuse",
     "motive": "financial",
+    "actorType": "criminal",
     "causes": [
       "ICE-403"
-    ],
-    "confidence": "confirmed",
-    "actorType": "criminal",
-    "responseStatus": "unknown"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2.6,
-    "base": 2.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 2.1,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "O",
-      "SP": "C"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:3/OB:L/OS:U/SB:U/SS:U/H:P-PRI3/AS:C/AC:O/SP:C"
-  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "countries": [
+    "CA",
+    "US"
+  ],
   "harm": {
-    "data": "stolen",
-    "sensitivity": "special",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
+    "data": "stolen"
   },
   "victim": {
-    "id": "ORG-12041",
-    "name": "Bausch Health Companies",
-    "slug": "bausch-health-companies",
-    "sectors": [
-      "manufacturing"
-    ],
-    "naics": [
-      "31-33"
-    ],
-    "countries": [
-      "CA",
-      "US"
-    ],
-    "sameEvent": [
-      "INC-2024-00029",
-      "INC-2024-00044",
-      "INC-2024-00048",
-      "INC-2024-00067",
-      "INC-2024-07815",
-      "INC-2024-07819",
-      "INC-2024-07820"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "name": "Bausch Health Companies"
   },
-  "actors": [
+  "actorNames": [
+    "UNC5537"
+  ],
+  "parties": [
     {
-      "id": "ACT-00174",
+      "role": "victim",
+      "ref": "ORG-12041",
+      "name": "Bausch Health Companies"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00174",
       "name": "UNC5537",
-      "slug": "unc5537",
-      "externalIds": {
-        "misp": "b8c6da46-4c9a-4075-b9f3-3b5ef7bd3534",
-        "malpedia": "UNC5537"
-      },
-      "attribution": {
-        "basis": "vendor-report",
-        "certainty": "suspected",
-        "source": "https://cloud.google.com/blog/topics/threat-intelligence/unc5537-snowflake-data-theft-extortion"
-      }
+      "certainty": "suspected",
+      "basis": "vendor-report",
+      "source": "https://cloud.google.com/blog/topics/threat-intelligence/unc5537-snowflake-data-theft-extortion"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-03658",
+      "name": "Snowflake"
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [
+  "links": [
     {
-      "id": "ORG-03658",
-      "name": "Snowflake",
-      "slug": "snowflake"
-    }
-  ],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [
-      "INC-2024-00044"
-    ],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2024-07-30",
-      "event": "The breach and the extortion attempt are reported; Bausch Health confirms the breach."
+      "type": "downstream-of",
+      "to": "INC-2024-00044",
+      "source": "https://404media.co/hacker-breaches-pharma-giant-bausch-health-wants-to-extort-dea",
+      "createdAt": "2026-12-02T18:45:50.875Z"
     }
   ],
   "references": [
     "https://404media.co/hacker-breaches-pharma-giant-bausch-health-wants-to-extort-dea",
     "https://en.wikipedia.org/wiki/Snowflake_data_breach"
   ],
-  "crosswalk": {},
-  "veris": {
-    "action": [
-      "hacking",
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "Bausch Health: data including prescribers' DEA numbers stolen and used for extortion",
+      "summary": "Pharmaceutical group Bausch Health confirmed a data breach in July 2024 after a hacker advertised the data for sale and tried to extort the company on an underground forum. The stolen data includes DEA registration numbers, which U.S. prescribers use to order controlled substances. Reporting tied the breach to the compromises of Snowflake customer accounts and to the same hacker as the Ticketmaster breach. Mandiant attributes the campaign against Snowflake customer accounts to UNC5537, a financially motivated actor that logged in with credentials stolen by infostealer malware to accounts without multi-factor authentication, then sold the data or extorted the victims; it found no breach of Snowflake's own environment.",
+      "timeline": [
+        {
+          "date": "2024-07-30",
+          "event": "The breach and the extortion attempt are reported; Bausch Health confirms the breach."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Bausch Health : des données, dont des numéros DEA de prescripteurs, dérobées et utilisées pour un chantage",
+      "summary": "Le groupe pharmaceutique Bausch Health a confirmé une fuite de données en juillet 2024, après qu’un pirate a mis les données en vente et tenté de faire chanter l’entreprise sur un forum clandestin. Les données dérobées comprennent des numéros d’enregistrement DEA, qui permettent aux prescripteurs américains de commander des substances contrôlées. La presse a rattaché l’intrusion aux compromissions de comptes clients de Snowflake et au même pirate que celle de Ticketmaster. Mandiant attribue la campagne contre les comptes clients de Snowflake à UNC5537, un acteur à visée lucrative qui se connectait, avec des identifiants volés par des logiciels espions de type infostealer, à des comptes dépourvus d’authentification multifacteur, puis revendait les données ou faisait chanter les victimes ; il n’a relevé aucune intrusion dans l’environnement propre de Snowflake.",
+      "timeline": [
+        {
+          "date": "2024-07-30",
+          "event": "La fuite et la tentative de chantage sont révélées ; Bausch Health confirme l’intrusion."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-12-02T18:45:50.870Z",
+  "createdAt": "2026-12-02T18:45:50.871Z",
+  "updatedAt": "2026-12-02T18:45:50.871Z"
 }

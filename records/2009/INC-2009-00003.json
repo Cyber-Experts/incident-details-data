@@ -1,158 +1,67 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2009-00003",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2009-00003",
   "state": "published",
-  "lang": "en",
-  "title": "Heartland Payment Systems card breach",
-  "summary": "An SQL-injection foothold let Albert Gonzalez's crew plant sniffer malware inside Heartland's payment-processing network, capturing roughly 130 million card numbers in transit — at the time the largest card-data breach ever disclosed.",
-  "dates": {
-    "disclosed": "2009-01-20",
-    "occurred": "2007-01-01",
-    "confirmed": null,
-    "published": "2009-01-20T12:00:00.000Z",
-    "updated": "2026-11-30T00:47:15.544Z"
+  "source": {
+    "key": "cb:heartland-2008",
+    "hash": "1d962cba66f5d5bdf0631dbca6aead81890f91788177509817168449ad2dbf72"
   },
-  "claim": null,
+  "disclosedOn": "2009-01-20",
+  "occurredOn": "2007-01-01",
   "classification": {
-    "vector": "vulnerability-exploit",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "criminal",
-    "responseStatus": "resolved"
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit",
+    "responseStatus": "resolved",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 4.7,
-    "base": 5.2,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 4.5,
-      "organisations": 1.4,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 2
-      },
-      {
-        "party": "organisations",
-        "kind": "PRO",
-        "severity": 2
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U",
-      "CO": "8"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:X/PS:2/OB:L/OS:2/SB:N/SS:0/H:P-PRI2+O-PRO2/AS:R/AC:U/CO:8"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "financial",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00008",
-    "name": "Heartland Payment Systems",
-    "slug": "heartland-payment-systems",
-    "sectors": [
-      "finance"
-    ],
-    "naics": [
-      "52"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [],
-  "individuals": [
-    {
-      "id": "ACT-01285",
-      "name": "Albert Gonzalez",
-      "slug": "albert-gonzalez"
-    }
+  "sectors": [
+    "finance"
   ],
-  "malware": [],
-  "products": [],
-  "campaigns": [
-    {
-      "name": "Operation Get Rich or Die Tryin'",
-      "slug": "operation-get-rich-or-die-tryin"
-    }
+  "countries": [
+    "US"
   ],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "tags": [
+    "data-breach",
+    "payment-cards",
+    "sql-injection",
+    "albert-gonzalez",
+    "payment-processor",
+    "pci-dss"
+  ],
+  "figures": {
     "recordsAffected": 130000000,
     "peopleAffected": 130000000,
-    "countBasis": "stated",
-    "lossUsd": 200000000,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "lossUsd": 200000000
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:X/PS:2/OB:L/OS:2/SB:N/SS:0/H:P-PRI2+O-PRO2",
+  "victim": {
+    "name": "Heartland Payment Systems",
+    "hq": {
+      "lat": 40.3573,
+      "lng": -74.6672,
+      "city": "Princeton, New Jersey"
+    }
+  },
+  "parties": [
     {
-      "date": "2007",
-      "event": "Attackers compromise a Heartland corporate web application via SQL injection, establishing an initial foothold on the network."
+      "role": "victim",
+      "ref": "ORG-00008",
+      "name": "Heartland Payment Systems"
     },
     {
-      "date": "2008",
-      "event": "The crew pivots into Heartland's payment-processing environment and installs sniffer malware that captures card data as it crosses the network unencrypted."
+      "role": "individual",
+      "ref": "ACT-01285",
+      "name": "Albert Gonzalez"
     },
     {
-      "date": "2008-10",
-      "event": "Card brands alert Heartland to suspicious activity tied to cards processed through its systems, prompting an internal investigation."
-    },
-    {
-      "date": "2009-01-20",
-      "event": "Heartland publicly discloses the breach, estimating that data from up to 130 million card transactions may have been exposed."
-    },
-    {
-      "date": "2009-08-17",
-      "event": "The U.S. DOJ indicts Albert Gonzalez and two Russian co-conspirators for the Heartland intrusion and related attacks."
-    },
-    {
-      "date": "2010-01",
-      "event": "Heartland reaches a settlement of up to roughly $60 million with Visa to resolve issuer claims."
-    },
-    {
-      "date": "2010-05-19",
-      "event": "Heartland agrees to a settlement of around $41 million with MasterCard issuers."
-    },
-    {
-      "date": "2010-03-25",
-      "event": "Albert Gonzalez is sentenced to 20 years in federal prison for the Heartland, TJX, and related breaches."
+      "role": "campaign",
+      "ref": "campaign/operation-get-rich-or-die-tryin",
+      "name": "Operation Get Rich or Die Tryin'"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "heartland-2008"
+  },
   "references": [
     "https://www.justice.gov/archives/opa/pr/alleged-international-hacker-indicted-massive-attack-us-retail-and-banking-networks",
     "https://www.bankinfosecurity.com/heartland-data-breach-tjx-hacker-indicted-for-crime-a-1716",
@@ -160,20 +69,87 @@
     "https://www.proofpoint.com/us/blog/insider-threat-management/throwback-thursday-lessons-learned-2008-heartland-breach",
     "https://www.hsgac.senate.gov/wp-content/uploads/imo/media/doc/TestimonyCarr20090914.pdf"
   ],
-  "crosswalk": {
-    "cyberbreaches": "heartland-2008"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Heartland Payment Systems card breach",
+      "summary": "An SQL-injection foothold let Albert Gonzalez's crew plant sniffer malware inside Heartland's payment-processing network, capturing roughly 130 million card numbers in transit — at the time the largest card-data breach ever disclosed.",
+      "body": "On **20 January 2009**, the New Jersey payment processor **Heartland Payment Systems** disclosed that criminals had breached the systems it used to process card transactions for some **175,000 merchants**. The exposure — estimated at up to **130 million card numbers** — made it, at the time, the **largest payment-card breach ever publicly disclosed**, surpassing even the TJX intrusion by the same crew.\n\n## What happened\n\nThe attack began with a familiar weakness: a **SQL-injection vulnerability** in a Heartland corporate web application, exploited as early as **2007**. SQL injection lets an attacker smuggle database commands through an input field, and here it gave the intruders an initial foothold on Heartland's corporate network.\n\nFrom there the crew worked patiently — for months — to **pivot into the payment-processing environment** itself. Once inside, they deployed **sniffer malware** that read card-track data as it traversed Heartland's internal network **unencrypted** during the brief window between receipt and forwarding to the card brands. Because the data was captured in transit at the processor, the haul spanned a vast number of merchants and cardholders.\n\n## How it was run\n\nThe intrusion was orchestrated by **Albert Gonzalez**, the same operator behind the TJX breach, working with two co-conspirators the U.S. Department of Justice located in Russia. The 2009 indictment described a coordinated campaign — informally branded \"Operation Get Rich or Die Tryin'\" — that also hit Hannaford Brothers and 7-Eleven. Stolen track data was sold or encoded onto counterfeit cards.\n\n## Impact\n\n- An estimated **130 million card numbers** were exposed across roughly 175,000 merchants.\n- Heartland's total costs, including settlements and fraud reimbursement, exceeded **$200 million**; the company reported paying out well over **$140 million** in compensation.\n- Heartland settled with **Visa** (up to roughly **$60 million**) and **MasterCard** (around **$41 million**) issuers, among other agreements.\n- **Albert Gonzalez** was sentenced in 2010 to **20 years** in federal prison.\n\n## Why it matters\n\nHeartland reshaped how the payments industry thought about **data-in-transit**. The card numbers were technically protected at rest and in storage, but they crossed the internal network in the clear — and that was enough. In the breach's wake, Heartland's CEO became a vocal champion of **end-to-end encryption** for card data, helping push the industry toward point-to-point encryption and, eventually, tokenization and EMV chip adoption. The case remains a defining lesson that **a payment processor is a single point of failure for millions of merchants**, and that PCI-DSS compliance at a point in time does not guarantee security against a determined intruder.",
+      "timeline": [
+        {
+          "date": "2007",
+          "event": "Attackers compromise a Heartland corporate web application via SQL injection, establishing an initial foothold on the network."
+        },
+        {
+          "date": "2008",
+          "event": "The crew pivots into Heartland's payment-processing environment and installs sniffer malware that captures card data as it crosses the network unencrypted."
+        },
+        {
+          "date": "2008-10",
+          "event": "Card brands alert Heartland to suspicious activity tied to cards processed through its systems, prompting an internal investigation."
+        },
+        {
+          "date": "2009-01-20",
+          "event": "Heartland publicly discloses the breach, estimating that data from up to 130 million card transactions may have been exposed."
+        },
+        {
+          "date": "2009-08-17",
+          "event": "The U.S. DOJ indicts Albert Gonzalez and two Russian co-conspirators for the Heartland intrusion and related attacks."
+        },
+        {
+          "date": "2010-01",
+          "event": "Heartland reaches a settlement of up to roughly $60 million with Visa to resolve issuer claims."
+        },
+        {
+          "date": "2010-05-19",
+          "event": "Heartland agrees to a settlement of around $41 million with MasterCard issuers."
+        },
+        {
+          "date": "2010-03-25",
+          "event": "Albert Gonzalez is sentenced to 20 years in federal prison for the Heartland, TJX, and related breaches."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Compromission de cartes chez Heartland Payment Systems",
+      "summary": "Un point d'entrée par injection SQL a permis au groupe d'Albert Gonzalez d'implanter un logiciel renifleur dans le réseau de traitement des paiements de Heartland, capturant environ 130 millions de numéros de cartes en transit — à l'époque la plus grande violation de données de cartes jamais divulguée.",
+      "body": "Le **20 janvier 2009**, le processeur de paiements du New Jersey **Heartland Payment Systems** a révélé que des criminels avaient pénétré les systèmes qu'il utilisait pour traiter les transactions par carte de quelque **175 000 commerçants**. L'exposition — estimée à jusqu'à **130 millions de numéros de cartes** — en faisait, à l'époque, la **plus grande violation de cartes de paiement jamais divulguée publiquement**, dépassant même l'intrusion de TJX menée par le même groupe.\n\n## Ce qui s'est passé\n\nL'attaque a débuté par une faiblesse familière : une **vulnérabilité d'injection SQL** dans une application web d'entreprise de Heartland, exploitée dès **2007**. L'injection SQL permet à un attaquant de glisser des commandes de base de données via un champ de saisie, et ici elle a donné aux intrus un premier point d'entrée sur le réseau d'entreprise de Heartland.\n\nÀ partir de là, le groupe a travaillé patiemment — pendant des mois — pour **rebondir vers l'environnement de traitement des paiements** lui-même. Une fois à l'intérieur, ils ont déployé un **logiciel renifleur** qui lisait les données de piste des cartes lorsqu'elles traversaient le réseau interne de Heartland **sans chiffrement**, durant la brève fenêtre entre la réception et la transmission aux réseaux de cartes. Comme les données étaient capturées en transit au niveau du processeur, le butin couvrait un nombre considérable de commerçants et de porteurs de cartes.\n\n## Comment l'opération a été menée\n\nL'intrusion a été orchestrée par **Albert Gonzalez**, le même opérateur derrière la violation de TJX, travaillant avec deux complices que le ministère américain de la Justice a localisés en Russie. L'inculpation de 2009 décrivait une campagne coordonnée — informellement baptisée « Operation Get Rich or Die Tryin' » — qui a aussi frappé Hannaford Brothers et 7-Eleven. Les données de piste volées étaient vendues ou encodées sur des cartes contrefaites.\n\n## Impact\n\n- Environ **130 millions de numéros de cartes** ont été exposés chez quelque 175 000 commerçants.\n- Le coût total pour Heartland, y compris les règlements et le remboursement des fraudes, a dépassé **200 millions de dollars** ; l'entreprise a déclaré avoir versé bien plus de **140 millions de dollars** d'indemnisation.\n- Heartland a conclu des accords avec les émetteurs **Visa** (jusqu'à environ **60 millions de dollars**) et **MasterCard** (environ **41 millions de dollars**), entre autres.\n- **Albert Gonzalez** a été condamné en 2010 à **20 ans** de prison fédérale.\n\n## Pourquoi c'est important\n\nHeartland a transformé la manière dont le secteur des paiements appréhendait les **données en transit**. Les numéros de cartes étaient techniquement protégés au repos et en stockage, mais ils traversaient le réseau interne en clair — et cela a suffi. À la suite de la violation, le PDG de Heartland est devenu un ardent défenseur du **chiffrement de bout en bout** des données de cartes, contribuant à pousser le secteur vers le chiffrement point à point et, à terme, la tokenisation et l'adoption de la puce EMV. L'affaire demeure une leçon déterminante : **un processeur de paiements constitue un point de défaillance unique pour des millions de commerçants**, et la conformité PCI-DSS à un instant donné ne garantit pas la sécurité face à un intrus déterminé.",
+      "timeline": [
+        {
+          "date": "2007",
+          "event": "Les attaquants compromettent une application web d'entreprise de Heartland par injection SQL, établissant un premier point d'entrée sur le réseau."
+        },
+        {
+          "date": "2008",
+          "event": "Le groupe rebondit vers l'environnement de traitement des paiements de Heartland et installe un logiciel renifleur qui capture les données de cartes lorsqu'elles traversent le réseau sans chiffrement."
+        },
+        {
+          "date": "2008-10",
+          "event": "Les réseaux de cartes alertent Heartland d'une activité suspecte liée à des cartes traitées par ses systèmes, déclenchant une enquête interne."
+        },
+        {
+          "date": "2009-01-20",
+          "event": "Heartland divulgue publiquement la violation, estimant que les données de jusqu'à 130 millions de transactions par carte ont pu être exposées."
+        },
+        {
+          "date": "2009-08-17",
+          "event": "Le ministère américain de la Justice inculpe Albert Gonzalez et deux complices russes pour l'intrusion chez Heartland et des attaques connexes."
+        },
+        {
+          "date": "2010-01",
+          "event": "Heartland conclut un accord pouvant atteindre environ 60 millions de dollars avec Visa pour régler les réclamations des émetteurs."
+        },
+        {
+          "date": "2010-05-19",
+          "event": "Heartland accepte un accord d'environ 41 millions de dollars avec les émetteurs MasterCard."
+        },
+        {
+          "date": "2010-03-25",
+          "event": "Albert Gonzalez est condamné à 20 ans de prison fédérale pour les violations de Heartland, TJX et des affaires connexes."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2009-01-20T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:25:54.144Z",
+  "updatedAt": "2026-11-30T00:47:15.544Z"
 }

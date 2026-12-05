@@ -1,138 +1,65 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2021-00047",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2021-00047",
   "state": "published",
-  "lang": "en",
-  "title": "Phone House Spain ransomware breach",
-  "summary": "The Babuk ransomware gang breached Spanish mobile retailer The Phone House and leaked roughly 100 GB of customer data — names, ID numbers, bank details and contact information on up to 3 million people — after the company refused to pay.",
-  "dates": {
-    "disclosed": "2021-04-08",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2021-04-08T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:06.732Z"
+  "source": {
+    "key": "cb:phone-house-spain-2021",
+    "hash": "61a04b93a4095229703587c053133c0bd2dc21d04230921dccb91da35d76e885"
   },
-  "claim": null,
+  "disclosedOn": "2021-04-08",
   "classification": {
-    "vector": "unknown",
+    "confidence": "confirmed",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "confirmed",
-    "actorType": "criminal",
-    "responseStatus": "resolved"
+    "responseStatus": "resolved",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.9,
-    "base": 1.9,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 1.4,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U",
-      "CO": "6"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:H/PS:1/OB:L/OS:U/SB:U/SS:U/H:P-PRI1/AS:C/AC:U/CO:6"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "basic",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00755",
-    "name": "The Phone House España",
-    "slug": "the-phone-house-espana",
-    "sectors": [
-      "retail",
-      "information"
-    ],
-    "naics": [
-      "44-45",
-      "51"
-    ],
-    "countries": [
-      "ES"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00098",
-      "name": "Babuk",
-      "slug": "babuk"
-    }
+  "sectors": [
+    "retail",
+    "information"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "countries": [
+    "ES"
+  ],
+  "tags": [
+    "ransomware",
+    "babuk",
+    "data-leak",
+    "retail",
+    "aepd-fine",
+    "gdpr"
+  ],
+  "figures": {
     "recordsAffected": 3000000,
     "peopleAffected": 3000000,
-    "countBasis": "stated",
-    "lossUsd": 7000000,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "lossUsd": 7000000
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "victim": {
+    "name": "The Phone House España",
+    "hq": {
+      "lat": 40.4637,
+      "lng": -3.5673,
+      "city": "Madrid"
+    }
+  },
+  "actorNames": [
+    "Babuk"
+  ],
+  "parties": [
     {
-      "date": "2021-04-08",
-      "event": "The Phone House España is hit by a ransomware attack attributed to the Babuk group, which encrypts systems and exfiltrates customer databases."
+      "role": "victim",
+      "ref": "ORG-00755",
+      "name": "The Phone House España"
     },
     {
-      "date": "2021-04-11",
-      "event": "Babuk publishes the company on its leak site and begins a countdown, demanding payment to prevent disclosure of the stolen data."
-    },
-    {
-      "date": "2021-04-22",
-      "event": "After the deadline passes without payment, the attackers publish roughly 100 GB of data online, claiming records on around 13 million customers."
-    },
-    {
-      "date": "2021-04-23",
-      "event": "Spanish media and INCIBE report the leak; the AEPD opens an investigation. Independent analysis pegs the genuinely affected population at around 3 million."
-    },
-    {
-      "date": "2023-12-27",
-      "event": "The AEPD fines The Phone House €6.5 million for inadequate security measures under GDPR Articles 5.1(f) and 32."
+      "role": "actor",
+      "ref": "ACT-00098",
+      "name": "Babuk"
     }
   ],
+  "crosswalk": {
+    "hibp": "PhoneHouse",
+    "cyberbreaches": "phone-house-spain-2021"
+  },
   "references": [
     "https://www.incibe.es/en/incibe-cert/publications/cybersecurity-highlights/data-breach-would-affect-3-million-people",
     "https://letslaw.es/en/the-phone-house-fine-spanish-aepd/",
@@ -142,22 +69,63 @@
     "https://haveibeenpwned.com/PwnedWebsites#PhoneHouseEspaña",
     "https://haveibeenpwned.com/PwnedWebsites#PhoneHouse"
   ],
-  "crosswalk": {
-    "hibp": "PhoneHouse",
-    "cyberbreaches": "phone-house-spain-2021"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "Phone House Spain ransomware breach",
+      "summary": "The Babuk ransomware gang breached Spanish mobile retailer The Phone House and leaked roughly 100 GB of customer data — names, ID numbers, bank details and contact information on up to 3 million people — after the company refused to pay.",
+      "body": "On **8 April 2021**, **The Phone House España** — the Spanish arm of the European mobile-phone retail chain (part of Dixons Carphone) — was struck by a ransomware attack carried out by the **Babuk** gang. When the company declined to pay, the attackers dumped roughly **100 GB of customer data** online, in one of Spain's most consequential retail breaches.\n\n## What happened\n\nBabuk, a ransomware-as-a-service operation that emerged in early 2021, encrypted Phone House systems and exfiltrated internal databases before deploying its locker. Following the now-standard **double-extortion** model, the group listed the company on its dark-web leak site on **11 April** and started a public countdown demanding payment to prevent publication.\n\nThe Phone House refused. On **22 April**, the attackers released the full trove. While Babuk boasted of data on **13 million customers**, subsequent analysis — including by Spain's national CERT, **INCIBE** — concluded the genuinely affected population was closer to **3 million** individuals, spanning current customers, former customers, employees and suppliers.\n\n## Impact\n\n- The leaked data included **full names, national ID (DNI) numbers, home addresses, email addresses, phone numbers, nationalities, dates of birth and banking details**, alongside device-related records such as IMEI codes and insurance policy information.\n- Because the dump was published in full, exposed individuals faced lasting risks of **phishing, identity theft and SIM-swapping** fraud — risks that cannot be revoked once data is public.\n- The breach quickly populated **Have I Been Pwned** and other monitoring services, allowing customers to confirm their exposure.\n\n## Regulatory aftermath\n\nOn **27 December 2023**, Spain's data protection authority, the **AEPD**, fined The Phone House **€6.5 million** — one of the largest sanctions ever issued against a Spanish retailer. The penalty broke down into **€4 million** for violating GDPR Article 5.1(f) (integrity and confidentiality) and **€2.5 million** for breaching Article 32 (security of processing). Investigators found the company had relied on an **insecure encryption algorithm** and lacked adequate technical and organisational safeguards for the volume and sensitivity of personal data it held.\n\n## Why it matters\n\nThe Phone House case underscores that, under GDPR, **refusing the ransom does not end the liability**. Even when a victim correctly declines to pay criminals, regulators will examine whether the underlying security failures made the breach possible in the first place. For a retailer holding identity and banking data on millions of consumers, weak encryption and insufficient controls translated directly into a multi-million-euro fine — independent of, and additional to, the reputational damage of the public leak itself.",
+      "timeline": [
+        {
+          "date": "2021-04-08",
+          "event": "The Phone House España is hit by a ransomware attack attributed to the Babuk group, which encrypts systems and exfiltrates customer databases."
+        },
+        {
+          "date": "2021-04-11",
+          "event": "Babuk publishes the company on its leak site and begins a countdown, demanding payment to prevent disclosure of the stolen data."
+        },
+        {
+          "date": "2021-04-22",
+          "event": "After the deadline passes without payment, the attackers publish roughly 100 GB of data online, claiming records on around 13 million customers."
+        },
+        {
+          "date": "2021-04-23",
+          "event": "Spanish media and INCIBE report the leak; the AEPD opens an investigation. Independent analysis pegs the genuinely affected population at around 3 million."
+        },
+        {
+          "date": "2023-12-27",
+          "event": "The AEPD fines The Phone House €6.5 million for inadequate security measures under GDPR Articles 5.1(f) and 32."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Rançongiciel chez Phone House Espagne",
+      "summary": "Le gang Babuk a compromis le distributeur de mobiles espagnol The Phone House et divulgué environ 100 Go de données clients — noms, numéros d'identité, coordonnées bancaires et de contact concernant jusqu'à 3 millions de personnes — après le refus de l'entreprise de payer.",
+      "body": "Le **8 avril 2021**, **The Phone House España** — la filiale espagnole de la chaîne européenne de distribution de téléphonie mobile (groupe Dixons Carphone) — a été frappée par une attaque par rançongiciel menée par le gang **Babuk**. Devant le refus de l'entreprise de payer, les attaquants ont déversé en ligne environ **100 Go de données clients**, dans l'une des fuites les plus marquantes du secteur de la distribution en Espagne.\n\n## Ce qui s'est passé\n\nBabuk, une opération de rançongiciel-as-a-service apparue début 2021, a chiffré les systèmes de Phone House et exfiltré des bases de données internes avant de déployer son outil de verrouillage. Suivant le modèle désormais classique de la **double extorsion**, le groupe a inscrit l'entreprise sur son site de fuite le **11 avril** et lancé un compte à rebours public exigeant un paiement pour empêcher la publication.\n\nThe Phone House a refusé. Le **22 avril**, les attaquants ont publié l'intégralité du butin. Si Babuk se vantait de détenir des données sur **13 millions de clients**, des analyses ultérieures — dont celle du CERT national espagnol, l'**INCIBE** — ont conclu que la population réellement touchée était plus proche de **3 millions** de personnes, incluant clients actuels, anciens clients, salariés et fournisseurs.\n\n## Conséquences\n\n- Les données divulguées comprenaient **noms complets, numéros d'identité nationale (DNI), adresses postales, adresses e-mail, numéros de téléphone, nationalités, dates de naissance et coordonnées bancaires**, ainsi que des données liées aux appareils telles que codes IMEI et informations sur les polices d'assurance.\n- L'intégralité de la fuite ayant été publiée, les personnes concernées ont été exposées à des risques durables d'**hameçonnage, d'usurpation d'identité et de fraude par SIM-swapping** — des risques irréversibles une fois les données rendues publiques.\n- La fuite a rapidement alimenté **Have I Been Pwned** et d'autres services de surveillance, permettant aux clients de confirmer leur exposition.\n\n## Suites réglementaires\n\nLe **27 décembre 2023**, l'autorité espagnole de protection des données, l'**AEPD**, a infligé à The Phone House une amende de **6,5 millions d'euros** — l'une des plus lourdes jamais prononcées contre un distributeur espagnol. La sanction se décompose en **4 millions d'euros** pour violation de l'article 5.1(f) du RGPD (intégrité et confidentialité) et **2,5 millions d'euros** pour violation de l'article 32 (sécurité du traitement). Les enquêteurs ont constaté que l'entreprise s'était appuyée sur un **algorithme de chiffrement non sécurisé** et manquait de garanties techniques et organisationnelles adéquates.\n\n## Pourquoi c'est important\n\nLe cas Phone House souligne que, sous le RGPD, **refuser la rançon ne met pas fin à la responsabilité**. Même lorsqu'une victime décline à juste titre de payer les criminels, les régulateurs examinent si les failles de sécurité sous-jacentes ont rendu la fuite possible. Pour un distributeur détenant des données d'identité et bancaires sur des millions de consommateurs, un chiffrement faible et des contrôles insuffisants se sont traduits directement par une amende de plusieurs millions d'euros — indépendante et additionnelle au préjudice réputationnel de la fuite elle-même.",
+      "timeline": [
+        {
+          "date": "2021-04-08",
+          "event": "The Phone House España est frappée par une attaque par rançongiciel attribuée au groupe Babuk, qui chiffre les systèmes et exfiltre les bases de données clients."
+        },
+        {
+          "date": "2021-04-11",
+          "event": "Babuk publie l'entreprise sur son site de fuite et lance un compte à rebours, exigeant un paiement pour empêcher la divulgation des données dérobées."
+        },
+        {
+          "date": "2021-04-22",
+          "event": "Le délai expirant sans paiement, les attaquants publient environ 100 Go de données en ligne, revendiquant des fichiers sur environ 13 millions de clients."
+        },
+        {
+          "date": "2021-04-23",
+          "event": "Les médias espagnols et l'INCIBE signalent la fuite ; l'AEPD ouvre une enquête. Des analyses indépendantes estiment la population réellement touchée à environ 3 millions."
+        },
+        {
+          "date": "2023-12-27",
+          "event": "L'AEPD inflige à The Phone House une amende de 6,5 millions d'euros pour mesures de sécurité inadéquates au titre des articles 5.1(f) et 32 du RGPD."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2021-04-08T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:06.349Z",
+  "updatedAt": "2026-11-30T20:59:06.732Z"
 }

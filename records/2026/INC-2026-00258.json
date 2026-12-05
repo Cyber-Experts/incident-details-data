@@ -1,142 +1,59 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00258",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00258",
   "state": "published",
-  "lang": "en",
-  "title": "Stryker Handala wiper attack (Iran-linked, 2026)",
-  "summary": "The Iranian state-linked group Handala compromised Stryker's Microsoft Intune administrator account and used the endpoint-management tool to wipe more than 200,000 servers, mobile devices, and corporate endpoints across 79 countries — bringing operations at one of the world's largest medical-device makers to a halt.",
-  "dates": {
-    "disclosed": "2026-03-11",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2026-03-11T12:00:00.000Z",
-    "updated": "2026-11-28T01:37:45.610Z"
+  "source": {
+    "key": "cb:stryker-handala-2026",
+    "hash": "dbe23b0c66cb7e100e0646b86824ed9daec7c4a02fa5f33266612c017e547462"
   },
-  "claim": null,
+  "disclosedOn": "2026-03-11",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "destruction",
     "motive": "sabotage",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "unknown",
     "responseStatus": "contained"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.9,
-    "base": 2.1,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 2.1,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 3
-      },
-      {
-        "party": "organisations",
-        "kind": "SEC",
-        "severity": 3
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:L/OS:3/SB:U/SS:U/H:O-FUN3+O-SEC3/AS:R/AC:U"
-  },
-  "harm": {
-    "data": null,
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": "destroyed",
-    "disrupted": true,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "healthcare",
+    "manufacturing"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "wiper",
+    "medical-device",
+    "iran",
+    "handala",
+    "intune",
+    "geopolitical"
+  ],
+  "rated": "PB:U/PS:U/OB:L/OS:3/SB:U/SS:U/H:O-FUN3+O-SEC3",
   "victim": {
-    "id": "ORG-03010",
     "name": "Stryker",
-    "slug": "stryker",
-    "sectors": [
-      "healthcare",
-      "manufacturing"
-    ],
-    "naics": [
-      "62",
-      "31-33"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 42.2587,
+      "lng": -85.5478,
+      "city": "Portage, Michigan"
+    }
   },
-  "actors": [
+  "actorNames": [
+    "Handala"
+  ],
+  "parties": [
     {
-      "id": "ACT-00208",
-      "name": "Handala",
-      "slug": "handala",
-      "externalIds": {
-        "misp": "7b14f285-86e9-47da-be1a-16ce566c428b",
-        "malpedia": "Handala"
-      }
+      "role": "victim",
+      "ref": "ORG-03010",
+      "name": "Stryker"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00208",
+      "name": "Handala"
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "stryker-handala-2026"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2026-03-11",
-      "event": "Handala compromises Stryker's Microsoft Intune administrator account and remotely wipes more than 200,000 servers, mobile devices, and corporate endpoints across 79 countries. Employees report watching their machines erase in real time. The group claims responsibility, framing the attack as retaliation 'for the brutal attack on the Minab school' and ongoing cyber assaults against Iran's infrastructure."
-    },
-    {
-      "date": "2026-03",
-      "event": "Researcher Kevin Beaumont reports the attack chain: Active Directory compromise leading to Intune abuse for mass remote wipe. No evidence of ransomware or stealer malware is found — the attack is destructive only."
-    },
-    {
-      "date": "2026-Q1",
-      "event": "First-quarter earnings affected by manufacturing, ordering, and distribution disruption."
-    },
-    {
-      "date": "2026",
-      "event": "Stryker confirms full operational recovery of its manufacturing network and resumes peak production capacity."
-    }
-  ],
   "references": [
     "https://techcrunch.com/2026/03/11/stryker-hack-pro-iran-hacktivist-group-handala-says-it-is-behind-attack/",
     "https://krebsonsecurity.com/2026/03/iran-backed-hackers-claim-wiper-attack-on-medtech-firm-stryker/",
@@ -144,21 +61,55 @@
     "https://industrialcyber.co/medical/suspected-iran-linked-cyberattack-hits-medical-technology-giant-stryker-amid-middle-east-tensions/",
     "https://www.lumos.com/blog/stryker-hack"
   ],
-  "crosswalk": {
-    "cyberbreaches": "stryker-handala-2026"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "integrity"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Grudge"
+  "texts": {
+    "en": {
+      "title": "Stryker Handala wiper attack (Iran-linked, 2026)",
+      "summary": "The Iranian state-linked group Handala compromised Stryker's Microsoft Intune administrator account and used the endpoint-management tool to wipe more than 200,000 servers, mobile devices, and corporate endpoints across 79 countries — bringing operations at one of the world's largest medical-device makers to a halt.",
+      "body": "On **11 March 2026**, the medical-device maker **Stryker** suffered one of the most destructive corporate cyber incidents on public record. The attackers — **Handala**, an Iran-linked group that presents itself as hacktivism but has been linked to Iran's Ministry of Intelligence and Security (MOIS) — compromised Stryker's **Microsoft Intune administrator account** and used it to remotely wipe **more than 200,000 systems** across **79 countries**.\n\n## What happened\n\nHandala did not deploy ransomware. They did not deploy a stealer. They used **the legitimate enterprise-mobility tool** — Microsoft Intune, which exists precisely to let IT push commands to fleets of devices — to issue **remote-wipe** commands against more than 200,000 of Stryker's servers, mobile devices, and corporate endpoints, including employee BYOD devices.\n\nEmployees reportedly watched as the wipes happened in real time. The attack chain, as reconstructed by Kevin Beaumont, ran through Stryker's **Active Directory** to the Intune administrative role; from there the wipe instructions were trivial.\n\nIn a public statement, Handala framed the attack as retaliation **\"for the brutal attack on the Minab school and in response to ongoing cyber assaults against the infrastructure\"** of Iran and its allies — placing it firmly inside the broader Iran-Israel-US shadow conflict that has been spilling into civilian-target cyber operations since 2024.\n\n## Impact\n\n- **200,000+** devices wiped across **79 countries** — one of the largest destructive cyber incidents to hit a private-sector company.\n- Manufacturing, ordering, and distribution systems disrupted; Q1 2026 earnings affected.\n- Full operational recovery announced later in 2026 after extensive endpoint re-imaging and re-onboarding.\n- No ransomware payload, no stealer payload — **the attackers were not interested in money**.\n\n## Why it matters\n\nStryker shows what state-backed destructive operations look like when they intersect with **enterprise mobility management**: an attacker who controls Intune doesn't need malware to wipe a global fleet. The defenders' toolset *is* the weapon. The Iran-linked attribution — masking nation-state operations behind a hacktivist persona — is also the template for how plausible deniability is now manufactured around state cyber operations.",
+      "timeline": [
+        {
+          "date": "2026-03-11",
+          "event": "Handala compromises Stryker's Microsoft Intune administrator account and remotely wipes more than 200,000 servers, mobile devices, and corporate endpoints across 79 countries. Employees report watching their machines erase in real time. The group claims responsibility, framing the attack as retaliation 'for the brutal attack on the Minab school' and ongoing cyber assaults against Iran's infrastructure."
+        },
+        {
+          "date": "2026-03",
+          "event": "Researcher Kevin Beaumont reports the attack chain: Active Directory compromise leading to Intune abuse for mass remote wipe. No evidence of ransomware or stealer malware is found — the attack is destructive only."
+        },
+        {
+          "date": "2026-Q1",
+          "event": "First-quarter earnings affected by manufacturing, ordering, and distribution disruption."
+        },
+        {
+          "date": "2026",
+          "event": "Stryker confirms full operational recovery of its manufacturing network and resumes peak production capacity."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Attaque wiper de Handala contre Stryker (liée à l'Iran, 2026)",
+      "summary": "Le groupe Handala, lié à l'État iranien, a compromis le compte administrateur Microsoft Intune de Stryker et utilisé l'outil de gestion des terminaux pour effacer plus de 200 000 serveurs, appareils mobiles et postes de travail d'entreprise dans 79 pays — paralysant les opérations de l'un des plus grands fabricants mondiaux de dispositifs médicaux.",
+      "body": "Le **11 mars 2026**, le fabricant de dispositifs médicaux **Stryker** a subi l'un des incidents cyber d'entreprise les plus destructeurs jamais rendus publics. Les attaquants — **Handala**, un groupe lié à l'Iran qui se présente comme hacktiviste mais a été lié au ministère iranien du Renseignement et de la Sécurité (MOIS) — ont compromis le **compte administrateur Microsoft Intune** de Stryker et l'ont utilisé pour effacer à distance **plus de 200 000 systèmes** dans **79 pays**.\n\n## Ce qui s'est passé\n\nHandala n'a pas déployé de rançongiciel. Ils n'ont pas déployé de logiciel voleur. Ils ont utilisé **l'outil légitime de mobilité d'entreprise** — Microsoft Intune, qui existe précisément pour permettre à la DSI de pousser des commandes vers des parcs d'appareils — pour émettre des commandes d'**effacement distant** contre plus de 200 000 serveurs, appareils mobiles et postes de travail d'entreprise de Stryker, y compris les appareils BYOD des employés.\n\nDes employés auraient assisté en temps réel aux effacements. La chaîne d'attaque, telle que reconstituée par Kevin Beaumont, est passée par l'**Active Directory** de Stryker jusqu'au rôle administratif Intune ; à partir de là, les instructions d'effacement étaient triviales.\n\nDans un communiqué public, Handala a présenté l'attaque comme une représaille **« pour l'attaque brutale contre l'école de Minab et en réponse aux cyberattaques en cours contre les infrastructures »** de l'Iran et de ses alliés — l'inscrivant fermement dans le conflit ombre plus large Iran-Israël-États-Unis qui déborde sur des opérations cyber visant des cibles civiles depuis 2024.\n\n## Impact\n\n- **Plus de 200 000** appareils effacés dans **79 pays** — l'un des plus grands incidents cyber destructeurs à frapper une entreprise du secteur privé.\n- Systèmes de fabrication, de commandes et de distribution perturbés ; les résultats du T1 2026 affectés.\n- Pleine récupération opérationnelle annoncée plus tard en 2026 après un ré-imaging et un ré-enrôlement étendus des terminaux.\n- Aucune charge de rançongiciel, aucune charge de logiciel voleur — **les attaquants ne s'intéressaient pas à l'argent**.\n\n## Pourquoi c'est important\n\nStryker illustre ce à quoi ressemblent les opérations destructrices d'État lorsqu'elles croisent la **gestion de la mobilité d'entreprise** : un attaquant qui contrôle Intune n'a pas besoin de logiciel malveillant pour effacer un parc mondial. La boîte à outils des défenseurs *est* l'arme. L'attribution liée à l'Iran — masquant des opérations d'État derrière une persona hacktiviste — est aussi le modèle selon lequel le déni plausible est désormais fabriqué autour des opérations cyber étatiques.",
+      "timeline": [
+        {
+          "date": "2026-03-11",
+          "event": "Handala compromet le compte administrateur Microsoft Intune de Stryker et efface à distance plus de 200 000 serveurs, appareils mobiles et postes de travail d'entreprise dans 79 pays. Des employés rapportent avoir vu leurs machines s'effacer en temps réel. Le groupe revendique l'attaque, la présentant comme une représaille « pour l'attaque brutale contre l'école de Minab » et les cyberattaques en cours contre les infrastructures de l'Iran."
+        },
+        {
+          "date": "2026-03",
+          "event": "Le chercheur Kevin Beaumont rapporte la chaîne d'attaque : compromission de l'Active Directory conduisant à l'abus d'Intune pour un effacement distant massif. Aucune trace de rançongiciel ou de logiciel voleur n'est trouvée — l'attaque est purement destructrice."
+        },
+        {
+          "date": "2026-Q1",
+          "event": "Les résultats du premier trimestre sont affectés par la perturbation de la fabrication, des commandes et de la distribution."
+        },
+        {
+          "date": "2026",
+          "event": "Stryker confirme la pleine récupération opérationnelle de son réseau de fabrication et retrouve sa capacité de production maximale."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-03-11T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:11.247Z",
+  "updatedAt": "2026-11-28T01:37:45.610Z"
 }

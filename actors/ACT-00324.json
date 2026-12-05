@@ -1,0 +1,856 @@
+{
+  "id": "ACT-00324",
+  "kind": "threat-actor",
+  "slug": "apt41",
+  "name": "APT41",
+  "aliases": [
+    "TA415",
+    "Blackfly",
+    "Grayfly",
+    "LEAD",
+    "BARIUM",
+    "WICKED SPIDER",
+    "WICKED PANDA",
+    "BRONZE ATLAS",
+    "BRONZE EXPORT",
+    "Red Kelpie",
+    "Earth Baku",
+    "Amoeba",
+    "HOODOO",
+    "Brass Typhoon",
+    "Winnti",
+    "Double Dragon",
+    "TG-2633",
+    "Leopard Typhoon"
+  ],
+  "country": "CN",
+  "externalIds": {
+    "misp": "9c124874-042d-48cd-b72b-ccdc51ecbbd6",
+    "mitre": "G0096",
+    "malpedia": "APT41"
+  },
+  "names": [
+    {
+      "name": "Amoeba",
+      "key": "amoeba",
+      "source": "misp-galaxy"
+    },
+    {
+      "name": "APT41",
+      "key": "apt41",
+      "source": "misp-galaxy",
+      "primary": true
+    },
+    {
+      "name": "APT41",
+      "key": "apt41",
+      "source": "mitre-attack",
+      "primary": true
+    },
+    {
+      "name": "BARIUM",
+      "key": "barium",
+      "source": "misp-galaxy"
+    },
+    {
+      "name": "BARIUM",
+      "key": "barium",
+      "source": "mitre-attack"
+    },
+    {
+      "name": "Blackfly",
+      "key": "blackfly",
+      "source": "misp-galaxy"
+    },
+    {
+      "name": "Blackfly",
+      "key": "blackfly",
+      "source": "mitre-attack"
+    },
+    {
+      "name": "Brass Typhoon",
+      "key": "brasstyphoon",
+      "source": "misp-galaxy"
+    },
+    {
+      "name": "Brass Typhoon",
+      "key": "brasstyphoon",
+      "source": "mitre-attack"
+    },
+    {
+      "name": "BRONZE ATLAS",
+      "key": "bronzeatlas",
+      "source": "misp-galaxy"
+    },
+    {
+      "name": "BRONZE EXPORT",
+      "key": "bronzeexport",
+      "source": "misp-galaxy"
+    },
+    {
+      "name": "Double Dragon",
+      "key": "doubledragon",
+      "source": "misp-galaxy"
+    },
+    {
+      "name": "Earth Baku",
+      "key": "earthbaku",
+      "source": "misp-galaxy"
+    },
+    {
+      "name": "G0044",
+      "key": "g0044",
+      "source": "mitre-attack"
+    },
+    {
+      "name": "G0096",
+      "key": "g0096",
+      "source": "mitre-attack"
+    },
+    {
+      "name": "Grayfly",
+      "key": "grayfly",
+      "source": "misp-galaxy"
+    },
+    {
+      "name": "HOODOO",
+      "key": "hoodoo",
+      "source": "misp-galaxy"
+    },
+    {
+      "name": "LEAD",
+      "key": "lead",
+      "source": "misp-galaxy"
+    },
+    {
+      "name": "Leopard Typhoon",
+      "key": "leopardtyphoon",
+      "source": "misp-galaxy"
+    },
+    {
+      "name": "Red Kelpie",
+      "key": "redkelpie",
+      "source": "misp-galaxy"
+    },
+    {
+      "name": "TA415",
+      "key": "ta415",
+      "source": "misp-galaxy"
+    },
+    {
+      "name": "TG-2633",
+      "key": "tg2633",
+      "source": "misp-galaxy"
+    },
+    {
+      "name": "WICKED PANDA",
+      "key": "wickedpanda",
+      "source": "misp-galaxy"
+    },
+    {
+      "name": "Wicked Panda",
+      "key": "wickedpanda",
+      "source": "mitre-attack"
+    },
+    {
+      "name": "WICKED SPIDER",
+      "key": "wickedspider",
+      "source": "misp-galaxy"
+    },
+    {
+      "name": "Winnti",
+      "key": "winnti",
+      "source": "misp-galaxy"
+    },
+    {
+      "name": "Winnti Group",
+      "key": "winntigroup",
+      "source": "mitre-attack",
+      "primary": true
+    }
+  ],
+  "relations": [
+    {
+      "type": "uses",
+      "to": "malware/aspxspy",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "note": "MITRE ATT&CK lists ASPXSpy (S0073) as software used by APT41 (G0096).",
+      "createdAt": "2026-12-02T19:22:43.598Z"
+    },
+    {
+      "type": "uses",
+      "to": "malware/bitsadmin",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "note": "MITRE ATT&CK lists BITSAdmin (S0190) as software used by APT41 (G0096).",
+      "createdAt": "2026-12-02T19:22:43.598Z"
+    },
+    {
+      "type": "uses",
+      "to": "malware/blackcoffee",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "note": "MITRE ATT&CK lists BLACKCOFFEE (S0069) as software used by APT41 (G0096).",
+      "createdAt": "2026-12-02T19:22:43.598Z"
+    },
+    {
+      "type": "uses",
+      "to": "malware/certutil",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "note": "MITRE ATT&CK lists certutil (S0160) as software used by APT41 (G0096).",
+      "createdAt": "2026-12-02T19:22:43.598Z"
+    },
+    {
+      "type": "uses",
+      "to": "malware/china-chopper",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "note": "MITRE ATT&CK lists China Chopper (S0020) as software used by APT41 (G0096).",
+      "createdAt": "2026-12-02T19:22:43.598Z"
+    },
+    {
+      "type": "uses",
+      "to": "malware/cobalt-strike",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "note": "MITRE ATT&CK lists Cobalt Strike (S0154) as software used by APT41 (G0096).",
+      "createdAt": "2026-12-02T19:22:43.598Z"
+    },
+    {
+      "type": "uses",
+      "to": "malware/derusbi",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "note": "MITRE ATT&CK lists Derusbi (S0021) as software used by APT41 (G0096).",
+      "createdAt": "2026-12-02T19:22:43.598Z"
+    },
+    {
+      "type": "uses",
+      "to": "malware/dsquery",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "note": "MITRE ATT&CK lists dsquery (S0105) as software used by APT41 (G0096).",
+      "createdAt": "2026-12-02T19:22:43.598Z"
+    },
+    {
+      "type": "uses",
+      "to": "malware/dustpan",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "note": "MITRE ATT&CK lists DUSTPAN (S1158) as software used by APT41 (G0096).",
+      "createdAt": "2026-12-02T19:22:43.598Z"
+    },
+    {
+      "type": "uses",
+      "to": "malware/dusttrap",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "note": "MITRE ATT&CK lists DUSTTRAP (S1159) as software used by APT41 (G0096).",
+      "createdAt": "2026-12-02T19:22:43.598Z"
+    },
+    {
+      "type": "uses",
+      "to": "malware/empire",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "note": "MITRE ATT&CK lists Empire (S0363) as software used by APT41 (G0096).",
+      "createdAt": "2026-12-02T19:22:43.598Z"
+    },
+    {
+      "type": "uses",
+      "to": "malware/ftp",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "note": "MITRE ATT&CK lists ftp (S0095) as software used by APT41 (G0096).",
+      "createdAt": "2026-12-02T19:22:43.598Z"
+    },
+    {
+      "type": "uses",
+      "to": "malware/gh0st-rat",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "note": "MITRE ATT&CK lists gh0st RAT (S0032) as software used by APT41 (G0096).",
+      "createdAt": "2026-12-02T19:22:43.598Z"
+    },
+    {
+      "type": "uses",
+      "to": "malware/impacket",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "note": "MITRE ATT&CK lists Impacket (S0357) as software used by APT41 (G0096).",
+      "createdAt": "2026-12-02T19:22:43.598Z"
+    },
+    {
+      "type": "uses",
+      "to": "malware/ipconfig",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "note": "MITRE ATT&CK lists ipconfig (S0100) as software used by APT41 (G0096).",
+      "createdAt": "2026-12-02T19:22:43.598Z"
+    },
+    {
+      "type": "uses",
+      "to": "malware/keyplug",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "note": "MITRE ATT&CK lists KEYPLUG (S1051) as software used by APT41 (G0096).",
+      "createdAt": "2026-12-02T19:22:43.598Z"
+    },
+    {
+      "type": "uses",
+      "to": "malware/lightspy",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "note": "MITRE ATT&CK lists LightSpy (S1185) as software used by APT41 (G0096).",
+      "createdAt": "2026-12-02T19:22:43.598Z"
+    },
+    {
+      "type": "uses",
+      "to": "malware/messagetap",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "note": "MITRE ATT&CK lists MESSAGETAP (S0443) as software used by APT41 (G0096).",
+      "createdAt": "2026-12-02T19:22:43.598Z"
+    },
+    {
+      "type": "uses",
+      "to": "malware/mimikatz",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "note": "MITRE ATT&CK lists Mimikatz (S0002) as software used by APT41 (G0096).",
+      "createdAt": "2026-12-02T19:22:43.598Z"
+    },
+    {
+      "type": "uses",
+      "to": "malware/mopsled",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "note": "MITRE ATT&CK lists MOPSLED (S1221) as software used by APT41 (G0096).",
+      "createdAt": "2026-12-02T19:22:43.598Z"
+    },
+    {
+      "type": "uses",
+      "to": "malware/net",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "note": "MITRE ATT&CK lists Net (S0039) as software used by APT41 (G0096).",
+      "createdAt": "2026-12-02T19:22:43.598Z"
+    },
+    {
+      "type": "uses",
+      "to": "malware/netstat",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "note": "MITRE ATT&CK lists netstat (S0104) as software used by APT41 (G0096).",
+      "createdAt": "2026-12-02T19:22:43.598Z"
+    },
+    {
+      "type": "uses",
+      "to": "malware/njrat",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "note": "MITRE ATT&CK lists njRAT (S0385) as software used by APT41 (G0096).",
+      "createdAt": "2026-12-02T19:22:43.598Z"
+    },
+    {
+      "type": "uses",
+      "to": "malware/ping",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "note": "MITRE ATT&CK lists Ping (S0097) as software used by APT41 (G0096).",
+      "createdAt": "2026-12-02T19:22:43.598Z"
+    },
+    {
+      "type": "uses",
+      "to": "malware/pipemon",
+      "source": "https://attack.mitre.org/groups/G0044",
+      "note": "MITRE ATT&CK lists PipeMon (S0501) as software used by Winnti Group (G0044).",
+      "createdAt": "2026-12-02T19:22:43.598Z"
+    },
+    {
+      "type": "uses",
+      "to": "malware/plugx",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "note": "MITRE ATT&CK lists PlugX (S0013) as software used by APT41 (G0096).",
+      "createdAt": "2026-12-02T19:22:43.598Z"
+    },
+    {
+      "type": "uses",
+      "to": "malware/powersploit",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "note": "MITRE ATT&CK lists PowerSploit (S0194) as software used by APT41 (G0096).",
+      "createdAt": "2026-12-02T19:22:43.598Z"
+    },
+    {
+      "type": "uses",
+      "to": "malware/pwdump",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "note": "MITRE ATT&CK lists pwdump (S0006) as software used by APT41 (G0096).",
+      "createdAt": "2026-12-02T19:22:43.598Z"
+    },
+    {
+      "type": "uses",
+      "to": "malware/rockboot",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "note": "MITRE ATT&CK lists ROCKBOOT (S0112) as software used by APT41 (G0096).",
+      "createdAt": "2026-12-02T19:22:43.598Z"
+    },
+    {
+      "type": "uses",
+      "to": "malware/shadowpad",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "note": "MITRE ATT&CK lists ShadowPad (S0596) as software used by APT41 (G0096).",
+      "createdAt": "2026-12-02T19:22:43.598Z"
+    },
+    {
+      "type": "uses",
+      "to": "malware/sqlmap",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "note": "MITRE ATT&CK lists sqlmap (S0225) as software used by APT41 (G0096).",
+      "createdAt": "2026-12-02T19:22:43.598Z"
+    },
+    {
+      "type": "uses",
+      "to": "malware/winnti-for-linux",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "note": "MITRE ATT&CK lists Winnti for Linux (S0430) as software used by APT41 (G0096).",
+      "createdAt": "2026-12-02T19:22:43.598Z"
+    },
+    {
+      "type": "uses",
+      "to": "malware/winnti-for-windows",
+      "source": "https://attack.mitre.org/groups/G0044",
+      "note": "MITRE ATT&CK lists Winnti for Windows (S0141) as software used by Winnti Group (G0044).",
+      "createdAt": "2026-12-02T19:22:43.598Z"
+    },
+    {
+      "type": "uses",
+      "to": "malware/zxshell",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "note": "MITRE ATT&CK lists ZxShell (S0412) as software used by APT41 (G0096).",
+      "createdAt": "2026-12-02T19:22:43.598Z"
+    }
+  ],
+  "techniques": [
+    {
+      "id": "T1003.001",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1003.002",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1003.003",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1005",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1008",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1012",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1014",
+      "source": "https://attack.mitre.org/groups/G0044",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1014",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1016",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1018",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1021.001",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1021.002",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1027",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1027.002",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1030",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1033",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1036.004",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1036.005",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1037",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1046",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1047",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1049",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1053.005",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1055",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1056.001",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1057",
+      "source": "https://attack.mitre.org/groups/G0044",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1059.001",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1059.003",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1059.004",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1069",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1070.003",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1070.004",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1071.001",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1071.002",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1071.004",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1078",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1082",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1083",
+      "source": "https://attack.mitre.org/groups/G0044",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1083",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1087.001",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1087.002",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1090",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1098.007",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1102.001",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1104",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1105",
+      "source": "https://attack.mitre.org/groups/G0044",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1105",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1110",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1112",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1133",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1135",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1136.001",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1190",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1195.002",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1197",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1203",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1213.003",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1218.001",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1218.011",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1480.001",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1484.001",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1486",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1496.001",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1542.003",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1543.003",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1546.008",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1547.001",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1550.002",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1553.002",
+      "source": "https://attack.mitre.org/groups/G0044",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1553.002",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1555",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1555.003",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1560.001",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1566.001",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1568.002",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1569.002",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1570",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1574.001",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1574.006",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1583.001",
+      "source": "https://attack.mitre.org/groups/G0044",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1588.002",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1595.002",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1595.003",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1596.005",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1599",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1684.001",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1685",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    },
+    {
+      "id": "T1685.005",
+      "source": "https://attack.mitre.org/groups/G0096",
+      "basis": "mitre-attack"
+    }
+  ],
+  "createdAt": "2026-11-27T23:25:51.140Z",
+  "updatedAt": "2026-11-28T06:29:53.179Z"
+}

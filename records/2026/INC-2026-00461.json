@@ -1,158 +1,67 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00461",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00461",
   "state": "published",
-  "lang": "en",
-  "title": "Instructure Canvas LMS ShinyHunters breach (2026)",
-  "summary": "ShinyHunters exploited Canvas's Free-For-Teacher account programme to exfiltrate 3.65 TB of data spanning approximately 275 million users across nearly 9,000 schools — names, email addresses, student IDs, and some private messages between students and teachers. Instructure reportedly paid the ransom and the data was destroyed.",
-  "dates": {
-    "disclosed": "2026-05-01",
-    "occurred": "2026-04-30",
-    "confirmed": null,
-    "published": "2026-05-01T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:50.875Z"
+  "source": {
+    "key": "cb:instructure-canvas-2026",
+    "hash": "0400798e99030c965217c307d5fd802e0328169c38d000f425a4d2ac55715b0d"
   },
-  "claim": null,
+  "disclosedOn": "2026-05-01",
+  "occurredOn": "2026-04-30",
   "classification": {
-    "vector": "unknown",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "impact": "data-theft",
     "responseStatus": "resolved"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2.3,
-    "base": 2.5,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 1.4,
-      "organisations": 1.4,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 2
-      },
-      {
-        "party": "organisations",
-        "kind": "TRU",
-        "severity": 2
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U",
-      "CN": "X",
-      "CO": "7",
-      "RN": "P"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:2/OB:L/OS:2/SB:N/SS:0/H:P-PRI2+O-TRU2/AS:R/AC:U/CN:X/CO:7/RN:P"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "basic",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-03202",
-    "name": "Instructure",
-    "slug": "instructure",
-    "sectors": [
-      "education",
-      "information"
-    ],
-    "naics": [
-      "61",
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00173",
-      "name": "ShinyHunters",
-      "slug": "shinyhunters",
-      "externalIds": {
-        "misp": "d4fd0a30-15d4-4dfd-bf98-beff5fe34c33",
-        "mitre": "G1057",
-        "malpedia": "ShinyHunters"
-      }
-    }
+  "sectors": [
+    "education",
+    "information"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "data-breach",
+    "education",
+    "edtech",
+    "shinyhunters",
+    "lms",
+    "saas"
+  ],
+  "figures": {
     "recordsAffected": 275000000,
     "peopleAffected": 275000000,
-    "countBasis": "claimed",
+    "basis": "claimed",
     "lossUsd": 10000000,
     "ransomDemandedUsd": 10000000,
-    "ransomPaidUsd": 10000000,
-    "downtimeHours": null
+    "ransomPaidUsd": 10000000
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:U/PS:2/OB:L/OS:2/SB:N/SS:0/H:P-PRI2+O-TRU2",
+  "victim": {
+    "name": "Instructure",
+    "hq": {
+      "lat": 40.5651,
+      "lng": -111.8983,
+      "city": "Sandy, Utah"
+    }
+  },
+  "actorNames": [
+    "ShinyHunters"
+  ],
+  "parties": [
     {
-      "date": "2026-04-30",
-      "event": "Unauthorized activity begins against Instructure's Canvas platform; ShinyHunters exploits the Free-For-Teacher account programme to reach customer data."
+      "role": "victim",
+      "ref": "ORG-03202",
+      "name": "Instructure"
     },
     {
-      "date": "2026-05-01",
-      "event": "Instructure detects the unauthorized activity."
-    },
-    {
-      "date": "2026-05-03",
-      "event": "ShinyHunters publicly claims responsibility and launches an extortion campaign with a 7 May deadline."
-    },
-    {
-      "date": "2026-05-05",
-      "event": "Inside Higher Ed reports the 'pay-or-leak' extortion threat aimed at Instructure."
-    },
-    {
-      "date": "2026-05-07",
-      "event": "Last day in the breach exposure window."
-    },
-    {
-      "date": "2026-05-09",
-      "event": "ShinyHunters claims 3.65 TB stolen across approximately 275 million users and 9,000 schools."
-    },
-    {
-      "date": "2026-05-11",
-      "event": "Instructure publicly apologises for lack of transparency and confirms an agreement was reached with the actor; unconfirmed reporting suggests ~$10 million was paid and the data was destroyed."
+      "role": "actor",
+      "ref": "ACT-00173",
+      "name": "ShinyHunters"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "instructure-canvas-2026"
+  },
   "references": [
     "https://en.wikipedia.org/wiki/2026_Canvas_security_incident",
     "https://www.insidehighered.com/news/tech-innovation/administrative-tech/2026/05/11/instructure-pays-ransom-canvas-hackers",
@@ -160,20 +69,79 @@
     "https://hackread.com/shinyhunters-instructure-canvas-lms-vimeo-data-breach/",
     "https://www.bitdefender.com/en-us/blog/businessinsights/technical-advisory-shinyhunters-breach-instructure-canvas-lms"
   ],
-  "crosswalk": {
-    "cyberbreaches": "instructure-canvas-2026"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Instructure Canvas LMS ShinyHunters breach (2026)",
+      "summary": "ShinyHunters exploited Canvas's Free-For-Teacher account programme to exfiltrate 3.65 TB of data spanning approximately 275 million users across nearly 9,000 schools — names, email addresses, student IDs, and some private messages between students and teachers. Instructure reportedly paid the ransom and the data was destroyed.",
+      "body": "In early May 2026, **Instructure** — the company behind **Canvas**, the learning-management system used by roughly 41% of U.S. higher-education institutions and thousands of K-12 schools — disclosed a major breach orchestrated by **ShinyHunters**. It is now considered the largest education-sector security incident on record by users affected.\n\n## What happened\n\nThe attackers entered Canvas through the **Free-For-Teacher** account programme — a low-friction onboarding tier intended to let individual educators try the platform — and from that foothold reached customer data on the broader Canvas instance. The exposure window ran **30 April to 7 May 2026**; Instructure detected the unauthorized activity on **1 May**.\n\nShinyHunters claimed responsibility publicly on **3 May 2026** and launched a \"pay or leak\" extortion campaign with a 7 May deadline (later extended to 12 May). The data set claimed was **3.65 TB** spanning approximately **275 million users** across **~9,000 schools** — names, email addresses, student IDs, and **some private messages exchanged between students and teachers**.\n\nOn **11 May 2026** Instructure issued a public apology for its lack of transparency and confirmed it had reached an agreement with the actor; the company said the compromised data was destroyed. Inside Higher Ed and other outlets reported, citing unconfirmed sources, that the settlement amount was approximately **$10 million USD**.\n\nThis is the **second** ShinyHunters compromise of Instructure within eight months — an earlier incident hit the same platform in 2025.\n\n## Impact\n\n- **~275 million users** across approximately **9,000 schools** worldwide affected — the largest education-sector breach by user count on record.\n- **3.65 TB** claimed exfiltrated.\n- Names, email addresses, student IDs, and some private student–teacher messages exposed.\n- Reported **~$10 million USD** ransom payment.\n- Acute regulatory and reputational fallout for Canvas in U.S. higher ed, where it is the dominant LMS.\n\n## Why it matters\n\nA free trial-account tier is, by design, the lowest-friction surface on a SaaS platform. That is precisely what makes it a high-value initial-access vector if it shares any plumbing with the paying-customer instance. ShinyHunters demonstrated, twice, that an entry point engineered for **acquisition** can also be engineered for **exfiltration**.",
+      "timeline": [
+        {
+          "date": "2026-04-30",
+          "event": "Unauthorized activity begins against Instructure's Canvas platform; ShinyHunters exploits the Free-For-Teacher account programme to reach customer data."
+        },
+        {
+          "date": "2026-05-01",
+          "event": "Instructure detects the unauthorized activity."
+        },
+        {
+          "date": "2026-05-03",
+          "event": "ShinyHunters publicly claims responsibility and launches an extortion campaign with a 7 May deadline."
+        },
+        {
+          "date": "2026-05-05",
+          "event": "Inside Higher Ed reports the 'pay-or-leak' extortion threat aimed at Instructure."
+        },
+        {
+          "date": "2026-05-07",
+          "event": "Last day in the breach exposure window."
+        },
+        {
+          "date": "2026-05-09",
+          "event": "ShinyHunters claims 3.65 TB stolen across approximately 275 million users and 9,000 schools."
+        },
+        {
+          "date": "2026-05-11",
+          "event": "Instructure publicly apologises for lack of transparency and confirms an agreement was reached with the actor; unconfirmed reporting suggests ~$10 million was paid and the data was destroyed."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Fuite ShinyHunters chez Instructure Canvas LMS (2026)",
+      "summary": "ShinyHunters a exploité le programme de comptes Free-For-Teacher de Canvas pour exfiltrer 3,65 To de données couvrant environ 275 millions d'utilisateurs dans près de 9 000 établissements scolaires — noms, adresses e-mail, identifiants d'étudiants et certains messages privés entre étudiants et enseignants. Instructure aurait payé la rançon et les données auraient été détruites.",
+      "body": "Début mai 2026, **Instructure** — l'entreprise derrière **Canvas**, le système de gestion de l'apprentissage utilisé par environ 41 % des établissements d'enseignement supérieur américains et des milliers d'écoles K-12 — a révélé une importante fuite orchestrée par **ShinyHunters**. Elle est désormais considérée comme le plus grand incident de sécurité du secteur éducatif jamais enregistré en nombre d'utilisateurs touchés.\n\n## Ce qui s'est passé\n\nLes attaquants ont pénétré dans Canvas via le programme de comptes **Free-For-Teacher** — un niveau d'inscription à faible friction destiné à permettre aux enseignants individuels d'essayer la plateforme — et depuis ce point d'ancrage, ils ont atteint les données clients de l'instance Canvas plus large. La fenêtre d'exposition s'est étendue du **30 avril au 7 mai 2026** ; Instructure a détecté l'activité non autorisée le **1er mai**.\n\nShinyHunters a revendiqué publiquement l'attaque le **3 mai 2026** et lancé une campagne d'extorsion de type « payer ou divulguer » avec une échéance fixée au 7 mai (ensuite repoussée au 12 mai). Le jeu de données revendiqué était de **3,65 To** couvrant environ **275 millions d'utilisateurs** dans **~9 000 établissements scolaires** — noms, adresses e-mail, identifiants d'étudiants et **certains messages privés échangés entre étudiants et enseignants**.\n\nLe **11 mai 2026**, Instructure a publié des excuses publiques pour son manque de transparence et confirmé qu'un accord avait été conclu avec l'acteur ; l'entreprise a déclaré que les données compromises avaient été détruites. Inside Higher Ed et d'autres médias ont rapporté, citant des sources non confirmées, que le montant du règlement s'élevait à environ **10 millions de dollars**.\n\nIl s'agit de la **deuxième** compromission d'Instructure par ShinyHunters en huit mois — un précédent incident avait touché la même plateforme en 2025.\n\n## Impact\n\n- **~275 millions d'utilisateurs** dans environ **9 000 établissements scolaires** dans le monde affectés — la plus grande fuite du secteur éducatif jamais enregistrée par nombre d'utilisateurs.\n- **3,65 To** prétendument exfiltrés.\n- Noms, adresses e-mail, identifiants d'étudiants et certains messages privés étudiant–enseignant exposés.\n- Paiement de rançon rapporté à **~10 millions de dollars**.\n- Conséquences réglementaires et réputationnelles aiguës pour Canvas dans l'enseignement supérieur américain, où il est le LMS dominant.\n\n## Pourquoi c'est important\n\nUn niveau de compte d'essai gratuit est, par conception, la surface à plus faible friction d'une plateforme SaaS. C'est précisément ce qui en fait un vecteur d'accès initial à haute valeur s'il partage la moindre plomberie avec l'instance des clients payants. ShinyHunters a démontré, à deux reprises, qu'un point d'entrée conçu pour l'**acquisition** peut aussi être conçu pour l'**exfiltration**.",
+      "timeline": [
+        {
+          "date": "2026-04-30",
+          "event": "Une activité non autorisée débute contre la plateforme Canvas d'Instructure ; ShinyHunters exploite le programme de comptes Free-For-Teacher pour accéder aux données clients."
+        },
+        {
+          "date": "2026-05-01",
+          "event": "Instructure détecte l'activité non autorisée."
+        },
+        {
+          "date": "2026-05-03",
+          "event": "ShinyHunters revendique publiquement l'attaque et lance une campagne d'extorsion avec une échéance fixée au 7 mai."
+        },
+        {
+          "date": "2026-05-05",
+          "event": "Inside Higher Ed rapporte la menace d'extorsion « payer ou divulguer » visant Instructure."
+        },
+        {
+          "date": "2026-05-07",
+          "event": "Dernier jour de la fenêtre d'exposition de la fuite."
+        },
+        {
+          "date": "2026-05-09",
+          "event": "ShinyHunters revendique le vol de 3,65 To couvrant environ 275 millions d'utilisateurs et 9 000 établissements scolaires."
+        },
+        {
+          "date": "2026-05-11",
+          "event": "Instructure présente publiquement ses excuses pour son manque de transparence et confirme qu'un accord a été conclu avec l'acteur ; selon des informations non confirmées, environ 10 millions de dollars auraient été versés et les données détruites."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-05-01T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:18.087Z",
+  "updatedAt": "2026-11-30T21:00:50.875Z"
 }

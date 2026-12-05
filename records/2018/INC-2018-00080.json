@@ -1,129 +1,52 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2018-00080",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2018-00080",
   "state": "published",
-  "lang": "en",
-  "title": "Morele.net data breach",
-  "summary": "Attackers stole the customer database of the Polish e-commerce group Morele.net, exposing data on about 2.2 million customers and launching an SMS-phishing campaign that demanded a fake PLN 1 'top-up' via a counterfeit payment gateway. Poland's UODO issued its then-largest GDPR fine of EUR 660,000.",
-  "dates": {
-    "disclosed": "2018-11-20",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2018-11-20T12:00:00.000Z",
-    "updated": "2026-11-28T01:36:28.819Z"
+  "source": {
+    "key": "cb:morele-net-2018",
+    "hash": "104c716f6b40622579e2a53919a67f5791462894a51460567495a60982c6abf9"
   },
-  "claim": null,
+  "disclosedOn": "2018-11-20",
   "classification": {
-    "vector": "unknown",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "impact": "data-theft",
     "responseStatus": "resolved"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.7,
-    "base": 1.9,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 1.4,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:H/PS:1/OB:L/OS:U/SB:U/SS:U/H:P-PRI1/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "PL"
+  ],
+  "tags": [
+    "data-breach",
+    "e-commerce",
+    "smishing",
+    "gdpr-fine",
+    "retail"
+  ],
+  "figures": {
+    "recordsAffected": 2200000,
+    "peopleAffected": 2200000
   },
   "victim": {
-    "id": "ORG-00487",
     "name": "Morele.net",
-    "slug": "morele-net",
-    "sectors": [
-      "retail"
-    ],
-    "naics": [
-      "44-45"
-    ],
-    "countries": [
-      "PL"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 50.0647,
+      "lng": 19.945,
+      "city": "Kraków, Poland"
+    }
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": 2200000,
-    "peopleAffected": 2200000,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "parties": [
     {
-      "date": "2018-11-20",
-      "event": "Customers of Morele.net begin receiving SMS messages demanding a PLN 1 'top-up' payment via a link to a fake Dotpay payment gateway."
-    },
-    {
-      "date": "2018-11",
-      "event": "Morele.net identifies the database breach and the linked smishing campaign and begins warning customers."
-    },
-    {
-      "date": "2018-12",
-      "event": "The company reports the incident, confirming data on about 2.2 million customers was compromised."
-    },
-    {
-      "date": "2019-09-19",
-      "event": "Poland's data-protection authority (UODO) imposes a fine of over PLN 2.8 million (EUR 660,000), then the largest in the country."
-    },
-    {
-      "date": "2025",
-      "event": "A Polish suspect is charged in connection with the breach roughly seven years after the incident."
+      "role": "victim",
+      "ref": "ORG-00487",
+      "name": "Morele.net"
     }
   ],
+  "crosswalk": {
+    "hibp": "MoreleNet",
+    "cyberbreaches": "morele-net-2018"
+  },
   "references": [
     "https://www.itgovernance.eu/blog/en/polish-dpo-issues-fine-to-online-retailer-for-data-breach",
     "https://www.mondaq.com/data-protection/848252/eur-660000-fine-in-poland-for-violation-of-personal-data-protection-regulations",
@@ -131,21 +54,63 @@
     "https://www.dudkowiak.com/blog/morele-net-is-punished-with-a-record-penalty-for-violating-the-provisions-of-the-gdpr.html",
     "https://haveibeenpwned.com/PwnedWebsites#MoreleNet"
   ],
-  "crosswalk": {
-    "hibp": "MoreleNet",
-    "cyberbreaches": "morele-net-2018"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Morele.net data breach",
+      "summary": "Attackers stole the customer database of the Polish e-commerce group Morele.net, exposing data on about 2.2 million customers and launching an SMS-phishing campaign that demanded a fake PLN 1 'top-up' via a counterfeit payment gateway. Poland's UODO issued its then-largest GDPR fine of EUR 660,000.",
+      "body": "In late **2018**, the Polish e-commerce group **Morele.net** — operator of a family of popular online electronics and general-merchandise stores — suffered a database breach that exposed data on roughly **2.2 million customers** and fuelled a large **SMS-phishing (smishing) fraud campaign**. The case produced what was then **Poland's largest GDPR fine**.\n\n## What happened\n\nThe breach surfaced publicly in **November 2018**, when customers began receiving **SMS messages** claiming they needed to make an additional payment of **PLN 1** to complete a recent order. Each message carried a link to a **counterfeit Dotpay electronic-payment gateway** designed to harvest payment-card credentials. The personalised nature of the messages — referencing real orders — made clear that the attackers had obtained customers' order and contact data from Morele's systems.\n\nInvestigation determined that an unauthorised party had accessed the company's **customer database**, exfiltrating records used to make the phishing lures convincing.\n\n## Impact\n\n- Data on approximately **2.2 million customers** was compromised.\n- Exposed information included **names, email addresses, delivery addresses, phone numbers**, and password hashes; one analysis catalogued nearly **2.5 million unique email addresses**.\n- The follow-on **smishing campaign** attempted to defraud customers through the fake payment gateway, turning a data breach into direct financial-fraud risk.\n\n## Regulatory outcome\n\nOn **19 September 2019**, the Polish Personal Data Protection Office (**UODO**) imposed a fine of over **PLN 2.8 million (about EUR 660,000)** — at the time the **highest data-protection penalty in Poland**. UODO identified three core failings: Morele.net breached the GDPR **confidentiality principle**, failed to **effectively monitor** unusual activity such as anomalous data downloads, and **did not react quickly enough** when large volumes of data were being exfiltrated. The regulator concluded the company's organisational and technical safeguards were simply inadequate for the volume and sensitivity of data it held.\n\nYears later, the criminal track produced results: in **2025**, a Polish suspect was charged in connection with the breach, roughly **seven years** after the event.\n\n## Why it matters\n\nThe Morele.net breach became a defining early test of **GDPR enforcement in Poland** and a textbook example of how a database compromise chains into **mass smishing fraud**. The record fine signalled that regulators would penalise **deficient monitoring and slow detection** — not merely the fact of a breach — establishing that real-time anomaly detection is a baseline expectation for large consumer platforms.",
+      "timeline": [
+        {
+          "date": "2018-11-20",
+          "event": "Customers of Morele.net begin receiving SMS messages demanding a PLN 1 'top-up' payment via a link to a fake Dotpay payment gateway."
+        },
+        {
+          "date": "2018-11",
+          "event": "Morele.net identifies the database breach and the linked smishing campaign and begins warning customers."
+        },
+        {
+          "date": "2018-12",
+          "event": "The company reports the incident, confirming data on about 2.2 million customers was compromised."
+        },
+        {
+          "date": "2019-09-19",
+          "event": "Poland's data-protection authority (UODO) imposes a fine of over PLN 2.8 million (EUR 660,000), then the largest in the country."
+        },
+        {
+          "date": "2025",
+          "event": "A Polish suspect is charged in connection with the breach roughly seven years after the incident."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Violation de données chez Morele.net",
+      "summary": "Des attaquants ont dérobé la base de données clients du groupe de commerce en ligne polonais Morele.net, exposant les données d'environ 2,2 millions de clients et lançant une campagne de hameçonnage par SMS réclamant un faux « complément » de 1 PLN via une passerelle de paiement contrefaite. L'UODO polonais a infligé son amende RGPD record d'alors, de 660 000 EUR.",
+      "body": "Fin **2018**, le groupe de commerce en ligne polonais **Morele.net** — exploitant d'une famille de boutiques en ligne populaires d'électronique et de produits divers — a subi une violation de base de données qui a exposé les données d'environ **2,2 millions de clients** et a alimenté une vaste **campagne de fraude par hameçonnage SMS (smishing)**. L'affaire a donné lieu à ce qui était alors la **plus grande amende RGPD de Pologne**.\n\n## Ce qui s'est passé\n\nLa violation est apparue publiquement en **novembre 2018**, lorsque des clients ont commencé à recevoir des **SMS** affirmant qu'ils devaient effectuer un paiement supplémentaire de **1 PLN** pour finaliser une commande récente. Chaque message contenait un lien vers une **passerelle de paiement électronique Dotpay contrefaite** conçue pour récolter les identifiants de cartes de paiement. Le caractère personnalisé des messages — faisant référence à de vraies commandes — montrait clairement que les attaquants avaient obtenu les données de commande et de contact des clients depuis les systèmes de Morele.\n\nL'enquête a établi qu'une partie non autorisée avait accédé à la **base de données clients** de l'entreprise, exfiltrant des dossiers utilisés pour rendre les leurres de hameçonnage convaincants.\n\n## Impact\n\n- Les données d'environ **2,2 millions de clients** ont été compromises.\n- Les informations exposées comprenaient **noms, adresses e-mail, adresses de livraison, numéros de téléphone** et empreintes de mots de passe ; une analyse a recensé près de **2,5 millions d'adresses e-mail uniques**.\n- La **campagne de smishing** consécutive a tenté de frauder les clients via la fausse passerelle de paiement, transformant une violation de données en risque direct de fraude financière.\n\n## Issue réglementaire\n\nLe **19 septembre 2019**, l'Office polonais de protection des données personnelles (**UODO**) a infligé une amende de plus de **2,8 millions de PLN (environ 660 000 EUR)** — à l'époque la **plus élevée sanction de protection des données de Pologne**. L'UODO a identifié trois manquements principaux : Morele.net a enfreint le **principe de confidentialité** du RGPD, n'a pas **surveillé efficacement** les activités inhabituelles telles que les téléchargements anormaux de données, et **n'a pas réagi assez vite** lorsque de grands volumes de données étaient exfiltrés. Le régulateur a conclu que les garanties organisationnelles et techniques de l'entreprise étaient tout simplement inadéquates au regard du volume et de la sensibilité des données détenues.\n\nDes années plus tard, le volet pénal a porté ses fruits : en **2025**, un suspect polonais a été inculpé en lien avec la violation, soit environ **sept ans** après les faits.\n\n## Pourquoi c'est important\n\nLa violation Morele.net est devenue un test déterminant de l'**application du RGPD en Pologne** et un exemple typique de la façon dont une compromission de base de données s'enchaîne avec un **smishing de masse**. L'amende record a signalé que les régulateurs sanctionneraient une **surveillance déficiente et une détection lente** — et pas seulement le fait d'une violation — établissant que la détection d'anomalies en temps réel est une attente de base pour les grandes plateformes grand public.",
+      "timeline": [
+        {
+          "date": "2018-11-20",
+          "event": "Les clients de Morele.net commencent à recevoir des SMS réclamant un « complément » de paiement de 1 PLN via un lien vers une fausse passerelle de paiement Dotpay."
+        },
+        {
+          "date": "2018-11",
+          "event": "Morele.net identifie la violation de la base de données et la campagne de hameçonnage associée, et commence à alerter les clients."
+        },
+        {
+          "date": "2018-12",
+          "event": "L'entreprise signale l'incident, confirmant que les données d'environ 2,2 millions de clients ont été compromises."
+        },
+        {
+          "date": "2019-09-19",
+          "event": "L'autorité polonaise de protection des données (UODO) inflige une amende de plus de 2,8 millions de PLN (660 000 EUR), alors la plus élevée du pays."
+        },
+        {
+          "date": "2025",
+          "event": "Un suspect polonais est inculpé en lien avec la violation, environ sept ans après l'incident."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2018-11-20T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:00.208Z",
+  "updatedAt": "2026-11-28T01:36:28.819Z"
 }

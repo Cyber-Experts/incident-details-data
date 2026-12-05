@@ -1,142 +1,65 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2021-00077",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2021-00077",
   "state": "published",
-  "lang": "en",
-  "title": "Transnet 'Death Kitty' ransomware (South Africa, 2021)",
-  "summary": "A ransomware attack on South Africa's state-owned logistics firm Transnet shut down operations at Durban, Ngqura, Port Elizabeth and Cape Town container terminals, forcing the operator to declare force majeure. Durban — 60% of Southern Africa's containerised trade — reverted to paper-based clearance for cargo for a week.",
-  "dates": {
-    "disclosed": "2021-07-22",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2021-07-22T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:07.841Z"
+  "source": {
+    "key": "cb:transnet-2021",
+    "hash": "ed45a01c8863f4645fa38df192fdf67f94095cb1500b3b4f2efc16d99d23f9ef"
   },
-  "claim": null,
+  "disclosedOn": "2021-07-22",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "criminal",
-    "responseStatus": "contained"
+    "responseStatus": "contained",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 4.4,
-    "base": 4.9,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 2.1,
-      "society": 3.6
-    },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 3
-      },
-      {
-        "party": "society",
-        "kind": "FUN",
-        "severity": 2
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:L/OS:3/SB:H/SS:2/H:O-FUN3+S-FUN2/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00782",
-    "name": "Transnet SOC",
-    "slug": "transnet-soc",
-    "sectors": [
-      "transportation",
-      "public-administration"
-    ],
-    "naics": [
-      "48-49",
-      "92"
-    ],
-    "countries": [
-      "ZA"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00094",
-      "name": "HelloKitty",
-      "slug": "hellokitty"
-    }
+  "sectors": [
+    "transportation",
+    "public-administration"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
+  "countries": [
+    "ZA"
+  ],
+  "tags": [
+    "ransomware",
+    "ports",
+    "logistics",
+    "force-majeure",
+    "hellokitty",
+    "death-kitty",
+    "south-africa",
+    "critical-infrastructure"
+  ],
+  "figures": {
     "downtimeHours": 168
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:U/PS:U/OB:L/OS:3/SB:H/SS:2/H:O-FUN3+S-FUN2",
+  "victim": {
+    "name": "Transnet SOC",
+    "hq": {
+      "lat": -26.1953,
+      "lng": 28.0339,
+      "city": "Johannesburg, South Africa"
+    }
+  },
+  "actorNames": [
+    "HelloKitty"
+  ],
+  "parties": [
     {
-      "date": "2021-07-22",
-      "event": "Transnet detects a ransomware attack and disables IT systems, halting operations at all major South African container terminals."
+      "role": "victim",
+      "ref": "ORG-00782",
+      "name": "Transnet SOC"
     },
     {
-      "date": "2021-07-23",
-      "event": "Transnet declares force majeure at the Port of Durban, Ngqura, Port Elizabeth, and Cape Town container terminals."
-    },
-    {
-      "date": "2021-07-24",
-      "event": "Port workers manually track ship movements and clear cargo via paper-based processes; processing times at Durban — handler of 60% of Southern Africa's containerised trade — increase substantially."
-    },
-    {
-      "date": "2021-07-29",
-      "event": "Researchers link the malware to the 'Death Kitty' / 'HelloKitty' / 'Five Hands' families, likely originating from Russia or Eastern Europe."
-    },
-    {
-      "date": "2021-08",
-      "event": "Most ICT systems and port operations restored within a week; force majeure lifted. Public Enterprises Minister states 90% of IT systems are recovered and secured."
+      "role": "actor",
+      "ref": "ACT-00094",
+      "name": "HelloKitty"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "transnet-2021"
+  },
   "references": [
     "https://en.wikipedia.org/wiki/Transnet_ransomware_attack",
     "https://www.bloomberg.com/news/articles/2021-07-29/-death-kitty-ransomware-linked-to-attack-on-south-african-ports",
@@ -144,21 +67,63 @@
     "https://issafrica.org/iss-today/cyber-attacks-expose-the-vulnerability-of-south-africas-ports",
     "https://resilientmaritimelogistics.unctad.org/guidebook/case-study-17-port-durban-south-africa"
   ],
-  "crosswalk": {
-    "cyberbreaches": "transnet-2021"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "Transnet 'Death Kitty' ransomware (South Africa, 2021)",
+      "summary": "A ransomware attack on South Africa's state-owned logistics firm Transnet shut down operations at Durban, Ngqura, Port Elizabeth and Cape Town container terminals, forcing the operator to declare force majeure. Durban — 60% of Southern Africa's containerised trade — reverted to paper-based clearance for cargo for a week.",
+      "body": "On **22 July 2021**, **Transnet** — the state-owned operator of South Africa's freight rail and major sea ports — was hit by a ransomware attack severe enough to force the company to declare **force majeure** at the country's container terminals. Durban, Ngqura, Port Elizabeth, and Cape Town all stopped operating normally.\n\n## What happened\n\nThe ransomware family was identified by researchers as part of the **\"Death Kitty\" / \"HelloKitty\" / \"Five Hands\"** cluster — overlapping criminal operations with likely Russian or Eastern European origin. Transnet's container-terminal operating systems were disabled along with much of its corporate IT.\n\nThe operational fallback was striking: port workers reverted to **manual ship-movement tracking and paper-based cargo clearance**. At Durban, which handles roughly **60% of Southern Africa's containerised trade**, processing times for imports increased substantially. Transnet declared **force majeure** at Durban, Ngqura, Port Elizabeth, and Cape Town container terminals — releasing the operator from contractual obligations because of the extraordinary disruption.\n\nRecovery took approximately a week of intense restoration work. Two weeks later, the Minister of Public Enterprises stated that **90% of IT systems had been fully recovered and secured**.\n\n## Impact\n\n- Container operations at **Durban, Ngqura, Port Elizabeth, and Cape Town** disrupted.\n- **Force majeure** declared at major South African ports.\n- Manual paper-based clearance reverted to for ~a week.\n- Substantial regional economic disruption: Durban alone handles ~60% of Southern Africa's containerised trade.\n\n## Why it matters\n\nTransnet is the reference case for **critical-infrastructure ransomware in sub-Saharan Africa**. It demonstrates that even a major state-owned operator running modern container terminals can be reduced to **paper-and-pen logistics in under 24 hours**, and that the cascading effect can deny services not just to one country but to an entire region's trade flow.",
+      "timeline": [
+        {
+          "date": "2021-07-22",
+          "event": "Transnet detects a ransomware attack and disables IT systems, halting operations at all major South African container terminals."
+        },
+        {
+          "date": "2021-07-23",
+          "event": "Transnet declares force majeure at the Port of Durban, Ngqura, Port Elizabeth, and Cape Town container terminals."
+        },
+        {
+          "date": "2021-07-24",
+          "event": "Port workers manually track ship movements and clear cargo via paper-based processes; processing times at Durban — handler of 60% of Southern Africa's containerised trade — increase substantially."
+        },
+        {
+          "date": "2021-07-29",
+          "event": "Researchers link the malware to the 'Death Kitty' / 'HelloKitty' / 'Five Hands' families, likely originating from Russia or Eastern Europe."
+        },
+        {
+          "date": "2021-08",
+          "event": "Most ICT systems and port operations restored within a week; force majeure lifted. Public Enterprises Minister states 90% of IT systems are recovered and secured."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Rançongiciel « Death Kitty » contre Transnet (Afrique du Sud, 2021)",
+      "summary": "Une attaque par rançongiciel contre Transnet, l'entreprise logistique publique sud-africaine, a paralysé les opérations des terminaux à conteneurs de Durban, Ngqura, Port Elizabeth et Le Cap, contraignant l'opérateur à déclarer la force majeure. Durban — 60 % du trafic conteneurisé d'Afrique australe — est revenu à un dédouanement papier pendant une semaine.",
+      "body": "Le **22 juillet 2021**, **Transnet** — l'opérateur public du fret ferroviaire et des principaux ports maritimes d'Afrique du Sud — a été frappé par une attaque par rançongiciel suffisamment grave pour contraindre l'entreprise à déclarer la **force majeure** dans les terminaux à conteneurs du pays. Durban, Ngqura, Port Elizabeth et Le Cap ont tous cessé de fonctionner normalement.\n\n## Ce qui s'est passé\n\nLa famille de rançongiciels a été identifiée par les chercheurs comme appartenant à la grappe **« Death Kitty » / « HelloKitty » / « Five Hands »** — des opérations criminelles qui se recoupent, vraisemblablement d'origine russe ou est-européenne. Les systèmes d'exploitation des terminaux à conteneurs de Transnet ont été désactivés, ainsi qu'une grande partie de son informatique d'entreprise.\n\nLe repli opérationnel a été frappant : les dockers sont revenus à un **suivi manuel des mouvements de navires et à un dédouanement papier**. À Durban, qui gère environ **60 % du trafic conteneurisé d'Afrique australe**, les délais de traitement des importations ont augmenté substantiellement. Transnet a déclaré la **force majeure** dans les terminaux à conteneurs de Durban, Ngqura, Port Elizabeth et Le Cap — libérant l'opérateur de ses obligations contractuelles en raison d'une perturbation extraordinaire.\n\nLa restauration a nécessité environ une semaine de travail intense. Deux semaines plus tard, le ministre des entreprises publiques a déclaré que **90 % des systèmes informatiques avaient été entièrement restaurés et sécurisés**.\n\n## Impact\n\n- Opérations conteneurs perturbées à **Durban, Ngqura, Port Elizabeth et Le Cap**.\n- **Force majeure** déclarée dans les principaux ports sud-africains.\n- Retour au dédouanement papier manuel pendant environ une semaine.\n- Perturbation économique régionale substantielle : Durban gère à elle seule environ 60 % du trafic conteneurisé d'Afrique australe.\n\n## Pourquoi cela compte\n\nTransnet est le cas de référence pour les **rançongiciels visant les infrastructures critiques en Afrique subsaharienne**. Il démontre que même un grand opérateur public exploitant des terminaux à conteneurs modernes peut être réduit à la **logistique papier-crayon en moins de 24 heures**, et que l'effet en cascade peut priver de services non seulement un pays, mais l'ensemble du commerce d'une région.",
+      "timeline": [
+        {
+          "date": "2021-07-22",
+          "event": "Transnet détecte une attaque par rançongiciel et désactive ses systèmes informatiques, interrompant les opérations dans tous les principaux terminaux à conteneurs sud-africains."
+        },
+        {
+          "date": "2021-07-23",
+          "event": "Transnet déclare la force majeure dans les terminaux à conteneurs des ports de Durban, Ngqura, Port Elizabeth et Le Cap."
+        },
+        {
+          "date": "2021-07-24",
+          "event": "Les dockers suivent manuellement les mouvements de navires et dédouanent les marchandises au moyen de procédures papier ; les délais de traitement à Durban — qui gère 60 % du trafic conteneurisé d'Afrique australe — augmentent substantiellement."
+        },
+        {
+          "date": "2021-07-29",
+          "event": "Les chercheurs relient le maliciel aux familles « Death Kitty » / « HelloKitty » / « Five Hands », vraisemblablement originaires de Russie ou d'Europe de l'Est."
+        },
+        {
+          "date": "2021-08",
+          "event": "La plupart des systèmes TIC et des opérations portuaires sont rétablis en une semaine ; la force majeure est levée. Le ministre des entreprises publiques déclare que 90 % des systèmes informatiques sont restaurés et sécurisés."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2021-07-22T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:06.990Z",
+  "updatedAt": "2026-11-30T20:59:07.841Z"
 }

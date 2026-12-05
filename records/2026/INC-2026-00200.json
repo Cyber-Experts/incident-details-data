@@ -1,127 +1,62 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00200",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00200",
   "state": "published",
-  "lang": "en",
-  "title": "Data leak at CAF (RSA) - unspecified volume",
-  "summary": "In late February 2026, France's family-allowance fund CAF disclosed that around 70,000 RSA welfare recipients' dossiers were exposed after the HubEE inter-agency document platform was breached, leaking names, social-security numbers and contact details.",
-  "dates": {
-    "disclosed": "2026-02-25",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2026-02-25T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:41.447Z"
+  "source": {
+    "key": "cb:caf-rsa",
+    "hash": "9fd9ef7bba30f2f59f6e4a83e540bad08425fcc9fb41435f6890158ba54cfd58"
   },
-  "claim": null,
+  "eventKey": "chain:origin-hubee",
+  "disclosedOn": "2026-02-25",
   "classification": {
-    "vector": "supply-chain",
+    "confidence": "reported",
     "impact": "data-theft",
-    "motive": "unknown",
+    "vector": "supply-chain",
+    "responseStatus": "contained",
     "causes": [
       "ICE-401"
-    ],
-    "confidence": "reported",
-    "actorType": "unknown",
-    "responseStatus": "contained"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 3.5,
-    "base": 3.9,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 3.5,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      },
-      {
-        "party": "organisations",
-        "kind": "TRU",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "O",
-      "SP": "C"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:M/PS:3/OB:L/OS:1/SB:N/SS:0/H:P-PRI3+O-TRU1/AS:R/AC:O/SP:C"
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "figures": {
+    "recordsAffected": 70000
   },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "basic",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "rated": "PB:M/PS:3/OB:L/OS:1/SB:N/SS:0/H:P-PRI3+O-TRU1",
   "victim": {
-    "id": "ORG-02955",
     "name": "Caisse d'allocations familiales",
-    "slug": "caisse-d-allocations-familiales",
-    "sectors": [
-      "public-administration"
-    ],
-    "naics": [
-      "92"
-    ],
-    "countries": [
-      "FR"
-    ],
-    "sameEvent": [
-      "INC-2026-00868"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 48.922,
+      "lng": 7.6573,
+      "city": "CAF, Reichshoffen"
+    }
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [
+  "parties": [
     {
-      "id": "ORG-03667",
+      "role": "victim",
+      "ref": "ORG-02955",
+      "name": "Caisse d'allocations familiales"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-03667",
       "name": "HubEE",
-      "slug": "hubee"
+      "enriched": true
     }
   ],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [
-      "INC-2026-00868"
-    ],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-00868",
+      "createdAt": "2026-11-28T09:47:20.787Z"
+    }
+  ],
+  "crosswalk": {
+    "cyberbreaches": "caf-rsa"
   },
-  "impact": {
-    "recordsAffected": 70000,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [],
   "references": [
     "https://fuitesinfos.fr/article/2026-02-25-caf-rsa",
     "https://www.lemondeinformatique.fr/actualites/lire-des-donnees-des-beneficiaires-du-rsa-compromises-99465.html",
@@ -129,20 +64,17 @@
     "https://leclaireur.fnac.com/article/658193-nouvelle-fuite-de-donnees-a-la-caf-qui-est-concerne/",
     "https://www.linkedin.com/posts/clementdomingo_cyberalert-france-cyberattaque-share-7432411450708586496-GqN-"
   ],
-  "crosswalk": {
-    "cyberbreaches": "caf-rsa"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Data leak at CAF (RSA) - unspecified volume",
+      "summary": "In late February 2026, France's family-allowance fund CAF disclosed that around 70,000 RSA welfare recipients' dossiers were exposed after the HubEE inter-agency document platform was breached, leaking names, social-security numbers and contact details."
+    },
+    "fr": {
+      "title": "Fuite de données chez CAF (RSA) - volume non précisé",
+      "summary": "Fin février 2026, la CAF a révélé qu'environ 70 000 dossiers d'allocataires du RSA avaient été exposés après la compromission de la plateforme d'échange interadministrations HubEE, divulguant noms, numéros de sécurité sociale et coordonnées."
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-02-25T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:09.700Z",
+  "updatedAt": "2026-11-30T21:00:41.447Z"
 }

@@ -1,136 +1,65 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2023-00032",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2023-00032",
   "state": "published",
-  "lang": "en",
-  "title": "Danish energy sector attacks (SektorCERT)",
-  "summary": "In May 2023, coordinated waves of attacks exploited Zyxel firewall vulnerabilities to breach 22 Danish energy companies, forcing some operators into island mode in what SektorCERT called Denmark's largest critical-infrastructure cyber incident to date.",
-  "dates": {
-    "disclosed": "2023-05-11",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2023-05-11T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:14.487Z"
+  "source": {
+    "key": "cb:danish-energy-sektorcert-2023",
+    "hash": "55d6839d103b43b676ad9324dcd847344851efa17cbd134806456ae372848f9e"
   },
-  "claim": null,
+  "disclosedOn": "2023-05-11",
   "classification": {
-    "vector": "vulnerability-exploit",
-    "impact": "unknown",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "vector": "vulnerability-exploit",
     "responseStatus": "resolved"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 0.5,
-    "base": 0.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:L/OS:U/SB:U/SS:U/AS:R/AC:U"
-  },
-  "harm": {
-    "data": null,
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "utilities"
+  ],
+  "countries": [
+    "DK"
+  ],
+  "tags": [
+    "vulnerability-exploit",
+    "critical-infrastructure",
+    "zyxel",
+    "energy",
+    "ics-ot",
+    "sektorcert"
+  ],
   "victim": {
-    "id": "ORG-00954",
     "name": "Danish energy sector",
-    "slug": "danish-energy-sector",
-    "sectors": [
-      "utilities"
-    ],
-    "naics": [
-      "22"
-    ],
-    "countries": [
-      "DK"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 55.6761,
+      "lng": 12.5683,
+      "city": "Copenhagen"
+    }
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [
+  "parties": [
     {
+      "role": "victim",
+      "ref": "ORG-00954",
+      "name": "Danish energy sector"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/zyxel-multiple-firewalls",
       "name": "Zyxel Multiple Firewalls",
-      "slug": "zyxel-multiple-firewalls"
+      "enriched": true
     }
   ],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [
-    "CVE-2023-28771",
-    "CVE-2023-33009",
-    "CVE-2023-33010"
-  ],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "cves": [
     {
-      "date": "2023-05-11",
-      "event": "First wave: attackers exploit Zyxel firewall flaw CVE-2023-28771 against 16 Danish energy organizations, compromising 11; all networks are secured by day's end."
+      "id": "CVE-2023-28771"
     },
     {
-      "date": "2023-05-22",
-      "event": "Second wave begins, deploying new tooling and exploiting Zyxel zero-days CVE-2023-33009 and CVE-2023-33010."
+      "id": "CVE-2023-33009"
     },
     {
-      "date": "2023-05-24",
-      "event": "Zyxel patches the two zero-day vulnerabilities used in the second wave."
-    },
-    {
-      "date": "2023-05-25",
-      "event": "Continued exploitation activity is observed as some operators move into island mode to protect operations."
-    },
-    {
-      "date": "2023-11-12",
-      "event": "SektorCERT publishes its report calling the campaign Denmark's largest critical-infrastructure cyberattack to date."
-    },
-    {
-      "date": "2024-01",
-      "event": "Forescout's analysis challenges attribution, finding the activity was likely part of broader opportunistic Zyxel exploitation rather than a single Sandworm operation."
+      "id": "CVE-2023-33010"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "danish-energy-sektorcert-2023"
+  },
   "references": [
     "https://www.securityweek.com/22-energy-firms-hacked-in-largest-coordinated-attack-on-denmarks-critical-infrastructure/",
     "https://www.forescout.com/blog/analysis-of-energy-sector-cyberattacks-in-denmark-and-ukraine/",
@@ -138,18 +67,71 @@
     "https://thehackernews.com/2024/01/new-findings-challenge-attribution-in.html",
     "https://conscia.com/blog/deep-dive-into-the-may-2023-cyber-attack-on-danish-energy-infrastructure/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "danish-energy-sektorcert-2023"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Danish energy sector attacks (SektorCERT)",
+      "summary": "In May 2023, coordinated waves of attacks exploited Zyxel firewall vulnerabilities to breach 22 Danish energy companies, forcing some operators into island mode in what SektorCERT called Denmark's largest critical-infrastructure cyber incident to date.",
+      "body": "In **May 2023**, **22 companies in Denmark's energy sector** were breached in coordinated waves of attacks that exploited vulnerabilities in **Zyxel firewalls** guarding their networks. Documented in a landmark **November 2023 report by SektorCERT** — the Danish critical-infrastructure sector's non-profit cybersecurity center — the campaign was described as **the largest cyberattack on Danish critical infrastructure to date**.\n\n## The first wave\n\nOn **11 May 2023**, attackers targeted **16 Danish energy organizations**, exploiting **CVE-2023-28771** (CVSS 9.8), a critical OS-command-injection flaw in Zyxel's ATP, USG FLEX, VPN and ZyWALL/USG firewalls. The vulnerability let unauthenticated attackers execute commands directly on the perimeter firewall. **11 organizations were successfully compromised**, with attackers reading device configurations and usernames. SektorCERT's sector-wide sensor network detected the activity quickly, and all affected networks were secured by the end of the day.\n\n## The second wave\n\nBeginning **22 May 2023**, a second, more sophisticated wave deployed new tooling and exploited **two Zyxel zero-days — CVE-2023-33009 and CVE-2023-33010** — which were not patched until **24 May**. According to SektorCERT, the attackers in this phase reached the **industrial control systems** of multiple companies. To protect operations, some operators deliberately disconnected from the wider grid and ran in **island mode** — generating and distributing power locally without external network connectivity.\n\n## Attribution debate\n\nSektorCERT's report raised the possibility of **state involvement**, noting overlaps with infrastructure associated with **Sandworm**, the Russian GRU unit behind prior attacks on Ukraine's grid. However, a January 2024 analysis by **Forescout** challenged that conclusion, arguing the Danish activity was most likely part of **broader, opportunistic exploitation of internet-exposed Zyxel devices** worldwide rather than a single coordinated Sandworm campaign. The attribution remains contested.\n\n## Why it matters\n\nThe SektorCERT case is a defining study in **critical-infrastructure perimeter risk**. The very firewalls deployed to protect energy operators became the attack surface, and a single widely deployed product line exposed dozens of utilities at once. It also demonstrated the value of **sector-wide collective defense**: SektorCERT's shared sensor network gave Denmark unusual visibility, enabling rapid detection and coordinated containment that limited physical impact. The episode accelerated European scrutiny of edge-device security and the patching discipline required for the firewalls and VPNs guarding essential services.",
+      "timeline": [
+        {
+          "date": "2023-05-11",
+          "event": "First wave: attackers exploit Zyxel firewall flaw CVE-2023-28771 against 16 Danish energy organizations, compromising 11; all networks are secured by day's end."
+        },
+        {
+          "date": "2023-05-22",
+          "event": "Second wave begins, deploying new tooling and exploiting Zyxel zero-days CVE-2023-33009 and CVE-2023-33010."
+        },
+        {
+          "date": "2023-05-24",
+          "event": "Zyxel patches the two zero-day vulnerabilities used in the second wave."
+        },
+        {
+          "date": "2023-05-25",
+          "event": "Continued exploitation activity is observed as some operators move into island mode to protect operations."
+        },
+        {
+          "date": "2023-11-12",
+          "event": "SektorCERT publishes its report calling the campaign Denmark's largest critical-infrastructure cyberattack to date."
+        },
+        {
+          "date": "2024-01",
+          "event": "Forescout's analysis challenges attribution, finding the activity was likely part of broader opportunistic Zyxel exploitation rather than a single Sandworm operation."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Attaques contre le secteur énergétique danois (SektorCERT)",
+      "summary": "En mai 2023, des vagues coordonnées d'attaques ont exploité des vulnérabilités des pare-feu Zyxel pour compromettre 22 entreprises énergétiques danoises, forçant certains opérateurs à passer en mode îlotage, dans ce que SektorCERT a qualifié de plus grand incident cyber visant les infrastructures critiques du Danemark à ce jour.",
+      "body": "En **mai 2023**, **22 entreprises du secteur énergétique danois** ont été compromises lors de vagues coordonnées d'attaques exploitant des vulnérabilités des **pare-feu Zyxel** protégeant leurs réseaux. Documentée dans un **rapport marquant de novembre 2023 de SektorCERT** — le centre de cybersécurité à but non lucratif du secteur des infrastructures critiques danois — la campagne a été décrite comme **la plus grande cyberattaque contre les infrastructures critiques du Danemark à ce jour**.\n\n## La première vague\n\nLe **11 mai 2023**, les attaquants ont ciblé **16 organisations énergétiques danoises**, exploitant **CVE-2023-28771** (CVSS 9.8), une faille critique d'injection de commande système dans les pare-feu ATP, USG FLEX, VPN et ZyWALL/USG de Zyxel. La vulnérabilité permettait à des attaquants non authentifiés d'exécuter des commandes directement sur le pare-feu de périmètre. **11 organisations ont été compromises avec succès**, les attaquants lisant les configurations des appareils et les noms d'utilisateur. Le réseau de capteurs sectoriel de SektorCERT a détecté l'activité rapidement, et tous les réseaux affectés ont été sécurisés en fin de journée.\n\n## La seconde vague\n\nÀ partir du **22 mai 2023**, une seconde vague, plus sophistiquée, a déployé de nouveaux outils et exploité **deux failles zero-day Zyxel — CVE-2023-33009 et CVE-2023-33010** — qui n'ont été corrigées que le **24 mai**. Selon SektorCERT, les attaquants de cette phase ont atteint les **systèmes de contrôle industriel** de plusieurs entreprises. Pour protéger leurs opérations, certains opérateurs se sont délibérément déconnectés du réseau électrique élargi et ont fonctionné en **mode îlotage** — produisant et distribuant l'électricité localement sans connectivité réseau externe.\n\n## Débat sur l'attribution\n\nLe rapport de SektorCERT a soulevé la possibilité d'une **implication étatique**, notant des recoupements avec une infrastructure associée à **Sandworm**, l'unité du GRU russe à l'origine d'attaques antérieures contre le réseau électrique ukrainien. Cependant, une analyse de janvier 2024 par **Forescout** a remis en cause cette conclusion, soutenant que l'activité danoise faisait très probablement partie d'une **exploitation opportuniste plus large d'appareils Zyxel exposés à Internet** dans le monde entier, plutôt que d'une campagne Sandworm coordonnée unique. L'attribution reste contestée.\n\n## Pourquoi c'est important\n\nLe cas SektorCERT est une étude déterminante du **risque lié au périmètre des infrastructures critiques**. Les pare-feu mêmes déployés pour protéger les opérateurs énergétiques sont devenus la surface d'attaque, et une seule gamme de produits largement déployée a exposé des dizaines de services publics d'un coup. Il a aussi démontré l'utilité d'une **défense collective à l'échelle sectorielle** : le réseau de capteurs partagé de SektorCERT a donné au Danemark une visibilité inhabituelle, permettant une détection rapide et un confinement coordonné qui ont limité l'impact physique. L'épisode a accéléré l'examen européen de la sécurité des équipements de périphérie et de la discipline de correction requise pour les pare-feu et VPN protégeant les services essentiels.",
+      "timeline": [
+        {
+          "date": "2023-05-11",
+          "event": "Première vague : les attaquants exploitent la faille de pare-feu Zyxel CVE-2023-28771 contre 16 organisations énergétiques danoises, en compromettant 11 ; tous les réseaux sont sécurisés en fin de journée."
+        },
+        {
+          "date": "2023-05-22",
+          "event": "La seconde vague commence, déployant de nouveaux outils et exploitant les failles zero-day Zyxel CVE-2023-33009 et CVE-2023-33010."
+        },
+        {
+          "date": "2023-05-24",
+          "event": "Zyxel corrige les deux vulnérabilités zero-day utilisées dans la seconde vague."
+        },
+        {
+          "date": "2023-05-25",
+          "event": "Une activité d'exploitation continue est observée alors que certains opérateurs passent en mode îlotage pour protéger leurs opérations."
+        },
+        {
+          "date": "2023-11-12",
+          "event": "SektorCERT publie son rapport qualifiant la campagne de plus grande cyberattaque contre les infrastructures critiques du Danemark à ce jour."
+        },
+        {
+          "date": "2024-01",
+          "event": "L'analyse de Forescout remet en cause l'attribution, estimant que l'activité faisait probablement partie d'une exploitation opportuniste plus large de Zyxel plutôt que d'une opération unique de Sandworm."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2023-05-11T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:10.893Z",
+  "updatedAt": "2026-11-30T20:59:14.487Z"
 }

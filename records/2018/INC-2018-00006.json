@@ -1,203 +1,171 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2018-00006",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2018-00006",
   "state": "published",
-  "lang": "en",
-  "title": "Coincheck NEM heist",
-  "summary": "Tokyo-based cryptocurrency exchange Coincheck lost 523 million NEM tokens (~$530M at the time) from a hot wallet that had no multi-signature protection. The largest single crypto-exchange theft at the time — later attributed to North Korea's Lazarus Group.",
-  "dates": {
-    "disclosed": "2018-01-26",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2018-01-26T12:00:00.000Z",
-    "updated": "2026-11-30T20:58:53.791Z"
+  "source": {
+    "key": "cb:coincheck-2018",
+    "hash": "57efdd74a59df1dd6836cee2b3b6a20b4af9ff3b345d8a8459c0072dd0009b38"
   },
-  "claim": null,
+  "disclosedOn": "2018-01-26",
   "classification": {
-    "vector": "credential-abuse",
-    "impact": "financial-theft",
-    "motive": "financial",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "criminal",
-    "responseStatus": "unknown"
+    "impact": "financial-theft",
+    "vector": "credential-abuse",
+    "motive": "financial",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 4.1,
-    "base": 4.6,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 3.2,
-      "organisations": 2.1,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRO",
-        "severity": 2
-      },
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 3
-      },
-      {
-        "party": "organisations",
-        "kind": "SEC",
-        "severity": 2
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U",
-      "CO": "8"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:H/PS:2/OB:L/OS:3/SB:N/SS:0/H:P-PRO2+O-FUN3+O-SEC2/AS:R/AC:U/CO:8"
-  },
-  "harm": {
-    "data": null,
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00413",
-    "name": "Coincheck Inc.",
-    "slug": "coincheck-inc",
-    "sectors": [
-      "finance",
-      "information"
-    ],
-    "naics": [
-      "52",
-      "51"
-    ],
-    "countries": [
-      "JP"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00020",
-      "name": "DPRK RGB",
-      "slug": "dprk-rgb"
-    },
-    {
-      "id": "ACT-00022",
-      "name": "Lazarus Group",
-      "slug": "lazarus-group",
-      "aliases": [
-        "APT38",
-        "Hidden Cobra",
-        "Zinc",
-        "TraderTraitor",
-        "Stardust Chollima"
-      ],
-      "externalIds": {
-        "mitre": "G0082"
-      }
-    }
+  "sectors": [
+    "finance",
+    "information"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [
-    {
-      "name": "Lazarus cryptocurrency-theft programme",
-      "slug": "lazarus-cryptocurrency-theft-programme"
-    }
+  "countries": [
+    "JP"
   ],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
+  "tags": [
+    "crypto",
+    "exchange",
+    "lazarus",
+    "north-korea",
+    "japan",
+    "coincheck",
+    "nem"
+  ],
+  "figures": {
     "peopleAffected": 260000,
-    "countBasis": "stated",
     "lossUsd": 530000000,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
     "downtimeHours": 720
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:H/PS:2/OB:L/OS:3/SB:N/SS:0/H:P-PRO2+O-FUN3+O-SEC2",
+  "victim": {
+    "name": "Coincheck Inc.",
+    "hq": {
+      "lat": 35.6736,
+      "lng": 139.7595,
+      "city": "Minato, Tokyo"
+    }
+  },
+  "actorNames": [
+    "Lazarus Group",
+    "DPRK RGB"
+  ],
+  "parties": [
     {
-      "date": "2017-11 / ",
-      "event": "Lazarus operators conduct spearphishing campaign targeting Coincheck engineers via LinkedIn-themed lures and fake job-offer documents."
+      "role": "victim",
+      "ref": "ORG-00413",
+      "name": "Coincheck Inc."
     },
     {
-      "date": "2018-01-26",
-      "event": "Unauthorised outbound transaction of 523,000,000 NEM (XEM) tokens from Coincheck's primary NEM hot wallet to attacker-controlled wallets."
+      "role": "actor",
+      "ref": "ACT-00020",
+      "name": "DPRK RGB"
     },
     {
-      "date": "2018-01-26",
-      "event": "Coincheck detects the abnormal balance, suspends all NEM withdrawals."
+      "role": "actor",
+      "ref": "ACT-00022",
+      "name": "Lazarus Group"
     },
     {
-      "date": "2018-01-26",
-      "event": "Coincheck holds press conference confirming the theft. Initial loss estimate: ~58 billion yen (~$530M USD at the time)."
-    },
-    {
-      "date": "2018-01-27",
-      "event": "NEM Foundation tags the stolen wallets and works with major exchanges to flag transactions. The taint mechanism reduces but does not prevent laundering."
-    },
-    {
-      "date": "2018-01-28",
-      "event": "Coincheck commits to compensating all 260,000 affected NEM holders from corporate reserves at a fixed rate."
-    },
-    {
-      "date": "2018-03-08",
-      "event": "Japan's FSA orders Coincheck to improve operations; cites lack of multi-signature wallets and absence of cold storage for the stolen NEM."
-    },
-    {
-      "date": "2018-04-06",
-      "event": "Monex Group acquires Coincheck for ~$33.5M, recapitalising the exchange after the theft."
-    },
-    {
-      "date": "2020-01-16",
-      "event": "U.N. Panel of Experts report on DPRK sanctions formally attributes Coincheck (along with several other crypto-exchange thefts) to North Korean state actors."
+      "role": "campaign",
+      "ref": "campaign/lazarus-cryptocurrency-theft-programme",
+      "name": "Lazarus cryptocurrency-theft programme"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "coincheck-2018"
+  },
   "references": [
     "https://corporate.coincheck.com/news/20180127.html",
     "https://www.fsa.go.jp/en/news/2018/20180129-2.html",
     "https://www.un.org/press/en/2022/sc14816.doc.htm"
   ],
-  "crosswalk": {
-    "cyberbreaches": "coincheck-2018"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "integrity"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "Coincheck NEM heist",
+      "summary": "Tokyo-based cryptocurrency exchange Coincheck lost 523 million NEM tokens (~$530M at the time) from a hot wallet that had no multi-signature protection. The largest single crypto-exchange theft at the time — later attributed to North Korea's Lazarus Group.",
+      "body": "In the early morning of **26 January 2018**, **Coincheck** — at the time Japan's most popular cryptocurrency exchange by volume — recorded an unauthorised outbound transaction of **523 million NEM (XEM) tokens** worth approximately **$530 million USD**. It was the **largest single cryptocurrency exchange theft on record** at the time, and the operation has since been formally attributed to **North Korea's Lazarus Group** by the U.N. Panel of Experts on DPRK sanctions.\n\n## What happened\n\nCoincheck's NEM hot wallet was, by industry standards, a **catastrophically weak** custody setup:\n\n- **No multi-signature requirement** on outbound transactions. A single private-key signature was sufficient to authorise transfers of arbitrary size.\n- **No hardware security module** holding the private key. The key was stored on a system reachable from operator workstations.\n- **No cold-storage component** for the majority of NEM holdings. Coincheck kept all 523 million NEM in the same hot wallet.\n\nThe Lazarus operation that exploited this setup followed a now-canonical Lazarus pattern:\n\n- **Spearphishing of Coincheck engineers** via LinkedIn-themed lures and fake job-offer documents over the preceding months.\n- **Custom malware** installed on at least one engineer's workstation, giving Lazarus operators command-and-control access to the Coincheck internal network.\n- **Patient reconnaissance and credential staging** culminating in access to the NEM private key.\n\nAt **02:57 JST on 26 January 2018**, the operators signed a transaction transferring **523,000,000 NEM** from Coincheck's hot wallet to nine attacker-controlled wallets. Coincheck's monitoring did not flag the transfer at the time; the breach was discovered eight hours later when staff noticed the abnormal NEM balance.\n\n## Coincheck's response\n\nCoincheck's response was unusually rapid for the era:\n\n- **Press conference within 14 hours** confirming the theft.\n- **Public commitment to full compensation** of all 260,000 affected NEM holders within 48 hours, at a fixed rate of 88.549 JPY per NEM (~$0.83). Coincheck paid the compensation from corporate reserves.\n- **NEM withdrawals suspended** immediately; trading suspended for weeks while remediation was reviewed.\n\nThe compensation cost approximately **$420 million USD** — most of Coincheck's accumulated reserves. Two months later, **Monex Group** acquired Coincheck for ~$33.5 million, providing recapitalisation. The acquisition price reflected Coincheck's depleted balance sheet post-compensation.\n\n## The NEM taint mechanism\n\nNEM's protocol architecture allowed the **NEM Foundation** to publicly tag the stolen wallets, and major exchanges agreed to flag any transactions from tainted wallets. The taint mechanism was effective enough that:\n\n- **Direct conversion of tainted NEM** at any compliant exchange was blocked.\n- **Lazarus operators turned to dark-pool exchanges and OTC desks** willing to accept tainted tokens at significant discounts.\n- **A substantial portion was eventually laundered** via Vietnamese and Canadian exchanges that did not honour the taint.\n- **The full proceeds were never recovered**.\n\nThe taint mechanism — and Coincheck's transparent response — produced a notable industry shift: the NEM case became the **template for post-theft response** that exchanges have since followed (e.g., Mt. Gox's lack-of-response was the negative example; Coincheck's transparent compensation became the positive example).\n\n## Impact\n\n- **523 million NEM stolen** (~$530M at the time of theft).\n- **260,000 affected customers** fully compensated by Coincheck (~$420M from corporate reserves).\n- **Coincheck's market capitalisation collapsed**, leading to the Monex acquisition at a fraction of pre-theft valuation.\n- **Japan's FSA** issued a stern administrative order citing Coincheck's lack of multi-signature wallets, absence of cold storage, and inadequate operational segregation. The order shaped subsequent Japanese FSA expectations for licensed crypto exchanges.\n- **The broader Japanese crypto-exchange sector** subsequently adopted **mandatory multi-signature wallets and cold storage** for the majority of holdings — Coincheck was the explicit motivating case.\n\n## Attribution\n\nThe **U.N. Panel of Experts on DPRK sanctions** report of January 2020 formally attributed Coincheck to North Korean state actors. The forensic case linked Coincheck to the broader Lazarus operational signature shared with [WannaCry](/en/incidents/wannacry-2017), [Bangladesh Bank](/en/incidents/bangladesh-bank-swift-2016), and the subsequent **Ronin Bridge ($625M, 2022)**, **Atomic Wallet ($100M, 2023)**, and **WazirX ($230M, 2024)** crypto thefts.\n\nThe DPRK's strategic interest in cryptocurrency theft as a sanctions-evasion mechanism — fully evident by 2018 — has only intensified. U.N. and U.S. Treasury estimates place cumulative North Korean crypto theft proceeds between 2017 and 2024 at **over $3 billion**, with Coincheck as the operational template.\n\n## Why it matters\n\nCoincheck is the **canonical case for hot-wallet custody failure at scale**. It established:\n\n- That **single-signature hot-wallet custody** is a fundamentally inadequate architecture for any exchange holding meaningful customer assets.\n- That **public, transparent, full-compensation response** is reputationally survivable — even at $400M-plus cost — and is now the expected baseline for licensed exchange failures.\n- That **DPRK's cryptocurrency theft programme** is a sustained strategic operation, not a series of disconnected criminal opportunities. The same operational signatures appear from Coincheck (2018) through to WazirX (2024) — a continuity that makes Lazarus the single most-active and most-successful crypto-stealing operation in history.\n- That **on-chain taint mechanisms** materially impair laundering when the relevant exchanges cooperate. The fraction of Coincheck's proceeds eventually recovered or rendered unusable was much higher than typical for off-chain theft, primarily because of the taint.",
+      "timeline": [
+        {
+          "date": "2017-11 / ",
+          "event": "Lazarus operators conduct spearphishing campaign targeting Coincheck engineers via LinkedIn-themed lures and fake job-offer documents."
+        },
+        {
+          "date": "2018-01-26",
+          "event": "Unauthorised outbound transaction of 523,000,000 NEM (XEM) tokens from Coincheck's primary NEM hot wallet to attacker-controlled wallets."
+        },
+        {
+          "date": "2018-01-26",
+          "event": "Coincheck detects the abnormal balance, suspends all NEM withdrawals."
+        },
+        {
+          "date": "2018-01-26",
+          "event": "Coincheck holds press conference confirming the theft. Initial loss estimate: ~58 billion yen (~$530M USD at the time)."
+        },
+        {
+          "date": "2018-01-27",
+          "event": "NEM Foundation tags the stolen wallets and works with major exchanges to flag transactions. The taint mechanism reduces but does not prevent laundering."
+        },
+        {
+          "date": "2018-01-28",
+          "event": "Coincheck commits to compensating all 260,000 affected NEM holders from corporate reserves at a fixed rate."
+        },
+        {
+          "date": "2018-03-08",
+          "event": "Japan's FSA orders Coincheck to improve operations; cites lack of multi-signature wallets and absence of cold storage for the stolen NEM."
+        },
+        {
+          "date": "2018-04-06",
+          "event": "Monex Group acquires Coincheck for ~$33.5M, recapitalising the exchange after the theft."
+        },
+        {
+          "date": "2020-01-16",
+          "event": "U.N. Panel of Experts report on DPRK sanctions formally attributes Coincheck (along with several other crypto-exchange thefts) to North Korean state actors."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Casse NEM de Coincheck",
+      "summary": "La plateforme d'échange de cryptomonnaies Coincheck, basée à Tokyo, a perdu 523 millions de jetons NEM (~530 M$ à l'époque) depuis un portefeuille chaud dépourvu de protection multi-signature. Le plus grand vol sur une plateforme d'échange de cryptomonnaies en une seule fois à l'époque — attribué par la suite au groupe Lazarus de Corée du Nord.",
+      "body": "Au petit matin du **26 janvier 2018**, **Coincheck** — à l'époque la plateforme d'échange de cryptomonnaies la plus populaire du Japon par le volume — a enregistré une transaction sortante non autorisée de **523 millions de jetons NEM (XEM)** d'une valeur d'environ **530 millions de dollars USD**. Il s'agissait du **plus grand vol sur une plateforme d'échange de cryptomonnaies en une seule fois jamais enregistré** à l'époque, et l'opération a depuis été formellement attribuée au **groupe Lazarus de Corée du Nord** par le Groupe d'experts de l'ONU sur les sanctions contre la RPDC.\n\n## Ce qui s'est passé\n\nLe portefeuille chaud NEM de Coincheck constituait, selon les standards du secteur, une configuration de conservation **catastrophiquement faible** :\n\n- **Aucune exigence de multi-signature** sur les transactions sortantes. Une seule signature de clé privée suffisait à autoriser des transferts d'un montant arbitraire.\n- **Aucun module de sécurité matériel** ne détenait la clé privée. La clé était stockée sur un système accessible depuis les postes de travail des opérateurs.\n- **Aucun composant de stockage à froid** pour la majorité des avoirs en NEM. Coincheck conservait l'ensemble des 523 millions de NEM dans le même portefeuille chaud.\n\nL'opération de Lazarus qui a exploité cette configuration a suivi un modèle Lazarus désormais canonique :\n\n- **Spearphishing des ingénieurs de Coincheck** via des leurres sur le thème de LinkedIn et de faux documents d'offre d'emploi au cours des mois précédents.\n- **Logiciel malveillant sur mesure** installé sur le poste de travail d'au moins un ingénieur, donnant aux opérateurs de Lazarus un accès de commande et de contrôle au réseau interne de Coincheck.\n- **Reconnaissance patiente et préparation des identifiants** culminant avec l'accès à la clé privée NEM.\n\nÀ **02h57 JST le 26 janvier 2018**, les opérateurs ont signé une transaction transférant **523 000 000 de NEM** depuis le portefeuille chaud de Coincheck vers neuf portefeuilles contrôlés par l'attaquant. La surveillance de Coincheck n'a pas signalé le transfert sur le moment ; la violation a été découverte huit heures plus tard lorsque le personnel a remarqué le solde NEM anormal.\n\n## La réponse de Coincheck\n\nLa réponse de Coincheck a été inhabituellement rapide pour l'époque :\n\n- **Conférence de presse en moins de 14 heures** confirmant le vol.\n- **Engagement public d'indemnisation intégrale** des 260 000 détenteurs de NEM affectés sous 48 heures, à un taux fixe de 88,549 JPY par NEM (~0,83 $). Coincheck a versé l'indemnisation à partir de ses réserves d'entreprise.\n- **Retraits de NEM suspendus** immédiatement ; trading suspendu pendant des semaines le temps de l'examen de la remédiation.\n\nL'indemnisation a coûté environ **420 millions de dollars USD** — la majeure partie des réserves accumulées par Coincheck. Deux mois plus tard, **Monex Group** a acquis Coincheck pour ~33,5 millions de dollars, assurant la recapitalisation. Le prix d'acquisition reflétait le bilan épuisé de Coincheck après l'indemnisation.\n\n## Le mécanisme de marquage de NEM\n\nL'architecture du protocole de NEM permettait à la **NEM Foundation** de marquer publiquement les portefeuilles volés, et les grandes plateformes d'échange ont convenu de signaler toute transaction provenant de portefeuilles marqués. Le mécanisme de marquage a été suffisamment efficace pour que :\n\n- La **conversion directe de NEM marqués** sur toute plateforme d'échange conforme soit bloquée.\n- Les **opérateurs de Lazarus se tournent vers des plateformes de dark pool et des bureaux de gré à gré** prêts à accepter des jetons marqués avec des décotes importantes.\n- Une **part substantielle ait finalement été blanchie** via des plateformes vietnamiennes et canadiennes qui ne respectaient pas le marquage.\n- L'**intégralité du produit n'ait jamais été récupérée**.\n\nLe mécanisme de marquage — et la réponse transparente de Coincheck — a produit un changement notable dans le secteur : l'affaire NEM est devenue le **modèle de réponse post-vol** que les plateformes d'échange ont suivi depuis (par exemple, l'absence de réponse de Mt. Gox a été l'exemple négatif ; l'indemnisation transparente de Coincheck est devenue l'exemple positif).\n\n## Impact\n\n- **523 millions de NEM volés** (~530 M$ au moment du vol).\n- **260 000 clients affectés** intégralement indemnisés par Coincheck (~420 M$ provenant des réserves d'entreprise).\n- **La capitalisation boursière de Coincheck s'est effondrée**, conduisant à l'acquisition par Monex à une fraction de sa valorisation d'avant le vol.\n- La **FSA japonaise** a émis une sévère injonction administrative citant l'absence de portefeuilles multi-signature de Coincheck, l'absence de stockage à froid et une ségrégation opérationnelle inadéquate. Cette injonction a façonné les attentes ultérieures de la FSA japonaise envers les plateformes d'échange de cryptomonnaies agréées.\n- L'ensemble du **secteur japonais des plateformes d'échange de cryptomonnaies** a par la suite adopté des **portefeuilles multi-signature et un stockage à froid obligatoires** pour la majorité des avoirs — Coincheck en a été le cas déclencheur explicite.\n\n## Attribution\n\nLe rapport du **Groupe d'experts de l'ONU sur les sanctions contre la RPDC** de janvier 2020 a formellement attribué Coincheck à des acteurs étatiques nord-coréens. Le dossier forensique a relié Coincheck à la signature opérationnelle plus large de Lazarus partagée avec [WannaCry](/fr/incidents/wannacry-2017), la [banque centrale du Bangladesh](/fr/incidents/bangladesh-bank-swift-2016), ainsi qu'avec les vols de cryptomonnaies ultérieurs du **pont Ronin (625 M$, 2022)**, d'**Atomic Wallet (100 M$, 2023)** et de **WazirX (230 M$, 2024)**.\n\nL'intérêt stratégique de la RPDC pour le vol de cryptomonnaies comme mécanisme de contournement des sanctions — pleinement manifeste dès 2018 — n'a fait que s'intensifier. Les estimations de l'ONU et du Trésor américain situent le produit cumulé des vols de cryptomonnaies nord-coréens entre 2017 et 2024 à **plus de 3 milliards de dollars**, avec Coincheck comme modèle opérationnel.\n\n## Pourquoi c'est important\n\nCoincheck est le **cas canonique de l'échec de conservation en portefeuille chaud à grande échelle**. Il a établi :\n\n- Que la **conservation en portefeuille chaud à signature unique** est une architecture fondamentalement inadéquate pour toute plateforme d'échange détenant des actifs clients significatifs.\n- Qu'une **réponse publique, transparente et d'indemnisation intégrale** permet de survivre sur le plan réputationnel — même à un coût de plus de 400 M$ — et constitue désormais la référence attendue en cas de défaillance d'une plateforme d'échange agréée.\n- Que le **programme de vol de cryptomonnaies de la RPDC** est une opération stratégique soutenue, et non une série d'opportunités criminelles déconnectées. Les mêmes signatures opérationnelles apparaissent de Coincheck (2018) jusqu'à WazirX (2024) — une continuité qui fait de Lazarus l'opération de vol de cryptomonnaies la plus active et la plus prospère de l'histoire.\n- Que les **mécanismes de marquage on-chain** entravent matériellement le blanchiment lorsque les plateformes d'échange concernées coopèrent. La fraction du produit de Coincheck finalement récupérée ou rendue inutilisable a été bien plus élevée que ce qui est typique pour un vol hors chaîne, principalement grâce au marquage.",
+      "timeline": [
+        {
+          "date": "2017-11 / ",
+          "event": "Les opérateurs de Lazarus mènent une campagne de spearphishing ciblant les ingénieurs de Coincheck via des leurres sur le thème de LinkedIn et de faux documents d'offre d'emploi."
+        },
+        {
+          "date": "2018-01-26",
+          "event": "Transaction sortante non autorisée de 523 000 000 de jetons NEM (XEM) depuis le portefeuille chaud NEM principal de Coincheck vers des portefeuilles contrôlés par l'attaquant."
+        },
+        {
+          "date": "2018-01-26",
+          "event": "Coincheck détecte le solde anormal et suspend tous les retraits de NEM."
+        },
+        {
+          "date": "2018-01-26",
+          "event": "Coincheck tient une conférence de presse confirmant le vol. Estimation initiale de la perte : ~58 milliards de yens (~530 M$ USD à l'époque)."
+        },
+        {
+          "date": "2018-01-27",
+          "event": "La NEM Foundation marque les portefeuilles volés et collabore avec les grandes plateformes d'échange pour signaler les transactions. Le mécanisme de marquage réduit le blanchiment sans l'empêcher."
+        },
+        {
+          "date": "2018-01-28",
+          "event": "Coincheck s'engage à indemniser les 260 000 détenteurs de NEM affectés à partir de ses réserves d'entreprise, à un taux fixe."
+        },
+        {
+          "date": "2018-03-08",
+          "event": "La FSA japonaise ordonne à Coincheck d'améliorer ses opérations ; elle cite l'absence de portefeuilles multi-signature et l'absence de stockage à froid pour les NEM volés."
+        },
+        {
+          "date": "2018-04-06",
+          "event": "Monex Group acquiert Coincheck pour ~33,5 M$, recapitalisant la plateforme après le vol."
+        },
+        {
+          "date": "2020-01-16",
+          "event": "Le rapport du Groupe d'experts de l'ONU sur les sanctions contre la RPDC attribue formellement Coincheck (ainsi que plusieurs autres vols de plateformes de cryptomonnaies) à des acteurs étatiques nord-coréens."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2018-01-26T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:25:59.221Z",
+  "updatedAt": "2026-11-30T20:58:53.791Z"
 }

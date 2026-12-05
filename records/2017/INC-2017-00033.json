@@ -1,174 +1,138 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2017-00033",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2017-00033",
   "state": "published",
-  "lang": "en",
-  "title": "Telefónica WannaCry ransomware outbreak",
-  "summary": "On the day WannaCry erupted worldwide, the worm tore through the corporate network of Spanish telecom giant Telefónica, forcing the company to order thousands of staff at its Madrid headquarters to shut down their PCs.",
-  "dates": {
-    "disclosed": "2017-05-12",
-    "occurred": "2017-03-14",
-    "confirmed": null,
-    "published": "2017-05-12T12:00:00.000Z",
-    "updated": "2026-11-30T20:58:52.012Z"
+  "source": {
+    "key": "cb:telefonica-2017",
+    "hash": "2214ab11b8d3271d12b042797eb84e534040afa190eb0f87c0c1d65472ff7165"
   },
-  "claim": null,
+  "disclosedOn": "2017-05-12",
+  "occurredOn": "2017-03-14",
   "classification": {
-    "vector": "vulnerability-exploit",
-    "impact": "extortion",
-    "motive": "financial",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "criminal",
-    "responseStatus": "resolved"
+    "impact": "extortion",
+    "vector": "vulnerability-exploit",
+    "motive": "financial",
+    "responseStatus": "resolved",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 0.6,
-    "base": 0.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 1
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:N/PS:0/OB:L/OS:1/SB:N/SS:0/H:O-FUN1/AS:C/AC:U"
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "ES"
+  ],
+  "tags": [
+    "ransomware",
+    "wannacry",
+    "eternalblue",
+    "wormable",
+    "telecom",
+    "dprk-attribution"
+  ],
+  "figures": {
+    "ransomDemandedUsd": 300
   },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "rated": "PB:N/PS:0/OB:L/OS:1/SB:N/SS:0/H:O-FUN1",
   "victim": {
-    "id": "ORG-00374",
     "name": "Telefónica",
-    "slug": "telefonica",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "ES"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00022",
-      "name": "Lazarus Group",
-      "slug": "lazarus-group",
-      "aliases": [
-        "APT38",
-        "Hidden Cobra",
-        "Zinc",
-        "TraderTraitor",
-        "Stardust Chollima"
-      ],
-      "externalIds": {
-        "mitre": "G0082"
-      }
+    "hq": {
+      "lat": 40.5145,
+      "lng": -3.6936,
+      "city": "Madrid"
     }
+  },
+  "actorNames": [
+    "Lazarus Group"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [
+  "parties": [
     {
+      "role": "victim",
+      "ref": "ORG-00374",
+      "name": "Telefónica"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00022",
+      "name": "Lazarus Group"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/microsoft-smbv1",
       "name": "Microsoft SMBv1",
-      "slug": "microsoft-smbv1"
+      "enriched": true
     }
   ],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": 300,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [
-    "CVE-2017-0144"
-  ],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "cves": [
     {
-      "date": "2017-03-14",
-      "event": "Microsoft releases security bulletin MS17-010, patching the SMBv1 vulnerability (CVE-2017-0144) that WannaCry would later exploit via the EternalBlue exploit."
-    },
-    {
-      "date": "2017-05-12",
-      "event": "The WannaCry worm spreads globally; mid-morning it begins encrypting machines on Telefónica's internal network in Spain."
-    },
-    {
-      "date": "2017-05-12",
-      "event": "Telefónica orders employees at its Madrid headquarters to power down PCs and disconnect from internal Wi-Fi; loudspeaker announcements reinforce the order."
-    },
-    {
-      "date": "2017-05-12",
-      "event": "A demand for roughly $300 in Bitcoin per machine appears on infected screens. Telefónica says customer-facing telephony and internet services are unaffected."
-    },
-    {
-      "date": "2017-05-15",
-      "event": "Spain's CCN-CERT and INCIBE publish guidance; Telefónica restores operations and helps coordinate the national response."
+      "id": "CVE-2017-0144"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "telefonica-2017"
+  },
   "references": [
     "https://www.bleepingcomputer.com/news/security/telefonica-tells-employees-to-shut-down-computers-amid-massive-ransomware-outbreak/",
     "https://www.incibe.es/en/incibe-cert/publications/cybersecurity-highlights/telefonica-affected-ransomware",
     "https://www.tripwire.com/state-of-security/wannacryptor-ransomware-strikes-nhs-hospitals-telefonica-and-others",
     "https://fortune.com/2017/05/12/ransomware-attack-targeting-microsoft-windows-hits-spanish-telco-giant-telefonica/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "telefonica-2017"
-  },
-  "veris": {
-    "action": [
-      "hacking",
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "Telefónica WannaCry ransomware outbreak",
+      "summary": "On the day WannaCry erupted worldwide, the worm tore through the corporate network of Spanish telecom giant Telefónica, forcing the company to order thousands of staff at its Madrid headquarters to shut down their PCs.",
+      "body": "On **12 May 2017**, the global **WannaCry** ransomware worm swept across more than 150 countries — and one of its most visible early corporate victims was **Telefónica**, Spain's largest telecommunications operator. The Spanish angle became a defining image of the outbreak: staff streaming out of Telefónica's Madrid headquarters after being told to switch off their machines.\n\n## What happened\n\nWannaCry spread using **EternalBlue**, a leaked NSA exploit targeting **CVE-2017-0144**, a flaw in the legacy **SMBv1** file-sharing protocol. Microsoft had patched the vulnerability two months earlier in bulletin **MS17-010**, but countless enterprise machines — including many on Telefónica's internal Windows estate — remained unpatched.\n\nMid-morning, the worm began encrypting workstations on Telefónica's corporate network. Internal alerts, reportedly including **loudspeaker announcements** inside the Madrid headquarters, instructed employees to **shut down their computers and disconnect from internal Wi-Fi** to stop the self-propagating malware. External partners connecting over VPN were also told to disconnect. Infected screens displayed the trademark WannaCry ransom note demanding roughly **$300 in Bitcoin** per machine.\n\n## Impact\n\n- A large share of internal corporate workstations at affected sites were taken offline as a containment measure; employees at the Madrid headquarters were sent home.\n- Crucially, Telefónica stated that its **customer-facing services** — fixed and mobile telephony and internet connectivity — were **not affected**. The damage was confined to the internal corporate IT environment.\n- The incident triggered an emergency response involving Spain's **CCN-CERT** and **INCIBE**, and made Telefónica a focal point of national and international coverage of the outbreak.\n\n## Attribution\n\nWannaCry was later attributed by the U.S., U.K. and others to the **Lazarus Group**, a hacking unit linked to **North Korea (DPRK)**. The worm's global spread was halted within hours when researcher Marcus Hutchins registered a **kill-switch domain** hard-coded in the malware, limiting further encryption.\n\n## Why it matters\n\nTelefónica's experience crystallised a hard lesson about **patch management at scale**: a fix had existed for two months, yet a single wormable, unpatched vulnerability was enough to paralyse the internal network of a major telecom. The episode accelerated the retirement of **SMBv1** across enterprises worldwide and is routinely cited — alongside the U.K. NHS disruption the same day — as the moment ransomware became a board-level, national-security concern in Europe.",
+      "timeline": [
+        {
+          "date": "2017-03-14",
+          "event": "Microsoft releases security bulletin MS17-010, patching the SMBv1 vulnerability (CVE-2017-0144) that WannaCry would later exploit via the EternalBlue exploit."
+        },
+        {
+          "date": "2017-05-12",
+          "event": "The WannaCry worm spreads globally; mid-morning it begins encrypting machines on Telefónica's internal network in Spain."
+        },
+        {
+          "date": "2017-05-12",
+          "event": "Telefónica orders employees at its Madrid headquarters to power down PCs and disconnect from internal Wi-Fi; loudspeaker announcements reinforce the order."
+        },
+        {
+          "date": "2017-05-12",
+          "event": "A demand for roughly $300 in Bitcoin per machine appears on infected screens. Telefónica says customer-facing telephony and internet services are unaffected."
+        },
+        {
+          "date": "2017-05-15",
+          "event": "Spain's CCN-CERT and INCIBE publish guidance; Telefónica restores operations and helps coordinate the national response."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Épidémie de rançongiciel WannaCry chez Telefónica",
+      "summary": "Le jour où WannaCry a éclaté dans le monde entier, le ver a déferlé sur le réseau interne du géant espagnol des télécoms Telefónica, contraignant l'entreprise à ordonner à des milliers d'employés de son siège madrilène d'éteindre leurs ordinateurs.",
+      "body": "Le **12 mai 2017**, le ver rançongiciel mondial **WannaCry** a déferlé sur plus de 150 pays — et l'une de ses victimes corporate les plus visibles a été **Telefónica**, premier opérateur de télécommunications d'Espagne. L'angle espagnol est devenu une image emblématique de l'épidémie : des employés quittant en masse le siège madrilène de Telefónica après avoir reçu l'ordre d'éteindre leurs machines.\n\n## Ce qui s'est passé\n\nWannaCry se propageait via **EternalBlue**, un exploit de la NSA divulgué visant **CVE-2017-0144**, une faille du protocole de partage de fichiers obsolète **SMBv1**. Microsoft avait corrigé la vulnérabilité deux mois plus tôt dans le bulletin **MS17-010**, mais d'innombrables machines d'entreprise — dont beaucoup du parc Windows interne de Telefónica — restaient non corrigées.\n\nEn milieu de matinée, le ver a commencé à chiffrer les postes de travail du réseau interne de Telefónica. Des alertes internes, comprenant selon les rapports des **annonces au haut-parleur** au siège madrilène, ont enjoint aux employés d'**éteindre leurs ordinateurs et de se déconnecter du Wi-Fi interne** pour stopper le logiciel malveillant auto-propagateur. Les partenaires externes connectés par VPN ont également reçu l'ordre de se déconnecter. Les écrans infectés affichaient la note de rançon caractéristique de WannaCry, exigeant environ **300 dollars en Bitcoin** par machine.\n\n## Conséquences\n\n- Une large part des postes de travail internes des sites touchés a été mise hors ligne par mesure de confinement ; les employés du siège madrilène ont été renvoyés chez eux.\n- Élément crucial, Telefónica a déclaré que ses **services destinés aux clients** — téléphonie fixe et mobile et connectivité internet — n'étaient **pas affectés**. Les dégâts se sont limités à l'environnement informatique interne de l'entreprise.\n- L'incident a déclenché une réponse d'urgence impliquant le **CCN-CERT** et l'**INCIBE** espagnols, et a fait de Telefónica un point focal de la couverture nationale et internationale de l'épidémie.\n\n## Attribution\n\nWannaCry a été ensuite attribué par les États-Unis, le Royaume-Uni et d'autres au **Lazarus Group**, une unité de piratage liée à la **Corée du Nord (DPRK)**. La propagation mondiale du ver a été stoppée en quelques heures lorsque le chercheur Marcus Hutchins a enregistré un **domaine kill-switch** codé en dur dans le logiciel malveillant, limitant le chiffrement ultérieur.\n\n## Pourquoi c'est important\n\nL'expérience de Telefónica a cristallisé une dure leçon sur la **gestion des correctifs à grande échelle** : un correctif existait depuis deux mois, et pourtant une seule vulnérabilité non corrigée et propageable a suffi à paralyser le réseau interne d'un grand opérateur télécom. L'épisode a accéléré le retrait de **SMBv1** dans les entreprises du monde entier et est régulièrement cité — aux côtés de la perturbation du NHS britannique le même jour — comme le moment où le rançongiciel est devenu une préoccupation de niveau direction et de sécurité nationale en Europe.",
+      "timeline": [
+        {
+          "date": "2017-03-14",
+          "event": "Microsoft publie le bulletin de sécurité MS17-010, corrigeant la vulnérabilité SMBv1 (CVE-2017-0144) que WannaCry exploitera ensuite via l'exploit EternalBlue."
+        },
+        {
+          "date": "2017-05-12",
+          "event": "Le ver WannaCry se propage dans le monde entier ; en milieu de matinée, il commence à chiffrer les machines du réseau interne de Telefónica en Espagne."
+        },
+        {
+          "date": "2017-05-12",
+          "event": "Telefónica ordonne aux employés de son siège madrilène d'éteindre leurs PC et de se déconnecter du Wi-Fi interne ; des annonces au haut-parleur renforcent la consigne."
+        },
+        {
+          "date": "2017-05-12",
+          "event": "Une demande d'environ 300 dollars en Bitcoin par machine apparaît sur les écrans infectés. Telefónica indique que les services de téléphonie et d'internet pour les clients ne sont pas affectés."
+        },
+        {
+          "date": "2017-05-15",
+          "event": "Le CCN-CERT et l'INCIBE espagnols publient des recommandations ; Telefónica rétablit ses opérations et contribue à coordonner la réponse nationale."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2017-05-12T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:25:58.786Z",
+  "updatedAt": "2026-11-30T20:58:52.012Z"
 }

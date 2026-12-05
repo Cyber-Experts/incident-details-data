@@ -1,155 +1,72 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2024-00038",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2024-00038",
   "state": "published",
-  "lang": "en",
-  "title": "Ascension Health ransomware attack",
-  "summary": "Black Basta ransomware crippled Ascension, one of the largest U.S. health systems, after an employee downloaded a malicious file. The attack forced 140 hospitals onto manual operations for weeks, diverted ambulances, and ultimately exposed the data of nearly 5.6 million patients.",
-  "dates": {
-    "disclosed": "2024-05-08",
-    "occurred": null,
-    "confirmed": "2024-12-19",
-    "published": "2024-05-08T12:00:00.000Z",
-    "updated": "2026-11-28T11:21:48.614Z"
+  "source": {
+    "key": "cb:ascension-2024",
+    "hash": "5e73e5cd44eb789f76ff972b426f2e7a39c5e37c7741152c6c7c2478847bf88b"
   },
-  "claim": null,
+  "disclosedOn": "2024-05-08",
+  "confirmedOn": "2024-12-19",
+  "claim": {
+    "victimResponse": "confirmed",
+    "responseOn": "2024-12-19",
+    "responseSource": "https://attorneygeneral.delaware.gov/fraud/cpu/securitybreachnotification/database/",
+    "checkedOn": "2026-11-28"
+  },
   "classification": {
-    "vector": "unknown",
+    "confidence": "confirmed",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "confirmed",
-    "actorType": "criminal",
-    "responseStatus": "contained"
+    "responseStatus": "contained",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 8.2,
-    "base": 8.2,
-    "level": "high",
-    "unscored": null,
-    "parties": {
-      "people": 4.9,
-      "organisations": 2.1,
-      "society": 5.6
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      },
-      {
-        "party": "people",
-        "kind": "LIF",
-        "severity": 2
-      },
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 3
-      },
-      {
-        "party": "society",
-        "kind": "FUN",
-        "severity": 3
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U",
-      "CO": "9"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:H/PS:3/OB:L/OS:3/SB:H/SS:3/H:P-PRI3+P-LIF2+O-FUN3+S-FUN3/AS:C/AC:U/CO:9"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "special",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-01040",
-    "name": "Ascension",
-    "slug": "ascension",
-    "sectors": [
-      "healthcare"
-    ],
-    "naics": [
-      "62"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00150",
-      "name": "Black Basta",
-      "slug": "black-basta"
-    }
+  "sectors": [
+    "healthcare"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "ransomware",
+    "black-basta",
+    "healthcare",
+    "phishing",
+    "ehr-downtime",
+    "phi"
+  ],
+  "figures": {
     "recordsAffected": 5599699,
     "peopleAffected": 5599699,
-    "countBasis": "stated",
     "lossUsd": 1800000000,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
     "downtimeHours": 1008
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:H/PS:3/OB:L/OS:3/SB:H/SS:3/H:P-PRI3+P-LIF2+O-FUN3+S-FUN3",
+  "victim": {
+    "name": "Ascension",
+    "hq": {
+      "lat": 38.627,
+      "lng": -90.1994,
+      "city": "St. Louis, Missouri"
+    }
+  },
+  "actorNames": [
+    "Black Basta"
+  ],
+  "parties": [
     {
-      "date": "2024-05-08",
-      "event": "Ascension's IT team detects unusual activity on the network; within hours multiple core clinical systems begin failing."
+      "role": "victim",
+      "ref": "ORG-01040",
+      "name": "Ascension"
     },
     {
-      "date": "2024-05-08",
-      "event": "Ascension takes systems offline, activates downtime procedures, and begins diverting ambulances from affected emergency departments."
-    },
-    {
-      "date": "2024-05-09",
-      "event": "Ascension publicly confirms a cyberattack disrupting clinical operations across its national footprint of roughly 140 hospitals in 19 states."
-    },
-    {
-      "date": "2024-06",
-      "event": "Electronic health record (EHR) access is progressively restored after staff worked from paper records for roughly six weeks; security firms attribute the attack to the Black Basta ransomware group."
-    },
-    {
-      "date": "2024-06",
-      "event": "Investigation determines attackers accessed 7 of about 25,000 servers after an employee mistakenly downloaded a malicious file."
-    },
-    {
-      "date": "2024-12-19",
-      "event": "Ascension concludes its file review, confirms the protected health information of 5,599,699 people was compromised, and begins mailing notification letters."
+      "role": "actor",
+      "ref": "ACT-00150",
+      "name": "Black Basta"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "ascension-2024"
+  },
   "references": [
     "https://www.healthcaredive.com/news/ascension-cyberattack-hurts-2024-earnings/727470/",
     "https://www.cybersecuritydive.com/news/ascension-cyberattack-data-breach/736183/",
@@ -157,21 +74,71 @@
     "https://about.ascension.org/news/2024/05/ascension-releases-q3-fy24-financial-results",
     "https://attorneygeneral.delaware.gov/fraud/cpu/securitybreachnotification/database/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "ascension-2024"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "Ascension Health ransomware attack",
+      "summary": "Black Basta ransomware crippled Ascension, one of the largest U.S. health systems, after an employee downloaded a malicious file. The attack forced 140 hospitals onto manual operations for weeks, diverted ambulances, and ultimately exposed the data of nearly 5.6 million patients.",
+      "body": "On **8 May 2024**, **Ascension** — one of the largest non-profit health systems in the United States, with roughly **140 hospitals across 19 states** — detected a ransomware intrusion that forced its hospitals back onto pen and paper for weeks. Attributed to the **Black Basta** ransomware group, the attack diverted ambulances, delayed care, and ultimately exposed the protected health information of nearly **5.6 million patients**.\n\n## What happened\n\nAscension's investigation determined that the intrusion began when an **employee inadvertently downloaded a malicious file**, believing it to be legitimate. From that foothold, the attackers moved through the network and reached **7 of approximately 25,000 servers**. On **8 May 2024**, IT staff noticed unusual activity, and within hours core systems began failing.\n\nSecurity researchers and subsequent reporting attributed the attack to **Black Basta**, a Russian-speaking ransomware-as-a-service operation known for double-extortion tactics against healthcare and critical infrastructure.\n\n## Impact\n\n- Ascension's **electronic health record (EHR) system, patient portals, phone systems, and the platforms used to order tests, procedures, and medications** went offline. Clinical staff reverted to **manual, paper-based processes** for roughly **six weeks**.\n- **Emergency departments at multiple sites went on diversion**, redirecting ambulances to non-Ascension facilities, and nurses reported medication and lab-ordering delays that raised patient-safety concerns.\n- The data of **5,599,699 individuals** was confirmed compromised. Exposed fields included **names, addresses, dates of birth, Social Security numbers, medical record numbers, credit card and bank account information, Medicare/Medicaid IDs, driver's license numbers, and passport numbers**.\n- The disruption hit Ascension's finances hard: same-facility patient volumes fell **8–12%** in May and June, contributing to an **operating loss of roughly $1.8 billion** and a near **$1.1 billion net loss** for the fiscal year ending June 2024.\n\n## Response\n\nAscension took systems offline, activated downtime procedures, and brought in third-party incident responders. It restored EHR access progressively through June 2024 and offered affected patients **two years of free credit monitoring and identity-theft protection**. The company has not disclosed paying a ransom. Multiple class-action lawsuits followed the breach notification.\n\n## Why it matters\n\nAscension is a defining case for **ransomware as a patient-safety hazard**, not merely a data-privacy event. A single mistaken download cascaded into weeks of degraded care across a system serving millions, demonstrating how thin the operational margin is when clinical workflows depend entirely on connected IT. The incident reinforced regulatory and sector pressure — echoed after the contemporaneous Change Healthcare attack — to treat healthcare cybersecurity as critical infrastructure, with hardened identity controls, tested downtime procedures, and network segmentation between administrative and clinical systems.",
+      "timeline": [
+        {
+          "date": "2024-05-08",
+          "event": "Ascension's IT team detects unusual activity on the network; within hours multiple core clinical systems begin failing."
+        },
+        {
+          "date": "2024-05-08",
+          "event": "Ascension takes systems offline, activates downtime procedures, and begins diverting ambulances from affected emergency departments."
+        },
+        {
+          "date": "2024-05-09",
+          "event": "Ascension publicly confirms a cyberattack disrupting clinical operations across its national footprint of roughly 140 hospitals in 19 states."
+        },
+        {
+          "date": "2024-06",
+          "event": "Electronic health record (EHR) access is progressively restored after staff worked from paper records for roughly six weeks; security firms attribute the attack to the Black Basta ransomware group."
+        },
+        {
+          "date": "2024-06",
+          "event": "Investigation determines attackers accessed 7 of about 25,000 servers after an employee mistakenly downloaded a malicious file."
+        },
+        {
+          "date": "2024-12-19",
+          "event": "Ascension concludes its file review, confirms the protected health information of 5,599,699 people was compromised, and begins mailing notification letters."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Ascension Health",
+      "summary": "Le rançongiciel Black Basta a paralysé Ascension, l'un des plus grands systèmes de santé américains, après qu'un employé a téléchargé un fichier malveillant. L'attaque a contraint 140 hôpitaux à fonctionner manuellement pendant des semaines, dérouté des ambulances et finalement exposé les données de près de 5,6 millions de patients.",
+      "body": "Le **8 mai 2024**, **Ascension** — l'un des plus grands systèmes de santé à but non lucratif des États-Unis, comptant environ **140 hôpitaux répartis dans 19 États** — a détecté une intrusion par rançongiciel qui a contraint ses hôpitaux à revenir au papier et au crayon pendant des semaines. Attribuée au groupe de rançongiciel **Black Basta**, l'attaque a dérouté des ambulances, retardé des soins et finalement exposé les renseignements médicaux protégés de près de **5,6 millions de patients**.\n\n## Ce qu'il s'est passé\n\nL'enquête d'Ascension a établi que l'intrusion avait débuté lorsqu'un **employé a téléchargé par inadvertance un fichier malveillant**, le croyant légitime. À partir de ce point d'ancrage, les attaquants se sont déplacés à travers le réseau et ont atteint **7 des quelque 25 000 serveurs**. Le **8 mai 2024**, le personnel informatique a remarqué une activité inhabituelle et, en quelques heures, des systèmes essentiels ont commencé à défaillir.\n\nLes chercheurs en sécurité et les comptes rendus ultérieurs ont attribué l'attaque à **Black Basta**, une opération russophone de rançongiciel-en-tant-que-service (RaaS) connue pour ses tactiques de double extorsion contre la santé et les infrastructures critiques.\n\n## Conséquences\n\n- Le **dossier patient informatisé (DPI), les portails patients, les systèmes téléphoniques et les plateformes utilisées pour commander examens, procédures et médicaments** d'Ascension se sont retrouvés hors ligne. Le personnel clinique est revenu à des **processus manuels sur papier** pendant environ **six semaines**.\n- Les **services d'urgence de plusieurs sites ont été placés en déroutement**, redirigeant les ambulances vers des établissements non Ascension, et des infirmiers ont signalé des retards dans la prescription de médicaments et la commande d'analyses, soulevant des préoccupations de sécurité des patients.\n- Les données de **5 599 699 personnes** ont été confirmées compromises. Les champs exposés comprenaient **noms, adresses, dates de naissance, numéros de sécurité sociale, numéros de dossier médical, informations de carte de crédit et de compte bancaire, identifiants Medicare/Medicaid, numéros de permis de conduire et numéros de passeport**.\n- La perturbation a lourdement affecté les finances d'Ascension : les volumes de patients à périmètre constant ont chuté de **8 à 12 %** en mai et juin, contribuant à une **perte d'exploitation d'environ 1,8 milliard de dollars** et à une perte nette de près de **1,1 milliard de dollars** pour l'exercice clos en juin 2024.\n\n## Réaction\n\nAscension a mis ses systèmes hors ligne, activé ses procédures de mode dégradé et fait appel à des intervenants externes en réponse à incident. Le système a rétabli progressivement l'accès au DPI au cours de juin 2024 et a offert aux patients concernés **deux ans de surveillance du crédit et de protection contre le vol d'identité gratuites**. L'entreprise n'a pas indiqué avoir versé de rançon. Plusieurs actions collectives ont suivi la notification de la fuite.\n\n## Pourquoi c'est important\n\nAscension est un cas emblématique du **rançongiciel comme danger pour la sécurité des patients**, et non comme simple atteinte à la confidentialité des données. Un seul téléchargement erroné s'est transformé en semaines de soins dégradés au sein d'un système desservant des millions de personnes, démontrant à quel point la marge opérationnelle est mince lorsque les flux de travail cliniques dépendent entièrement d'une informatique connectée. L'incident a renforcé la pression réglementaire et sectorielle — relayée après l'attaque contemporaine de Change Healthcare — pour traiter la cybersécurité du secteur de la santé comme une infrastructure critique, avec des contrôles d'identité renforcés, des procédures de mode dégradé testées et une segmentation réseau entre les systèmes administratifs et cliniques.",
+      "timeline": [
+        {
+          "date": "2024-05-08",
+          "event": "L'équipe informatique d'Ascension détecte une activité inhabituelle sur le réseau ; en quelques heures, plusieurs systèmes cliniques essentiels commencent à défaillir."
+        },
+        {
+          "date": "2024-05-08",
+          "event": "Ascension met ses systèmes hors ligne, active ses procédures de mode dégradé et commence à dérouter les ambulances des services d'urgence touchés."
+        },
+        {
+          "date": "2024-05-09",
+          "event": "Ascension confirme publiquement une cyberattaque perturbant les opérations cliniques sur son réseau national d'environ 140 hôpitaux répartis dans 19 États."
+        },
+        {
+          "date": "2024-06",
+          "event": "L'accès au dossier patient informatisé (DPI) est progressivement rétabli après que le personnel a travaillé sur dossiers papier pendant environ six semaines ; les sociétés de sécurité attribuent l'attaque au groupe de rançongiciel Black Basta."
+        },
+        {
+          "date": "2024-06",
+          "event": "L'enquête établit que les attaquants ont accédé à 7 des quelque 25 000 serveurs après qu'un employé a téléchargé par erreur un fichier malveillant."
+        },
+        {
+          "date": "2024-12-19",
+          "event": "Ascension conclut son examen des fichiers, confirme que les renseignements médicaux protégés de 5 599 699 personnes ont été compromis et commence l'envoi des lettres de notification."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2024-05-08T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:12.892Z",
+  "updatedAt": "2026-11-28T11:21:48.614Z"
 }

@@ -1,135 +1,61 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2025-01574",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2025-01574",
   "state": "published",
-  "lang": "en",
-  "title": "Under Armour data breach (2025)",
-  "summary": "In November 2025, the Everest ransomware group claimed to have stolen 343GB of data from apparel maker Under Armour. After no ransom was paid, customer data was leaked in January 2026, exposing roughly 72.7 million unique email addresses with names, dates of birth, genders, locations and purchase histories. This is a separate incident from the 2018 MyFitnessPal breach.",
-  "dates": {
-    "disclosed": "2025-11-17",
-    "occurred": "2025-11-16",
-    "confirmed": null,
-    "published": "2025-11-17T12:00:00.000Z",
-    "updated": "2026-11-28T04:48:07.664Z"
+  "source": {
+    "key": "cb:under-armour-2025-hibp",
+    "hash": "fd2e057085d4cd8ebfa34165038e0da952a1b4aadcdeeb034ad69d9e242c181f"
   },
-  "claim": null,
+  "disclosedOn": "2025-11-17",
+  "occurredOn": "2025-11-16",
   "classification": {
-    "vector": "unknown",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "impact": "data-theft",
     "responseStatus": "resolved"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2,
-    "base": 2.2,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 1.7,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:V/PS:1/OB:L/OS:U/SB:U/SS:U/H:P-PRI1/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "basic",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "data-breach",
+    "hibp",
+    "retail",
+    "ransomware",
+    "everest"
+  ],
+  "figures": {
+    "recordsAffected": 72742892,
+    "peopleAffected": 72742892
   },
   "victim": {
-    "id": "ORG-02698",
     "name": "Under Armour",
-    "slug": "under-armour",
-    "sectors": [
-      "retail"
-    ],
-    "naics": [
-      "44-45"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 39.2904,
+      "lng": -76.6122,
+      "city": "Baltimore, United States"
+    }
   },
-  "actors": [
+  "actorNames": [
+    "Everest"
+  ],
+  "parties": [
     {
-      "id": "ACT-00200",
-      "name": "Everest",
-      "slug": "everest"
+      "role": "victim",
+      "ref": "ORG-02698",
+      "name": "Under Armour"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00200",
+      "name": "Everest"
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "hibp": "UnderArmour",
+    "cyberbreaches": "under-armour-2025-hibp"
   },
-  "impact": {
-    "recordsAffected": 72742892,
-    "peopleAffected": 72742892,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2025-11-16",
-      "event": "The Everest ransomware group lists Under Armour on its leak site, claiming 343GB of stolen data and demanding contact within seven days."
-    },
-    {
-      "date": "2025-11-17",
-      "event": "The breach is dated to mid-November 2025; reporting on Everest's extortion attempt emerges."
-    },
-    {
-      "date": "2025-11",
-      "event": "Under Armour does not pay the demanded ransom; the seven-day deadline lapses."
-    },
-    {
-      "date": "2026-01-18",
-      "event": "Everest publishes the stolen customer dataset on a popular hacking forum."
-    },
-    {
-      "date": "2026-01",
-      "event": "Have I Been Pwned loads the dataset; ~72.7 million unique email addresses are confirmed, and a class action is filed against Under Armour."
-    }
-  ],
   "references": [
     "https://haveibeenpwned.com/Breach/UnderArmour",
     "https://www.malwarebytes.com/blog/news/2026/01/under-armour-ransomware-breach-data-of-72-million-customers-appears-on-the-dark-web",
@@ -138,21 +64,63 @@
     "https://www.brightdefense.com/news/under-armour-data-breach/",
     "https://haveibeenpwned.com/PwnedWebsites#UnderArmour"
   ],
-  "crosswalk": {
-    "hibp": "UnderArmour",
-    "cyberbreaches": "under-armour-2025-hibp"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Under Armour data breach (2025)",
+      "summary": "In November 2025, the Everest ransomware group claimed to have stolen 343GB of data from apparel maker Under Armour. After no ransom was paid, customer data was leaked in January 2026, exposing roughly 72.7 million unique email addresses with names, dates of birth, genders, locations and purchase histories. This is a separate incident from the 2018 MyFitnessPal breach.",
+      "body": "In **November 2025**, the **Everest ransomware group** claimed to have stolen **343GB of data** from the American apparel maker **Under Armour**. When no ransom was paid, the attackers leaked the stolen customer data in **January 2026**, exposing roughly **72.7 million unique email addresses**. This is a **separate incident** from Under Armour's well-known **2018 MyFitnessPal breach**, which affected about 150 million accounts.\n\n## What happened\n\nOn **16 November 2025**, the **Everest** ransomware-and-extortion group added Under Armour to its dark-web leak site, claiming to hold **343GB** of company data and giving Under Armour roughly **seven days** to make contact via encrypted messaging. Under Armour did **not pay** the demanded ransom, and the deadline passed without a published deal.\n\nRoughly two months later, on **18 January 2026**, Everest followed through and **dumped the stolen dataset** on a popular hacking forum. Shortly afterward, **Have I Been Pwned** ingested and verified the data. Everest is a long-running extortion group that increasingly operates as a **data-theft-and-leak** crew rather than relying solely on file encryption.\n\n## Data exposed\n\nThe leaked customer data, as assessed by Have I Been Pwned and reporting outlets, included:\n\n- **Names**\n- **Email addresses** (~72.7 million unique)\n- **Dates of birth**\n- **Genders**\n- **Geographic locations**\n- **Purchase histories** — product IDs, prices, quantities, store preferences and marketing-campaign data\n\nHave I Been Pwned recorded the dataset at **72,742,892** records. The full dump reportedly contained on the order of **191 million total rows**, with the ~72.7 million figure representing distinct email addresses. Under Armour stated it found **no evidence that passwords or payment systems** were affected.\n\n## Response\n\nUnder Armour declined to pay the ransom and characterized the incident cautiously in public statements, emphasizing that account credentials and payment data did not appear to be involved. Following the January 2026 leak, the company was hit with a **class-action lawsuit** alleging it failed to meet minimum cybersecurity standards and that the breach was preventable.\n\n## Why it matters\n\nThis breach is notable for two reasons. First, **scope and attribution clarity**: unlike Under Armour's 2018 MyFitnessPal incident, this is a 2025 **ransomware/extortion** event tied to a named group (Everest) that monetized stolen data through public leaking after the company refused to pay. Second, it underscores the **modern extortion playbook** — encryption is optional, but exfiltration and the threat of a public dump are the real leverage. For the tens of millions of customers exposed, the dominant risks are **targeted phishing** and **identity-profiling** built from names, dates of birth and detailed purchase histories, even though passwords and payment data were reportedly untouched.",
+      "timeline": [
+        {
+          "date": "2025-11-16",
+          "event": "The Everest ransomware group lists Under Armour on its leak site, claiming 343GB of stolen data and demanding contact within seven days."
+        },
+        {
+          "date": "2025-11-17",
+          "event": "The breach is dated to mid-November 2025; reporting on Everest's extortion attempt emerges."
+        },
+        {
+          "date": "2025-11",
+          "event": "Under Armour does not pay the demanded ransom; the seven-day deadline lapses."
+        },
+        {
+          "date": "2026-01-18",
+          "event": "Everest publishes the stolen customer dataset on a popular hacking forum."
+        },
+        {
+          "date": "2026-01",
+          "event": "Have I Been Pwned loads the dataset; ~72.7 million unique email addresses are confirmed, and a class action is filed against Under Armour."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Fuite de données Under Armour (2025)",
+      "summary": "En novembre 2025, le groupe de rançongiciel Everest a affirmé avoir volé 343 Go de données au fabricant de vêtements Under Armour. Aucune rançon n'ayant été payée, les données client ont été divulguées en janvier 2026, exposant environ 72,7 millions d'adresses e-mail uniques avec noms, dates de naissance, genres, localisations et historiques d'achat. Cet incident est distinct de la fuite MyFitnessPal de 2018.",
+      "body": "En **novembre 2025**, le groupe de rançongiciel **Everest** a affirmé avoir volé **343 Go de données** au fabricant de vêtements américain **Under Armour**. Aucune rançon n'ayant été payée, les attaquants ont divulgué les données client volées en **janvier 2026**, exposant environ **72,7 millions d'adresses e-mail uniques**. Cet incident est **distinct** de la célèbre fuite **MyFitnessPal de 2018** d'Under Armour, qui avait touché environ 150 millions de comptes.\n\n## Ce qui s'est passé\n\nLe **16 novembre 2025**, le groupe d'extorsion et de rançongiciel **Everest** a ajouté Under Armour à son site de fuite sur le dark web, affirmant détenir **343 Go** de données de l'entreprise et accordant à Under Armour environ **sept jours** pour le contacter via une messagerie chiffrée. Under Armour n'a **pas payé** la rançon demandée, et le délai a expiré sans accord publié.\n\nEnviron deux mois plus tard, le **18 janvier 2026**, Everest a mis sa menace à exécution et **publié le jeu de données volé** sur un forum de piratage populaire. Peu après, **Have I Been Pwned** a intégré et vérifié les données. Everest est un groupe d'extorsion de longue date qui opère de plus en plus comme une équipe de **vol et de divulgation de données** plutôt que de s'appuyer uniquement sur le chiffrement de fichiers.\n\n## Données exposées\n\nLes données client divulguées, telles qu'évaluées par Have I Been Pwned et les médias, comprenaient :\n\n- **Noms**\n- **Adresses e-mail** (environ 72,7 millions uniques)\n- **Dates de naissance**\n- **Genres**\n- **Localisations géographiques**\n- **Historiques d'achat** — identifiants de produits, prix, quantités, magasins préférés et données de campagnes marketing\n\nHave I Been Pwned a enregistré le jeu de données à **72 742 892** enregistrements. Le dump complet contiendrait de l'ordre de **191 millions de lignes au total**, le chiffre d'environ 72,7 millions représentant les adresses e-mail distinctes. Under Armour a déclaré n'avoir trouvé **aucune preuve que les mots de passe ou les systèmes de paiement** étaient concernés.\n\n## Réponse\n\nUnder Armour a refusé de payer la rançon et a décrit l'incident avec prudence dans ses communications publiques, soulignant que les identifiants de compte et les données de paiement ne semblaient pas concernés. À la suite de la fuite de janvier 2026, l'entreprise a fait l'objet d'une **action collective** lui reprochant de ne pas avoir respecté les normes minimales de cybersécurité et affirmant que la fuite était évitable.\n\n## Pourquoi c'est important\n\nCette fuite est notable pour deux raisons. D'abord, la **clarté du périmètre et de l'attribution** : contrairement à l'incident MyFitnessPal de 2018, il s'agit d'un événement de **rançongiciel/extorsion** de 2025 lié à un groupe nommé (Everest) qui a monétisé les données volées par une divulgation publique après le refus de paiement de l'entreprise. Ensuite, elle illustre le **mode opératoire moderne de l'extorsion** — le chiffrement est facultatif, mais l'exfiltration et la menace d'une divulgation publique constituent le véritable levier. Pour les dizaines de millions de clients exposés, les principaux risques sont le **phishing ciblé** et le **profilage d'identité** construit à partir des noms, dates de naissance et historiques d'achat détaillés, même si les mots de passe et les données de paiement seraient restés intacts.",
+      "timeline": [
+        {
+          "date": "2025-11-16",
+          "event": "Le groupe de rançongiciel Everest inscrit Under Armour sur son site de fuite, revendiquant 343 Go de données volées et exigeant un contact sous sept jours."
+        },
+        {
+          "date": "2025-11-17",
+          "event": "La fuite est datée de la mi-novembre 2025 ; les rapports sur la tentative d'extorsion d'Everest émergent."
+        },
+        {
+          "date": "2025-11",
+          "event": "Under Armour ne paie pas la rançon demandée ; le délai de sept jours expire."
+        },
+        {
+          "date": "2026-01-18",
+          "event": "Everest publie le jeu de données client volé sur un forum de piratage populaire."
+        },
+        {
+          "date": "2026-01",
+          "event": "Have I Been Pwned charge le jeu de données ; environ 72,7 millions d'adresses e-mail uniques sont confirmées et une action collective est intentée contre Under Armour."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2025-11-17T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:00.191Z",
+  "updatedAt": "2026-11-28T04:48:07.664Z"
 }

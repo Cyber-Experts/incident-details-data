@@ -1,138 +1,75 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00568",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00568",
   "state": "published",
-  "lang": "en",
-  "title": "IronWorm self-propagating malware hits 36 npm packages (2026)",
-  "summary": "Researchers disclosed IronWorm, a Rust-based, self-propagating infostealer that compromised 36 npm packages, stealing developer and CI secrets and republishing trojanized packages using stolen npm publishing credentials.",
-  "dates": {
-    "disclosed": "2026-06-04",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2026-06-04T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:54.592Z"
+  "source": {
+    "key": "cb:ironworm-npm-supply-chain-2026-06-04",
+    "hash": "f8e6ed8a71777a679a7dead4f101a800f9a06a3b28c36eb1eff9ec4ed342bb57"
   },
-  "claim": null,
+  "disclosedOn": "2026-06-04",
   "classification": {
-    "vector": "supply-chain",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "impact": "data-theft",
+    "vector": "supply-chain",
     "responseStatus": "contained"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2.3,
-    "base": 2.5,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 1.4,
-      "organisations": 1.4,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 2
-      },
-      {
-        "party": "organisations",
-        "kind": "SEC",
-        "severity": 2
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:2/OB:U/OS:2/SB:N/SS:0/H:P-PRI2+O-SEC2/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "credentials",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "supply-chain",
+    "npm",
+    "malware",
+    "infostealer",
+    "open-source"
+  ],
+  "rated": "PB:U/PS:2/OB:U/OS:2/SB:N/SS:0/H:P-PRI2+O-SEC2",
   "victim": {
-    "id": "ORG-03305",
-    "name": "npm",
-    "slug": "npm",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "name": "npm"
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "parties": [
     {
-      "date": "2026-06-04",
-      "event": "JFrog researchers disclose IronWorm, detailing 36 affected npm packages and the self-propagation mechanism."
+      "role": "victim",
+      "ref": "ORG-03305",
+      "name": "npm"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "ironworm-npm-supply-chain-2026-06-04"
+  },
   "references": [
     "https://www.bleepingcomputer.com/news/security/new-ironworm-malware-hits-36-packages-in-npm-supply-chain-attack/",
     "https://thehackernews.com/2026/06/ironworm-and-new-miasma-worm-variant.html",
     "https://www.darkreading.com/cyberattacks-data-breaches/rust-written-ironworm-npm-supply-chain",
     "https://www.ox.security/blog/ironworm-supply-chain-malware-hits-npm/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "ironworm-npm-supply-chain-2026-06-04"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "IronWorm self-propagating malware hits 36 npm packages (2026)",
+      "summary": "Researchers disclosed IronWorm, a Rust-based, self-propagating infostealer that compromised 36 npm packages, stealing developer and CI secrets and republishing trojanized packages using stolen npm publishing credentials.",
+      "body": "On **4 June 2026**, researchers at **JFrog** disclosed **IronWorm**, a self-propagating supply-chain attack that infected **36 packages** on the npm registry with infostealer malware. Unlike typical obfuscated-JavaScript npm threats, IronWorm is written in **Rust** and hides inside a binary executable triggered by an install script, communicating with its operator over the Tor network.\n\n## What happened\n\nAccording to JFrog, the campaign began from a compromised npm account named `asteroiddao`, which published package versions carrying a Rust ELF binary executed during installation. The malware harvests dozens of environment variables and credential files that may contain OpenAI, AWS, Anthropic, and npm tokens, vault configuration files, SSH keys, and cryptocurrency wallet files.\n\nCrucially, IronWorm **self-propagates**: once it lands in a developer or CI environment, it uses stolen npm credentials — including secrets tied to npm's Trusted Publishing workflow — to publish trojanized versions of packages the victim owns, infecting further developers and pipelines downstream. JFrog published the full list of affected packages and urged developers to upgrade to fixed releases, rotate keys, and enable two-factor authentication.\n\n## Why it matters\n\nA worm that turns each compromised maintainer into a launchpad for the next is the supply-chain nightmare scenario: the blast radius grows automatically, and stolen CI tokens let it jump from one trusted publisher to another. IronWorm's use of a compiled Rust binary and Tor command-and-control also raises the bar for detection compared with the script-based package attacks defenders have grown used to.",
+      "timeline": [
+        {
+          "date": "2026-06-04",
+          "event": "JFrog researchers disclose IronWorm, detailing 36 affected npm packages and the self-propagation mechanism."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Le malware auto-propagateur IronWorm frappe 36 paquets npm (2026)",
+      "summary": "Des chercheurs ont révélé IronWorm, un voleur d'informations auto-propagateur écrit en Rust qui a compromis 36 paquets npm, dérobant les secrets de développeurs et de pipelines CI puis republiant des paquets piégés à l'aide d'identifiants de publication npm volés.",
+      "body": "Le **4 juin 2026**, les chercheurs de **JFrog** ont révélé **IronWorm**, une attaque de chaîne d'approvisionnement auto-propagatrice ayant infecté **36 paquets** du registre npm avec un logiciel voleur d'informations. Contrairement aux menaces npm classiques en JavaScript obfusqué, IronWorm est écrit en **Rust** et se dissimule dans un exécutable binaire déclenché par un script d'installation, communiquant avec son opérateur via le réseau Tor.\n\n## Ce qui s'est passé\n\nSelon JFrog, la campagne a démarré depuis un compte npm compromis nommé `asteroiddao`, qui a publié des versions de paquets embarquant un binaire ELF Rust exécuté lors de l'installation. Le malware collecte des dizaines de variables d'environnement et de fichiers d'identifiants pouvant contenir des jetons OpenAI, AWS, Anthropic et npm, des fichiers de configuration de coffres-forts, des clés SSH et des fichiers de portefeuilles de cryptomonnaie.\n\nSurtout, IronWorm **s'auto-propage** : une fois implanté dans un environnement de développeur ou de CI, il utilise les identifiants npm volés — y compris les secrets liés au flux Trusted Publishing de npm — pour publier des versions piégées des paquets appartenant à la victime, infectant ainsi d'autres développeurs et pipelines en aval. JFrog a publié la liste complète des paquets affectés et a exhorté les développeurs à migrer vers les versions corrigées, à renouveler leurs clés et à activer l'authentification à deux facteurs.\n\n## Pourquoi c'est important\n\nUn ver qui transforme chaque mainteneur compromis en rampe de lancement pour le suivant est le scénario cauchemar de la chaîne d'approvisionnement : le rayon d'impact s'étend automatiquement, et les jetons CI volés lui permettent de passer d'un éditeur de confiance à un autre. L'usage par IronWorm d'un binaire Rust compilé et d'un canal de commande Tor relève également le niveau de difficulté de la détection par rapport aux attaques de paquets fondées sur des scripts auxquelles les défenseurs se sont habitués.",
+      "timeline": [
+        {
+          "date": "2026-06-04",
+          "event": "Les chercheurs de JFrog révèlent IronWorm, détaillant les 36 paquets npm affectés et le mécanisme d'auto-propagation."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-06-04T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:20.393Z",
+  "updatedAt": "2026-11-30T21:00:54.592Z"
 }

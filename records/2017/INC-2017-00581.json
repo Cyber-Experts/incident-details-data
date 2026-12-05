@@ -1,197 +1,89 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2017-00581",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2017-00581",
   "state": "published",
-  "lang": "en",
-  "title": "Deutsche Bahn: WannaCry takes over station departure boards and ticket machines",
-  "summary": "Deutsche Bahn said the attack that began on the night of 12 May 2017 hit digital passenger information displays in its stations, some of which showed the ransom demand, but did not affect local or long-distance trains or other operations. Ticket machines also failed, and the Federal Interior Ministry said video surveillance equipment was affected. The Berlin public prosecutor's office said 450 Deutsche Bahn computers were affected; the company did not pay.",
-  "dates": {
-    "disclosed": "2017-05-13",
-    "occurred": "2017-05-12",
-    "confirmed": null,
-    "published": "2026-12-02T18:45:43.556Z",
-    "updated": "2026-12-02T18:45:43.556Z"
+  "indexable": true,
+  "source": {
+    "key": "id:2017-05-13-deutsche-bahn",
+    "hash": "6a4bf67328e13ec0a01e088b6dc70e6b6e829de9c5403e259cc9bbadeb3b7594"
   },
-  "claim": null,
+  "eventKey": "wannacry-2017",
+  "disclosedOn": "2017-05-13",
+  "occurredOn": "2017-05-12",
   "classification": {
-    "vector": "vulnerability-exploit",
-    "impact": "extortion",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "state",
-    "responseStatus": "unknown"
+    "impact": "extortion",
+    "vector": "vulnerability-exploit",
+    "actorType": "state"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 4,
-    "base": 4,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 0.6,
-      "society": 3.6
+  "sectors": [
+    "transportation"
+  ],
+  "countries": [
+    "DE"
+  ],
+  "stateAttributions": [
+    {
+      "by": "US",
+      "basis": "government-attribution",
+      "source": "https://trumpwhitehouse.archives.gov/briefings-statements/press-briefing-on-the-attribution-of-the-wannacry-malware-attack-to-north-korea-121917/",
+      "country": "KP",
+      "certainty": "stated"
     },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 1
-      },
-      {
-        "party": "society",
-        "kind": "FUN",
-        "severity": 2
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U",
-      "SP": "C"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:N/PS:0/OB:L/OS:1/SB:H/SS:2/H:O-FUN1+S-FUN2/AS:C/AC:U/SP:C"
-  },
+    {
+      "by": "GB",
+      "basis": "government-attribution",
+      "source": "https://www.gov.uk/government/news/foreign-office-minister-condemns-north-korean-actor-for-wannacry-attacks",
+      "country": "KP",
+      "certainty": "stated"
+    }
+  ],
+  "tags": [
+    "ransomware",
+    "wannacry",
+    "eternalblue"
+  ],
   "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
     "disrupted": true,
-    "safety": null,
     "service": "degraded",
-    "reach": "national",
-    "downstreamOrgs": null
+    "reach": "national"
   },
+  "rated": "PB:N/PS:0/OB:L/OS:1/SB:H/SS:2/H:O-FUN1+S-FUN2",
   "victim": {
-    "id": "ORG-48176",
-    "name": "Deutsche Bahn",
-    "slug": "deutsche-bahn",
-    "sectors": [
-      "transportation"
-    ],
-    "naics": [
-      "48-49"
-    ],
-    "countries": [
-      "DE"
-    ],
-    "sameEvent": [
-      "INC-2017-00034",
-      "INC-2017-00573",
-      "INC-2017-00574",
-      "INC-2017-00575",
-      "INC-2017-00576",
-      "INC-2017-00577",
-      "INC-2017-00578",
-      "INC-2017-00579",
-      "INC-2017-00580",
-      "INC-2017-00582",
-      "INC-2017-00583",
-      "INC-2017-00584",
-      "INC-2017-00585",
-      "INC-2017-00586",
-      "INC-2017-00587",
-      "INC-2017-00588",
-      "INC-2017-00589",
-      "INC-2017-00590",
-      "INC-2017-00591",
-      "INC-2017-00618",
-      "INC-2018-00564"
-    ],
-    "stateAttributions": [
-      {
-        "by": "US",
-        "basis": "government-attribution",
-        "source": "https://trumpwhitehouse.archives.gov/briefings-statements/press-briefing-on-the-attribution-of-the-wannacry-malware-attack-to-north-korea-121917/",
-        "country": "KP",
-        "certainty": "stated"
-      },
-      {
-        "by": "GB",
-        "basis": "government-attribution",
-        "source": "https://www.gov.uk/government/news/foreign-office-minister-condemns-north-korean-actor-for-wannacry-attacks",
-        "country": "KP",
-        "certainty": "stated"
-      }
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "name": "Deutsche Bahn"
   },
-  "actors": [
+  "actorNames": [
+    "Lazarus Group"
+  ],
+  "parties": [
     {
-      "id": "ACT-00022",
+      "role": "victim",
+      "ref": "ORG-48176",
+      "name": "Deutsche Bahn"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00022",
       "name": "Lazarus Group",
-      "slug": "lazarus-group",
-      "aliases": [
-        "APT38",
-        "Hidden Cobra",
-        "Zinc",
-        "TraderTraitor",
-        "Stardust Chollima"
-      ],
-      "externalIds": {
-        "mitre": "G0082"
-      },
-      "attribution": {
-        "basis": "government-attribution",
-        "certainty": "stated",
-        "source": "https://www.gov.uk/government/news/foreign-office-minister-condemns-north-korean-actor-for-wannacry-attacks"
-      }
-    }
-  ],
-  "individuals": [],
-  "malware": [
-    {
-      "name": "WannaCry",
-      "slug": "wannacry",
-      "externalIds": {
-        "mitre": "S0366"
-      }
-    }
-  ],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [
-      "INC-2017-00034"
-    ],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [
-    "CVE-2017-0144"
-  ],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2017-05-12",
-      "event": "WannaCry reaches Deutsche Bahn systems on Friday night."
+      "basis": "government-attribution",
+      "source": "https://www.gov.uk/government/news/foreign-office-minister-condemns-north-korean-actor-for-wannacry-attacks"
     },
     {
-      "date": "2017-05-13",
-      "event": "Deutsche Bahn reports failures of station displays."
-    },
+      "role": "malware",
+      "ref": "malware/wannacry",
+      "name": "WannaCry"
+    }
+  ],
+  "links": [
     {
-      "date": "2017-05-16",
-      "event": "The Berlin prosecutor's office puts the number of affected computers at 450."
+      "type": "downstream-of",
+      "to": "INC-2017-00034",
+      "source": "https://www.cio.de/article/3685911/450-bahn-computer-von-cyber-attacke-betroffen.html",
+      "createdAt": "2026-12-02T18:45:43.560Z"
+    }
+  ],
+  "cves": [
+    {
+      "id": "CVE-2017-0144"
     }
   ],
   "references": [
@@ -199,20 +91,45 @@
     "https://www.cio.de/article/3685911/450-bahn-computer-von-cyber-attacke-betroffen.html",
     "https://fortune.com/2017/05/13/ransomware-cyber-attack-wannacry/"
   ],
-  "crosswalk": {},
-  "veris": {
-    "action": [
-      "hacking",
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Deutsche Bahn: WannaCry takes over station departure boards and ticket machines",
+      "summary": "Deutsche Bahn said the attack that began on the night of 12 May 2017 hit digital passenger information displays in its stations, some of which showed the ransom demand, but did not affect local or long-distance trains or other operations. Ticket machines also failed, and the Federal Interior Ministry said video surveillance equipment was affected. The Berlin public prosecutor's office said 450 Deutsche Bahn computers were affected; the company did not pay.",
+      "timeline": [
+        {
+          "date": "2017-05-12",
+          "event": "WannaCry reaches Deutsche Bahn systems on Friday night."
+        },
+        {
+          "date": "2017-05-13",
+          "event": "Deutsche Bahn reports failures of station displays."
+        },
+        {
+          "date": "2017-05-16",
+          "event": "The Berlin prosecutor's office puts the number of affected computers at 450."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Deutsche Bahn : WannaCry s’empare des tableaux d’affichage et des distributeurs de billets en gare",
+      "summary": "La Deutsche Bahn a indiqué que l’attaque commencée dans la nuit du 12 mai 2017 avait touché les écrans d’information voyageurs de ses gares, dont certains affichaient la demande de rançon, sans affecter les trains régionaux ou grandes lignes ni ses autres activités. Des distributeurs de billets sont aussi tombés en panne, et le ministère fédéral de l’Intérieur a signalé que des équipements de vidéosurveillance étaient touchés. Le parquet de Berlin a fait état de 450 ordinateurs de la Deutsche Bahn concernés ; l’entreprise n’a pas payé.",
+      "timeline": [
+        {
+          "date": "2017-05-12",
+          "event": "WannaCry atteint les systèmes de la Deutsche Bahn dans la nuit de vendredi."
+        },
+        {
+          "date": "2017-05-13",
+          "event": "La Deutsche Bahn signale des pannes des écrans en gare."
+        },
+        {
+          "date": "2017-05-16",
+          "event": "Le parquet de Berlin chiffre à 450 le nombre d’ordinateurs touchés."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-12-02T18:45:43.556Z",
+  "createdAt": "2026-12-02T18:45:43.556Z",
+  "updatedAt": "2026-12-02T18:45:43.556Z"
 }

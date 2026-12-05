@@ -1,172 +1,112 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2020-00016",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2020-00016",
   "state": "published",
-  "lang": "en",
-  "title": "INA Group ransomware attack",
-  "summary": "Clop ransomware encrypted backend servers at INA Group, Croatia's largest oil company and petrol-station chain, knocking out invoicing, loyalty cards, e-vignettes, mobile vouchers and utility-bill payments while fuel sales continued.",
-  "dates": {
-    "disclosed": "2020-02-14",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2020-02-14T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:01.541Z"
+  "source": {
+    "key": "cb:ina-group-2020",
+    "hash": "3bd3683c2552445ce9fb7203843b769af7bb4bade66b4277ff66de735afd83ab"
   },
-  "claim": null,
+  "disclosedOn": "2020-02-14",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "criminal",
-    "responseStatus": "resolved"
+    "responseStatus": "resolved",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.1,
-    "base": 1.2,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:1/OB:L/OS:U/SB:U/SS:U/H:P-PRI1/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "mining"
+  ],
+  "countries": [
+    "HR"
+  ],
+  "tags": [
+    "ransomware",
+    "clop",
+    "ta505",
+    "energy",
+    "critical-infrastructure"
+  ],
   "victim": {
-    "id": "ORG-00608",
     "name": "INA Group",
-    "slug": "ina-group",
-    "sectors": [
-      "mining"
-    ],
-    "naics": [
-      "21"
-    ],
-    "countries": [
-      "HR"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 45.8003,
+      "lng": 15.9669,
+      "city": "Zagreb"
+    }
   },
-  "actors": [
+  "actorNames": [
+    "TA505"
+  ],
+  "parties": [
     {
-      "id": "ACT-01014",
-      "name": "TA505",
-      "slug": "ta505",
-      "aliases": [
-        "SectorJ04",
-        "SectorJ04 Group",
-        "GRACEFUL SPIDER",
-        "GOLD TAHOE",
-        "Dudear",
-        "ATK103",
-        "Hive0065",
-        "CHIMBORAZO",
-        "Spandex Tempest",
-        "Lace Tempest",
-        "DEV-0950",
-        "FIN11",
-        "MONTY SPIDER"
-      ],
-      "externalIds": {
-        "misp": "03c80674-35f8-4fe0-be2b-226ed0fcd69f",
-        "mitre": "G0092",
-        "malpedia": "TA505"
-      }
+      "role": "victim",
+      "ref": "ORG-00608",
+      "name": "INA Group"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01014",
+      "name": "TA505"
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "ina-group-2020"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2020-02-14",
-      "event": "At around 22:00 local time, Clop ransomware encrypts several of INA Group's backend servers."
-    },
-    {
-      "date": "2020-02-15",
-      "event": "INA confirms a cyberattack disrupted parts of its business and says fuel sales and payment processing continue normally."
-    },
-    {
-      "date": "2020-02-15",
-      "event": "Loyalty-card registration, invoice issuance, mobile-voucher sales, e-vignette issuance and gas-utility bill payments are disrupted."
-    },
-    {
-      "date": "2020-02-24",
-      "event": "INA continues remediation as researchers attribute the attack to the Clop strain associated with the TA505 group."
-    }
-  ],
   "references": [
     "https://securityaffairs.com/98203/malware/ina-group-ransomware-attack.html",
     "https://socprime.com/news/ransomware-attack-stymies-operations-of-ina-group/",
     "https://www.cybersecurity-help.cz/blog/957.html",
     "https://www.businessinsurance.com/article/20200224/STORY/912333193/Croatias-largest-oil-firm-suffers-cyber-attack"
   ],
-  "crosswalk": {
-    "cyberbreaches": "ina-group-2020"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "INA Group ransomware attack",
+      "summary": "Clop ransomware encrypted backend servers at INA Group, Croatia's largest oil company and petrol-station chain, knocking out invoicing, loyalty cards, e-vignettes, mobile vouchers and utility-bill payments while fuel sales continued.",
+      "body": "On the evening of **14 February 2020**, **INA Group** — Croatia's largest oil company and operator of its biggest petrol-station chain — was struck by a **ransomware attack** that encrypted several of its **backend IT servers**. INA is majority-influenced by Hungary's **MOL Group** and the **Croatian government** as its two largest shareholders.\n\n## What happened\n\nAt roughly **22:00 local time**, the **Clop ransomware** encrypted parts of INA's corporate infrastructure. Clop, first seen in 2019, was actively deployed against European organizations by the financially-motivated threat group **TA505**. The malware is known to disable security products — including Windows Defender — by altering registry values before it begins encrypting files.\n\nThe attack hit **back-office systems** rather than the point-of-sale terminals that handle fuel purchases. As a result, INA stressed that customers could still **buy fuel and pay** with cash, INA cards, and bank cards at its stations.\n\n## Impact\n\nThe encryption knocked out a range of customer-facing and administrative services:\n\n- **Loyalty-card** registration and use\n- **Invoice** issuance\n- **Mobile-phone voucher** sales\n- **Electronic vignette** (motorway toll sticker) issuance\n- **Gas-utility bill** payments\n\nINA said it was \"taking steps to remedy\" the disruption and worked to restore the affected systems. The company did not publicly confirm a ransom demand or whether any payment was made.\n\n## Why it matters\n\nThe INA incident was a prominent example of **ransomware striking critical energy infrastructure** in Central and Eastern Europe, and it illustrated a recurring lesson: even when **operational technology and payment rails stay online**, the loss of back-office IT — billing, loyalty, vouchers, statutory e-vignettes — degrades a national-scale service and erodes customer trust.\n\nIt also fit the broader **TA505 / Clop** campaign that targeted large European enterprises in 2019-2020, foreshadowing the group's later pivot to **data-theft-plus-extortion** tactics, most notably the mass exploitation of the MOVEit file-transfer tool in 2023. For Croatia, the attack on a strategically important, partly state-owned energy company sharpened government and industry attention on protecting essential services against ransomware.",
+      "timeline": [
+        {
+          "date": "2020-02-14",
+          "event": "At around 22:00 local time, Clop ransomware encrypts several of INA Group's backend servers."
+        },
+        {
+          "date": "2020-02-15",
+          "event": "INA confirms a cyberattack disrupted parts of its business and says fuel sales and payment processing continue normally."
+        },
+        {
+          "date": "2020-02-15",
+          "event": "Loyalty-card registration, invoice issuance, mobile-voucher sales, e-vignette issuance and gas-utility bill payments are disrupted."
+        },
+        {
+          "date": "2020-02-24",
+          "event": "INA continues remediation as researchers attribute the attack to the Clop strain associated with the TA505 group."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre INA Group",
+      "summary": "Le rançongiciel Clop a chiffré des serveurs dorsaux d'INA Group, la plus grande compagnie pétrolière et chaîne de stations-service de Croatie, paralysant la facturation, les cartes de fidélité, les vignettes électroniques, les recharges mobiles et le paiement des factures de gaz, tandis que la vente de carburant se poursuivait.",
+      "body": "Le soir du **14 février 2020**, **INA Group** — la plus grande compagnie pétrolière de Croatie et exploitant de sa plus importante chaîne de stations-service — a été frappé par une **attaque par rançongiciel** qui a chiffré plusieurs de ses **serveurs informatiques dorsaux**. INA est majoritairement influencé par le **groupe MOL** hongrois et le **gouvernement croate**, ses deux principaux actionnaires.\n\n## Ce qui s'est passé\n\nVers **22h00 heure locale**, le **rançongiciel Clop** a chiffré une partie de l'infrastructure d'entreprise d'INA. Clop, apparu pour la première fois en 2019, était activement déployé contre des organisations européennes par le groupe d'attaquants à motivation financière **TA505**. Le maliciel est connu pour désactiver les produits de sécurité — y compris Windows Defender — en modifiant des valeurs de registre avant de commencer à chiffrer les fichiers.\n\nL'attaque a touché les **systèmes administratifs** plutôt que les terminaux de point de vente qui gèrent les achats de carburant. En conséquence, INA a souligné que les clients pouvaient toujours **acheter du carburant et payer** en espèces, avec des cartes INA et des cartes bancaires dans ses stations.\n\n## Impact\n\nLe chiffrement a paralysé toute une série de services destinés aux clients et à l'administration :\n\n- L'enregistrement et l'utilisation des **cartes de fidélité**\n- L'émission des **factures**\n- La vente de **recharges téléphoniques mobiles**\n- L'émission des **vignettes électroniques** (autocollant de péage autoroutier)\n- Le paiement des **factures de gaz**\n\nINA a déclaré « prendre des mesures pour remédier » à la perturbation et a travaillé à rétablir les systèmes touchés. L'entreprise n'a pas confirmé publiquement de demande de rançon ni si un paiement avait été effectué.\n\n## Pourquoi c'est important\n\nL'incident INA a été un exemple marquant de **rançongiciel frappant une infrastructure énergétique critique** en Europe centrale et orientale, et il a illustré une leçon récurrente : même lorsque la **technologie opérationnelle et les circuits de paiement restent en ligne**, la perte de l'informatique administrative — facturation, fidélité, recharges, vignettes électroniques réglementaires — dégrade un service à l'échelle nationale et érode la confiance des clients.\n\nIl s'inscrivait également dans la campagne plus large **TA505 / Clop** qui visait de grandes entreprises européennes en 2019-2020, préfigurant le virage ultérieur du groupe vers des tactiques de **vol de données assorti d'extorsion**, notamment l'exploitation massive de l'outil de transfert de fichiers MOVEit en 2023. Pour la Croatie, l'attaque contre une compagnie énergétique stratégiquement importante et partiellement détenue par l'État a accru l'attention du gouvernement et de l'industrie sur la protection des services essentiels contre les rançongiciels.",
+      "timeline": [
+        {
+          "date": "2020-02-14",
+          "event": "Vers 22h00 heure locale, le rançongiciel Clop chiffre plusieurs serveurs dorsaux d'INA Group."
+        },
+        {
+          "date": "2020-02-15",
+          "event": "INA confirme qu'une cyberattaque a perturbé une partie de son activité et indique que la vente de carburant et le traitement des paiements se poursuivent normalement."
+        },
+        {
+          "date": "2020-02-15",
+          "event": "L'enregistrement des cartes de fidélité, l'émission des factures, la vente de recharges mobiles, l'émission des vignettes électroniques et le paiement des factures de gaz sont perturbés."
+        },
+        {
+          "date": "2020-02-24",
+          "event": "INA poursuit la remédiation tandis que les chercheurs attribuent l'attaque à la souche Clop associée au groupe TA505."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2020-02-14T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:02.444Z",
+  "updatedAt": "2026-11-30T20:59:01.541Z"
 }

@@ -1,147 +1,76 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00549",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00549",
   "state": "published",
-  "lang": "en",
-  "title": "Leak at Alan (via Almerys)",
-  "summary": "On 23 May 2026, French digital health insurer Alan warned members that a cyberattack on its third-party claims processor Almerys had exposed their personal data — names, dates of birth, social security numbers and insurance contract details — though payment, password and health data were spared.",
-  "dates": {
-    "disclosed": "2026-05-23",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2026-05-23T12:00:00.000Z",
-    "updated": "2026-11-28T10:30:54.980Z"
+  "source": {
+    "key": "cb:alan-2026-05-23-blf",
+    "hash": "a4d3be7b931c9a5535cd5bdc5f0f4317959e26e8791775fede4f74be74b4105b"
   },
-  "claim": null,
+  "eventKey": "chain:almerys-au-coeur-dune-fuite-massive-de-15-millions-de-numeros-de-securite-sociale",
+  "disclosedOn": "2026-05-23",
   "classification": {
-    "vector": "supply-chain",
+    "confidence": "confirmed",
     "impact": "data-theft",
-    "motive": "unknown",
+    "vector": "supply-chain",
+    "responseStatus": "contained",
     "causes": [
       "ICE-401"
-    ],
-    "confidence": "confirmed",
-    "actorType": "unknown",
-    "responseStatus": "contained"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2.6,
-    "base": 2.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 2.1,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      },
-      {
-        "party": "organisations",
-        "kind": "TRU",
-        "severity": 1
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "O",
-      "SP": "C"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:3/OB:L/OS:1/SB:N/SS:0/H:P-PRI3+O-TRU1/AS:C/AC:O/SP:C"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "special",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "rated": "PB:U/PS:3/OB:L/OS:1/SB:N/SS:0/H:P-PRI3+O-TRU1",
   "victim": {
-    "id": "ORG-03288",
     "name": "Alan",
-    "slug": "alan",
-    "sectors": [
-      "finance"
-    ],
-    "naics": [
-      "52"
-    ],
-    "countries": [
-      "FR"
-    ],
-    "sameEvent": [
-      "INC-2026-00540"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 43.2294,
+      "lng": 0.9402,
+      "city": "Alan, Saint-Gaudens"
+    }
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [
+  "parties": [
     {
-      "id": "ORG-03278",
+      "role": "victim",
+      "ref": "ORG-03288",
+      "name": "Alan"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-03278",
       "name": "Almerys",
-      "slug": "almerys"
+      "enriched": true
     }
   ],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [
-      "INC-2026-00540"
-    ],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-00540",
+      "createdAt": "2026-11-28T01:46:07.140Z"
+    }
+  ],
+  "crosswalk": {
+    "cyberbreaches": "alan-2026-05-23-blf"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [],
   "references": [
     "https://alan.com/fr-fr/blog/tout-alan/a/incident-securite-almerys",
     "https://next.ink/238995/alan-alerte-sur-une-fuite-de-donnees-chez-almerys-son-prestataire-de-tiers-payant/",
     "https://cybernews.com/security/almerys-french-healthcare-data-leak/",
     "https://www.leto.legal/news/almerys-fuite-donnees-tiers-payant-mutuelles-mai-2026"
   ],
-  "crosswalk": {
-    "cyberbreaches": "alan-2026-05-23-blf"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Leak at Alan (via Almerys)",
+      "summary": "On 23 May 2026, French digital health insurer Alan warned members that a cyberattack on its third-party claims processor Almerys had exposed their personal data — names, dates of birth, social security numbers and insurance contract details — though payment, password and health data were spared."
+    },
+    "fr": {
+      "title": "Fuite chez Alan (via Almerys)",
+      "summary": "Le 23 mai 2026, l'assureur santé numérique français Alan a alerté ses adhérents qu'une cyberattaque visant son prestataire de tiers-payant Almerys avait exposé leurs données personnelles — état civil, date de naissance, numéro de Sécurité sociale et informations de contrat — sans toucher aux données de paiement, mots de passe ni données de santé."
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-05-23T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:20.122Z",
+  "updatedAt": "2026-11-28T10:30:54.980Z"
 }

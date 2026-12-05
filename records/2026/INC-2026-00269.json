@@ -1,151 +1,71 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00269",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00269",
   "state": "published",
-  "lang": "en",
-  "title": "Leak at Musée des Arts et Métiers",
-  "summary": "Disclosed on 18 March 2026, the Musée des Arts et Métiers was caught up in the Vivaticket supply-chain ransomware breach, exposing online shop and ticketing customers' names, email addresses, account details and order history.",
-  "dates": {
-    "disclosed": "2026-03-18",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2026-03-18T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:43.946Z"
+  "source": {
+    "key": "cb:musee-des-arts-et-metier-2026-03-18-blf",
+    "hash": "447a4369e24313eea8dc0c7083ee3f3134e1e6e63932a6eb4db209e4ddaff749"
   },
-  "claim": null,
+  "eventKey": "chain:vivaticket",
+  "disclosedOn": "2026-03-18",
   "classification": {
-    "vector": "supply-chain",
+    "confidence": "reported",
     "impact": "extortion",
-    "motive": "unknown",
+    "vector": "supply-chain",
+    "responseStatus": "ongoing",
     "causes": [
       "ICE-401"
-    ],
-    "confidence": "reported",
-    "actorType": "unknown",
-    "responseStatus": "ongoing"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.3,
-    "base": 1.4,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 0.9,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      },
-      {
-        "party": "organisations",
-        "kind": "TRU",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "O",
-      "SP": "C"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:1/OB:M/OS:1/SB:N/SS:0/H:P-PRI1+O-TRU1/AS:R/AC:O/SP:C"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "basic",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "unknown"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "rated": "PB:U/PS:1/OB:M/OS:1/SB:N/SS:0/H:P-PRI1+O-TRU1",
   "victim": {
-    "id": "ORG-03020",
-    "name": "Musée des Arts et Métiers",
-    "slug": "musee-des-arts-et-metiers",
-    "sectors": [
-      "unknown"
-    ],
-    "naics": [],
-    "countries": [
-      "FR"
-    ],
-    "sameEvent": [
-      "INC-2026-00226",
-      "INC-2026-00227",
-      "INC-2026-00231",
-      "INC-2026-00255",
-      "INC-2026-00306"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "name": "Musée des Arts et Métiers"
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [
+  "parties": [
     {
-      "id": "ORG-03007",
+      "role": "victim",
+      "ref": "ORG-03020",
+      "name": "Musée des Arts et Métiers"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-03007",
       "name": "Vivaticket",
-      "slug": "vivaticket"
+      "enriched": true
     }
   ],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [
-      "INC-2026-00255"
-    ],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-00255",
+      "createdAt": "2026-11-28T01:46:06.876Z"
+    }
+  ],
+  "crosswalk": {
+    "cyberbreaches": "musee-des-arts-et-metier-2026-03-18-blf"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [],
   "references": [
     "https://actualitte.com/article/130017/usages-numeriques/cyberattaque-des-musees-et-institutions-culturelles-perturbes-dont-la-bnf",
     "https://www.lejournaldesarts.fr/actualites/une-cyberattaque-en-cours-touche-la-billetterie-de-plusieurs-musees-en-france-182637",
     "https://www.usine-digitale.fr/cybersecurite/vivaticket-touche-par-une-cyberattaque-les-systemes-de-billetterie-de-3500-organisations-exposes.Q4C5WKTCUNASFH46BXOMEP6UBQ.html",
     "https://cybernews.com/cybercrime/ransomware-attack-on-vivaticket-disrupts-louvre-and-major-european-museums/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "musee-des-arts-et-metier-2026-03-18-blf"
-  },
-  "veris": {
-    "action": [
-      "hacking",
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Leak at Musée des Arts et Métiers",
+      "summary": "Disclosed on 18 March 2026, the Musée des Arts et Métiers was caught up in the Vivaticket supply-chain ransomware breach, exposing online shop and ticketing customers' names, email addresses, account details and order history."
+    },
+    "fr": {
+      "title": "Fuite chez Musée des Arts et Métier",
+      "summary": "Révélée le 18 mars 2026, la fuite touchant le Musée des Arts et Métiers découle de la cyberattaque par rançongiciel du prestataire Vivaticket, exposant les nom, adresse e-mail, informations de compte et historique de commandes des clients de la billetterie et de la boutique en ligne."
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-03-18T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:11.693Z",
+  "updatedAt": "2026-11-30T21:00:43.946Z"
 }

@@ -1,156 +1,65 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2020-00105",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2020-00105",
   "state": "published",
-  "lang": "en",
-  "title": "Vastaamo psychotherapy data breach and patient extortion (Finland, 2020)",
-  "summary": "Records on approximately 33,000 patients of Finnish psychotherapy provider Vastaamo were stolen in 2018 from an unencrypted database with no root password. After failed company-extortion in October 2020, the attacker sent ransom demands to ~30,000 patients directly. Founder later acquitted; Aleksanteri Kivimäki convicted and sentenced to 6 years 3 months.",
-  "dates": {
-    "disclosed": "2020-10-21",
-    "occurred": "2018-11-01",
-    "confirmed": null,
-    "published": "2020-10-21T12:00:00.000Z",
-    "updated": "2026-11-28T01:36:33.279Z"
+  "source": {
+    "key": "cb:vastaamo-2020",
+    "hash": "9f404e3be28f11487bdcc23bd2b15cc213aa1f8930bd616979e76dd43ca57f0f"
   },
-  "claim": null,
+  "disclosedOn": "2020-10-21",
+  "occurredOn": "2018-11-01",
   "classification": {
-    "vector": "unknown",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "impact": "data-theft",
     "responseStatus": "contained"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 3.5,
-    "base": 3.9,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 3.5,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U",
-      "CO": "5"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:M/PS:3/OB:L/OS:U/SB:U/SS:U/H:P-PRI3/AS:R/AC:U/CO:5"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "special",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00526",
-    "name": "Vastaamo",
-    "slug": "vastaamo",
-    "sectors": [
-      "healthcare"
-    ],
-    "naics": [
-      "62"
-    ],
-    "countries": [
-      "FI"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00084",
-      "name": "Aleksanteri Kivimäki",
-      "slug": "aleksanteri-kivimaki"
-    }
+  "sectors": [
+    "healthcare"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "countries": [
+    "FI"
+  ],
+  "tags": [
+    "data-breach",
+    "extortion",
+    "healthcare",
+    "psychotherapy",
+    "gdpr",
+    "finland",
+    "patient-targeting",
+    "no-encryption"
+  ],
+  "figures": {
     "recordsAffected": 33000,
     "peopleAffected": 33000,
-    "countBasis": "stated",
     "lossUsd": 670000,
-    "ransomDemandedUsd": 530000,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "ransomDemandedUsd": 530000
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "victim": {
+    "name": "Vastaamo",
+    "hq": {
+      "lat": 60.1699,
+      "lng": 24.9384,
+      "city": "Helsinki, Finland"
+    }
+  },
+  "actorNames": [
+    "Aleksanteri Kivimäki"
+  ],
+  "parties": [
     {
-      "date": "2018-11",
-      "event": "Vastaamo's patient database — unencrypted, root account without a password — is accessed and downloaded. The breach goes undetected for two years."
+      "role": "victim",
+      "ref": "ORG-00526",
+      "name": "Vastaamo"
     },
     {
-      "date": "2020-09",
-      "event": "Attacker contacts Vastaamo demanding 40 BTC (~€450,000) and threatens to publish patient records."
-    },
-    {
-      "date": "2020-10-21",
-      "event": "Vastaamo publicly discloses the breach: ~33,000 patient records stolen, including therapy notes."
-    },
-    {
-      "date": "2020-10 — ",
-      "event": "After company-level extortion fails, the attacker emails ransom demands directly to ~30,000 individual patients, threatening to publish their therapy notes."
-    },
-    {
-      "date": "2021-02",
-      "event": "Vastaamo files for bankruptcy."
-    },
-    {
-      "date": "2021-12",
-      "event": "Finnish Data Protection Authority fines Vastaamo €608,000 for GDPR violations."
-    },
-    {
-      "date": "2022-10-28",
-      "event": "Finland's National Bureau of Investigation names 25-year-old Aleksanteri Kivimäki as the suspect."
-    },
-    {
-      "date": "2023-04",
-      "event": "Former CEO Ville Tapio receives a 3-month suspended sentence for the GDPR-related criminal failures."
-    },
-    {
-      "date": "2024-04-30",
-      "event": "Aleksanteri Kivimäki is convicted on charges including aggravated data breach and over 21,000 counts of extortion; sentenced to 6 years 3 months."
-    },
-    {
-      "date": "2025-12",
-      "event": "Helsinki Court of Appeal unanimously acquits former CEO Ville Tapio, finding insufficient evidence of the gross negligence required for criminal liability."
+      "role": "actor",
+      "ref": "ACT-00084",
+      "name": "Aleksanteri Kivimäki"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "vastaamo-2020"
+  },
   "references": [
     "https://en.wikipedia.org/wiki/Vastaamo_data_breach",
     "https://krebsonsecurity.com/2024/04/man-who-mass-extorted-psychotherapy-patients-gets-six-years/",
@@ -158,20 +67,103 @@
     "https://www.helsinkitimes.fi/finland/finland-news/domestic/27889-kivimaeki-walks-free-during-appeal-over-vastaamo-data-breach.html",
     "https://www.nelsonslaw.co.uk/when-confidentiality-fails-lessons-from-the-vastaamo-therapy-records-scandal/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "vastaamo-2020"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Vastaamo psychotherapy data breach and patient extortion (Finland, 2020)",
+      "summary": "Records on approximately 33,000 patients of Finnish psychotherapy provider Vastaamo were stolen in 2018 from an unencrypted database with no root password. After failed company-extortion in October 2020, the attacker sent ransom demands to ~30,000 patients directly. Founder later acquitted; Aleksanteri Kivimäki convicted and sentenced to 6 years 3 months.",
+      "body": "The **Vastaamo** breach is the largest criminal case in Finland's history and the most severe example yet of **mass extortion of individual patients** following a healthcare data breach. Records on approximately **33,000 patients** — including notes from therapy sessions — were stolen in 2018 from a database with no encryption and a root account that had no password. After company-extortion failed in October 2020, the attacker emailed ransom demands **directly to the patients**.\n\n## What happened\n\nVastaamo was a private psychotherapy provider operating clinics across Finland. In **November 2018**, an attacker accessed the patient database. The data was **unencrypted**, the system root account had **no password**. The records included extensive **therapy notes** — the kind of intimate, identifying detail that mental-health treatment requires.\n\nThe breach went undetected for two years. In **September 2020**, the attacker contacted Vastaamo demanding **40 BTC** (~€450,000) and threatening publication. Vastaamo did not pay. On **21 October 2020**, the company publicly disclosed the breach.\n\nThe attacker then escalated unusually. Rather than dump the data, they **emailed ransom demands directly to the patients themselves** — approximately **30,000 individual extortion attempts** — threatening to publish each person's therapy notes. This was an order-of-magnitude escalation of healthcare-data extortion tactics and caused widespread distress across Finland.\n\nVastaamo filed for bankruptcy in **February 2021**. The Finnish Data Protection Authority fined the company **€608,000** for GDPR violations in **December 2021**. In **October 2022**, Finland's National Bureau of Investigation named **Aleksanteri Kivimäki**, 25, as the suspect. In **April 2024**, he was convicted on the aggravated data breach charge plus **over 21,000 counts of extortion** and sentenced to **6 years 3 months** in prison.\n\nThe case against former CEO **Ville Tapio** for the underlying GDPR-related negligence ended differently: a 3-month suspended sentence at first instance, then a unanimous acquittal on appeal in **December 2025**.\n\n## Impact\n\n- ~**33,000 patients** had therapy notes and identifying data stolen.\n- **~30,000 individual extortion emails** sent to patients directly.\n- Vastaamo bankrupt; €608,000 GDPR fine.\n- Aleksanteri Kivimäki convicted (21,000+ counts) and sentenced to 6 years 3 months.\n- Former CEO acquitted on appeal.\n\n## Why it matters\n\nVastaamo is the case that changed how regulators and clinicians think about **mental-health data protection**. The attacker's choice to extort individual patients — by threatening to expose what they had told their therapist — was a deliberate escalation of healthcare data extortion tactics. The criminal case against the former CEO, even after acquittal, has been studied across Europe as a stress test for GDPR's individual-criminal-liability provisions.",
+      "timeline": [
+        {
+          "date": "2018-11",
+          "event": "Vastaamo's patient database — unencrypted, root account without a password — is accessed and downloaded. The breach goes undetected for two years."
+        },
+        {
+          "date": "2020-09",
+          "event": "Attacker contacts Vastaamo demanding 40 BTC (~€450,000) and threatens to publish patient records."
+        },
+        {
+          "date": "2020-10-21",
+          "event": "Vastaamo publicly discloses the breach: ~33,000 patient records stolen, including therapy notes."
+        },
+        {
+          "date": "2020-10 — ",
+          "event": "After company-level extortion fails, the attacker emails ransom demands directly to ~30,000 individual patients, threatening to publish their therapy notes."
+        },
+        {
+          "date": "2021-02",
+          "event": "Vastaamo files for bankruptcy."
+        },
+        {
+          "date": "2021-12",
+          "event": "Finnish Data Protection Authority fines Vastaamo €608,000 for GDPR violations."
+        },
+        {
+          "date": "2022-10-28",
+          "event": "Finland's National Bureau of Investigation names 25-year-old Aleksanteri Kivimäki as the suspect."
+        },
+        {
+          "date": "2023-04",
+          "event": "Former CEO Ville Tapio receives a 3-month suspended sentence for the GDPR-related criminal failures."
+        },
+        {
+          "date": "2024-04-30",
+          "event": "Aleksanteri Kivimäki is convicted on charges including aggravated data breach and over 21,000 counts of extortion; sentenced to 6 years 3 months."
+        },
+        {
+          "date": "2025-12",
+          "event": "Helsinki Court of Appeal unanimously acquits former CEO Ville Tapio, finding insufficient evidence of the gross negligence required for criminal liability."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Fuite de données et extorsion des patients de Vastaamo (Finlande, 2020)",
+      "summary": "Les dossiers d'environ 33 000 patients du prestataire finlandais de psychothérapie Vastaamo ont été dérobés en 2018 dans une base de données non chiffrée dépourvue de mot de passe root. Après l'échec de l'extorsion de l'entreprise en octobre 2020, l'attaquant a adressé des demandes de rançon directement à environ 30 000 patients. Le fondateur a finalement été acquitté ; Aleksanteri Kivimäki a été condamné à 6 ans et 3 mois de prison.",
+      "body": "L'affaire **Vastaamo** est la plus grande affaire criminelle de l'histoire finlandaise et l'exemple le plus grave à ce jour d'**extorsion de masse de patients individuels** à la suite d'une fuite de données de santé. Les dossiers d'environ **33 000 patients** — y compris les notes prises lors des séances de thérapie — ont été dérobés en 2018 dans une base de données sans chiffrement, dont le compte root n'avait pas de mot de passe. Après l'échec de l'extorsion de l'entreprise en octobre 2020, l'attaquant a envoyé par courriel des demandes de rançon **directement aux patients**.\n\n## Ce qui s'est passé\n\nVastaamo était un prestataire privé de psychothérapie exploitant des cliniques à travers la Finlande. En **novembre 2018**, un attaquant a accédé à la base de données patients. Les données étaient **non chiffrées**, le compte root du système n'avait **aucun mot de passe**. Les dossiers comprenaient des **notes de thérapie** détaillées — le type d'informations intimes et identifiantes que le traitement en santé mentale exige.\n\nLa fuite est passée inaperçue pendant deux ans. En **septembre 2020**, l'attaquant a contacté Vastaamo en exigeant **40 BTC** (~450 000 €) et en menaçant de publier les données. Vastaamo n'a pas payé. Le **21 octobre 2020**, l'entreprise a divulgué publiquement la fuite.\n\nL'attaquant a alors fait une escalade inhabituelle. Plutôt que de divulguer les données, il a **envoyé par courriel des demandes de rançon directement aux patients eux-mêmes** — environ **30 000 tentatives d'extorsion individuelles** — menaçant de publier les notes de thérapie de chaque personne. C'était une escalade d'un ordre de grandeur des tactiques d'extorsion de données de santé et a causé une détresse généralisée en Finlande.\n\nVastaamo s'est déclarée en faillite en **février 2021**. L'Autorité finlandaise de protection des données a infligé à l'entreprise une amende de **608 000 €** pour violations du RGPD en **décembre 2021**. En **octobre 2022**, le Bureau national d'enquête finlandais a désigné **Aleksanteri Kivimäki**, 25 ans, comme suspect. En **avril 2024**, il a été reconnu coupable de la violation aggravée de données et de **plus de 21 000 chefs d'extorsion**, et condamné à **6 ans et 3 mois** de prison.\n\nL'affaire contre l'ancien PDG **Ville Tapio** pour la négligence sous-jacente liée au RGPD s'est terminée différemment : trois mois de prison avec sursis en première instance, puis un acquittement unanime en appel en **décembre 2025**.\n\n## Impact\n\n- Environ **33 000 patients** ont eu leurs notes de thérapie et leurs données identifiantes dérobées.\n- Environ **30 000 courriels d'extorsion individuels** envoyés directement aux patients.\n- Vastaamo en faillite ; amende RGPD de 608 000 €.\n- Aleksanteri Kivimäki condamné (plus de 21 000 chefs d'accusation) à 6 ans et 3 mois de prison.\n- Ancien PDG acquitté en appel.\n\n## Pourquoi cela compte\n\nVastaamo est l'affaire qui a changé la manière dont les régulateurs et les cliniciens conçoivent la **protection des données de santé mentale**. Le choix de l'attaquant d'extorquer des patients individuels — en menaçant de révéler ce qu'ils avaient confié à leur thérapeute — était une escalade délibérée des tactiques d'extorsion de données de santé. L'affaire pénale contre l'ancien PDG, même après acquittement, a été étudiée dans toute l'Europe comme un test de résistance des dispositions de responsabilité pénale individuelle du RGPD.",
+      "timeline": [
+        {
+          "date": "2018-11",
+          "event": "La base de données patients de Vastaamo — non chiffrée, compte root sans mot de passe — est consultée et téléchargée. La fuite passe inaperçue pendant deux ans."
+        },
+        {
+          "date": "2020-09",
+          "event": "L'attaquant contacte Vastaamo en exigeant 40 BTC (~450 000 €) et menace de publier les dossiers patients."
+        },
+        {
+          "date": "2020-10-21",
+          "event": "Vastaamo divulgue publiquement la fuite : environ 33 000 dossiers patients dérobés, notes de thérapie comprises."
+        },
+        {
+          "date": "2020-10 — ",
+          "event": "Après l'échec de l'extorsion au niveau de l'entreprise, l'attaquant envoie par courriel des demandes de rançon directement à environ 30 000 patients individuels, menaçant de publier leurs notes de thérapie."
+        },
+        {
+          "date": "2021-02",
+          "event": "Vastaamo se déclare en faillite."
+        },
+        {
+          "date": "2021-12",
+          "event": "L'Autorité finlandaise de protection des données inflige à Vastaamo une amende de 608 000 € pour violations du RGPD."
+        },
+        {
+          "date": "2022-10-28",
+          "event": "Le Bureau national d'enquête finlandais désigne Aleksanteri Kivimäki, 25 ans, comme suspect."
+        },
+        {
+          "date": "2023-04",
+          "event": "L'ancien PDG Ville Tapio est condamné à trois mois de prison avec sursis pour les manquements criminels liés au RGPD."
+        },
+        {
+          "date": "2024-04-30",
+          "event": "Aleksanteri Kivimäki est reconnu coupable, notamment de violation aggravée de données et de plus de 21 000 chefs d'extorsion ; il est condamné à 6 ans et 3 mois de prison."
+        },
+        {
+          "date": "2025-12",
+          "event": "La Cour d'appel d'Helsinki acquitte à l'unanimité l'ancien PDG Ville Tapio, estimant que les preuves de la négligence grave requise pour engager la responsabilité pénale sont insuffisantes."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2020-10-21T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:04.478Z",
+  "updatedAt": "2026-11-28T01:36:33.279Z"
 }

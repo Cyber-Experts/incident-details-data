@@ -1,141 +1,92 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00612",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00612",
   "state": "published",
-  "lang": "en",
-  "title": "KDDI email-platform breach exposes up to 14.2 million ISP logins",
-  "summary": "A flaw in third-party software let attackers breach the shared email platform KDDI operates for six Japanese ISPs, potentially exposing up to 14.22 million email addresses and passwords.",
-  "dates": {
-    "disclosed": "2026-06-24",
-    "occurred": "2026-06-17",
-    "confirmed": null,
-    "published": "2026-06-24T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:56.435Z"
+  "source": {
+    "key": "cb:kddi-2026-06-24",
+    "hash": "378ef64b45b29f9ac747cea64185488e7ca9409981765c00929fc89bea64e6b0"
   },
-  "claim": null,
+  "disclosedOn": "2026-06-24",
+  "occurredOn": "2026-06-17",
   "classification": {
-    "vector": "vulnerability-exploit",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit",
     "responseStatus": "contained"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 4,
-    "base": 4.4,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 3.8,
-      "organisations": 0.9,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 2
-      },
-      {
-        "party": "organisations",
-        "kind": "TRU",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:V/PS:2/OB:M/OS:1/SB:N/SS:0/H:P-PRI2+O-TRU1/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "credentials",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-03348",
-    "name": "KDDI Corporation",
-    "slug": "kddi-corporation",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "JP"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "tags": [
+    "data-breach",
+    "kddi",
+    "telecom",
+    "isp",
+    "email"
+  ],
+  "figures": {
     "recordsAffected": 14220000,
-    "peopleAffected": 14220000,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "peopleAffected": 14220000
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:V/PS:2/OB:M/OS:1/SB:N/SS:0/H:P-PRI2+O-TRU1",
+  "victim": {
+    "name": "KDDI Corporation",
+    "hq": {
+      "lat": 35.7012,
+      "lng": 139.7449,
+      "city": "Tokyo"
+    }
+  },
+  "parties": [
     {
-      "date": "2026-06-17",
-      "event": "KDDI detects unauthorised access to an email system it provides to multiple internet service providers."
-    },
-    {
-      "date": "2026-06-24",
-      "event": "KDDI publicly discloses the breach, warning that up to 14.22 million email addresses and passwords may have been exposed across six ISPs."
+      "role": "victim",
+      "ref": "ORG-03348",
+      "name": "KDDI Corporation"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "kddi-2026-06-24"
+  },
   "references": [
     "https://www.bleepingcomputer.com/news/security/data-breach-exposes-up-to-142-million-email-logins-at-six-isps/",
     "https://securityaffairs.com/194387/data-breach/kddi-data-breach-impacts-up-to-14-2-million-email-accounts-at-six-isps.html",
     "https://www.japantimes.co.jp/business/2026/06/24/companies/kddi-data-breach-cyberattack/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "kddi-2026-06-24"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "KDDI email-platform breach exposes up to 14.2 million ISP logins",
+      "summary": "A flaw in third-party software let attackers breach the shared email platform KDDI operates for six Japanese ISPs, potentially exposing up to 14.22 million email addresses and passwords.",
+      "body": "On **24 June 2026**, Japanese telecommunications giant **KDDI Corporation** disclosed a data breach affecting a **shared email platform** it operates on behalf of several internet service providers, warning that up to **14.22 million email addresses and passwords** may have been exposed. The company said it had **detected the unauthorised access on 17 June 2026** and moved to secure the affected system.\n\nThe breach is notable for its **blast radius across shared infrastructure**: because KDDI runs the same email back end for multiple ISPs, a single intrusion put credentials from six different providers at risk simultaneously.\n\n## What happened\n\nKDDI's investigation found that the attacker **exploited a vulnerability in third-party software** integrated into the email system, gaining unauthorised access to information associated with user mailboxes. The data potentially exposed includes the **email addresses and passwords** needed to operate accounts created across the affected services.\n\nThe maximum exposure figure of **14.22 million records** is an upper bound that includes **inactive accounts and users who had previously closed their services**, so the number of currently active customers affected is likely lower.\n\n## Affected providers\n\nThe email services run through KDDI's platform span six internet service providers, including:\n\n- **STNet**\n- **KDDI Web Communications**\n- **J:COM**\n- **Chubu Telecommunications**\n- **Nifty**\n- **Biglobe**\n\n## Response\n\nKDDI said it **immediately modified the affected system** and deployed protective measures after identifying the entry point the attacker had used. The company urged potentially affected users to remain alert for follow-on phishing and to change their passwords.\n\n## Why it matters\n\nThe incident underlines the **concentration risk of shared back-end infrastructure** in the telecom and ISP sector: consolidating email hosting across many consumer-facing brands is efficient, but it means a single exploited dependency can cascade into one of the largest credential exposures of the year. Exposed email/password pairs are especially damaging because they fuel **credential-stuffing** attacks against unrelated services where customers reuse the same passwords.",
+      "timeline": [
+        {
+          "date": "2026-06-17",
+          "event": "KDDI detects unauthorised access to an email system it provides to multiple internet service providers."
+        },
+        {
+          "date": "2026-06-24",
+          "event": "KDDI publicly discloses the breach, warning that up to 14.22 million email addresses and passwords may have been exposed across six ISPs."
+        }
+      ]
+    },
+    "fr": {
+      "title": "La violation de la plateforme e-mail de KDDI expose jusqu'à 14,2 millions d'identifiants de FAI",
+      "summary": "Une faille dans un logiciel tiers a permis de compromettre la plateforme e-mail mutualisée que KDDI exploite pour six FAI japonais, exposant jusqu'à 14,22 millions d'identifiants e-mail.",
+      "body": "Le **24 juin 2026**, le géant japonais des télécommunications **KDDI Corporation** a divulgué une violation de données touchant une **plateforme e-mail mutualisée** qu'elle exploite pour le compte de plusieurs fournisseurs d'accès à Internet, avertissant que jusqu'à **14,22 millions d'adresses e-mail et de mots de passe** pourraient avoir été exposés. L'entreprise a indiqué avoir **détecté l'accès non autorisé le 17 juin 2026** et avoir agi pour sécuriser le système concerné.\n\nLa violation se distingue par son **rayon d'impact sur une infrastructure mutualisée** : comme KDDI exploite le même back-end de messagerie pour plusieurs FAI, une seule intrusion a mis simultanément en danger les identifiants de six fournisseurs différents.\n\n## Ce qui s'est passé\n\nL'enquête de KDDI a établi que l'attaquant avait **exploité une vulnérabilité dans un logiciel tiers** intégré au système de messagerie, obtenant un accès non autorisé aux informations associées aux boîtes aux lettres des utilisateurs. Les données potentiellement exposées comprennent les **adresses e-mail et les mots de passe** nécessaires à l'exploitation des comptes créés sur les services concernés.\n\nLe chiffre d'exposition maximale de **14,22 millions d'enregistrements** est une borne supérieure qui inclut les **comptes inactifs et les utilisateurs ayant précédemment résilié leurs services** ; le nombre de clients actuellement actifs touchés est donc probablement inférieur.\n\n## Fournisseurs concernés\n\nLes services de messagerie exploités via la plateforme de KDDI couvrent six fournisseurs d'accès à Internet, dont :\n\n- **STNet**\n- **KDDI Web Communications**\n- **J:COM**\n- **Chubu Telecommunications**\n- **Nifty**\n- **Biglobe**\n\n## Réponse\n\nKDDI a indiqué avoir **immédiatement modifié le système concerné** et déployé des mesures de protection après avoir identifié le point d'entrée utilisé par l'attaquant. L'entreprise a invité les utilisateurs potentiellement touchés à rester vigilants face aux campagnes d'hameçonnage consécutives et à changer leurs mots de passe.\n\n## Pourquoi c'est important\n\nL'incident souligne le **risque de concentration des infrastructures back-end mutualisées** dans le secteur des télécoms et des FAI : regrouper l'hébergement de messagerie pour de nombreuses marques grand public est efficace, mais cela signifie qu'une seule dépendance exploitée peut se propager en l'une des plus importantes expositions d'identifiants de l'année. Les couples adresse e-mail / mot de passe exposés sont particulièrement dommageables car ils alimentent les attaques par **bourrage d'identifiants** contre des services sans rapport, lorsque les clients réutilisent les mêmes mots de passe.",
+      "timeline": [
+        {
+          "date": "2026-06-17",
+          "event": "KDDI détecte un accès non autorisé à un système de messagerie qu'elle fournit à plusieurs fournisseurs d'accès à Internet."
+        },
+        {
+          "date": "2026-06-24",
+          "event": "KDDI divulgue publiquement la violation, avertissant que jusqu'à 14,22 millions d'adresses e-mail et de mots de passe pourraient avoir été exposés chez six FAI."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-06-24T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:21.008Z",
+  "updatedAt": "2026-11-30T21:00:56.435Z"
 }

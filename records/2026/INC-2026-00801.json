@@ -1,151 +1,100 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00801",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00801",
   "state": "published",
-  "lang": "en",
-  "title": "Refrigeration cyberattack reaches French blood service through supplier",
-  "summary": "A compromised refrigeration supplier let attackers raise the temperature of cold-storage rooms at three French Blood Establishment sites, though the agency said no blood products were lost.",
-  "dates": {
-    "disclosed": "2026-11-03",
-    "occurred": "2026-11-02",
-    "confirmed": null,
-    "published": "2026-11-03T12:00:00.000Z",
-    "updated": "2026-11-28T01:38:06.611Z"
+  "source": {
+    "key": "cb:french-blood-establishment-2026-11-03",
+    "hash": "3ae0be173e6790ea8457674743f6aaad1c062931b45b4f5825546f7c880fc325"
   },
-  "claim": null,
+  "eventKey": "chain:origin-coolworld-rentals",
+  "disclosedOn": "2026-11-03",
+  "occurredOn": "2026-11-02",
   "classification": {
-    "vector": "unknown",
-    "impact": "unknown",
-    "motive": "unknown",
+    "confidence": "reported",
+    "responseStatus": "contained",
     "causes": [
       "ICE-401"
-    ],
-    "confidence": "reported",
-    "actorType": "unknown",
-    "responseStatus": "contained"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.3,
-    "base": 1.4,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 1.4,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "SEC",
-        "severity": 2
-      },
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "O",
-      "SP": "C"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:N/PS:0/OB:L/OS:2/SB:N/SS:0/H:O-SEC2+O-FUN1/AS:R/AC:O/SP:C"
-  },
-  "harm": {
-    "data": null,
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "tags": [
+    "healthcare",
+    "operational-technology",
+    "ics",
+    "refrigeration",
+    "supply-chain",
+    "sabotage",
+    "france",
+    "critical-infrastructure",
+    "blood-supply"
+  ],
+  "rated": "PB:N/PS:0/OB:L/OS:2/SB:N/SS:0/H:O-SEC2+O-FUN1",
   "victim": {
-    "id": "ORG-03532",
-    "name": "French Blood Establishment",
-    "slug": "french-blood-establishment",
-    "sectors": [
-      "healthcare"
-    ],
-    "naics": [
-      "62"
-    ],
-    "countries": [
-      "FR"
-    ],
-    "sameEvent": [
-      "INC-2026-00865"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "name": "French Blood Establishment"
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [
+  "parties": [
     {
-      "id": "ORG-03823",
-      "name": "Coolworld Rentals",
-      "slug": "coolworld-rentals"
-    }
-  ],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [
-      "INC-2026-00865"
-    ],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2026-11-02",
-      "event": "Attackers raise temperature and defrost thresholds in cold-storage chambers at three EFS facilities via compromised remote-monitoring software at refrigeration supplier Coolworld; EFS alarms detect the change quickly."
+      "role": "victim",
+      "ref": "ORG-03532",
+      "name": "French Blood Establishment"
     },
     {
-      "date": "2026-11-03",
-      "event": "EFS says its technical teams are working with France's cybersecurity agency ANSSI and the Ministry of Health, and that it has strengthened monitoring of refrigeration equipment and temperatures."
+      "role": "third-party",
+      "ref": "ORG-03823",
+      "name": "Coolworld Rentals",
+      "enriched": true
     }
   ],
-  "references": [
-    "https://www.bleepingcomputer.com/news/security/cyberattack-disrupts-blood-storage-refrigeration-systems-in-france/"
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-00865",
+      "createdAt": "2026-11-28T09:47:20.479Z"
+    }
   ],
   "crosswalk": {
     "cyberbreaches": "french-blood-establishment-2026-11-03"
   },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "references": [
+    "https://www.bleepingcomputer.com/news/security/cyberattack-disrupts-blood-storage-refrigeration-systems-in-france/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Refrigeration cyberattack reaches French blood service through supplier",
+      "summary": "A compromised refrigeration supplier let attackers raise the temperature of cold-storage rooms at three French Blood Establishment sites, though the agency said no blood products were lost.",
+      "body": "On **2 November 2026**, the **French Blood Establishment (EFS)** — the public body that collects, processes and distributes blood across France — was caught up in the wave of refrigeration-system cyberattacks sweeping Europe, when intruders raised the temperature and defrost settings of cold-storage chambers at three of its facilities. EFS was not targeted directly; the attack reached it through a compromised refrigeration equipment supplier, underscoring how operational-technology sabotage can strike critical health services by way of the vendors that maintain their cold chains.\n\n## How the attack reached EFS\n\nEuropean refrigeration provider Coolworld Rentals confirmed that a cybersecurity incident involving its remote-monitoring software had affected a limited number of its units, and said the attackers had exploited a vulnerability in a third-party component outside its direct control. Through that access, intruders pushed the temperature and defrost thresholds in EFS cold-storage rooms to extremely high levels. EFS's own monitoring and alarm systems flagged the change quickly, and staff either repaired the affected equipment or moved stock to other refrigeration facilities before it could spoil.\n\n## A wider wave of refrigeration sabotage\n\nThe EFS incident is the latest in a string of attacks on internet-reachable refrigeration controls across Europe. In October 2026, sabotage disrupted an estimated 250 to 350 French supermarkets after attackers compromised ageing controller software and remotely forced units into defrost, spoiling food. A second wave in early November hit more than 115 stores across Belgium, the Netherlands, Sweden, Luxembourg, Ireland, Finland and Estonia, which a Belgian refrigeration vendor said exploited the same weakness. The spread from grocery chains to a national blood service marked an escalation from commercial losses toward critical health infrastructure.\n\n## Response and impact\n\nEFS said on **3 November 2026** that its technical teams were working with France's cybersecurity agency ANSSI and the Ministry of Health, and that it had strengthened monitoring of its refrigeration equipment and temperatures. Crucially, the agency reported that \"no health impact has been identified, and no loss of blood products has been reported\": plasma bags destined for transfusion and plasma used to manufacture medicines were transferred or secured, and blood collection and distribution continued without interruption. No group claimed responsibility, and investigators did not say whether the EFS intrusion was linked to the supermarket campaigns or used the same underlying flaw.",
+      "timeline": [
+        {
+          "date": "2026-11-02",
+          "event": "Attackers raise temperature and defrost thresholds in cold-storage chambers at three EFS facilities via compromised remote-monitoring software at refrigeration supplier Coolworld; EFS alarms detect the change quickly."
+        },
+        {
+          "date": "2026-11-03",
+          "event": "EFS says its technical teams are working with France's cybersecurity agency ANSSI and the Ministry of Health, and that it has strengthened monitoring of refrigeration equipment and temperatures."
+        }
+      ]
+    },
+    "fr": {
+      "title": "La cyberattaque contre la réfrigération atteint le service du sang français via un fournisseur",
+      "summary": "Un fournisseur de réfrigération compromis a permis à des attaquants de réchauffer les chambres froides de trois sites de l'Établissement français du sang, sans perte de produits sanguins.",
+      "body": "Le **2 novembre 2026**, l'**Établissement français du sang (EFS)** — l'organisme public qui collecte, prépare et distribue le sang en France — a été pris dans la vague de cyberattaques contre les systèmes de réfrigération qui touche l'Europe, lorsque des intrus ont relevé les réglages de température et de dégivrage des chambres froides de trois de ses sites. L'EFS n'a pas été visé directement ; l'attaque l'a atteint par l'intermédiaire d'un fournisseur d'équipements de réfrigération compromis, soulignant comment le sabotage de systèmes industriels peut frapper des services de santé critiques via les prestataires qui entretiennent leurs chaînes du froid.\n\n## Comment l'attaque a atteint l'EFS\n\nLe fournisseur européen de réfrigération Coolworld Rentals a confirmé qu'un incident de cybersécurité impliquant son logiciel de télésurveillance avait affecté un nombre limité de ses unités, et a indiqué que les attaquants avaient exploité une vulnérabilité dans un composant tiers hors de son contrôle direct. Grâce à cet accès, les intrus ont porté les seuils de température et de dégivrage des chambres froides de l'EFS à des niveaux extrêmement élevés. Les propres systèmes de surveillance et d'alarme de l'EFS ont rapidement signalé le changement, et le personnel a soit réparé les équipements concernés, soit déplacé les stocks vers d'autres installations de réfrigération avant qu'ils ne s'altèrent.\n\n## Une vague plus large de sabotage de la réfrigération\n\nL'incident de l'EFS est le dernier d'une série d'attaques contre des systèmes de réfrigération accessibles depuis internet à travers l'Europe. En octobre 2026, un sabotage a perturbé entre 250 et 350 supermarchés français après que des attaquants ont compromis un logiciel de contrôleur vieillissant et forcé à distance les unités en mode dégivrage, gâchant des denrées. Une deuxième vague, début novembre, a touché plus de 115 magasins en Belgique, aux Pays-Bas, en Suède, au Luxembourg, en Irlande, en Finlande et en Estonie, qui, selon un fournisseur belge de réfrigération, exploitait la même faiblesse. Le passage des chaînes de distribution à un service national du sang a marqué une escalade, des pertes commerciales vers les infrastructures de santé critiques.\n\n## Réponse et impact\n\nL'EFS a indiqué le **3 novembre 2026** que ses équipes techniques travaillaient avec l'agence française de cybersécurité ANSSI et le ministère de la Santé, et qu'elle avait renforcé la surveillance de ses équipements de réfrigération et des températures. Fait essentiel, l'agence a signalé qu'« aucun impact sanitaire n'a été identifié et aucune perte de produits sanguins n'a été constatée » : les poches de plasma destinées à la transfusion et le plasma utilisé pour fabriquer des médicaments ont été transférés ou sécurisés, et la collecte et la distribution du sang se sont poursuivies sans interruption. Aucun groupe n'a revendiqué l'attaque, et les enquêteurs n'ont pas précisé si l'intrusion de l'EFS était liée aux campagnes contre les supermarchés ni si elle exploitait la même faille sous-jacente.",
+      "timeline": [
+        {
+          "date": "2026-11-02",
+          "event": "Des attaquants relèvent les seuils de température et de dégivrage des chambres froides de trois sites de l'EFS via le logiciel de télésurveillance compromis du fournisseur de réfrigération Coolworld ; les alarmes de l'EFS détectent rapidement le changement."
+        },
+        {
+          "date": "2026-11-03",
+          "event": "L'EFS indique que ses équipes techniques travaillent avec l'agence française de cybersécurité ANSSI et le ministère de la Santé, et qu'elle a renforcé la surveillance de ses équipements de réfrigération et des températures."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-11-03T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:26.146Z",
+  "updatedAt": "2026-11-28T01:38:06.611Z"
 }

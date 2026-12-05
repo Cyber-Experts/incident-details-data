@@ -1,126 +1,47 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00595",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00595",
   "state": "published",
-  "lang": "en",
-  "title": "FortiBleed: leaked dataset exposes VPN credentials for ~74,000 Fortinet firewalls",
-  "summary": "A dataset dubbed FortiBleed exposed valid Fortinet FortiGate VPN credentials — including plaintext passwords — for 73,932 firewall URLs across 194 countries, the product of a Russian-speaking crew that reused passwords from earlier breaches and infostealer logs rather than any new Fortinet vulnerability.",
-  "dates": {
-    "disclosed": "2026-06-17",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2026-06-17T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:55.722Z"
+  "source": {
+    "key": "cb:fortibleed-fortinet-credential-leak-2026-06-17",
+    "hash": "6a3b49c18e2bbc9cf864d50c17eb1ade56ae51eb45c304bd7c315f155f4f7540"
   },
-  "claim": null,
+  "disclosedOn": "2026-06-17",
   "classification": {
-    "vector": "credential-abuse",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "impact": "data-theft",
+    "vector": "credential-abuse",
     "responseStatus": "ongoing"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 3.4,
-    "base": 3.8,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 2.3,
-      "organisations": 2,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 2
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:M/PS:2/OB:X/OS:U/SB:U/SS:U/H:P-PRI2/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "credentials",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "information",
+    "utilities",
+    "manufacturing"
+  ],
+  "countries": [
+    "US",
+    "KR",
+    "TW",
+    "DE",
+    "JP",
+    "CN"
+  ],
+  "tags": [
+    "credential-stuffing",
+    "credential-reuse",
+    "fortinet",
+    "fortigate",
+    "vpn",
+    "infostealer",
+    "brute-force"
+  ],
+  "rated": "PB:M/PS:2/OB:X/OS:U/SB:U/SS:U/H:P-PRI2",
   "victim": {
     "name": "Organizations running Fortinet FortiGate firewalls worldwide",
-    "kind": "group",
-    "slug": null,
-    "sectors": [
-      "information",
-      "utilities",
-      "manufacturing"
-    ],
-    "naics": [
-      "51",
-      "22",
-      "31-33"
-    ],
-    "countries": [
-      "US",
-      "KR",
-      "TW",
-      "DE",
-      "JP",
-      "CN"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "kind": "group"
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "fortibleed-fortinet-credential-leak-2026-06-17"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2026-06-17",
-      "event": "Researcher Bob Diachenko reports finding an exposed server holding what appear to be valid Fortinet VPN credentials — usernames, email addresses, and plaintext passwords — for 73,932 firewall URLs across 194 countries and 21,632 unique domains."
-    },
-    {
-      "date": "2026-06-17",
-      "event": "Fortinet tells reporters the credentials stem from previous incidents and brute-force attacks and are not linked to any newly disclosed vulnerability, breach, or security advisory."
-    }
-  ],
   "references": [
     "https://www.bleepingcomputer.com/news/security/fortibleed-leak-exposes-fortinet-vpn-credentials-for-73-000-devices/",
     "https://techcrunch.com/2026/06/17/cybercriminals-allegedly-hacked-tens-of-thousands-of-fortinet-firewalls-used-by-major-companies-all-over-the-world/",
@@ -128,20 +49,39 @@
     "https://hackread.com/fortibleed-attack-fortinet-firewalls-credentials/",
     "https://cybersecuritynews.com/fortibleed-fortinet-firewalls-compromised/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "fortibleed-fortinet-credential-leak-2026-06-17"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "FortiBleed: leaked dataset exposes VPN credentials for ~74,000 Fortinet firewalls",
+      "summary": "A dataset dubbed FortiBleed exposed valid Fortinet FortiGate VPN credentials — including plaintext passwords — for 73,932 firewall URLs across 194 countries, the product of a Russian-speaking crew that reused passwords from earlier breaches and infostealer logs rather than any new Fortinet vulnerability.",
+      "body": "On **17 June 2026**, security researcher **Bob Diachenko** disclosed a leaked dataset — dubbed **FortiBleed** — exposing what appear to be valid **Fortinet FortiGate VPN credentials**, including usernames, email addresses, and **plaintext passwords**, for **73,932 firewall URLs** spread across **194 countries** and **21,632 unique domains**. The exposed organisations reportedly include major global enterprises such as Chevron, Samsung, Foxconn, Comcast, AT&T, Mercedes-Benz, Toyota, Sinopec, and State Grid.\n\n## Not a new vulnerability\n\nCrucially, **FortiBleed is not the exploitation of an unknown Fortinet flaw**. **Fortinet** said its investigation indicates the credentials were obtained through **previous incidents and brute-force attacks** and are **not linked to any newly disclosed vulnerability, breach, or security advisory**. The campaign instead leans on a far more basic failure: organisations that **never rotated credentials** after earlier compromises, leaving passwords that have since circulated in infostealer logs and breach databases still valid on internet-exposed firewalls.\n\n## A multi-operator, internet-scale campaign\n\nThe leak is the visible output of a broader operation attributed to a **multi-operator, Russian-speaking cybercriminal group**. Rather than simple credential stuffing, the operators systematically scanned the internet for exposed Fortinet instances and tested them against historical credential databases. Telemetry tied to the campaign points to an estimated **1.16 billion credential-based attempts** against more than **320,000 FortiGate targets**, alongside a parallel **2.1 billion brute-force attempts** against more than **160,000 MSSQL servers** — collectively yielding the 21,632 compromised domains.\n\n## Why it matters\n\nFortiBleed is a stark illustration that **credential hygiene, not just patching, is load-bearing** for perimeter security. Valid VPN logins on a firewall hand attackers a clean, authenticated foothold inside an enterprise — no exploit required — and the dataset's reach across nearly 200 countries and tens of thousands of organisations makes it a ready-made target list. Defenders running FortiGate appliances were urged to **rotate all VPN and administrative credentials**, enforce **multi-factor authentication**, and assume that any password reused from a prior breach or harvested by infostealer malware is already in attacker hands.",
+      "timeline": [
+        {
+          "date": "2026-06-17",
+          "event": "Researcher Bob Diachenko reports finding an exposed server holding what appear to be valid Fortinet VPN credentials — usernames, email addresses, and plaintext passwords — for 73,932 firewall URLs across 194 countries and 21,632 unique domains."
+        },
+        {
+          "date": "2026-06-17",
+          "event": "Fortinet tells reporters the credentials stem from previous incidents and brute-force attacks and are not linked to any newly disclosed vulnerability, breach, or security advisory."
+        }
+      ]
+    },
+    "fr": {
+      "title": "FortiBleed : un jeu de données fuite les identifiants VPN de ~74 000 pare-feu Fortinet",
+      "summary": "Un jeu de données baptisé FortiBleed a exposé des identifiants VPN Fortinet FortiGate valides — mots de passe en clair compris — pour 73 932 URL de pare-feu réparties dans 194 pays, fruit d'un groupe russophone qui a réutilisé des mots de passe issus de fuites antérieures et de journaux d'infostealers plutôt qu'une nouvelle vulnérabilité Fortinet.",
+      "body": "Le **17 juin 2026**, le chercheur en sécurité **Bob Diachenko** a révélé un jeu de données fuité — baptisé **FortiBleed** — exposant ce qui semble être des **identifiants VPN Fortinet FortiGate valides**, y compris des noms d'utilisateur, des adresses e-mail et des **mots de passe en clair**, pour **73 932 URL de pare-feu** réparties dans **194 pays** et **21 632 domaines uniques**. Les organisations exposées comprendraient de grandes entreprises mondiales telles que Chevron, Samsung, Foxconn, Comcast, AT&T, Mercedes-Benz, Toyota, Sinopec et State Grid.\n\n## Pas une nouvelle vulnérabilité\n\nÉlément crucial, **FortiBleed n'est pas l'exploitation d'une faille Fortinet inconnue**. **Fortinet** a déclaré que son enquête indique que les identifiants ont été obtenus via des **incidents antérieurs et des attaques par force brute** et ne sont **liés à aucune vulnérabilité, brèche ou avis de sécurité nouvellement divulgués**. La campagne s'appuie plutôt sur une faille bien plus élémentaire : des organisations qui **n'ont jamais renouvelé leurs identifiants** après des compromissions antérieures, laissant des mots de passe qui circulent depuis dans des journaux d'infostealers et des bases de fuites toujours valides sur des pare-feu exposés sur Internet.\n\n## Une campagne multi-opérateurs à l'échelle d'Internet\n\nLa fuite est la partie visible d'une opération plus vaste attribuée à un **groupe cybercriminel russophone multi-opérateurs**. Plutôt qu'un simple bourrage d'identifiants, les opérateurs ont systématiquement scanné Internet à la recherche d'instances Fortinet exposées, puis les ont testées contre des bases d'identifiants historiques. La télémétrie liée à la campagne fait état d'environ **1,16 milliard de tentatives basées sur des identifiants** contre plus de **320 000 cibles FortiGate**, parallèlement à **2,1 milliards de tentatives par force brute** contre plus de **160 000 serveurs MSSQL** — produisant au total les 21 632 domaines compromis.\n\n## Pourquoi c'est important\n\nFortiBleed illustre crûment que l'**hygiène des identifiants, et pas seulement les correctifs, est essentielle** à la sécurité du périmètre. Des identifiants VPN valides sur un pare-feu offrent aux attaquants un point d'entrée authentifié et propre au sein d'une entreprise — sans aucun exploit — et la portée du jeu de données, à travers près de 200 pays et des dizaines de milliers d'organisations, en fait une liste de cibles toute prête. Les défenseurs exploitant des équipements FortiGate ont été appelés à **renouveler tous les identifiants VPN et d'administration**, à imposer l'**authentification multifacteur** et à partir du principe que tout mot de passe réutilisé d'une fuite antérieure ou récolté par un infostealer est déjà entre les mains des attaquants.",
+      "timeline": [
+        {
+          "date": "2026-06-17",
+          "event": "Le chercheur Bob Diachenko signale la découverte d'un serveur exposé contenant ce qui semble être des identifiants VPN Fortinet valides — noms d'utilisateur, adresses e-mail et mots de passe en clair — pour 73 932 URL de pare-feu réparties dans 194 pays et 21 632 domaines uniques."
+        },
+        {
+          "date": "2026-06-17",
+          "event": "Fortinet indique aux journalistes que ces identifiants proviennent d'incidents antérieurs et d'attaques par force brute et ne sont liés à aucune vulnérabilité, brèche ou avis de sécurité nouvellement divulgués."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-06-17T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:20.772Z",
+  "updatedAt": "2026-11-30T21:00:55.722Z"
 }

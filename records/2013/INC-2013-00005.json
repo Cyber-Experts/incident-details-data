@@ -1,125 +1,53 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2013-00005",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2013-00005",
   "state": "published",
-  "lang": "en",
-  "title": "Tumblr data breach (2013)",
-  "summary": "A 2013 intrusion at the blogging platform Tumblr exposed roughly 65 million email addresses and salted SHA-1 password hashes; the scale only became public in 2016 when the data surfaced for sale on dark-web markets.",
-  "dates": {
-    "disclosed": "2013-02-28",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2013-02-28T12:00:00.000Z",
-    "updated": "2026-11-30T20:58:37.222Z"
+  "source": {
+    "key": "cb:tumblr-2013-hibp",
+    "hash": "567ae592dbaa0c496a6857019257715ff214fc31f57f0609763a55e2d0103cc5"
   },
-  "claim": null,
+  "disclosedOn": "2013-02-28",
   "classification": {
-    "vector": "unknown",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "unknown",
+    "impact": "data-theft",
     "responseStatus": "resolved"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 4.2,
-    "base": 4.2,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 3.8,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 2
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:V/PS:2/OB:L/OS:U/SB:N/SS:0/H:P-PRI2/AS:C/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "credentials",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00062",
-    "name": "Tumblr",
-    "slug": "tumblr",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "data-breach",
+    "hibp",
+    "password-hashes",
+    "credential-leak",
+    "historical-mega-breach"
+  ],
+  "figures": {
     "recordsAffected": 65469298,
-    "peopleAffected": 65469298,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "peopleAffected": 65469298
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:V/PS:2/OB:L/OS:U/SB:N/SS:0/H:P-PRI2",
+  "victim": {
+    "name": "Tumblr",
+    "hq": {
+      "lat": 40.7128,
+      "lng": -74.006,
+      "city": "New York, United States"
+    }
+  },
+  "parties": [
     {
-      "date": "2013-02-28",
-      "event": "Attackers gain access to Tumblr user data, including email addresses and salted SHA-1 password hashes, before Yahoo's acquisition of the company."
-    },
-    {
-      "date": "2013-05-12",
-      "event": "Tumblr publicly notes that a third party accessed account credentials and forces password resets, but does not disclose the scale."
-    },
-    {
-      "date": "2016-05-30",
-      "event": "The breach resurfaces as part of a wave of 'historical mega breaches'; the dataset appears for sale on dark-web markets."
-    },
-    {
-      "date": "2016-05-30",
-      "event": "Have I Been Pwned loads 65,469,298 Tumblr accounts; security researchers note the strong salted SHA-1 hashing limited password cracking."
+      "role": "victim",
+      "ref": "ORG-00062",
+      "name": "Tumblr"
     }
   ],
+  "crosswalk": {
+    "hibp": "Tumblr",
+    "cyberbreaches": "tumblr-2013-hibp"
+  },
   "references": [
     "https://haveibeenpwned.com/breach/Tumblr",
     "https://www.vice.com/en/article/hackers-stole-68-million-passwords-from-tumblr-new-analysis-reveals/",
@@ -128,21 +56,53 @@
     "https://www.welivesecurity.com/2016/05/30/65-million-tumblr-users-probably-careful/",
     "https://haveibeenpwned.com/PwnedWebsites#Tumblr"
   ],
-  "crosswalk": {
-    "hibp": "Tumblr",
-    "cyberbreaches": "tumblr-2013-hibp"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Tumblr data breach (2013)",
+      "summary": "A 2013 intrusion at the blogging platform Tumblr exposed roughly 65 million email addresses and salted SHA-1 password hashes; the scale only became public in 2016 when the data surfaced for sale on dark-web markets.",
+      "timeline": [
+        {
+          "date": "2013-02-28",
+          "event": "Attackers gain access to Tumblr user data, including email addresses and salted SHA-1 password hashes, before Yahoo's acquisition of the company."
+        },
+        {
+          "date": "2013-05-12",
+          "event": "Tumblr publicly notes that a third party accessed account credentials and forces password resets, but does not disclose the scale."
+        },
+        {
+          "date": "2016-05-30",
+          "event": "The breach resurfaces as part of a wave of 'historical mega breaches'; the dataset appears for sale on dark-web markets."
+        },
+        {
+          "date": "2016-05-30",
+          "event": "Have I Been Pwned loads 65,469,298 Tumblr accounts; security researchers note the strong salted SHA-1 hashing limited password cracking."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Fuite de données Tumblr (2013)",
+      "summary": "Une intrusion survenue en 2013 sur la plateforme de blogs Tumblr a exposé environ 65 millions d'adresses e-mail et de hachages de mots de passe SHA-1 salés ; l'ampleur n'a été révélée qu'en 2016, lorsque les données ont été mises en vente sur des marchés du dark web.",
+      "timeline": [
+        {
+          "date": "2013-02-28",
+          "event": "Des attaquants accèdent aux données des utilisateurs de Tumblr, dont les adresses e-mail et les hachages de mots de passe SHA-1 salés, avant le rachat de l'entreprise par Yahoo."
+        },
+        {
+          "date": "2013-05-12",
+          "event": "Tumblr indique publiquement qu'un tiers a accédé aux identifiants des comptes et impose des réinitialisations de mots de passe, sans en divulguer l'ampleur."
+        },
+        {
+          "date": "2016-05-30",
+          "event": "La fuite refait surface dans une vague de « méga-fuites historiques » ; le jeu de données apparaît en vente sur des marchés du dark web."
+        },
+        {
+          "date": "2016-05-30",
+          "event": "Have I Been Pwned charge 65 469 298 comptes Tumblr ; les chercheurs notent que le hachage SHA-1 salé robuste a limité le cassage des mots de passe."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2013-02-28T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:25:54.806Z",
+  "updatedAt": "2026-11-30T20:58:37.222Z"
 }

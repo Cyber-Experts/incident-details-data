@@ -1,171 +1,124 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2020-00109",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2020-00109",
   "state": "published",
-  "lang": "en",
-  "title": "Shirbit insurance breach by Black Shadow",
-  "summary": "The Black Shadow group breached Israeli insurer Shirbit, stealing ID cards, passports, financial and medical documents, and demanded a bitcoin ransom that escalated toward $1 million. When Shirbit refused, the attackers leaked customer data in stages.",
-  "dates": {
-    "disclosed": "2020-11-30",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2020-11-30T12:00:00.000Z",
-    "updated": "2026-11-28T05:40:23.216Z"
+  "source": {
+    "key": "cb:shirbit-2020",
+    "hash": "f099bdd7e70c777f3dbf5de7c52f2c98dce7b07b8a8790d3315dbc2d801a65a1"
   },
-  "claim": null,
+  "disclosedOn": "2020-11-30",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "criminal",
-    "responseStatus": "resolved"
+    "responseStatus": "resolved",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2.3,
-    "base": 2.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 2.1,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:3/OB:L/OS:U/SB:U/SS:U/H:P-PRI3/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "special",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "IL"
+  ],
+  "tags": [
+    "ransomware",
+    "data-leak",
+    "extortion",
+    "insurance",
+    "black-shadow",
+    "iran-suspected"
+  ],
+  "figures": {
+    "ransomDemandedUsd": 1000000
   },
   "victim": {
-    "id": "ORG-00697",
     "name": "Shirbit Insurance",
-    "slug": "shirbit-insurance",
-    "sectors": [
-      "finance"
-    ],
-    "naics": [
-      "52"
-    ],
-    "countries": [
-      "IL"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 32.0853,
+      "lng": 34.7818,
+      "city": "Tel Aviv"
+    }
   },
-  "actors": [
+  "actorNames": [
+    "Pink Sandstorm"
+  ],
+  "parties": [
     {
-      "id": "ACT-00225",
-      "name": "Pink Sandstorm",
-      "slug": "pink-sandstorm",
-      "aliases": [
-        "AMERICIUM",
-        "BlackShadow",
-        "DEV-0022",
-        "Agrius",
-        "Agonizing Serpens",
-        "UNC2428",
-        "Black Shadow",
-        "SPECTRAL KITTEN"
-      ],
-      "externalIds": {
-        "misp": "0876c327-c82a-45f7-82fa-267c312ceb05",
-        "mitre": "G1030",
-        "malpedia": "Pink Sandstorm"
-      }
+      "role": "victim",
+      "ref": "ORG-00697",
+      "name": "Shirbit Insurance"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00225",
+      "name": "Pink Sandstorm"
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "shirbit-2020"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": 1000000,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2020-11-30",
-      "event": "Black Shadow announces it has breached Israeli insurer Shirbit and begins publishing samples of stolen customer documents."
-    },
-    {
-      "date": "2020-12-01",
-      "event": "The group demands an initial ransom of 50 bitcoin (around $950,000), with the amount set to escalate if unpaid by deadline."
-    },
-    {
-      "date": "2020-12-03",
-      "event": "Shirbit publicly states it will not pay the ransom; the demand rises toward 100 then 200 bitcoin as deadlines pass."
-    },
-    {
-      "date": "2020-12-04",
-      "event": "Black Shadow leaks further batches of sensitive data — ID cards, marriage certificates, financial and medical records — and offers data for sale on Telegram."
-    },
-    {
-      "date": "2020-12-07",
-      "event": "Israel's Capital Market Authority and Privacy Protection Authority open inquiries into Shirbit's data-security practices."
-    }
-  ],
   "references": [
     "https://www.bleepingcomputer.com/news/security/blackshadow-hackers-extort-israeli-insurance-company-for-1-million/",
     "https://www.timesofisrael.com/hackers-leak-information-after-insurance-company-refuses-to-pay-ransom/",
     "https://www.jpost.com/breaking-news/shirbit-says-it-will-not-meet-black-shadow-hackers-demand-for-payment-651151",
     "https://www.bitdefender.com/en-us/blog/hotforsecurity/israel-shaken-by-data-leak-after-ransomware-attack-at-shirbit-insurance-company"
   ],
-  "crosswalk": {
-    "cyberbreaches": "shirbit-2020"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "Shirbit insurance breach by Black Shadow",
+      "summary": "The Black Shadow group breached Israeli insurer Shirbit, stealing ID cards, passports, financial and medical documents, and demanded a bitcoin ransom that escalated toward $1 million. When Shirbit refused, the attackers leaked customer data in stages.",
+      "body": "In late **November 2020**, a previously little-known group calling itself **Black Shadow** breached the Israeli insurer **Shirbit**, then staged a days-long public extortion campaign that became one of Israel's most closely watched cyber incidents — and an early example of an attack carrying strong signals of **state-aligned, ideologically motivated** intent rather than pure profit.\n\n## What happened\n\nOn **30 November 2020**, Black Shadow announced via social media that it had compromised Shirbit and obtained the insurer's client database. The group began publishing **samples** of stolen material — scanned **ID cards**, **passports**, **marriage certificates**, financial documents, email PST files and audio recordings — to prove the breach and pressure the company.\n\nThe attackers demanded an initial ransom of **50 bitcoin** (roughly **$950,000** at the time), warning that the figure would **double**, then double again, with each missed deadline. Negotiation messages were later leaked, with the hackers at one point telling Shirbit to \"be a mensch\" and pay.\n\n## Impact\n\n- Highly sensitive personal documents belonging to Shirbit customers were published in stages and offered for sale on a **Telegram** channel, exposing victims to identity theft and fraud.\n- Shirbit, which notably held insurance contracts for some **government employees**, faced intense scrutiny over whether sensitive populations had been exposed.\n- The company **refused to pay**, stating it would not negotiate with criminals — a decision that drew both praise and criticism as more data was dumped.\n\n## Attribution\n\nBlack Shadow's behaviour — public leaks, victim-blaming, escalating threats and an apparent willingness to cause harm beyond simple monetisation — led Israeli analysts to assess the group as **likely Iran-linked**, rather than a conventional financially-motivated ransomware crew. The same group resurfaced in 2021 with the high-profile **Cyberserve/Atraf** attack, reinforcing that assessment.\n\n## Why it matters\n\nThe Shirbit breach was a wake-up call for Israel's **financial and insurance sector** and for the country's regulators. It demonstrated how an attacker could weaponise **deeply personal documents** — not just card numbers — to inflict reputational and psychological damage, and it foreshadowed a wave of **Iran–Israel** cyber confrontations in which civilian data became a battlefield. Israel's Capital Market and Privacy Protection authorities used the case to push insurers toward stronger data-security obligations.",
+      "timeline": [
+        {
+          "date": "2020-11-30",
+          "event": "Black Shadow announces it has breached Israeli insurer Shirbit and begins publishing samples of stolen customer documents."
+        },
+        {
+          "date": "2020-12-01",
+          "event": "The group demands an initial ransom of 50 bitcoin (around $950,000), with the amount set to escalate if unpaid by deadline."
+        },
+        {
+          "date": "2020-12-03",
+          "event": "Shirbit publicly states it will not pay the ransom; the demand rises toward 100 then 200 bitcoin as deadlines pass."
+        },
+        {
+          "date": "2020-12-04",
+          "event": "Black Shadow leaks further batches of sensitive data — ID cards, marriage certificates, financial and medical records — and offers data for sale on Telegram."
+        },
+        {
+          "date": "2020-12-07",
+          "event": "Israel's Capital Market Authority and Privacy Protection Authority open inquiries into Shirbit's data-security practices."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Compromission de l'assureur Shirbit par Black Shadow",
+      "summary": "Le groupe Black Shadow a compromis l'assureur israélien Shirbit, dérobant cartes d'identité, passeports, documents financiers et médicaux, et exigeant une rançon en bitcoin grimpant jusqu'à un million de dollars. Devant le refus de Shirbit, les attaquants ont divulgué les données clients par étapes.",
+      "body": "Fin **novembre 2020**, un groupe jusque-là peu connu se faisant appeler **Black Shadow** a compromis l'assureur israélien **Shirbit**, puis a orchestré une campagne d'extorsion publique de plusieurs jours qui est devenue l'un des incidents cyber les plus scrutés d'Israël — et un exemple précoce d'attaque portant de forts signaux d'intention **alignée sur un État et idéologiquement motivée**, plutôt que purement lucrative.\n\n## Ce qui s'est passé\n\nLe **30 novembre 2020**, Black Shadow a annoncé sur les réseaux sociaux avoir compromis Shirbit et obtenu la base de données clients de l'assureur. Le groupe a commencé à publier des **échantillons** de documents dérobés — **cartes d'identité** scannées, **passeports**, **certificats de mariage**, documents financiers, fichiers PST de messagerie et enregistrements audio — pour prouver la compromission et faire pression sur l'entreprise.\n\nLes attaquants ont exigé une rançon initiale de **50 bitcoins** (environ **950 000 dollars** à l'époque), avertissant que le montant **doublerait**, puis doublerait encore, à chaque échéance manquée. Des messages de négociation ont été divulgués par la suite, les pirates allant jusqu'à dire à Shirbit de « se montrer correct » et de payer.\n\n## Conséquences\n\n- Des documents personnels hautement sensibles appartenant aux clients de Shirbit ont été publiés par étapes et proposés à la vente sur une chaîne **Telegram**, exposant les victimes au vol d'identité et à la fraude.\n- Shirbit, qui détenait notamment des contrats d'assurance pour certains **agents de l'État**, a fait l'objet d'un examen intense quant à savoir si des populations sensibles avaient été exposées.\n- L'entreprise a **refusé de payer**, déclarant qu'elle ne négocierait pas avec des criminels — une décision saluée et critiquée à mesure que davantage de données étaient déversées.\n\n## Attribution\n\nLe comportement de Black Shadow — fuites publiques, culpabilisation de la victime, menaces croissantes et apparente volonté de nuire au-delà de la simple monétisation — a conduit les analystes israéliens à évaluer le groupe comme **probablement lié à l'Iran**, plutôt que comme un gang de rançongiciel classiquement motivé par l'argent. Le même groupe a réapparu en 2021 avec l'attaque très médiatisée contre **Cyberserve/Atraf**, renforçant cette évaluation.\n\n## Pourquoi c'est important\n\nLa compromission de Shirbit a constitué un signal d'alarme pour le **secteur financier et assurantiel** d'Israël et pour les régulateurs du pays. Elle a montré comment un attaquant pouvait instrumentaliser des **documents profondément personnels** — et pas seulement des numéros de carte — pour infliger un préjudice réputationnel et psychologique, et elle a préfiguré une vague de confrontations cyber **Iran-Israël** où les données civiles sont devenues un champ de bataille. Les autorités israéliennes des marchés financiers et de la vie privée ont utilisé l'affaire pour pousser les assureurs vers des obligations de sécurité des données renforcées.",
+      "timeline": [
+        {
+          "date": "2020-11-30",
+          "event": "Black Shadow annonce avoir compromis l'assureur israélien Shirbit et commence à publier des échantillons de documents clients dérobés."
+        },
+        {
+          "date": "2020-12-01",
+          "event": "Le groupe exige une rançon initiale de 50 bitcoins (environ 950 000 dollars), montant destiné à grimper en cas de non-paiement à l'échéance."
+        },
+        {
+          "date": "2020-12-03",
+          "event": "Shirbit déclare publiquement qu'elle ne paiera pas la rançon ; la demande monte vers 100 puis 200 bitcoins à mesure que les échéances passent."
+        },
+        {
+          "date": "2020-12-04",
+          "event": "Black Shadow divulgue de nouveaux lots de données sensibles — cartes d'identité, certificats de mariage, dossiers financiers et médicaux — et propose des données à la vente sur Telegram."
+        },
+        {
+          "date": "2020-12-07",
+          "event": "L'Autorité des marchés financiers et l'Autorité de protection de la vie privée d'Israël ouvrent des enquêtes sur les pratiques de sécurité des données de Shirbit."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2020-11-30T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:04.589Z",
+  "updatedAt": "2026-11-28T05:40:23.216Z"
 }

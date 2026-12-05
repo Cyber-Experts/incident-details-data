@@ -1,176 +1,131 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00826",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00826",
   "state": "published",
-  "lang": "en",
-  "title": "Chase, Visa and Mastercard confirm third-party vendor breach exposing customer contact data",
-  "summary": "JPMorgan Chase, Visa and Mastercard each confirmed that a third-party service provider was breached, exposing customer contact details that the n0n extortion group leaked online, while payment card data and their own networks were unaffected.",
-  "dates": {
-    "disclosed": "2026-11-20",
-    "occurred": "2026-10-14",
-    "confirmed": null,
-    "published": "2026-11-20T12:00:00.000Z",
-    "updated": "2026-11-28T10:30:57.984Z"
+  "source": {
+    "key": "cb:chase-visa-mastercard-vendor-breach-2026-11-20",
+    "hash": "2d8798297f316b4fcce1ad51d8f9065aaa2d4acf688a8ee1940a52a420c43c93"
   },
-  "claim": null,
+  "eventKey": "cb:chase-visa-mastercard-vendor-breach-2026-11-20",
+  "disclosedOn": "2026-11-20",
+  "occurredOn": "2026-10-14",
   "classification": {
-    "vector": "supply-chain",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "unknown",
+    "impact": "data-theft",
+    "vector": "supply-chain",
     "responseStatus": "ongoing"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.2,
-    "base": 1.2,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      },
-      {
-        "party": "organisations",
-        "kind": "TRU",
-        "severity": 1
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:1/OB:L/OS:1/SB:N/SS:0/H:P-PRI1+O-TRU1/AS:C/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "financial",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "supply-chain",
+    "third-party-breach",
+    "finance",
+    "extortion",
+    "n0n",
+    "qubole"
+  ],
+  "rated": "PB:U/PS:1/OB:L/OS:1/SB:N/SS:0/H:P-PRI1+O-TRU1",
   "victim": {
-    "id": "ORG-00137",
-    "name": "JPMorgan Chase",
-    "slug": "jpmorgan-chase",
-    "sectors": [
-      "finance"
-    ],
-    "naics": [
-      "52"
-    ],
-    "countries": [
-      "US"
-    ],
-    "sameEvent": [
-      "INC-2026-00842",
-      "INC-2026-00843"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "name": "JPMorgan Chase"
   },
-  "actors": [
-    {
-      "id": "ACT-00281",
-      "name": "n0n",
-      "slug": "n0n"
-    }
+  "actorNames": [
+    "n0n"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [
+  "parties": [
     {
-      "id": "ORG-03715",
+      "role": "victim",
+      "ref": "ORG-00137",
+      "name": "JPMorgan Chase"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00281",
+      "name": "n0n"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-03715",
       "name": "Qubole",
-      "slug": "qubole",
-      "attribution": {
-        "certainty": "suspected"
-      }
+      "certainty": "suspected"
     }
   ],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "chase-visa-mastercard-vendor-breach-2026-11-20"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2026-10-14",
-      "event": "Start of the alleged period of unauthorized access, during which attackers are said to have used compromised vendor credentials to reach customers' AWS environments via trusted IAM roles."
-    },
-    {
-      "date": "2026-10-26",
-      "event": "End of the alleged unauthorized-access window."
-    },
-    {
-      "date": "2026-11-11",
-      "event": "The n0n extortion group claims an attack on cloud data-analytics provider Qubole, alleging theft of 53.9 GB across 30,743 files."
-    },
-    {
-      "date": "2026-11-16",
-      "event": "n0n leaks the claimed Chase, Visa and Mastercard customer data on its extortion site."
-    },
-    {
-      "date": "2026-11-19",
-      "event": "JPMorgan Chase says it has learned of a cyberattack on third parties that provide services to the firm."
-    },
-    {
-      "date": "2026-11-20",
-      "event": "Reporting confirms that Chase, Visa and Mastercard have each acknowledged a third-party provider incident exposing limited customer contact data, with no impact on payment networks."
-    }
-  ],
   "references": [
     "https://www.bleepingcomputer.com/news/security/vendor-data-breach-exposes-chase-visa-mastercard-customer-info/",
     "https://beinsure.com/news/jpmorgan-chase-visa-and-mastercard-hit-by-data-breach/",
     "https://shiftdelete.net/en/chase-visa-mastercard-vendor-breach"
   ],
-  "crosswalk": {
-    "cyberbreaches": "chase-visa-mastercard-vendor-breach-2026-11-20"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Chase, Visa and Mastercard confirm third-party vendor breach exposing customer contact data",
+      "summary": "JPMorgan Chase, Visa and Mastercard each confirmed that a third-party service provider was breached, exposing customer contact details that the n0n extortion group leaked online, while payment card data and their own networks were unaffected.",
+      "body": "On **20 November 2026**, **JPMorgan Chase**, **Visa** and **Mastercard** — three of the largest names in global payments — each confirmed that a **third-party service provider** had been breached, exposing a limited set of customer contact information. The confirmations followed the **n0n** extortion group's publication of allegedly stolen data on its leak site, and marked a rare instance of all three financial-services giants acknowledging exposure through a shared vendor at the same time.\n\nChase said it had learned of a **cyberattack on third parties that provide services to the firm** and that marketing data held by those vendors — potentially including customer names and email addresses — may have been accessed. **Mastercard** said a third-party provider incident had exposed a limited set of email addresses belonging to a small group of cardholders in one benefit program. **Visa** said it was aware of an incident at a third-party provider in the Asia-Pacific region and stressed that its own systems were not involved. All three emphasised that **payment card numbers and their core payment networks were not affected**.\n\n## A supply-chain compromise via cloud credentials\n\nThe breach was claimed by **n0n**, an extortion group that emerged in September 2026. On **11 November** it claimed to have attacked **Qubole**, a cloud data-analytics company, alleging it had stolen **53.9 GB across 30,743 files** and holding far larger volumes of data from Qubole's customers. BleepingComputer reported that Qubole is **suspected but not confirmed** to be the common provider behind the three financial firms' disclosures. Independent analysis described how attackers used **compromised vendor credentials** between **14 and 26 October** to assume **AWS IAM roles** that customers had configured to trust the provider — a classic third-party trust-relationship abuse that let a single vendor compromise cascade into multiple customer environments.\n\n## Claims outpacing confirmation\n\nAs of the disclosures, several details remained unverified. None of the three companies had publicly named the vendor, confirmed the Qubole attribution, or quantified exactly how many customers were affected; the only figures in circulation were those claimed by the attackers themselves. With the leaked data already posted, the vendor relationship still being untangled, and the full scope of exposed records unconfirmed, the incident's status remained **ongoing**.",
+      "timeline": [
+        {
+          "date": "2026-10-14",
+          "event": "Start of the alleged period of unauthorized access, during which attackers are said to have used compromised vendor credentials to reach customers' AWS environments via trusted IAM roles."
+        },
+        {
+          "date": "2026-10-26",
+          "event": "End of the alleged unauthorized-access window."
+        },
+        {
+          "date": "2026-11-11",
+          "event": "The n0n extortion group claims an attack on cloud data-analytics provider Qubole, alleging theft of 53.9 GB across 30,743 files."
+        },
+        {
+          "date": "2026-11-16",
+          "event": "n0n leaks the claimed Chase, Visa and Mastercard customer data on its extortion site."
+        },
+        {
+          "date": "2026-11-19",
+          "event": "JPMorgan Chase says it has learned of a cyberattack on third parties that provide services to the firm."
+        },
+        {
+          "date": "2026-11-20",
+          "event": "Reporting confirms that Chase, Visa and Mastercard have each acknowledged a third-party provider incident exposing limited customer contact data, with no impact on payment networks."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Chase, Visa et Mastercard confirment la compromission d'un prestataire tiers exposant des coordonnées de clients",
+      "summary": "JPMorgan Chase, Visa et Mastercard ont chacun confirmé la compromission d'un prestataire de services tiers, exposant des coordonnées de clients que le groupe d'extorsion n0n a diffusées en ligne, tandis que les données de paiement et leurs propres réseaux n'ont pas été affectés.",
+      "body": "Le **20 novembre 2026**, **JPMorgan Chase**, **Visa** et **Mastercard** — trois des plus grands noms du paiement mondial — ont chacun confirmé qu'un **prestataire de services tiers** avait été compromis, exposant un ensemble limité de coordonnées de clients. Ces confirmations ont fait suite à la publication, par le groupe d'extorsion **n0n**, de données prétendument volées sur son site de fuite, un cas rare où les trois géants des services financiers ont reconnu simultanément une exposition via un prestataire commun.\n\nChase a indiqué avoir pris connaissance d'une **cyberattaque visant des tiers qui fournissent des services à l'entreprise** et que des données marketing détenues par ces prestataires — pouvant inclure les noms et adresses e-mail de clients — avaient pu être consultées. **Mastercard** a déclaré qu'un incident chez un prestataire tiers avait exposé un ensemble limité d'adresses e-mail appartenant à un petit groupe de titulaires de cartes d'un programme d'avantages. **Visa** a indiqué avoir connaissance d'un incident chez un prestataire tiers de la région Asie-Pacifique et a souligné que ses propres systèmes n'étaient pas concernés. Les trois entreprises ont insisté sur le fait que **les numéros de cartes de paiement et leurs réseaux de paiement centraux n'avaient pas été affectés**.\n\n## Une compromission de la chaîne d'approvisionnement via des identifiants cloud\n\nL'attaque a été revendiquée par **n0n**, un groupe d'extorsion apparu en septembre 2026. Le **11 novembre**, il a affirmé avoir attaqué **Qubole**, une entreprise d'analytique de données dans le cloud, alléguant avoir volé **53,9 Go répartis sur 30 743 fichiers** et détenir des volumes bien plus importants de données issues des clients de Qubole. BleepingComputer a rapporté que Qubole est **soupçonné, sans confirmation**, d'être le prestataire commun à l'origine des divulgations des trois entreprises financières. Une analyse indépendante a décrit comment les attaquants ont utilisé des **identifiants compromis du prestataire** entre le **14 et le 26 octobre** pour endosser des **rôles IAM AWS** que les clients avaient configurés pour faire confiance au prestataire — un abus classique de relation de confiance avec un tiers qui a permis à la compromission d'un seul fournisseur de se propager à plusieurs environnements clients.\n\n## Des revendications qui devancent les confirmations\n\nAu moment des divulgations, plusieurs éléments restaient non vérifiés. Aucune des trois entreprises n'avait publiquement nommé le prestataire, confirmé l'attribution à Qubole, ni chiffré précisément le nombre de clients concernés ; les seuls chiffres en circulation étaient ceux avancés par les attaquants eux-mêmes. Les données diffusées étant déjà en ligne, la relation avec le prestataire restant à démêler et l'ampleur exacte des enregistrements exposés n'étant pas confirmée, le statut de l'incident restait **en cours**.",
+      "timeline": [
+        {
+          "date": "2026-10-14",
+          "event": "Début de la période présumée d'accès non autorisé, durant laquelle les attaquants auraient utilisé des identifiants compromis du prestataire pour atteindre les environnements AWS des clients via des rôles IAM de confiance."
+        },
+        {
+          "date": "2026-10-26",
+          "event": "Fin de la fenêtre présumée d'accès non autorisé."
+        },
+        {
+          "date": "2026-11-11",
+          "event": "Le groupe d'extorsion n0n revendique une attaque contre le fournisseur d'analytique cloud Qubole, alléguant le vol de 53,9 Go répartis sur 30 743 fichiers."
+        },
+        {
+          "date": "2026-11-16",
+          "event": "n0n diffuse sur son site d'extorsion les données de clients prétendument volées à Chase, Visa et Mastercard."
+        },
+        {
+          "date": "2026-11-19",
+          "event": "JPMorgan Chase indique avoir pris connaissance d'une cyberattaque visant des tiers qui fournissent des services à l'entreprise."
+        },
+        {
+          "date": "2026-11-20",
+          "event": "Les informations confirment que Chase, Visa et Mastercard ont chacun reconnu un incident chez un prestataire tiers exposant des coordonnées limitées de clients, sans impact sur les réseaux de paiement."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-11-20T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:27.029Z",
+  "updatedAt": "2026-11-28T10:30:57.984Z"
 }

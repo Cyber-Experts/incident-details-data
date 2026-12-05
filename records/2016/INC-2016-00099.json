@@ -1,163 +1,132 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2016-00099",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2016-00099",
   "state": "published",
-  "lang": "en",
-  "title": "Dyn DNS Mirai DDoS attack",
-  "summary": "A massive Mirai-botnet DDoS attack against managed DNS provider Dyn knocked Twitter, Netflix, Spotify, GitHub, Reddit, and dozens of other major sites offline across the U.S. and Europe, demonstrating how a botnet of compromised IoT devices could disrupt large swathes of the internet.",
-  "dates": {
-    "disclosed": "2016-10-21",
-    "occurred": "2016-09-01",
-    "confirmed": null,
-    "published": "2016-10-21T12:00:00.000Z",
-    "updated": "2026-11-30T20:58:49.785Z"
+  "source": {
+    "key": "cb:dyn-mirai-2016",
+    "hash": "c169bf6eb1e9cd95790d58a4cd777fa9acb014562e58335fcef2eefe14f72477"
   },
-  "claim": null,
+  "disclosedOn": "2016-10-21",
+  "occurredOn": "2016-09-01",
   "classification": {
-    "vector": "unknown",
-    "impact": "disruption",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "impact": "disruption",
     "responseStatus": "resolved"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 0.5,
-    "base": 0.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:L/OS:1/SB:U/SS:U/H:O-FUN1/AS:R/AC:U"
-  },
-  "harm": {
-    "data": null,
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": true,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00323",
-    "name": "Dyn, Inc.",
-    "slug": "dyn-inc",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [],
-  "individuals": [],
-  "malware": [
-    {
-      "name": "Mirai",
-      "slug": "mirai"
-    }
+  "sectors": [
+    "information"
   ],
-  "products": [],
-  "campaigns": [
-    {
-      "name": "mirai-botnet",
-      "slug": "mirai-botnet"
-    }
+  "countries": [
+    "US"
   ],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
+  "tags": [
+    "ddos",
+    "mirai",
+    "iot-botnet",
+    "dns",
+    "internet-outage"
+  ],
+  "figures": {
     "downtimeHours": 11
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "victim": {
+    "name": "Dyn, Inc.",
+    "hq": {
+      "lat": 43.0718,
+      "lng": -70.7626,
+      "city": "Manchester, New Hampshire"
+    }
+  },
+  "parties": [
     {
-      "date": "2016-09",
-      "event": "The Mirai source code is published online after powering a record DDoS against security journalist Brian Krebs's site, seeding a wave of copycat botnets."
+      "role": "victim",
+      "ref": "ORG-00323",
+      "name": "Dyn, Inc."
     },
     {
-      "date": "2016-10-21",
-      "event": "First DDoS wave hits Dyn's managed DNS infrastructure, disrupting name resolution for major customers on the U.S. East Coast."
+      "role": "malware",
+      "ref": "malware/mirai",
+      "name": "Mirai"
     },
     {
-      "date": "2016-10-21",
-      "event": "A second, larger wave broadens the outage across the U.S. and into Europe; roughly 75% of monitored vantage points see failed Dyn queries at peak."
-    },
-    {
-      "date": "2016-10-21",
-      "event": "A third wave is largely mitigated by Dyn as it scrubs malicious traffic and reroutes."
-    },
-    {
-      "date": "2016-10-21",
-      "event": "Dyn confirms the attack has been resolved after roughly 11 hours of intermittent disruption."
-    },
-    {
-      "date": "2016-12-13",
-      "event": "The U.S. Department of Justice announces guilty pleas from Paras Jha, Josiah White, and Dalton Norman, the creators of the Mirai botnet."
+      "role": "campaign",
+      "ref": "campaign/mirai-botnet",
+      "name": "mirai-botnet"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "dyn-mirai-2016"
+  },
   "references": [
     "https://en.wikipedia.org/wiki/DDoS_attacks_on_Dyn",
     "https://www.justice.gov/opa/pr/justice-department-announces-charges-and-guilty-pleas-three-computer-crime-cases-involving",
     "https://www.thousandeyes.com/blog/dyn-dns-ddos-attack",
     "https://krebsonsecurity.com/2016/10/hacked-cameras-dvrs-powered-todays-massive-internet-outage/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "dyn-mirai-2016"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "availability"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Dyn DNS Mirai DDoS attack",
+      "summary": "A massive Mirai-botnet DDoS attack against managed DNS provider Dyn knocked Twitter, Netflix, Spotify, GitHub, Reddit, and dozens of other major sites offline across the U.S. and Europe, demonstrating how a botnet of compromised IoT devices could disrupt large swathes of the internet.",
+      "body": "On **21 October 2016**, three waves of distributed denial-of-service traffic struck **Dyn**, a managed **DNS provider** whose servers translated domain names for some of the internet's busiest sites. The attack — powered by the **Mirai botnet of hijacked IoT devices** — took **Twitter, Netflix, Spotify, GitHub, Reddit, Airbnb, PayPal, and dozens more** offline for users across the United States and Europe, and made \"insecure smart devices\" a mainstream security concern overnight.\n\n## What happened\n\nDyn operated authoritative DNS — the infrastructure that resolves human-readable domain names into IP addresses. When Dyn's servers became unreachable, browsers could not look up the addresses of any site that relied on Dyn, even though those sites' own servers were perfectly healthy. The result was a cascade of apparent outages across the web.\n\nThe traffic came from the **Mirai botnet**, a network of hundreds of thousands of compromised **Internet of Things devices** — IP cameras, DVRs, and home routers that shipped with default or hard-coded passwords. Mirai scanned the internet for such devices, logged in with a built-in list of common credentials, and enlisted them to flood targets on command. At its peak the Dyn attack drew on **tens of millions of IP addresses**, with widely reported volumes in the range of **1.2 Tbps**.\n\n## The attack waves\n\nThe assault came in **three distinct waves** on 21 October:\n\n1. **~11:10 UTC** — the first wave struck Dyn's East Coast infrastructure, breaking name resolution for a long list of major customers.\n2. **~15:50 UTC** — a second, larger wave widened the outage across the U.S. and into Europe. At its height, roughly **75% of monitored global vantage points** received no answer to Dyn queries.\n3. **~20:00 UTC** — a third wave was largely absorbed as Dyn filtered malicious traffic and rerouted.\n\nBy **22:10 UTC**, after about **11 hours** of intermittent disruption, Dyn declared the incident resolved.\n\n## Attribution\n\nThe Mirai botnet was the creation of **Paras Jha, Josiah White, and Dalton Norman**, three young men who had built it initially to attack Minecraft servers and rival DDoS-for-hire operations. After Mirai's **source code was published online in September 2016** (following a record attack on journalist Brian Krebs), copycat botnets proliferated — and it remains unsettled whether the Dyn attack was launched by the original authors or by one of the many derivative botnets. The three creators **pleaded guilty** to federal charges in December 2017.\n\n## Why it matters\n\nThe Dyn attack was a watershed for two reasons. First, it showed that **DNS is a single point of failure** for much of the web: knocking out one managed DNS provider can darken hundreds of unrelated services at once, prompting many large sites to adopt **redundant, multi-provider DNS**. Second, it made the **insecurity of consumer IoT devices** undeniable, accelerating regulation such as **California's IoT security law (SB-327)** and the UK's PSTI Act, which banned default passwords on connected devices. Mirai's template — scan, brute-force default credentials, conscript, flood — became the blueprint for a generation of IoT botnets that followed.",
+      "timeline": [
+        {
+          "date": "2016-09",
+          "event": "The Mirai source code is published online after powering a record DDoS against security journalist Brian Krebs's site, seeding a wave of copycat botnets."
+        },
+        {
+          "date": "2016-10-21",
+          "event": "First DDoS wave hits Dyn's managed DNS infrastructure, disrupting name resolution for major customers on the U.S. East Coast."
+        },
+        {
+          "date": "2016-10-21",
+          "event": "A second, larger wave broadens the outage across the U.S. and into Europe; roughly 75% of monitored vantage points see failed Dyn queries at peak."
+        },
+        {
+          "date": "2016-10-21",
+          "event": "A third wave is largely mitigated by Dyn as it scrubs malicious traffic and reroutes."
+        },
+        {
+          "date": "2016-10-21",
+          "event": "Dyn confirms the attack has been resolved after roughly 11 hours of intermittent disruption."
+        },
+        {
+          "date": "2016-12-13",
+          "event": "The U.S. Department of Justice announces guilty pleas from Paras Jha, Josiah White, and Dalton Norman, the creators of the Mirai botnet."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Attaque DDoS Mirai contre le DNS Dyn",
+      "summary": "Une attaque DDoS massive du botnet Mirai contre le fournisseur de DNS managé Dyn a mis hors ligne Twitter, Netflix, Spotify, GitHub, Reddit et des dizaines d'autres grands sites aux États-Unis et en Europe, démontrant comment un botnet d'objets connectés compromis pouvait perturber de larges pans d'Internet.",
+      "body": "Le **21 octobre 2016**, trois vagues de trafic de déni de service distribué ont frappé **Dyn**, un fournisseur de **DNS managé** dont les serveurs traduisaient les noms de domaine pour certains des sites les plus fréquentés d'Internet. L'attaque — alimentée par le **botnet Mirai composé d'objets connectés détournés** — a mis hors ligne **Twitter, Netflix, Spotify, GitHub, Reddit, Airbnb, PayPal et des dizaines d'autres services** pour les utilisateurs des États-Unis et d'Europe, et a fait des « objets connectés non sécurisés » une préoccupation grand public du jour au lendemain.\n\n## Ce qui s'est passé\n\nDyn exploitait un DNS faisant autorité — l'infrastructure qui convertit les noms de domaine lisibles par l'humain en adresses IP. Lorsque les serveurs de Dyn sont devenus inaccessibles, les navigateurs ne pouvaient plus retrouver l'adresse d'aucun site reposant sur Dyn, même si les serveurs de ces sites étaient parfaitement opérationnels. Le résultat fut une cascade de pannes apparentes à travers le web.\n\nLe trafic provenait du **botnet Mirai**, un réseau de centaines de milliers d'**objets connectés compromis** — caméras IP, enregistreurs vidéo et routeurs domestiques livrés avec des mots de passe par défaut ou codés en dur. Mirai scannait Internet à la recherche de tels appareils, s'y connectait avec une liste intégrée d'identifiants courants, puis les enrôlait pour submerger des cibles sur commande. À son pic, l'attaque contre Dyn s'est appuyée sur **des dizaines de millions d'adresses IP**, avec des volumes largement rapportés de l'ordre de **1,2 Tbit/s**.\n\n## Les vagues d'attaque\n\nL'assaut est survenu en **trois vagues distinctes** le 21 octobre :\n\n1. **~11h10 UTC** — la première vague a frappé l'infrastructure de la côte Est de Dyn, interrompant la résolution de noms pour une longue liste de grands clients.\n2. **~15h50 UTC** — une deuxième vague, plus importante, a élargi la panne à l'ensemble des États-Unis et jusqu'en Europe. À son apogée, environ **75 % des points de mesure mondiaux surveillés** ne recevaient aucune réponse aux requêtes Dyn.\n3. **~20h00 UTC** — une troisième vague a été en grande partie absorbée tandis que Dyn filtrait le trafic malveillant et réacheminait les requêtes.\n\nÀ **22h10 UTC**, après environ **11 heures** de perturbations intermittentes, Dyn a déclaré l'incident résolu.\n\n## Attribution\n\nLe botnet Mirai était l'œuvre de **Paras Jha, Josiah White et Dalton Norman**, trois jeunes hommes qui l'avaient initialement conçu pour attaquer des serveurs Minecraft et des services concurrents de DDoS à la demande. Après la **publication du code source de Mirai en septembre 2016** (à la suite d'une attaque record contre le journaliste Brian Krebs), des botnets imitateurs ont proliféré — et l'on ignore toujours si l'attaque contre Dyn a été lancée par les auteurs originaux ou par l'un des nombreux botnets dérivés. Les trois créateurs ont **plaidé coupables** d'accusations fédérales en décembre 2017.\n\n## Pourquoi c'est important\n\nL'attaque contre Dyn a marqué un tournant pour deux raisons. D'abord, elle a montré que le **DNS constitue un point de défaillance unique** pour une grande partie du web : neutraliser un seul fournisseur de DNS managé peut éteindre des centaines de services sans rapport entre eux, ce qui a poussé de nombreux grands sites à adopter un **DNS redondant multi-fournisseurs**. Ensuite, elle a rendu indéniable l'**insécurité des objets connectés grand public**, accélérant des réglementations telles que la **loi californienne sur la sécurité de l'IoT (SB-327)** et la loi britannique PSTI, qui ont interdit les mots de passe par défaut sur les appareils connectés. Le modèle de Mirai — scanner, forcer les identifiants par défaut, enrôler, submerger — est devenu le plan directeur de toute une génération de botnets IoT qui ont suivi.",
+      "timeline": [
+        {
+          "date": "2016-09",
+          "event": "Le code source de Mirai est publié en ligne après avoir alimenté un DDoS record contre le site du journaliste de sécurité Brian Krebs, donnant naissance à une vague de botnets imitateurs."
+        },
+        {
+          "date": "2016-10-21",
+          "event": "La première vague DDoS frappe l'infrastructure DNS managée de Dyn, perturbant la résolution de noms pour de grands clients de la côte Est américaine."
+        },
+        {
+          "date": "2016-10-21",
+          "event": "Une deuxième vague, plus importante, étend la panne à l'ensemble des États-Unis et jusqu'en Europe ; au pic, environ 75 % des points de mesure surveillés constatent des requêtes Dyn sans réponse."
+        },
+        {
+          "date": "2016-10-21",
+          "event": "Une troisième vague est en grande partie atténuée par Dyn, qui filtre le trafic malveillant et réachemine les requêtes."
+        },
+        {
+          "date": "2016-10-21",
+          "event": "Dyn confirme la résolution de l'attaque après environ 11 heures de perturbations intermittentes."
+        },
+        {
+          "date": "2016-12-13",
+          "event": "Le département de la Justice américain annonce les plaidoyers de culpabilité de Paras Jha, Josiah White et Dalton Norman, les créateurs du botnet Mirai."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2016-10-21T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:25:58.240Z",
+  "updatedAt": "2026-11-30T20:58:49.785Z"
 }

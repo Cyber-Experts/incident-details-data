@@ -1,156 +1,108 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00599",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00599",
   "state": "published",
-  "lang": "en",
-  "title": "Nintendo employee survey data stolen via third-party TinyPulse platform",
-  "summary": "Nintendo of America confirmed that threat actors stole internal employee survey data from TinyPulse, a third-party HR engagement platform it used, after the SHADOWBYT3$ group claimed to have exfiltrated about 859 MB of data and demanded a US$2 million ransom — while stressing that Nintendo's own systems and customer data were not affected.",
-  "dates": {
-    "disclosed": "2026-06-18",
-    "occurred": "2026-06-13",
-    "confirmed": null,
-    "published": "2026-06-18T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:55.876Z"
+  "source": {
+    "key": "cb:nintendo-tinypulse-2026-06-18",
+    "hash": "c0f630a885e4d0f6ecc3e567373baab1f22e19508319d092032c3b4cbc355e75"
   },
-  "claim": null,
+  "disclosedOn": "2026-06-18",
+  "occurredOn": "2026-06-13",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "data-theft",
-    "motive": "unknown",
+    "responseStatus": "ongoing",
     "causes": [
       "ICE-401"
-    ],
-    "confidence": "reported",
-    "actorType": "unknown",
-    "responseStatus": "ongoing"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.1,
-    "base": 1.2,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      },
-      {
-        "party": "organisations",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "O"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:L/PS:1/OB:L/OS:1/SB:N/SS:0/H:P-PRI1+O-PRI1/AS:R/AC:O"
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "data-breach",
+    "third-party",
+    "extortion",
+    "hr-platform",
+    "tinypulse"
+  ],
+  "figures": {
+    "ransomDemandedUsd": 2000000
   },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "rated": "PB:L/PS:1/OB:L/OS:1/SB:N/SS:0/H:P-PRI1+O-PRI1",
   "victim": {
-    "id": "ORG-03335",
     "name": "Nintendo of America",
-    "slug": "nintendo-of-america",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00243",
-      "name": "SHADOWBYT3$",
-      "slug": "shadowbyt3"
+    "hq": {
+      "lat": 47.674,
+      "lng": -122.1215,
+      "city": "Redmond, Washington"
     }
-  ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [
-    {
-      "id": "ORG-03781",
-      "name": "TinyPulse",
-      "slug": "tinypulse"
-    }
-  ],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": 2000000,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "actorNames": [
+    "SHADOWBYT3$"
+  ],
+  "parties": [
     {
-      "date": "2026-06-13",
-      "event": "The SHADOWBYT3$ group claims a breach of Nintendo via the third-party HR engagement platform TinyPulse, alleging theft of roughly 859 MB of data and demanding a US$2 million ransom."
+      "role": "victim",
+      "ref": "ORG-03335",
+      "name": "Nintendo of America"
     },
     {
-      "date": "2026-06-18",
-      "event": "Nintendo of America confirms to BleepingComputer that threat actors stole internal survey data from the third-party TinyPulse service, says its own systems were not compromised, and states that no customer or financial data was accessed."
+      "role": "actor",
+      "ref": "ACT-00243",
+      "name": "SHADOWBYT3$"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-03781",
+      "name": "TinyPulse",
+      "enriched": true
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "nintendo-tinypulse-2026-06-18"
+  },
   "references": [
     "https://www.bleepingcomputer.com/news/security/nintendo-confirms-data-stolen-in-webmd-subsidiary-cyberattack/",
     "https://www.scworld.com/brief/nintendo-confirms-employee-survey-data-stolen-from-third-party-service",
     "https://cyberpress.org/shadowbyt3-claims-breach-nintendo/",
     "https://www.nintendolife.com/news/2026/06/hacker-group-steals-nintendo-employee-data-posts-usd2-million-ransom"
   ],
-  "crosswalk": {
-    "cyberbreaches": "nintendo-tinypulse-2026-06-18"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Nintendo employee survey data stolen via third-party TinyPulse platform",
+      "summary": "Nintendo of America confirmed that threat actors stole internal employee survey data from TinyPulse, a third-party HR engagement platform it used, after the SHADOWBYT3$ group claimed to have exfiltrated about 859 MB of data and demanded a US$2 million ransom — while stressing that Nintendo's own systems and customer data were not affected.",
+      "body": "On **18 June 2026**, **Nintendo of America** confirmed that attackers had stolen internal employee **survey data** from **TinyPulse**, a third-party HR engagement and feedback platform (operated by WebMD Health Services) that it used internally. The disclosure followed claims by the extortion-focused group **SHADOWBYT3$**, which said it had exfiltrated roughly **859 MB** of data and demanded a **US$2 million** ransom.\n\n## What happened\n\nSHADOWBYT3$ surfaced its claim around **13 June 2026**, asserting that the stolen TinyPulse data included employee names, email addresses, analytics and survey responses, and related internal reports. The group threatened to publish the material unless Nintendo paid. The attackers themselves noted that the incident did not touch Nintendo's gaming business, describing the impact as limited to \"a small amount of employees that work for Nintendo and have used TinyPulse.\"\n\nNintendo of America confirmed the theft of internal survey data from the third-party service but stressed that **its own systems were not compromised** and that **no personal customer or financial data was accessed**. The affected information was limited to internal survey content involving a small subset of employees.\n\n## Why it matters\n\nThe incident is a reminder that **vendor risk is first-party risk**: even when a company's core systems hold firm, sensitive employee data entrusted to an outside HR platform can become an extortion lever. For a brand as closely watched as Nintendo, an attacker-driven leak claim alone generates significant attention regardless of the relatively narrow scope, and the episode underscores why organisations must inventory the third parties holding their workforce data and hold them to the same security and incident-response standards as internal systems.",
+      "timeline": [
+        {
+          "date": "2026-06-13",
+          "event": "The SHADOWBYT3$ group claims a breach of Nintendo via the third-party HR engagement platform TinyPulse, alleging theft of roughly 859 MB of data and demanding a US$2 million ransom."
+        },
+        {
+          "date": "2026-06-18",
+          "event": "Nintendo of America confirms to BleepingComputer that threat actors stole internal survey data from the third-party TinyPulse service, says its own systems were not compromised, and states that no customer or financial data was accessed."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Vol de données d'enquêtes internes de Nintendo via la plateforme tierce TinyPulse",
+      "summary": "Nintendo of America a confirmé que des attaquants avaient dérobé des données d'enquêtes internes auprès des employés sur TinyPulse, une plateforme RH tierce qu'elle utilisait, après que le groupe SHADOWBYT3$ a prétendu avoir exfiltré environ 859 Mo de données et réclamé une rançon de 2 millions de dollars — tout en soulignant que les systèmes et les données clients de Nintendo n'avaient pas été touchés.",
+      "body": "Le **18 juin 2026**, **Nintendo of America** a confirmé que des attaquants avaient dérobé des **données d'enquêtes** internes auprès des employés sur **TinyPulse**, une plateforme tierce d'engagement et de retour RH (exploitée par WebMD Health Services) qu'elle utilisait en interne. Cette divulgation faisait suite aux revendications du groupe d'extorsion **SHADOWBYT3$**, qui affirmait avoir exfiltré environ **859 Mo** de données et réclamait une rançon de **2 millions de dollars**.\n\n## Ce qui s'est passé\n\nSHADOWBYT3$ a formulé sa revendication vers le **13 juin 2026**, affirmant que les données TinyPulse dérobées comprenaient des noms d'employés, des adresses e-mail, des analyses et réponses aux enquêtes, ainsi que des rapports internes connexes. Le groupe a menacé de publier ces éléments à défaut de paiement de Nintendo. Les attaquants ont eux-mêmes précisé que l'incident ne touchait pas l'activité de jeu vidéo de Nintendo, décrivant son impact comme limité à « un petit nombre d'employés de Nintendo ayant utilisé TinyPulse ».\n\nNintendo of America a confirmé le vol de données d'enquêtes internes auprès du service tiers, tout en insistant sur le fait que **ses propres systèmes n'avaient pas été compromis** et qu'**aucune donnée personnelle de client ni donnée financière n'avait été consultée**. Les informations concernées se limitaient à du contenu d'enquêtes internes impliquant un petit sous-ensemble d'employés.\n\n## Pourquoi c'est important\n\nCet incident rappelle que **le risque fournisseur est un risque de première partie** : même lorsque les systèmes centraux d'une entreprise tiennent bon, des données sensibles d'employés confiées à une plateforme RH externe peuvent devenir un levier d'extorsion. Pour une marque aussi scrutée que Nintendo, une simple revendication de fuite par un attaquant génère une attention considérable, indépendamment de la portée relativement restreinte, et l'épisode souligne pourquoi les organisations doivent recenser les tiers qui détiennent les données de leurs effectifs et leur imposer les mêmes normes de sécurité et de réponse aux incidents qu'à leurs systèmes internes.",
+      "timeline": [
+        {
+          "date": "2026-06-13",
+          "event": "Le groupe SHADOWBYT3$ revendique une intrusion chez Nintendo via la plateforme RH tierce TinyPulse, affirmant avoir dérobé environ 859 Mo de données et réclamant une rançon de 2 millions de dollars."
+        },
+        {
+          "date": "2026-06-18",
+          "event": "Nintendo of America confirme à BleepingComputer que des attaquants ont dérobé des données d'enquêtes internes auprès du service tiers TinyPulse, déclare que ses propres systèmes n'ont pas été compromis et précise qu'aucune donnée client ou financière n'a été consultée."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-06-18T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:20.836Z",
+  "updatedAt": "2026-11-30T21:00:55.876Z"
 }

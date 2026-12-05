@@ -1,139 +1,69 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2025-01608",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2025-01608",
   "state": "published",
-  "lang": "en",
-  "title": "Data leak at UFOLEP (via Exalto)",
-  "summary": "On 10 December 2025, UFOLEP — the French multi-sport federation — disclosed that a compromised account on its third-party licence-management provider Exalto exposed at least 3,624 member records, including identity, contact and legal-guardian details.",
-  "dates": {
-    "disclosed": "2025-12-10",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2025-12-10T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:32.416Z"
+  "source": {
+    "key": "cb:ufolep-2025-12-10-blf",
+    "hash": "2dfeb2c7500bf55d494658c17c6b0479ddb4b9e8753c8f943d32374982daafce"
   },
-  "claim": null,
+  "disclosedOn": "2025-12-10",
   "classification": {
-    "vector": "supply-chain",
+    "confidence": "confirmed",
     "impact": "data-theft",
-    "motive": "unknown",
+    "vector": "supply-chain",
+    "responseStatus": "contained",
     "causes": [
       "ICE-401"
-    ],
-    "confidence": "confirmed",
-    "actorType": "unknown",
-    "responseStatus": "contained"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.5,
-    "base": 1.5,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 1,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      },
-      {
-        "party": "organisations",
-        "kind": "TRU",
-        "severity": 1
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "O"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:M/PS:1/OB:L/OS:1/SB:N/SS:0/H:P-PRI1+O-TRU1/AS:C/AC:O"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-02730",
-    "name": "UFOLEP",
-    "slug": "ufolep",
-    "sectors": [
-      "other-services"
-    ],
-    "naics": [
-      "81"
-    ],
-    "countries": [
-      "FR"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [
-    {
-      "id": "ORG-03664",
-      "name": "Exalto",
-      "slug": "exalto"
-    }
+  "sectors": [
+    "other-services"
   ],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "countries": [
+    "FR"
+  ],
+  "figures": {
+    "recordsAffected": 3624
   },
-  "impact": {
-    "recordsAffected": 3624,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+  "rated": "PB:M/PS:1/OB:L/OS:1/SB:N/SS:0/H:P-PRI1+O-TRU1",
+  "victim": {
+    "name": "UFOLEP",
+    "hq": {
+      "lat": 50.624,
+      "lng": 3.0738,
+      "city": "Ufolep, Rue de Cambrai"
+    }
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [],
-  "references": [
-    "https://www.stroople.com/data-breach-observatory/data-breach-ufolep-december-2025/",
-    "https://bonjourlafuite.eu.org/#UFOLEP-2025-12-10"
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-02730",
+      "name": "UFOLEP"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-03664",
+      "name": "Exalto",
+      "enriched": true
+    }
   ],
   "crosswalk": {
     "cyberbreaches": "ufolep-2025-12-10-blf"
   },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "references": [
+    "https://www.stroople.com/data-breach-observatory/data-breach-ufolep-december-2025/",
+    "https://bonjourlafuite.eu.org/#UFOLEP-2025-12-10"
+  ],
+  "texts": {
+    "en": {
+      "title": "Data leak at UFOLEP (via Exalto)",
+      "summary": "On 10 December 2025, UFOLEP — the French multi-sport federation — disclosed that a compromised account on its third-party licence-management provider Exalto exposed at least 3,624 member records, including identity, contact and legal-guardian details."
+    },
+    "fr": {
+      "title": "Fuite chez UFOLEP (via Exalto)",
+      "summary": "Le 10 décembre 2025, l'UFOLEP — la fédération multisports française — a révélé qu'un compte compromis chez son prestataire de gestion des licences Exalto avait exposé au moins 3 624 fiches d'adhérents, incluant identité, coordonnées et données du responsable légal."
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2025-12-10T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:01.325Z",
+  "updatedAt": "2026-11-30T21:00:32.416Z"
 }

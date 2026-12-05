@@ -1,234 +1,130 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2017-00617",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2017-00617",
   "state": "published",
-  "lang": "en",
-  "title": "Beiersdorf: NotPetya delays production and shipping at the Nivea maker",
-  "summary": "Beiersdorf said an attack on its IT systems at the end of June 2017 shifted part of its second-quarter sales into the third quarter, an effect it put at about €35 million for the first half (€30 million in Consumer, €5 million at tesa). Its computer and communication systems froze, causing shipping and production delays of five to ten days; it confirmed its full-year sales and profit forecast.",
-  "dates": {
-    "disclosed": "2017-08-03",
-    "occurred": "2017-06-27",
-    "confirmed": null,
-    "published": "2026-12-02T18:45:46.351Z",
-    "updated": "2026-12-02T18:45:46.351Z"
+  "indexable": true,
+  "source": {
+    "key": "id:2017-08-03-beiersdorf",
+    "hash": "04db32c59ea0580d41c02efc8d2f965ef4919d5e00751d0f43f87a01d7eaf2d8"
   },
-  "claim": null,
+  "eventKey": "notpetya-2017",
+  "disclosedOn": "2017-08-03",
+  "occurredOn": "2017-06-27",
   "classification": {
-    "vector": "supply-chain",
+    "confidence": "confirmed",
     "impact": "disruption",
+    "vector": "supply-chain",
     "motive": "sabotage",
+    "actorType": "state",
     "causes": [
       "ICE-402"
-    ],
-    "confidence": "confirmed",
-    "actorType": "state",
-    "responseStatus": "unknown"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2.1,
-    "base": 2.1,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 2.1,
-      "society": 0
+  "sectors": [
+    "manufacturing"
+  ],
+  "countries": [
+    "DE"
+  ],
+  "stateAttributions": [
+    {
+      "by": "GB",
+      "basis": "government-attribution",
+      "source": "https://www.gov.uk/government/news/uk-exposes-series-of-russian-cyber-attacks-against-olympic-and-paralympic-games",
+      "country": "RU",
+      "certainty": "stated"
     },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 3
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "A",
-      "SP": "C"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:N/PS:0/OB:L/OS:3/SB:N/SS:0/H:O-FUN3/AS:C/AC:A/SP:C"
-  },
+    {
+      "by": "US",
+      "basis": "government-attribution",
+      "source": "https://www.theregister.com/2018/02/15/uk_names_russian_military_as_source_of_notpetya/",
+      "country": "RU",
+      "certainty": "stated"
+    }
+  ],
+  "tags": [
+    "wiper",
+    "notpetya"
+  ],
   "harm": {
-    "data": null,
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": true,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
+    "disrupted": true
   },
+  "rated": "PB:N/PS:0/OB:L/OS:3/SB:N/SS:0/H:O-FUN3",
   "victim": {
-    "id": "ORG-48203",
-    "name": "Beiersdorf",
-    "slug": "beiersdorf",
-    "sectors": [
-      "manufacturing"
-    ],
-    "naics": [
-      "31-33"
-    ],
-    "countries": [
-      "DE"
-    ],
-    "sameEvent": [
-      "INC-2017-00041",
-      "INC-2017-00592",
-      "INC-2017-00593",
-      "INC-2017-00594",
-      "INC-2017-00595",
-      "INC-2017-00596",
-      "INC-2017-00597",
-      "INC-2017-00598",
-      "INC-2017-00599",
-      "INC-2017-00600",
-      "INC-2017-00601",
-      "INC-2017-00602",
-      "INC-2017-00603",
-      "INC-2017-00604",
-      "INC-2017-00605",
-      "INC-2017-00606",
-      "INC-2017-00607",
-      "INC-2017-00608",
-      "INC-2017-00609",
-      "INC-2017-00610",
-      "INC-2017-00611",
-      "INC-2017-00612",
-      "INC-2017-00613",
-      "INC-2017-00614",
-      "INC-2017-00615",
-      "INC-2017-00616"
-    ],
-    "stateAttributions": [
-      {
-        "by": "GB",
-        "basis": "government-attribution",
-        "source": "https://www.gov.uk/government/news/uk-exposes-series-of-russian-cyber-attacks-against-olympic-and-paralympic-games",
-        "country": "RU",
-        "certainty": "stated"
-      },
-      {
-        "by": "US",
-        "basis": "government-attribution",
-        "source": "https://www.theregister.com/2018/02/15/uk_names_russian_military_as_source_of_notpetya/",
-        "country": "RU",
-        "certainty": "stated"
-      }
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "name": "Beiersdorf"
   },
-  "actors": [
+  "actorNames": [
+    "Sandworm",
+    "GRU Unit 74455"
+  ],
+  "parties": [
     {
-      "id": "ACT-00047",
+      "role": "victim",
+      "ref": "ORG-48203",
+      "name": "Beiersdorf"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00047",
       "name": "GRU Unit 74455",
-      "slug": "gru-unit-74455",
-      "attribution": {
-        "basis": "government-attribution",
-        "certainty": "stated",
-        "source": "https://www.gov.uk/government/news/uk-exposes-series-of-russian-cyber-attacks-against-olympic-and-paralympic-games"
-      }
+      "basis": "government-attribution",
+      "source": "https://www.gov.uk/government/news/uk-exposes-series-of-russian-cyber-attacks-against-olympic-and-paralympic-games"
     },
     {
-      "id": "ACT-00900",
+      "role": "actor",
+      "ref": "ACT-00900",
       "name": "Sandworm",
-      "slug": "sandworm",
-      "aliases": [
-        "Quedagh",
-        "VOODOO BEAR",
-        "TEMP.Noble",
-        "IRON VIKING",
-        "ELECTRUM",
-        "TeleBots",
-        "IRIDIUM",
-        "Blue Echidna",
-        "FROZENBARENTS",
-        "UAC-0113",
-        "Seashell Blizzard",
-        "UAC-0082",
-        "APT44",
-        "BE2",
-        "PHANTOM",
-        "BlackEnergy Lite"
-      ],
-      "externalIds": {
-        "misp": "f512de42-f76b-40d2-9923-59e7dbdfec35",
-        "mitre": "G0034",
-        "malpedia": "Sandworm"
-      },
-      "attribution": {
-        "basis": "government-attribution",
-        "certainty": "stated",
-        "source": "https://www.gov.uk/government/news/uk-exposes-series-of-russian-cyber-attacks-against-olympic-and-paralympic-games"
-      }
-    }
-  ],
-  "individuals": [],
-  "malware": [
-    {
-      "name": "NotPetya",
-      "slug": "notpetya",
-      "externalIds": {
-        "mitre": "S0368"
-      }
-    }
-  ],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [
-      "INC-2017-00041"
-    ],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2017-06-27",
-      "event": "Beiersdorf's IT systems are hit."
+      "basis": "government-attribution",
+      "source": "https://www.gov.uk/government/news/uk-exposes-series-of-russian-cyber-attacks-against-olympic-and-paralympic-games"
     },
     {
-      "date": "2017-08-03",
-      "event": "The half-year report puts the sales shift at about €35 million."
+      "role": "malware",
+      "ref": "malware/notpetya",
+      "name": "NotPetya"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2017-00041",
+      "source": "https://www.insurancejournal.com/news/international/2017/08/03/460031.htm",
+      "createdAt": "2026-12-02T18:45:46.355Z"
     }
   ],
   "references": [
     "https://www.Beiersdorf.com/~/media/Beiersdorf/investors/financial-reports/2017/Beiersdorf-2017-H1-Report-EN.pdf",
     "https://www.insurancejournal.com/news/international/2017/08/03/460031.htm"
   ],
-  "crosswalk": {},
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "availability"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Grudge"
+  "texts": {
+    "en": {
+      "title": "Beiersdorf: NotPetya delays production and shipping at the Nivea maker",
+      "summary": "Beiersdorf said an attack on its IT systems at the end of June 2017 shifted part of its second-quarter sales into the third quarter, an effect it put at about €35 million for the first half (€30 million in Consumer, €5 million at tesa). Its computer and communication systems froze, causing shipping and production delays of five to ten days; it confirmed its full-year sales and profit forecast.",
+      "timeline": [
+        {
+          "date": "2017-06-27",
+          "event": "Beiersdorf's IT systems are hit."
+        },
+        {
+          "date": "2017-08-03",
+          "event": "The half-year report puts the sales shift at about €35 million."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Beiersdorf : NotPetya retarde la production et les expéditions du fabricant de Nivea",
+      "summary": "Beiersdorf a indiqué qu’une attaque contre ses systèmes informatiques fin juin 2017 avait reporté une partie de ses ventes du deuxième trimestre sur le troisième, un effet qu’il a estimé à environ 35 millions d’euros sur le semestre (30 millions pour Consumer, 5 millions pour tesa). Ses systèmes informatiques et de communication ont été bloqués, retardant expéditions et production de cinq à dix jours ; le groupe a confirmé ses prévisions annuelles de ventes et de résultat.",
+      "timeline": [
+        {
+          "date": "2017-06-27",
+          "event": "Les systèmes informatiques de Beiersdorf sont touchés."
+        },
+        {
+          "date": "2017-08-03",
+          "event": "Le rapport semestriel estime le report de ventes à environ 35 millions d’euros."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-12-02T18:45:46.351Z",
+  "createdAt": "2026-12-02T18:45:46.351Z",
+  "updatedAt": "2026-12-02T18:45:46.351Z"
 }

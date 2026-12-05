@@ -1,156 +1,124 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2020-00083",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2020-00083",
   "state": "published",
-  "lang": "en",
-  "title": "K-Electric NetWalker ransomware attack",
-  "summary": "NetWalker ransomware crippled the billing and online systems of Karachi's sole electricity supplier and demanded a $3.85 million ransom that would double to $7.7 million; when K-Electric refused, the gang dumped an 8.5 GB archive of stolen data online.",
-  "dates": {
-    "disclosed": "2020-09-07",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2020-09-07T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:03.710Z"
+  "source": {
+    "key": "cb:k-electric-2020",
+    "hash": "bc236c05d051c3285b77cfbf24af238dae79e47e86a93b54ecd1e47c84e3566e"
   },
-  "claim": null,
+  "disclosedOn": "2020-09-07",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "criminal",
-    "responseStatus": "resolved"
+    "responseStatus": "resolved",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.7,
-    "base": 1.9,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 1.4,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:H/PS:1/OB:L/OS:U/SB:U/SS:U/H:P-PRI1/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
+  "sectors": [
+    "utilities"
+  ],
+  "countries": [
+    "PK"
+  ],
+  "tags": [
+    "ransomware",
+    "netwalker",
+    "critical-infrastructure",
+    "double-extortion",
+    "energy"
+  ],
+  "figures": {
+    "peopleAffected": 2500000,
+    "ransomDemandedUsd": 3850000
   },
   "victim": {
-    "id": "ORG-00673",
     "name": "K-Electric",
-    "slug": "k-electric",
-    "sectors": [
-      "utilities"
-    ],
-    "naics": [
-      "22"
-    ],
-    "countries": [
-      "PK"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 24.8607,
+      "lng": 67.0011,
+      "city": "Karachi"
+    }
   },
-  "actors": [
+  "actorNames": [
+    "NetWalker"
+  ],
+  "parties": [
     {
-      "id": "ACT-01297",
-      "name": "NetWalker",
-      "slug": "netwalker"
+      "role": "victim",
+      "ref": "ORG-00673",
+      "name": "K-Electric"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01297",
+      "name": "NetWalker"
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "k-electric-2020"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": 2500000,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": 3850000,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2020-09-07",
-      "event": "NetWalker ransomware encrypts K-Electric systems, disrupting online billing and customer-facing services across Karachi."
-    },
-    {
-      "date": "2020-09-08",
-      "event": "Customers report the inability to view or pay bills online; K-Electric says power supply itself is unaffected."
-    },
-    {
-      "date": "2020-09-09",
-      "event": "NetWalker's leak site demands $3.85 million in bitcoin within seven days, threatening to double it to $7.7 million."
-    },
-    {
-      "date": "2020-09-15",
-      "event": "Researchers confirm the NetWalker strain and the double-extortion threat to publish stolen data."
-    },
-    {
-      "date": "2020-10-05",
-      "event": "After K-Electric refuses to pay, NetWalker publishes an 8.5 GB archive of stolen files online."
-    }
-  ],
   "references": [
     "https://www.bleepingcomputer.com/news/security/netwalker-ransomware-hits-pakistans-largest-private-power-utility/",
     "https://www.bleepingcomputer.com/news/security/hackers-leak-files-stolen-in-pakistans-k-electric-ransomware-attack/",
     "https://www.dawn.com/news/1578882",
     "https://securityaffairs.com/108075/malware/k-electric-netwalker-ransomware-attack.html"
   ],
-  "crosswalk": {
-    "cyberbreaches": "k-electric-2020"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "K-Electric NetWalker ransomware attack",
+      "summary": "NetWalker ransomware crippled the billing and online systems of Karachi's sole electricity supplier and demanded a $3.85 million ransom that would double to $7.7 million; when K-Electric refused, the gang dumped an 8.5 GB archive of stolen data online.",
+      "body": "On **7 September 2020**, **K-Electric** — the sole electricity provider for Karachi, Pakistan's largest city of more than 20 million people — was struck by the **NetWalker** ransomware. The attack encrypted internal systems and knocked out the utility's **online billing and customer-service portals**, while the operators demanded one of the largest publicly reported ransoms ever levied against a Pakistani organisation.\n\n## What happened\n\nNetWalker (also tracked as Circus Spider) was a **ransomware-as-a-service** operation that ran a classic **double-extortion** scheme: encrypting victims' files while also exfiltrating data to coerce payment. After breaching K-Electric, the gang locked systems serving roughly **2.5 million customer accounts** and disrupted the company's ability to issue and accept online bill payments.\n\nCritically, **electricity supply itself was not interrupted** — operational technology controlling power generation and distribution remained separate from the affected IT systems. The damage was concentrated in customer-facing and back-office functions.\n\n## The ransom\n\nNetWalker's dark-web leak site posted a countdown demanding **$3.85 million in bitcoin** within seven days, warning that the figure would **double to $7.7 million** if the deadline passed. The note threatened to publish stolen data and permanently destroy the decryption keys.\n\nK-Electric initially downplayed the incident, stating that customer data \"remained intact and secure\" following its forensic review. **The company did not pay.**\n\n## The data leak\n\nOn **5 October 2020**, having received no payment, NetWalker followed through and published an **8.5 GB archive** of files stolen from K-Electric. Pakistani security firm Rewterz, which examined the dump, reported it contained **financial data, customer information, engineering reports, maintenance logs, unaudited financial statements, turbine diagrams, and customer billing statements** — contradicting the utility's earlier assurances that no data had been compromised.\n\n## Why it matters\n\nThe K-Electric attack was a wake-up call for **critical-infrastructure cybersecurity in Pakistan**. It showed that a financially-motivated ransomware crew could paralyse the administrative backbone of a major national utility serving a megacity, and that **refusing to pay carries the real cost of mass data exposure**. NetWalker itself was dismantled in January 2021 when international law enforcement seized its infrastructure and charged an affiliate, but the K-Electric breach remained a defining example of ransomware reaching into emerging-market essential services.",
+      "timeline": [
+        {
+          "date": "2020-09-07",
+          "event": "NetWalker ransomware encrypts K-Electric systems, disrupting online billing and customer-facing services across Karachi."
+        },
+        {
+          "date": "2020-09-08",
+          "event": "Customers report the inability to view or pay bills online; K-Electric says power supply itself is unaffected."
+        },
+        {
+          "date": "2020-09-09",
+          "event": "NetWalker's leak site demands $3.85 million in bitcoin within seven days, threatening to double it to $7.7 million."
+        },
+        {
+          "date": "2020-09-15",
+          "event": "Researchers confirm the NetWalker strain and the double-extortion threat to publish stolen data."
+        },
+        {
+          "date": "2020-10-05",
+          "event": "After K-Electric refuses to pay, NetWalker publishes an 8.5 GB archive of stolen files online."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel NetWalker contre K-Electric",
+      "summary": "Le rançongiciel NetWalker a paralysé les systèmes de facturation et en ligne de l'unique fournisseur d'électricité de Karachi et exigé une rançon de 3,85 millions de dollars qui devait doubler à 7,7 millions ; face au refus de K-Electric, le groupe a divulgué en ligne une archive de 8,5 Go de données volées.",
+      "body": "Le **7 septembre 2020**, **K-Electric** — l'unique fournisseur d'électricité de Karachi, la plus grande ville du Pakistan avec plus de 20 millions d'habitants — a été frappé par le rançongiciel **NetWalker**. L'attaque a chiffré les systèmes internes et mis hors service les **portails de facturation en ligne et de service client** de l'entreprise, tandis que les opérateurs exigeaient l'une des plus importantes rançons jamais réclamées publiquement à une organisation pakistanaise.\n\n## Ce qui s'est passé\n\nNetWalker (également suivi sous le nom de Circus Spider) était une opération de **rançongiciel-en-tant-que-service** menant un schéma classique de **double extorsion** : chiffrer les fichiers des victimes tout en exfiltrant des données pour forcer le paiement. Après avoir pénétré K-Electric, le groupe a verrouillé les systèmes desservant environ **2,5 millions de comptes clients** et perturbé la capacité de l'entreprise à émettre et accepter des paiements de factures en ligne.\n\nÉlément crucial, l'**alimentation électrique elle-même n'a pas été interrompue** — les technologies opérationnelles contrôlant la production et la distribution d'électricité sont restées distinctes des systèmes informatiques touchés. Les dégâts se sont concentrés sur les fonctions clients et administratives.\n\n## La rançon\n\nLe site de fuite sur le dark web de NetWalker a affiché un compte à rebours exigeant **3,85 millions de dollars en bitcoin** sous sept jours, avertissant que la somme **doublerait à 7,7 millions** si l'échéance passait. Le message menaçait de publier les données volées et de détruire définitivement les clés de déchiffrement.\n\nK-Electric a d'abord minimisé l'incident, déclarant que les données clients « restaient intactes et sécurisées » après son examen forensique. **L'entreprise n'a pas payé.**\n\n## La fuite de données\n\nLe **5 octobre 2020**, n'ayant reçu aucun paiement, NetWalker a mis sa menace à exécution et publié une **archive de 8,5 Go** de fichiers volés à K-Electric. La société de sécurité pakistanaise Rewterz, qui a examiné le dépôt, a rapporté qu'il contenait des **données financières, des informations clients, des rapports d'ingénierie, des journaux de maintenance, des états financiers non audités, des schémas de turbines et des relevés de facturation clients** — contredisant les assurances antérieures de l'entreprise selon lesquelles aucune donnée n'avait été compromise.\n\n## Pourquoi c'est important\n\nL'attaque contre K-Electric a constitué un signal d'alarme pour la **cybersécurité des infrastructures critiques au Pakistan**. Elle a montré qu'un groupe de rançongiciel motivé par l'appât du gain pouvait paralyser l'épine dorsale administrative d'un grand service public national desservant une mégapole, et que **refuser de payer comporte le coût réel d'une exposition massive de données**. NetWalker lui-même a été démantelé en janvier 2021 lorsque les forces de l'ordre internationales ont saisi son infrastructure et inculpé un affilié, mais la fuite de K-Electric est restée un exemple déterminant de l'extension du rançongiciel aux services essentiels des marchés émergents.",
+      "timeline": [
+        {
+          "date": "2020-09-07",
+          "event": "Le rançongiciel NetWalker chiffre les systèmes de K-Electric, perturbant la facturation en ligne et les services clients à travers Karachi."
+        },
+        {
+          "date": "2020-09-08",
+          "event": "Les clients signalent l'impossibilité de consulter ou de payer leurs factures en ligne ; K-Electric affirme que l'alimentation électrique elle-même n'est pas affectée."
+        },
+        {
+          "date": "2020-09-09",
+          "event": "Le site de fuite de NetWalker exige 3,85 millions de dollars en bitcoin sous sept jours, menaçant de doubler la somme à 7,7 millions."
+        },
+        {
+          "date": "2020-09-15",
+          "event": "Les chercheurs confirment la souche NetWalker et la menace de double extorsion visant à publier les données volées."
+        },
+        {
+          "date": "2020-10-05",
+          "event": "Face au refus de paiement de K-Electric, NetWalker publie en ligne une archive de 8,5 Go de fichiers volés."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2020-09-07T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:03.878Z",
+  "updatedAt": "2026-11-30T20:59:03.710Z"
 }

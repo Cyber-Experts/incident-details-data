@@ -1,146 +1,66 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2022-00045",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2022-00045",
   "state": "published",
-  "lang": "en",
-  "title": "Shanghai National Police database leak",
-  "summary": "An exposed Shanghai Public Security Bureau database left a hacker known as 'ChinaDan' offering 23 terabytes of data on roughly 1 billion Chinese residents — names, national ID numbers, phone numbers, addresses and police case records — for 10 bitcoin, in what is widely regarded as the largest government data breach in Chinese history.",
-  "dates": {
-    "disclosed": "2022-07-03",
-    "occurred": "2021-01-01",
-    "confirmed": null,
-    "published": "2022-07-03T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:11.335Z"
+  "source": {
+    "key": "cb:shanghai-police-database-2022",
+    "hash": "d8074f5cdf349505d5227081c3dc79dcaf3548584b6551a378ca2a954caab0a9"
   },
-  "claim": null,
+  "disclosedOn": "2022-07-03",
+  "occurredOn": "2021-01-01",
   "classification": {
-    "vector": "misconfiguration",
+    "confidence": "reported",
     "impact": "data-theft",
-    "motive": "unknown",
+    "vector": "misconfiguration",
+    "responseStatus": "ongoing",
     "causes": [
       "ICE-501"
-    ],
-    "confidence": "reported",
-    "actorType": "unknown",
-    "responseStatus": "ongoing"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 5,
-    "base": 5.6,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 4.9,
-      "organisations": 1.4,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      },
-      {
-        "party": "organisations",
-        "kind": "PRI",
-        "severity": 2
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "T"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:H/PS:3/OB:L/OS:2/SB:N/SS:0/H:P-PRI3+O-PRI2/AS:R/AC:T"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "financial",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00870",
-    "name": "Shanghai National Police",
-    "slug": "shanghai-national-police",
-    "sectors": [
-      "public-administration"
-    ],
-    "naics": [
-      "92"
-    ],
-    "countries": [
-      "CN"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-01306",
-      "name": "ChinaDan",
-      "slug": "chinadan"
-    }
+  "sectors": [
+    "public-administration"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "countries": [
+    "CN"
+  ],
+  "tags": [
+    "data-breach",
+    "government",
+    "exposed-database",
+    "national-id",
+    "china"
+  ],
+  "figures": {
     "recordsAffected": 1000000000,
     "peopleAffected": 1000000000,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": 200000,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "ransomDemandedUsd": 200000
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:H/PS:3/OB:L/OS:2/SB:N/SS:0/H:P-PRI3+O-PRI2",
+  "victim": {
+    "name": "Shanghai National Police",
+    "hq": {
+      "lat": 31.2304,
+      "lng": 121.4737,
+      "city": "Shanghai, China"
+    }
+  },
+  "actorNames": [
+    "ChinaDan"
+  ],
+  "parties": [
     {
-      "date": "2021",
-      "event": "Security researchers later report the Shanghai police database had been left openly accessible online for over a year before the leak."
+      "role": "victim",
+      "ref": "ORG-00870",
+      "name": "Shanghai National Police"
     },
     {
-      "date": "2022-06-30",
-      "event": "A user known as 'ChinaDan' posts an advertisement on the Breach Forums marketplace offering the data set."
-    },
-    {
-      "date": "2022-07-03",
-      "event": "The offer of 23 terabytes covering roughly 1 billion residents for 10 bitcoin (about $200,000) is widely reported and discussed on Weibo and WeChat."
-    },
-    {
-      "date": "2022-07-04",
-      "event": "Chinese censors block hashtags such as '#dataleak' on Weibo as discussion spreads."
-    },
-    {
-      "date": "2022-07-05",
-      "event": "Reuters, the BBC and others verify samples of the data with affected individuals; experts call it one of the largest breaches ever."
-    },
-    {
-      "date": "2022-07",
-      "event": "Chinese authorities make no public acknowledgement; no official investigation result is disclosed."
+      "role": "actor",
+      "ref": "ACT-01306",
+      "name": "ChinaDan"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "shanghai-police-database-2022"
+  },
   "references": [
     "https://en.wikipedia.org/wiki/Shanghai_police_database_leak",
     "https://www.reuters.com/world/china/data-leak-1-billion-chinese-tests-beijings-pledge-protect-privacy-2022-07-05/",
@@ -148,20 +68,71 @@
     "https://www.theregister.com/2022/07/05/shanghai_police_database_for_sell/",
     "https://www.rfa.org/english/news/china/hacker-data-07042022105540.html/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "shanghai-police-database-2022"
-  },
-  "veris": {
-    "action": [
-      "error"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Shanghai National Police database leak",
+      "summary": "An exposed Shanghai Public Security Bureau database left a hacker known as 'ChinaDan' offering 23 terabytes of data on roughly 1 billion Chinese residents — names, national ID numbers, phone numbers, addresses and police case records — for 10 bitcoin, in what is widely regarded as the largest government data breach in Chinese history.",
+      "body": "In early **July 2022**, an anonymous user calling themselves **\"ChinaDan\"** advertised on the Breach Forums marketplace a **23-terabyte** trove of personal records on roughly **one billion Chinese residents**, drawn from a **Shanghai National Police** database. The asking price was **10 bitcoin** — about **$200,000** at the time. If genuine in full, it ranks among the largest data breaches ever recorded and the biggest known leak of a Chinese government system.\n\n## What happened\n\nThe data is believed to have originated from the **Shanghai Public Security Bureau**, hosted on a private cloud. Security researchers reported that the underlying database — built on an Elasticsearch cluster fronted by a management dashboard — had been left **accessible on the open internet without a password for over a year**. The credentials and access path were reportedly exposed in a technical blog post, allowing anyone who found it to query and download the contents.\n\nThe seller published a sample of **750,000 records** as proof. Journalists at Reuters, the BBC and the Wall Street Journal independently **called individuals listed in the sample and confirmed** that names, identity numbers and case details matched real people.\n\n## Impact\n\nThe leaked fields reportedly included:\n\n- **Full names, national resident ID-card numbers, birthplaces and addresses**\n- **Mobile phone numbers**\n- **Police case records and complaint reports**, including incident summaries naming victims and suspects\n\nBecause the data combined civil-registry information with sensitive police case files, the exposure carried unusual risk: it could enable identity theft, fraud and the targeting of crime victims, informants and dissidents.\n\n## Response\n\nChinese authorities **never publicly acknowledged** the breach. Instead, regulators moved to suppress discussion: hashtags including \"#dataleak\" and \"#databreach\" were blocked on **Weibo**, and related posts were deleted on WeChat. No official investigation findings, prosecutions or notifications to affected citizens were disclosed.\n\nThe incident landed at an awkward moment, just months after China's **Personal Information Protection Law (PIPL)** and **Data Security Law** took effect with promises of stronger privacy safeguards — laws that bind companies far more tightly than the state's own security organs.\n\n## Why it matters\n\nThe Shanghai leak is the defining example of **state-held bulk data exposed by basic misconfiguration**. A single unsecured database undid the privacy of a substantial share of the world's most populous country, demonstrating that mass surveillance archives are themselves high-value single points of failure. The official silence also highlighted a structural gap: China's privacy regime polices private firms aggressively while offering citizens little recourse when the government's own systems leak.",
+      "timeline": [
+        {
+          "date": "2021",
+          "event": "Security researchers later report the Shanghai police database had been left openly accessible online for over a year before the leak."
+        },
+        {
+          "date": "2022-06-30",
+          "event": "A user known as 'ChinaDan' posts an advertisement on the Breach Forums marketplace offering the data set."
+        },
+        {
+          "date": "2022-07-03",
+          "event": "The offer of 23 terabytes covering roughly 1 billion residents for 10 bitcoin (about $200,000) is widely reported and discussed on Weibo and WeChat."
+        },
+        {
+          "date": "2022-07-04",
+          "event": "Chinese censors block hashtags such as '#dataleak' on Weibo as discussion spreads."
+        },
+        {
+          "date": "2022-07-05",
+          "event": "Reuters, the BBC and others verify samples of the data with affected individuals; experts call it one of the largest breaches ever."
+        },
+        {
+          "date": "2022-07",
+          "event": "Chinese authorities make no public acknowledgement; no official investigation result is disclosed."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Fuite de la base de données de la police nationale de Shanghai",
+      "summary": "Une base de données exposée du Bureau de la sécurité publique de Shanghai a permis à un pirate connu sous le nom de « ChinaDan » de proposer 23 téraoctets de données sur environ 1 milliard de résidents chinois — noms, numéros de carte d'identité nationale, numéros de téléphone, adresses et dossiers d'affaires de police — pour 10 bitcoins, dans ce qui est largement considéré comme la plus grande fuite de données gouvernementale de l'histoire de la Chine.",
+      "body": "Début **juillet 2022**, un utilisateur anonyme se faisant appeler **« ChinaDan »** met en vente sur la place de marché Breach Forums un trésor de données de **23 téraoctets** portant sur environ **un milliard de résidents chinois**, issu d'une base de données de la **police nationale de Shanghai**. Le prix demandé est de **10 bitcoins** — soit environ **200 000 $** à l'époque. Si elle s'avère authentique dans son intégralité, cette fuite figure parmi les plus importantes jamais recensées et constitue la plus grande fuite connue d'un système gouvernemental chinois.\n\n## Ce qui s'est passé\n\nLes données proviendraient du **Bureau de la sécurité publique de Shanghai**, hébergées sur un cloud privé. Des chercheurs en sécurité ont signalé que la base de données sous-jacente — bâtie sur un cluster Elasticsearch accessible via un tableau de bord d'administration — était restée **accessible sur l'internet public sans mot de passe pendant plus d'un an**. Les identifiants et le chemin d'accès auraient été exposés dans un billet de blog technique, permettant à quiconque le trouvait d'interroger et de télécharger le contenu.\n\nLe vendeur a publié un échantillon de **750 000 enregistrements** comme preuve. Des journalistes de Reuters, de la BBC et du Wall Street Journal ont **appelé indépendamment des personnes figurant dans l'échantillon et confirmé** que les noms, numéros d'identité et détails d'affaires correspondaient à de vraies personnes.\n\n## Impact\n\nLes champs divulgués comprenaient :\n\n- **Noms complets, numéros de carte d'identité nationale, lieux de naissance et adresses**\n- **Numéros de téléphone mobile**\n- **Dossiers d'affaires et signalements de police**, y compris des résumés d'incidents nommant victimes et suspects\n\nComme les données combinaient des informations d'état civil avec des dossiers de police sensibles, l'exposition présentait un risque inhabituel : vol d'identité, fraude et ciblage de victimes de crimes, d'informateurs et de dissidents.\n\n## Réponse\n\nLes autorités chinoises **n'ont jamais reconnu publiquement** la fuite. Les régulateurs ont au contraire cherché à étouffer la discussion : des hashtags tels que « #dataleak » et « #databreach » ont été bloqués sur **Weibo**, et les publications associées supprimées sur WeChat. Aucun résultat d'enquête officiel, poursuite ni notification aux citoyens concernés n'a été divulgué.\n\nL'incident est survenu à un moment délicat, quelques mois seulement après l'entrée en vigueur de la **loi sur la protection des informations personnelles (PIPL)** et de la **loi sur la sécurité des données**, censées renforcer la protection de la vie privée — des lois qui contraignent les entreprises privées bien plus étroitement que les propres organes de sécurité de l'État.\n\n## Pourquoi c'est important\n\nLa fuite de Shanghai est l'exemple emblématique de **données massives détenues par l'État exposées par une simple erreur de configuration**. Une seule base de données non sécurisée a anéanti la vie privée d'une part substantielle du pays le plus peuplé du monde, démontrant que les archives de surveillance de masse constituent elles-mêmes des points de défaillance uniques de grande valeur. Le silence officiel a également mis en lumière une faille structurelle : le régime chinois de protection de la vie privée encadre rigoureusement les entreprises privées tout en offrant peu de recours aux citoyens lorsque ce sont les systèmes de l'État qui fuient.",
+      "timeline": [
+        {
+          "date": "2021",
+          "event": "Des chercheurs en sécurité rapporteront plus tard que la base de données de la police de Shanghai était restée librement accessible en ligne pendant plus d'un an avant la fuite."
+        },
+        {
+          "date": "2022-06-30",
+          "event": "Un utilisateur connu sous le nom de « ChinaDan » publie une annonce sur la place de marché Breach Forums proposant le jeu de données."
+        },
+        {
+          "date": "2022-07-03",
+          "event": "L'offre de 23 téraoctets couvrant environ 1 milliard de résidents pour 10 bitcoins (environ 200 000 $) est largement relayée et commentée sur Weibo et WeChat."
+        },
+        {
+          "date": "2022-07-04",
+          "event": "Les censeurs chinois bloquent des hashtags tels que « #dataleak » sur Weibo à mesure que la discussion se propage."
+        },
+        {
+          "date": "2022-07-05",
+          "event": "Reuters, la BBC et d'autres vérifient des échantillons des données auprès des personnes concernées ; des experts qualifient l'incident de l'une des plus grandes fuites jamais survenues."
+        },
+        {
+          "date": "2022-07",
+          "event": "Les autorités chinoises ne font aucune reconnaissance publique ; aucun résultat d'enquête officiel n'est divulgué."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2022-07-03T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:08.997Z",
+  "updatedAt": "2026-11-30T20:59:11.335Z"
 }

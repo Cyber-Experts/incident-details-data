@@ -1,147 +1,87 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00791",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00791",
   "state": "published",
-  "lang": "en",
-  "title": "Polymarket halts trading after supply-chain attack drains about $2.7 million",
-  "summary": "Polymarket suspended trading after attackers compromised a third-party monitoring script and served wallet-draining JavaScript to its site, siphoning roughly $2.7 million from traders.",
-  "dates": {
-    "disclosed": "2026-10-29",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2026-10-29T12:00:00.000Z",
-    "updated": "2026-11-30T21:01:03.733Z"
+  "source": {
+    "key": "cb:polymarket-2026-10-29",
+    "hash": "0092a314604396889e2ed0c842bc44c2e90e18c2610e5a01d23012c037e8ca33"
   },
-  "claim": null,
+  "disclosedOn": "2026-10-29",
   "classification": {
-    "vector": "supply-chain",
-    "impact": "unknown",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "vector": "supply-chain",
     "responseStatus": "contained"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2.8,
-    "base": 3.1,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 1.4,
-      "organisations": 2,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRO",
-        "severity": 2
-      },
-      {
-        "party": "organisations",
-        "kind": "SEC",
-        "severity": 2
-      },
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U",
-      "CO": "6"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:2/OB:M/OS:2/SB:N/SS:0/H:P-PRO2+O-SEC2+O-FUN1/AS:R/AC:U/CO:6"
+  "sectors": [
+    "finance",
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "finance",
+    "supply-chain",
+    "polymarket",
+    "cryptocurrency",
+    "defi",
+    "frontend-compromise",
+    "third-party-breach"
+  ],
+  "figures": {
+    "lossUsd": 2700000
   },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": true,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "rated": "PB:U/PS:2/OB:M/OS:2/SB:N/SS:0/H:P-PRO2+O-SEC2+O-FUN1",
   "victim": {
-    "id": "ORG-03350",
-    "name": "Polymarket",
-    "slug": "polymarket",
-    "sectors": [
-      "finance",
-      "information"
-    ],
-    "naics": [
-      "52",
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "name": "Polymarket"
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": 2700000,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "parties": [
     {
-      "date": "2026-10-29",
-      "event": "Polymarket halts trading on its international platform after users report unauthorised withdrawals."
-    },
-    {
-      "date": "2026-10-29",
-      "event": "Researchers trace the malicious code to a compromised script from monitoring vendor DebugBear; trading resumes about an hour later."
+      "role": "victim",
+      "ref": "ORG-03350",
+      "name": "Polymarket"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "polymarket-2026-10-29"
+  },
   "references": [
     "https://www.securityweek.com/2-million-drained-from-polymarket-traders-in-new-supply-chain-attack/",
     "https://www.scworld.com/brief/polymarket-trading-suspended-following-third-party-supply-chain-attack",
     "https://www.casino.org/news/polymarket-hack-drains-estimated-2-7m-from-hundreds-of-traders/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "polymarket-2026-10-29"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Polymarket halts trading after supply-chain attack drains about $2.7 million",
+      "summary": "Polymarket suspended trading after attackers compromised a third-party monitoring script and served wallet-draining JavaScript to its site, siphoning roughly $2.7 million from traders.",
+      "body": "On **29 October 2026**, **Polymarket** — the cryptocurrency-based prediction market — halted trading on its international platform after a **supply-chain attack** injected wallet-draining code into its website. The malicious JavaScript hijacked users' authenticated sessions and manipulated the transactions presented for approval, draining an estimated **$2.7 million** in crypto assets before the company cut trading to a halt. Polymarket said its own backend was not breached and that the compromise stemmed entirely from a third-party provider.\n\n## How the attack worked\n\nResearchers at Hudson Rock linked the tampered code to a JavaScript file served by **DebugBear**, a UK-based website-performance monitoring firm whose real-user-monitoring snippet was loaded by Polymarket's frontend. DebugBear confirmed it had been \"impacted by an ongoing security incident\" and advised customers to remove its snippet. Because the malicious script ran inside visitors' browsers, users who approved what looked like routine market actions were in fact authorising transfers that emptied their wallets — a browser-side compromise that left Polymarket's servers and order-matching backend untouched.\n\n## Scale and response\n\nEstimates of the loss varied as investigators tracked the attacker's wallets: Hudson Rock identified about $2.19 million at a fallback address it cautioned was not a verified total, while GoPlus put the figure near $2.71 million and counted several hundred deposit addresses — a count it stressed does not equal the number of victims. Polymarket switched its exchange to cancel-only mode, suspended relayer actions, and referred the matter to UK law enforcement. Trading resumed roughly an hour after the halt, and the company pledged that \"anyone who has been impacted will be made whole.\" Polymarket's separate US platform was not affected. The incident was the second supply-chain compromise to hit Polymarket's frontend in 2026, following a June attack that drained about $3 million, underscoring how third-party browser scripts have become a recurring weak point for crypto platforms.",
+      "timeline": [
+        {
+          "date": "2026-10-29",
+          "event": "Polymarket halts trading on its international platform after users report unauthorised withdrawals."
+        },
+        {
+          "date": "2026-10-29",
+          "event": "Researchers trace the malicious code to a compromised script from monitoring vendor DebugBear; trading resumes about an hour later."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Polymarket suspend ses échanges après une attaque de chaîne d'approvisionnement de 2,7 millions de dollars",
+      "summary": "Polymarket a suspendu ses échanges après qu'un script de surveillance tiers compromis a diffusé sur son site un JavaScript vidant les portefeuilles, dérobant environ 2,7 millions de dollars.",
+      "body": "Le **29 octobre 2026**, **Polymarket** — le marché prédictif adossé aux cryptomonnaies — a suspendu les échanges sur sa plateforme internationale après qu'une **attaque de chaîne d'approvisionnement** a injecté dans son site un code vidant les portefeuilles. Le JavaScript malveillant détournait les sessions authentifiées des utilisateurs et manipulait les transactions présentées à l'approbation, dérobant environ **2,7 millions de dollars** d'actifs cryptographiques avant que l'entreprise n'interrompe les échanges. Polymarket a indiqué que son propre backend n'avait pas été compromis et que l'incident provenait entièrement d'un prestataire tiers.\n\n## Comment l'attaque s'est déroulée\n\nLes chercheurs de Hudson Rock ont relié le code falsifié à un fichier JavaScript diffusé par **DebugBear**, une société britannique de surveillance des performances de sites web dont l'extrait de suivi des utilisateurs réels (RUM) était chargé par le frontend de Polymarket. DebugBear a confirmé avoir été « touché par un incident de sécurité en cours » et a conseillé à ses clients de retirer son extrait. Parce que le script malveillant s'exécutait dans le navigateur des visiteurs, les utilisateurs qui approuvaient ce qui ressemblait à des actions de marché ordinaires autorisaient en réalité des transferts qui vidaient leurs portefeuilles — une compromission côté navigateur qui a laissé intacts les serveurs et le moteur d'appariement des ordres de Polymarket.\n\n## Ampleur et réponse\n\nLes estimations de la perte ont varié au fil du suivi des portefeuilles des attaquants : Hudson Rock a identifié environ 2,19 millions de dollars sur une adresse de repli dont il a précisé qu'elle ne constituait pas un total vérifié, tandis que GoPlus situait le chiffre près de 2,71 millions de dollars et dénombrait plusieurs centaines d'adresses de dépôt — un décompte qui, a-t-il souligné, n'équivaut pas au nombre de victimes. Polymarket a basculé sa plateforme en mode « annulation uniquement », suspendu les actions de relais et saisi les forces de l'ordre britanniques. Les échanges ont repris environ une heure après l'interruption, et l'entreprise s'est engagée à ce que « toute personne touchée soit indemnisée ». La plateforme américaine distincte de Polymarket n'a pas été affectée. Il s'agissait de la deuxième compromission de chaîne d'approvisionnement visant le frontend de Polymarket en 2026, après une attaque de juin qui avait dérobé environ 3 millions de dollars, soulignant combien les scripts tiers exécutés dans le navigateur sont devenus un point faible récurrent pour les plateformes crypto.",
+      "timeline": [
+        {
+          "date": "2026-10-29",
+          "event": "Polymarket suspend les échanges sur sa plateforme internationale après que des utilisateurs signalent des retraits non autorisés."
+        },
+        {
+          "date": "2026-10-29",
+          "event": "Les chercheurs relient le code malveillant à un script compromis du prestataire de surveillance DebugBear ; les échanges reprennent environ une heure plus tard."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-10-29T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:25.806Z",
+  "updatedAt": "2026-11-30T21:01:03.733Z"
 }

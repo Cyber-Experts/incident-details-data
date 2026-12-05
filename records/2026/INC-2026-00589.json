@@ -1,130 +1,71 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00589",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00589",
   "state": "published",
-  "lang": "en",
-  "title": "152 'live wallpaper' Chrome extensions caught harvesting user data and faking Google search traffic",
-  "summary": "Socket's Threat Research Team uncovered a coordinated family of 152 new-tab 'live wallpaper' Chrome extensions, spread across 38 publisher accounts and three brands, that secretly logged user telemetry and laundered extension-generated visits into fake Google organic search traffic despite declaring they collected no data.",
-  "dates": {
-    "disclosed": "2026-06-13",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2026-06-13T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:55.424Z"
+  "source": {
+    "key": "cb:chrome-web-store-wallpaper-extensions-2026-06-13",
+    "hash": "c5d03287c055d41ccb1695f0534b5bb0842b32b85350fe74e42d8d93a877e8dc"
   },
-  "claim": null,
+  "disclosedOn": "2026-06-13",
   "classification": {
-    "vector": "malware",
-    "impact": "unknown",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "vector": "malware",
     "responseStatus": "contained"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.3,
-    "base": 1.4,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 1.4,
-      "organisations": 0,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:H/PS:1/OB:U/OS:U/SB:N/SS:0/H:P-PRI1/AS:R/AC:U"
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "chrome-extension",
+    "browser-extension",
+    "adware",
+    "ad-fraud",
+    "data-harvesting",
+    "supply-chain"
+  ],
+  "figures": {
+    "peopleAffected": 105000
   },
-  "harm": {
-    "data": null,
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "rated": "PB:H/PS:1/OB:U/OS:U/SB:N/SS:0/H:P-PRI1",
   "victim": {
     "name": "Google Chrome Web Store users",
-    "kind": "group",
-    "slug": null,
-    "sectors": [
-      "retail"
-    ],
-    "naics": [
-      "44-45"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "kind": "group"
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "chrome-web-store-wallpaper-extensions-2026-06-13"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": 105000,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2026-06-13",
-      "event": "Socket's Threat Research Team discloses a family of 152 'live wallpaper' new-tab Chrome extensions built from a single codebase, spread across 38 publisher accounts and three brands, that harvest telemetry and fake Google organic search traffic."
-    }
-  ],
   "references": [
     "https://cybersecuritynews.com/chrome-extensions-hide-ad-tracking/",
     "https://gbhackers.com/malicious-152-chrome-extensions-google-search/",
     "https://cyberpress.org/chrome-extensions-manipulate-google-search/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "chrome-web-store-wallpaper-extensions-2026-06-13"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "152 'live wallpaper' Chrome extensions caught harvesting user data and faking Google search traffic",
+      "summary": "Socket's Threat Research Team uncovered a coordinated family of 152 new-tab 'live wallpaper' Chrome extensions, spread across 38 publisher accounts and three brands, that secretly logged user telemetry and laundered extension-generated visits into fake Google organic search traffic despite declaring they collected no data.",
+      "body": "On **13 June 2026**, **Socket's Threat Research Team** disclosed a coordinated family of **152** \"live wallpaper\" new-tab extensions on the **Google Chrome Web Store** that secretly logged user data and manufactured fake Google \"organic search\" traffic — all while their store listings explicitly promised they collected no data at all.\n\n## What happened\n\nThe extensions were built from a single shared codebase but distributed across **38 publisher accounts** and three brands — **tabplugins[.]com**, **yowgames[.]com**, and **chromewallpaper[.]com** (which redirects to **owhit[.]com**) — to spread the campaign across many listings and blunt the impact of any single takedown. Using popular themes such as anime, games, football and car wallpapers to attract installs, the extensions together reported roughly **105,000 users**.\n\nDespite each Chrome Web Store listing declaring that no user data was collected, the extensions aggressively harvested telemetry in the background. The operator's own external privacy policy contradicted those listings, admitting to logging IP addresses, internet service provider (ISP) data, click counts and referrer data. Rather than injecting ads into arbitrary websites, the extensions redirected users to operator-controlled, programmatically monetised domains.\n\n## Why it matters\n\nThis adware-adjacent campaign abused new-tab extensions to launder extension-generated visits into what looked like legitimate Google organic search traffic, polluting analytics for advertisers and Google alike while quietly profiting from the redirected clicks. The gap between the \"no data collected\" store labels and the operator's actual privacy policy highlights how easily Chrome Web Store disclosures can be gamed — and how a single codebase, fanned out across dozens of publisher accounts, can quietly reach six figures of users before researchers connect the dots.",
+      "timeline": [
+        {
+          "date": "2026-06-13",
+          "event": "Socket's Threat Research Team discloses a family of 152 'live wallpaper' new-tab Chrome extensions built from a single codebase, spread across 38 publisher accounts and three brands, that harvest telemetry and fake Google organic search traffic."
+        }
+      ]
+    },
+    "fr": {
+      "title": "152 extensions Chrome « fonds d'écran animés » surprises à collecter des données et à falsifier le trafic de recherche Google",
+      "summary": "L'équipe de recherche sur les menaces de Socket a mis au jour une famille coordonnée de 152 extensions Chrome « fonds d'écran animés » pour nouvel onglet, réparties sur 38 comptes éditeurs et trois marques, qui enregistraient secrètement la télémétrie des utilisateurs et déguisaient les visites générées par les extensions en faux trafic de recherche organique Google, alors qu'elles déclaraient ne collecter aucune donnée.",
+      "body": "Le **13 juin 2026**, l'**équipe de recherche sur les menaces de Socket** a révélé une famille coordonnée de **152** extensions « fonds d'écran animés » pour nouvel onglet sur le **Chrome Web Store** de Google, qui enregistraient secrètement les données des utilisateurs et fabriquaient un faux trafic de recherche « organique » Google — tout en promettant explicitement, dans leurs fiches, ne collecter aucune donnée.\n\n## Ce qui s'est passé\n\nLes extensions étaient bâties sur un code source commun mais réparties sur **38 comptes éditeurs** et trois marques — **tabplugins[.]com**, **yowgames[.]com** et **chromewallpaper[.]com** (qui redirige vers **owhit[.]com**) — afin de disséminer la campagne sur de nombreuses fiches et d'amortir l'effet de tout retrait isolé. En s'appuyant sur des thèmes populaires comme les fonds d'écran d'anime, de jeux, de football et de voitures pour attirer les installations, les extensions totalisaient environ **105 000 utilisateurs**.\n\nBien que chaque fiche du Chrome Web Store déclarât ne collecter aucune donnée d'utilisateur, les extensions récoltaient agressivement de la télémétrie en arrière-plan. La propre politique de confidentialité externe de l'opérateur contredisait ces fiches, admettant l'enregistrement des adresses IP, des données de fournisseur d'accès (FAI), du nombre de clics et des données de référent. Plutôt que d'injecter des publicités dans des sites quelconques, les extensions redirigeaient les utilisateurs vers des domaines contrôlés par l'opérateur et monétisés de façon programmatique.\n\n## Pourquoi c'est important\n\nCette campagne apparentée à un adware abusait des extensions de nouvel onglet pour déguiser les visites générées par les extensions en ce qui ressemblait à un trafic de recherche organique Google légitime, polluant les analyses des annonceurs comme celles de Google tout en profitant discrètement des clics redirigés. L'écart entre les étiquettes « aucune donnée collectée » des fiches et la véritable politique de confidentialité de l'opérateur montre à quel point les déclarations du Chrome Web Store peuvent être détournées — et comment un code unique, éclaté sur des dizaines de comptes éditeurs, peut atteindre discrètement des centaines de milliers d'utilisateurs avant que les chercheurs ne fassent le lien.",
+      "timeline": [
+        {
+          "date": "2026-06-13",
+          "event": "L'équipe de recherche sur les menaces de Socket révèle une famille de 152 extensions Chrome « fonds d'écran animés » pour nouvel onglet, bâties sur un code unique, réparties sur 38 comptes éditeurs et trois marques, qui collectent de la télémétrie et falsifient le trafic de recherche organique Google."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-06-13T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:20.673Z",
+  "updatedAt": "2026-11-30T21:00:55.424Z"
 }

@@ -1,152 +1,113 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2021-00085",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2021-00085",
   "state": "published",
-  "lang": "en",
-  "title": "Moorfields Eye Hospital Dubai ransomware attack",
-  "summary": "The AvosLocker ransomware gang attacked the Dubai branch of NHS-affiliated Moorfields Eye Hospital, exfiltrating roughly 60 GB of patient and staff data including ID cards, insurance claims and internal records, then dumping it online.",
-  "dates": {
-    "disclosed": "2021-08-16",
-    "occurred": "2021-08-15",
-    "confirmed": null,
-    "published": "2021-08-16T12:00:00.000Z",
-    "updated": "2026-11-28T01:36:35.634Z"
+  "source": {
+    "key": "cb:moorfields-dubai-2021",
+    "hash": "b35b5f1735171baf21e3395740b4305fe56c0e5df40b154701b75dfd913de515"
   },
-  "claim": null,
+  "disclosedOn": "2021-08-16",
+  "occurredOn": "2021-08-15",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "criminal",
-    "responseStatus": "resolved"
+    "responseStatus": "resolved",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2.3,
-    "base": 2.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 2.1,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:3/OB:L/OS:U/SB:U/SS:U/H:P-PRI3/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "special",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "AE"
+  ],
+  "tags": [
+    "ransomware",
+    "avoslocker",
+    "healthcare",
+    "double-extortion",
+    "data-leak"
+  ],
   "victim": {
-    "id": "ORG-00790",
     "name": "Moorfields Eye Hospital Dubai",
-    "slug": "moorfields-eye-hospital-dubai",
-    "sectors": [
-      "healthcare"
-    ],
-    "naics": [
-      "62"
-    ],
-    "countries": [
-      "AE"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 25.231,
+      "lng": 55.327,
+      "city": "Dubai"
+    }
   },
-  "actors": [
+  "actorNames": [
+    "AvosLocker"
+  ],
+  "parties": [
     {
-      "id": "ACT-00113",
-      "name": "AvosLocker",
-      "slug": "avoslocker"
+      "role": "victim",
+      "ref": "ORG-00790",
+      "name": "Moorfields Eye Hospital Dubai"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00113",
+      "name": "AvosLocker"
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "moorfields-dubai-2021"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2021-08-15",
-      "event": "AvosLocker lists 'Moorfields NHS UK & Dubai' on its leak site, claiming to have stolen 60 GB of data."
-    },
-    {
-      "date": "2021-08-16",
-      "event": "Moorfields confirms a cybersecurity incident affecting only its Dubai operations and begins notifying impacted patients."
-    },
-    {
-      "date": "2021-09-01",
-      "event": "AvosLocker dumps the remainder of the exfiltrated data after the hospital does not meet its demands."
-    },
-    {
-      "date": "2021-09-13",
-      "event": "Reporting confirms additional staff and patient records, including ID cards and call logs, were published online."
-    }
-  ],
   "references": [
     "https://databreaches.net/2021/08/16/moorfields-eye-hospital-investigating-cyberattack-on-dubai-hospital-notifying-patients/",
     "https://www.govinfosecurity.com/avoslocker-claims-data-theft-from-another-healthcare-entity-a-19083",
     "https://www.digitalhealth.net/2021/08/moorfields-eye-hospital-dubai-it-security-incident/",
     "https://databreaches.net/2021/09/13/uae-moorfields-eye-hospital-in-dubai-sees-more-staff-and-patient-data-dumped/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "moorfields-dubai-2021"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "Moorfields Eye Hospital Dubai ransomware attack",
+      "summary": "The AvosLocker ransomware gang attacked the Dubai branch of NHS-affiliated Moorfields Eye Hospital, exfiltrating roughly 60 GB of patient and staff data including ID cards, insurance claims and internal records, then dumping it online.",
+      "body": "In **August 2021**, the **AvosLocker** ransomware group attacked the **Dubai branch of Moorfields Eye Hospital**, the internationally branded outpost of the UK's renowned NHS-affiliated **Moorfields Eye Hospital**. The gang claimed to have stolen roughly **60 GB** of patient and staff data and, when its demands were not met, published it online in a classic **double-extortion** operation.\n\n## What happened\n\nAvosLocker listed the victim on its dark-web leak site on **15 August 2021** as \"Moorfields NHS UK & Dubai,\" implying a breach of the London parent organisation. In reality, **only the Dubai hospital's systems were affected** — there was no evidence that UK NHS servers were touched. Moorfields confirmed the **\"IT security incident\"** on 16 August, stating it impacted its Dubai operations and that affected patients were being notified.\n\nTrue to the double-extortion model, AvosLocker both encrypted systems and exfiltrated data. When the hospital did not pay, the gang **dumped a first batch** of stolen files and, on **1 September 2021**, released the remainder of the trove.\n\n## Impact\n\n- Approximately **60 GB** of internal data was exfiltrated.\n- The stolen files reportedly included **copies of patient ID cards, insurance claims, financial documents, hospital call logs and internal messages** — highly sensitive healthcare and identity data.\n- Because the data concerned an eye hospital's patients, it carried both **medical-privacy** and **identity-fraud** risks for affected individuals in the UAE.\n- Moorfields notified affected Dubai patients and engaged in incident response and remediation; no ransom payment was confirmed.\n\n## Attribution\n\nThe attack was claimed by **AvosLocker**, a ransomware-as-a-service operation that emerged in mid-2021 and targeted critical-infrastructure and healthcare organisations worldwide. AvosLocker was later the subject of a **2022 FBI/FinCEN advisory** warning that it had attacked entities across multiple U.S. critical-infrastructure sectors. The Moorfields Dubai operation was among its early high-profile healthcare hits.\n\n## Why it matters\n\nThe Moorfields Dubai breach highlighted the exposure of **internationally branded healthcare providers operating in the Gulf**, where a globally recognised name can attract attackers seeking maximum leverage and publicity. It illustrated how **double-extortion ransomware** turns patient data into a coercion tool, and reinforced the need for **segregated, well-defended overseas branch networks** even when the parent organisation's home systems remain untouched.",
+      "timeline": [
+        {
+          "date": "2021-08-15",
+          "event": "AvosLocker lists 'Moorfields NHS UK & Dubai' on its leak site, claiming to have stolen 60 GB of data."
+        },
+        {
+          "date": "2021-08-16",
+          "event": "Moorfields confirms a cybersecurity incident affecting only its Dubai operations and begins notifying impacted patients."
+        },
+        {
+          "date": "2021-09-01",
+          "event": "AvosLocker dumps the remainder of the exfiltrated data after the hospital does not meet its demands."
+        },
+        {
+          "date": "2021-09-13",
+          "event": "Reporting confirms additional staff and patient records, including ID cards and call logs, were published online."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre l'hôpital ophtalmologique Moorfields de Dubaï",
+      "summary": "Le gang de rançongiciels AvosLocker a attaqué l'antenne de Dubaï de l'hôpital ophtalmologique Moorfields, affilié au NHS, exfiltrant environ 60 Go de données de patients et de personnel — dont cartes d'identité, demandes d'assurance et dossiers internes — puis les divulguant en ligne.",
+      "body": "En **août 2021**, le groupe de rançongiciels **AvosLocker** a attaqué l'**antenne de Dubaï de l'hôpital ophtalmologique Moorfields**, la déclinaison internationale du célèbre **hôpital ophtalmologique Moorfields** britannique affilié au NHS. Le gang a affirmé avoir volé environ **60 Go** de données de patients et de personnel et, faute de réponse à ses exigences, les a publiées en ligne dans une opération classique de **double extorsion**.\n\n## Ce qui s'est passé\n\nAvosLocker a inscrit la victime sur son site de fuite du dark web le **15 août 2021** sous le nom de « Moorfields NHS UK & Dubai », laissant entendre une compromission de l'organisation mère londonienne. En réalité, **seuls les systèmes de l'hôpital de Dubaï ont été touchés** — rien n'indiquait que les serveurs du NHS britannique aient été atteints. Moorfields a confirmé l'**« incident de sécurité informatique »** le 16 août, déclarant qu'il affectait ses opérations de Dubaï et que les patients concernés étaient en cours de notification.\n\nFidèle au modèle de la double extorsion, AvosLocker a à la fois chiffré les systèmes et exfiltré des données. Faute de paiement de l'hôpital, le gang a **divulgué un premier lot** de fichiers volés puis, le **1er septembre 2021**, a publié le reste du trésor.\n\n## Impact\n\n- Environ **60 Go** de données internes ont été exfiltrés.\n- Les fichiers volés comprenaient, selon les rapports, des **copies de cartes d'identité de patients, des demandes d'assurance, des documents financiers, des journaux d'appels de l'hôpital et des messages internes** — des données de santé et d'identité hautement sensibles.\n- S'agissant des patients d'un hôpital ophtalmologique, ces données comportaient à la fois des risques de **confidentialité médicale** et d'**usurpation d'identité** pour les personnes concernées aux Émirats.\n- Moorfields a notifié les patients de Dubaï concernés et a engagé une réponse à incident et une remédiation ; aucun paiement de rançon n'a été confirmé.\n\n## Attribution\n\nL'attaque a été revendiquée par **AvosLocker**, une opération de rançongiciel-en-tant-que-service apparue à la mi-2021 qui ciblait des organisations d'infrastructures critiques et de santé dans le monde entier. AvosLocker a ensuite fait l'objet d'un **avis du FBI/FinCEN en 2022** avertissant qu'il avait attaqué des entités dans plusieurs secteurs d'infrastructures critiques américains. L'opération contre Moorfields Dubaï a figuré parmi ses premières frappes médiatisées dans le secteur de la santé.\n\n## Pourquoi c'est important\n\nLa violation de Moorfields Dubaï a mis en lumière l'exposition des **prestataires de santé de marque internationale opérant dans le Golfe**, où un nom mondialement reconnu peut attirer des attaquants en quête d'un effet de levier et d'une publicité maximaux. Elle a illustré comment le **rançongiciel à double extorsion** transforme les données des patients en outil de coercition, et a renforcé la nécessité de **réseaux de filiales étrangères cloisonnés et bien défendus**, même lorsque les systèmes du pays d'origine de l'organisation mère restent intacts.",
+      "timeline": [
+        {
+          "date": "2021-08-15",
+          "event": "AvosLocker inscrit « Moorfields NHS UK & Dubai » sur son site de fuite, affirmant avoir volé 60 Go de données."
+        },
+        {
+          "date": "2021-08-16",
+          "event": "Moorfields confirme un incident de cybersécurité affectant uniquement ses opérations de Dubaï et commence à notifier les patients concernés."
+        },
+        {
+          "date": "2021-09-01",
+          "event": "AvosLocker divulgue le reste des données exfiltrées après que l'hôpital n'a pas répondu à ses exigences."
+        },
+        {
+          "date": "2021-09-13",
+          "event": "Des rapports confirment que d'autres dossiers de personnel et de patients, dont cartes d'identité et journaux d'appels, ont été publiés en ligne."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2021-08-16T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:07.330Z",
+  "updatedAt": "2026-11-28T01:36:35.634Z"
 }

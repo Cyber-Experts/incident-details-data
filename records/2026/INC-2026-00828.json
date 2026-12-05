@@ -1,130 +1,73 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00828",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00828",
   "state": "published",
-  "lang": "en",
-  "title": "SBC Medical Group data breach exposes information on more than 2 million people",
-  "summary": "Cosmetic-clinic management firm SBC Medical Group disclosed in an SEC filing that attackers compromised databases holding information on more than two million patients of clinics it manages in Japan, along with staff records.",
-  "dates": {
-    "disclosed": "2026-11-20",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2026-11-20T12:00:00.000Z",
-    "updated": "2026-11-28T10:13:41.759Z"
+  "source": {
+    "key": "cb:sbc-medical-group-2026-11-20",
+    "hash": "3500169878549bbb4e8a519b15e43df421c7edf44524ee1484704167c371de67"
   },
-  "claim": null,
+  "disclosedOn": "2026-11-20",
   "classification": {
-    "vector": "unknown",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "unknown",
+    "impact": "data-theft",
     "responseStatus": "contained"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 3.9,
-    "base": 3.9,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 3.5,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:M/PS:3/OB:L/OS:U/SB:N/SS:0/H:P-PRI3/AS:C/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "special",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-03557",
-    "name": "SBC Medical Group",
-    "slug": "sbc-medical-group",
-    "sectors": [
-      "healthcare"
-    ],
-    "naics": [
-      "62"
-    ],
-    "countries": [
-      "JP"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": 2000000,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2026-11-20",
-      "event": "SBC Medical Group discloses in a filing with the US Securities and Exchange Commission that attackers accessed databases of patient and employee information at clinics it manages in Japan; it says both incidents have been remediated."
-    }
+  "sectors": [
+    "healthcare"
   ],
-  "references": [
-    "https://www.securityweek.com/sbc-medical-group-data-breach-impacts-over-2-million/"
+  "countries": [
+    "JP"
+  ],
+  "tags": [
+    "healthcare",
+    "japan",
+    "data-breach",
+    "patient-data"
+  ],
+  "figures": {
+    "recordsAffected": 2000000
+  },
+  "rated": "PB:M/PS:3/OB:L/OS:U/SB:N/SS:0/H:P-PRI3",
+  "victim": {
+    "name": "SBC Medical Group"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-03557",
+      "name": "SBC Medical Group"
+    }
   ],
   "crosswalk": {
     "cyberbreaches": "sbc-medical-group-2026-11-20"
   },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "references": [
+    "https://www.securityweek.com/sbc-medical-group-data-breach-impacts-over-2-million/"
+  ],
+  "texts": {
+    "en": {
+      "title": "SBC Medical Group data breach exposes information on more than 2 million people",
+      "summary": "Cosmetic-clinic management firm SBC Medical Group disclosed in an SEC filing that attackers compromised databases holding information on more than two million patients of clinics it manages in Japan, along with staff records.",
+      "body": "On **20 November 2026**, **SBC Medical Group** — a California-listed company (NASDAQ: SBC) that provides management support to cosmetic and aesthetic clinics in Japan — disclosed a data breach affecting more than **two million people**. The company reported the incident in a filing with the US Securities and Exchange Commission, saying attackers had accessed an online platform it manages and compromised databases of customer information associated with certain clinics in Japan.\n\nThe largest exposed group — roughly **1.62 million people** — had basic information taken, including names, addresses, phone numbers, email addresses, dates of birth, gender, patient card numbers, member IDs and survey responses. Smaller sets covered reservation requests (about 255,000 people), web inquiry form contents (about 218,000), and treatment descriptions, review text and stored image file names for tens of thousands more. The company said **customer passwords were also stolen**, while credit card data for 14 people was in a state in which payments could not be processed, such as expired cards.\n\n## Employee data and a second incident\n\nBeyond patient records, the breach exposed around **20,000 employee records** containing names, IDs and passwords, and bank, pension and tax information for 459 staff. SBC also disclosed a separate incident involving **Tribeau**, a third-party reservation service, in which attackers used administrator accounts to reach data on about 19,000 people, including names, phone numbers, ages and requested treatments.\n\nSBC said it had **isolated the affected server, evicted the attackers and rotated passwords** for the clinics it manages on Tribeau, and stated that \"both incidents have been remediated,\" while it continued to assess the impact on its business and finances. The company did not identify a threat actor behind the intrusions.",
+      "timeline": [
+        {
+          "date": "2026-11-20",
+          "event": "SBC Medical Group discloses in a filing with the US Securities and Exchange Commission that attackers accessed databases of patient and employee information at clinics it manages in Japan; it says both incidents have been remediated."
+        }
+      ]
+    },
+    "fr": {
+      "title": "La fuite de données de SBC Medical Group expose les informations de plus de 2 millions de personnes",
+      "summary": "SBC Medical Group, société de gestion de cliniques esthétiques, a révélé dans un dépôt auprès de la SEC que des attaquants avaient compromis des bases de données contenant les informations de plus de deux millions de patients de cliniques qu'elle gère au Japon, ainsi que des dossiers du personnel.",
+      "body": "Le **20 novembre 2026**, **SBC Medical Group** — une société cotée en Californie (NASDAQ : SBC) qui fournit un appui de gestion à des cliniques esthétiques et de chirurgie plastique au Japon — a révélé une fuite de données touchant plus de **deux millions de personnes**. L'entreprise a signalé l'incident dans un dépôt auprès de la Securities and Exchange Commission américaine, indiquant que des attaquants avaient accédé à une plateforme en ligne qu'elle gère et compromis des bases de données d'informations clients associées à certaines cliniques au Japon.\n\nLe groupe exposé le plus important — environ **1,62 million de personnes** — a vu ses informations de base dérobées, notamment noms, adresses, numéros de téléphone, adresses e-mail, dates de naissance, sexe, numéros de carte patient, identifiants de membre et réponses à des enquêtes. Des ensembles plus restreints couvraient les demandes de réservation (environ 255 000 personnes), le contenu des formulaires de demande en ligne (environ 218 000), ainsi que des descriptions de traitement, des textes d'avis et des noms de fichiers image stockés pour des dizaines de milliers d'autres. L'entreprise a indiqué que **des mots de passe de clients avaient également été volés**, tandis que les données de carte bancaire de 14 personnes se trouvaient dans un état ne permettant pas de traiter des paiements, comme des cartes expirées.\n\n## Données des employés et un second incident\n\nAu-delà des dossiers de patients, la fuite a exposé environ **20 000 dossiers d'employés** contenant noms, identifiants et mots de passe, ainsi que des informations bancaires, de retraite et fiscales pour 459 membres du personnel. SBC a également révélé un incident distinct impliquant **Tribeau**, un service de réservation tiers, dans lequel des attaquants ont utilisé des comptes administrateurs pour atteindre les données d'environ 19 000 personnes, dont noms, numéros de téléphone, âges et traitements demandés.\n\nSBC a indiqué avoir **isolé le serveur touché, évincé les attaquants et renouvelé les mots de passe** des cliniques qu'elle gère sur Tribeau, et a déclaré que « les deux incidents ont été corrigés », tout en continuant d'évaluer l'impact sur son activité et ses finances. L'entreprise n'a pas identifié d'acteur malveillant à l'origine des intrusions.",
+      "timeline": [
+        {
+          "date": "2026-11-20",
+          "event": "SBC Medical Group révèle, dans un dépôt auprès de la Securities and Exchange Commission américaine, que des attaquants ont accédé à des bases de données d'informations de patients et d'employés de cliniques qu'elle gère au Japon ; l'entreprise indique que les deux incidents ont été corrigés."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-11-20T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:27.074Z",
+  "updatedAt": "2026-11-28T10:13:41.759Z"
 }

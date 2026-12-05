@@ -1,195 +1,164 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2022-00025",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2022-00025",
   "state": "published",
-  "lang": "en",
-  "title": "Ronin Bridge heist",
-  "summary": "Lazarus operators compromised five of nine Ronin validator nodes and forged withdrawal signatures, draining 173,600 ETH and 25.5 million USDC (~$625M) — the largest cryptocurrency theft on record at the time.",
-  "dates": {
-    "disclosed": "2022-03-23",
-    "occurred": "2021-11-01",
-    "confirmed": null,
-    "published": "2022-03-23T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:10.570Z"
+  "source": {
+    "key": "cb:ronin-bridge-2022",
+    "hash": "dbd434a5f391a4c73c4144f76efe99db9f51cc956d9fc511c6e0f4ae180dd287"
   },
-  "claim": null,
+  "disclosedOn": "2022-03-23",
+  "occurredOn": "2021-11-01",
   "classification": {
-    "vector": "credential-abuse",
-    "impact": "financial-theft",
-    "motive": "financial",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "criminal",
-    "responseStatus": "contained"
+    "impact": "financial-theft",
+    "vector": "credential-abuse",
+    "motive": "financial",
+    "responseStatus": "contained",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.9,
-    "base": 2.1,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 2.1,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "SEC",
-        "severity": 3
-      },
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 3
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U",
-      "CO": "8"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:L/OS:3/SB:N/SS:0/H:O-SEC3+O-FUN3/AS:R/AC:U/CO:8"
-  },
-  "harm": {
-    "data": null,
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00850",
-    "name": "Sky Mavis / Axie Infinity / Ronin Network",
-    "slug": "sky-mavis-axie-infinity-ronin-network",
-    "sectors": [
-      "finance",
-      "information"
-    ],
-    "naics": [
-      "52",
-      "51"
-    ],
-    "countries": [
-      "VN",
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00020",
-      "name": "DPRK RGB",
-      "slug": "dprk-rgb"
-    },
-    {
-      "id": "ACT-00022",
-      "name": "Lazarus Group",
-      "slug": "lazarus-group",
-      "aliases": [
-        "APT38",
-        "Hidden Cobra",
-        "Zinc",
-        "TraderTraitor",
-        "Stardust Chollima"
-      ],
-      "externalIds": {
-        "mitre": "G0082"
-      }
-    }
+  "sectors": [
+    "finance",
+    "information"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [
-    {
-      "name": "Lazarus cryptocurrency-theft programme",
-      "slug": "lazarus-cryptocurrency-theft-programme"
-    }
+  "countries": [
+    "VN",
+    "US"
   ],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
+  "tags": [
+    "crypto",
+    "lazarus",
+    "north-korea",
+    "bridge",
+    "ronin",
+    "axie-infinity"
+  ],
+  "figures": {
     "lossUsd": 625000000,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
     "downtimeHours": 4320
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:U/PS:U/OB:L/OS:3/SB:N/SS:0/H:O-SEC3+O-FUN3",
+  "victim": {
+    "name": "Sky Mavis / Axie Infinity / Ronin Network",
+    "hq": {
+      "lat": 10.7769,
+      "lng": 106.7009,
+      "city": "Ho Chi Minh City, Vietnam"
+    }
+  },
+  "actorNames": [
+    "Lazarus Group",
+    "DPRK RGB"
+  ],
+  "parties": [
     {
-      "date": "2021-11",
-      "event": "Sky Mavis senior engineer is contacted via LinkedIn by what appears to be a recruiter at a fake company. After multiple interviews, the engineer is sent a PDF 'job offer' with a malicious payload."
+      "role": "victim",
+      "ref": "ORG-00850",
+      "name": "Sky Mavis / Axie Infinity / Ronin Network"
     },
     {
-      "date": "2021-11 / ",
-      "event": "Lazarus operators establish persistence on Sky Mavis infrastructure, identify the Ronin validator key custody architecture, and compromise four of five Sky Mavis-controlled validator signing keys."
+      "role": "actor",
+      "ref": "ACT-00020",
+      "name": "DPRK RGB"
     },
     {
-      "date": "2021-12",
-      "event": "Sky Mavis previously delegated signing authority to Axie DAO during a player onboarding surge. The delegation was never revoked, giving Sky Mavis-controlled keys signing power for both Sky Mavis and Axie DAO validators (5 of 9 total)."
+      "role": "actor",
+      "ref": "ACT-00022",
+      "name": "Lazarus Group"
     },
     {
-      "date": "2022-03-23",
-      "event": "Lazarus operators use the compromised keys to sign two fraudulent withdrawal transactions: 173,600 ETH and 25.5M USDC, totalling ~$625M, to attacker-controlled addresses."
-    },
-    {
-      "date": "2022-03-29",
-      "event": "An Axie Infinity user attempts to withdraw 5,000 ETH and discovers the bridge is drained. Sky Mavis publicly discloses the breach."
-    },
-    {
-      "date": "2022-04-14",
-      "event": "U.S. Treasury OFAC formally attributes the heist to Lazarus Group, sanctioning addresses tied to the operation."
-    },
-    {
-      "date": "2022-04 / ",
-      "event": "Lazarus laundering moves the funds through Tornado Cash. OFAC subsequently sanctions Tornado Cash itself (Aug 8, 2022) citing $455M of Ronin proceeds laundered through it."
-    },
-    {
-      "date": "2022-06-28",
-      "event": "Sky Mavis relaunches the Ronin bridge with a 9-of-9 multisig and additional withdrawal-limit safeguards. Player funds restored from Sky Mavis treasury reserves plus a $150M raise led by Binance."
+      "role": "campaign",
+      "ref": "campaign/lazarus-cryptocurrency-theft-programme",
+      "name": "Lazarus cryptocurrency-theft programme"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "ronin-bridge-2022"
+  },
   "references": [
     "https://roninblockchain.substack.com/p/back-to-building-ronin-network-community",
     "https://home.treasury.gov/news/press-releases/jy0731",
     "https://www.chainalysis.com/blog/lazarus-group-axie-infinity-ronin-bridge-dprk-hack-april-2022/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "ronin-bridge-2022"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "integrity"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "Ronin Bridge heist",
+      "summary": "Lazarus operators compromised five of nine Ronin validator nodes and forged withdrawal signatures, draining 173,600 ETH and 25.5 million USDC (~$625M) — the largest cryptocurrency theft on record at the time.",
+      "body": "On **23 March 2022**, **Lazarus Group** operators executed what was, at the time, the **largest single cryptocurrency theft on record**: ~$625 million in ETH and USDC drained from the **Ronin Bridge**, the Ethereum-side gateway for **Axie Infinity** — at the time the world's largest blockchain-game economy. The heist exploited a **validator-quorum failure** that combined operational debt and key-custody weakness in a way that defined the post-incident understanding of bridge security.\n\n## What happened\n\nRonin is a sidechain operated by **Sky Mavis** to support Axie Infinity, a \"play-to-earn\" NFT-based game that at its 2021 peak had over a million daily active users. To move ETH and USDC between Ethereum and Ronin, players used the **Ronin Bridge**, a custodial bridge secured by a **5-of-9 multisignature validator quorum**. Four validators were operated by Sky Mavis directly; one was operated by the **Axie DAO**; four by external partners.\n\nIn **November 2021**, a Sky Mavis senior engineer was targeted by a Lazarus social-engineering operation following the now-canonical pattern:\n\n- Contact via **LinkedIn** posing as a recruiter at a fake company offering a high-paying remote role.\n- Multiple **interview rounds** to build credibility.\n- A **malicious PDF \"job offer\"** that dropped a backdoor.\n\nOver the following months, Lazarus operators:\n\n- Established persistence on Sky Mavis infrastructure.\n- Identified the validator signing key custody architecture.\n- **Compromised the four Sky Mavis validator signing keys**.\n\nThe catastrophic operational debt that produced the heist was discovered during the forensic post-mortem: in **December 2021**, during a surge of Axie Infinity player onboarding, Sky Mavis had asked the Axie DAO validator to delegate its signing authority to Sky Mavis-controlled validators temporarily to handle the transaction load. **The delegation was never revoked.** It remained in place months later — giving Sky Mavis-controlled keys the ability to sign for **5 of 9 validators**, exactly the quorum threshold.\n\nOn **23 March 2022**, the operators used the compromised keys to sign two fraudulent withdrawal transactions:\n\n- **173,600 ETH** (~$595M at time)\n- **25.5 million USDC** (~$25M)\n\nBoth transactions executed successfully against the bridge contract. The funds moved to attacker-controlled addresses.\n\n## Detection delay\n\nThe heist remained undetected for **six days**. Ronin's monitoring did not flag the unusually-large outbound transactions because they were validly signed by the configured multisig. The breach was discovered on **29 March** when a normal Axie Infinity user attempted to withdraw 5,000 ETH and the bridge contract reported insufficient liquidity.\n\n## Impact\n\n- **$625M stolen** — at the time, the largest single cryptocurrency theft.\n- **Sky Mavis pre-existing treasury** + a **$150M emergency raise led by Binance** funded full restoration of player balances.\n- **Bridge offline for over 90 days** during remediation.\n- **Tornado Cash** subsequently sanctioned by OFAC (8 August 2022), with the sanction explicitly citing Ronin laundering activity through the mixer.\n\n## Attribution\n\nOFAC formally attributed the operation to **Lazarus Group** on **14 April 2022**, sanctioning the attacker-controlled Ethereum addresses. The attribution is consistent with the Lazarus crypto-theft signature: LinkedIn-based recruiter spearphishing, custom backdoors against engineer workstations, patient credential staging, multi-key signing-authority compromise, mixer-and-bridge laundering pipeline.\n\nThe operation is part of the **continuous Lazarus crypto-theft programme** documented in [the Park Jin Hyok 2018 indictment](/en/attacker/park-jin-hyok) and the subsequent expansion of named DPRK cyber operators. Chainalysis, Elliptic, and the U.N. Panel of Experts on DPRK sanctions all attribute the heist to North Korean state actors.\n\n## Why it matters\n\nRonin is the **canonical case for bridge-quorum failure** and the highest-profile demonstration of **Lazarus's targeting of cryptocurrency engineering staff**. It established:\n\n- That **operational debt around validator delegation** is a first-order security risk. The five-month-stale delegation that ultimately gave Lazarus a quorum was a routine operational shortcut that no security review caught.\n- That **bridge multisig schemes** with concentrated single-organisation custody of a quorum's worth of keys are functionally single points of failure regardless of the multisig threshold.\n- That **LinkedIn-based recruiter spearphishing** is now the most operationally effective way to compromise cryptocurrency engineering staff. The Sky Mavis engineer, the Atomic Wallet engineer (2023), the WazirX engineer (2024), and dozens of others have been compromised via variants of the same lure.\n- That **Tornado Cash sanctions** are a viable U.S. policy lever for disrupting crypto laundering, even when the underlying protocol is decentralised. The OFAC designation of a smart contract is itself a precedent that continues to shape both crypto policy and digital-rights litigation.",
+      "timeline": [
+        {
+          "date": "2021-11",
+          "event": "Sky Mavis senior engineer is contacted via LinkedIn by what appears to be a recruiter at a fake company. After multiple interviews, the engineer is sent a PDF 'job offer' with a malicious payload."
+        },
+        {
+          "date": "2021-11 / ",
+          "event": "Lazarus operators establish persistence on Sky Mavis infrastructure, identify the Ronin validator key custody architecture, and compromise four of five Sky Mavis-controlled validator signing keys."
+        },
+        {
+          "date": "2021-12",
+          "event": "Sky Mavis previously delegated signing authority to Axie DAO during a player onboarding surge. The delegation was never revoked, giving Sky Mavis-controlled keys signing power for both Sky Mavis and Axie DAO validators (5 of 9 total)."
+        },
+        {
+          "date": "2022-03-23",
+          "event": "Lazarus operators use the compromised keys to sign two fraudulent withdrawal transactions: 173,600 ETH and 25.5M USDC, totalling ~$625M, to attacker-controlled addresses."
+        },
+        {
+          "date": "2022-03-29",
+          "event": "An Axie Infinity user attempts to withdraw 5,000 ETH and discovers the bridge is drained. Sky Mavis publicly discloses the breach."
+        },
+        {
+          "date": "2022-04-14",
+          "event": "U.S. Treasury OFAC formally attributes the heist to Lazarus Group, sanctioning addresses tied to the operation."
+        },
+        {
+          "date": "2022-04 / ",
+          "event": "Lazarus laundering moves the funds through Tornado Cash. OFAC subsequently sanctions Tornado Cash itself (Aug 8, 2022) citing $455M of Ronin proceeds laundered through it."
+        },
+        {
+          "date": "2022-06-28",
+          "event": "Sky Mavis relaunches the Ronin bridge with a 9-of-9 multisig and additional withdrawal-limit safeguards. Player funds restored from Sky Mavis treasury reserves plus a $150M raise led by Binance."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Casse du Ronin Bridge",
+      "summary": "Des opérateurs de Lazarus ont compromis cinq des neuf nœuds validateurs de Ronin et falsifié des signatures de retrait, siphonnant 173 600 ETH et 25,5 millions d'USDC (~625 M$) — le plus important vol de cryptomonnaie jamais enregistré à l'époque.",
+      "body": "Le **23 mars 2022**, des opérateurs du **Lazarus Group** ont exécuté ce qui était, à l'époque, le **plus important vol de cryptomonnaie jamais enregistré** : ~625 millions de dollars en ETH et USDC siphonnés du **Ronin Bridge**, la passerelle côté Ethereum d'**Axie Infinity** — alors la plus grande économie de jeu sur blockchain au monde. Le casse a exploité une **défaillance de quorum de validateurs** qui combinait dette opérationnelle et faiblesse de la garde des clés d'une manière qui a façonné la compréhension post-incident de la sécurité des ponts.\n\n## Ce qui s'est passé\n\nRonin est une sidechain exploitée par **Sky Mavis** pour soutenir Axie Infinity, un jeu « play-to-earn » à base de NFT qui, à son pic en 2021, comptait plus d'un million d'utilisateurs actifs quotidiens. Pour déplacer des ETH et des USDC entre Ethereum et Ronin, les joueurs utilisaient le **Ronin Bridge**, un pont à garde sécurisé par un **quorum de validateurs multisignature 5-sur-9**. Quatre validateurs étaient exploités directement par Sky Mavis ; un par l'**Axie DAO** ; quatre par des partenaires externes.\n\nEn **novembre 2021**, un ingénieur senior de Sky Mavis a été ciblé par une opération d'ingénierie sociale de Lazarus suivant le schéma désormais canonique :\n\n- Contact via **LinkedIn** en se faisant passer pour un recruteur d'une fausse entreprise proposant un poste à distance bien rémunéré.\n- Plusieurs **tours d'entretien** pour établir une crédibilité.\n- Un **PDF malveillant d'« offre d'emploi »** déposant une porte dérobée.\n\nAu cours des mois suivants, les opérateurs de Lazarus ont :\n\n- Établi une persistance sur l'infrastructure de Sky Mavis.\n- Identifié l'architecture de garde des clés de signature des validateurs.\n- **Compromis les quatre clés de signature des validateurs de Sky Mavis**.\n\nLa dette opérationnelle catastrophique à l'origine du casse a été découverte lors de l'autopsie forensique : en **décembre 2021**, durant une affluence de nouveaux joueurs d'Axie Infinity, Sky Mavis avait demandé au validateur de l'Axie DAO de déléguer temporairement son autorité de signature aux validateurs contrôlés par Sky Mavis afin de gérer la charge de transactions. **La délégation n'a jamais été révoquée.** Elle est restée en place des mois plus tard — conférant aux clés contrôlées par Sky Mavis la capacité de signer pour **5 validateurs sur 9**, soit exactement le seuil de quorum.\n\nLe **23 mars 2022**, les opérateurs ont utilisé les clés compromises pour signer deux transactions de retrait frauduleuses :\n\n- **173 600 ETH** (~595 M$ à l'époque)\n- **25,5 millions d'USDC** (~25 M$)\n\nLes deux transactions se sont exécutées avec succès auprès du contrat du pont. Les fonds ont été transférés vers des adresses contrôlées par les attaquants.\n\n## Délai de détection\n\nLe casse est resté indétecté pendant **six jours**. La surveillance de Ronin n'a pas signalé les transactions sortantes anormalement importantes car elles étaient valablement signées par le multisig configuré. La violation a été découverte le **29 mars** lorsqu'un utilisateur ordinaire d'Axie Infinity a tenté de retirer 5 000 ETH et que le contrat du pont a signalé une liquidité insuffisante.\n\n## Impact\n\n- **625 M$ dérobés** — à l'époque, le plus important vol de cryptomonnaie en une seule fois.\n- **La trésorerie préexistante de Sky Mavis** + une **levée d'urgence de 150 M$ menée par Binance** ont financé la restauration complète des soldes des joueurs.\n- **Pont hors ligne pendant plus de 90 jours** durant la remédiation.\n- **Tornado Cash** ensuite sanctionné par l'OFAC (8 août 2022), la sanction citant explicitement l'activité de blanchiment du casse Ronin via le mixeur.\n\n## Attribution\n\nL'OFAC a formellement attribué l'opération au **Lazarus Group** le **14 avril 2022**, sanctionnant les adresses Ethereum contrôlées par les attaquants. L'attribution est cohérente avec la signature des vols de crypto par Lazarus : spearphishing via de faux recruteurs sur LinkedIn, portes dérobées sur mesure contre les postes de travail d'ingénieurs, préparation patiente d'identifiants, compromission de l'autorité de signature multi-clés, pipeline de blanchiment par mixeur et pont.\n\nL'opération s'inscrit dans le **programme continu de vol de crypto de Lazarus** documenté dans [l'acte d'accusation de Park Jin Hyok de 2018](/fr/attacker/park-jin-hyok) et l'extension ultérieure des opérateurs cyber nord-coréens nommés. Chainalysis, Elliptic et le Groupe d'experts de l'ONU sur les sanctions contre la RPDC attribuent tous le casse à des acteurs étatiques nord-coréens.\n\n## Pourquoi c'est important\n\nRonin est le **cas canonique de défaillance de quorum de pont** et la démonstration la plus médiatisée du **ciblage par Lazarus du personnel d'ingénierie en cryptomonnaie**. Il a établi :\n\n- Que la **dette opérationnelle liée à la délégation de validateurs** est un risque de sécurité de premier ordre. La délégation laissée en place pendant cinq mois, qui a finalement donné à Lazarus un quorum, était un raccourci opérationnel de routine qu'aucun audit de sécurité n'a détecté.\n- Que les **schémas multisig de ponts** dont la garde d'un quorum de clés est concentrée dans une seule organisation constituent fonctionnellement des points de défaillance uniques, quel que soit le seuil du multisig.\n- Que le **spearphishing via de faux recruteurs sur LinkedIn** est désormais le moyen le plus efficace opérationnellement de compromettre le personnel d'ingénierie en cryptomonnaie. L'ingénieur de Sky Mavis, l'ingénieur d'Atomic Wallet (2023), l'ingénieur de WazirX (2024) et des dizaines d'autres ont été compromis via des variantes du même leurre.\n- Que les **sanctions contre Tornado Cash** constituent un levier politique américain viable pour perturber le blanchiment de crypto, même lorsque le protocole sous-jacent est décentralisé. La désignation par l'OFAC d'un contrat intelligent est en soi un précédent qui continue de façonner à la fois la politique crypto et le contentieux des droits numériques.",
+      "timeline": [
+        {
+          "date": "2021-11",
+          "event": "Un ingénieur senior de Sky Mavis est contacté via LinkedIn par ce qui semble être un recruteur d'une fausse entreprise. Après plusieurs entretiens, l'ingénieur reçoit un PDF d'« offre d'emploi » porteur d'une charge malveillante."
+        },
+        {
+          "date": "2021-11 / ",
+          "event": "Les opérateurs de Lazarus établissent une persistance sur l'infrastructure de Sky Mavis, identifient l'architecture de garde des clés des validateurs Ronin et compromettent quatre des cinq clés de signature de validateur contrôlées par Sky Mavis."
+        },
+        {
+          "date": "2021-12",
+          "event": "Sky Mavis avait précédemment délégué son autorité de signature à l'Axie DAO lors d'une montée en charge de l'accueil de joueurs. La délégation n'a jamais été révoquée, conférant aux clés contrôlées par Sky Mavis un pouvoir de signature pour les validateurs de Sky Mavis et de l'Axie DAO (5 sur 9 au total)."
+        },
+        {
+          "date": "2022-03-23",
+          "event": "Les opérateurs de Lazarus utilisent les clés compromises pour signer deux transactions de retrait frauduleuses : 173 600 ETH et 25,5 M d'USDC, soit un total de ~625 M$, vers des adresses contrôlées par les attaquants."
+        },
+        {
+          "date": "2022-03-29",
+          "event": "Un utilisateur d'Axie Infinity tente de retirer 5 000 ETH et découvre que le pont est vidé. Sky Mavis révèle publiquement la violation."
+        },
+        {
+          "date": "2022-04-14",
+          "event": "L'OFAC du Trésor américain attribue formellement le casse au Lazarus Group, sanctionnant les adresses liées à l'opération."
+        },
+        {
+          "date": "2022-04 / ",
+          "event": "Le blanchiment opéré par Lazarus fait transiter les fonds par Tornado Cash. L'OFAC sanctionne ensuite Tornado Cash lui-même (8 août 2022), invoquant 455 M$ de produits du casse Ronin blanchis par ce biais."
+        },
+        {
+          "date": "2022-06-28",
+          "event": "Sky Mavis relance le pont Ronin avec un multisig 9-sur-9 et des garde-fous supplémentaires sur les limites de retrait. Les fonds des joueurs sont restitués à partir des réserves de trésorerie de Sky Mavis, complétées par une levée de 150 M$ menée par Binance."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2022-03-23T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:08.675Z",
+  "updatedAt": "2026-11-30T20:59:10.570Z"
 }

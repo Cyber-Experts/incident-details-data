@@ -1,162 +1,144 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00398",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00398",
   "state": "published",
-  "lang": "en",
-  "title": "DigiCert support portal compromise and misissued EV code signing certificates",
-  "summary": "An attacker posing as a customer infected DigiCert support workstations via chat and harvested EV code signing initialization codes; 60 certificates were revoked, some used to sign Zhong Stealer.",
-  "dates": {
-    "disclosed": "2026-04-18",
-    "occurred": "2026-04-02",
-    "confirmed": null,
-    "published": "2026-04-18T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:48.484Z"
+  "source": {
+    "key": "cb:digicert-2026-04-18",
+    "hash": "8eec57bae11c8b708eece83841688d9de70636355ded76efdd4a8af7dca31c80"
   },
-  "claim": null,
+  "disclosedOn": "2026-04-18",
+  "occurredOn": "2026-04-02",
   "classification": {
-    "vector": "social-engineering",
-    "impact": "unknown",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "vector": "social-engineering",
     "responseStatus": "resolved"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.3,
-    "base": 1.4,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 1.4,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "SEC",
-        "severity": 2
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:L/OS:2/SB:U/SS:U/H:O-SEC2/AS:R/AC:U"
-  },
-  "harm": {
-    "data": null,
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "certificate-authority",
+    "code-signing",
+    "ev-certificates",
+    "support-portal",
+    "zhong-stealer",
+    "digicert"
+  ],
+  "rated": "PB:U/PS:U/OB:L/OS:2/SB:U/SS:U/H:O-SEC2",
   "victim": {
-    "id": "ORG-03139",
     "name": "DigiCert, Inc.",
-    "slug": "digicert-inc",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 40.4295,
+      "lng": -111.892,
+      "city": "Lehi, Utah"
+    }
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "parties": [
     {
-      "date": "2026-04-02",
-      "event": "A threat actor posing as a customer sends ZIP files disguised as screenshots through DigiCert's support chat; a fifth attempt compromises a support analyst's workstation."
-    },
-    {
-      "date": "2026-04-03",
-      "event": "DigiCert's Trust Operations team detects, isolates and cleans the first compromised workstation and considers the incident contained."
-    },
-    {
-      "date": "2026-04-04",
-      "event": "A second analyst workstation is compromised through the same vector; an EDR malfunction leaves it undetected."
-    },
-    {
-      "date": "2026-04-05",
-      "event": "DigiCert receives the first third-party certificate problem report linking one of its code signing certificates to malware."
-    },
-    {
-      "date": "2026-04-14",
-      "event": "DigiCert identifies the second compromised workstation and begins masking initialization codes in proxied support sessions."
-    },
-    {
-      "date": "2026-04-17",
-      "event": "DigiCert revokes the last of 60 affected code signing certificates and cancels pending orders in the window of interest."
-    },
-    {
-      "date": "2026-04-18",
-      "event": "DigiCert files a preliminary incident report on Mozilla Bugzilla (bug 2033170)."
-    },
-    {
-      "date": "2026-04-28",
-      "event": "DigiCert publishes its full incident report, naming the Zhong Stealer malware family."
-    },
-    {
-      "date": "2026-07-09",
-      "event": "DigiCert posts its closure summary stating that all remediation action items are complete."
+      "role": "victim",
+      "ref": "ORG-03139",
+      "name": "DigiCert, Inc."
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "digicert-2026-04-18"
+  },
   "references": [
     "https://bugzilla.mozilla.org/show_bug.cgi?id=2033170",
     "https://www.securityweek.com/digicert-revokes-certificates-after-support-portal-hack/",
     "https://cyberinsider.com/digicert-suffers-breach-stolen-certificates-used-to-sign-malware/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "digicert-2026-04-18"
-  },
-  "veris": {
-    "action": [
-      "social"
-    ],
-    "attribute": [],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "DigiCert support portal compromise and misissued EV code signing certificates",
+      "summary": "An attacker posing as a customer infected DigiCert support workstations via chat and harvested EV code signing initialization codes; 60 certificates were revoked, some used to sign Zhong Stealer.",
+      "body": "On **18 April 2026**, **DigiCert**, one of the largest publicly trusted certificate authorities, opened Mozilla Bugzilla bug 2033170, titled \"DigiCert: Misissued code signing certificates\". The preliminary report said a malware incident had targeted a customer support team member and that the threat actor had been able to procure **initialization codes for a limited number of code signing certificates**, a few of which were then used to sign malware. The full incident report followed on **28 April 2026**.\n\n## What happened\n\nAccording to DigiCert's report, on **2 April 2026** a threat actor contacted the support team through a customer chat channel and repeatedly sent ZIP files presented as customer screenshots. The archives contained a `.scr` executable. Security controls blocked four delivery attempts, but a fifth compromised a support analyst's workstation. DigiCert's Trust Operations team detected and contained that machine on **3 April** and judged the incident closed.\n\nIt was not. A second analyst workstation had been compromised through the same vector on **4 April**, and a malfunctioning CrowdStrike deployment meant it went unnoticed. From that endpoint, the attacker used a support portal feature that lets analysts view customer accounts from the customer's perspective. That view exposed **initialization codes for approved but not yet delivered EV code signing orders**. As DigiCert put it, an initialization code combined with an approved order is enough to obtain the certificate, so the attacker could collect valid EV code signing certificates issued in other customers' names.\n\nThird-party researchers began sending certificate problem reports from **5 April**, which DigiCert initially treated as routine key-compromise revocations. The pattern led to a wider review, and the second compromised workstation was found on **14 April**.\n\n## Impact\n\nDigiCert revoked **60 code signing certificates** between 14 and 17 April, with the revocation date backdated to each certificate's issuance date. Of these, **27 were explicitly linked to the threat actor** (11 reported by community members who tied them to malware, 16 found by DigiCert) and **33 were revoked as a precaution** because customer control could not be confirmed. The affected certificates came from four issuing CAs, including DigiCert Trusted G4 code signing intermediates and the reseller-branded GoGetSSL and Verokey CAs. Certificates flagged by researchers had been used to sign the **Zhong Stealer** malware family; press coverage citing security researchers linked the activity to a China-based crime group tracked as GoldenEyeDog (APT-Q-27).\n\nDigiCert said it found no evidence that the attacker misused other internal systems, changed account settings, abused validation data or caused any non code signing misissuance. There was no indication that private keys held by customers were compromised.\n\n## Response\n\nDigiCert listed four contributing factors: incomplete EDR coverage, excessive privilege in the support portal's customer view, initialization codes not being protected as bearer credentials, and permissive file transfer in support channels. Remediation included masking initialization codes and making proxied support access read-only, file-type restrictions and sandboxing for support channels, EDR policy fixes with coverage monitoring, MFA hardening and network egress controls. DigiCert reported all action items complete in July 2026, and the bug was closed on 20 July.\n\n## Why it matters\n\nCode signing certificates, and EV ones in particular, buy malware instant credibility with operating systems and security tools. This incident shows that a CA's weakest point may not be its signing infrastructure but its help desk: a single malicious file sent through a support chat was enough to turn routine customer-service tooling into a source of trusted certificates for a malware operation.",
+      "timeline": [
+        {
+          "date": "2026-04-02",
+          "event": "A threat actor posing as a customer sends ZIP files disguised as screenshots through DigiCert's support chat; a fifth attempt compromises a support analyst's workstation."
+        },
+        {
+          "date": "2026-04-03",
+          "event": "DigiCert's Trust Operations team detects, isolates and cleans the first compromised workstation and considers the incident contained."
+        },
+        {
+          "date": "2026-04-04",
+          "event": "A second analyst workstation is compromised through the same vector; an EDR malfunction leaves it undetected."
+        },
+        {
+          "date": "2026-04-05",
+          "event": "DigiCert receives the first third-party certificate problem report linking one of its code signing certificates to malware."
+        },
+        {
+          "date": "2026-04-14",
+          "event": "DigiCert identifies the second compromised workstation and begins masking initialization codes in proxied support sessions."
+        },
+        {
+          "date": "2026-04-17",
+          "event": "DigiCert revokes the last of 60 affected code signing certificates and cancels pending orders in the window of interest."
+        },
+        {
+          "date": "2026-04-18",
+          "event": "DigiCert files a preliminary incident report on Mozilla Bugzilla (bug 2033170)."
+        },
+        {
+          "date": "2026-04-28",
+          "event": "DigiCert publishes its full incident report, naming the Zhong Stealer malware family."
+        },
+        {
+          "date": "2026-07-09",
+          "event": "DigiCert posts its closure summary stating that all remediation action items are complete."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Compromission du portail de support de DigiCert et certificats de signature de code EV émis à tort",
+      "summary": "Un attaquant se faisant passer pour un client a infecté des postes du support de DigiCert et récupéré des codes d'initialisation de certificats EV ; 60 certificats révoqués, dont certains signaient Zhong Stealer.",
+      "body": "Le **18 avril 2026**, **DigiCert**, l'une des plus grandes autorités de certification reconnues publiquement, a ouvert le bug Mozilla Bugzilla 2033170, intitulé « DigiCert: Misissued code signing certificates ». Le rapport préliminaire indiquait qu'un incident lié à un malware avait visé un membre de l'équipe de support client et que l'attaquant avait pu obtenir des **codes d'initialisation pour un nombre limité de certificats de signature de code**, dont quelques-uns avaient ensuite servi à signer des logiciels malveillants. Le rapport d'incident complet a suivi le **28 avril 2026**.\n\n## Ce qui s'est passé\n\nSelon le rapport de DigiCert, le **2 avril 2026**, un attaquant a contacté l'équipe de support via un canal de chat client et a envoyé à plusieurs reprises des fichiers ZIP présentés comme des captures d'écran. Les archives contenaient un exécutable `.scr`. Les protections ont bloqué quatre tentatives, mais la cinquième a compromis le poste d'un analyste du support. L'équipe Trust Operations de DigiCert a détecté et isolé cette machine le **3 avril** et a jugé l'incident clos.\n\nCe n'était pas le cas. Un second poste d'analyste avait été compromis par le même vecteur le **4 avril**, et un déploiement défaillant de CrowdStrike a empêché de le repérer. Depuis ce poste, l'attaquant a utilisé une fonction du portail de support permettant aux analystes de consulter les comptes clients du point de vue du client. Cette vue exposait les **codes d'initialisation de commandes de certificats de signature de code EV approuvées mais pas encore livrées**. Comme l'a expliqué DigiCert, un code d'initialisation associé à une commande approuvée suffit pour obtenir le certificat : l'attaquant a ainsi pu récupérer des certificats EV valides émis au nom d'autres clients.\n\nDes chercheurs tiers ont commencé à envoyer des signalements de problèmes de certificats à partir du **5 avril**, que DigiCert a d'abord traités comme des révocations ordinaires pour compromission de clé. La récurrence de ces signalements a conduit à un examen plus large, et le second poste compromis a été découvert le **14 avril**.\n\n## Impact\n\nDigiCert a révoqué **60 certificats de signature de code** entre le 14 et le 17 avril, avec une date de révocation fixée rétroactivement à la date d'émission de chaque certificat. Parmi eux, **27 étaient explicitement liés à l'attaquant** (11 signalés par des membres de la communauté qui les associaient à des malwares, 16 identifiés par DigiCert) et **33 ont été révoqués par précaution**, faute de pouvoir confirmer le contrôle par le client. Les certificats concernés provenaient de quatre AC émettrices, dont des intermédiaires de signature de code DigiCert Trusted G4 et les AC aux marques des revendeurs GoGetSSL et Verokey. Les certificats signalés par les chercheurs avaient servi à signer la famille de malware **Zhong Stealer** ; la presse, citant des chercheurs en sécurité, a rattaché cette activité à un groupe criminel basé en Chine suivi sous le nom de GoldenEyeDog (APT-Q-27).\n\nDigiCert affirme n'avoir trouvé aucune preuve d'une utilisation abusive d'autres systèmes internes, d'une modification des paramètres de comptes, d'un détournement des données de validation ni d'une émission erronée de certificats autres que de signature de code. Rien n'indique que les clés privées détenues par les clients aient été compromises.\n\n## Réponse\n\nDigiCert a relevé quatre facteurs contributifs : une couverture EDR incomplète, des privilèges excessifs dans la vue client du portail de support, des codes d'initialisation non protégés comme des identifiants au porteur et un transfert de fichiers trop permissif dans les canaux de support. Les mesures correctives comprennent le masquage des codes d'initialisation et le passage en lecture seule des accès de support par procuration, des restrictions de types de fichiers et un bac à sable pour les canaux de support, la correction des politiques EDR avec une surveillance de leur couverture, le renforcement de la MFA et des contrôles des flux sortants. DigiCert a déclaré toutes les actions achevées en juillet 2026, et le bug a été clos le 20 juillet.\n\n## Pourquoi c'est important\n\nLes certificats de signature de code, et en particulier les certificats EV, confèrent immédiatement aux malwares une crédibilité auprès des systèmes d'exploitation et des outils de sécurité. Cet incident montre que le point faible d'une autorité de certification n'est pas forcément son infrastructure de signature, mais son service d'assistance : un seul fichier malveillant envoyé via un chat de support a suffi à transformer un outil de service client ordinaire en source de certificats de confiance pour une opération de malware.",
+      "timeline": [
+        {
+          "date": "2026-04-02",
+          "event": "Un attaquant se faisant passer pour un client envoie via le chat d'assistance de DigiCert des fichiers ZIP déguisés en captures d'écran ; une cinquième tentative compromet le poste d'un analyste du support."
+        },
+        {
+          "date": "2026-04-03",
+          "event": "L'équipe Trust Operations de DigiCert détecte, isole et nettoie le premier poste compromis et considère l'incident comme maîtrisé."
+        },
+        {
+          "date": "2026-04-04",
+          "event": "Un second poste d'analyste est compromis par le même vecteur ; un dysfonctionnement de l'EDR empêche sa détection."
+        },
+        {
+          "date": "2026-04-05",
+          "event": "DigiCert reçoit le premier signalement d'un tiers associant l'un de ses certificats de signature de code à un malware."
+        },
+        {
+          "date": "2026-04-14",
+          "event": "DigiCert identifie le second poste compromis et commence à masquer les codes d'initialisation dans les sessions de support par procuration."
+        },
+        {
+          "date": "2026-04-17",
+          "event": "DigiCert révoque le dernier des 60 certificats de signature de code concernés et annule les commandes en attente sur la période en cause."
+        },
+        {
+          "date": "2026-04-18",
+          "event": "DigiCert publie un rapport d'incident préliminaire sur Mozilla Bugzilla (bug 2033170)."
+        },
+        {
+          "date": "2026-04-28",
+          "event": "DigiCert publie son rapport d'incident complet, qui nomme la famille de malware Zhong Stealer."
+        },
+        {
+          "date": "2026-07-09",
+          "event": "DigiCert publie son résumé de clôture, indiquant que toutes les actions correctives sont achevées."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-04-18T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:15.779Z",
+  "updatedAt": "2026-11-30T21:00:48.484Z"
 }

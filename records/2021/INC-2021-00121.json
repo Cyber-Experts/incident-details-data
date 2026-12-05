@@ -1,154 +1,75 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2021-00121",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2021-00121",
   "state": "published",
-  "lang": "en",
-  "title": "Amedia ransomware attack",
-  "summary": "A ransomware attack encrypted the central systems of Amedia, Norway's largest local-newspaper group, halting presses and disrupting subscription and advertising systems for more than 70 titles serving around 2 million readers. Amedia refused to pay.",
-  "dates": {
-    "disclosed": "2021-12-28",
-    "occurred": "2021-12-27",
-    "confirmed": null,
-    "published": "2021-12-28T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:09.554Z"
+  "source": {
+    "key": "cb:amedia-2021",
+    "hash": "737bfd3199e4ccc3134bfbc29705894c480ee55ebd52fcfd26bbba688931e4b0"
   },
-  "claim": null,
+  "disclosedOn": "2021-12-28",
+  "occurredOn": "2021-12-27",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "criminal",
-    "responseStatus": "resolved"
+    "responseStatus": "resolved",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.1,
-    "base": 1.2,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U",
-      "CN": "H"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:1/OB:L/OS:U/SB:U/SS:U/H:P-PRI1/AS:R/AC:U/CN:H"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "NO"
+  ],
+  "tags": [
+    "ransomware",
+    "vice-society",
+    "printnightmare",
+    "media",
+    "press-freedom",
+    "ransom-refused"
+  ],
+  "figures": {
+    "peopleAffected": 2000000,
+    "basis": "claimed"
   },
   "victim": {
-    "id": "ORG-00826",
     "name": "Amedia",
-    "slug": "amedia",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "NO"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 59.9139,
+      "lng": 10.7522,
+      "city": "Oslo"
+    }
   },
-  "actors": [
+  "actorNames": [
+    "Vice Society"
+  ],
+  "parties": [
     {
-      "id": "ACT-00128",
+      "role": "victim",
+      "ref": "ORG-00826",
+      "name": "Amedia"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00128",
       "name": "Vice Society",
-      "slug": "vice-society",
-      "aliases": [
-        "Vanilla Tempest",
-        "DEV-0832"
-      ],
-      "externalIds": {
-        "misp": "c4132d43-2405-43ca-9940-a6f78e007861",
-        "malpedia": "Vanilla Tempest"
-      },
-      "attribution": {
-        "certainty": "suspected"
-      }
-    }
-  ],
-  "individuals": [],
-  "malware": [],
-  "products": [
+      "certainty": "suspected"
+    },
     {
+      "role": "exploited-product",
+      "ref": "product/microsoft-windows",
       "name": "Microsoft Windows",
-      "slug": "microsoft-windows"
+      "enriched": true
     }
   ],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": 2000000,
-    "countBasis": "claimed",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [
-    "CVE-2021-34527"
-  ],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "cves": [
     {
-      "date": "2021-12-27",
-      "event": "Overnight, attackers deploy ransomware that encrypts Amedia's central information systems."
-    },
-    {
-      "date": "2021-12-28",
-      "event": "Amedia discovers the attack; systems for newspaper production, advertising and subscription management stop functioning, halting the presses."
-    },
-    {
-      "date": "2021-12-28",
-      "event": "Amedia establishes alternative workflows to produce roughly 20 of its newspapers; most other titles cannot be printed."
-    },
-    {
-      "date": "2021-12-29",
-      "event": "Amedia confirms it has no intention of paying the ransom and shares the ransom note with police."
-    },
-    {
-      "date": "2021-12-30",
-      "event": "The Vice Society ransomware gang is reported as the likely actor; the PrintNightmare vulnerability is suspected as an entry vector."
+      "id": "CVE-2021-34527"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "amedia-2021"
+  },
   "references": [
     "https://www.bankinfosecurity.com/ransomware-attack-affects-newspaper-publishing-in-norway-a-18221",
     "https://www.securityweek.com/norwegian-media-firm-amedia-suffers-disruption-due-cyberattack/",
@@ -156,21 +77,63 @@
     "https://www.cpomagazine.com/cyber-security/norwegian-media-company-amedia-suffered-a-serious-cyber-attack-that-left-newspapers-unprinted/",
     "https://siliconangle.com/2021/12/30/vice-society-hacks-norwegian-newspaper-takes-credit-spar-attack/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "amedia-2021"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "Amedia ransomware attack",
+      "summary": "A ransomware attack encrypted the central systems of Amedia, Norway's largest local-newspaper group, halting presses and disrupting subscription and advertising systems for more than 70 titles serving around 2 million readers. Amedia refused to pay.",
+      "body": "On the night of **27–28 December 2021**, a ransomware attack struck **Amedia**, Norway's largest publisher of local newspapers, encrypting its central IT systems and bringing newspaper production to a halt. With **more than 70 titles** serving roughly **two million readers**, the attack instantly became one of the most disruptive cyber incidents ever to hit the Norwegian press.\n\n## What happened\n\nThe attackers deployed ransomware that encrypted **Amedia's central information systems** — the platforms responsible for producing newspapers, managing advertising, and handling subscriptions. When those systems went down, Amedia was unable to print most of its papers. The company managed to produce roughly **20 newspapers** through improvised, alternative workflows, but the majority could not go to print on schedule.\n\nSecurity researchers reported that the **PrintNightmare** vulnerability (**CVE-2021-34527**), a critical Windows Print Spooler remote-code-execution flaw disclosed earlier in 2021, was a suspected entry vector. The **Vice Society** ransomware gang — known for targeting organizations slow to patch PrintNightmare — was reported as the likely perpetrator.\n\n## Data exposure\n\nAmedia's central systems stored sensitive personal data on both subscribers and employees. Subscriber records included **names, addresses, mobile numbers, email addresses, and subscription history**; employee data included **employment agreements, social-security (national-identity) numbers, and salary information**. Amedia warned of the risk that this data had been accessed, while continuing to investigate the full scope.\n\n## Response\n\nAmedia took a firm public stance: it stated it had **no intention of paying any ransom** and handed the attackers' ransom note to the police. The company prioritized rebuilding clean systems from backups and restoring publishing capacity title by title over the following days.\n\n## Why it matters\n\nThe Amedia attack underscored the **press-freedom dimension of ransomware**: by paralyzing the production systems of a national newspaper group, attackers can silence dozens of local outlets at once, degrading the public's access to information. It also reinforced the danger of **unpatched commodity vulnerabilities** like PrintNightmare — a flaw with a public fix — being weaponized against media infrastructure. Amedia's refusal to pay, paired with a backup-driven recovery, became a frequently cited example of disciplined ransomware response in the Nordic media sector.",
+      "timeline": [
+        {
+          "date": "2021-12-27",
+          "event": "Overnight, attackers deploy ransomware that encrypts Amedia's central information systems."
+        },
+        {
+          "date": "2021-12-28",
+          "event": "Amedia discovers the attack; systems for newspaper production, advertising and subscription management stop functioning, halting the presses."
+        },
+        {
+          "date": "2021-12-28",
+          "event": "Amedia establishes alternative workflows to produce roughly 20 of its newspapers; most other titles cannot be printed."
+        },
+        {
+          "date": "2021-12-29",
+          "event": "Amedia confirms it has no intention of paying the ransom and shares the ransom note with police."
+        },
+        {
+          "date": "2021-12-30",
+          "event": "The Vice Society ransomware gang is reported as the likely actor; the PrintNightmare vulnerability is suspected as an entry vector."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Amedia",
+      "summary": "Une attaque par rançongiciel a chiffré les systèmes centraux d'Amedia, le plus grand groupe de presse locale de Norvège, arrêtant les rotatives et perturbant les systèmes d'abonnement et de publicité de plus de 70 titres servant environ 2 millions de lecteurs. Amedia a refusé de payer.",
+      "body": "Dans la nuit du **27 au 28 décembre 2021**, une attaque par rançongiciel a frappé **Amedia**, le plus grand éditeur de journaux locaux de Norvège, chiffrant ses systèmes informatiques centraux et paralysant la production des journaux. Avec **plus de 70 titres** servant environ **deux millions de lecteurs**, l'attaque est instantanément devenue l'un des incidents cyber les plus perturbateurs ayant jamais touché la presse norvégienne.\n\n## Ce qui s'est passé\n\nLes attaquants ont déployé un rançongiciel qui a chiffré les **systèmes d'information centraux d'Amedia** — les plateformes responsables de la production des journaux, de la gestion de la publicité et du traitement des abonnements. Lorsque ces systèmes sont tombés, Amedia s'est trouvée incapable d'imprimer la plupart de ses journaux. L'entreprise est parvenue à produire environ **20 journaux** grâce à des flux de travail improvisés et alternatifs, mais la majorité n'a pas pu être imprimée dans les délais.\n\nLes chercheurs en sécurité ont indiqué que la vulnérabilité **PrintNightmare** (**CVE-2021-34527**), une faille critique d'exécution de code à distance du spouleur d'impression Windows divulguée plus tôt en 2021, était un vecteur d'entrée soupçonné. Le gang de rançongiciels **Vice Society** — connu pour cibler les organisations lentes à corriger PrintNightmare — a été désigné comme l'auteur probable.\n\n## Exposition des données\n\nLes systèmes centraux d'Amedia stockaient des données personnelles sensibles concernant à la fois les abonnés et les employés. Les fiches des abonnés comprenaient **noms, adresses, numéros de mobile, adresses e-mail et historique d'abonnement** ; les données des employés comprenaient **contrats de travail, numéros de sécurité sociale (identité nationale) et informations salariales**. Amedia a averti du risque que ces données aient été consultées, tout en poursuivant son enquête sur l'ampleur totale.\n\n## Réponse\n\nAmedia a adopté une position publique ferme : elle a déclaré n'avoir **aucune intention de payer la moindre rançon** et a remis la note de rançon des attaquants à la police. L'entreprise a donné la priorité à la reconstruction de systèmes propres à partir de sauvegardes et au rétablissement de la capacité d'édition titre par titre au cours des jours suivants.\n\n## Pourquoi c'est important\n\nL'attaque contre Amedia a souligné la **dimension liberté de la presse des rançongiciels** : en paralysant les systèmes de production d'un groupe de presse national, les attaquants peuvent réduire au silence des dizaines de médias locaux d'un coup, dégradant l'accès du public à l'information. Elle a aussi renforcé le danger que des **vulnérabilités courantes non corrigées** comme PrintNightmare — une faille pourtant dotée d'un correctif public — soient utilisées comme armes contre les infrastructures médiatiques. Le refus d'Amedia de payer, associé à une reprise fondée sur les sauvegardes, est devenu un exemple fréquemment cité de réponse disciplinée aux rançongiciels dans le secteur des médias nordiques.",
+      "timeline": [
+        {
+          "date": "2021-12-27",
+          "event": "Durant la nuit, les attaquants déploient un rançongiciel qui chiffre les systèmes d'information centraux d'Amedia."
+        },
+        {
+          "date": "2021-12-28",
+          "event": "Amedia découvre l'attaque ; les systèmes de production des journaux, de publicité et de gestion des abonnements cessent de fonctionner, arrêtant les rotatives."
+        },
+        {
+          "date": "2021-12-28",
+          "event": "Amedia met en place des flux de travail alternatifs pour produire environ 20 de ses journaux ; la plupart des autres titres ne peuvent être imprimés."
+        },
+        {
+          "date": "2021-12-29",
+          "event": "Amedia confirme n'avoir aucune intention de payer la rançon et transmet la note de rançon à la police."
+        },
+        {
+          "date": "2021-12-30",
+          "event": "Le gang de rançongiciels Vice Society est désigné comme l'auteur probable ; la vulnérabilité PrintNightmare est soupçonnée comme vecteur d'entrée."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2021-12-28T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:08.353Z",
+  "updatedAt": "2026-11-30T20:59:09.554Z"
 }

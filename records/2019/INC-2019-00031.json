@@ -1,133 +1,54 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2019-00031",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2019-00031",
   "state": "published",
-  "lang": "en",
-  "title": "Deezer data breach (2019)",
-  "summary": "A 2019 snapshot of Deezer user data, retained by a former third-party partner in violation of its contract, was leaked in November 2022 and exposed roughly 229 million records — including names, emails, dates of birth, and locations. No passwords or payment data were affected.",
-  "dates": {
-    "disclosed": "2019-04-22",
-    "occurred": "2019-01-01",
-    "confirmed": null,
-    "published": "2019-04-22T12:00:00.000Z",
-    "updated": "2026-11-30T09:40:46.036Z"
+  "source": {
+    "key": "cb:deezer-2019-hibp",
+    "hash": "f2b4277ead6ad535c601e0374118e933f7135738f08ef2f35e0838cd8223f2d7"
   },
-  "claim": null,
+  "disclosedOn": "2019-04-22",
+  "occurredOn": "2019-01-01",
   "classification": {
-    "vector": "unknown",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "unknown",
+    "impact": "data-theft",
     "responseStatus": "resolved"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 4.8,
-    "base": 4.8,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 4.5,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 2
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:X/PS:2/OB:L/OS:U/SB:N/SS:0/H:P-PRI2/AS:C/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "credentials",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00532",
-    "name": "Deezer",
-    "slug": "deezer",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "FR"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "tags": [
+    "data-breach",
+    "hibp",
+    "third-party-breach",
+    "supply-chain",
+    "pii-exposure"
+  ],
+  "figures": {
     "recordsAffected": 229037936,
-    "peopleAffected": 229037936,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "peopleAffected": 229037936
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:X/PS:2/OB:L/OS:U/SB:N/SS:0/H:P-PRI2",
+  "victim": {
+    "name": "Deezer",
+    "hq": {
+      "lat": 48.8566,
+      "lng": 2.3522,
+      "city": "Paris, France"
+    }
+  },
+  "parties": [
     {
-      "date": "2019",
-      "event": "A third-party service provider takes a snapshot of Deezer user data while working with the streaming service."
-    },
-    {
-      "date": "2020",
-      "event": "Deezer ends its relationship with the provider; under contract, the provider was required to destroy the retained data."
-    },
-    {
-      "date": "2022-11-06",
-      "event": "A ~60 GB CSV file containing 257.8 million records is posted to a well-known breach forum."
-    },
-    {
-      "date": "2022-11",
-      "event": "Researchers and outlets including Music Business Worldwide report the exposure of over 220 million Deezer users."
-    },
-    {
-      "date": "2022-11",
-      "event": "Deezer confirms a third-party breach, stating no passwords or payment data were compromised and that the provider had retained data in breach of contract."
-    },
-    {
-      "date": "2023",
-      "event": "The dataset is loaded into Have I Been Pwned at 229,037,936 unique email addresses, letting users check exposure."
+      "role": "victim",
+      "ref": "ORG-00532",
+      "name": "Deezer"
     }
   ],
+  "crosswalk": {
+    "hibp": "Deezer",
+    "cyberbreaches": "deezer-2019-hibp"
+  },
   "references": [
     "https://haveibeenpwned.com/Breach/Deezer",
     "https://support.deezer.com/hc/en-gb/articles/7726141292317-Third-Party-Data-Breach",
@@ -135,21 +56,69 @@
     "https://purplesec.us/breach-report/deezer-data-leak-228-million-users/",
     "https://haveibeenpwned.com/PwnedWebsites#Deezer"
   ],
-  "crosswalk": {
-    "hibp": "Deezer",
-    "cyberbreaches": "deezer-2019-hibp"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Deezer data breach (2019)",
+      "summary": "A 2019 snapshot of Deezer user data, retained by a former third-party partner in violation of its contract, was leaked in November 2022 and exposed roughly 229 million records — including names, emails, dates of birth, and locations. No passwords or payment data were affected.",
+      "timeline": [
+        {
+          "date": "2019",
+          "event": "A third-party service provider takes a snapshot of Deezer user data while working with the streaming service."
+        },
+        {
+          "date": "2020",
+          "event": "Deezer ends its relationship with the provider; under contract, the provider was required to destroy the retained data."
+        },
+        {
+          "date": "2022-11-06",
+          "event": "A ~60 GB CSV file containing 257.8 million records is posted to a well-known breach forum."
+        },
+        {
+          "date": "2022-11",
+          "event": "Researchers and outlets including Music Business Worldwide report the exposure of over 220 million Deezer users."
+        },
+        {
+          "date": "2022-11",
+          "event": "Deezer confirms a third-party breach, stating no passwords or payment data were compromised and that the provider had retained data in breach of contract."
+        },
+        {
+          "date": "2023",
+          "event": "The dataset is loaded into Have I Been Pwned at 229,037,936 unique email addresses, letting users check exposure."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Fuite de données Deezer (2019)",
+      "summary": "Un instantané de 2019 des données utilisateurs de Deezer, conservé par un ancien partenaire tiers en violation de son contrat, a été diffusé en novembre 2022 et a exposé environ 229 millions d'enregistrements — noms, e-mails, dates de naissance et localisations. Aucun mot de passe ni donnée de paiement n'a été touché.",
+      "timeline": [
+        {
+          "date": "2019",
+          "event": "Un prestataire de services tiers prend un instantané des données utilisateurs de Deezer pendant sa collaboration avec le service de streaming."
+        },
+        {
+          "date": "2020",
+          "event": "Deezer met fin à sa relation avec le prestataire ; selon le contrat, ce dernier devait détruire les données conservées."
+        },
+        {
+          "date": "2022-11-06",
+          "event": "Un fichier CSV d'environ 60 Go contenant 257,8 millions d'enregistrements est publié sur un forum de fuites bien connu."
+        },
+        {
+          "date": "2022-11",
+          "event": "Des chercheurs et médias comme Music Business Worldwide signalent l'exposition de plus de 220 millions d'utilisateurs Deezer."
+        },
+        {
+          "date": "2022-11",
+          "event": "Deezer confirme une fuite chez un tiers, indiquant qu'aucun mot de passe ni donnée de paiement n'a été compromis et que le prestataire avait conservé les données en violation du contrat."
+        },
+        {
+          "date": "2023",
+          "event": "Le jeu de données est intégré à Have I Been Pwned avec 229 037 936 adresses e-mail uniques, permettant aux utilisateurs de vérifier leur exposition."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2019-04-22T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:00.776Z",
+  "updatedAt": "2026-11-30T09:40:46.036Z"
 }

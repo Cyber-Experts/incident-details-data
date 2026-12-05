@@ -1,166 +1,80 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00571",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00571",
   "state": "published",
-  "lang": "en",
-  "title": "Baker Distributing ShinyHunters Salesforce data-extortion leak (2026)",
-  "summary": "After negotiations stalled, the ShinyHunters extortion crew published data it claimed to have stolen from Baker Distributing's Salesforce and SharePoint systems, exposing more than 100,000 customer email addresses and contact records.",
-  "dates": {
-    "disclosed": "2026-06-07",
-    "occurred": "2026-05-23",
-    "confirmed": null,
-    "published": "2026-06-07T12:00:00.000Z",
-    "updated": "2026-11-28T17:40:27.252Z"
+  "source": {
+    "key": "cb:baker-distributing-2026-06-07",
+    "hash": "cd97e17b32ac58b02693f5cfc6916f41a703b6505d4e6aa2bcd92936ae0e589e"
   },
-  "claim": null,
+  "eventKey": "chain:rl-scattered-lapsus-hunters-salesforce",
+  "disclosedOn": "2026-06-07",
+  "occurredOn": "2026-05-23",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "data-theft",
-    "motive": "unknown",
+    "responseStatus": "ongoing",
     "causes": [
       "ICE-403"
-    ],
-    "confidence": "reported",
-    "actorType": "unknown",
-    "responseStatus": "ongoing"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 3.7,
-    "base": 4.1,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 3.2,
-      "organisations": 1.4,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 2
-      },
-      {
-        "party": "organisations",
-        "kind": "PRI",
-        "severity": 2
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "O",
-      "CN": "H",
-      "SP": "C"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:H/PS:2/OB:L/OS:2/SB:N/SS:0/H:P-PRI2+O-PRI2/AS:R/AC:O/CN:H/SP:C"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "basic",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-03308",
-    "name": "Baker Distributing Company",
-    "slug": "baker-distributing-company",
-    "sectors": [
-      "retail"
-    ],
-    "naics": [
-      "44-45"
-    ],
-    "countries": [
-      "US"
-    ],
-    "sameEvent": [
-      "INC-2025-01502",
-      "INC-2025-01520",
-      "INC-2025-01529",
-      "INC-2025-05891",
-      "INC-2026-00304",
-      "INC-2026-00358",
-      "INC-2026-00378",
-      "INC-2026-00407",
-      "INC-2026-00560",
-      "INC-2026-00654",
-      "INC-2026-00684"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00173",
-      "name": "ShinyHunters",
-      "slug": "shinyhunters",
-      "externalIds": {
-        "misp": "d4fd0a30-15d4-4dfd-bf98-beff5fe34c33",
-        "mitre": "G1057",
-        "malpedia": "ShinyHunters"
-      }
-    }
+  "sectors": [
+    "retail"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [
-    {
-      "id": "ORG-03660",
-      "name": "Salesforce",
-      "slug": "salesforce"
-    }
+  "countries": [
+    "US"
   ],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [
-      "INC-2025-05891"
-    ],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "tags": [
+    "data-breach",
+    "extortion",
+    "shinyhunters",
+    "salesforce",
+    "sharepoint",
+    "hvac"
+  ],
+  "figures": {
     "recordsAffected": 102935,
-    "peopleAffected": null,
-    "countBasis": "claimed",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "basis": "claimed"
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:H/PS:2/OB:L/OS:2/SB:N/SS:0/H:P-PRI2+O-PRI2",
+  "victim": {
+    "name": "Baker Distributing Company",
+    "hq": {
+      "lat": 30.1316,
+      "lng": -81.524,
+      "city": "Jacksonville, Florida, USA"
+    }
+  },
+  "actorNames": [
+    "ShinyHunters"
+  ],
+  "parties": [
     {
-      "date": "2026-05-23",
-      "event": "ShinyHunters lists Baker Distributing Company on its 'pay or leak' site, threatening to release over 260,000 Salesforce records unless negotiations begin."
+      "role": "victim",
+      "ref": "ORG-03308",
+      "name": "Baker Distributing Company"
     },
     {
-      "date": "2026-05-27",
-      "event": "The negotiation deadline set by ShinyHunters passes without payment."
+      "role": "actor",
+      "ref": "ACT-00173",
+      "name": "ShinyHunters"
     },
     {
-      "date": "2026-06 (e",
-      "event": "ShinyHunters publishes data it says came from Baker's Salesforce and SharePoint infrastructure, including roughly 103,000 unique email addresses with names, addresses, phone numbers, and support tickets."
-    },
-    {
-      "date": "2026-06-07",
-      "event": "Have I Been Pwned indexes the Baker Distributing breach at 102,935 affected accounts."
+      "role": "third-party",
+      "ref": "ORG-03660",
+      "name": "Salesforce",
+      "enriched": true
     }
   ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2025-05891",
+      "createdAt": "2026-12-01T13:51:22.325Z"
+    }
+  ],
+  "crosswalk": {
+    "hibp": "BakerDistributing",
+    "cyberbreaches": "baker-distributing-2026-06-07"
+  },
   "references": [
     "https://cybernews.com/security/baker-distributing-ransomware-salesforce-sharepoint-leak/",
     "https://haveibeenpwned.com/Breach/BakerDistributing",
@@ -168,21 +82,55 @@
     "https://www.dataproof.co.za/index.php/2026/06/07/baker-distributing-102935-breached-accounts/",
     "https://haveibeenpwned.com/PwnedWebsites#BakerDistributing"
   ],
-  "crosswalk": {
-    "hibp": "BakerDistributing",
-    "cyberbreaches": "baker-distributing-2026-06-07"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Baker Distributing ShinyHunters Salesforce data-extortion leak (2026)",
+      "summary": "After negotiations stalled, the ShinyHunters extortion crew published data it claimed to have stolen from Baker Distributing's Salesforce and SharePoint systems, exposing more than 100,000 customer email addresses and contact records.",
+      "body": "On or around **7 June 2026**, the data-extortion group **ShinyHunters** made good on a threat and published a trove of data it claimed to have stolen from **Baker Distributing Company** — one of the largest U.S. wholesale distributors of HVAC, refrigeration, and foodservice equipment, and a business unit of Watsco. The leak followed failed negotiations after the company was added to the group's \"pay or leak\" site in May.\n\n## What happened\n\nShinyHunters listed Baker on its leak site on **23 May 2026**, claiming to hold more than **260,000 Salesforce records** and setting a negotiation deadline of **27 May**. When that deadline passed without payment, the group published the data in early June. Cybernews researchers who reviewed the dataset reported that most of the exposed material appears to have originated from **SharePoint repositories** alongside the **Salesforce** records, comprising internal business documentation and customer contact information.\n\nHave I Been Pwned subsequently indexed the breach at **102,935 affected accounts**, drawn from the roughly 103,000 unique email addresses in the leak. Exposed fields included names, physical addresses, phone numbers, and support tickets relating to Baker's HVAC contractor customer base — largely corporate contact and support data rather than highly sensitive personal records.\n\n## Impact\n\n- **~103,000 unique email addresses** exposed; HIBP indexes **102,935 affected accounts**.\n- ShinyHunters claimed **more than 260,000 Salesforce records** in total.\n- Exposed data: names, addresses, phone numbers, and support tickets, plus internal SharePoint documents.\n- No ransom is known to have been paid; the data was published after negotiations stalled.\n\n## Why it matters\n\nThe Baker leak fits the broader **SaaS data-extortion pattern** ShinyHunters has run through 2025–2026, in which attackers steal data from cloud platforms such as Salesforce and then pressure victims directly rather than deploying file-encrypting ransomware. Even when the stolen data is mostly business contact information of \"limited sensitivity,\" publication still hands competitors and downstream scammers a clean, structured customer list — a reminder that the value of a leak is not only in how sensitive each field is, but in how complete and ready-to-use the dataset is.",
+      "timeline": [
+        {
+          "date": "2026-05-23",
+          "event": "ShinyHunters lists Baker Distributing Company on its 'pay or leak' site, threatening to release over 260,000 Salesforce records unless negotiations begin."
+        },
+        {
+          "date": "2026-05-27",
+          "event": "The negotiation deadline set by ShinyHunters passes without payment."
+        },
+        {
+          "date": "2026-06 (e",
+          "event": "ShinyHunters publishes data it says came from Baker's Salesforce and SharePoint infrastructure, including roughly 103,000 unique email addresses with names, addresses, phone numbers, and support tickets."
+        },
+        {
+          "date": "2026-06-07",
+          "event": "Have I Been Pwned indexes the Baker Distributing breach at 102,935 affected accounts."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Fuite d'extorsion ShinyHunters chez Baker Distributing via Salesforce (2026)",
+      "summary": "Après l'échec des négociations, le groupe d'extorsion ShinyHunters a publié des données qu'il affirme avoir volées dans les systèmes Salesforce et SharePoint de Baker Distributing, exposant plus de 100 000 adresses e-mail de clients et enregistrements de contact.",
+      "body": "Vers le **7 juin 2026**, le groupe d'extorsion de données **ShinyHunters** a mis sa menace à exécution en publiant un ensemble de données qu'il affirme avoir volé à **Baker Distributing Company** — l'un des plus grands distributeurs de gros américains d'équipements de CVC, de réfrigération et de restauration, et une unité commerciale de Watsco. La fuite fait suite à l'échec des négociations après l'inscription de l'entreprise sur le site « payer ou fuiter » du groupe en mai.\n\n## Ce qui s'est passé\n\nShinyHunters a inscrit Baker sur son site de fuite le **23 mai 2026**, affirmant détenir plus de **260 000 enregistrements Salesforce** et fixant un délai de négociation au **27 mai**. Ce délai passé sans paiement, le groupe a publié les données début juin. Les chercheurs de Cybernews ayant examiné l'ensemble de données ont indiqué que l'essentiel du matériel exposé semble provenir de **dépôts SharePoint** aux côtés des enregistrements **Salesforce**, comprenant de la documentation interne et des informations de contact clients.\n\nHave I Been Pwned a ensuite référencé la fuite à **102 935 comptes touchés**, issus des quelque 103 000 adresses e-mail uniques présentes dans la fuite. Les champs exposés comprenaient des noms, adresses physiques, numéros de téléphone et tickets d'assistance liés à la clientèle d'installateurs CVC de Baker — essentiellement des données de contact et d'assistance professionnelles plutôt que des données personnelles très sensibles.\n\n## Impact\n\n- **~103 000 adresses e-mail uniques** exposées ; HIBP référence **102 935 comptes touchés**.\n- ShinyHunters revendiquait au total **plus de 260 000 enregistrements Salesforce**.\n- Données exposées : noms, adresses, numéros de téléphone et tickets d'assistance, ainsi que des documents SharePoint internes.\n- Aucune rançon connue n'a été payée ; les données ont été publiées après l'échec des négociations.\n\n## Pourquoi c'est important\n\nLa fuite de Baker s'inscrit dans le **schéma plus large d'extorsion de données SaaS** que ShinyHunters mène depuis 2025–2026, où les attaquants volent des données de plateformes cloud comme Salesforce puis font pression directement sur les victimes plutôt que de déployer un rançongiciel chiffrant les fichiers. Même lorsque les données volées sont surtout des informations de contact professionnelles de « sensibilité limitée », leur publication offre aux concurrents et aux escrocs en aval une liste clients propre et structurée — un rappel que la valeur d'une fuite ne tient pas seulement à la sensibilité de chaque champ, mais à l'exhaustivité et à l'exploitabilité immédiate du jeu de données.",
+      "timeline": [
+        {
+          "date": "2026-05-23",
+          "event": "ShinyHunters inscrit Baker Distributing Company sur son site « payer ou fuiter », menaçant de divulguer plus de 260 000 enregistrements Salesforce à défaut de négociation."
+        },
+        {
+          "date": "2026-05-27",
+          "event": "Le délai de négociation fixé par ShinyHunters expire sans paiement."
+        },
+        {
+          "date": "2026-06 (d",
+          "event": "ShinyHunters publie des données qu'il dit provenir de l'infrastructure Salesforce et SharePoint de Baker, dont environ 103 000 adresses e-mail uniques accompagnées de noms, adresses, numéros de téléphone et tickets d'assistance."
+        },
+        {
+          "date": "2026-06-07",
+          "event": "Have I Been Pwned référence la fuite de Baker Distributing avec 102 935 comptes touchés."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-06-07T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:20.436Z",
+  "updatedAt": "2026-11-28T17:40:27.252Z"
 }

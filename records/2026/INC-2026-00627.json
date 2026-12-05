@@ -1,141 +1,102 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00627",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00627",
   "state": "published",
-  "lang": "en",
-  "title": "Adobe ColdFusion CVE-2026-48282 exploited within days of patch",
-  "summary": "Attackers began exploiting CVE-2026-48282, a maximum-severity path traversal flaw in Adobe ColdFusion's Remote Development Services that allows unauthenticated remote code execution, shortly after Adobe patched it on 30 June 2026.",
-  "dates": {
-    "disclosed": "2026-07-07",
-    "occurred": "2026-06-30",
-    "confirmed": null,
-    "published": "2026-07-07T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:56.995Z"
+  "source": {
+    "key": "cb:adobe-coldfusion-cve-2026-48282-2026-07-07",
+    "hash": "39122cc5f753a8f424fba8ca8323418560339c705d42f33528db26388a0d3074"
   },
-  "claim": null,
+  "disclosedOn": "2026-07-07",
+  "occurredOn": "2026-06-30",
   "classification": {
-    "vector": "vulnerability-exploit",
-    "impact": "unknown",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "vector": "vulnerability-exploit",
     "responseStatus": "ongoing"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": null,
-    "base": null,
-    "level": null,
-    "unscored": "no-harm-established",
-    "parties": {
-      "people": 0,
-      "organisations": 0,
-      "society": 0
-    },
-    "harms": [],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:U/OS:U/SB:U/SS:U/AS:R/AC:U"
-  },
-  "harm": {
-    "data": null,
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "information",
+    "public-administration"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "vulnerability-exploit",
+    "coldfusion",
+    "adobe",
+    "rce",
+    "cisa-kev"
+  ],
+  "rated": "PB:U/PS:U/OB:U/OS:U/SB:U/SS:U",
   "victim": {
-    "id": "ORG-03363",
-    "name": "Adobe ColdFusion deployments",
-    "slug": "adobe-coldfusion-deployments",
-    "sectors": [
-      "information",
-      "public-administration"
-    ],
-    "naics": [
-      "51",
-      "92"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "name": "Adobe ColdFusion deployments"
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [
+  "parties": [
     {
+      "role": "victim",
+      "ref": "ORG-03363",
+      "name": "Adobe ColdFusion deployments"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/adobe-coldfusion",
       "name": "Adobe ColdFusion",
-      "slug": "adobe-coldfusion"
+      "enriched": true
     }
   ],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [
-    "CVE-2026-48282"
-  ],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "cves": [
     {
-      "date": "2026-06-30",
-      "event": "Adobe patches CVE-2026-48282 and nine other critical ColdFusion flaws in a security bulletin."
-    },
-    {
-      "date": "2026-07-02",
-      "event": "KEVIntel honeypot sensors capture in-the-wild exploitation; watchTowr publishes technical analysis."
-    },
-    {
-      "date": "2026-07-07",
-      "event": "Exploitation is widely reported; CISA adds the flaw to its Known Exploited Vulnerabilities catalog and sets a 10 July remediation deadline for federal agencies."
+      "id": "CVE-2026-48282"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "adobe-coldfusion-cve-2026-48282-2026-07-07"
+  },
   "references": [
     "https://www.helpnetsecurity.com/2026/07/07/adobe-coldfusion-cve-2026-48282-exploitation-detected/",
     "https://www.bleepingcomputer.com/news/security/max-severity-adobe-coldfusion-flaw-now-exploited-in-attacks/",
     "https://www.securityweek.com/critical-adobe-coldfusion-vulnerability-exploited-in-attacks/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "adobe-coldfusion-cve-2026-48282-2026-07-07"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Adobe ColdFusion CVE-2026-48282 exploited within days of patch",
+      "summary": "Attackers began exploiting CVE-2026-48282, a maximum-severity path traversal flaw in Adobe ColdFusion's Remote Development Services that allows unauthenticated remote code execution, shortly after Adobe patched it on 30 June 2026.",
+      "body": "In early **July 2026**, attackers began exploiting **CVE-2026-48282**, a **maximum-severity** vulnerability in **Adobe ColdFusion** that Adobe had patched on **30 June 2026** alongside nine other critical flaws. The bug is a **path traversal in the Remote Development Services (RDS) file I/O handler** that lets an unauthenticated attacker write files and achieve **remote code execution** on the server.\n\nVulnerability-intelligence firm **KEVIntel** detected exploitation attempts against its honeypots on 2 July, the same day **watchTowr** researchers published a technical analysis. On 7 and 8 July, the flaw was added to **CISA's Known Exploited Vulnerabilities** catalog, with U.S. federal civilian agencies ordered to remediate by 10 July.\n\n## Exposure\n\nExploitation requires RDS to be enabled with RDS authentication disabled, which is not the default configuration, limiting the pool of vulnerable servers. The Shadowserver Foundation tracked roughly **750** internet-facing ColdFusion servers. Fixed versions are ColdFusion 2025 Update 10 and ColdFusion 2023 Update 21, and defenders were advised to hunt for unexpected files in the web root and the `/CFIDE/` directory.\n\n## Why it matters\n\nColdFusion remains common in government, financial and healthcare web stacks, and it has a long history of being exploited soon after patches are released. The near-immediate weaponization of CVE-2026-48282 is another sign that the window between a patch and mass exploitation is now measured in hours or days, which leaves organizations with slow patch cycles exposed by default.",
+      "timeline": [
+        {
+          "date": "2026-06-30",
+          "event": "Adobe patches CVE-2026-48282 and nine other critical ColdFusion flaws in a security bulletin."
+        },
+        {
+          "date": "2026-07-02",
+          "event": "KEVIntel honeypot sensors capture in-the-wild exploitation; watchTowr publishes technical analysis."
+        },
+        {
+          "date": "2026-07-07",
+          "event": "Exploitation is widely reported; CISA adds the flaw to its Known Exploited Vulnerabilities catalog and sets a 10 July remediation deadline for federal agencies."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Adobe ColdFusion : CVE-2026-48282 exploitée quelques jours après le correctif",
+      "summary": "Des attaquants ont commencé à exploiter CVE-2026-48282, une faille de traversée de répertoire de gravité maximale dans les Remote Development Services d'Adobe ColdFusion permettant l'exécution de code à distance sans authentification, peu après le correctif d'Adobe du 30 juin 2026.",
+      "body": "Début **juillet 2026**, des attaquants ont commencé à exploiter **CVE-2026-48282**, une vulnérabilité de **gravité maximale** d'**Adobe ColdFusion** qu'Adobe avait corrigée le **30 juin 2026** en même temps que neuf autres failles critiques. Il s'agit d'une **traversée de répertoire dans le gestionnaire d'entrées-sorties de fichiers des Remote Development Services (RDS)**, qui permet à un attaquant non authentifié d'écrire des fichiers et d'obtenir une **exécution de code à distance** sur le serveur.\n\nLa société de renseignement sur les vulnérabilités **KEVIntel** a détecté des tentatives d'exploitation contre ses honeypots le 2 juillet, le jour même où les chercheurs de **watchTowr** publiaient une analyse technique. Les 7 et 8 juillet, la faille a été ajoutée au catalogue **Known Exploited Vulnerabilities de la CISA**, les agences fédérales civiles américaines devant corriger avant le 10 juillet.\n\n## Exposition\n\nL'exploitation suppose que RDS soit activé et que l'authentification RDS soit désactivée, ce qui n'est pas la configuration par défaut et limite le nombre de serveurs vulnérables. La Shadowserver Foundation recensait environ **750** serveurs ColdFusion exposés sur Internet. Les versions corrigées sont ColdFusion 2025 Update 10 et ColdFusion 2023 Update 21, et les défenseurs étaient invités à rechercher des fichiers inattendus dans la racine web et le répertoire `/CFIDE/`.\n\n## Pourquoi c'est important\n\nColdFusion reste répandu dans les infrastructures web des administrations, de la finance et de la santé, et a une longue histoire d'exploitation rapide après la publication des correctifs. La militarisation quasi immédiate de CVE-2026-48282 confirme que l'intervalle entre un correctif et l'exploitation de masse se compte désormais en heures ou en jours, ce qui expose d'office les organisations aux cycles de correction lents.",
+      "timeline": [
+        {
+          "date": "2026-06-30",
+          "event": "Adobe corrige CVE-2026-48282 et neuf autres failles critiques de ColdFusion dans un bulletin de sécurité."
+        },
+        {
+          "date": "2026-07-02",
+          "event": "Les capteurs honeypot de KEVIntel enregistrent une exploitation active ; watchTowr publie une analyse technique."
+        },
+        {
+          "date": "2026-07-07",
+          "event": "L'exploitation est largement rapportée ; la CISA ajoute la faille à son catalogue Known Exploited Vulnerabilities et fixe au 10 juillet l'échéance de correction pour les agences fédérales."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-07-07T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:21.203Z",
+  "updatedAt": "2026-11-30T21:00:56.995Z"
 }

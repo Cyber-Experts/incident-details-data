@@ -1,125 +1,58 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00577",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00577",
   "state": "published",
-  "lang": "en",
-  "title": "FulcrumSec leaks Global Schools Foundation data, exposing 33,000+ children's and parents' passports",
-  "summary": "The extortion group FulcrumSec claimed it stole roughly 4.8 terabytes of data from Singapore-based Global Schools Foundation after exploiting database credentials left unchanged since a 2022 breach, leaking 33,088 passport numbers belonging to children and parents and around 9.4 million internal messages when ransom negotiations collapsed.",
-  "dates": {
-    "disclosed": "2026-06-10",
-    "occurred": "2022-08-01",
-    "confirmed": null,
-    "published": "2026-06-10T12:00:00.000Z",
-    "updated": "2026-11-28T01:37:57.785Z"
+  "source": {
+    "key": "cb:global-schools-foundation-2026-06-10",
+    "hash": "057a0acf89fa6231122ff24c7b0099c453f89cbe465022c0475bee42b888fa66"
   },
-  "claim": null,
+  "disclosedOn": "2026-06-10",
+  "occurredOn": "2022-08-01",
   "classification": {
-    "vector": "unknown",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "impact": "data-theft",
     "responseStatus": "ongoing"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": null,
-    "base": null,
-    "level": null,
-    "unscored": "no-harm-established",
-    "parties": {
-      "people": 0,
-      "organisations": 0,
-      "society": 0
-    },
-    "harms": [],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:U/OS:U/SB:U/SS:U/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "special",
-    "secrets": "internal",
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "education"
+  ],
+  "countries": [
+    "SG"
+  ],
+  "tags": [
+    "data-breach",
+    "extortion",
+    "education",
+    "fulcrumsec",
+    "mongodb",
+    "singapore"
+  ],
+  "rated": "PB:U/PS:U/OB:U/OS:U/SB:U/SS:U",
   "victim": {
-    "id": "ORG-03313",
     "name": "Global Schools Foundation",
-    "slug": "global-schools-foundation",
-    "sectors": [
-      "education"
-    ],
-    "naics": [
-      "61"
-    ],
-    "countries": [
-      "SG"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 1.3521,
+      "lng": 103.8198,
+      "city": "Singapore"
+    }
   },
-  "actors": [
+  "actorNames": [
+    "FulcrumSec"
+  ],
+  "parties": [
     {
-      "id": "ACT-00236",
-      "name": "FulcrumSec",
-      "slug": "fulcrumsec"
+      "role": "victim",
+      "ref": "ORG-03313",
+      "name": "Global Schools Foundation"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00236",
+      "name": "FulcrumSec"
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "global-schools-foundation-2026-06-10"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2022-08",
-      "event": "An earlier intrusion exposes Global Schools Group database credentials; according to FulcrumSec, the MongoDB passwords are never rotated afterwards."
-    },
-    {
-      "date": "2026-04",
-      "event": "FulcrumSec reportedly regains access using the same unchanged credentials and begins exfiltrating data over roughly a week."
-    },
-    {
-      "date": "2026-06-10",
-      "event": "FulcrumSec lists Global Schools Foundation on its leak site and publishes the stolen data after ransom negotiations break down."
-    },
-    {
-      "date": "2026-06-12",
-      "event": "DataBreaches.Net reports detailed figures from the leak, including 33,088 passport numbers and around 9.4 million internal messages."
-    }
-  ],
   "references": [
     "https://databreaches.net/2026/06/12/after-a-massive-hack-global-schools-groups-negotiator-acted-bizarrely-it-didnt-end-well-for-them/",
     "https://www.ransomware.live/id/R2xvYmFsIFNjaG9vbHMgRm91bmRhdGlvbkBmdWxjcnVtc2Vj",
@@ -127,20 +60,55 @@
     "https://techjacksolutions.com/scc-intel/massive-data-breach-at-global-schools-foundation-exposes-sensitive-student-and-employee-data/",
     "https://www.redpacketsecurity.com/fulcrumsec-ransomware-victim-global-schools-foundation/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "global-schools-foundation-2026-06-10"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "FulcrumSec leaks Global Schools Foundation data, exposing 33,000+ children's and parents' passports",
+      "summary": "The extortion group FulcrumSec claimed it stole roughly 4.8 terabytes of data from Singapore-based Global Schools Foundation after exploiting database credentials left unchanged since a 2022 breach, leaking 33,088 passport numbers belonging to children and parents and around 9.4 million internal messages when ransom negotiations collapsed.",
+      "body": "On **10 June 2026**, the data-extortion group **FulcrumSec** — a relatively new ransomware-style crew that relies on theft and public leaks rather than encryption — listed **Global Schools Foundation (GSF)** on its leak site and dumped what it described as roughly **4.8 terabytes** of data stolen from the Singapore-based education group. GSF, through its operating arm **Global Schools Group (GSG)**, runs a network of international school brands and more than **60 campuses** across India, Malaysia, Cambodia, Japan, Saudi Arabia, Singapore, South Korea, the Philippines, and the United Kingdom, making the breach one of the most consequential education-sector incidents of the year by the sheer sensitivity of the data involved.\n\n## What happened\n\nAccording to FulcrumSec's account, the group first gained a foothold via **database credentials that were never rotated after an earlier breach in 2022** — the same MongoDB passwords reportedly remained valid in 2026. Using that access, the attackers say they exfiltrated data over roughly a week beginning in **April 2026**, and that the intrusion went unnoticed; in their telling, the organisation would likely never have learned of it had FulcrumSec not made contact. The data was published after a ransom negotiation collapsed, with the group complaining to **DataBreaches.Net** that the victim's negotiator had behaved \"bizarrely\" before talks failed.\n\nThe exposed material is unusually sensitive because so much of it concerns minors. FulcrumSec claims the trove includes **33,088 passport numbers** belonging to children and their parents across **66 nationalities**, along with attendance records, teacher passwords, and photos of campus visitors — and around **9.4 million internal messages** spanning **2006 to 2024**.\n\n## Impact\n\n- FulcrumSec claims to have exfiltrated roughly **4.8 TB** of data from Global Schools Group.\n- The leak reportedly includes **33,088 passport numbers** of children and parents across **66 nationalities**.\n- Around **9.4 million internal messages** (2006–2024) are said to be part of the dataset, alongside attendance records and credentials.\n- Initial access is attributed to **MongoDB credentials left unchanged since a 2022 breach**.\n- The data was published after **ransom negotiations failed**; no payment is known to have been made.\n\n## Why it matters\n\nSchools sit on some of the richest personal data anywhere — full identity documents, family relationships, and years of records on children who cannot meaningfully consent or protect themselves — and a leak of tens of thousands of minors' passports is the kind of exposure that can enable identity fraud for a decade or more. The incident is also a stark lesson in basic hygiene: if FulcrumSec's account holds, the entire breach traces back to credentials that were known to be compromised in 2022 and simply never changed, leaving a global school network's most sensitive records reachable years later with old keys.",
+      "timeline": [
+        {
+          "date": "2022-08",
+          "event": "An earlier intrusion exposes Global Schools Group database credentials; according to FulcrumSec, the MongoDB passwords are never rotated afterwards."
+        },
+        {
+          "date": "2026-04",
+          "event": "FulcrumSec reportedly regains access using the same unchanged credentials and begins exfiltrating data over roughly a week."
+        },
+        {
+          "date": "2026-06-10",
+          "event": "FulcrumSec lists Global Schools Foundation on its leak site and publishes the stolen data after ransom negotiations break down."
+        },
+        {
+          "date": "2026-06-12",
+          "event": "DataBreaches.Net reports detailed figures from the leak, including 33,088 passport numbers and around 9.4 million internal messages."
+        }
+      ]
+    },
+    "fr": {
+      "title": "FulcrumSec diffuse les données de Global Schools Foundation, exposant plus de 33 000 passeports d'enfants et de parents",
+      "summary": "Le groupe d'extorsion FulcrumSec affirme avoir volé environ 4,8 téraoctets de données à la fondation singapourienne Global Schools Foundation après avoir exploité des identifiants de base de données restés inchangés depuis une fuite de 2022, diffusant 33 088 numéros de passeport d'enfants et de parents ainsi qu'environ 9,4 millions de messages internes lorsque les négociations sur la rançon ont échoué.",
+      "body": "Le **10 juin 2026**, le groupe d'extorsion de données **FulcrumSec** — une équipe relativement récente, de type rançongiciel, qui mise sur le vol et la publication plutôt que sur le chiffrement — a inscrit **Global Schools Foundation (GSF)** sur son site de fuite et a diffusé ce qu'il décrit comme environ **4,8 téraoctets** de données dérobées à ce groupe éducatif basé à Singapour. À travers sa branche opérationnelle **Global Schools Group (GSG)**, GSF exploite un réseau de marques d'écoles internationales et plus de **60 campus** répartis en Inde, en Malaisie, au Cambodge, au Japon, en Arabie saoudite, à Singapour, en Corée du Sud, aux Philippines et au Royaume-Uni, ce qui fait de cette fuite l'un des incidents les plus lourds de conséquences du secteur éducatif cette année, par la seule sensibilité des données concernées.\n\n## Ce qui s'est passé\n\nSelon le récit de FulcrumSec, le groupe a d'abord pris pied grâce à des **identifiants de base de données jamais renouvelés après une fuite antérieure en 2022** — les mêmes mots de passe MongoDB seraient restés valides en 2026. À l'aide de cet accès, les attaquants affirment avoir exfiltré des données sur environ une semaine à partir d'**avril 2026**, et soutiennent que l'intrusion est passée inaperçue ; selon eux, l'organisation n'en aurait probablement jamais eu connaissance si FulcrumSec ne l'avait pas contactée. Les données ont été publiées après l'échec d'une négociation sur la rançon, le groupe se plaignant auprès de **DataBreaches.Net** du comportement « bizarre » du négociateur de la victime avant la rupture des discussions.\n\nLe matériel exposé est particulièrement sensible parce qu'une grande partie concerne des mineurs. FulcrumSec affirme que le butin comprend **33 088 numéros de passeport** appartenant à des enfants et à leurs parents de **66 nationalités**, ainsi que des registres de présence, des mots de passe d'enseignants et des photos de visiteurs des campus — et environ **9,4 millions de messages internes** couvrant la période **2006 à 2024**.\n\n## Conséquences\n\n- FulcrumSec affirme avoir exfiltré environ **4,8 To** de données de Global Schools Group.\n- La fuite comprendrait **33 088 numéros de passeport** d'enfants et de parents de **66 nationalités**.\n- Environ **9,4 millions de messages internes** (2006–2024) feraient partie du jeu de données, aux côtés de registres de présence et d'identifiants.\n- L'accès initial est attribué à des **identifiants MongoDB restés inchangés depuis une fuite de 2022**.\n- Les données ont été publiées après l'**échec des négociations sur la rançon** ; aucun paiement connu n'a été effectué.\n\n## Pourquoi c'est important\n\nLes écoles détiennent certaines des données personnelles les plus riches qui soient — pièces d'identité complètes, liens familiaux et années de dossiers concernant des enfants qui ne peuvent ni consentir véritablement ni se protéger — et la fuite de dizaines de milliers de passeports de mineurs est le type d'exposition susceptible de nourrir la fraude à l'identité pendant une décennie ou plus. L'incident est aussi une leçon brutale d'hygiène élémentaire : si le récit de FulcrumSec se confirme, toute la fuite remonte à des identifiants connus comme compromis dès 2022 et tout simplement jamais modifiés, laissant les dossiers les plus sensibles d'un réseau scolaire mondial accessibles des années plus tard avec d'anciennes clés.",
+      "timeline": [
+        {
+          "date": "2022-08",
+          "event": "Une intrusion antérieure expose les identifiants de base de données de Global Schools Group ; selon FulcrumSec, les mots de passe MongoDB ne sont jamais changés par la suite."
+        },
+        {
+          "date": "2026-04",
+          "event": "FulcrumSec retrouve un accès à l'aide des mêmes identifiants inchangés et commence à exfiltrer des données sur environ une semaine."
+        },
+        {
+          "date": "2026-06-10",
+          "event": "FulcrumSec inscrit Global Schools Foundation sur son site de fuite et publie les données volées après l'échec des négociations sur la rançon."
+        },
+        {
+          "date": "2026-06-12",
+          "event": "DataBreaches.Net rapporte des chiffres détaillés issus de la fuite, dont 33 088 numéros de passeport et environ 9,4 millions de messages internes."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-06-10T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:20.509Z",
+  "updatedAt": "2026-11-28T01:37:57.785Z"
 }

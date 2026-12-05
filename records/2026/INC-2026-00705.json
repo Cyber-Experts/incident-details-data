@@ -1,138 +1,88 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00705",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00705",
   "state": "published",
-  "lang": "en",
-  "title": "Chess.com discloses data breach via compromised third-party file-transfer app",
-  "summary": "Chess.com began notifying about 4,500 users that their personal information was exposed after an external threat actor gained unauthorised access to a third-party file-transfer application the platform used.",
-  "dates": {
-    "disclosed": "2026-09-03",
-    "occurred": "2026-06-19",
-    "confirmed": null,
-    "published": "2026-09-03T12:00:00.000Z",
-    "updated": "2026-11-30T21:01:00.327Z"
+  "source": {
+    "key": "cb:chess-com-2026-09-03",
+    "hash": "507957bdaa48faf7eb781a3e105743878cf29854b689254888c63d4e80e68970"
   },
-  "claim": null,
+  "disclosedOn": "2026-09-03",
+  "occurredOn": "2026-06-19",
   "classification": {
-    "vector": "unknown",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "unknown",
+    "impact": "data-theft",
     "responseStatus": "resolved"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.5,
-    "base": 1.5,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 1,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:M/PS:1/OB:L/OS:U/SB:N/SS:0/H:P-PRI1/AS:C/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "basic",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-03438",
-    "name": "Chess.com",
-    "slug": "chess-com",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "data-breach",
+    "third-party",
+    "file-transfer",
+    "gaming",
+    "notification"
+  ],
+  "figures": {
     "recordsAffected": 4541,
-    "peopleAffected": 4541,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "peopleAffected": 4541
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:M/PS:1/OB:L/OS:U/SB:N/SS:0/H:P-PRI1",
+  "victim": {
+    "name": "Chess.com"
+  },
+  "parties": [
     {
-      "date": "2026-06-19",
-      "event": "Chess.com discovers suspicious activity involving data stored in a third-party file-transfer application; investigation finds an external actor accessed the system on 5 June and again on 18 June."
-    },
-    {
-      "date": "2026-09-03",
-      "event": "Chess.com begins mailing written breach notifications to the 4,541 individuals whose data was exposed, offering complimentary identity-theft and credit monitoring."
+      "role": "victim",
+      "ref": "ORG-03438",
+      "name": "Chess.com"
     }
   ],
+  "crosswalk": {
+    "hibp": "Chess2026",
+    "cyberbreaches": "chess-com-2026-09-03"
+  },
   "references": [
     "https://cyberinsider.com/chess-com-discloses-data-breach-from-3rd-party-system-compromise/",
     "https://www.neowin.net/news/chesscom-confirms-data-breach/",
     "https://threatlabsnews.xcitium.com/blog/chess-com-data-breach-third-party-file-transfer-app-compromise/",
     "https://haveibeenpwned.com/PwnedWebsites#Chess2026"
   ],
-  "crosswalk": {
-    "hibp": "Chess2026",
-    "cyberbreaches": "chess-com-2026-09-03"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Chess.com discloses data breach via compromised third-party file-transfer app",
+      "summary": "Chess.com began notifying about 4,500 users that their personal information was exposed after an external threat actor gained unauthorised access to a third-party file-transfer application the platform used.",
+      "body": "On **3 September 2026**, **Chess.com** — the world's largest online chess platform, with well over 100 million registered members — began notifying affected users of a data breach stemming from a **compromised third-party file-transfer application** it had used. The company said a total of **4,541 individuals** worldwide had some personal information exposed, a figure it noted represented **fewer than 0.003%** of its user base.\n\nAccording to the disclosure, Chess.com **discovered the suspicious activity on 19 June 2026**, after identifying anomalous access to data held in the external file-transfer tool. The subsequent investigation determined that an outside threat actor had reached the system on **5 June** and again on **18 June**, exfiltrating a limited set of records. The exposed data included users' **names and additional personal identifiers**; the company said **no financial information was involved**, and that its own infrastructure, source code and member-account systems were unaffected.\n\n## Contained to a third-party tool\n\nChess.com stressed that the incident was **confined to a third-party application** rather than its core platform, and that member passwords and account systems were not compromised. The company offered affected users **two years of complimentary identity-theft protection and credit monitoring**, with an enrolment deadline set for later in the year. Given the small number of individuals involved, the absence of financial or credential data, and the completion of the investigation and notifications, the incident was assessed as **resolved** — a reminder that even security-conscious platforms inherit risk from the outside tools in their supply chain.",
+      "timeline": [
+        {
+          "date": "2026-06-19",
+          "event": "Chess.com discovers suspicious activity involving data stored in a third-party file-transfer application; investigation finds an external actor accessed the system on 5 June and again on 18 June."
+        },
+        {
+          "date": "2026-09-03",
+          "event": "Chess.com begins mailing written breach notifications to the 4,541 individuals whose data was exposed, offering complimentary identity-theft and credit monitoring."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Chess.com révèle une fuite de données via une application tierce de transfert de fichiers compromise",
+      "summary": "Chess.com a commencé à informer environ 4 500 utilisateurs que leurs informations personnelles avaient été exposées après qu'un acteur malveillant externe a obtenu un accès non autorisé à une application tierce de transfert de fichiers utilisée par la plateforme.",
+      "body": "Le **3 septembre 2026**, **Chess.com** — la plus grande plateforme d'échecs en ligne au monde, avec bien plus de 100 millions de membres inscrits — a commencé à informer les utilisateurs concernés d'une fuite de données provenant d'une **application tierce de transfert de fichiers compromise** qu'elle utilisait. L'entreprise a indiqué qu'au total **4 541 personnes** dans le monde avaient vu certaines informations personnelles exposées, un chiffre représentant selon elle **moins de 0,003 %** de sa base d'utilisateurs.\n\nSelon la divulgation, Chess.com a **découvert l'activité suspecte le 19 juin 2026**, après avoir repéré un accès anormal à des données conservées dans l'outil externe de transfert de fichiers. L'enquête qui a suivi a établi qu'un acteur malveillant extérieur avait atteint le système le **5 juin** puis de nouveau le **18 juin**, exfiltrant un ensemble limité de dossiers. Les données exposées comprenaient les **noms des utilisateurs et d'autres identifiants personnels** ; l'entreprise a précisé qu'**aucune information financière n'était concernée** et que sa propre infrastructure, son code source et ses systèmes de comptes membres n'avaient pas été touchés.\n\n## Circonscrit à un outil tiers\n\nChess.com a souligné que l'incident se **limitait à une application tierce** plutôt qu'à sa plateforme principale, et que les mots de passe et les systèmes de comptes des membres n'avaient pas été compromis. L'entreprise a offert aux utilisateurs concernés **deux ans de protection gratuite contre l'usurpation d'identité et de surveillance du crédit**, avec une date limite d'inscription fixée plus tard dans l'année. Compte tenu du faible nombre de personnes concernées, de l'absence de données financières ou d'identifiants et de l'achèvement de l'enquête et des notifications, l'incident a été évalué comme **résolu** — un rappel que même les plateformes soucieuses de sécurité héritent du risque des outils externes de leur chaîne d'approvisionnement.",
+      "timeline": [
+        {
+          "date": "2026-06-19",
+          "event": "Chess.com découvre une activité suspecte concernant des données stockées dans une application tierce de transfert de fichiers ; l'enquête révèle qu'un acteur externe a accédé au système le 5 juin puis de nouveau le 18 juin."
+        },
+        {
+          "date": "2026-09-03",
+          "event": "Chess.com commence à envoyer des notifications écrites de violation aux 4 541 personnes dont les données ont été exposées, en offrant une surveillance gratuite contre l'usurpation d'identité et du crédit."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-09-03T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:22.758Z",
+  "updatedAt": "2026-11-30T21:01:00.327Z"
 }

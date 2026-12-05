@@ -1,211 +1,111 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2020-02016",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2020-02016",
   "state": "published",
-  "lang": "en",
-  "title": "NTIA: Commerce Department bureau breached in the SolarWinds campaign",
-  "summary": "On 13 December 2020 the U.S. Department of Commerce confirmed a breach in one of its bureaus and asked CISA and the FBI to investigate; reporting identified the bureau as the National Telecommunications and Information Administration (NTIA), the agency responsible for internet and telecommunications policy. The intrusion came through the trojanised SolarWinds Orion update, and the intruders were reported to have monitored staff email for months. The United States attributed the campaign to Russia's foreign intelligence service (SVR) in April 2021.",
-  "dates": {
-    "disclosed": "2020-12-13",
-    "occurred": null,
-    "confirmed": "2020-12-13",
-    "published": "2026-12-02T18:45:46.612Z",
-    "updated": "2026-12-02T18:45:46.612Z"
+  "indexable": true,
+  "source": {
+    "key": "id:2020-12-13-ntia",
+    "hash": "fd7b2ea2b31f0f3ecbf202b7ddfc4ef50f6ea7670a8df446ba924971065177d3"
   },
-  "claim": null,
+  "eventKey": "solarwinds-2020",
+  "disclosedOn": "2020-12-13",
+  "confirmedOn": "2020-12-13",
   "classification": {
-    "vector": "supply-chain",
+    "confidence": "confirmed",
     "impact": "data-theft",
+    "vector": "supply-chain",
     "motive": "espionage",
+    "actorType": "state",
     "causes": [
       "ICE-402"
-    ],
-    "confidence": "confirmed",
-    "actorType": "state",
-    "responseStatus": "unknown"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 5.9,
-    "base": 5.9,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 0.6,
-      "society": 5.6
-    },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "PRI",
-        "severity": 1
-      },
-      {
-        "party": "society",
-        "kind": "SEC",
-        "severity": 3
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "A",
-      "SP": "C"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:N/PS:0/OB:L/OS:1/SB:H/SS:3/H:O-PRI1+S-SEC3/AS:C/AC:A/SP:C"
-  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "US"
+  ],
+  "stateAttributions": [
+    {
+      "by": "US",
+      "basis": "government-attribution",
+      "source": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2021/04/15/fact-sheet-imposing-costs-for-harmful-foreign-activities-by-the-russian-government/",
+      "country": "RU",
+      "certainty": "stated"
+    }
+  ],
   "harm": {
-    "data": "exposed",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
+    "data": "exposed"
   },
+  "rated": "PB:N/PS:0/OB:L/OS:1/SB:H/SS:3/H:O-PRI1+S-SEC3",
   "victim": {
-    "id": "ORG-48206",
-    "name": "National Telecommunications and Information Administration",
-    "slug": "national-telecommunications-and-information-administration",
-    "sectors": [
-      "public-administration"
-    ],
-    "naics": [
-      "92"
-    ],
-    "countries": [
-      "US"
-    ],
-    "sameEvent": [
-      "INC-2020-00112",
-      "INC-2020-02015",
-      "INC-2020-02017",
-      "INC-2020-02018",
-      "INC-2020-02019",
-      "INC-2021-03846",
-      "INC-2021-03847",
-      "INC-2021-03848",
-      "INC-2021-03849",
-      "INC-2021-03853"
-    ],
-    "stateAttributions": [
-      {
-        "by": "US",
-        "basis": "government-attribution",
-        "source": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2021/04/15/fact-sheet-imposing-costs-for-harmful-foreign-activities-by-the-russian-government/",
-        "country": "RU",
-        "certainty": "stated"
-      }
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "name": "National Telecommunications and Information Administration"
   },
-  "actors": [
-    {
-      "id": "ACT-00087",
-      "name": "APT29",
-      "slug": "apt29",
-      "aliases": [
-        "Group 100",
-        "COZY BEAR",
-        "The Dukes",
-        "Minidionis",
-        "SeaDuke",
-        "YTTRIUM",
-        "IRON HEMLOCK",
-        "Grizzly Steppe",
-        "ATK7",
-        "Cloaked Ursa",
-        "TA421",
-        "Blue Kitsune",
-        "ITG11",
-        "BlueBravo",
-        "Nobelium",
-        "UAC-0029",
-        "Midnight Blizzard",
-        "UNC2452",
-        "DarkHalo",
-        "StellarParticle",
-        "Solar Phoenix"
-      ],
-      "externalIds": {
-        "misp": "b2056ff0-00b9-482e-b11c-c771daa5f28a",
-        "mitre": "G0016",
-        "malpedia": "APT29"
-      },
-      "attribution": {
-        "basis": "government-attribution",
-        "certainty": "stated",
-        "source": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2021/04/15/fact-sheet-imposing-costs-for-harmful-foreign-activities-by-the-russian-government/"
-      }
-    }
+  "actorNames": [
+    "APT29"
   ],
-  "individuals": [],
-  "malware": [
+  "parties": [
     {
-      "name": "SUNBURST",
-      "slug": "sunburst",
-      "externalIds": {
-        "mitre": "S0559"
-      }
-    }
-  ],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [
-      "INC-2020-00112"
-    ],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2020-12-13",
-      "event": "Commerce confirms a breach in one of its bureaus; NTIA is named in reporting."
+      "role": "victim",
+      "ref": "ORG-48206",
+      "name": "National Telecommunications and Information Administration"
     },
     {
-      "date": "2021-04-15",
-      "event": "The United States names the SVR as the author of the campaign."
+      "role": "actor",
+      "ref": "ACT-00087",
+      "name": "APT29",
+      "basis": "government-attribution",
+      "source": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2021/04/15/fact-sheet-imposing-costs-for-harmful-foreign-activities-by-the-russian-government/"
+    },
+    {
+      "role": "malware",
+      "ref": "malware/sunburst",
+      "name": "SUNBURST"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2020-00112",
+      "source": "https://www.pbs.org/newshour/nation/u-s-agencies-hacked-in-monthslong-global-cyberspying-campaign",
+      "createdAt": "2026-12-02T18:45:46.616Z"
     }
   ],
   "references": [
     "https://www.cbsnews.com/news/us-commerce-department-confirms-breach-2020-12-13",
     "https://www.pbs.org/newshour/nation/u-s-agencies-hacked-in-monthslong-global-cyberspying-campaign"
   ],
-  "crosswalk": {},
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Espionage"
+  "texts": {
+    "en": {
+      "title": "NTIA: Commerce Department bureau breached in the SolarWinds campaign",
+      "summary": "On 13 December 2020 the U.S. Department of Commerce confirmed a breach in one of its bureaus and asked CISA and the FBI to investigate; reporting identified the bureau as the National Telecommunications and Information Administration (NTIA), the agency responsible for internet and telecommunications policy. The intrusion came through the trojanised SolarWinds Orion update, and the intruders were reported to have monitored staff email for months. The United States attributed the campaign to Russia's foreign intelligence service (SVR) in April 2021.",
+      "timeline": [
+        {
+          "date": "2020-12-13",
+          "event": "Commerce confirms a breach in one of its bureaus; NTIA is named in reporting."
+        },
+        {
+          "date": "2021-04-15",
+          "event": "The United States names the SVR as the author of the campaign."
+        }
+      ]
+    },
+    "fr": {
+      "title": "NTIA : une agence du département du Commerce compromise dans la campagne SolarWinds",
+      "summary": "Le 13 décembre 2020, le département du Commerce des États-Unis a confirmé une intrusion dans l’une de ses agences et demandé à la CISA et au FBI d’enquêter ; la presse a identifié l’agence comme la National Telecommunications and Information Administration (NTIA), chargée de la politique des télécommunications et d’Internet. L’intrusion est passée par la mise à jour piégée de SolarWinds Orion, et les attaquants auraient surveillé la messagerie du personnel pendant des mois. Les États-Unis ont attribué la campagne au service de renseignement extérieur russe (SVR) en avril 2021.",
+      "timeline": [
+        {
+          "date": "2020-12-13",
+          "event": "Le Commerce confirme une intrusion dans l’une de ses agences ; la presse nomme la NTIA."
+        },
+        {
+          "date": "2021-04-15",
+          "event": "Les États-Unis désignent le SVR comme auteur de la campagne."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-12-02T18:45:46.612Z",
+  "createdAt": "2026-12-02T18:45:46.612Z",
+  "updatedAt": "2026-12-02T18:45:46.612Z"
 }

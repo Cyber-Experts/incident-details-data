@@ -1,140 +1,62 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2022-00084",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2022-00084",
   "state": "published",
-  "lang": "en",
-  "title": "AirAsia ransomware attack (Daixin Team)",
-  "summary": "The Daixin Team ransomware gang breached AirAsia, stealing and leaking personal data on roughly 5 million unique passengers and all of the airline's employees, after the carrier reportedly declined to negotiate a ransom.",
-  "dates": {
-    "disclosed": "2022-11-11",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2022-11-11T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:12.874Z"
+  "source": {
+    "key": "cb:airasia-2022",
+    "hash": "8ec1fb85c2cefe7125a1919220da0fa37bc45e1b195884a86e8113a628da65f9"
   },
-  "claim": null,
+  "disclosedOn": "2022-11-11",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "criminal",
-    "responseStatus": "resolved"
+    "responseStatus": "resolved",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.1,
-    "base": 1.2,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U",
-      "CN": "H"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:1/OB:L/OS:U/SB:U/SS:U/H:P-PRI1/AS:R/AC:U/CN:H"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "basic",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00908",
-    "name": "AirAsia",
-    "slug": "airasia",
-    "sectors": [
-      "transportation"
-    ],
-    "naics": [
-      "48-49"
-    ],
-    "countries": [
-      "MY"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00141",
-      "name": "Daixin Team",
-      "slug": "daixin-team",
-      "externalIds": {
-        "misp": "5e32baed-f4b5-4149-8540-7515ad8c4dc0",
-        "malpedia": "Daixin Team"
-      }
-    }
+  "sectors": [
+    "transportation"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "countries": [
+    "MY"
+  ],
+  "tags": [
+    "ransomware",
+    "daixin-team",
+    "aviation",
+    "data-leak",
+    "malaysia"
+  ],
+  "figures": {
     "recordsAffected": 5000000,
     "peopleAffected": 5000000,
-    "countBasis": "claimed",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "basis": "claimed"
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "victim": {
+    "name": "AirAsia",
+    "hq": {
+      "lat": 2.7456,
+      "lng": 101.7072,
+      "city": "Sepang, Selangor"
+    }
+  },
+  "actorNames": [
+    "Daixin Team"
+  ],
+  "parties": [
     {
-      "date": "2022-11-11",
-      "event": "Daixin Team breaches AirAsia's network and begins exfiltrating passenger and employee data."
+      "role": "victim",
+      "ref": "ORG-00908",
+      "name": "AirAsia"
     },
     {
-      "date": "2022-11-12",
-      "event": "The intrusion continues across a two-day window; the group claims it locked staff and passenger records."
-    },
-    {
-      "date": "2022-11-19",
-      "event": "DataBreaches.Net reports that Daixin Team has acquired data on 5 million passengers and all AirAsia employees."
-    },
-    {
-      "date": "2022-11-21",
-      "event": "Daixin publishes sample data, claiming AirAsia did not negotiate and had no intention of paying."
-    },
-    {
-      "date": "2022-11-23",
-      "event": "Malaysian media report the breach; the Personal Data Protection Department (JPDP) opens an investigation."
+      "role": "actor",
+      "ref": "ACT-00141",
+      "name": "Daixin Team"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "airasia-2022"
+  },
   "references": [
     "https://thehackernews.com/2022/11/daixin-ransomware-gang-steals-5-million.html",
     "https://www.techmonitor.ai/cybersecurity/airasia-ransomware-daixin-team/",
@@ -142,21 +64,63 @@
     "https://databreaches.net/2022/11/19/airasia-victim-of-ransomware-attack-passenger-and-employee-data-acquired/",
     "https://www.lowyat.net/2022/289084/daixin-airasia-hack-databreach/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "airasia-2022"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "AirAsia ransomware attack (Daixin Team)",
+      "summary": "The Daixin Team ransomware gang breached AirAsia, stealing and leaking personal data on roughly 5 million unique passengers and all of the airline's employees, after the carrier reportedly declined to negotiate a ransom.",
+      "body": "In November 2022, the low-cost carrier **AirAsia** — operated by Malaysia-based **Capital A Berhad** — was struck by the **Daixin Team** ransomware gang, which claimed to have stolen the personal data of **roughly 5 million unique passengers** and **all of the airline's employees**.\n\n## What happened\n\nAccording to Daixin Team, the group breached AirAsia's network over **11–12 November 2022**. The attackers said they exfiltrated two large data sets before locking access to staff and passenger records. On **19 November**, the breach surfaced publicly through DataBreaches.Net, and on **21 November** Daixin published sample files as proof.\n\nDaixin Team is a financially-motivated ransomware-and-extortion group that the U.S. CISA and FBI had warned about earlier in 2022 for targeting the healthcare sector. The gang told reporters it **avoided encrypting flight-equipment systems** to prevent any life-threatening disruption, but fully locked out access to administrative records until payment.\n\n## Data exposed\n\n- **Passenger records (~5 million):** passenger ID, full name (first, middle, last), booking ID, and total ticket cost.\n- **Employee records:** name, date of birth, country of birth, work location, employment start date, and — notably — each employee's **secret security question, the answer, and the password salt**.\n\nThe exposure of security questions and answers was especially sensitive, as it could facilitate account-takeover and social-engineering attacks against staff.\n\n## Attacker commentary\n\nIn an unusually candid exchange, Daixin members criticised AirAsia's security posture, describing **\"the chaotic organisation of the network\"** and saying the sprawling, poorly-segmented internal infrastructure discouraged them from pursuing deeper attacks. They claimed AirAsia made **no attempt to negotiate** the ransom and showed no intention of paying.\n\n## Impact and response\n\nAirAsia did not pay any ransom, and the stolen data was leaked. The Malaysian **Personal Data Protection Department (JPDP)**, under the Ministry of Communications and Multimedia, opened an investigation into whether the carrier had breached the Personal Data Protection Act 2010. The incident drew criticism for the apparent weakness of AirAsia's network segmentation and credential-protection practices.\n\n## Why it matters\n\nThe AirAsia breach is a landmark Malaysian incident for two reasons. First, it exposed identity-grade data on millions of travellers and the entire workforce of one of Asia's largest budget airlines. Second, the attackers' public description of a \"chaotic\" network underscored a recurring theme in the region's major breaches: rich, centralised personal data stored on inadequately segmented and monitored systems. It reinforced the case for stronger breach-notification enforcement and aviation-sector cybersecurity standards across Southeast Asia.",
+      "timeline": [
+        {
+          "date": "2022-11-11",
+          "event": "Daixin Team breaches AirAsia's network and begins exfiltrating passenger and employee data."
+        },
+        {
+          "date": "2022-11-12",
+          "event": "The intrusion continues across a two-day window; the group claims it locked staff and passenger records."
+        },
+        {
+          "date": "2022-11-19",
+          "event": "DataBreaches.Net reports that Daixin Team has acquired data on 5 million passengers and all AirAsia employees."
+        },
+        {
+          "date": "2022-11-21",
+          "event": "Daixin publishes sample data, claiming AirAsia did not negotiate and had no intention of paying."
+        },
+        {
+          "date": "2022-11-23",
+          "event": "Malaysian media report the breach; the Personal Data Protection Department (JPDP) opens an investigation."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre AirAsia (Daixin Team)",
+      "summary": "Le gang de rançongiciel Daixin Team a piraté AirAsia, dérobant et divulguant les données personnelles d'environ 5 millions de passagers uniques et de l'ensemble des employés de la compagnie, après que le transporteur a, selon les rapports, refusé de négocier une rançon.",
+      "body": "En novembre 2022, le transporteur à bas coût **AirAsia** — exploité par la société malaisienne **Capital A Berhad** — a été frappé par le gang de rançongiciel **Daixin Team**, qui a affirmé avoir dérobé les données personnelles d'**environ 5 millions de passagers uniques** et de **l'ensemble des employés de la compagnie**.\n\n## Ce qui s'est passé\n\nSelon Daixin Team, le groupe a pénétré le réseau d'AirAsia les **11 et 12 novembre 2022**. Les attaquants ont déclaré avoir exfiltré deux grands jeux de données avant de verrouiller l'accès aux dossiers du personnel et des passagers. Le **19 novembre**, la fuite a émergé publiquement via DataBreaches.Net, et le **21 novembre**, Daixin a publié des fichiers échantillons à titre de preuve.\n\nDaixin Team est un groupe d'extorsion et de rançongiciel à motivation financière, contre lequel la CISA et le FBI américains avaient mis en garde plus tôt en 2022 pour son ciblage du secteur de la santé. Le gang a déclaré aux journalistes avoir **évité de chiffrer les systèmes liés aux équipements de vol** pour empêcher toute perturbation mettant des vies en danger, mais avoir entièrement verrouillé l'accès aux dossiers administratifs jusqu'au paiement.\n\n## Données exposées\n\n- **Dossiers des passagers (~5 millions) :** identifiant passager, nom complet (prénom, deuxième prénom, nom), identifiant de réservation et coût total du billet.\n- **Dossiers des employés :** nom, date de naissance, pays de naissance, lieu de travail, date de début d'emploi et — notamment — la **question de sécurité secrète de chaque employé, sa réponse et le sel du mot de passe**.\n\nL'exposition des questions et réponses de sécurité était particulièrement sensible, car elle pouvait faciliter les attaques de prise de contrôle de compte et d'ingénierie sociale contre le personnel.\n\n## Commentaires des attaquants\n\nDans un échange d'une franchise inhabituelle, des membres de Daixin ont critiqué la posture de sécurité d'AirAsia, décrivant **« l'organisation chaotique du réseau »** et déclarant que l'infrastructure interne tentaculaire et mal segmentée les a dissuadés de poursuivre des attaques plus profondes. Ils ont affirmé qu'AirAsia n'avait fait **aucune tentative de négociation** de la rançon et ne montrait aucune intention de payer.\n\n## Impact et réponse\n\nAirAsia n'a versé aucune rançon, et les données dérobées ont été divulguées. Le **Département malaisien de protection des données personnelles (JPDP)**, rattaché au ministère des Communications et du Multimédia, a ouvert une enquête pour déterminer si le transporteur avait enfreint la loi sur la protection des données personnelles de 2010. L'incident a suscité des critiques quant à la faiblesse apparente de la segmentation du réseau d'AirAsia et de ses pratiques de protection des identifiants.\n\n## Pourquoi c'est important\n\nLa fuite d'AirAsia est un incident malaisien marquant pour deux raisons. D'abord, elle a exposé des données d'identité de millions de voyageurs et de l'ensemble du personnel de l'une des plus grandes compagnies à bas coût d'Asie. Ensuite, la description publique d'un réseau « chaotique » par les attaquants a souligné un thème récurrent dans les grandes fuites de la région : des données personnelles riches et centralisées stockées sur des systèmes insuffisamment segmentés et surveillés. Elle a renforcé les arguments en faveur d'une application plus stricte de la notification des violations et de normes de cybersécurité dans le secteur aérien à travers l'Asie du Sud-Est.",
+      "timeline": [
+        {
+          "date": "2022-11-11",
+          "event": "Daixin Team pénètre le réseau d'AirAsia et commence à exfiltrer les données des passagers et des employés."
+        },
+        {
+          "date": "2022-11-12",
+          "event": "L'intrusion se poursuit sur une fenêtre de deux jours ; le groupe affirme avoir verrouillé les dossiers du personnel et des passagers."
+        },
+        {
+          "date": "2022-11-19",
+          "event": "DataBreaches.Net rapporte que Daixin Team a acquis les données de 5 millions de passagers et de l'ensemble des employés d'AirAsia."
+        },
+        {
+          "date": "2022-11-21",
+          "event": "Daixin publie un échantillon de données, affirmant qu'AirAsia n'a pas négocié et n'avait aucune intention de payer."
+        },
+        {
+          "date": "2022-11-23",
+          "event": "Les médias malaisiens rapportent la fuite ; le Département de protection des données personnelles (JPDP) ouvre une enquête."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2022-11-11T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:10.104Z",
+  "updatedAt": "2026-11-30T20:59:12.874Z"
 }

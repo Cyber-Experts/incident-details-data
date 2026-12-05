@@ -1,156 +1,110 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00788",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00788",
   "state": "published",
-  "lang": "en",
-  "title": "Japan Airlines says Amadeus breach exposed data of about 92,000 customers",
-  "summary": "Japan Airlines disclosed that a breach at its reservations provider Amadeus exposed booking data for roughly 92,000 customers, with passport numbers among the data stolen for about 2,000 of them.",
-  "dates": {
-    "disclosed": "2026-10-28",
-    "occurred": "2026-10-23",
-    "confirmed": null,
-    "published": "2026-10-28T12:00:00.000Z",
-    "updated": "2026-11-30T21:01:03.621Z"
+  "source": {
+    "key": "cb:japan-airlines-2026-10-28",
+    "hash": "003bc7c953ca10d78f3e5cd003c74471172660c69363f5a4d8b69d5a649f9d6a"
   },
-  "claim": null,
+  "eventKey": "chain:origin-amadeus",
+  "disclosedOn": "2026-10-28",
+  "occurredOn": "2026-10-23",
   "classification": {
-    "vector": "supply-chain",
+    "confidence": "confirmed",
     "impact": "data-theft",
-    "motive": "unknown",
+    "vector": "supply-chain",
+    "responseStatus": "contained",
     "causes": [
       "ICE-401"
-    ],
-    "confidence": "confirmed",
-    "actorType": "unknown",
-    "responseStatus": "contained"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 3.9,
-    "base": 3.9,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 3.5,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      },
-      {
-        "party": "organisations",
-        "kind": "TRU",
-        "severity": 1
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "O",
-      "SP": "C"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:M/PS:3/OB:L/OS:1/SB:N/SS:0/H:P-PRI3+O-TRU1/AS:C/AC:O/SP:C"
+  "sectors": [
+    "transportation"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "tags": [
+    "transport",
+    "aviation",
+    "supply-chain",
+    "third-party-breach",
+    "japan-airlines",
+    "amadeus",
+    "japan"
+  ],
+  "figures": {
+    "peopleAffected": 92000
   },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "financial",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "rated": "PB:M/PS:3/OB:L/OS:1/SB:N/SS:0/H:P-PRI3+O-TRU1",
   "victim": {
-    "id": "ORG-03520",
     "name": "Japan Airlines",
-    "slug": "japan-airlines",
-    "sectors": [
-      "transportation"
-    ],
-    "naics": [
-      "48-49"
-    ],
-    "countries": [
-      "JP"
-    ],
-    "sameEvent": [
-      "INC-2026-00793",
-      "INC-2026-00863"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [
-    {
-      "id": "ORG-03674",
-      "name": "Amadeus",
-      "slug": "amadeus"
+    "hq": {
+      "lat": 35.6197,
+      "lng": 139.7494,
+      "city": "Tokyo, Japan"
     }
-  ],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [
-      "INC-2026-00863"
-    ],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": 92000,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "parties": [
     {
-      "date": "2026-10-23",
-      "event": "Amadeus IT Group notifies Japan Airlines that an unauthorized party accessed a portion of customer reservation data handled on its platform."
+      "role": "victim",
+      "ref": "ORG-03520",
+      "name": "Japan Airlines"
     },
     {
-      "date": "2026-10-28",
-      "event": "Japan Airlines publishes a notice disclosing that about 92,000 customers were affected and that passport numbers were among the data stolen for roughly 2,000 of them."
+      "role": "third-party",
+      "ref": "ORG-03674",
+      "name": "Amadeus",
+      "enriched": true
     }
   ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-00863",
+      "createdAt": "2026-11-28T09:47:20.397Z"
+    }
+  ],
+  "crosswalk": {
+    "cyberbreaches": "japan-airlines-2026-10-28"
+  },
   "references": [
     "https://therecord.media/japan-airlines-warns-of-breach-country-grapples-with-incidents",
     "https://www.scworld.com/brief/japan-airlines-data-breach-exposes-92000-customer-records",
     "https://mezha.net/eng/news/mezha-77e54cdcce802f55048eb5ed_japan_airlines_says"
   ],
-  "crosswalk": {
-    "cyberbreaches": "japan-airlines-2026-10-28"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Japan Airlines says Amadeus breach exposed data of about 92,000 customers",
+      "summary": "Japan Airlines disclosed that a breach at its reservations provider Amadeus exposed booking data for roughly 92,000 customers, with passport numbers among the data stolen for about 2,000 of them.",
+      "body": "On **28 October 2026**, **Japan Airlines** — Japan's flag carrier, headquartered in the Higashi-Shinagawa district of Tokyo — disclosed that booking data for approximately **92,000 customers** had been exposed through a breach at its reservations technology provider, **Amadeus IT Group**. The airline said the intrusion did not affect its own systems and that the compromise occurred entirely within the third-party platform that handles its reservation, ticketing, and check-in operations.\n\nAccording to JAL's notice, Amadeus reported that an unauthorized party had accessed \"a portion of customer reservation data\" for Japan Airlines and Japan Transocean Air flights. For the full set of roughly 92,000 affected customers, the exposed information included names, reservation codes, and flight details. For about **2,000 of those customers**, the attacker also obtained passport numbers, frequent-flyer numbers, email addresses, and phone numbers. JAL said that credit-card numbers were not compromised and that the incident \"never impacted flight operations.\"\n\n## A shared-platform compromise\n\nThe breach sits one layer below the airline, in the Amadeus reservation system rather than in JAL's own infrastructure — the same supply-chain exposure that affected other carriers relying on the provider, including Cathay Pacific, which separately disclosed that data from about 53,000 of its bookings had been accessed. Reporting on the Amadeus incident indicated that stolen system credentials were used to view reservation data over an extended period running from August 2023 until the access was closed in September 2026, though JAL's own notice did not specify the window.\n\n## Response\n\nJapan Airlines said it would contact affected customers individually and warned them to be alert to phishing emails, fraudulent calls, and fake websites impersonating the airline, a pattern seen across the carriers caught up in the Amadeus breach. With the airline's own environment reported as unaffected and the third-party access said to have been closed, the incident's status is **contained**, while the broader investigation into the Amadeus compromise continued.",
+      "timeline": [
+        {
+          "date": "2026-10-23",
+          "event": "Amadeus IT Group notifies Japan Airlines that an unauthorized party accessed a portion of customer reservation data handled on its platform."
+        },
+        {
+          "date": "2026-10-28",
+          "event": "Japan Airlines publishes a notice disclosing that about 92,000 customers were affected and that passport numbers were among the data stolen for roughly 2,000 of them."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Japan Airlines indique qu'une intrusion chez Amadeus a exposé les données d'environ 92 000 clients",
+      "summary": "Japan Airlines a révélé qu'une intrusion chez son prestataire de réservation Amadeus avait exposé les données de réservation d'environ 92 000 clients, les numéros de passeport figurant parmi les données volées pour près de 2 000 d'entre eux.",
+      "body": "Le **28 octobre 2026**, **Japan Airlines** — le transporteur national japonais, dont le siège se trouve dans le quartier de Higashi-Shinagawa à Tokyo — a révélé que les données de réservation d'environ **92 000 clients** avaient été exposées à la suite d'une intrusion chez son prestataire de technologies de réservation, **Amadeus IT Group**. La compagnie a indiqué que l'intrusion n'avait pas touché ses propres systèmes et que la compromission s'était produite entièrement au sein de la plateforme tierce qui gère ses opérations de réservation, de billetterie et d'enregistrement.\n\nSelon l'avis de JAL, Amadeus a signalé qu'un tiers non autorisé avait accédé à « une partie des données de réservation des clients » pour les vols de Japan Airlines et de Japan Transocean Air. Pour l'ensemble des quelque 92 000 clients concernés, les informations exposées comprenaient les noms, les codes de réservation et les détails des vols. Pour environ **2 000 de ces clients**, l'attaquant a également obtenu des numéros de passeport, des numéros de grand voyageur, des adresses e-mail et des numéros de téléphone. JAL a précisé que les numéros de carte bancaire n'avaient pas été compromis et que l'incident « n'a jamais eu d'impact sur les opérations de vol ».\n\n## Une compromission de plateforme partagée\n\nL'intrusion se situe un niveau en dessous de la compagnie, dans le système de réservation d'Amadeus et non dans l'infrastructure propre de JAL — la même exposition de la chaîne d'approvisionnement qui a touché d'autres transporteurs s'appuyant sur ce prestataire, dont Cathay Pacific, qui a révélé séparément que les données d'environ 53 000 de ses réservations avaient été consultées. Les informations publiées sur l'incident Amadeus indiquaient que des identifiants système volés avaient servi à consulter des données de réservation sur une longue période, s'étendant d'août 2023 jusqu'à la fermeture de l'accès en septembre 2026, bien que l'avis de JAL n'ait pas précisé cette fenêtre.\n\n## Réponse\n\nJapan Airlines a indiqué qu'elle contacterait individuellement les clients concernés et les a mis en garde contre les e-mails d'hameçonnage, les appels frauduleux et les faux sites web usurpant l'identité de la compagnie, un schéma observé chez l'ensemble des transporteurs pris dans l'intrusion Amadeus. L'environnement propre de la compagnie étant signalé comme non touché et l'accès du tiers déclaré fermé, le statut de l'incident est **contenu**, tandis que l'enquête plus large sur la compromission d'Amadeus se poursuit.",
+      "timeline": [
+        {
+          "date": "2026-10-23",
+          "event": "Amadeus IT Group informe Japan Airlines qu'un tiers non autorisé a accédé à une partie des données de réservation des clients traitées sur sa plateforme."
+        },
+        {
+          "date": "2026-10-28",
+          "event": "Japan Airlines publie un avis révélant qu'environ 92 000 clients sont concernés et que des numéros de passeport figurent parmi les données volées pour près de 2 000 d'entre eux."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-10-28T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:25.737Z",
+  "updatedAt": "2026-11-30T21:01:03.621Z"
 }

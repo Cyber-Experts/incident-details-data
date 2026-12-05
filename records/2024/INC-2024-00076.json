@@ -1,154 +1,73 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2024-00076",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2024-00076",
   "state": "published",
-  "lang": "en",
-  "title": "National Public Data SSN breach",
-  "summary": "A breach of data broker National Public Data (Jerico Pictures) exposed a database of roughly 2.9 billion records containing names, Social Security numbers, dates of birth, and addresses scraped from public and non-public sources, triggering a wave of lawsuits and the company's bankruptcy.",
-  "dates": {
-    "disclosed": "2024-08-16",
-    "occurred": "2023-12-01",
-    "confirmed": "2024-08-17",
-    "published": "2024-08-16T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:19.813Z"
+  "source": {
+    "key": "cb:national-public-data-2024",
+    "hash": "78aef310c2dc4c5df98edd0aece814a6086c0bb57aaf3162857b6559b12d42bd"
   },
-  "claim": null,
+  "disclosedOn": "2024-08-16",
+  "occurredOn": "2023-12-01",
+  "confirmedOn": "2024-08-17",
+  "claim": {
+    "victimResponse": "confirmed",
+    "responseOn": "2024-08-17",
+    "responseSource": "https://oag.ca.gov/privacy/databreach/list",
+    "checkedOn": "2026-11-28"
+  },
   "classification": {
-    "vector": "unknown",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "unknown",
+    "impact": "data-theft",
     "responseStatus": "resolved"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 7.2,
-    "base": 7.2,
-    "level": "high",
-    "unscored": null,
-    "parties": {
-      "people": 6,
-      "organisations": 3,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      },
-      {
-        "party": "organisations",
-        "kind": "PRO",
-        "severity": 4
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:V/PS:3/OB:L/OS:4/SB:N/SS:0/H:P-PRI3+O-PRO4/AS:C/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "financial",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-01075",
-    "name": "National Public Data",
-    "slug": "national-public-data",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "US",
-      "GB",
-      "CA"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00180",
-      "name": "USDoD",
-      "slug": "usdod",
-      "externalIds": {
-        "misp": "d6882fb9-d1e4-4cec-889c-5423c772d199",
-        "malpedia": "USDoD"
-      }
-    }
+  "sectors": [
+    "information"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "countries": [
+    "US",
+    "GB",
+    "CA"
+  ],
+  "tags": [
+    "data-breach",
+    "data-broker",
+    "ssn",
+    "pii",
+    "class-action",
+    "usdod"
+  ],
+  "figures": {
     "recordsAffected": 2900000000,
-    "peopleAffected": null,
-    "countBasis": "claimed",
-    "lossUsd": null,
-    "ransomDemandedUsd": 3500000,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "basis": "claimed",
+    "ransomDemandedUsd": 3500000
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:V/PS:3/OB:L/OS:4/SB:N/SS:0/H:P-PRI3+O-PRO4",
+  "victim": {
+    "name": "National Public Data",
+    "hq": {
+      "lat": 26.1224,
+      "lng": -80.1373,
+      "city": "Coral Springs, Florida"
+    }
+  },
+  "actorNames": [
+    "USDoD"
+  ],
+  "parties": [
     {
-      "date": "2023-12",
-      "event": "A malicious actor first gains unauthorized access to National Public Data's systems, according to the company's later statement."
+      "role": "victim",
+      "ref": "ORG-01075",
+      "name": "National Public Data"
     },
     {
-      "date": "2024-04-08",
-      "event": "The threat actor 'USDoD' advertises a database labelled 'National Public Data' for sale on the Breached cybercrime forum, claiming 2.9 billion records and asking $3.5 million."
-    },
-    {
-      "date": "2024-06",
-      "event": "Class-action lawsuits are filed after security researchers begin confirming the authenticity of samples; the data is referenced in a complaint filed in Florida."
-    },
-    {
-      "date": "2024-08",
-      "event": "A near-complete copy of the database (about 2.7 billion rows) is leaked for free on cybercrime forums, making the records widely available."
-    },
-    {
-      "date": "2024-08-16",
-      "event": "National Public Data publicly confirms the breach and posts a notice acknowledging the exposure of names, Social Security numbers, addresses, and dates of birth."
-    },
-    {
-      "date": "2024-10-02",
-      "event": "Jerico Pictures, Inc., the Florida company operating National Public Data, files for Chapter 11 bankruptcy, citing liability for credit monitoring of hundreds of millions of people."
-    },
-    {
-      "date": "2024-12",
-      "event": "National Public Data ceases operations; its website goes offline as litigation and state attorney-general inquiries continue."
+      "role": "actor",
+      "ref": "ACT-00180",
+      "name": "USDoD"
     }
   ],
+  "crosswalk": {
+    "hibp": "NationalPublicData",
+    "cyberbreaches": "national-public-data-2024"
+  },
   "references": [
     "https://en.wikipedia.org/wiki/2024_National_Public_Data_breach",
     "https://www.prnewswire.com/news-releases/privacy-alert-national-public-data-under-investigation-for-data-breach-of-over-2-9-billion-records-302220370.html",
@@ -157,21 +76,79 @@
     "https://oag.ca.gov/privacy/databreach/list",
     "https://haveibeenpwned.com/PwnedWebsites#NationalPublicData"
   ],
-  "crosswalk": {
-    "hibp": "NationalPublicData",
-    "cyberbreaches": "national-public-data-2024"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "National Public Data SSN breach",
+      "summary": "A breach of data broker National Public Data (Jerico Pictures) exposed a database of roughly 2.9 billion records containing names, Social Security numbers, dates of birth, and addresses scraped from public and non-public sources, triggering a wave of lawsuits and the company's bankruptcy.",
+      "body": "In **August 2024**, the obscure background-check data broker **National Public Data** — operated by the Florida company **Jerico Pictures, Inc.** — confirmed that a stolen copy of its master database had been leaked. The database held roughly **2.9 billion records** containing names, Social Security numbers, dates of birth, and current and past addresses, much of it aggregated without the knowledge or consent of the people described. It became one of the largest and most widely-circulated exposures of U.S. Social Security numbers ever recorded.\n\n## What happened\n\nNational Public Data scraped and aggregated personal information from public records, court filings, and commercial sources, then resold it to background-check sites, investigators, and other data buyers. According to the company's own statement, a malicious actor gained access to its systems as early as **December 2023**.\n\nOn **8 April 2024**, a threat actor using the handle **USDoD** advertised a dataset labelled \"National Public Data\" on the Breached cybercrime forum, claiming **2.9 billion records** and demanding **$3.5 million**. Over the following months portions circulated among criminals, and by **August 2024** a near-complete copy — roughly 2.7 billion rows in a multi-gigabyte text dump — was posted for free, making the records available to anyone.\n\n## Impact\n\n- The leaked corpus contained an estimated **2.9 billion records**, although the number of *distinct* individuals is far lower because the file contained many duplicate and historical address entries. Independent analysis (Troy Hunt) found large volumes of records and confirmed real Social Security numbers, while cautioning that the \"3 billion people\" framing was misleading.\n- Exposed fields included **names, Social Security numbers, dates of birth, and current and prior addresses**; some records also carried phone numbers.\n- Because the data was harvested rather than volunteered, many affected people had **never heard of National Public Data**, complicating notification and remediation.\n- More than a dozen **class-action lawsuits** and numerous state attorney-general inquiries followed.\n\n## Aftermath\n\nFacing potential liability for credit monitoring across hundreds of millions of people, **Jerico Pictures, Inc.** filed for **Chapter 11 bankruptcy on 2 October 2024**, and National Public Data wound down operations by the end of the year. The company never paid the advertised ransom; by the time it confirmed the breach, the data was already public.\n\n## Why it matters\n\nThe National Public Data breach is the canonical case for the **systemic risk of unregulated data brokers**. The most sensitive identifiers in American life — Social Security numbers that cannot be reissued at will — were aggregated by a company most victims had never interacted with, secured poorly, stolen, and ultimately given away for free. It intensified U.S. policy debate over data-broker oversight (including the CFPB's proposed rulemaking) and underscored that an individual's exposure no longer depends on their own security hygiene, but on every third party that has quietly collected their records.",
+      "timeline": [
+        {
+          "date": "2023-12",
+          "event": "A malicious actor first gains unauthorized access to National Public Data's systems, according to the company's later statement."
+        },
+        {
+          "date": "2024-04-08",
+          "event": "The threat actor 'USDoD' advertises a database labelled 'National Public Data' for sale on the Breached cybercrime forum, claiming 2.9 billion records and asking $3.5 million."
+        },
+        {
+          "date": "2024-06",
+          "event": "Class-action lawsuits are filed after security researchers begin confirming the authenticity of samples; the data is referenced in a complaint filed in Florida."
+        },
+        {
+          "date": "2024-08",
+          "event": "A near-complete copy of the database (about 2.7 billion rows) is leaked for free on cybercrime forums, making the records widely available."
+        },
+        {
+          "date": "2024-08-16",
+          "event": "National Public Data publicly confirms the breach and posts a notice acknowledging the exposure of names, Social Security numbers, addresses, and dates of birth."
+        },
+        {
+          "date": "2024-10-02",
+          "event": "Jerico Pictures, Inc., the Florida company operating National Public Data, files for Chapter 11 bankruptcy, citing liability for credit monitoring of hundreds of millions of people."
+        },
+        {
+          "date": "2024-12",
+          "event": "National Public Data ceases operations; its website goes offline as litigation and state attorney-general inquiries continue."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Fuite de numéros de sécurité sociale National Public Data",
+      "summary": "Une fuite chez le courtier en données National Public Data (Jerico Pictures) a exposé une base d'environ 2,9 milliards d'enregistrements contenant noms, numéros de sécurité sociale, dates de naissance et adresses collectés depuis des sources publiques et non publiques, déclenchant une vague de poursuites et la faillite de l'entreprise.",
+      "body": "En **août 2024**, l'obscur courtier en données de vérification d'antécédents **National Public Data** — exploité par la société floridienne **Jerico Pictures, Inc.** — a confirmé qu'une copie volée de sa base maîtresse avait été divulguée. Cette base contenait environ **2,9 milliards d'enregistrements** comprenant noms, numéros de sécurité sociale, dates de naissance, ainsi qu'adresses actuelles et passées, en grande partie agrégés à l'insu et sans le consentement des personnes décrites. Elle est devenue l'une des plus vastes et des plus largement diffusées expositions de numéros de sécurité sociale américains jamais recensées.\n\n## Ce qu'il s'est passé\n\nNational Public Data collectait et agrégeait des informations personnelles à partir de registres publics, de dossiers judiciaires et de sources commerciales, puis les revendait à des sites de vérification d'antécédents, des enquêteurs et d'autres acheteurs de données. Selon la déclaration de l'entreprise elle-même, un acteur malveillant a obtenu l'accès à ses systèmes dès **décembre 2023**.\n\nLe **8 avril 2024**, un acteur malveillant utilisant le pseudonyme **USDoD** a mis en vente un jeu de données intitulé « National Public Data » sur le forum cybercriminel Breached, revendiquant **2,9 milliards d'enregistrements** et réclamant **3,5 millions de dollars**. Au cours des mois suivants, des portions ont circulé entre criminels, et en **août 2024** une copie quasi complète — environ 2,7 milliards de lignes dans un export texte de plusieurs gigaoctets — a été publiée gratuitement, rendant les enregistrements accessibles à tous.\n\n## Conséquences\n\n- Le corpus divulgué contenait environ **2,9 milliards d'enregistrements**, bien que le nombre de personnes *distinctes* soit nettement inférieur car le fichier comportait de nombreuses entrées d'adresses dupliquées et historiques. Une analyse indépendante (Troy Hunt) a relevé d'importants volumes d'enregistrements et confirmé de vrais numéros de sécurité sociale, tout en avertissant que la formule des « 3 milliards de personnes » était trompeuse.\n- Les champs exposés comprenaient **noms, numéros de sécurité sociale, dates de naissance et adresses actuelles et antérieures** ; certains enregistrements contenaient également des numéros de téléphone.\n- Les données ayant été collectées et non fournies volontairement, de nombreuses personnes concernées **n'avaient jamais entendu parler de National Public Data**, ce qui a compliqué la notification et la remédiation.\n- Plus d'une douzaine d'**actions collectives** et de nombreuses enquêtes de procureurs généraux d'États ont suivi.\n\n## Suites\n\nConfrontée à une responsabilité potentielle pour la surveillance du crédit de centaines de millions de personnes, **Jerico Pictures, Inc.** s'est placée sous la protection du **chapitre 11 (faillite) le 2 octobre 2024**, et National Public Data a cessé ses activités avant la fin de l'année. L'entreprise n'a jamais versé la rançon annoncée ; au moment où elle a confirmé la fuite, les données étaient déjà publiques.\n\n## Pourquoi c'est important\n\nLa fuite National Public Data est le cas emblématique du **risque systémique des courtiers en données non régulés**. Les identifiants les plus sensibles de la vie américaine — des numéros de sécurité sociale qui ne peuvent être réémis à volonté — ont été agrégés par une entreprise avec laquelle la plupart des victimes n'avaient jamais interagi, mal sécurisés, volés, puis finalement distribués gratuitement. L'affaire a intensifié le débat politique américain sur la supervision des courtiers en données (notamment la proposition réglementaire du CFPB) et a souligné que l'exposition d'un individu ne dépend plus de sa propre hygiène de sécurité, mais de chaque tiers ayant discrètement collecté ses dossiers.",
+      "timeline": [
+        {
+          "date": "2023-12",
+          "event": "Un acteur malveillant obtient un premier accès non autorisé aux systèmes de National Public Data, selon la déclaration ultérieure de l'entreprise."
+        },
+        {
+          "date": "2024-04-08",
+          "event": "L'acteur malveillant « USDoD » met en vente une base intitulée « National Public Data » sur le forum cybercriminel Breached, revendiquant 2,9 milliards d'enregistrements et réclamant 3,5 millions de dollars."
+        },
+        {
+          "date": "2024-06",
+          "event": "Des actions collectives sont engagées après que des chercheurs en sécurité commencent à confirmer l'authenticité d'échantillons ; les données sont citées dans une plainte déposée en Floride."
+        },
+        {
+          "date": "2024-08",
+          "event": "Une copie quasi complète de la base (environ 2,7 milliards de lignes) est diffusée gratuitement sur des forums cybercriminels, rendant les enregistrements largement accessibles."
+        },
+        {
+          "date": "2024-08-16",
+          "event": "National Public Data confirme publiquement la fuite et publie un avis reconnaissant l'exposition de noms, numéros de sécurité sociale, adresses et dates de naissance."
+        },
+        {
+          "date": "2024-10-02",
+          "event": "Jerico Pictures, Inc., la société floridienne exploitant National Public Data, se place sous la protection du chapitre 11 (faillite), invoquant sa responsabilité pour la surveillance du crédit de centaines de millions de personnes."
+        },
+        {
+          "date": "2024-12",
+          "event": "National Public Data cesse ses activités ; son site web disparaît tandis que se poursuivent les litiges et les enquêtes des procureurs généraux des États."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2024-08-16T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:13.994Z",
+  "updatedAt": "2026-11-30T20:59:19.813Z"
 }

@@ -1,129 +1,53 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2023-00044",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2023-00044",
   "state": "published",
-  "lang": "en",
-  "title": "Bangladesh government citizen data leak",
-  "summary": "A misconfigured Bangladeshi government birth-and-death registration website exposed the names, addresses, phone numbers and national ID numbers of more than 50 million citizens, discovered accidentally via a Google search.",
-  "dates": {
-    "disclosed": "2023-07-07",
-    "occurred": "2023-06-27",
-    "confirmed": null,
-    "published": "2023-07-07T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:14.993Z"
+  "source": {
+    "key": "cb:bangladesh-citizen-data-2023",
+    "hash": "611d2dbaa3899bc7b4cc8f2d48e92679e425fb53bb182164be227d2571687eb1"
   },
-  "claim": null,
+  "disclosedOn": "2023-07-07",
+  "occurredOn": "2023-06-27",
   "classification": {
-    "vector": "unknown",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "impact": "data-theft",
     "responseStatus": "resolved"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 3.8,
-    "base": 4.2,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 3.8,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 2
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:V/PS:2/OB:L/OS:U/SB:N/SS:0/H:P-PRI2/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "financial",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00966",
-    "name": "Office of the Registrar General, Birth & Death Registration",
-    "slug": "office-of-the-registrar-general-birth-and-death-registration",
-    "sectors": [
-      "public-administration"
-    ],
-    "naics": [
-      "92"
-    ],
-    "countries": [
-      "BD"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "BD"
+  ],
+  "tags": [
+    "data-breach",
+    "data-exposure",
+    "government",
+    "national-id",
+    "misconfiguration"
+  ],
+  "figures": {
     "recordsAffected": 50000000,
-    "peopleAffected": 50000000,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "peopleAffected": 50000000
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:V/PS:2/OB:L/OS:U/SB:N/SS:0/H:P-PRI2",
+  "victim": {
+    "name": "Office of the Registrar General, Birth & Death Registration",
+    "hq": {
+      "lat": 23.8103,
+      "lng": 90.4125,
+      "city": "Dhaka"
+    }
+  },
+  "parties": [
     {
-      "date": "2023-06-27",
-      "event": "Bitcrack Cyber Security researcher Viktor Markopoulos accidentally finds the exposed database as the second result of a Google search for an SQL error."
-    },
-    {
-      "date": "2023-07-07",
-      "event": "TechCrunch publicly reports the leak without naming the site, because the data is still live online."
-    },
-    {
-      "date": "2023-07-08",
-      "event": "Bangladeshi media estimate that the personal records of more than 50 million citizens are exposed."
-    },
-    {
-      "date": "2023-07-10",
-      "event": "The government takes the exposed website offline; ICT State Minister Zunaid Ahmed Palak attributes the incident to website security weaknesses rather than hacking."
-    },
-    {
-      "date": "2023-10",
-      "event": "Leaked NID data subsequently surfaces in Telegram channels, fuelling identity-theft and fraud concerns."
+      "role": "victim",
+      "ref": "ORG-00966",
+      "name": "Office of the Registrar General, Birth & Death Registration"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "bangladesh-citizen-data-2023"
+  },
   "references": [
     "https://techcrunch.com/2023/07/07/bangladesh-government-website-leaks-citizens-personal-data/",
     "https://techcrunch.com/2023/07/10/bangladesh-government-takes-down-exposed-citizens-data/",
@@ -131,20 +55,63 @@
     "https://www.bankinfosecurity.com/bangladesh-government-portal-leaked-50m-citizens-records-a-22501",
     "https://www.cpomagazine.com/cyber-security/50-million-bangladeshis-impacted-by-government-website-data-leak/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "bangladesh-citizen-data-2023"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Bangladesh government citizen data leak",
+      "summary": "A misconfigured Bangladeshi government birth-and-death registration website exposed the names, addresses, phone numbers and national ID numbers of more than 50 million citizens, discovered accidentally via a Google search.",
+      "body": "In **July 2023**, a misconfigured website operated by Bangladesh's **Office of the Registrar General, Birth & Death Registration** was found to be leaking the personal data of **more than 50 million citizens** — one of the largest exposures of government-held PII in South Asian history. The data was not stolen by a sophisticated intruder; it was simply sitting in plain view, indexable by Google.\n\n## What happened\n\nOn **27 June 2023**, Viktor Markopoulos, a researcher at South Africa-based **Bitcrack Cyber Security**, was troubleshooting an SQL error and pasted it into Google. The exposed Bangladeshi database \"just appeared\" as the second search result. As Markopoulos put it, finding the data \"was too easy.\"\n\nThe leaking endpoint belonged to a Bangladeshi government website that drew on the national identity (NID) ecosystem. The exposed fields included citizens' **full names, addresses, phone numbers, email addresses and national ID numbers** — the exact combination needed for identity theft and financial fraud.\n\nTechCrunch, which verified and disclosed the leak on **7 July 2023**, deliberately withheld the website's name because the data was still publicly accessible at the time of publication. Bangladesh's national Computer Incident Response Team (CIRT) and government press office did not respond to requests for comment before publication.\n\n## Impact\n\n- The personal records of **over 50 million** Bangladeshi citizens were exposed — a figure repeated across Bangladeshi and international outlets.\n- Because the data tied directly to the NID system, exposed individuals faced lasting risk of **identity theft, SIM-swap fraud and impersonation**, with no ability to \"rotate\" an immutable national ID number.\n- The leak was an **infrastructure and configuration failure**, not a breach of a hardened system — making it both embarrassing and, in principle, entirely preventable.\n\n## Government response\n\nThe site was taken offline around **10 July 2023**. **Zunaid Ahmed Palak**, then State Minister for Information and Communication Technology, publicly acknowledged the exposure but insisted it \"was not the result of hacking,\" attributing it instead to \"security weaknesses present in the websites.\" The government launched an inquiry into the scope of the exposure and which partner organisation was responsible, given that scores of agencies share access to citizen data.\n\n## Why it matters\n\nBangladesh had digitised vast amounts of citizen data without a mature data-protection law or uniform security baseline across the **170-plus organisations** that tap the NID database. This incident — discovered by chance rather than by an attacker — exposed how a single misconfigured partner site can compromise the data of an entire population. It became the reference case in Bangladesh's debate over a national Data Protection Act and stricter controls on third-party access to government identity systems.",
+      "timeline": [
+        {
+          "date": "2023-06-27",
+          "event": "Bitcrack Cyber Security researcher Viktor Markopoulos accidentally finds the exposed database as the second result of a Google search for an SQL error."
+        },
+        {
+          "date": "2023-07-07",
+          "event": "TechCrunch publicly reports the leak without naming the site, because the data is still live online."
+        },
+        {
+          "date": "2023-07-08",
+          "event": "Bangladeshi media estimate that the personal records of more than 50 million citizens are exposed."
+        },
+        {
+          "date": "2023-07-10",
+          "event": "The government takes the exposed website offline; ICT State Minister Zunaid Ahmed Palak attributes the incident to website security weaknesses rather than hacking."
+        },
+        {
+          "date": "2023-10",
+          "event": "Leaked NID data subsequently surfaces in Telegram channels, fuelling identity-theft and fraud concerns."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Fuite de données des citoyens du gouvernement bangladais",
+      "summary": "Un site web mal configuré du registre des naissances et des décès du gouvernement bangladais a exposé les noms, adresses, numéros de téléphone et numéros d'identité nationale de plus de 50 millions de citoyens, découvert par hasard via une recherche Google.",
+      "body": "En **juillet 2023**, un site web mal configuré exploité par l'**Office of the Registrar General, Birth & Death Registration** du Bangladesh laissait fuiter les données personnelles de **plus de 50 millions de citoyens** — l'une des plus vastes expositions de données personnelles détenues par un État dans l'histoire de l'Asie du Sud. Les données n'ont pas été dérobées par un intrus sophistiqué ; elles étaient simplement accessibles à la vue de tous, indexables par Google.\n\n## Ce qui s'est passé\n\nLe **27 juin 2023**, Viktor Markopoulos, chercheur chez la société sud-africaine **Bitcrack Cyber Security**, dépannait une erreur SQL et l'a collée dans Google. La base de données bangladaise exposée « est apparue » comme deuxième résultat de recherche. Selon Markopoulos, trouver ces données « était trop facile ».\n\nLe point d'accès défaillant appartenait à un site du gouvernement bangladais relié à l'écosystème d'identité nationale (NID). Les champs exposés comprenaient les **noms complets, adresses, numéros de téléphone, adresses e-mail et numéros d'identité nationale** des citoyens — exactement la combinaison nécessaire à l'usurpation d'identité et à la fraude financière.\n\nTechCrunch, qui a vérifié et divulgué la fuite le **7 juillet 2023**, a délibérément tu le nom du site car les données étaient encore accessibles publiquement au moment de la publication. L'équipe nationale de réponse aux incidents informatiques (CIRT) et le bureau de presse du gouvernement n'ont pas répondu aux demandes de commentaire.\n\n## Conséquences\n\n- Les données personnelles de **plus de 50 millions** de citoyens bangladais ont été exposées — chiffre repris par les médias bangladais et internationaux.\n- Comme les données étaient directement liées au système NID, les personnes concernées encouraient un risque durable d'**usurpation d'identité, de fraude par échange de carte SIM et d'usurpation**, sans possibilité de « renouveler » un numéro d'identité national immuable.\n- La fuite résultait d'une **défaillance d'infrastructure et de configuration**, et non d'une intrusion dans un système durci — ce qui la rendait à la fois embarrassante et, en principe, totalement évitable.\n\n## Réponse du gouvernement\n\nLe site a été mis hors ligne vers le **10 juillet 2023**. **Zunaid Ahmed Palak**, alors ministre d'État aux Technologies de l'information et de la communication, a reconnu l'exposition mais a affirmé qu'elle « n'était pas le résultat d'un piratage », l'attribuant plutôt à « des faiblesses de sécurité présentes dans les sites web ». Le gouvernement a ouvert une enquête sur l'ampleur de l'exposition et sur l'organisme partenaire responsable, des dizaines d'agences partageant l'accès aux données des citoyens.\n\n## Pourquoi c'est important\n\nLe Bangladesh avait numérisé d'énormes volumes de données citoyennes sans loi mature de protection des données ni socle de sécurité uniforme entre les **plus de 170 organisations** connectées à la base NID. Cet incident — découvert par hasard plutôt que par un attaquant — a montré comment un seul site partenaire mal configuré peut compromettre les données de toute une population. Il est devenu le cas de référence dans le débat bangladais sur une loi nationale de protection des données et sur un contrôle plus strict de l'accès des tiers aux systèmes d'identité de l'État.",
+      "timeline": [
+        {
+          "date": "2023-06-27",
+          "event": "Viktor Markopoulos, chercheur chez Bitcrack Cyber Security, découvre par hasard la base de données exposée comme deuxième résultat d'une recherche Google portant sur une erreur SQL."
+        },
+        {
+          "date": "2023-07-07",
+          "event": "TechCrunch révèle publiquement la fuite sans nommer le site, car les données sont toujours en ligne."
+        },
+        {
+          "date": "2023-07-08",
+          "event": "Les médias bangladais estiment que les données personnelles de plus de 50 millions de citoyens sont exposées."
+        },
+        {
+          "date": "2023-07-10",
+          "event": "Le gouvernement met le site hors ligne ; le ministre d'État aux TIC Zunaid Ahmed Palak attribue l'incident à des faiblesses de sécurité du site plutôt qu'à un piratage."
+        },
+        {
+          "date": "2023-10",
+          "event": "Les données NID divulguées réapparaissent ensuite sur des canaux Telegram, alimentant les craintes d'usurpation d'identité et de fraude."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2023-07-07T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:11.184Z",
+  "updatedAt": "2026-11-30T20:59:14.993Z"
 }

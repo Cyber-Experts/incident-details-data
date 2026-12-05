@@ -1,145 +1,62 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2016-00116",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2016-00116",
   "state": "published",
-  "lang": "en",
-  "title": "Ukraine power grid attack — Industroyer (2016)",
-  "summary": "Russia's Sandworm group deployed Industroyer (CrashOverride), the first malware purpose-built to attack electric grids, against a Kyiv transmission substation, cutting roughly a fifth of the capital's power for about an hour.",
-  "dates": {
-    "disclosed": "2016-12-17",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2016-12-17T12:00:00.000Z",
-    "updated": "2026-11-30T20:58:50.590Z"
+  "source": {
+    "key": "cb:ukraine-power-grid-industroyer-2016",
+    "hash": "6c21c8acc571bcd8cf993554c3027a7480c632cdb9af43f54ce0547c986942ad"
   },
-  "claim": null,
+  "disclosedOn": "2016-12-17",
   "classification": {
-    "vector": "unknown",
+    "confidence": "confirmed",
     "impact": "destruction",
     "motive": "sabotage",
-    "causes": [],
-    "confidence": "confirmed",
-    "actorType": "unknown",
     "responseStatus": "resolved"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 4.6,
-    "base": 4.6,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 1.4,
-      "organisations": 1.4,
-      "society": 2.8
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "FUN",
-        "severity": 1
-      },
-      {
-        "party": "organisations",
-        "kind": "SEC",
-        "severity": 2
-      },
-      {
-        "party": "society",
-        "kind": "SEC",
-        "severity": 3
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:H/PS:1/OB:L/OS:2/SB:L/SS:3/H:P-FUN1+O-SEC2+S-SEC3/AS:C/AC:U"
-  },
-  "harm": {
-    "data": null,
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": "destroyed",
-    "disrupted": true,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00340",
-    "name": "Ukrenergo",
-    "slug": "ukrenergo",
-    "sectors": [
-      "utilities"
-    ],
-    "naics": [
-      "22"
-    ],
-    "countries": [
-      "UA"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00900",
-      "name": "Sandworm",
-      "slug": "sandworm",
-      "aliases": [
-        "Quedagh",
-        "VOODOO BEAR",
-        "TEMP.Noble",
-        "IRON VIKING",
-        "ELECTRUM",
-        "TeleBots",
-        "IRIDIUM",
-        "Blue Echidna",
-        "FROZENBARENTS",
-        "UAC-0113",
-        "Seashell Blizzard",
-        "UAC-0082",
-        "APT44",
-        "BE2",
-        "PHANTOM",
-        "BlackEnergy Lite"
-      ],
-      "externalIds": {
-        "misp": "f512de42-f76b-40d2-9923-59e7dbdfec35",
-        "mitre": "G0034",
-        "malpedia": "Sandworm"
-      }
-    }
+  "sectors": [
+    "utilities"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
+  "countries": [
+    "UA"
+  ],
+  "tags": [
+    "sabotage",
+    "ics-scada",
+    "industroyer",
+    "crashoverride",
+    "sandworm",
+    "power-grid"
+  ],
+  "figures": {
     "downtimeHours": 1
   },
-  "vulnerabilities": [
-    "CVE-2015-5374"
+  "rated": "PB:H/PS:1/OB:L/OS:2/SB:L/SS:3/H:P-FUN1+O-SEC2+S-SEC3",
+  "victim": {
+    "name": "Ukrenergo",
+    "hq": {
+      "lat": 50.4501,
+      "lng": 30.5234,
+      "city": "Kyiv, Ukraine"
+    }
+  },
+  "actorNames": [
+    "Sandworm"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-00340",
+      "name": "Ukrenergo"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00900",
+      "name": "Sandworm"
+    }
+  ],
+  "cves": [
+    {
+      "id": "CVE-2015-5374"
+    }
   ],
   "techniques": [
     "T1003.001",
@@ -164,29 +81,10 @@
     "T1570",
     "T1685.001"
   ],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2016-12-17",
-      "event": "At around 23:53 local time, Industroyer opens breakers at Ukrenergo's Pivnichna transmission substation north of Kyiv."
-    },
-    {
-      "date": "2016-12-17",
-      "event": "Roughly one-fifth of Kyiv loses electricity; the malware's timed logic and wiper module attempt to hinder recovery."
-    },
-    {
-      "date": "2016-12-18",
-      "event": "Power is restored within about an hour as operators revert to manual control."
-    },
-    {
-      "date": "2017-06-12",
-      "event": "ESET and Dragos publish analyses naming the malware Industroyer / CrashOverride, the first malware built specifically to disrupt power grids."
-    },
-    {
-      "date": "2017-06-12",
-      "event": "Researchers reveal Industroyer's modular protocol payloads (IEC 60870-5-101/104, IEC 61850, OPC DA) and a SIPROTEC DoS module exploiting CVE-2015-5374."
-    }
-  ],
+  "crosswalk": {
+    "mitre-attack": "C0025",
+    "cyberbreaches": "ukraine-power-grid-industroyer-2016"
+  },
   "references": [
     "https://en.wikipedia.org/wiki/Industroyer",
     "https://attack.mitre.org/campaigns/C0025/",
@@ -194,22 +92,63 @@
     "https://www.securityweek.com/industroyer-ics-malware-linked-ukraine-power-grid-attack/",
     "https://www.darkreading.com/threat-intelligence/first-malware-designed-solely-for-electric-grids-caused-2016-ukraine-outage"
   ],
-  "crosswalk": {
-    "mitre-attack": "C0025",
-    "cyberbreaches": "ukraine-power-grid-industroyer-2016"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "integrity"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Grudge"
+  "texts": {
+    "en": {
+      "title": "Ukraine power grid attack — Industroyer (2016)",
+      "summary": "Russia's Sandworm group deployed Industroyer (CrashOverride), the first malware purpose-built to attack electric grids, against a Kyiv transmission substation, cutting roughly a fifth of the capital's power for about an hour.",
+      "body": "Just before midnight on **17 December 2016**, a single transmission substation north of **Kyiv** went dark, cutting power to about **one-fifth of the Ukrainian capital** for roughly an hour. The outage was brief, but the malware behind it — **Industroyer**, also called **CrashOverride** — proved to be the **first malicious software ever designed specifically to attack electric power grids**.\n\n## What happened\n\nThe target was **Ukrenergo's Pivnichna (\"Northern\") transmission substation**. Unlike the 2015 attack, where Sandworm operators manually clicked through hijacked operator consoles, the 2016 incident was driven by **purpose-built, automated malware**. Industroyer was engineered to **speak the industrial protocols of grid equipment directly** — IEC 60870-5-101 and 104, IEC 61850, and OPC Data Access — letting it issue breaker-open commands without needing to understand each utility's bespoke software.\n\nIndustroyer was a **modular framework**: a main backdoor, a launcher, four protocol-specific payload modules, a data-wiper component to erase configuration and render systems unbootable, and a **denial-of-service module exploiting CVE-2015-5374** in Siemens SIPROTEC protective relays to keep them offline during the attack. The design suggested it could be **retargeted at other grids** with modest reconfiguration.\n\n## Impact\n\n- About **20% of Kyiv** lost electricity for **approximately one hour**.\n- The outage itself was short, but analysts assessed the operation may have been a **test or proof-of-concept** for a reusable grid-attack weapon.\n- The wiper and SIPROTEC DoS components were designed to **complicate and delay recovery**, foreshadowing more damaging future attacks.\n\n## Attribution\n\nResearchers at **ESET** and **Dragos** (which tracked the actor as **ELECTRUM**) linked the operation to **Sandworm**, Russia's **GRU Unit 74455** — the same group behind the 2015 grid attack and later NotPetya. The reuse of infrastructure and techniques across the 2015 and 2016 operations reinforced the attribution to Russian military intelligence.\n\n## Why it matters\n\nWhere 2015 showed that humans could hijack a grid, **2016 showed that malware could do it autonomously and at scale**. Industroyer's protocol-native design made it potentially **portable to grids across Europe and North America**, since the targeted IEC and OPC standards are used worldwide. It reset the threat model for **operational-technology defenders** and became the direct ancestor of **Industroyer2**, which Sandworm deployed against a Ukrainian energy provider in April 2022 during the full-scale invasion — an attack Ukrainian and ESET responders narrowly thwarted.",
+      "timeline": [
+        {
+          "date": "2016-12-17",
+          "event": "At around 23:53 local time, Industroyer opens breakers at Ukrenergo's Pivnichna transmission substation north of Kyiv."
+        },
+        {
+          "date": "2016-12-17",
+          "event": "Roughly one-fifth of Kyiv loses electricity; the malware's timed logic and wiper module attempt to hinder recovery."
+        },
+        {
+          "date": "2016-12-18",
+          "event": "Power is restored within about an hour as operators revert to manual control."
+        },
+        {
+          "date": "2017-06-12",
+          "event": "ESET and Dragos publish analyses naming the malware Industroyer / CrashOverride, the first malware built specifically to disrupt power grids."
+        },
+        {
+          "date": "2017-06-12",
+          "event": "Researchers reveal Industroyer's modular protocol payloads (IEC 60870-5-101/104, IEC 61850, OPC DA) and a SIPROTEC DoS module exploiting CVE-2015-5374."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Attaque contre le réseau électrique ukrainien — Industroyer (2016)",
+      "summary": "Le groupe Sandworm, lié à la Russie, a déployé Industroyer (CrashOverride), le premier logiciel malveillant conçu spécifiquement pour attaquer les réseaux électriques, contre un poste de transmission de Kyiv, coupant l'électricité d'environ un cinquième de la capitale pendant près d'une heure.",
+      "body": "Juste avant minuit, le **17 décembre 2016**, un unique poste de transmission au nord de **Kyiv** s'est éteint, coupant l'électricité d'environ **un cinquième de la capitale ukrainienne** pendant près d'une heure. La panne fut brève, mais le logiciel malveillant à son origine — **Industroyer**, également appelé **CrashOverride** — s'est révélé être le **premier logiciel malveillant jamais conçu spécifiquement pour attaquer les réseaux électriques**.\n\n## Ce qui s'est passé\n\nLa cible était le **poste de transmission Pivnichna (« Nord ») d'Ukrenergo**. Contrairement à l'attaque de 2015, où les opérateurs de Sandworm avaient manuellement actionné des consoles d'opérateur détournées, l'incident de 2016 a été piloté par un **logiciel malveillant automatisé et spécialement conçu**. Industroyer était capable de **dialoguer directement avec les protocoles industriels des équipements du réseau** — IEC 60870-5-101 et 104, IEC 61850 et OPC Data Access —, lui permettant d'émettre des commandes d'ouverture de disjoncteurs sans avoir à comprendre le logiciel propre à chaque exploitant.\n\nIndustroyer était un **cadriciel modulaire** : une porte dérobée principale, un lanceur, quatre modules de charge utile spécifiques aux protocoles, un composant d'effacement de données pour effacer la configuration et rendre les systèmes non amorçables, et un **module de déni de service exploitant CVE-2015-5374** dans les relais de protection Siemens SIPROTEC afin de les maintenir hors ligne pendant l'attaque. La conception laissait penser qu'il pouvait être **reciblé sur d'autres réseaux** moyennant une reconfiguration modeste.\n\n## Impact\n\n- Environ **20 % de Kyiv** a perdu l'électricité pendant **une heure environ**.\n- La panne en elle-même fut courte, mais les analystes ont estimé que l'opération pouvait être un **test ou une démonstration de faisabilité** pour une arme réutilisable de sabotage de réseau.\n- Les composants d'effacement et de déni de service SIPROTEC étaient conçus pour **compliquer et retarder la reprise**, préfigurant des attaques futures plus dommageables.\n\n## Attribution\n\nLes chercheurs d'**ESET** et de **Dragos** (qui suivait l'acteur sous le nom d'**ELECTRUM**) ont relié l'opération à **Sandworm**, l'**unité 74455 du GRU russe** — le même groupe à l'origine de l'attaque du réseau de 2015 et plus tard de NotPetya. La réutilisation d'infrastructures et de techniques entre les opérations de 2015 et 2016 a renforcé l'attribution au renseignement militaire russe.\n\n## Pourquoi c'est important\n\nLà où 2015 a montré que des humains pouvaient détourner un réseau, **2016 a montré qu'un logiciel malveillant pouvait le faire de manière autonome et à grande échelle**. La conception d'Industroyer, native des protocoles, le rendait potentiellement **transposable aux réseaux d'Europe et d'Amérique du Nord**, puisque les normes IEC et OPC visées sont utilisées dans le monde entier. Il a redéfini le modèle de menace pour les **défenseurs des technologies opérationnelles** et est devenu l'ancêtre direct d'**Industroyer2**, que Sandworm a déployé contre un fournisseur d'énergie ukrainien en avril 2022 pendant l'invasion à grande échelle — une attaque que les intervenants ukrainiens et d'ESET ont déjouée de justesse.",
+      "timeline": [
+        {
+          "date": "2016-12-17",
+          "event": "Vers 23h53 heure locale, Industroyer ouvre les disjoncteurs du poste de transmission Pivnichna d'Ukrenergo, au nord de Kyiv."
+        },
+        {
+          "date": "2016-12-17",
+          "event": "Environ un cinquième de Kyiv perd l'électricité ; la logique temporisée du logiciel malveillant et son module d'effacement tentent d'entraver la reprise."
+        },
+        {
+          "date": "2016-12-18",
+          "event": "L'alimentation est rétablie en une heure environ, les opérateurs revenant au contrôle manuel."
+        },
+        {
+          "date": "2017-06-12",
+          "event": "ESET et Dragos publient des analyses nommant le logiciel malveillant Industroyer / CrashOverride, le premier conçu spécifiquement pour perturber les réseaux électriques."
+        },
+        {
+          "date": "2017-06-12",
+          "event": "Les chercheurs révèlent les charges utiles protocolaires modulaires d'Industroyer (IEC 60870-5-101/104, IEC 61850, OPC DA) et un module de déni de service SIPROTEC exploitant CVE-2015-5374."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2016-12-17T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:25:58.392Z",
+  "updatedAt": "2026-11-30T20:58:50.590Z"
 }

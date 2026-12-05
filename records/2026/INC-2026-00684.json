@@ -1,176 +1,133 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00684",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00684",
   "state": "published",
-  "lang": "en",
-  "title": "Baxter International data breach (ShinyHunters)",
-  "summary": "After Baxter International declined to meet an extortion deadline, the ShinyHunters group published a data set it said contained 7.1 million records stolen from the medical-device maker's Salesforce environment through a third-party application compromise.",
-  "dates": {
-    "disclosed": "2026-08-19",
-    "occurred": "2026-08-13",
-    "confirmed": null,
-    "published": "2026-08-19T12:00:00.000Z",
-    "updated": "2026-11-30T01:29:28.566Z"
+  "source": {
+    "key": "cb:baxter-international-2026-08-19",
+    "hash": "d64c1271e99e1a918072dd6addf2c9057f66c64bb85c551b3564a4541c2a5821"
   },
-  "claim": null,
+  "eventKey": "chain:rl-scattered-lapsus-hunters-salesforce",
+  "disclosedOn": "2026-08-19",
+  "occurredOn": "2026-08-13",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "data-theft",
-    "motive": "unknown",
+    "responseStatus": "contained",
     "causes": [
       "ICE-403"
-    ],
-    "confidence": "reported",
-    "actorType": "unknown",
-    "responseStatus": "contained"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 0.5,
-    "base": 0.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "O",
-      "CN": "H",
-      "SP": "C"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:L/OS:U/SB:N/SS:0/AS:R/AC:O/CN:H/SP:C"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "special",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-03419",
-    "name": "Baxter International Inc.",
-    "slug": "baxter-international-inc",
-    "sectors": [
-      "healthcare",
-      "manufacturing"
-    ],
-    "naics": [
-      "62",
-      "31-33"
-    ],
-    "countries": [
-      "US"
-    ],
-    "sameEvent": [
-      "INC-2025-01502",
-      "INC-2025-01520",
-      "INC-2025-01529",
-      "INC-2025-05891",
-      "INC-2026-00304",
-      "INC-2026-00358",
-      "INC-2026-00378",
-      "INC-2026-00407",
-      "INC-2026-00560",
-      "INC-2026-00571",
-      "INC-2026-00654"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00173",
-      "name": "ShinyHunters",
-      "slug": "shinyhunters",
-      "externalIds": {
-        "misp": "d4fd0a30-15d4-4dfd-bf98-beff5fe34c33",
-        "mitre": "G1057",
-        "malpedia": "ShinyHunters"
-      }
-    }
+  "sectors": [
+    "healthcare",
+    "manufacturing"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [
-    {
-      "id": "ORG-03660",
-      "name": "Salesforce",
-      "slug": "salesforce"
-    }
+  "countries": [
+    "US"
   ],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [
-      "INC-2025-05891"
-    ],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "tags": [
+    "data-breach",
+    "extortion",
+    "shinyhunters",
+    "salesforce",
+    "healthcare"
+  ],
+  "figures": {
     "recordsAffected": 7100000,
-    "peopleAffected": null,
-    "countBasis": "claimed",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "basis": "claimed"
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:U/PS:U/OB:L/OS:U/SB:N/SS:0",
+  "victim": {
+    "name": "Baxter International Inc.",
+    "hq": {
+      "lat": 42.1711,
+      "lng": -87.8442,
+      "city": "Deerfield, Illinois"
+    }
+  },
+  "actorNames": [
+    "ShinyHunters"
+  ],
+  "parties": [
     {
-      "date": "2026-08-13",
-      "event": "Baxter discloses it found unauthorized activity involving certain third-party applications."
+      "role": "victim",
+      "ref": "ORG-03419",
+      "name": "Baxter International Inc."
     },
     {
-      "date": "2026-08-14",
-      "event": "ShinyHunters adds Baxter to its dark-web leak site, claiming responsibility for the theft."
+      "role": "actor",
+      "ref": "ACT-00173",
+      "name": "ShinyHunters"
     },
     {
-      "date": "2026-08-17",
-      "event": "ShinyHunters sets an extortion deadline, threatening to leak the stolen data if unpaid."
-    },
-    {
-      "date": "2026-08-19",
-      "event": "After the deadline passes without payment, ShinyHunters releases the stolen data, which it says totals 7.1 million Salesforce records."
+      "role": "third-party",
+      "ref": "ORG-03660",
+      "name": "Salesforce",
+      "enriched": true
     }
   ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2025-05891",
+      "createdAt": "2026-12-01T13:51:22.402Z"
+    }
+  ],
+  "crosswalk": {
+    "cyberbreaches": "baxter-international-2026-08-19"
+  },
   "references": [
     "https://www.hipaajournal.com/shinyhunters-baxter-international-data-breach/",
     "https://www.govinfosecurity.com/shinyhunters-leaks-71-million-baxter-international-records-a-32630",
     "https://www.paubox.com/blog/shinyhunters-leaks-7.1-million-records-from-baxter-crm"
   ],
-  "crosswalk": {
-    "cyberbreaches": "baxter-international-2026-08-19"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Baxter International data breach (ShinyHunters)",
+      "summary": "After Baxter International declined to meet an extortion deadline, the ShinyHunters group published a data set it said contained 7.1 million records stolen from the medical-device maker's Salesforce environment through a third-party application compromise.",
+      "body": "On **19 August 2026**, the extortion group **ShinyHunters** published a data set it claimed contained **7.1 million records** stolen from **Baxter International Inc.** — the Illinois-based global medical-device and hospital-products manufacturer — after the company declined to meet an extortion deadline. The records were reportedly exfiltrated from Baxter's **Salesforce** customer-relationship environment via a compromise of third-party applications.\n\nBaxter first disclosed on **13 August 2026** that it had found unauthorized activity involving certain third-party applications. ShinyHunters listed the company on its leak site the next day, set a **17 August** payment deadline, and released the data on **19 August** when that deadline passed. The incident fits a broader 2026 wave in which ShinyHunters targeted enterprises' Salesforce and connected SaaS applications for mass data theft and extortion.\n\n## What happened\n\nBaxter's public statements were deliberately narrow: the company confirmed unauthorized activity involving third-party applications but did not confirm the nature or volume of the stolen data. It stressed that **manufacturing, customer operations, patient services and business continuity were all unaffected**, and that healthcare providers could continue to use Baxter products as intended.\n\nShinyHunters, for its part, claimed **7.1 million Salesforce records** were exfiltrated, some containing personally identifiable information. As security reporting noted, a claimed 7.1 million records does not necessarily equate to 7.1 million distinct people affected — CRM exports often contain duplicate, contact-level or business-account rows — so the true count of impacted individuals remained unverified at disclosure.\n\n## Impact\n\n- ShinyHunters published a data set it says holds **7.1 million records** drawn from Baxter's Salesforce environment, some with personal data.\n- Baxter reported **no impact to manufacturing, customer operations or patient services**, and no disruption to product availability.\n- The true number of affected individuals was unconfirmed; the exposed CRM data raises **phishing and social-engineering risk** for Baxter's contacts and customers.\n\n## Why it matters\n\nThe Baxter case is another entry in ShinyHunters' 2026 campaign against **Salesforce and connected SaaS applications**, in which the target is not the core enterprise system but the data lake that CRM platforms accumulate. For a medical-device maker, the exposed CRM likely maps relationships across hospitals, distributors and clinical customers — a directory well suited to targeted fraud even without patient records. The incident again shows that **refusing to pay does not prevent disclosure** once an attacker has already exfiltrated the data, and that SaaS supply-chain exposure now sits alongside on-premises intrusion as a primary breach vector.",
+      "timeline": [
+        {
+          "date": "2026-08-13",
+          "event": "Baxter discloses it found unauthorized activity involving certain third-party applications."
+        },
+        {
+          "date": "2026-08-14",
+          "event": "ShinyHunters adds Baxter to its dark-web leak site, claiming responsibility for the theft."
+        },
+        {
+          "date": "2026-08-17",
+          "event": "ShinyHunters sets an extortion deadline, threatening to leak the stolen data if unpaid."
+        },
+        {
+          "date": "2026-08-19",
+          "event": "After the deadline passes without payment, ShinyHunters releases the stolen data, which it says totals 7.1 million Salesforce records."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Fuite de données Baxter International (ShinyHunters)",
+      "summary": "Après que Baxter International a refusé de respecter une échéance d'extorsion, le groupe ShinyHunters a publié un jeu de données qu'il affirme contenir 7,1 millions d'enregistrements volés dans l'environnement Salesforce du fabricant de dispositifs médicaux via la compromission d'applications tierces.",
+      "body": "Le **19 août 2026**, le groupe d'extorsion **ShinyHunters** a publié un jeu de données qu'il affirme contenir **7,1 millions d'enregistrements** volés à **Baxter International Inc.** — le fabricant mondial de dispositifs médicaux et de produits hospitaliers basé dans l'Illinois — après le refus de l'entreprise de respecter une échéance d'extorsion. Les enregistrements auraient été exfiltrés de l'environnement de gestion de la relation client **Salesforce** de Baxter via la compromission d'applications tierces.\n\nBaxter a d'abord révélé le **13 août 2026** avoir détecté une activité non autorisée impliquant certaines applications tierces. ShinyHunters a inscrit l'entreprise sur son site de fuite dès le lendemain, a fixé une échéance de paiement au **17 août**, et a diffusé les données le **19 août** une fois cette échéance dépassée. L'incident s'inscrit dans une vague plus large de 2026 au cours de laquelle ShinyHunters a ciblé les applications Salesforce et SaaS connectées des entreprises pour du vol de données massif et de l'extorsion.\n\n## Ce qui s'est passé\n\nLes déclarations publiques de Baxter sont restées volontairement limitées : l'entreprise a confirmé une activité non autorisée impliquant des applications tierces mais n'a pas confirmé la nature ni le volume des données volées. Elle a souligné que la **fabrication, les opérations clients, les services aux patients et la continuité d'activité n'avaient pas été affectés**, et que les professionnels de santé pouvaient continuer à utiliser les produits Baxter comme prévu.\n\nDe son côté, ShinyHunters a affirmé que **7,1 millions d'enregistrements Salesforce** avaient été exfiltrés, certains contenant des informations personnelles identifiables. Comme l'a noté la presse spécialisée, 7,1 millions d'enregistrements revendiqués n'équivalent pas nécessairement à 7,1 millions de personnes distinctes concernées — les exports CRM contiennent souvent des lignes en double, au niveau des contacts ou des comptes d'entreprise — de sorte que le nombre réel d'individus touchés restait invérifié au moment de la divulgation.\n\n## Impact\n\n- ShinyHunters a publié un jeu de données qu'il chiffre à **7,1 millions d'enregistrements** issus de l'environnement Salesforce de Baxter, dont certains avec des données personnelles.\n- Baxter a fait état d'**aucun impact sur la fabrication, les opérations clients ou les services aux patients**, ni de perturbation de la disponibilité des produits.\n- Le nombre réel de personnes concernées n'était pas confirmé ; les données CRM exposées accroissent le **risque d'hameçonnage et d'ingénierie sociale** pour les contacts et clients de Baxter.\n\n## Pourquoi c'est important\n\nLe cas Baxter s'ajoute à la campagne 2026 de ShinyHunters contre **Salesforce et les applications SaaS connectées**, où la cible n'est pas le système central de l'entreprise mais le réservoir de données que les plateformes CRM accumulent. Pour un fabricant de dispositifs médicaux, le CRM exposé cartographie probablement les relations entre hôpitaux, distributeurs et clients cliniques — un annuaire propice à la fraude ciblée, même sans dossiers de patients. L'incident montre à nouveau que le **refus de payer n'empêche pas la divulgation** une fois que l'attaquant a déjà exfiltré les données, et que l'exposition de la chaîne d'approvisionnement SaaS se place désormais aux côtés de l'intrusion sur site comme vecteur principal de fuite.",
+      "timeline": [
+        {
+          "date": "2026-08-13",
+          "event": "Baxter révèle avoir détecté une activité non autorisée impliquant certaines applications tierces."
+        },
+        {
+          "date": "2026-08-14",
+          "event": "ShinyHunters ajoute Baxter à son site de fuite du dark web et revendique le vol."
+        },
+        {
+          "date": "2026-08-17",
+          "event": "ShinyHunters fixe une échéance d'extorsion, menaçant de divulguer les données volées en l'absence de paiement."
+        },
+        {
+          "date": "2026-08-19",
+          "event": "L'échéance passée sans paiement, ShinyHunters diffuse les données volées, qu'il chiffre à 7,1 millions d'enregistrements Salesforce."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-08-19T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:22.134Z",
+  "updatedAt": "2026-11-30T01:29:28.566Z"
 }

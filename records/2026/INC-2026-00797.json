@@ -1,142 +1,87 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00797",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00797",
   "state": "published",
-  "lang": "en",
-  "title": "Attackers wipe Beget cloud infrastructure in destructive breach of Russian host",
-  "summary": "Russian hosting provider Beget confirmed on 2 November 2026 that intruders had reached its management layer and run wiping scripts, destroying cloud data across VPS, S3 and Kubernetes services.",
-  "dates": {
-    "disclosed": "2026-11-02",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2026-11-02T12:00:00.000Z",
-    "updated": "2026-11-30T21:01:03.963Z"
+  "source": {
+    "key": "cb:beget-2026-11-02",
+    "hash": "84125b74f791f61b490e073a85f4066bb1909604a028701e0747efa1382bc642"
   },
-  "claim": null,
+  "disclosedOn": "2026-11-02",
   "classification": {
-    "vector": "unknown",
+    "confidence": "confirmed",
     "impact": "destruction",
     "motive": "sabotage",
-    "causes": [],
-    "confidence": "confirmed",
-    "actorType": "unknown",
     "responseStatus": "ongoing"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2.1,
-    "base": 2.1,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 2.1,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 3
-      },
-      {
-        "party": "organisations",
-        "kind": "SEC",
-        "severity": 2
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:U/OS:3/SB:N/SS:0/H:O-FUN3+O-SEC2/AS:C/AC:U"
-  },
-  "harm": {
-    "data": null,
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": "destroyed",
-    "disrupted": true,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "RU"
+  ],
+  "tags": [
+    "hosting",
+    "cloud",
+    "wiper",
+    "data-destruction",
+    "russia"
+  ],
+  "rated": "PB:U/PS:U/OB:U/OS:3/SB:N/SS:0/H:O-FUN3+O-SEC2",
   "victim": {
-    "id": "ORG-03528",
     "name": "Beget",
-    "slug": "beget",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "RU"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 59.9311,
+      "lng": 30.3609,
+      "city": "Saint Petersburg"
+    }
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "parties": [
     {
-      "date": "2026-11-02",
-      "event": "Overnight, attackers reach Beget's hosting management layer and run destructive scripts; the company confirms a cyberattack and begins recovery."
-    },
-    {
-      "date": "2026-11-03",
-      "event": "Beget reports that cloud data across VPS, S3 and Kubernetes has been lost and that binary VPS disk-image backups are completely gone, while shared-hosting sites are largely recoverable."
+      "role": "victim",
+      "ref": "ORG-03528",
+      "name": "Beget"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "beget-2026-11-02"
+  },
   "references": [
     "https://ru.themoscowtimes.com/2026/11/03/hakeri-sterli-dannie-oblachnih-klientov-odnogo-iz-krupneishih-hostingov-runeta-beget-a210431",
     "https://blog.gridinsoft.com/beget-cyberattack-wiped-cloud-vps-backups/",
     "https://securitylab.ru/news/579637.php"
   ],
-  "crosswalk": {
-    "cyberbreaches": "beget-2026-11-02"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "integrity"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Grudge"
+  "texts": {
+    "en": {
+      "title": "Attackers wipe Beget cloud infrastructure in destructive breach of Russian host",
+      "summary": "Russian hosting provider Beget confirmed on 2 November 2026 that intruders had reached its management layer and run wiping scripts, destroying cloud data across VPS, S3 and Kubernetes services.",
+      "body": "On **2 November 2026**, **Beget** — one of the largest hosting providers in the Russian-language internet, or Runet — confirmed that it had been hit by a large-scale cyberattack. According to the company, intruders reached the **management layer** of its hosting infrastructure overnight and ran destructive scripts that wiped data, knocking customer sites, mail and DNS offline. Beget described it as the first such incident in its roughly 19-year history and said it could not fully disclose details \"for security reasons.\"\n\nIn an update on **3 November**, Beget said that data in its cloud infrastructure — including **VPS, S3 object storage and Kubernetes** clusters — had been lost, that binary VPS disk-image backups were completely destroyed, and that CDN and IP configuration had also been wiped. File-level VPS backups survived, but reaching them depended on first rebuilding the underlying infrastructure. The company assessed that almost all sites on shared hosting could be recovered.\n\n## Response and scope\n\nBeget said more than **1,000 servers** had to be checked by hand for hidden weaknesses and malicious scripts left behind by the attackers. It restored customer-run dedicated servers, brought roughly 80 percent of its mail infrastructure back online, and worked with the Coordination Center for the .ru, .рф and .su domain zones so that affected domains would keep resolving. The company urged customers to change all passwords and access keys. Beget said its preliminary evidence showed no attempts to download or alter data on servers holding user information, while cautioning that this was not an independent guarantee against exposure.\n\n## Why it matters\n\nThe attack was destructive rather than extortive: no ransom demand, ransomware branding or named threat actor had surfaced, and the apparent goal was to erase data rather than to lock it for payment. Wiping a provider's management layer cascades across every tenant at once, and the loss of binary VPS backups shows how a single point of control can turn a hosting platform's redundancy into a shared failure. Russian outlets reported that major services relying on Beget-hosted infrastructure were disrupted during the outage.",
+      "timeline": [
+        {
+          "date": "2026-11-02",
+          "event": "Overnight, attackers reach Beget's hosting management layer and run destructive scripts; the company confirms a cyberattack and begins recovery."
+        },
+        {
+          "date": "2026-11-03",
+          "event": "Beget reports that cloud data across VPS, S3 and Kubernetes has been lost and that binary VPS disk-image backups are completely gone, while shared-hosting sites are largely recoverable."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Des attaquants effacent l'infrastructure cloud de Beget lors d'une attaque destructrice contre l'hébergeur russe",
+      "summary": "L'hébergeur russe Beget a confirmé le 2 novembre 2026 que des intrus avaient atteint sa couche d'administration et exécuté des scripts effaçant les données cloud (VPS, S3, Kubernetes).",
+      "body": "Le **2 novembre 2026**, **Beget** — l'un des plus grands hébergeurs de l'internet russophone (Runet) — a confirmé avoir été victime d'une cyberattaque de grande ampleur. Selon l'entreprise, des intrus ont atteint pendant la nuit la **couche d'administration** de son infrastructure d'hébergement et exécuté des scripts destructeurs qui ont effacé des données, mettant hors ligne les sites, la messagerie et le DNS de ses clients. Beget a décrit l'épisode comme le premier de ce type en quelque 19 ans d'existence et a indiqué ne pouvoir divulguer tous les détails « pour des raisons de sécurité ».\n\nDans une mise à jour du **3 novembre**, Beget a indiqué que les données de son infrastructure cloud — dont les services **VPS, le stockage objet S3 et les clusters Kubernetes** — avaient été perdues, que les sauvegardes d'images disque binaires des VPS étaient entièrement détruites, et que la configuration CDN et IP avait elle aussi été effacée. Les sauvegardes de fichiers des VPS ont survécu, mais leur accès dépendait de la reconstruction préalable de l'infrastructure sous-jacente. L'entreprise a estimé que la quasi-totalité des sites en hébergement mutualisé pouvaient être récupérés.\n\n## Réponse et ampleur\n\nBeget a indiqué que plus de **1 000 serveurs** devaient être vérifiés manuellement à la recherche de failles cachées et de scripts malveillants laissés par les attaquants. L'entreprise a rétabli les serveurs dédiés administrés par les clients, remis en ligne environ 80 % de son infrastructure de messagerie et travaillé avec le Centre de coordination des zones de domaines .ru, .рф et .su afin que les domaines affectés continuent de se résoudre. Elle a exhorté ses clients à changer l'ensemble de leurs mots de passe et clés d'accès. Beget a affirmé que ses premiers éléments ne montraient aucune tentative de téléchargement ou de modification des données sur les serveurs contenant des informations utilisateurs, tout en précisant qu'il ne s'agissait pas d'une garantie indépendante contre une exposition.\n\n## Pourquoi c'est important\n\nL'attaque était destructrice plutôt qu'extorsive : aucune demande de rançon, aucune signature de rançongiciel ni aucun acteur malveillant nommé n'avaient émergé, et l'objectif apparent était d'effacer les données plutôt que de les verrouiller contre paiement. L'effacement de la couche d'administration d'un hébergeur se répercute simultanément sur l'ensemble de ses clients, et la perte des sauvegardes binaires des VPS montre comment un point de contrôle unique peut transformer la redondance d'une plateforme d'hébergement en défaillance partagée. Des médias russes ont rapporté que d'importants services reposant sur l'infrastructure hébergée par Beget avaient été perturbés pendant la panne.",
+      "timeline": [
+        {
+          "date": "2026-11-02",
+          "event": "Pendant la nuit, des attaquants atteignent la couche d'administration de Beget et exécutent des scripts destructeurs ; l'entreprise confirme une cyberattaque et entame la récupération."
+        },
+        {
+          "date": "2026-11-03",
+          "event": "Beget signale que les données cloud des services VPS, S3 et Kubernetes ont été perdues et que les sauvegardes d'images disque binaires des VPS sont totalement détruites, tandis que les sites d'hébergement mutualisé sont largement récupérables."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-11-02T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:26.028Z",
+  "updatedAt": "2026-11-30T21:01:03.963Z"
 }

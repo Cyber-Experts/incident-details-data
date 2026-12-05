@@ -1,204 +1,92 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2017-00576",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2017-00576",
   "state": "published",
-  "lang": "en",
-  "title": "NHS England: WannaCry disrupts at least 80 hospital trusts and infects 595 GP practices",
-  "summary": "WannaCry hit the NHS in England on 12 May 2017. The National Audit Office found that at least 80 of the 236 trusts in England were affected (34 infected and locked out of devices, 46 disrupted after shutting systems down as a precaution; its web page gives 81), and that 603 primary care and other NHS organisations were infected, 595 of them GP practices. NHS England identified 6,912 cancelled appointments and estimated that over 19,000 were cancelled in total; five A&E departments had to divert some patients. The NAO found that every infected organisation had unpatched or unsupported Windows systems, that no NHS body paid the ransom, and that the Department of Health does not know what the disruption cost.",
-  "dates": {
-    "disclosed": "2017-05-12",
-    "occurred": "2017-05-12",
-    "confirmed": null,
-    "published": "2026-12-02T18:45:43.176Z",
-    "updated": "2026-12-02T18:45:43.177Z"
+  "indexable": true,
+  "source": {
+    "key": "id:2017-05-12-nhs-england",
+    "hash": "9ad7884b96cea1c3ab7b14591400828adfa29af4d12dadc9f31c9ae3552e045d"
   },
-  "claim": null,
+  "eventKey": "wannacry-2017",
+  "disclosedOn": "2017-05-12",
+  "occurredOn": "2017-05-12",
   "classification": {
-    "vector": "vulnerability-exploit",
+    "confidence": "confirmed",
     "impact": "extortion",
-    "motive": "unknown",
+    "vector": "vulnerability-exploit",
+    "actorType": "state",
     "causes": [
       "ICE-201"
-    ],
-    "confidence": "confirmed",
-    "actorType": "state",
-    "responseStatus": "unknown"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 6.8,
-    "base": 6.8,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 2.3,
-      "organisations": 3.6,
-      "society": 3.6
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "GB"
+  ],
+  "stateAttributions": [
+    {
+      "by": "US",
+      "basis": "government-attribution",
+      "source": "https://trumpwhitehouse.archives.gov/briefings-statements/press-briefing-on-the-attribution-of-the-wannacry-malware-attack-to-north-korea-121917/",
+      "country": "KP",
+      "certainty": "stated"
     },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "LIF",
-        "severity": 2
-      },
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 2
-      },
-      {
-        "party": "society",
-        "kind": "FUN",
-        "severity": 2
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "O",
-      "SP": "C"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:M/PS:2/OB:V/OS:2/SB:H/SS:2/H:P-LIF2+O-FUN2+S-FUN2/AS:C/AC:O/SP:C"
-  },
+    {
+      "by": "GB",
+      "basis": "government-attribution",
+      "source": "https://www.gov.uk/government/news/foreign-office-minister-condemns-north-korean-actor-for-wannacry-attacks",
+      "country": "KP",
+      "certainty": "stated"
+    }
+  ],
+  "tags": [
+    "ransomware",
+    "wannacry",
+    "eternalblue"
+  ],
   "harm": {
-    "data": "stolen",
-    "sensitivity": "special",
-    "secrets": null,
-    "integrity": null,
     "disrupted": true,
-    "safety": null,
     "service": "degraded",
-    "reach": "national",
-    "downstreamOrgs": null
+    "reach": "national"
   },
+  "rated": "PB:M/PS:2/OB:V/OS:2/SB:H/SS:2/H:P-LIF2+O-FUN2+S-FUN2",
   "victim": {
-    "id": "ORG-48171",
-    "name": "NHS England",
-    "slug": "nhs-england",
-    "sectors": [
-      "healthcare"
-    ],
-    "naics": [
-      "62"
-    ],
-    "countries": [
-      "GB"
-    ],
-    "sameEvent": [
-      "INC-2017-00034",
-      "INC-2017-00573",
-      "INC-2017-00574",
-      "INC-2017-00575",
-      "INC-2017-00577",
-      "INC-2017-00578",
-      "INC-2017-00579",
-      "INC-2017-00580",
-      "INC-2017-00581",
-      "INC-2017-00582",
-      "INC-2017-00583",
-      "INC-2017-00584",
-      "INC-2017-00585",
-      "INC-2017-00586",
-      "INC-2017-00587",
-      "INC-2017-00588",
-      "INC-2017-00589",
-      "INC-2017-00590",
-      "INC-2017-00591",
-      "INC-2017-00618",
-      "INC-2018-00564"
-    ],
-    "stateAttributions": [
-      {
-        "by": "US",
-        "basis": "government-attribution",
-        "source": "https://trumpwhitehouse.archives.gov/briefings-statements/press-briefing-on-the-attribution-of-the-wannacry-malware-attack-to-north-korea-121917/",
-        "country": "KP",
-        "certainty": "stated"
-      },
-      {
-        "by": "GB",
-        "basis": "government-attribution",
-        "source": "https://www.gov.uk/government/news/foreign-office-minister-condemns-north-korean-actor-for-wannacry-attacks",
-        "country": "KP",
-        "certainty": "stated"
-      }
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "name": "NHS England"
   },
-  "actors": [
+  "actorNames": [
+    "Lazarus Group"
+  ],
+  "parties": [
     {
-      "id": "ACT-00022",
+      "role": "victim",
+      "ref": "ORG-48171",
+      "name": "NHS England"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00022",
       "name": "Lazarus Group",
-      "slug": "lazarus-group",
-      "aliases": [
-        "APT38",
-        "Hidden Cobra",
-        "Zinc",
-        "TraderTraitor",
-        "Stardust Chollima"
-      ],
-      "externalIds": {
-        "mitre": "G0082"
-      },
-      "attribution": {
-        "basis": "government-attribution",
-        "certainty": "stated",
-        "source": "https://www.gov.uk/government/news/foreign-office-minister-condemns-north-korean-actor-for-wannacry-attacks"
-      }
-    }
-  ],
-  "individuals": [],
-  "malware": [
-    {
-      "name": "WannaCry",
-      "slug": "wannacry",
-      "externalIds": {
-        "mitre": "S0366"
-      }
-    }
-  ],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [
-      "INC-2017-00034"
-    ],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [
-    "CVE-2017-0144"
-  ],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2017-05-12",
-      "event": "WannaCry spreads through NHS organisations; NHS England declares a major incident at 4 pm."
+      "basis": "government-attribution",
+      "source": "https://www.gov.uk/government/news/foreign-office-minister-condemns-north-korean-actor-for-wannacry-attacks"
     },
     {
-      "date": "2017-05-12",
-      "event": "A researcher activates the kill switch in the evening and WannaCry stops locking devices."
-    },
+      "role": "malware",
+      "ref": "malware/wannacry",
+      "name": "WannaCry"
+    }
+  ],
+  "links": [
     {
-      "date": "2017-10-27",
-      "event": "The National Audit Office publishes its investigation of the attack on the NHS."
+      "type": "downstream-of",
+      "to": "INC-2017-00034",
+      "source": "https://www.nao.org.uk/reports/investigation-wannacry-cyber-attack-and-the-nhs/",
+      "createdAt": "2026-12-02T18:45:43.181Z"
+    }
+  ],
+  "cves": [
+    {
+      "id": "CVE-2017-0144"
     }
   ],
   "references": [
@@ -206,20 +94,45 @@
     "https://www.nao.org.uk/wp-content/uploads/2017/10/Investigation-WannaCry-cyber-attack-and-the-NHS.pdf",
     "https://www.gov.uk/government/news/cyber-attack-on-the-nhs"
   ],
-  "crosswalk": {},
-  "veris": {
-    "action": [
-      "hacking",
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "NHS England: WannaCry disrupts at least 80 hospital trusts and infects 595 GP practices",
+      "summary": "WannaCry hit the NHS in England on 12 May 2017. The National Audit Office found that at least 80 of the 236 trusts in England were affected (34 infected and locked out of devices, 46 disrupted after shutting systems down as a precaution; its web page gives 81), and that 603 primary care and other NHS organisations were infected, 595 of them GP practices. NHS England identified 6,912 cancelled appointments and estimated that over 19,000 were cancelled in total; five A&E departments had to divert some patients. The NAO found that every infected organisation had unpatched or unsupported Windows systems, that no NHS body paid the ransom, and that the Department of Health does not know what the disruption cost.",
+      "timeline": [
+        {
+          "date": "2017-05-12",
+          "event": "WannaCry spreads through NHS organisations; NHS England declares a major incident at 4 pm."
+        },
+        {
+          "date": "2017-05-12",
+          "event": "A researcher activates the kill switch in the evening and WannaCry stops locking devices."
+        },
+        {
+          "date": "2017-10-27",
+          "event": "The National Audit Office publishes its investigation of the attack on the NHS."
+        }
+      ]
+    },
+    "fr": {
+      "title": "NHS England : WannaCry perturbe au moins 80 trusts hospitaliers et infecte 595 cabinets de médecine générale",
+      "summary": "WannaCry a frappé le NHS en Angleterre le 12 mai 2017. Le National Audit Office a établi qu’au moins 80 des 236 trusts anglais avaient été touchés (34 infectés et privés de leurs postes, 46 perturbés après avoir coupé leurs systèmes par précaution ; sa page web indique 81), et que 603 structures de soins primaires et autres organismes du NHS avaient été infectés, dont 595 cabinets de médecine générale. NHS England a recensé 6 912 rendez-vous annulés et estimé que plus de 19 000 l’avaient été au total ; cinq services d’urgences ont dû rediriger une partie de leurs patients. Selon le NAO, tous les organismes infectés utilisaient des systèmes Windows non corrigés ou plus pris en charge, aucun n’a payé la rançon, et le ministère de la Santé ignore le coût de la perturbation.",
+      "timeline": [
+        {
+          "date": "2017-05-12",
+          "event": "WannaCry se propage dans les organismes du NHS ; NHS England déclare un incident majeur à 16 h."
+        },
+        {
+          "date": "2017-05-12",
+          "event": "Un chercheur active le « kill switch » dans la soirée et WannaCry cesse de verrouiller les postes."
+        },
+        {
+          "date": "2017-10-27",
+          "event": "Le National Audit Office publie son enquête sur l’attaque contre le NHS."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-12-02T18:45:43.176Z",
+  "createdAt": "2026-12-02T18:45:43.177Z",
+  "updatedAt": "2026-12-02T18:45:43.177Z"
 }

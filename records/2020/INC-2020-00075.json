@@ -1,161 +1,126 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2020-00075",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2020-00075",
   "state": "published",
-  "lang": "en",
-  "title": "Gunnebo security blueprints leak",
-  "summary": "Attackers breached Swedish physical-security firm Gunnebo, stole 19 GB of data, and after the company refused to pay, leaked bank-vault floor plans, alarm schematics, and security arrangements for high-value clients including a Swedish parliament building.",
-  "dates": {
-    "disclosed": "2020-08-25",
-    "occurred": "2020-03-01",
-    "confirmed": null,
-    "published": "2020-08-25T12:00:00.000Z",
-    "updated": "2026-11-28T17:02:59.780Z"
+  "source": {
+    "key": "cb:gunnebo-2020",
+    "hash": "a893a1e60511f1d4045fde9744dc7aa6243ea82305db9db73d6b307f6979387f"
   },
-  "claim": null,
+  "disclosedOn": "2020-08-25",
+  "occurredOn": "2020-03-01",
   "classification": {
-    "vector": "unknown",
+    "confidence": "confirmed",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "confirmed",
-    "actorType": "criminal",
-    "responseStatus": "resolved"
+    "responseStatus": "resolved",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2.6,
-    "base": 2.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 2.1,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      },
-      {
-        "party": "organisations",
-        "kind": "PRI",
-        "severity": 3
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:L/PS:1/OB:L/OS:3/SB:U/SS:U/H:P-PRI1+O-PRI3/AS:C/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": "protected",
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
+  "sectors": [
+    "manufacturing"
+  ],
+  "countries": [
+    "SE"
+  ],
+  "tags": [
+    "ransomware",
+    "data-leak",
+    "mount-locker",
+    "physical-security",
+    "sweden",
+    "double-extortion"
+  ],
+  "figures": {
+    "recordsAffected": 38000,
+    "peopleAffected": 81
   },
   "victim": {
-    "id": "ORG-00665",
     "name": "Gunnebo Group",
-    "slug": "gunnebo-group",
-    "sectors": [
-      "manufacturing"
-    ],
-    "naics": [
-      "31-33"
-    ],
-    "countries": [
-      "SE"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 57.7089,
+      "lng": 11.9746,
+      "city": "Gothenburg"
+    }
   },
-  "actors": [
+  "actorNames": [
+    "Mount Locker"
+  ],
+  "parties": [
     {
-      "id": "ACT-00077",
-      "name": "Mount Locker",
-      "slug": "mount-locker"
+      "role": "victim",
+      "ref": "ORG-00665",
+      "name": "Gunnebo Group"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00077",
+      "name": "Mount Locker"
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "gunnebo-2020"
   },
-  "impact": {
-    "recordsAffected": 38000,
-    "peopleAffected": 81,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2020-03",
-      "event": "KrebsOnSecurity alerts Gunnebo that hackers have compromised its network and sold access to a ransomware group."
-    },
-    {
-      "date": "2020-08-25",
-      "event": "Attackers execute a highly organised intrusion against Gunnebo's servers; the incident is reported to Sweden's security service Säpo."
-    },
-    {
-      "date": "2020-09",
-      "event": "The Mount Locker ransomware group demands a bitcoin ransom; Gunnebo's management refuses to pay."
-    },
-    {
-      "date": "2020-10",
-      "event": "Around 38,000 files (~19 GB) are published on the dark web, including bank-vault plans and client security arrangements."
-    },
-    {
-      "date": "2020-10-28",
-      "event": "Media report the leak, exposing security blueprints of Gunnebo's high-value clients."
-    }
-  ],
   "references": [
     "https://krebsonsecurity.com/2020/10/security-blueprints-of-many-companies-leaked-in-hack-of-swedish-firm-gunnebo/",
     "https://www.infosecurity-magazine.com/news/hackers-leak-swedish-security/",
     "https://www.cpomagazine.com/cyber-security/security-blueprints-of-heavily-guarded-companies-leaked-after-ransomware-attack-on-swedish-firm/",
     "https://hackread.com/mount-locker-ransomware-group-gunnebo-ab-data/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "gunnebo-2020"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "Gunnebo security blueprints leak",
+      "summary": "Attackers breached Swedish physical-security firm Gunnebo, stole 19 GB of data, and after the company refused to pay, leaked bank-vault floor plans, alarm schematics, and security arrangements for high-value clients including a Swedish parliament building.",
+      "body": "In **August 2020**, **Gunnebo Group** — a Swedish firm specialising in **physical security**, including bank vaults, secure storage, and entrance-control systems — was breached by a ransomware crew. When Gunnebo refused to pay, the attackers published roughly **19 GB of its most sensitive files**, turning a corporate breach into a physical-security crisis for some of Europe's most heavily guarded sites.\n\n## What happened\n\nThe compromise had a long fuse. As early as **March 2020**, security journalist Brian Krebs warned Gunnebo that hackers had penetrated its network and were selling access to a ransomware gang. The major intrusion followed in **August 2020**, a \"highly organised attack\" that Gunnebo reported to the Swedish Security Service (**Säpo**).\n\nThe attackers, identified as the **Mount Locker** ransomware group, demanded a ransom in bitcoin. Gunnebo's management — under CEO Stefan Syrén — **refused to pay**. In retaliation, the group carried out a **double-extortion** leak, uploading around **38,000 stolen files** to a public dark-web server in October 2020.\n\n## Impact\n\nBecause of Gunnebo's business, the stolen documents were extraordinarily sensitive — not personal data, but the **physical-security blueprints of its clients**:\n\n- **Floor plans and security arrangements for bank vaults** at multiple banks, including German banks and a Swedish branch of SEB.\n- **Alarm-system and surveillance-camera documentation** for client facilities.\n- Confidential plans related to the **Swedish Tax Agency's** new offices and security arrangements connected to **Swedish parliamentary premises**.\n\nThe leak effectively handed criminals a roadmap to the alarms, cameras, and vault layouts of high-value targets — information that could enable physical break-ins long after the digital breach.\n\n## Why it matters\n\nGunnebo is a stark example of how **a data breach can become a physical-world threat**. For most victims, leaked data risks fraud or privacy harm; for a physical-security vendor, leaked blueprints risk bank heists and intrusions into government buildings. The incident underscored that companies holding **third-party security designs** are high-value targets whose breaches imperil their clients, not just themselves. It also became an early, vivid case study in the **double-extortion ransomware** model that came to dominate the threat landscape, where refusal to pay is punished by publishing the most damaging data the attackers can find.",
+      "timeline": [
+        {
+          "date": "2020-03",
+          "event": "KrebsOnSecurity alerts Gunnebo that hackers have compromised its network and sold access to a ransomware group."
+        },
+        {
+          "date": "2020-08-25",
+          "event": "Attackers execute a highly organised intrusion against Gunnebo's servers; the incident is reported to Sweden's security service Säpo."
+        },
+        {
+          "date": "2020-09",
+          "event": "The Mount Locker ransomware group demands a bitcoin ransom; Gunnebo's management refuses to pay."
+        },
+        {
+          "date": "2020-10",
+          "event": "Around 38,000 files (~19 GB) are published on the dark web, including bank-vault plans and client security arrangements."
+        },
+        {
+          "date": "2020-10-28",
+          "event": "Media report the leak, exposing security blueprints of Gunnebo's high-value clients."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Fuite des plans de sécurité de Gunnebo",
+      "summary": "Des attaquants ont compromis l'entreprise suédoise de sécurité physique Gunnebo, dérobé 19 Go de données et, après le refus de paiement de l'entreprise, divulgué des plans de chambres fortes de banques, des schémas d'alarme et les dispositifs de sécurité de clients de premier plan, dont un bâtiment du Parlement suédois.",
+      "body": "En **août 2020**, **Gunnebo Group** — une entreprise suédoise spécialisée dans la **sécurité physique**, notamment les chambres fortes de banques, le stockage sécurisé et les systèmes de contrôle d'accès — a été compromise par un groupe de rançongiciel. Lorsque Gunnebo a refusé de payer, les attaquants ont publié environ **19 Go de ses fichiers les plus sensibles**, transformant une violation d'entreprise en crise de sécurité physique pour certains des sites les mieux gardés d'Europe.\n\n## Ce qui s'est passé\n\nLa compromission avait une longue mèche. Dès **mars 2020**, le journaliste spécialisé Brian Krebs a averti Gunnebo que des pirates avaient pénétré son réseau et vendaient l'accès à un groupe de rançongiciel. L'intrusion majeure a suivi en **août 2020**, une « attaque hautement organisée » que Gunnebo a signalée au Service de sécurité suédois (**Säpo**).\n\nLes attaquants, identifiés comme le groupe de rançongiciel **Mount Locker**, ont exigé une rançon en bitcoin. La direction de Gunnebo — sous la houlette du PDG Stefan Syrén — a **refusé de payer**. En représailles, le groupe a mené une fuite de **double extorsion**, téléversant environ **38 000 fichiers dérobés** sur un serveur public du dark web en octobre 2020.\n\n## Impact\n\nEn raison de l'activité de Gunnebo, les documents dérobés étaient extraordinairement sensibles — non pas des données personnelles, mais les **plans de sécurité physique de ses clients** :\n\n- **Plans et dispositifs de sécurité de chambres fortes** de plusieurs banques, dont des banques allemandes et une agence suédoise de SEB.\n- **Documentation des systèmes d'alarme et de vidéosurveillance** des installations de clients.\n- Plans confidentiels relatifs aux nouveaux bureaux de l'**Agence fiscale suédoise** et dispositifs de sécurité liés à des **locaux parlementaires suédois**.\n\nLa fuite a effectivement remis aux criminels une feuille de route des alarmes, caméras et agencements de chambres fortes de cibles de premier plan — des informations susceptibles de permettre des intrusions physiques bien après la violation numérique.\n\n## Pourquoi c'est important\n\nGunnebo est un exemple frappant de la façon dont **une violation de données peut devenir une menace physique**. Pour la plupart des victimes, les données divulguées exposent à la fraude ou à des atteintes à la vie privée ; pour un fournisseur de sécurité physique, des plans divulgués exposent à des casses de banques et à des intrusions dans des bâtiments gouvernementaux. L'incident a souligné que les entreprises détenant des **conceptions de sécurité de tiers** sont des cibles de grande valeur dont les violations mettent en péril leurs clients, et pas seulement elles-mêmes. Il est aussi devenu une étude de cas précoce et marquante du modèle de **rançongiciel à double extorsion** qui allait dominer le paysage des menaces, où le refus de payer est puni par la publication des données les plus dommageables que les attaquants puissent trouver.",
+      "timeline": [
+        {
+          "date": "2020-03",
+          "event": "KrebsOnSecurity alerte Gunnebo que des pirates ont compromis son réseau et vendu l'accès à un groupe de rançongiciel."
+        },
+        {
+          "date": "2020-08-25",
+          "event": "Les attaquants mènent une intrusion hautement organisée contre les serveurs de Gunnebo ; l'incident est signalé au service de sécurité suédois Säpo."
+        },
+        {
+          "date": "2020-09",
+          "event": "Le groupe de rançongiciel Mount Locker exige une rançon en bitcoin ; la direction de Gunnebo refuse de payer."
+        },
+        {
+          "date": "2020-10",
+          "event": "Environ 38 000 fichiers (~19 Go) sont publiés sur le dark web, dont des plans de chambres fortes de banques et des dispositifs de sécurité de clients."
+        },
+        {
+          "date": "2020-10-28",
+          "event": "Les médias rapportent la fuite, exposant les plans de sécurité des clients de premier plan de Gunnebo."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2020-08-25T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:03.553Z",
+  "updatedAt": "2026-11-28T17:02:59.780Z"
 }

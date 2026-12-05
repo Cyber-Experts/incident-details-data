@@ -1,168 +1,70 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2023-07116",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2023-07116",
   "state": "published",
-  "lang": "en",
-  "title": "Shutterfly: enterprise unit's MOVEit Transfer use hit in the Cl0p campaign",
-  "summary": "Shutterfly confirmed it was one of the many companies affected by the MOVEit vulnerability; its enterprise unit, Shutterfly Business Solutions, used the platform for some operations and had data accessed, according to press reports. The company took the relevant systems offline, applied the patches and ran a forensic investigation, which found no indication that Shutterfly.com, Snapfish, Lifetouch or Spoonflower consumer data or employee information was affected. It did not say what data was taken. Cl0p listed Shutterfly on its leak site.",
-  "dates": {
-    "disclosed": "2023-07-13",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2026-12-02T18:45:49.859Z",
-    "updated": "2026-12-02T18:46:18.939Z"
+  "indexable": true,
+  "source": {
+    "key": "id:2023-07-13-shutterfly",
+    "hash": "4953de02b2e0a2eb70afe0c1d200494d0a49f1136cc708c92912e7c00cad60cc"
   },
+  "eventKey": "moveit-2023",
+  "disclosedOn": "2023-07-13",
   "claim": {
-    "claimedOn": "2023-07-13",
-    "victimResponse": null,
-    "responseOn": null,
-    "responseSource": null,
-    "checkedOn": null,
-    "checkMethod": null
+    "claimedOn": "2023-07-13"
   },
   "classification": {
-    "vector": "zero-day",
+    "confidence": "confirmed",
     "impact": "data-theft",
+    "vector": "zero-day",
     "motive": "financial",
+    "actorType": "criminal",
     "causes": [
       "ICE-202"
-    ],
-    "confidence": "confirmed",
-    "actorType": "criminal",
-    "responseStatus": "unknown"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.2,
-    "base": 1.2,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "A",
-      "SP": "C"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:1/OB:L/OS:U/SB:U/SS:U/H:P-PRI1/AS:C/AC:A/SP:C"
-  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "countries": [
+    "US"
+  ],
   "harm": {
-    "data": "exposed",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
+    "data": "exposed"
   },
   "victim": {
-    "id": "ORG-04231",
-    "name": "Shutterfly",
-    "slug": "shutterfly",
-    "sectors": [
-      "manufacturing"
-    ],
-    "naics": [
-      "31-33"
-    ],
-    "countries": [
-      "US"
-    ],
-    "sameEvent": [
-      "INC-2023-00039",
-      "INC-2023-07092",
-      "INC-2023-07093",
-      "INC-2023-07094",
-      "INC-2023-07095",
-      "INC-2023-07096",
-      "INC-2023-07097",
-      "INC-2023-07098",
-      "INC-2023-07099",
-      "INC-2023-07100",
-      "INC-2023-07101",
-      "INC-2023-07102",
-      "INC-2023-07103",
-      "INC-2023-07104",
-      "INC-2023-07105",
-      "INC-2023-07106",
-      "INC-2023-07107",
-      "INC-2023-07108",
-      "INC-2023-07109",
-      "INC-2023-07110",
-      "INC-2023-07111",
-      "INC-2023-07112",
-      "INC-2023-07113",
-      "INC-2023-07114",
-      "INC-2023-07115",
-      "INC-2023-07117",
-      "INC-2023-07118"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "name": "Shutterfly"
   },
-  "actors": [
+  "actorNames": [
+    "Clop"
+  ],
+  "parties": [
     {
-      "id": "ACT-00070",
+      "role": "victim",
+      "ref": "ORG-04231",
+      "name": "Shutterfly"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00070",
       "name": "Clop",
-      "slug": "clop",
-      "aliases": [
-        "Cl0p"
-      ]
+      "enriched": true
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/moveit-transfer",
+      "name": "MOVEit Transfer"
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [
+  "links": [
     {
-      "name": "MOVEit Transfer",
-      "slug": "moveit-transfer"
+      "type": "downstream-of",
+      "to": "INC-2023-00039",
+      "source": "https://www.bitdefender.com/en-us/blog/hotforsecurity/shutterfly-says-people-data-is-safe-following-ransomware-incident",
+      "createdAt": "2026-12-02T18:45:49.863Z"
     }
   ],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [
-      "INC-2023-00039"
-    ],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [
-    "CVE-2023-34362"
-  ],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "cves": [
     {
-      "date": "2023-07-13",
-      "event": "Cl0p lists Shutterfly; Shutterfly confirms it was affected by the MOVEit vulnerability."
+      "id": "CVE-2023-34362"
     }
   ],
   "references": [
@@ -171,18 +73,29 @@
     "https://www.ransomlook.io/group/clop",
     "https://www.ransomlook.io/group/clop%20torrents"
   ],
-  "crosswalk": {},
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "Shutterfly: enterprise unit's MOVEit Transfer use hit in the Cl0p campaign",
+      "summary": "Shutterfly confirmed it was one of the many companies affected by the MOVEit vulnerability; its enterprise unit, Shutterfly Business Solutions, used the platform for some operations and had data accessed, according to press reports. The company took the relevant systems offline, applied the patches and ran a forensic investigation, which found no indication that Shutterfly.com, Snapfish, Lifetouch or Spoonflower consumer data or employee information was affected. It did not say what data was taken. Cl0p listed Shutterfly on its leak site.",
+      "timeline": [
+        {
+          "date": "2023-07-13",
+          "event": "Cl0p lists Shutterfly; Shutterfly confirms it was affected by the MOVEit vulnerability."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Shutterfly : l’usage de MOVEit Transfer par sa branche entreprises touché par la campagne de Cl0p",
+      "summary": "Shutterfly a confirmé faire partie des nombreuses entreprises touchées par la vulnérabilité de MOVEit ; selon la presse, sa branche entreprises, Shutterfly Business Solutions, utilisait la plateforme pour certaines opérations et des données y ont été consultées. L’entreprise a mis hors ligne les systèmes concernés, appliqué les correctifs et mené une enquête forensique, qui n’a relevé aucun signe d’atteinte aux données des clients de Shutterfly.com, Snapfish, Lifetouch ou Spoonflower ni aux informations des salariés. Elle n’a pas précisé quelles données avaient été prises. Cl0p a inscrit Shutterfly sur son site de fuite.",
+      "timeline": [
+        {
+          "date": "2023-07-13",
+          "event": "Cl0p cite Shutterfly ; Shutterfly confirme avoir été touché par la vulnérabilité de MOVEit."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-12-02T18:45:49.859Z",
+  "createdAt": "2026-12-02T18:45:49.860Z",
+  "updatedAt": "2026-12-02T18:46:18.939Z"
 }

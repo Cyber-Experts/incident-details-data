@@ -1,185 +1,106 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00728",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00728",
   "state": "published",
-  "lang": "en",
-  "title": "Bitget crypto exchange loses $351.6 million in suspected North Korean heist (2026)",
-  "summary": "Cryptocurrency exchange Bitget said suspected North Korean attackers spoofed transaction data through a compromised backend to drain about $351.6 million from its hot and warm wallets.",
-  "dates": {
-    "disclosed": "2026-09-25",
-    "occurred": "2026-09-24",
-    "confirmed": null,
-    "published": "2026-09-25T12:00:00.000Z",
-    "updated": "2026-11-30T21:01:01.292Z"
+  "source": {
+    "key": "cb:bitget-2026-09-25",
+    "hash": "6f68d043a2005d36f233d4c332f3ebc3783d42dc48090546a80e3d895d969d94"
   },
-  "claim": null,
+  "disclosedOn": "2026-09-25",
+  "occurredOn": "2026-09-24",
   "classification": {
-    "vector": "unknown",
-    "impact": "financial-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "impact": "financial-theft",
     "responseStatus": "contained"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.7,
-    "base": 1.9,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 1.4,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "FUN",
-        "severity": 1
-      },
-      {
-        "party": "organisations",
-        "kind": "PRO",
-        "severity": 2
-      },
-      {
-        "party": "organisations",
-        "kind": "SEC",
-        "severity": 2
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U",
-      "CO": "8"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:1/OB:L/OS:2/SB:N/SS:0/H:P-FUN1+O-PRO2+O-SEC2/AS:R/AC:U/CO:8"
+  "sectors": [
+    "finance",
+    "information"
+  ],
+  "countries": [
+    "SC"
+  ],
+  "tags": [
+    "cryptocurrency",
+    "crypto-exchange",
+    "north-korea",
+    "tradertraitor",
+    "wallet-compromise"
+  ],
+  "figures": {
+    "lossUsd": 351600000
   },
-  "harm": {
-    "data": null,
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "rated": "PB:U/PS:1/OB:L/OS:2/SB:N/SS:0/H:P-FUN1+O-PRO2+O-SEC2",
   "victim": {
-    "id": "ORG-03461",
-    "name": "Bitget",
-    "slug": "bitget",
-    "sectors": [
-      "finance",
-      "information"
-    ],
-    "naics": [
-      "52",
-      "51"
-    ],
-    "countries": [
-      "SC"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "name": "Bitget"
   },
-  "actors": [
+  "actorNames": [
+    "TraderTraitor",
+    "Lazarus Group"
+  ],
+  "parties": [
     {
-      "id": "ACT-00022",
-      "name": "Lazarus Group",
-      "slug": "lazarus-group",
-      "aliases": [
-        "APT38",
-        "Hidden Cobra",
-        "Zinc",
-        "TraderTraitor",
-        "Stardust Chollima"
-      ],
-      "externalIds": {
-        "mitre": "G0082"
-      }
+      "role": "victim",
+      "ref": "ORG-03461",
+      "name": "Bitget"
     },
     {
-      "id": "ACT-01073",
-      "name": "TraderTraitor",
-      "slug": "tradertraitor",
-      "aliases": [
-        "Jade Sleet",
-        "UNC4899",
-        "Pukchong"
-      ],
-      "externalIds": {
-        "misp": "825abfd9-7238-4438-a9e7-c08791f4df4e",
-        "malpedia": "TraderTraitor"
-      }
-    }
-  ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [
-    {
-      "name": "Lazarus cryptocurrency-theft programme",
-      "slug": "lazarus-cryptocurrency-theft-programme"
-    }
-  ],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": 351600000,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2026-09-24",
-      "event": "Bitget's security systems flag unauthorized transfers out of its hot and warm wallets at 18:31 UTC."
+      "role": "actor",
+      "ref": "ACT-00022",
+      "name": "Lazarus Group"
     },
     {
-      "date": "2026-09-25",
-      "event": "Bitget publicly confirms the theft of about $351.6 million, suspends withdrawals, and attributes the attack to suspected North Korean actors."
+      "role": "actor",
+      "ref": "ACT-01073",
+      "name": "TraderTraitor"
+    },
+    {
+      "role": "campaign",
+      "ref": "campaign/lazarus-cryptocurrency-theft-programme",
+      "name": "Lazarus cryptocurrency-theft programme"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "bitget-2026-09-25"
+  },
   "references": [
     "https://www.coindesk.com/markets/2026/09/25/bitget-s-usd351-million-hack-happened-via-spoofed-transfers-not-private-keys-ceo-gray-chen-says",
     "https://thehackernews.com/2026/09/bitget-says-suspected-north-korean.html",
     "https://www.bleepingcomputer.com/news/security/hackers-steal-3516-million-in-bitget-crypto-exchange-hack/",
     "https://www.scworld.com/brief/bitget-loses-351-6-million-in-suspected-north-korean-crypto-hack"
   ],
-  "crosswalk": {
-    "cyberbreaches": "bitget-2026-09-25"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "integrity"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Bitget crypto exchange loses $351.6 million in suspected North Korean heist (2026)",
+      "summary": "Cryptocurrency exchange Bitget said suspected North Korean attackers spoofed transaction data through a compromised backend to drain about $351.6 million from its hot and warm wallets.",
+      "body": "On **25 September 2026**, cryptocurrency exchange **Bitget** — a global platform registered in Seychelles — confirmed that attackers had stolen roughly **$351.6 million** in digital assets after compromising part of its wallet backend. The exchange's security systems first flagged the unauthorized transfers at 18:31 UTC on **24 September**, and Bitget said the losses spanned its hot and warm wallets across multiple blockchains, including Ethereum, the XRP Ledger, Arbitrum, Avalanche, Optimism, BNB Smart Chain, and Base, affecting assets such as ETH, XRP, BNB, AVAX, USDT, and USDC.\n\n## What happened\n\nAccording to CEO Gracy Chen, the attackers did not steal private keys. Instead, they broke into a critical backend system inside Bitget's wallet infrastructure, fed forged transfer data into the exchange's own approval process, and moved funds out as if the payouts were routine. That distinction matters: rather than defeating cryptography, the intruders subverted the trusted plumbing that validates and signs transactions. Bitget said its cold wallets and the overwhelming majority of platform assets remained secure and unaffected.\n\nThe exchange temporarily suspended withdrawals while it conducted a comprehensive security review, and it engaged Google-owned Mandiant and blockchain forensics firm SlowMist to investigate. Chen said Bitget's User Protection Fund — reported to hold more than $464 million — was large enough to absorb the loss, so affected customers would be made whole.\n\n## Attribution\n\nBlockchain intelligence firm TRM Labs reported multiple overlaps between the wallets used to launder the stolen Bitget funds and infrastructure tied to earlier North Korean thefts, including the record Bybit heist and the AFX Bridge attack. Those overlaps, TRM said, point to the DPRK-linked cluster tracked as **TraderTraitor**, part of the broader Lazarus crypto-theft campaign. If the attribution holds, the incident ranks among the largest cryptocurrency thefts of the year.\n\n## Why it matters\n\nThe Bitget case underscores a shift in how crypto exchanges are being attacked. As platforms harden key management and adopt multi-signature controls, sophisticated state-backed groups are increasingly targeting the backend systems that generate and authorize transactions — turning an exchange's own trusted processes into the theft mechanism. It is a reminder that securing the signing infrastructure is only as strong as the integrity of the data that infrastructure is asked to sign.",
+      "timeline": [
+        {
+          "date": "2026-09-24",
+          "event": "Bitget's security systems flag unauthorized transfers out of its hot and warm wallets at 18:31 UTC."
+        },
+        {
+          "date": "2026-09-25",
+          "event": "Bitget publicly confirms the theft of about $351.6 million, suspends withdrawals, and attributes the attack to suspected North Korean actors."
+        }
+      ]
+    },
+    "fr": {
+      "title": "La plateforme crypto Bitget perd 351,6 millions de dollars dans un vol attribué à la Corée du Nord (2026)",
+      "summary": "La plateforme d'échange de cryptomonnaies Bitget a indiqué que des attaquants nord-coréens présumés avaient falsifié des données de transaction via un backend compromis pour dérober environ 351,6 millions de dollars de ses portefeuilles chauds et tièdes.",
+      "body": "Le **25 septembre 2026**, la plateforme d'échange de cryptomonnaies **Bitget** — une plateforme mondiale enregistrée aux Seychelles — a confirmé que des attaquants avaient dérobé environ **351,6 millions de dollars** d'actifs numériques après avoir compromis une partie du backend de ses portefeuilles. Les systèmes de sécurité de la plateforme ont d'abord signalé les transferts non autorisés à 18h31 UTC le **24 septembre**, et Bitget a indiqué que les pertes concernaient ses portefeuilles chauds et tièdes sur plusieurs blockchains, dont Ethereum, le XRP Ledger, Arbitrum, Avalanche, Optimism, BNB Smart Chain et Base, touchant des actifs tels que ETH, XRP, BNB, AVAX, USDT et USDC.\n\n## Ce qui s'est passé\n\nSelon la PDG Gracy Chen, les attaquants n'ont pas volé de clés privées. Ils ont plutôt pénétré un système backend critique de l'infrastructure de portefeuilles de Bitget, injecté des données de transfert falsifiées dans le propre processus d'approbation de la plateforme et fait sortir les fonds comme s'il s'agissait de paiements de routine. Cette distinction est importante : au lieu de contourner la cryptographie, les intrus ont subverti la plomberie de confiance qui valide et signe les transactions. Bitget a indiqué que ses portefeuilles froids et la grande majorité des actifs de la plateforme étaient restés sécurisés et intacts.\n\nLa plateforme a temporairement suspendu les retraits le temps de mener un examen de sécurité complet, et a fait appel à Mandiant, filiale de Google, et à la société d'analyse de blockchain SlowMist pour enquêter. Mme Chen a déclaré que le fonds de protection des utilisateurs de Bitget — qui détiendrait plus de 464 millions de dollars — était suffisamment important pour absorber la perte, de sorte que les clients concernés seraient intégralement indemnisés.\n\n## Attribution\n\nLa société de renseignement sur la blockchain TRM Labs a signalé de multiples recoupements entre les portefeuilles utilisés pour blanchir les fonds volés à Bitget et des infrastructures liées à de précédents vols nord-coréens, dont le vol record de Bybit et l'attaque du pont AFX. Ces recoupements, selon TRM, pointent vers le groupe lié à la RPDC suivi sous le nom de **TraderTraitor**, qui s'inscrit dans la campagne plus large de vols de cryptomonnaies de Lazarus. Si l'attribution se confirme, l'incident figure parmi les plus grands vols de cryptomonnaies de l'année.\n\n## Pourquoi c'est important\n\nLe cas Bitget illustre une évolution dans la manière dont les plateformes d'échange de cryptomonnaies sont attaquées. À mesure que les plateformes renforcent la gestion des clés et adoptent des contrôles multi-signatures, des groupes sophistiqués soutenus par des États ciblent de plus en plus les systèmes backend qui génèrent et autorisent les transactions — transformant les propres processus de confiance d'une plateforme en mécanisme de vol. C'est un rappel que la sécurité de l'infrastructure de signature ne vaut que par l'intégrité des données qu'on lui demande de signer.",
+      "timeline": [
+        {
+          "date": "2026-09-24",
+          "event": "Les systèmes de sécurité de Bitget signalent des transferts non autorisés depuis ses portefeuilles chauds et tièdes à 18h31 UTC."
+        },
+        {
+          "date": "2026-09-25",
+          "event": "Bitget confirme publiquement le vol d'environ 351,6 millions de dollars, suspend les retraits et attribue l'attaque à des acteurs nord-coréens présumés."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-09-25T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:23.485Z",
+  "updatedAt": "2026-11-30T21:01:01.292Z"
 }

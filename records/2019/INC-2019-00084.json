@@ -1,155 +1,119 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2019-00084",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2019-00084",
   "state": "published",
-  "lang": "en",
-  "title": "Benešov Hospital Ryuk ransomware attack",
-  "summary": "An Emotet–TrickBot–Ryuk malware chain crippled the Rudolf and Stefanie Hospital in Benešov, Czech Republic, knocking out X-ray, ultrasound, and laboratory systems and paralysing the facility for weeks. The hospital did not pay the ransom and reported no patient-record loss.",
-  "dates": {
-    "disclosed": "2019-12-11",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2019-12-11T12:00:00.000Z",
-    "updated": "2026-11-28T04:48:07.711Z"
+  "source": {
+    "key": "cb:benesov-hospital-2019",
+    "hash": "1cf11e0958dfff9cff9d9dc2bbe315190f903ea558bf0adae4296e0d56bfd619"
   },
-  "claim": null,
+  "disclosedOn": "2019-12-11",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "criminal",
-    "responseStatus": "resolved"
+    "responseStatus": "resolved",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2.3,
-    "base": 2.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 2.1,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:3/OB:L/OS:U/SB:U/SS:U/H:P-PRI3/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "special",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "CZ"
+  ],
+  "tags": [
+    "ransomware",
+    "healthcare",
+    "ryuk",
+    "emotet",
+    "operational-disruption"
+  ],
   "victim": {
-    "id": "ORG-00582",
     "name": "Rudolf and Stefanie Hospital, Benešov",
-    "slug": "rudolf-and-stefanie-hospital-benesov",
-    "sectors": [
-      "healthcare"
-    ],
-    "naics": [
-      "62"
-    ],
-    "countries": [
-      "CZ"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 49.7826,
+      "lng": 14.6869,
+      "city": "Benešov, Czech Republic"
+    }
   },
-  "actors": [
+  "actorNames": [
+    "Ryuk"
+  ],
+  "parties": [
     {
-      "id": "ACT-01263",
-      "name": "Ryuk",
-      "slug": "ryuk"
+      "role": "victim",
+      "ref": "ORG-00582",
+      "name": "Rudolf and Stefanie Hospital, Benešov"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01263",
+      "name": "Ryuk"
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "benesov-hospital-2019"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2019-12-11",
-      "event": "An Emotet–TrickBot–Ryuk malware chain detonates at the Rudolf and Stefanie Hospital in Benešov, encrypting systems."
-    },
-    {
-      "date": "2019-12",
-      "event": "Staff lose access to X-ray, ultrasound, and laboratory instruments and can no longer exchange information with other hospitals."
-    },
-    {
-      "date": "2019-12",
-      "event": "The hospital declines to pay the ransom; the regional governor states no ransom was paid and rules out a leak of patient health records."
-    },
-    {
-      "date": "2019-12 / ",
-      "event": "The facility operates in a degraded mode for weeks while systems are rebuilt and restored."
-    },
-    {
-      "date": "2020-03",
-      "event": "The case becomes a reference point as further attacks, including Brno University Hospital, hit Czech healthcare."
-    }
-  ],
   "references": [
     "https://english.radio.cz/russian-crypto-ransomware-virus-behind-attack-benesov-hospital-8110504",
     "https://link.springer.com/chapter/10.1007/978-3-030-88907-4_18",
     "https://www.researchgate.net/publication/353480102_THE_CYBERSECURITY_OF_HEALTHCARE_The_Case_of_the_Benesov_Hospital_Hit_by_Ryuk_Ransomware_and_Lessons_Learned"
   ],
-  "crosswalk": {
-    "cyberbreaches": "benesov-hospital-2019"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "Benešov Hospital Ryuk ransomware attack",
+      "summary": "An Emotet–TrickBot–Ryuk malware chain crippled the Rudolf and Stefanie Hospital in Benešov, Czech Republic, knocking out X-ray, ultrasound, and laboratory systems and paralysing the facility for weeks. The hospital did not pay the ransom and reported no patient-record loss.",
+      "body": "On **11 December 2019**, the **Rudolf and Stefanie Hospital in Benešov**, a mid-sized facility in the Central Bohemian Region of the Czech Republic, was struck by a **Ryuk ransomware** attack delivered through the now-classic **Emotet–TrickBot–Ryuk** infection chain. The attack paralysed the hospital for **weeks** and became a landmark study in Czech healthcare cybersecurity.\n\n## What happened\n\nThe intrusion followed the modular pattern that defined ransomware campaigns of the period: **Emotet** established the initial foothold (typically via a malicious email attachment), pulled down the **TrickBot** banking trojan to harvest credentials and map the network, and finally deployed **Ryuk** to encrypt systems across the hospital. The combination meant that by the time encryption began, the attackers had already moved laterally through the environment.\n\nThe encryption knocked out access to **X-ray, ultrasound, and laboratory instruments**, and severed the hospital's ability to **exchange information with other hospitals** — a critical capability for patient referrals and continuity of care.\n\n## Impact\n\n- The hospital was **paralysed for weeks**, operating in a degraded, partly manual mode while systems were rebuilt.\n- Core diagnostic equipment (imaging and lab systems) was rendered unusable, directly affecting clinical workflows.\n- The regional governor stated the hospital **did not pay any ransom** and that it had **not lost significant data**, explicitly ruling out a leak of patients' health records.\n- Recovery required extensive remediation rather than decryption.\n\n## Significance\n\nResearchers later documented Benešov as a case in which **even a relatively well-managed mid-size hospital with a reasonable cybersecurity posture** could still be severely disrupted by a determined commodity-ransomware chain. The incident exposed how dependent modern clinical operations are on networked diagnostic systems, and how a single email-borne infection can cascade into a hospital-wide outage.\n\nComing only **three months before** the Brno University Hospital attack, Benešov was the opening act in a wave of ransomware against Czech healthcare that pushed the **National Cyber and Information Security Agency (NÚKIB)** to issue sector-wide warnings.\n\n## Why it matters\n\nBenešov demonstrated that the **Emotet–TrickBot–Ryuk** model — financially motivated, opportunistic, and highly effective — posed an existential operational threat to hospitals regardless of whether a ransom was paid. By **refusing to pay** and still recovering, Benešov reinforced the value of resilient backups and segmentation, while its weeks-long disruption underscored that prevention, not recovery alone, must be the priority for healthcare providers.",
+      "timeline": [
+        {
+          "date": "2019-12-11",
+          "event": "An Emotet–TrickBot–Ryuk malware chain detonates at the Rudolf and Stefanie Hospital in Benešov, encrypting systems."
+        },
+        {
+          "date": "2019-12",
+          "event": "Staff lose access to X-ray, ultrasound, and laboratory instruments and can no longer exchange information with other hospitals."
+        },
+        {
+          "date": "2019-12",
+          "event": "The hospital declines to pay the ransom; the regional governor states no ransom was paid and rules out a leak of patient health records."
+        },
+        {
+          "date": "2019-12 / ",
+          "event": "The facility operates in a degraded mode for weeks while systems are rebuilt and restored."
+        },
+        {
+          "date": "2020-03",
+          "event": "The case becomes a reference point as further attacks, including Brno University Hospital, hit Czech healthcare."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel Ryuk contre l'hôpital de Benešov",
+      "summary": "Une chaîne de logiciels malveillants Emotet–TrickBot–Ryuk a paralysé l'hôpital Rudolf et Stefanie de Benešov, en République tchèque, mettant hors service les systèmes de radiographie, d'échographie et de laboratoire, et immobilisant l'établissement pendant des semaines. L'hôpital n'a pas payé la rançon et n'a signalé aucune perte de dossiers de patients.",
+      "body": "Le **11 décembre 2019**, l'**hôpital Rudolf et Stefanie de Benešov**, un établissement de taille moyenne de la région de Bohême-Centrale en République tchèque, a été frappé par une attaque du rançongiciel **Ryuk** diffusée via la désormais classique chaîne d'infection **Emotet–TrickBot–Ryuk**. L'attaque a paralysé l'hôpital pendant des **semaines** et est devenue une étude de référence sur la cybersécurité de la santé tchèque.\n\n## Ce qui s'est passé\n\nL'intrusion a suivi le schéma modulaire qui définissait les campagnes de rançongiciel de l'époque : **Emotet** a établi le point d'entrée initial (généralement via une pièce jointe malveillante), a téléchargé le cheval de Troie bancaire **TrickBot** pour récolter des identifiants et cartographier le réseau, puis a déployé **Ryuk** pour chiffrer les systèmes de l'hôpital. Cette combinaison signifiait qu'au moment où le chiffrement commençait, les attaquants s'étaient déjà déplacés latéralement dans l'environnement.\n\nLe chiffrement a mis hors service l'accès aux appareils de **radiographie, d'échographie et de laboratoire**, et a coupé la capacité de l'hôpital à **échanger des informations avec d'autres hôpitaux** — une fonction essentielle pour l'orientation des patients et la continuité des soins.\n\n## Impact\n\n- L'hôpital a été **paralysé pendant des semaines**, fonctionnant en mode dégradé, partiellement manuel, le temps que les systèmes soient reconstruits.\n- Les équipements de diagnostic essentiels (imagerie et laboratoire) ont été rendus inutilisables, affectant directement les flux de travail cliniques.\n- Le gouverneur régional a déclaré que l'hôpital **n'avait payé aucune rançon** et qu'il n'avait **pas perdu de données significatives**, écartant explicitement une fuite des dossiers de santé des patients.\n- Le rétablissement a nécessité une remédiation poussée plutôt qu'un déchiffrement.\n\n## Portée\n\nDes chercheurs ont par la suite documenté Benešov comme un cas où **même un hôpital de taille moyenne relativement bien géré, doté d'une posture de cybersécurité raisonnable**, pouvait être gravement perturbé par une chaîne de rançongiciel grand public déterminée. L'incident a révélé à quel point les opérations cliniques modernes dépendent de systèmes de diagnostic en réseau, et comment une seule infection par e-mail peut dégénérer en panne touchant tout l'hôpital.\n\nSurvenant seulement **trois mois avant** l'attaque de l'hôpital universitaire de Brno, Benešov a été le premier acte d'une vague de rançongiciels contre la santé tchèque qui a poussé l'**Agence nationale de cybersécurité et de sécurité de l'information (NÚKIB)** à émettre des avertissements sectoriels.\n\n## Pourquoi c'est important\n\nBenešov a démontré que le modèle **Emotet–TrickBot–Ryuk** — motivé par l'argent, opportuniste et très efficace — représentait une menace opérationnelle existentielle pour les hôpitaux, qu'une rançon soit payée ou non. En **refusant de payer** tout en se rétablissant, Benešov a renforcé la valeur de sauvegardes résilientes et de la segmentation, tandis que sa perturbation de plusieurs semaines a souligné que la prévention, et pas seulement le rétablissement, doit être la priorité des prestataires de santé.",
+      "timeline": [
+        {
+          "date": "2019-12-11",
+          "event": "Une chaîne de logiciels malveillants Emotet–TrickBot–Ryuk se déclenche à l'hôpital Rudolf et Stefanie de Benešov, chiffrant les systèmes."
+        },
+        {
+          "date": "2019-12",
+          "event": "Le personnel perd l'accès aux appareils de radiographie, d'échographie et de laboratoire et ne peut plus échanger d'informations avec d'autres hôpitaux."
+        },
+        {
+          "date": "2019-12",
+          "event": "L'hôpital refuse de payer la rançon ; le gouverneur régional déclare qu'aucune rançon n'a été versée et écarte une fuite de dossiers de santé des patients."
+        },
+        {
+          "date": "2019-12 / ",
+          "event": "L'établissement fonctionne en mode dégradé pendant des semaines, le temps que les systèmes soient reconstruits et restaurés."
+        },
+        {
+          "date": "2020-03",
+          "event": "L'affaire devient une référence à mesure que d'autres attaques, dont celle de l'hôpital universitaire de Brno, frappent la santé tchèque."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2019-12-11T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:01.882Z",
+  "updatedAt": "2026-11-28T04:48:07.711Z"
 }

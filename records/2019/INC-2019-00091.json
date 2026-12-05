@@ -1,133 +1,55 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2019-00091",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2019-00091",
   "state": "published",
-  "lang": "en",
-  "title": "LifeLabs data breach",
-  "summary": "Canada's largest medical-testing laboratory disclosed that attackers had accessed health data on roughly 15 million customers, paid an undisclosed ransom to retrieve the stolen records, and was later found by privacy regulators to have failed to safeguard the information.",
-  "dates": {
-    "disclosed": "2019-12-17",
-    "occurred": "2019-10-28",
-    "confirmed": null,
-    "published": "2019-12-17T12:00:00.000Z",
-    "updated": "2026-11-28T01:36:30.905Z"
+  "source": {
+    "key": "cb:lifelabs-2019",
+    "hash": "edb2e42ab36b847fa5bf38ab008e6960615654959dc22e49eb76d654524bdb88"
   },
-  "claim": null,
+  "disclosedOn": "2019-12-17",
+  "occurredOn": "2019-10-28",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "criminal",
-    "responseStatus": "resolved"
+    "responseStatus": "resolved",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 5.6,
-    "base": 6.2,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 6,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:V/PS:3/OB:L/OS:U/SB:N/SS:0/H:P-PRI3/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "special",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00589",
-    "name": "LifeLabs",
-    "slug": "lifelabs",
-    "sectors": [
-      "healthcare"
-    ],
-    "naics": [
-      "62"
-    ],
-    "countries": [
-      "CA"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "CA"
+  ],
+  "tags": [
+    "ransomware",
+    "healthcare",
+    "ransom-paid",
+    "health-data",
+    "canada"
+  ],
+  "figures": {
     "recordsAffected": 15000000,
-    "peopleAffected": 15000000,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "peopleAffected": 15000000
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:V/PS:3/OB:L/OS:U/SB:N/SS:0/H:P-PRI3",
+  "victim": {
+    "name": "LifeLabs",
+    "hq": {
+      "lat": 43.6532,
+      "lng": -79.3832,
+      "city": "Toronto, Ontario"
+    }
+  },
+  "parties": [
     {
-      "date": "2019-10-28",
-      "event": "LifeLabs identifies unauthorized access to its information systems containing customer data."
-    },
-    {
-      "date": "2019-11-01",
-      "event": "LifeLabs reports the incident to the privacy commissioners of Ontario and British Columbia."
-    },
-    {
-      "date": "2019-12-17",
-      "event": "LifeLabs publicly discloses the breach, affecting roughly 15 million customers, and confirms it paid a ransom to retrieve the data."
-    },
-    {
-      "date": "2020-06-25",
-      "event": "Ontario and B.C. privacy commissioners issue a joint investigation report finding LifeLabs failed to protect personal health information."
-    },
-    {
-      "date": "2023-10-01",
-      "event": "Ontario Superior Court approves a class-action settlement worth up to CA$9.8 million."
-    },
-    {
-      "date": "2024-11-29",
-      "event": "The long-suppressed 2020 investigation report is published in full after LifeLabs loses a four-year legal bid to keep it confidential."
+      "role": "victim",
+      "ref": "ORG-00589",
+      "name": "LifeLabs"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "lifelabs-2019"
+  },
   "references": [
     "https://www.ipc.on.ca/en/media-centre/news-releases/commissioners-publish-2020-investigation-report-lifelabs-privacy-breach-affecting-millions-canadians",
     "https://thehackernews.com/2019/12/lifelabs-data-breach.html",
@@ -135,21 +57,71 @@
     "https://www.cbc.ca/news/canada/british-columbia/lifelabs-data-breach-report-1.7393107",
     "https://globalnews.ca/news/10396877/lifelabs-class-action-settlement-canada/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "lifelabs-2019"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "LifeLabs data breach",
+      "summary": "Canada's largest medical-testing laboratory disclosed that attackers had accessed health data on roughly 15 million customers, paid an undisclosed ransom to retrieve the stolen records, and was later found by privacy regulators to have failed to safeguard the information.",
+      "body": "On **17 December 2019**, **LifeLabs** — Canada's largest provider of laboratory diagnostic testing — disclosed that cyber attackers had penetrated its systems and accessed the personal and health information of roughly **15 million customers**, the overwhelming majority of them residents of **Ontario** and **British Columbia**. It remains one of the largest health-data breaches in Canadian history.\n\n## What happened\n\nLifeLabs identified the unauthorized access on **28 October 2019** and notified the Ontario and B.C. privacy commissioners on 1 November. Rather than disclose immediately, the company spent several weeks working with outside cybersecurity and ransom-negotiation experts. It ultimately **paid an undisclosed ransom** to recover the data the attackers had extracted, before going public in mid-December.\n\nThe compromised systems held a sweeping set of fields: customer **names, addresses, email addresses, login credentials and passwords, dates of birth, health-card numbers, and laboratory test results**. For roughly **85,000 customers**, lab results from 2016 or earlier were directly exposed. The identity of the attackers was never publicly established, and forensic firms reported no evidence the stolen data was later published or sold.\n\n## Regulatory findings\n\nIn **June 2020**, the Information and Privacy Commissioners of **Ontario** and **British Columbia** issued a joint investigation report concluding that LifeLabs had **failed to take reasonable steps to safeguard** personal health information, in violation of Ontario's *Personal Health Information Protection Act* and B.C.'s *Personal Information Protection Act*. The regulators found systemic shortcomings in LifeLabs' information-security posture.\n\nLifeLabs fought for years to keep the report confidential, arguing portions were protected by solicitor-client privilege. It lost that battle, and the **full report was published in November 2024** — more than four years after it was written — confirming the depth of the security failings.\n\n## Impact\n\n- Roughly **15 million customers** had personal and health data accessed, primarily in Ontario and B.C.\n- LifeLabs **paid a ransom** of an undisclosed amount to retrieve the data.\n- A class-action lawsuit was settled for up to **CA$9.8 million**; with high claim volumes, individual claimants ultimately received only a few dollars each.\n- The company offered affected customers free credit monitoring and identity-theft protection.\n\n## Why it matters\n\nThe LifeLabs breach is a defining Canadian case study in the **ethics and consequences of paying ransoms** to protect sensitive health data, and in the **limits of corporate transparency**. The years-long fight to suppress the regulators' report — ultimately unsuccessful — reinforced the principle that organizations holding health data owe the public a full accounting when that trust is breached, and it informed subsequent debates over mandatory breach-disclosure timelines in Canadian privacy law.",
+      "timeline": [
+        {
+          "date": "2019-10-28",
+          "event": "LifeLabs identifies unauthorized access to its information systems containing customer data."
+        },
+        {
+          "date": "2019-11-01",
+          "event": "LifeLabs reports the incident to the privacy commissioners of Ontario and British Columbia."
+        },
+        {
+          "date": "2019-12-17",
+          "event": "LifeLabs publicly discloses the breach, affecting roughly 15 million customers, and confirms it paid a ransom to retrieve the data."
+        },
+        {
+          "date": "2020-06-25",
+          "event": "Ontario and B.C. privacy commissioners issue a joint investigation report finding LifeLabs failed to protect personal health information."
+        },
+        {
+          "date": "2023-10-01",
+          "event": "Ontario Superior Court approves a class-action settlement worth up to CA$9.8 million."
+        },
+        {
+          "date": "2024-11-29",
+          "event": "The long-suppressed 2020 investigation report is published in full after LifeLabs loses a four-year legal bid to keep it confidential."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Violation de données LifeLabs",
+      "summary": "Le plus grand laboratoire d'analyses médicales du Canada a révélé que des attaquants avaient accédé aux données de santé d'environ 15 millions de clients, a payé une rançon non divulguée pour récupérer les dossiers volés, et a ensuite été reconnu par les autorités de protection de la vie privée comme ayant manqué à son obligation de protéger ces informations.",
+      "body": "Le **17 décembre 2019**, **LifeLabs** — le plus grand fournisseur d'analyses de laboratoire et de diagnostic au Canada — a révélé que des cyberattaquants avaient pénétré ses systèmes et accédé aux informations personnelles et de santé d'environ **15 millions de clients**, la grande majorité d'entre eux résidant en **Ontario** et en **Colombie-Britannique**. Il s'agit de l'une des plus importantes violations de données de santé de l'histoire canadienne.\n\n## Ce qui s'est passé\n\nLifeLabs a détecté l'accès non autorisé le **28 octobre 2019** et a averti les commissaires à la protection de la vie privée de l'Ontario et de la Colombie-Britannique le 1er novembre. Plutôt que de divulguer l'incident immédiatement, l'entreprise a passé plusieurs semaines à travailler avec des experts externes en cybersécurité et en négociation de rançons. Elle a finalement **payé une rançon non divulguée** pour récupérer les données extraites par les attaquants, avant de rendre l'affaire publique à la mi-décembre.\n\nLes systèmes compromis contenaient un vaste ensemble de champs : **noms, adresses, adresses courriel, identifiants et mots de passe, dates de naissance, numéros de carte santé et résultats d'analyses de laboratoire** des clients. Pour environ **85 000 clients**, des résultats d'analyses de 2016 ou antérieurs ont été directement exposés. L'identité des attaquants n'a jamais été établie publiquement, et les entreprises spécialisées en criminalistique n'ont rapporté aucune preuve d'une publication ou d'une vente ultérieure des données volées.\n\n## Conclusions réglementaires\n\nEn **juin 2020**, les commissaires à l'information et à la protection de la vie privée de l'**Ontario** et de la **Colombie-Britannique** ont publié un rapport d'enquête conjoint concluant que LifeLabs avait **manqué à son obligation de prendre des mesures raisonnables** pour protéger les renseignements personnels sur la santé, en violation de la *Loi sur la protection des renseignements personnels sur la santé* de l'Ontario et de la *Personal Information Protection Act* de la Colombie-Britannique. Les autorités ont constaté des lacunes systémiques dans la posture de sécurité de l'information de LifeLabs.\n\nLifeLabs s'est battue pendant des années pour garder le rapport confidentiel, faisant valoir que certaines parties étaient protégées par le secret professionnel de l'avocat. Elle a perdu cette bataille, et le **rapport complet a été publié en novembre 2024** — plus de quatre ans après sa rédaction — confirmant l'ampleur des défaillances de sécurité.\n\n## Impact\n\n- Environ **15 millions de clients** ont vu leurs données personnelles et de santé consultées, principalement en Ontario et en Colombie-Britannique.\n- LifeLabs a **payé une rançon** d'un montant non divulgué pour récupérer les données.\n- Un recours collectif a été réglé pour un montant pouvant atteindre **9,8 millions de dollars canadiens** ; en raison du volume élevé de réclamations, les demandeurs n'ont finalement reçu que quelques dollars chacun.\n- L'entreprise a offert aux clients touchés une surveillance gratuite du crédit et une protection contre le vol d'identité.\n\n## Pourquoi c'est important\n\nLa violation de LifeLabs est une étude de cas déterminante au Canada sur l'**éthique et les conséquences du paiement de rançons** pour protéger des données de santé sensibles, et sur les **limites de la transparence des entreprises**. La bataille de plusieurs années pour supprimer le rapport des autorités — finalement infructueuse — a renforcé le principe selon lequel les organisations détenant des données de santé doivent au public une reddition de comptes complète lorsque cette confiance est trahie, et elle a nourri les débats ultérieurs sur les délais obligatoires de divulgation des violations dans le droit canadien de la protection de la vie privée.",
+      "timeline": [
+        {
+          "date": "2019-10-28",
+          "event": "LifeLabs détecte un accès non autorisé à ses systèmes d'information contenant des données clients."
+        },
+        {
+          "date": "2019-11-01",
+          "event": "LifeLabs signale l'incident aux commissaires à la protection de la vie privée de l'Ontario et de la Colombie-Britannique."
+        },
+        {
+          "date": "2019-12-17",
+          "event": "LifeLabs rend la violation publique, touchant environ 15 millions de clients, et confirme avoir payé une rançon pour récupérer les données."
+        },
+        {
+          "date": "2020-06-25",
+          "event": "Les commissaires de l'Ontario et de la Colombie-Britannique publient un rapport d'enquête conjoint concluant que LifeLabs a manqué à son obligation de protéger les renseignements personnels sur la santé."
+        },
+        {
+          "date": "2023-10-01",
+          "event": "La Cour supérieure de justice de l'Ontario approuve un règlement de recours collectif d'une valeur pouvant atteindre 9,8 millions de dollars canadiens."
+        },
+        {
+          "date": "2024-11-29",
+          "event": "Le rapport d'enquête de 2020, longtemps tenu secret, est publié intégralement après que LifeLabs a perdu une bataille juridique de quatre ans pour le garder confidentiel."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2019-12-17T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:01.939Z",
+  "updatedAt": "2026-11-28T01:36:30.905Z"
 }

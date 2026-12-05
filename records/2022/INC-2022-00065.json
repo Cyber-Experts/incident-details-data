@@ -1,150 +1,112 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2022-00065",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2022-00065",
   "state": "published",
-  "lang": "en",
-  "title": "SERNAC government ransomware attack",
-  "summary": "Ransomware encrypted the Microsoft and VMware ESXi servers of Chile's National Consumer Service (SERNAC), disrupting its systems and online services and prompting the government CSIRT to issue a state-wide cybersecurity alert.",
-  "dates": {
-    "disclosed": "2022-08-25",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2022-08-25T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:12.070Z"
+  "source": {
+    "key": "cb:sernac-2022",
+    "hash": "eadb6d769729ba78112e033f7bc3e3f72583f7c10f8d530d7e5d74ec095dcffb"
   },
-  "claim": null,
+  "disclosedOn": "2022-08-25",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "criminal",
-    "responseStatus": "resolved"
+    "responseStatus": "resolved",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.1,
-    "base": 1.2,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:1/OB:L/OS:U/SB:U/SS:U/H:P-PRI1/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "CL"
+  ],
+  "tags": [
+    "ransomware",
+    "government",
+    "esxi",
+    "vmware",
+    "csirt"
+  ],
   "victim": {
-    "id": "ORG-00889",
     "name": "Servicio Nacional del Consumidor",
-    "slug": "servicio-nacional-del-consumidor",
-    "sectors": [
-      "public-administration"
-    ],
-    "naics": [
-      "92"
-    ],
-    "countries": [
-      "CL"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": -33.4372,
+      "lng": -70.6506,
+      "city": "Santiago"
+    }
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "parties": [
     {
-      "date": "2022-08-25",
-      "event": "Ransomware compromises SERNAC's Microsoft and VMware ESXi servers, halting virtual machines and encrypting files with a '.crypt' extension."
-    },
-    {
-      "date": "2022-08-29",
-      "event": "The Chilean government CSIRT issues a state-wide cybersecurity alert after the incident has run for several days."
-    },
-    {
-      "date": "2022-08-30",
-      "event": "Authorities confirm the attack is ransomware and circulate indicators of compromise to other public bodies."
-    },
-    {
-      "date": "2022-09-02",
-      "event": "Security researchers analyze the malware, noting capabilities consistent with the RedAlert/N13V ESXi-targeting ransomware family."
-    },
-    {
-      "date": "2022-09",
-      "event": "SERNAC works to restore services and rebuild affected infrastructure while keeping consumer-protection operations running."
+      "role": "victim",
+      "ref": "ORG-00889",
+      "name": "Servicio Nacional del Consumidor"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "sernac-2022"
+  },
   "references": [
     "https://www.incibe.es/en/incibe-cert/publications/cybersecurity-highlights/chilean-governments-csirt-reports-ransomware-attack-sernac",
     "https://www.welivesecurity.com/la-es/2022/09/02/ataque-ransomware-compromete-sistemas-sernac-chile/",
     "https://www.biobiochile.cl/noticias/nacional/chile/2022/08/30/csirt-emite-alerta-de-seguridad-cibernetica-para-todo-el-estado-tras-hackeo-al-sernac.shtml",
     "https://www.elmostrador.cl/noticias/pais/2022/08/29/ente-tecnico-del-gobierno-emite-alerta-al-estado-por-ataque-informatico-al-sernac/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "sernac-2022"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "SERNAC government ransomware attack",
+      "summary": "Ransomware encrypted the Microsoft and VMware ESXi servers of Chile's National Consumer Service (SERNAC), disrupting its systems and online services and prompting the government CSIRT to issue a state-wide cybersecurity alert.",
+      "body": "On **25 August 2022**, Chile's **Servicio Nacional del Consumidor (SERNAC)** — the national consumer-protection agency — was hit by a **ransomware attack** that encrypted its servers and disrupted its systems and online services, becoming one of the most prominent attacks on a Chilean public institution that year.\n\n## What happened\n\nThe incident targeted the **Microsoft and VMware ESXi servers** on SERNAC's corporate networks. The ransomware had the capability to **stop all running virtual machines** and then encrypt files, which took on the **`.crypt` extension**. The attacker gained full control of the affected systems and left a ransom note specifying the volume of data it claimed to have seized.\n\nBecause the malware specifically targeted **VMware ESXi hypervisors**, it could disable large numbers of virtualized workloads at once — a technique that had become increasingly common in 2022. Security researchers who analyzed the sample noted behavior consistent with the **RedAlert (also tracked as N13V)** ransomware family, which was purpose-built to encrypt ESXi environments on both Windows and Linux.\n\n## Government response\n\nChile's government **Computer Security Incident Response Team (CSIRT)**, the cybersecurity authority within the Ministry of Interior, escalated the SERNAC incident into a **state-wide cybersecurity alert** on **29 August**, instructing all government agencies and partner entities to review their defenses, apply mitigations, and watch for the indicators of compromise associated with the attack. The alert reflected concern that the same actor or technique could spread across other public bodies.\n\n## Impact\n\n- SERNAC's **systems and online services were interrupted**, affecting the agency's consumer-protection operations.\n- Files on the compromised Microsoft and VMware ESXi servers were **encrypted with a `.crypt` extension**.\n- The Chilean government issued a **national-level alert** to the entire state apparatus as a precautionary measure.\n- There is no public confirmation that a ransom was paid.\n\n## Why it matters\n\nThe SERNAC attack came in a year when **ESXi-targeting ransomware** surged globally, exploiting the fact that a single hypervisor compromise can encrypt dozens of virtual servers simultaneously. For Chile, hitting a consumer-protection regulator just months after the **Guacamaya military leak** reinforced a perception of systemic weakness in public-sector cyber defenses and added urgency to the country's legislative push for a **National Cybersecurity Framework and a dedicated National Cybersecurity Agency (ANCI)**. The CSIRT's rapid escalation to a whole-of-government alert also illustrated a maturing, if still reactive, national incident-response posture in which one agency's breach is treated as a warning to all.",
+      "timeline": [
+        {
+          "date": "2022-08-25",
+          "event": "Ransomware compromises SERNAC's Microsoft and VMware ESXi servers, halting virtual machines and encrypting files with a '.crypt' extension."
+        },
+        {
+          "date": "2022-08-29",
+          "event": "The Chilean government CSIRT issues a state-wide cybersecurity alert after the incident has run for several days."
+        },
+        {
+          "date": "2022-08-30",
+          "event": "Authorities confirm the attack is ransomware and circulate indicators of compromise to other public bodies."
+        },
+        {
+          "date": "2022-09-02",
+          "event": "Security researchers analyze the malware, noting capabilities consistent with the RedAlert/N13V ESXi-targeting ransomware family."
+        },
+        {
+          "date": "2022-09",
+          "event": "SERNAC works to restore services and rebuild affected infrastructure while keeping consumer-protection operations running."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre l'administration SERNAC",
+      "summary": "Un rançongiciel a chiffré les serveurs Microsoft et VMware ESXi du Service national du consommateur (SERNAC) du Chili, perturbant ses systèmes et services en ligne et conduisant le CSIRT gouvernemental à émettre une alerte de cybersécurité à l'échelle de l'État.",
+      "body": "Le **25 août 2022**, le **Servicio Nacional del Consumidor (SERNAC)** du Chili — l'agence nationale de protection des consommateurs — a été frappé par une **attaque par rançongiciel** qui a chiffré ses serveurs et perturbé ses systèmes et services en ligne, devenant l'une des attaques les plus marquantes contre une institution publique chilienne cette année-là.\n\n## Ce qui s'est passé\n\nL'incident visait les **serveurs Microsoft et VMware ESXi** des réseaux d'entreprise du SERNAC. Le rançongiciel avait la capacité d'**arrêter toutes les machines virtuelles en cours d'exécution**, puis de chiffrer les fichiers, qui prenaient l'**extension « .crypt »**. L'attaquant a pris le contrôle total des systèmes touchés et a laissé une note de rançon précisant le volume de données qu'il prétendait avoir saisi.\n\nParce que le logiciel malveillant ciblait spécifiquement les **hyperviseurs VMware ESXi**, il pouvait désactiver d'un seul coup un grand nombre de charges de travail virtualisées — une technique devenue de plus en plus courante en 2022. Les chercheurs en sécurité ayant analysé l'échantillon ont relevé un comportement cohérent avec la famille de rançongiciels **RedAlert (également suivie sous le nom de N13V)**, conçue spécialement pour chiffrer les environnements ESXi sous Windows comme sous Linux.\n\n## Réponse du gouvernement\n\nL'équipe gouvernementale chilienne de réponse aux incidents de sécurité informatique (**CSIRT**), l'autorité de cybersécurité rattachée au ministère de l'Intérieur, a transformé l'incident SERNAC en une **alerte de cybersécurité à l'échelle de l'État** le **29 août**, enjoignant à tous les organismes publics et entités partenaires de revoir leurs défenses, d'appliquer des mesures d'atténuation et de surveiller les indicateurs de compromission associés à l'attaque. L'alerte traduisait la crainte que le même acteur ou la même technique se propage à d'autres organismes publics.\n\n## Conséquences\n\n- Les **systèmes et services en ligne du SERNAC ont été interrompus**, affectant les activités de protection des consommateurs de l'agence.\n- Les fichiers des serveurs Microsoft et VMware ESXi compromis ont été **chiffrés avec une extension « .crypt »**.\n- Le gouvernement chilien a émis une **alerte de niveau national** à l'ensemble de l'appareil d'État à titre de précaution.\n- Aucune confirmation publique du paiement d'une rançon n'existe.\n\n## Pourquoi c'est important\n\nL'attaque contre le SERNAC est survenue durant une année où les **rançongiciels ciblant ESXi** ont connu une forte progression mondiale, exploitant le fait qu'une seule compromission d'hyperviseur peut chiffrer simultanément des dizaines de serveurs virtuels. Pour le Chili, frapper un régulateur de la protection des consommateurs quelques mois seulement après la **fuite militaire Guacamaya** a renforcé la perception d'une faiblesse systémique des défenses cyber du secteur public et donné de l'urgence à la démarche législative du pays vers un **cadre national de cybersécurité et une Agence nationale de cybersécurité (ANCI) dédiée**. L'escalade rapide du CSIRT vers une alerte pangouvernementale a également illustré une posture nationale de réponse aux incidents en voie de maturation, quoique encore réactive, dans laquelle la compromission d'une agence est traitée comme un avertissement pour toutes.",
+      "timeline": [
+        {
+          "date": "2022-08-25",
+          "event": "Un rançongiciel compromet les serveurs Microsoft et VMware ESXi du SERNAC, arrêtant les machines virtuelles et chiffrant les fichiers avec une extension « .crypt »."
+        },
+        {
+          "date": "2022-08-29",
+          "event": "Le CSIRT gouvernemental chilien émet une alerte de cybersécurité à l'échelle de l'État après plusieurs jours d'incident."
+        },
+        {
+          "date": "2022-08-30",
+          "event": "Les autorités confirment qu'il s'agit d'un rançongiciel et diffusent des indicateurs de compromission aux autres organismes publics."
+        },
+        {
+          "date": "2022-09-02",
+          "event": "Des chercheurs en sécurité analysent le logiciel malveillant, relevant des capacités cohérentes avec la famille de rançongiciels RedAlert/N13V ciblant ESXi."
+        },
+        {
+          "date": "2022-09",
+          "event": "Le SERNAC s'emploie à restaurer ses services et à reconstruire l'infrastructure touchée tout en maintenant ses activités de protection des consommateurs."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2022-08-25T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:09.654Z",
+  "updatedAt": "2026-11-30T20:59:12.070Z"
 }

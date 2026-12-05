@@ -1,170 +1,122 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2020-00122",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2020-00122",
   "state": "published",
-  "lang": "en",
-  "title": "Finnish Parliament espionage hack",
-  "summary": "A state-sponsored cyber-espionage operation attributed to China's APT31 breached the internal IT systems of the Finnish Parliament in 2020, compromising email accounts belonging to members of parliament.",
-  "dates": {
-    "disclosed": "2020-12-28",
-    "occurred": "2020-08-01",
-    "confirmed": null,
-    "published": "2020-12-28T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:05.014Z"
+  "source": {
+    "key": "cb:finnish-parliament-2020",
+    "hash": "d0f943249ba9186c7b5d32861b5c3200fa39a31ad1530bbd7431213e114620c3"
   },
-  "claim": null,
+  "disclosedOn": "2020-12-28",
+  "occurredOn": "2020-08-01",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "data-theft",
     "motive": "espionage",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "state",
-    "responseStatus": "resolved"
+    "responseStatus": "resolved",
+    "actorType": "state"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.1,
-    "base": 1.2,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:1/OB:L/OS:U/SB:U/SS:U/H:P-PRI1/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "FI"
+  ],
+  "tags": [
+    "espionage",
+    "apt31",
+    "china-attribution",
+    "government",
+    "parliament",
+    "finland"
+  ],
   "victim": {
-    "id": "ORG-00710",
     "name": "Eduskunta",
-    "slug": "eduskunta",
-    "sectors": [
-      "public-administration"
-    ],
-    "naics": [
-      "92"
-    ],
-    "countries": [
-      "FI"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 60.1726,
+      "lng": 24.9331,
+      "city": "Helsinki"
+    }
   },
-  "actors": [
+  "actorNames": [
+    "APT31"
+  ],
+  "parties": [
     {
-      "id": "ACT-00316",
-      "name": "APT31",
-      "slug": "apt31",
-      "aliases": [
-        "ZIRCONIUM",
-        "JUDGMENT PANDA",
-        "BRONZE VINEWOOD",
-        "Red keres",
-        "Violet Typhoon",
-        "TA412",
-        "Chameleon",
-        "WebFans"
-      ],
-      "externalIds": {
-        "misp": "6bf7e6b6-5917-45a6-9567-f0baba79768c",
-        "mitre": "G0128",
-        "malpedia": "APT31"
-      }
+      "role": "victim",
+      "ref": "ORG-00710",
+      "name": "Eduskunta"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00316",
+      "name": "APT31"
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "finnish-parliament-2020"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2020-08",
-      "event": "APT31 actors begin probing and compromising the Parliament's internal IT infrastructure."
-    },
-    {
-      "date": "2020-12-28",
-      "event": "The Parliament publicly announces that its information systems were the target of a cyberattack and that several email accounts, including MPs', were compromised."
-    },
-    {
-      "date": "2021-03-18",
-      "event": "Finland's Security and Intelligence Service (Supo) attributes the operation to the China-nexus group APT31."
-    },
-    {
-      "date": "2021-03-18",
-      "event": "The National Bureau of Investigation announces a criminal probe into aggravated espionage, aggravated computer break-in, and aggravated message interception."
-    },
-    {
-      "date": "2024-03-26",
-      "event": "Finnish authorities confirm the conclusion of the investigation, reaffirming APT31 attribution and the espionage motive."
-    }
-  ],
   "references": [
     "https://supo.fi/en/-/supo-identified-the-cyber-espionage-operation-against-the-parliament-as-apt31",
     "https://poliisi.fi/en/-/police-investigate-involvement-of-apt31-group-in-the-hacking-of-parliament-s-information-systems",
     "https://therecord.media/finland-pins-parliament-hack-on-chinese-hacking-group-apt31",
     "https://thehackernews.com/2024/03/finland-blames-chinese-hacking-group.html"
   ],
-  "crosswalk": {
-    "cyberbreaches": "finnish-parliament-2020"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Espionage"
+  "texts": {
+    "en": {
+      "title": "Finnish Parliament espionage hack",
+      "summary": "A state-sponsored cyber-espionage operation attributed to China's APT31 breached the internal IT systems of the Finnish Parliament in 2020, compromising email accounts belonging to members of parliament.",
+      "body": "In late **December 2020**, the **Parliament of Finland (Eduskunta)** disclosed that its internal information systems had been breached in a sophisticated intrusion. The Finnish Security and Intelligence Service later attributed the operation to **APT31**, a cyber-espionage group linked to the Chinese state — making it one of the most significant attributed acts of foreign espionage against a Nordic legislature.\n\n## What happened\n\nThe intrusion took place during the **autumn and winter of 2020**. Attackers gained access to the Parliament's internal IT environment and compromised a number of **parliamentary email accounts**, including accounts belonging to **members of parliament**. The breach was characterised by Finnish authorities not as a destructive or financially motivated attack, but as a deliberate **intelligence-collection operation** designed to harvest sensitive political communications.\n\nThe Finnish National Bureau of Investigation (NBI) opened a criminal investigation in late 2020, classifying the suspected offences as **aggravated espionage, aggravated computer break-in, and aggravated message interception** — among the most serious categories in Finnish criminal law.\n\n## Attribution\n\nOn **18 March 2021**, the Finnish Security and Intelligence Service (**Supo**) publicly attributed the operation to **APT31**, a group widely assessed to operate on behalf of the Chinese government. APT31 (also tracked as Zirconium) is known for targeting governments, parliaments, and political figures across Europe and North America to obtain information of political, economic, and military value.\n\nThe attribution was notable for its directness: Supo named the specific threat group publicly, a step Western intelligence services have historically been cautious about. Finland's decision reflected growing European willingness to call out state-sponsored cyber operations by name.\n\n## Impact\n\n- Multiple **email accounts of MPs and parliamentary staff** were compromised, exposing internal political communications to a foreign intelligence service.\n- No financial ransom or destructive payload was involved; the damage was the **confidentiality compromise** of legislative communications.\n- The incident triggered a hardening of the Parliament's IT security and broader Finnish government cyber-defence posture.\n\n## Why it matters\n\nThe Eduskunta breach is a textbook case of **strategic cyber-espionage against a democratic institution**. It demonstrated that national legislatures — not just defence and foreign ministries — are priority targets for state actors seeking insight into a country's political decision-making. Finland's clear, public attribution to APT31 also set a precedent within the EU for naming Chinese state-linked actors, contributing to the bloc's evolving framework for collective attribution and diplomatic response to cyber-espionage.",
+      "timeline": [
+        {
+          "date": "2020-08",
+          "event": "APT31 actors begin probing and compromising the Parliament's internal IT infrastructure."
+        },
+        {
+          "date": "2020-12-28",
+          "event": "The Parliament publicly announces that its information systems were the target of a cyberattack and that several email accounts, including MPs', were compromised."
+        },
+        {
+          "date": "2021-03-18",
+          "event": "Finland's Security and Intelligence Service (Supo) attributes the operation to the China-nexus group APT31."
+        },
+        {
+          "date": "2021-03-18",
+          "event": "The National Bureau of Investigation announces a criminal probe into aggravated espionage, aggravated computer break-in, and aggravated message interception."
+        },
+        {
+          "date": "2024-03-26",
+          "event": "Finnish authorities confirm the conclusion of the investigation, reaffirming APT31 attribution and the espionage motive."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Piratage par espionnage du Parlement finlandais",
+      "summary": "Une opération d'espionnage informatique parrainée par un État, attribuée au groupe chinois APT31, a compromis les systèmes informatiques internes du Parlement finlandais en 2020, touchant des comptes de messagerie appartenant à des parlementaires.",
+      "body": "Fin **décembre 2020**, le **Parlement de Finlande (Eduskunta)** a révélé que ses systèmes d'information internes avaient été compromis lors d'une intrusion sophistiquée. Le Service de renseignement et de sécurité finlandais a ensuite attribué l'opération à **APT31**, un groupe d'espionnage informatique lié à l'État chinois — ce qui en fait l'un des actes d'espionnage étranger attribués les plus marquants visant un parlement nordique.\n\n## Ce qui s'est passé\n\nL'intrusion a eu lieu durant l'**automne et l'hiver 2020**. Les attaquants ont accédé à l'environnement informatique interne du Parlement et ont compromis plusieurs **comptes de messagerie parlementaires**, dont des comptes appartenant à des **députés**. Les autorités finlandaises n'ont pas qualifié l'attaque de destructrice ou à motivation financière, mais d'**opération délibérée de collecte de renseignements** visant à recueillir des communications politiques sensibles.\n\nLe Bureau national d'enquête (NBI) a ouvert une enquête pénale fin 2020, qualifiant les infractions présumées d'**espionnage aggravé, d'intrusion informatique aggravée et d'interception aggravée de messages** — parmi les catégories les plus graves du droit pénal finlandais.\n\n## Attribution\n\nLe **18 mars 2021**, le Service de renseignement et de sécurité finlandais (**Supo**) a publiquement attribué l'opération à **APT31**, un groupe largement considéré comme opérant pour le compte du gouvernement chinois. APT31 (aussi suivi sous le nom de Zirconium) est connu pour cibler gouvernements, parlements et personnalités politiques en Europe et en Amérique du Nord afin d'obtenir des informations à valeur politique, économique et militaire.\n\nL'attribution était notable par sa franchise : Supo a nommé publiquement le groupe précis, une démarche que les services de renseignement occidentaux ont historiquement abordée avec prudence. La décision de la Finlande reflétait une volonté européenne croissante de désigner nommément les opérations informatiques parrainées par des États.\n\n## Impact\n\n- Plusieurs **comptes de messagerie de députés et de personnels parlementaires** ont été compromis, exposant des communications politiques internes à un service de renseignement étranger.\n- Aucune rançon financière ni charge destructrice n'était impliquée ; le préjudice résidait dans la **compromission de la confidentialité** des communications législatives.\n- L'incident a déclenché un renforcement de la sécurité informatique du Parlement et, plus largement, de la posture de cyberdéfense du gouvernement finlandais.\n\n## Pourquoi c'est important\n\nLa compromission de l'Eduskunta est un cas d'école de **cyberespionnage stratégique contre une institution démocratique**. Elle a démontré que les parlements nationaux — et pas seulement les ministères de la Défense et des Affaires étrangères — sont des cibles prioritaires pour les acteurs étatiques cherchant à comprendre la prise de décision politique d'un pays. L'attribution claire et publique de la Finlande à APT31 a aussi créé un précédent au sein de l'UE pour la désignation des acteurs liés à l'État chinois, contribuant au cadre en évolution du bloc pour l'attribution collective et la réponse diplomatique au cyberespionnage.",
+      "timeline": [
+        {
+          "date": "2020-08",
+          "event": "Les acteurs d'APT31 commencent à sonder et à compromettre l'infrastructure informatique interne du Parlement."
+        },
+        {
+          "date": "2020-12-28",
+          "event": "Le Parlement annonce publiquement que ses systèmes d'information ont été la cible d'une cyberattaque et que plusieurs comptes de messagerie, dont ceux de députés, ont été compromis."
+        },
+        {
+          "date": "2021-03-18",
+          "event": "Le Service de renseignement et de sécurité finlandais (Supo) attribue l'opération au groupe chinois APT31."
+        },
+        {
+          "date": "2021-03-18",
+          "event": "Le Bureau national d'enquête annonce une enquête pénale pour espionnage aggravé, intrusion informatique aggravée et interception aggravée de messages."
+        },
+        {
+          "date": "2024-03-26",
+          "event": "Les autorités finlandaises confirment la conclusion de l'enquête, réaffirmant l'attribution à APT31 et le mobile d'espionnage."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2020-12-28T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:05.102Z",
+  "updatedAt": "2026-11-30T20:59:05.014Z"
 }

@@ -1,152 +1,71 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00356",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00356",
   "state": "published",
-  "lang": "en",
-  "title": "Leak at ENSAI Network (via AlumnForce)",
-  "summary": "ENSAI Network alumni data was exposed in the April 2026 breach of its platform provider AlumnForce, which leaked some 2.7 million student and graduate profiles from 49 French institutions — including names, emails, phone numbers, locations, career history and education details — now offered for sale on cybercrime forums.",
-  "dates": {
-    "disclosed": "2026-04-10",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2026-04-10T12:00:00.000Z",
-    "updated": "2026-11-28T10:30:53.293Z"
+  "source": {
+    "key": "cb:ensai-network-2026-04-10-blf",
+    "hash": "47e4d1a4f3c1b6d72a248bfbd3a8faaee7b6ead359e01b489987e9f8a66e96a3"
   },
-  "claim": null,
+  "eventKey": "chain:alumnforce-2-7-millions-etudiants-exposes",
+  "disclosedOn": "2026-04-10",
   "classification": {
-    "vector": "supply-chain",
+    "confidence": "reported",
     "impact": "data-theft",
-    "motive": "unknown",
+    "vector": "supply-chain",
+    "responseStatus": "ongoing",
     "causes": [
       "ICE-401"
-    ],
-    "confidence": "reported",
-    "actorType": "unknown",
-    "responseStatus": "ongoing"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.3,
-    "base": 1.4,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 0.9,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      },
-      {
-        "party": "organisations",
-        "kind": "TRU",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "O",
-      "SP": "C"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:1/OB:M/OS:1/SB:N/SS:0/H:P-PRI1+O-TRU1/AS:R/AC:O/SP:C"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "basic",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "education"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "rated": "PB:U/PS:1/OB:M/OS:1/SB:N/SS:0/H:P-PRI1+O-TRU1",
   "victim": {
-    "id": "ORG-03098",
-    "name": "ENSAI Network",
-    "slug": "ensai-network",
-    "sectors": [
-      "education"
-    ],
-    "naics": [
-      "61"
-    ],
-    "countries": [
-      "FR"
-    ],
-    "sameEvent": [
-      "INC-2026-00335",
-      "INC-2026-00348",
-      "INC-2026-00353",
-      "INC-2026-00357",
-      "INC-2026-00360",
-      "INC-2026-00376"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "name": "ENSAI Network"
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [
+  "parties": [
     {
-      "id": "ORG-03079",
+      "role": "victim",
+      "ref": "ORG-03098",
+      "name": "ENSAI Network"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-03079",
       "name": "AlumnForce",
-      "slug": "alumnforce"
+      "enriched": true
     }
   ],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [
-      "INC-2026-00335"
-    ],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-00335",
+      "createdAt": "2026-11-28T01:46:07.044Z"
+    }
+  ],
+  "crosswalk": {
+    "cyberbreaches": "ensai-network-2026-04-10-blf"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [],
   "references": [
     "https://www.cyberattaque.org/alumnforce-2-7-millions-etudiants-exposes/",
     "https://dailydarkweb.net/alumnforce-data-breach-exposes-2-7-million-user-records/",
     "https://www.insidehighered.com/news/tech-innovation/administrative-tech/2026/05/05/pay-or-leak-hackers-target-big-higher-ed-vendor",
     "https://network.ensai.fr/fr/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "ensai-network-2026-04-10-blf"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Leak at ENSAI Network (via AlumnForce)",
+      "summary": "ENSAI Network alumni data was exposed in the April 2026 breach of its platform provider AlumnForce, which leaked some 2.7 million student and graduate profiles from 49 French institutions — including names, emails, phone numbers, locations, career history and education details — now offered for sale on cybercrime forums."
+    },
+    "fr": {
+      "title": "Fuite chez ENSAI Network (via AlumnForce)",
+      "summary": "Les données des anciens d'ENSAI Network ont été exposées lors de la fuite d'avril 2026 touchant son prestataire AlumnForce, qui a divulgué environ 2,7 millions de profils d'étudiants et de diplômés de 49 établissements français — noms, emails, numéros de téléphone, localisations, parcours professionnel et diplômes — désormais mis en vente sur des forums cybercriminels."
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-04-10T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:14.567Z",
+  "updatedAt": "2026-11-28T10:30:53.293Z"
 }

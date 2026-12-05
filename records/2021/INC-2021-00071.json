@@ -1,180 +1,123 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2021-00071",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2021-00071",
   "state": "published",
-  "lang": "en",
-  "title": "Iranian Railways 'MeteorExpress' wiper attack",
-  "summary": "A previously unseen wiper named Meteor crippled Iran's national railway network, wiping computers across stations, halting and delaying hundreds of trains, and defacing departure boards with a number for travelers to call: the office of Supreme Leader Khamenei.",
-  "dates": {
-    "disclosed": "2021-07-09",
-    "occurred": "2021-01-17",
-    "confirmed": null,
-    "published": "2021-07-09T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:07.586Z"
+  "source": {
+    "key": "cb:iran-railways-meteorexpress-2021",
+    "hash": "43793e3ca8bea062df9cda597b3e25e6259f510f7170c679706777f5cd2c290c"
   },
-  "claim": null,
+  "eventKey": "cb:iran-railways-meteorexpress-2021",
+  "disclosedOn": "2021-07-09",
+  "occurredOn": "2021-01-17",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "destruction",
     "motive": "sabotage",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "unknown",
     "responseStatus": "ongoing"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 4.7,
-    "base": 5.2,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 2.1,
-      "society": 3.6
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "FUN",
-        "severity": 1
-      },
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 3
-      },
-      {
-        "party": "society",
-        "kind": "FUN",
-        "severity": 2
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:1/OB:L/OS:3/SB:H/SS:2/H:P-FUN1+O-FUN3+S-FUN2/AS:R/AC:U"
-  },
-  "harm": {
-    "data": null,
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": "destroyed",
-    "disrupted": true,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "transportation"
+  ],
+  "countries": [
+    "IR"
+  ],
+  "tags": [
+    "wiper",
+    "meteor",
+    "critical-infrastructure",
+    "iran",
+    "railways"
+  ],
+  "rated": "PB:U/PS:1/OB:L/OS:3/SB:H/SS:2/H:P-FUN1+O-FUN3+S-FUN2",
   "victim": {
-    "id": "ORG-03800",
     "name": "Islamic Republic of Iran Railways",
-    "slug": "islamic-republic-of-iran-railways",
-    "sectors": [
-      "transportation"
-    ],
-    "naics": [
-      "48-49"
-    ],
-    "countries": [
-      "IR"
-    ],
-    "sameEvent": [
-      "INC-2021-00125"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 35.6892,
+      "lng": 51.389,
+      "city": "Tehran"
+    }
   },
-  "actors": [
+  "actorNames": [
+    "Predatory Sparrow"
+  ],
+  "parties": [
     {
-      "id": "ACT-00118",
+      "role": "victim",
+      "ref": "ORG-03800",
+      "name": "Islamic Republic of Iran Railways"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00118",
       "name": "Predatory Sparrow",
-      "slug": "predatory-sparrow",
-      "aliases": [
-        "Indra",
-        "Gonjeshke Darande"
-      ],
-      "externalIds": {
-        "misp": "e665ac2f-87b4-4c2e-bef7-78bf0a8af87b",
-        "malpedia": "Predatory Sparrow"
-      },
-      "attribution": {
-        "certainty": "suspected"
-      }
+      "certainty": "suspected"
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "iran-railways-meteorexpress-2021"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2021-01-17",
-      "event": "The Meteor wiper executable is compiled — roughly six months before deployment — indicating premeditated, reusable tooling."
-    },
-    {
-      "date": "2021-07-09",
-      "event": "The wiper detonates across Iranian Railways systems; station departure boards display delay messages and the phone number '64411', the office of Supreme Leader Khamenei."
-    },
-    {
-      "date": "2021-07-09",
-      "event": "Hundreds of trains are delayed or canceled and the Ministry of Roads and Urban Development website is knocked offline."
-    },
-    {
-      "date": "2021-07-29",
-      "event": "SentinelLabs publishes its analysis, naming the malware 'Meteor' and the incident 'MeteorExpress'; it cannot tie the attack to a known group."
-    },
-    {
-      "date": "2021-08",
-      "event": "Check Point links the operation to a hacktivist persona called 'Indra', previously active against Iranian-aligned targets in Syria."
-    }
-  ],
   "references": [
     "https://www.sentinelone.com/labs/meteorexpress-mysterious-wiper-paralyzes-iranian-trains-with-epic-troll/",
     "https://thehackernews.com/2021/07/a-new-wiper-malware-was-behind-recent.html",
     "https://therecord.media/cyber-attack-on-iranian-railway-was-a-wiper-incident-not-ransomware",
     "https://threatpost.com/novel-meteor-wiper-used-in-attack-that-crippled-iranian-train-system/168262/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "iran-railways-meteorexpress-2021"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "integrity"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Grudge"
+  "texts": {
+    "en": {
+      "title": "Iranian Railways 'MeteorExpress' wiper attack",
+      "summary": "A previously unseen wiper named Meteor crippled Iran's national railway network, wiping computers across stations, halting and delaying hundreds of trains, and defacing departure boards with a number for travelers to call: the office of Supreme Leader Khamenei.",
+      "body": "On **9 July 2021**, **Iran's national railway network** was paralyzed by a previously unknown destructive malware that researchers named **Meteor** — an attack dubbed **\"MeteorExpress\"** for its combination of technical sophistication and theatrical trolling.\n\n## What happened\n\nThe malware swept across the IT systems of the **Islamic Republic of Iran Railways** and the **Ministry of Roads and Urban Development**. Station **departure boards** were defaced to show messages about \"long delays because of cyberattack\" and instructed travelers to call **64411** for information — the publicly known phone number for the office of Supreme Leader **Ali Khamenei**, a deliberate humiliation of the regime. The ministry's website was taken offline, and **hundreds of trains** were delayed or canceled amid what Iranian media described as unprecedented chaos.\n\n## The malware\n\nAnalysts at **SentinelLabs** reverse-engineered a three-part toolkit deployed via batch scripts and password-protected RAR archives (password `hackemall`):\n\n- **Meteor** — the core **wiper**: it wiped the filesystem according to an encrypted configuration, deleted shadow copies to block recovery, detached machines from the Windows domain, corrupted boot sectors, and changed passwords.\n- **mssetup.exe** — a **screen-locker** that froze workstations.\n- **nti.exe** — a component that **corrupted the master boot record (MBR)**, rendering machines unbootable.\n\nThe Meteor binary had been **compiled on 17 January 2021**, roughly six months before deployment, and showed signs of being engineered for **reuse** — suggesting a deliberate, well-resourced operation rather than opportunistic crime.\n\n## Impact\n\n- Iran's railway operations were disrupted nationwide; trains were halted, delayed, or canceled.\n- Affected machines were wiped and made unbootable, forcing manual recovery.\n- This was a **destructive** incident — not ransomware — with no data exfiltration or ransom: the objective was disruption and political embarrassment.\n\n## Attribution\n\nSentinelLabs could not initially tie Meteor to any known actor. Subsequent research by **Check Point** linked the operation to a hacktivist persona called **\"Indra\"**, which had previously targeted Iranian-aligned entities in Syria, suggesting an anti-regime actor rather than a nation-state — though attribution remains unconfirmed. The attack came amid a wider wave of strikes on Iranian infrastructure later associated with the **Predatory Sparrow** group.\n\n## Why it matters\n\nMeteorExpress demonstrated that a **single custom wiper** could shut down a nation's rail system and that attackers were increasingly pairing destruction with **psychological operations** — mocking Iran's leadership directly on public infrastructure. It became a template for the infrastructure-disruption campaigns that would hit Iran's [fuel network](/en/iran-fuel-stations-2021) and [steel plants](/en/iran-steel-plants-2022) over the following year.",
+      "timeline": [
+        {
+          "date": "2021-01-17",
+          "event": "The Meteor wiper executable is compiled — roughly six months before deployment — indicating premeditated, reusable tooling."
+        },
+        {
+          "date": "2021-07-09",
+          "event": "The wiper detonates across Iranian Railways systems; station departure boards display delay messages and the phone number '64411', the office of Supreme Leader Khamenei."
+        },
+        {
+          "date": "2021-07-09",
+          "event": "Hundreds of trains are delayed or canceled and the Ministry of Roads and Urban Development website is knocked offline."
+        },
+        {
+          "date": "2021-07-29",
+          "event": "SentinelLabs publishes its analysis, naming the malware 'Meteor' and the incident 'MeteorExpress'; it cannot tie the attack to a known group."
+        },
+        {
+          "date": "2021-08",
+          "event": "Check Point links the operation to a hacktivist persona called 'Indra', previously active against Iranian-aligned targets in Syria."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Attaque par wiper « MeteorExpress » contre les chemins de fer iraniens",
+      "summary": "Un wiper inédit nommé Meteor a paralysé le réseau ferroviaire national iranien, effaçant les ordinateurs des gares, immobilisant et retardant des centaines de trains, et défigurant les panneaux d'affichage avec un numéro à appeler : le bureau du Guide suprême Khamenei.",
+      "body": "Le **9 juillet 2021**, le **réseau ferroviaire national iranien** a été paralysé par un maliciel destructeur jusque-là inconnu que les chercheurs ont nommé **Meteor** — une attaque surnommée **« MeteorExpress »** pour son alliage de sophistication technique et de provocation théâtrale.\n\n## Ce qui s'est passé\n\nLe maliciel a déferlé sur les systèmes informatiques des **Chemins de fer de la République islamique d'Iran** et du **ministère des Routes et du Développement urbain**. Les **panneaux d'affichage** des gares ont été défigurés pour afficher des messages évoquant de « longs retards à cause d'une cyberattaque » et inviter les voyageurs à appeler le **64411** pour s'informer — le numéro de téléphone public du bureau du Guide suprême **Ali Khamenei**, une humiliation délibérée du régime. Le site du ministère a été mis hors ligne, et **des centaines de trains** ont été retardés ou annulés dans ce que les médias iraniens ont décrit comme un chaos sans précédent.\n\n## Le maliciel\n\nLes analystes de **SentinelLabs** ont rétro-conçu une boîte à outils en trois parties déployée via des scripts batch et des archives RAR protégées par mot de passe (mot de passe `hackemall`) :\n\n- **Meteor** — le **wiper** principal : il effaçait le système de fichiers selon une configuration chiffrée, supprimait les clichés instantanés pour bloquer la récupération, détachait les machines du domaine Windows, corrompait les secteurs d'amorçage et changeait les mots de passe.\n- **mssetup.exe** — un **verrouilleur d'écran** qui figeait les postes de travail.\n- **nti.exe** — un composant qui **corrompait le secteur d'amorçage maître (MBR)**, rendant les machines non amorçables.\n\nLe binaire Meteor avait été **compilé le 17 janvier 2021**, soit environ six mois avant son déploiement, et présentait des signes de conception pour la **réutilisation** — suggérant une opération délibérée et bien dotée plutôt qu'un crime opportuniste.\n\n## Conséquences\n\n- Les opérations ferroviaires de l'Iran ont été perturbées à l'échelle nationale ; des trains ont été immobilisés, retardés ou annulés.\n- Les machines touchées ont été effacées et rendues non amorçables, imposant une récupération manuelle.\n- Il s'agissait d'un incident **destructeur** — non d'un rançongiciel — sans exfiltration de données ni rançon : l'objectif était la perturbation et l'embarras politique.\n\n## Attribution\n\nSentinelLabs n'a d'abord pu rattacher Meteor à aucun acteur connu. Des recherches ultérieures de **Check Point** ont relié l'opération à un persona hacktiviste nommé **« Indra »**, qui avait déjà visé des entités alignées sur l'Iran en Syrie, suggérant un acteur anti-régime plutôt qu'un État-nation — bien que l'attribution reste non confirmée. L'attaque s'inscrivait dans une vague plus large de frappes contre les infrastructures iraniennes associées par la suite au groupe **Predatory Sparrow**.\n\n## Pourquoi c'est important\n\nMeteorExpress a démontré qu'un **unique wiper sur mesure** pouvait paralyser le système ferroviaire d'une nation et que les attaquants associaient de plus en plus destruction et **opérations psychologiques** — raillant directement la direction iranienne sur des infrastructures publiques. Elle est devenue un modèle pour les campagnes de perturbation d'infrastructures qui frapperaient le [réseau de carburant](/fr/iran-fuel-stations-2021) et les [aciéries](/fr/iran-steel-plants-2022) de l'Iran au cours de l'année suivante.",
+      "timeline": [
+        {
+          "date": "2021-01-17",
+          "event": "L'exécutable du wiper Meteor est compilé — environ six mois avant son déploiement — signe d'un outillage prémédité et réutilisable."
+        },
+        {
+          "date": "2021-07-09",
+          "event": "Le wiper se déclenche sur les systèmes des chemins de fer iraniens ; les panneaux d'affichage des gares montrent des messages de retard et le numéro « 64411 », celui du bureau du Guide suprême Khamenei."
+        },
+        {
+          "date": "2021-07-09",
+          "event": "Des centaines de trains sont retardés ou annulés et le site du ministère des Routes et du Développement urbain est mis hors ligne."
+        },
+        {
+          "date": "2021-07-29",
+          "event": "SentinelLabs publie son analyse, nommant le maliciel « Meteor » et l'incident « MeteorExpress » ; il ne peut rattacher l'attaque à un groupe connu."
+        },
+        {
+          "date": "2021-08",
+          "event": "Check Point relie l'opération à un persona hacktiviste nommé « Indra », auparavant actif contre des cibles alignées sur l'Iran en Syrie."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2021-07-09T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:06.933Z",
+  "updatedAt": "2026-11-30T20:59:07.586Z"
 }

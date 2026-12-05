@@ -1,152 +1,75 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00155",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00155",
   "state": "published",
-  "lang": "en",
-  "title": "Leak at Grain de Malice (via Socloz)",
-  "summary": "Customer data of French womenswear retailer Grain de Malice was exposed in February 2026 through a breach of its omnichannel retail provider Socloz, leaking names, email addresses and phone numbers as part of a dataset of up to ~31 million records.",
-  "dates": {
-    "disclosed": "2026-02-13",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2026-02-13T12:00:00.000Z",
-    "updated": "2026-11-28T10:30:51.398Z"
+  "source": {
+    "key": "cb:grain-de-malice-2026-02-13-blf",
+    "hash": "ce870d7128871a4153c4e5c552c6f6a57137c70ed0f7731cd24026dad246eb3a"
   },
-  "claim": null,
+  "eventKey": "chain:socloz-apple-nike-etc",
+  "disclosedOn": "2026-02-13",
   "classification": {
-    "vector": "supply-chain",
+    "confidence": "reported",
     "impact": "data-theft",
-    "motive": "unknown",
+    "vector": "supply-chain",
+    "responseStatus": "ongoing",
     "causes": [
       "ICE-401"
-    ],
-    "confidence": "reported",
-    "actorType": "unknown",
-    "responseStatus": "ongoing"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.1,
-    "base": 1.2,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      },
-      {
-        "party": "organisations",
-        "kind": "TRU",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "O",
-      "SP": "C"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:1/OB:L/OS:1/SB:N/SS:0/H:P-PRI1+O-TRU1/AS:R/AC:O/SP:C"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "basic",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "rated": "PB:U/PS:1/OB:L/OS:1/SB:N/SS:0/H:P-PRI1+O-TRU1",
   "victim": {
-    "id": "ORG-02911",
     "name": "Grain de Malice",
-    "slug": "grain-de-malice",
-    "sectors": [
-      "retail"
-    ],
-    "naics": [
-      "44-45"
-    ],
-    "countries": [
-      "FR"
-    ],
-    "sameEvent": [
-      "INC-2026-00164"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 50.616,
+      "lng": 3.046,
+      "city": "Grain de Malice, Rue Geneviève Anthonioz-de Gaulle"
+    }
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [
+  "parties": [
     {
-      "id": "ORG-02919",
+      "role": "victim",
+      "ref": "ORG-02911",
+      "name": "Grain de Malice"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-02919",
       "name": "Socloz",
-      "slug": "socloz",
-      "aliases": [
-        "Socloz (Apple, Nike etc...)"
-      ],
-      "externalIds": {
-        "wikidata": "Q30035063"
-      }
+      "enriched": true
     }
   ],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [
-      "INC-2026-00164"
-    ],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-00164",
+      "createdAt": "2026-11-28T01:46:06.793Z"
+    }
+  ],
+  "crosswalk": {
+    "cyberbreaches": "grain-de-malice-2026-02-13-blf"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [],
   "references": [
     "https://www.brinztech.com/breach-alerts/brinztech-alert-31-million-records-of-socloz-leaked/",
     "https://hacknotice.com/2026/02/17/fr-socloz-apple-lacoste-nike/",
     "https://dcod.ch/2026/02/05/fuites-de-donnees-les-11-incidents-majeurs-au-5-fev-2026/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "grain-de-malice-2026-02-13-blf"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Leak at Grain de Malice (via Socloz)",
+      "summary": "Customer data of French womenswear retailer Grain de Malice was exposed in February 2026 through a breach of its omnichannel retail provider Socloz, leaking names, email addresses and phone numbers as part of a dataset of up to ~31 million records."
+    },
+    "fr": {
+      "title": "Fuite chez Grain de Malice (via Socloz)",
+      "summary": "Les données clients de l'enseigne française de prêt-à-porter féminin Grain de Malice ont été exposées en février 2026 via la compromission de son prestataire omnicanal Socloz, divulguant noms, adresses e-mail et numéros de téléphone au sein d'un jeu de données pouvant atteindre ~31 millions d'enregistrements."
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-02-13T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:08.115Z",
+  "updatedAt": "2026-11-28T10:30:51.398Z"
 }

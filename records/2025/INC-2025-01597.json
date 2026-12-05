@@ -1,165 +1,135 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2025-01597",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2025-01597",
   "state": "published",
-  "lang": "en",
-  "title": "Coupang insider data breach (2025)",
-  "summary": "A former Coupang employee accessed personal data on 33.7 million customer accounts of South Korea's largest e-commerce platform. Coupang announced a $1.17 billion compensation plan; its head of Korean e-commerce resigned.",
-  "dates": {
-    "disclosed": "2025-11-29",
-    "occurred": "2025-06-24",
-    "confirmed": null,
-    "published": "2025-11-29T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:32.030Z"
+  "source": {
+    "key": "cb:coupang-2025",
+    "hash": "cc063a631180651a2debcd5f6c2e73bedde633d84c08831bb204b199f4513d36"
   },
-  "claim": null,
+  "disclosedOn": "2025-11-29",
+  "occurredOn": "2025-06-24",
   "classification": {
-    "vector": "insider",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "insider",
-    "responseStatus": "contained"
+    "impact": "data-theft",
+    "vector": "insider",
+    "responseStatus": "contained",
+    "actorType": "insider"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2.8,
-    "base": 2.8,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 1.7,
-      "organisations": 1.4,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      },
-      {
-        "party": "organisations",
-        "kind": "TRU",
-        "severity": 2
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U",
-      "CO": "9"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:V/PS:1/OB:L/OS:2/SB:N/SS:0/H:P-PRI1+O-TRU2/AS:C/AC:U/CO:9"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "basic",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-02720",
-    "name": "Coupang",
-    "slug": "coupang",
-    "sectors": [
-      "retail",
-      "information"
-    ],
-    "naics": [
-      "44-45",
-      "51"
-    ],
-    "countries": [
-      "KR"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "sectors": [
+    "retail",
+    "information"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "tags": [
+    "insider-threat",
+    "data-breach",
+    "ecommerce",
+    "south-korea"
+  ],
+  "figures": {
     "recordsAffected": 33700000,
     "peopleAffected": 33700000,
-    "countBasis": "stated",
-    "lossUsd": 1170000000,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "lossUsd": 1170000000
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:V/PS:1/OB:L/OS:2/SB:N/SS:0/H:P-PRI1+O-TRU2",
+  "victim": {
+    "name": "Coupang",
+    "hq": {
+      "lat": 37.5128,
+      "lng": 127.0395,
+      "city": "Seoul, South Korea"
+    }
+  },
+  "parties": [
     {
-      "date": "2025-06-24",
-      "event": "Unauthorized access to customer data begins via overseas servers, using credentials of a former employee."
-    },
-    {
-      "date": "2025-11-06",
-      "event": "Coupang detects unusual access at 18:38 KST."
-    },
-    {
-      "date": "2025-11-08",
-      "event": "Last day of unauthorized access."
-    },
-    {
-      "date": "2025-11-18",
-      "event": "Full scope of the breach identified internally."
-    },
-    {
-      "date": "2025-11-29",
-      "event": "Coupang publicly discloses the breach: 33.7 million customer accounts affected."
-    },
-    {
-      "date": "2025-12",
-      "event": "Park Dae-jun, head of Coupang's South Korean e-commerce operations, resigns amid public pressure."
-    },
-    {
-      "date": "2026-01-15",
-      "event": "Compensation plan begins: each affected customer is issued a one-time platform voucher worth ~50,000 won (~$34.84); total programme value 1.69 trillion won (~$1.17 billion)."
+      "role": "victim",
+      "ref": "ORG-02720",
+      "name": "Coupang"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "coupang-2025"
+  },
   "references": [
     "https://incyber.org/en/article/south-korea-data-breach-exposes-33-7-million-coupang-accounts/",
     "https://securityaffairs.com/186331/security/coupang-announces-1-17b-compensation-plan-for-33-7m-data-breach-victims.html",
     "https://www.securityweek.com/coupang-to-issue-1-17-billion-in-vouchers-over-data-breach/",
     "https://thediplomat.com/2026/03/coupangs-data-breach-and-the-urgency-of-data-governance-reform-in-south-korea/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "coupang-2025"
-  },
-  "veris": {
-    "action": [
-      "misuse"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "internal",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Coupang insider data breach (2025)",
+      "summary": "A former Coupang employee accessed personal data on 33.7 million customer accounts of South Korea's largest e-commerce platform. Coupang announced a $1.17 billion compensation plan; its head of Korean e-commerce resigned.",
+      "body": "In November 2025, **Coupang** — South Korea's largest online retailer, often described as the country's Amazon — disclosed that a former employee had accessed personal data on **33.7 million** customer accounts, in what became one of the defining data-governance incidents in South Korean history.\n\n## What happened\n\nUnauthorized access began on **24 June 2025**, when credentials belonging to a former Coupang employee — a former Chinese national employee now residing abroad — were used to query Coupang's customer database from overseas servers. The activity went undetected for over four months.\n\nCoupang detected unusual access on **6 November 2025** and traced the intrusion's last day to **8 November**. After internal scoping was complete on **18 November**, the company publicly disclosed the breach on **29 November 2025**.\n\nExposed data included **names, phone numbers, email addresses, delivery addresses, and order histories**. Payment cards, banking data, and login credentials were not in the affected dataset.\n\n## Impact\n\n- **33.7 million** customer accounts exposed — well over half of South Korea's population.\n- Coupang announced a **1.69 trillion won (~$1.17 billion USD) compensation plan**: every affected customer receives a one-time, platform-only voucher worth about 50,000 won.\n- **Park Dae-jun**, head of Coupang's Korean e-commerce operations, resigned in mid-December 2025.\n- The incident became a focal point in South Korea's debate over data-governance reform and accelerated calls for stricter controls on insider access at platform companies.\n\n## Why it matters\n\nCoupang did not fall to a zero-day or a state-backed APT — it fell to **a credential that should have been revoked when its owner left the company**. The four-month dwell time between unauthorized access and detection put under-investment in insider-threat monitoring at the centre of the discussion. The scale of the compensation programme — over a billion dollars in store-only vouchers — is also one of the largest private-sector breach restitution efforts on record.",
+      "timeline": [
+        {
+          "date": "2025-06-24",
+          "event": "Unauthorized access to customer data begins via overseas servers, using credentials of a former employee."
+        },
+        {
+          "date": "2025-11-06",
+          "event": "Coupang detects unusual access at 18:38 KST."
+        },
+        {
+          "date": "2025-11-08",
+          "event": "Last day of unauthorized access."
+        },
+        {
+          "date": "2025-11-18",
+          "event": "Full scope of the breach identified internally."
+        },
+        {
+          "date": "2025-11-29",
+          "event": "Coupang publicly discloses the breach: 33.7 million customer accounts affected."
+        },
+        {
+          "date": "2025-12",
+          "event": "Park Dae-jun, head of Coupang's South Korean e-commerce operations, resigns amid public pressure."
+        },
+        {
+          "date": "2026-01-15",
+          "event": "Compensation plan begins: each affected customer is issued a one-time platform voucher worth ~50,000 won (~$34.84); total programme value 1.69 trillion won (~$1.17 billion)."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Fuite de données par initié chez Coupang (2025)",
+      "summary": "Un ancien employé de Coupang a accédé aux données personnelles de 33,7 millions de comptes clients de la plus grande plateforme e-commerce de Corée du Sud. Coupang a annoncé un plan d'indemnisation de 1,17 milliard de dollars ; le responsable de son e-commerce coréen a démissionné.",
+      "body": "En novembre 2025, **Coupang** — le plus grand distributeur en ligne de Corée du Sud, souvent décrit comme l'Amazon du pays — a révélé qu'un ancien employé avait accédé aux données personnelles de **33,7 millions** de comptes clients, dans ce qui est devenu l'un des incidents de gouvernance des données les plus marquants de l'histoire sud-coréenne.\n\n## Ce qui s'est passé\n\nL'accès non autorisé a commencé le **24 juin 2025**, lorsque les identifiants d'un ancien employé de Coupang — un ancien employé de nationalité chinoise désormais résident à l'étranger — ont été utilisés pour interroger la base de données clients de Coupang depuis des serveurs situés à l'étranger. L'activité est passée inaperçue pendant plus de quatre mois.\n\nCoupang a détecté un accès inhabituel le **6 novembre 2025** et a retracé le dernier jour de l'intrusion au **8 novembre**. Après le périmétrage interne terminé le **18 novembre**, l'entreprise a divulgué publiquement la fuite le **29 novembre 2025**.\n\nLes données exposées comprenaient **noms, numéros de téléphone, adresses e-mail, adresses de livraison et historiques de commandes**. Les cartes de paiement, les données bancaires et les identifiants de connexion ne figuraient pas dans le jeu de données concerné.\n\n## Impact\n\n- **33,7 millions** de comptes clients exposés — bien plus de la moitié de la population sud-coréenne.\n- Coupang a annoncé un **plan d'indemnisation de 1 690 milliards de wons (~1,17 milliard de dollars)** : chaque client concerné reçoit un bon d'achat unique utilisable uniquement sur la plateforme d'une valeur d'environ 50 000 wons.\n- **Park Dae-jun**, responsable des opérations e-commerce coréennes de Coupang, a démissionné à la mi-décembre 2025.\n- L'incident est devenu un point focal du débat sud-coréen sur la réforme de la gouvernance des données et a accéléré les appels à des contrôles plus stricts sur l'accès des initiés dans les entreprises de plateformes.\n\n## Pourquoi c'est important\n\nCoupang n'a pas été victime d'une faille zero-day ni d'un APT étatique — l'entreprise est tombée à cause **d'un identifiant qui aurait dû être révoqué au départ de son propriétaire**. Le délai de quatre mois entre l'accès non autorisé et la détection a placé le sous-investissement dans la surveillance des menaces internes au centre du débat. L'ampleur du programme d'indemnisation — plus d'un milliard de dollars en bons d'achat utilisables uniquement en magasin — figure également parmi les plus importants efforts de restitution du secteur privé jamais enregistrés.",
+      "timeline": [
+        {
+          "date": "2025-06-24",
+          "event": "L'accès non autorisé aux données clients débute via des serveurs à l'étranger, à l'aide des identifiants d'un ancien employé."
+        },
+        {
+          "date": "2025-11-06",
+          "event": "Coupang détecte un accès inhabituel à 18h38 KST."
+        },
+        {
+          "date": "2025-11-08",
+          "event": "Dernier jour d'accès non autorisé."
+        },
+        {
+          "date": "2025-11-18",
+          "event": "Ampleur totale de la fuite identifiée en interne."
+        },
+        {
+          "date": "2025-11-29",
+          "event": "Coupang divulgue publiquement la fuite : 33,7 millions de comptes clients touchés."
+        },
+        {
+          "date": "2025-12",
+          "event": "Park Dae-jun, responsable des opérations e-commerce sud-coréennes de Coupang, démissionne sous la pression publique."
+        },
+        {
+          "date": "2026-01-15",
+          "event": "Démarrage du plan d'indemnisation : chaque client concerné reçoit un bon d'achat unique d'environ 50 000 wons (~34,84 $) utilisable sur la plateforme ; valeur totale du programme 1 690 milliards de wons (~1,17 milliard de dollars)."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2025-11-29T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:00.883Z",
+  "updatedAt": "2026-11-30T21:00:32.030Z"
 }

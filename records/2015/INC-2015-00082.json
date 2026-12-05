@@ -1,162 +1,121 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2015-00082",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2015-00082",
   "state": "published",
-  "lang": "en",
-  "title": "Turkey banking sector & .tr DNS DDoS attacks",
-  "summary": "A two-week Anonymous-claimed DDoS campaign knocked Turkish banks' online and card-payment systems offline and hit the NIC.tr DNS infrastructure with a 40 Gbps flood, disrupting roughly 400,000 .tr domains nationwide.",
-  "dates": {
-    "disclosed": "2015-12-24",
-    "occurred": "2015-12-14",
-    "confirmed": null,
-    "published": "2015-12-24T12:00:00.000Z",
-    "updated": "2026-11-30T20:58:44.863Z"
+  "source": {
+    "key": "cb:turkey-banking-ddos-2015:garanti",
+    "hash": "c2864f1f52abefa12affe39e6e40242a04cf52f014ce8604c12ef578146dd665"
   },
-  "claim": null,
+  "eventKey": "cb:turkey-banking-ddos-2015",
+  "disclosedOn": "2015-12-24",
+  "occurredOn": "2015-12-14",
   "classification": {
-    "vector": "unknown",
-    "impact": "disruption",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "impact": "disruption",
     "responseStatus": "resolved"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 0.5,
-    "base": 0.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:L/OS:1/SB:U/SS:U/H:O-FUN1/AS:R/AC:U"
-  },
-  "harm": {
-    "data": null,
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": true,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "finance",
+    "information"
+  ],
+  "countries": [
+    "TR"
+  ],
+  "tags": [
+    "ddos",
+    "anonymous",
+    "banking",
+    "dns",
+    "critical-infrastructure"
+  ],
   "victim": {
-    "id": "ORG-03793",
     "name": "Garanti",
-    "slug": "garanti",
-    "sectors": [
-      "finance",
-      "information"
-    ],
-    "naics": [
-      "52",
-      "51"
-    ],
-    "countries": [
-      "TR"
-    ],
-    "sameEvent": [
-      "INC-2015-00080",
-      "INC-2015-00083",
-      "INC-2015-00084"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 39.9208,
+      "lng": 32.8541,
+      "city": "Ankara"
+    }
   },
-  "actors": [
+  "actorNames": [
+    "Anonymous"
+  ],
+  "parties": [
     {
-      "id": "ACT-01282",
-      "name": "Anonymous",
-      "slug": "anonymous"
+      "role": "victim",
+      "ref": "ORG-03793",
+      "name": "Garanti"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01282",
+      "name": "Anonymous"
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "turkey-banking-ddos-2015"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2015-12-14",
-      "event": "Anonymous releases a video threatening sustained attacks on Turkey's internet, DNS, banks and government sites over Turkey's alleged support for ISIS."
-    },
-    {
-      "date": "2015-12-14",
-      "event": "NIC.tr — the registry running Turkey's .tr top-level domain — is hit by a sustained DDoS flood peaking around 40 Gbps."
-    },
-    {
-      "date": "2015-12-15",
-      "event": "Hundreds of thousands of .tr domains experience intermittent outages as the DNS infrastructure is overwhelmed for roughly a week."
-    },
-    {
-      "date": "2015-12-24",
-      "event": "Online banking and point-of-sale systems at Ziraat Bankası, İş Bankası and Garanti go partly offline; card transactions are disrupted."
-    },
-    {
-      "date": "2015-12-25",
-      "event": "Turkish authorities, including Türk Telekom and the transport/communications ministry, confirm a 'serious' attack and say defenses are holding."
-    }
-  ],
   "references": [
     "https://www.hackread.com/anonymous-target-turkish-banks-disrupt-service/",
     "https://dailydot.com/layer8/turkey-bank-cyberattacks",
     "https://www.bankinfosecurity.com/ddos-a-8497",
     "https://gun.av.tr/insights/updates/the-recent-cyber-attacks-against-banks-in-turkey-the-legal-situation"
   ],
-  "crosswalk": {
-    "cyberbreaches": "turkey-banking-ddos-2015"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "availability"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Turkey banking sector & .tr DNS DDoS attacks",
+      "summary": "A two-week Anonymous-claimed DDoS campaign knocked Turkish banks' online and card-payment systems offline and hit the NIC.tr DNS infrastructure with a 40 Gbps flood, disrupting roughly 400,000 .tr domains nationwide.",
+      "body": "Between **14 and 25 December 2015**, Turkey's financial sector and national internet backbone were hit by a sustained distributed-denial-of-service (DDoS) campaign that took online banking and card payments offline and degraded the country's **.tr** domain infrastructure for nearly a week.\n\n## What happened\n\nThe campaign opened with an attack on **NIC.tr**, the registry operated by Middle East Technical University (METU) that runs Turkey's **.tr** top-level domain. A flood peaking around **40 Gbps** overwhelmed the authoritative DNS servers, intermittently knocking out resolution for a large share of the roughly **400,000 registered .tr domains** — including bank, government, and commercial sites that could not be reached even when their own servers were healthy.\n\nThe attackers then turned to the banks directly. The websites and **point-of-sale (POS) systems** of state lender **Ziraat Bankası** and private banks **İş Bankası** and **Garanti** went partly offline, disrupting online banking and credit-card transactions for customers across the country. **Türk Telekom** confirmed it was defending against a \"serious\" and \"heavy\" attack.\n\n## Attribution and motive\n\n**Anonymous** claimed responsibility, framing the campaign as retaliation for the Turkish government's alleged support of **ISIS/Daesh**. In a video released ahead of the attacks, the group warned: *\"If you don't stop supporting ISIS, we will continue attacking your internet, your root DNS, your banks and take your government sites down.\"* The Turkish hacktivist collective **RedHack** also publicly celebrated the disruption.\n\n## Impact\n\n- Online banking and POS card processing intermittently unavailable at three of Turkey's largest banks during the pre-holiday period.\n- A large fraction of **.tr** domains affected by the DNS-layer attack, making it a rare strike on a country's core internet infrastructure rather than a single victim.\n- No data was stolen and no ransom demanded — the goal was disruption and political signaling.\n\n## Why it matters\n\nThe December 2015 campaign is a textbook case of **availability-targeting hacktivism against critical infrastructure**. By attacking the **.tr** registry, the operators showed that hitting a single DNS chokepoint can ripple across an entire nation's banking, government, and commerce simultaneously. It pushed Turkey's banking regulator (BDDK) and the central bank to harden DDoS resilience requirements across the financial sector and remains the most significant infrastructure-level cyber disruption in modern Turkish history.",
+      "timeline": [
+        {
+          "date": "2015-12-14",
+          "event": "Anonymous releases a video threatening sustained attacks on Turkey's internet, DNS, banks and government sites over Turkey's alleged support for ISIS."
+        },
+        {
+          "date": "2015-12-14",
+          "event": "NIC.tr — the registry running Turkey's .tr top-level domain — is hit by a sustained DDoS flood peaking around 40 Gbps."
+        },
+        {
+          "date": "2015-12-15",
+          "event": "Hundreds of thousands of .tr domains experience intermittent outages as the DNS infrastructure is overwhelmed for roughly a week."
+        },
+        {
+          "date": "2015-12-24",
+          "event": "Online banking and point-of-sale systems at Ziraat Bankası, İş Bankası and Garanti go partly offline; card transactions are disrupted."
+        },
+        {
+          "date": "2015-12-25",
+          "event": "Turkish authorities, including Türk Telekom and the transport/communications ministry, confirm a 'serious' attack and say defenses are holding."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Attaques DDoS contre le secteur bancaire turc et le DNS .tr",
+      "summary": "Une campagne DDoS de deux semaines revendiquée par Anonymous a mis hors ligne les systèmes bancaires en ligne et de paiement par carte turcs et frappé l'infrastructure NIC.tr d'un déluge de 40 Gbit/s, perturbant environ 400 000 domaines .tr à l'échelle nationale.",
+      "body": "Entre le **14 et le 25 décembre 2015**, le secteur financier turc et la dorsale internet nationale ont été frappés par une campagne soutenue de déni de service distribué (DDoS) qui a mis hors ligne la banque en ligne et les paiements par carte et dégradé l'infrastructure du domaine **.tr** du pays pendant près d'une semaine.\n\n## Ce qui s'est passé\n\nLa campagne a débuté par une attaque contre **NIC.tr**, le registre exploité par l'Université technique du Moyen-Orient (METU) qui gère le domaine de premier niveau **.tr** de la Turquie. Un déluge culminant autour de **40 Gbit/s** a submergé les serveurs DNS faisant autorité, coupant par intermittence la résolution pour une grande partie des quelque **400 000 domaines .tr enregistrés** — y compris des sites bancaires, gouvernementaux et commerciaux devenus injoignables même lorsque leurs propres serveurs étaient sains.\n\nLes attaquants se sont ensuite tournés directement vers les banques. Les sites web et les **terminaux de paiement (TPV)** du prêteur public **Ziraat Bankası** et des banques privées **İş Bankası** et **Garanti** sont tombés partiellement hors ligne, perturbant la banque en ligne et les transactions par carte pour les clients du pays. **Türk Telekom** a confirmé se défendre contre une attaque « sérieuse » et « lourde ».\n\n## Attribution et mobile\n\n**Anonymous** a revendiqué la responsabilité, présentant la campagne comme une représailles au soutien présumé du gouvernement turc à **l'EI/Daech**. Dans une vidéo diffusée avant les attaques, le groupe avertissait : *« Si vous ne cessez pas de soutenir l'EI, nous continuerons d'attaquer votre internet, votre DNS racine, vos banques et de mettre à bas vos sites gouvernementaux. »* Le collectif hacktiviste turc **RedHack** a également célébré publiquement la perturbation.\n\n## Conséquences\n\n- Banque en ligne et traitement des cartes par TPV indisponibles par intermittence dans trois des plus grandes banques de Turquie durant la période d'avant-fêtes.\n- Une grande partie des domaines **.tr** affectée par l'attaque au niveau du DNS, en faisant une rare frappe sur l'infrastructure internet centrale d'un pays plutôt que sur une victime unique.\n- Aucune donnée volée et aucune rançon exigée — l'objectif était la perturbation et la signalisation politique.\n\n## Pourquoi c'est important\n\nLa campagne de décembre 2015 est un cas d'école de **hacktivisme visant la disponibilité d'infrastructures critiques**. En attaquant le registre **.tr**, les opérateurs ont montré que frapper un unique goulet d'étranglement DNS peut se répercuter simultanément sur la banque, le gouvernement et le commerce de toute une nation. Cela a poussé le régulateur bancaire turc (BDDK) et la banque centrale à durcir les exigences de résilience anti-DDoS dans le secteur financier et demeure la plus importante perturbation cyber au niveau infrastructurel de l'histoire turque moderne.",
+      "timeline": [
+        {
+          "date": "2015-12-14",
+          "event": "Anonymous publie une vidéo menaçant d'attaques soutenues contre l'internet, le DNS, les banques et les sites gouvernementaux turcs au motif du soutien présumé de la Turquie à l'EI."
+        },
+        {
+          "date": "2015-12-14",
+          "event": "NIC.tr — le registre gérant le domaine de premier niveau .tr de la Turquie — est frappé par un déluge DDoS soutenu culminant autour de 40 Gbit/s."
+        },
+        {
+          "date": "2015-12-15",
+          "event": "Des centaines de milliers de domaines .tr subissent des interruptions intermittentes alors que l'infrastructure DNS est submergée pendant environ une semaine."
+        },
+        {
+          "date": "2015-12-24",
+          "event": "Les services bancaires en ligne et les terminaux de paiement de Ziraat Bankası, İş Bankası et Garanti tombent partiellement hors ligne ; les transactions par carte sont perturbées."
+        },
+        {
+          "date": "2015-12-25",
+          "event": "Les autorités turques, dont Türk Telekom et le ministère des Transports et Communications, confirment une attaque « sérieuse » et affirment que les défenses tiennent."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2015-12-24T12:00:00.000Z",
+  "createdAt": "2026-11-28T07:11:25.583Z",
+  "updatedAt": "2026-11-30T20:58:44.863Z"
 }

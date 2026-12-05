@@ -1,161 +1,124 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2022-00090",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2022-00090",
   "state": "published",
-  "lang": "en",
-  "title": "Keralty / Sanitas RansomHouse ransomware attack",
-  "summary": "The RansomHouse gang struck Colombian healthcare giant Keralty and its EPS Sanitas and Colsanitas subsidiaries, claiming 3 TB of stolen data and crippling appointment scheduling for a network serving more than 6 million patients.",
-  "dates": {
-    "disclosed": "2022-11-27",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2022-11-27T12:00:00.000Z",
-    "updated": "2026-11-28T17:40:26.117Z"
+  "source": {
+    "key": "cb:keralty-2022",
+    "hash": "b7a4b57e97544a2304157b1105521e0450adaef82af522c974b55c0c9695d0ba"
   },
-  "claim": null,
+  "disclosedOn": "2022-11-27",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "criminal",
-    "responseStatus": "resolved"
+    "responseStatus": "resolved",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2.3,
-    "base": 2.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 2.1,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U",
-      "CN": "H"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:3/OB:L/OS:U/SB:U/SS:U/H:P-PRI3/AS:R/AC:U/CN:H"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "special",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "CO"
+  ],
+  "tags": [
+    "ransomware",
+    "ransomhouse",
+    "healthcare",
+    "data-theft",
+    "double-extortion"
+  ],
+  "figures": {
+    "peopleAffected": 6000000,
+    "basis": "claimed"
   },
   "victim": {
-    "id": "ORG-00913",
     "name": "Keralty",
-    "slug": "keralty",
-    "sectors": [
-      "healthcare"
-    ],
-    "naics": [
-      "62"
-    ],
-    "countries": [
-      "CO"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 4.6951,
+      "lng": -74.0556,
+      "city": "Bogotá, D.C."
+    }
   },
-  "actors": [
+  "actorNames": [
+    "RansomHouse"
+  ],
+  "parties": [
     {
-      "id": "ACT-00143",
-      "name": "RansomHouse",
-      "slug": "ransomhouse",
-      "externalIds": {
-        "misp": "4d522fad-452c-46be-94ea-5803aec9b709",
-        "malpedia": "RansomHouse"
-      }
+      "role": "victim",
+      "ref": "ORG-00913",
+      "name": "Keralty"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00143",
+      "name": "RansomHouse"
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "keralty-2022"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": 6000000,
-    "countBasis": "claimed",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2022-11-27",
-      "event": "RansomHouse deploys ransomware across Keralty's network, disrupting IT systems, websites, and appointment scheduling."
-    },
-    {
-      "date": "2022-11-28",
-      "event": "Keralty reports technical issues affecting its services and those of subsidiaries EPS Sanitas and Colsanitas."
-    },
-    {
-      "date": "2022-11-29",
-      "event": "Keralty publicly confirms a cyberattack and activates contingency plans as authorities open a criminal investigation."
-    },
-    {
-      "date": "2022-12-01",
-      "event": "RansomHouse claims responsibility and asserts it has stolen 3 TB of data from Keralty's systems."
-    },
-    {
-      "date": "2023-03-14",
-      "event": "Months later, the attackers publish additional classified EPS Sanitas information online, escalating the extortion."
-    }
-  ],
   "references": [
     "https://www.bleepingcomputer.com/news/security/keralty-ransomware-attack-impacts-colombias-health-care-system/",
     "https://www.infosecurity-magazine.com/news/ransomware-target-colombias-health/",
     "https://www.infobae.com/colombia/2023/03/14/ciberataque-a-sanitas-hackers-revelaron-mas-informacion-clasificada-de-la-eps/",
     "https://cyberintelmag.com/attacks-data-breaches/attack-from-keralty-ransomware-affects-colombias-healthcare-system/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "keralty-2022"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "Keralty / Sanitas RansomHouse ransomware attack",
+      "summary": "The RansomHouse gang struck Colombian healthcare giant Keralty and its EPS Sanitas and Colsanitas subsidiaries, claiming 3 TB of stolen data and crippling appointment scheduling for a network serving more than 6 million patients.",
+      "body": "On **27 November 2022**, the **RansomHouse** extortion group struck **Keralty**, one of Latin America's largest private healthcare groups, paralysing the IT systems of its Colombian health insurers **EPS Sanitas** and **Colsanitas** and turning a digital intrusion into a public-health crisis.\n\n## What happened\n\nKeralty is a multinational healthcare organisation operating **12 hospitals** and roughly **371 medical centres** across Latin America, Spain, the United States, and Asia, employing about **24,000 people** — including 10,000 physicians — and serving **over 6 million patients**. On 27 November 2022, ransomware tore through its network, knocking out IT operations, corporate websites, and — critically — the **medical-appointment scheduling system**.\n\nKeralty initially described the disruption as \"technical issues\" before confirming on **29 November** that it had suffered a cyberattack. It activated contingency plans and worked around the clock to restore services while Colombian authorities opened a criminal investigation.\n\n## Impact on patients\n\nThe operational fallout was severe and visible. Local media reported patients **waiting more than 12 hours** for care at Sanitas facilities, with some reportedly fainting while waiting for attention that could not be scheduled. For a network underpinning a large share of Colombia's contributory health system, the loss of appointment booking and records access rippled across clinics nationwide for days.\n\n## Data theft and extortion\n\n**RansomHouse** publicly claimed the attack and asserted it had exfiltrated **3 TB of data** from Keralty's systems — a figure that was not independently verified at the time. True to the group's double-extortion playbook, the attackers escalated pressure over the following months: in **March 2023**, they published additional classified **EPS Sanitas** information online, demonstrating that the stolen trove included sensitive patient and corporate records.\n\n## Why it matters\n\nThe Keralty incident was a landmark in the **2022–2023 wave of ransomware against Colombian institutions**, sitting alongside the EPM utility attack weeks later and the 2023 IFX Networks supply-chain breach. It underscored how ransomware against a healthcare provider is not merely a data-protection failure but a **direct threat to patient safety**, and it placed RansomHouse — also later linked to IFX Networks — among the most disruptive actors operating against Latin America. The breach intensified scrutiny of how Colombian health entities secure the personal medical data of millions of citizens.",
+      "timeline": [
+        {
+          "date": "2022-11-27",
+          "event": "RansomHouse deploys ransomware across Keralty's network, disrupting IT systems, websites, and appointment scheduling."
+        },
+        {
+          "date": "2022-11-28",
+          "event": "Keralty reports technical issues affecting its services and those of subsidiaries EPS Sanitas and Colsanitas."
+        },
+        {
+          "date": "2022-11-29",
+          "event": "Keralty publicly confirms a cyberattack and activates contingency plans as authorities open a criminal investigation."
+        },
+        {
+          "date": "2022-12-01",
+          "event": "RansomHouse claims responsibility and asserts it has stolen 3 TB of data from Keralty's systems."
+        },
+        {
+          "date": "2023-03-14",
+          "event": "Months later, the attackers publish additional classified EPS Sanitas information online, escalating the extortion."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel RansomHouse contre Keralty / Sanitas",
+      "summary": "Le gang RansomHouse a frappé le géant colombien de la santé Keralty et ses filiales EPS Sanitas et Colsanitas, revendiquant le vol de 3 To de données et paralysant la prise de rendez-vous d'un réseau desservant plus de 6 millions de patients.",
+      "body": "Le **27 novembre 2022**, le groupe d'extorsion **RansomHouse** a frappé **Keralty**, l'un des plus grands groupes de santé privés d'Amérique latine, paralysant les systèmes informatiques de ses assureurs santé colombiens **EPS Sanitas** et **Colsanitas** et transformant une intrusion numérique en crise de santé publique.\n\n## Ce qui s'est passé\n\nKeralty est une organisation de santé multinationale exploitant **12 hôpitaux** et environ **371 centres médicaux** en Amérique latine, en Espagne, aux États-Unis et en Asie, employant environ **24 000 personnes** — dont 10 000 médecins — et desservant **plus de 6 millions de patients**. Le 27 novembre 2022, un rançongiciel a déchiré son réseau, mettant hors service les opérations informatiques, les sites web d'entreprise et — de manière critique — le **système de prise de rendez-vous médicaux**.\n\nKeralty a d'abord décrit la perturbation comme des « problèmes techniques » avant de confirmer le **29 novembre** avoir subi une cyberattaque. L'entreprise a activé des plans de secours et travaillé sans relâche pour restaurer ses services tandis que les autorités colombiennes ouvraient une enquête pénale.\n\n## Conséquences pour les patients\n\nLes retombées opérationnelles ont été graves et visibles. Les médias locaux ont rapporté des patients **attendant plus de 12 heures** pour être pris en charge dans les établissements Sanitas, certains s'évanouissant prétendument en attendant des soins qui ne pouvaient être programmés. Pour un réseau soutenant une part importante du système de santé contributif colombien, la perte de la prise de rendez-vous et de l'accès aux dossiers s'est répercutée sur les cliniques à l'échelle nationale pendant plusieurs jours.\n\n## Vol de données et extorsion\n\n**RansomHouse** a publiquement revendiqué l'attaque et affirmé avoir exfiltré **3 To de données** des systèmes de Keralty — un chiffre qui n'a pas été vérifié de manière indépendante à l'époque. Fidèles au scénario de double extorsion du groupe, les attaquants ont accru la pression au cours des mois suivants : en **mars 2023**, ils ont publié en ligne des informations classifiées supplémentaires d'**EPS Sanitas**, démontrant que le butin dérobé comprenait des dossiers sensibles de patients et d'entreprise.\n\n## Pourquoi c'est important\n\nL'incident Keralty a constitué un jalon dans la **vague de rançongiciels contre les institutions colombiennes en 2022-2023**, aux côtés de l'attaque contre l'opérateur de services EPM quelques semaines plus tard et de la violation de la chaîne d'approvisionnement IFX Networks en 2023. Il a souligné qu'un rançongiciel contre un prestataire de santé n'est pas une simple défaillance de protection des données mais une **menace directe pour la sécurité des patients**, et il a placé RansomHouse — également lié plus tard à IFX Networks — parmi les acteurs les plus perturbateurs opérant contre l'Amérique latine. La violation a intensifié l'examen de la manière dont les entités de santé colombiennes sécurisent les données médicales personnelles de millions de citoyens.",
+      "timeline": [
+        {
+          "date": "2022-11-27",
+          "event": "RansomHouse déploie un rançongiciel sur le réseau de Keralty, perturbant les systèmes informatiques, les sites web et la prise de rendez-vous."
+        },
+        {
+          "date": "2022-11-28",
+          "event": "Keralty signale des problèmes techniques affectant ses services et ceux de ses filiales EPS Sanitas et Colsanitas."
+        },
+        {
+          "date": "2022-11-29",
+          "event": "Keralty confirme publiquement une cyberattaque et active des plans de secours, les autorités ouvrant une enquête pénale."
+        },
+        {
+          "date": "2022-12-01",
+          "event": "RansomHouse revendique l'attaque et affirme avoir dérobé 3 To de données des systèmes de Keralty."
+        },
+        {
+          "date": "2023-03-14",
+          "event": "Des mois plus tard, les attaquants publient en ligne des informations classifiées supplémentaires d'EPS Sanitas, intensifiant l'extorsion."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2022-11-27T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:10.152Z",
+  "updatedAt": "2026-11-28T17:40:26.117Z"
 }

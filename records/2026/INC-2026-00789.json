@@ -1,189 +1,116 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00789",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00789",
   "state": "published",
-  "lang": "en",
-  "title": "FBI blames North Korea for $6.3 billion Binance crypto heist",
-  "summary": "The FBI attributed the theft of about $6.3 billion in cryptocurrency from Binance to North Korea's TraderTraitor group, which gained access through a compromised DevOps engineer's laptop.",
-  "dates": {
-    "disclosed": "2026-10-29",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2026-10-29T12:00:00.000Z",
-    "updated": "2026-11-30T21:01:03.668Z"
+  "source": {
+    "key": "cb:binance-2026-10-29",
+    "hash": "fc05cb90ff8573a7200abd92594d9c00e4e52c98c306ecd49ece0f7ac0ba1555"
   },
-  "claim": null,
+  "disclosedOn": "2026-10-29",
   "classification": {
-    "vector": "malware",
-    "impact": "financial-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "impact": "financial-theft",
+    "vector": "malware",
     "responseStatus": "contained"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2.3,
-    "base": 2.5,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 1.4,
-      "organisations": 1.4,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "FUN",
-        "severity": 2
-      },
-      {
-        "party": "organisations",
-        "kind": "PRO",
-        "severity": 2
-      },
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 2
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U",
-      "CO": "9"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:2/OB:L/OS:2/SB:N/SS:0/H:P-FUN2+O-PRO2+O-FUN2/AS:R/AC:U/CO:9"
+  "sectors": [
+    "finance",
+    "information"
+  ],
+  "countries": [
+    "KY"
+  ],
+  "tags": [
+    "finance",
+    "cryptocurrency",
+    "crypto-theft",
+    "north-korea",
+    "lazarus",
+    "tradertraitor",
+    "binance"
+  ],
+  "figures": {
+    "lossUsd": 6300000000
   },
-  "harm": {
-    "data": null,
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "rated": "PB:U/PS:2/OB:L/OS:2/SB:N/SS:0/H:P-FUN2+O-PRO2+O-FUN2",
   "victim": {
-    "id": "ORG-03521",
-    "name": "Binance",
-    "slug": "binance",
-    "sectors": [
-      "finance",
-      "information"
-    ],
-    "naics": [
-      "52",
-      "51"
-    ],
-    "countries": [
-      "KY"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "name": "Binance"
   },
-  "actors": [
+  "actorNames": [
+    "TraderTraitor",
+    "Lazarus Group"
+  ],
+  "parties": [
     {
-      "id": "ACT-00022",
-      "name": "Lazarus Group",
-      "slug": "lazarus-group",
-      "aliases": [
-        "APT38",
-        "Hidden Cobra",
-        "Zinc",
-        "TraderTraitor",
-        "Stardust Chollima"
-      ],
-      "externalIds": {
-        "mitre": "G0082"
-      }
+      "role": "victim",
+      "ref": "ORG-03521",
+      "name": "Binance"
     },
     {
-      "id": "ACT-01073",
-      "name": "TraderTraitor",
-      "slug": "tradertraitor",
-      "aliases": [
-        "Jade Sleet",
-        "UNC4899",
-        "Pukchong"
-      ],
-      "externalIds": {
-        "misp": "825abfd9-7238-4438-a9e7-c08791f4df4e",
-        "malpedia": "TraderTraitor"
-      }
-    }
-  ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [
-    {
-      "name": "Lazarus cryptocurrency-theft programme",
-      "slug": "lazarus-cryptocurrency-theft-programme"
-    }
-  ],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": 6300000000,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2026-10-29",
-      "event": "Attackers drain about $6.3 billion in digital assets from Binance, most of it in roughly 20 minutes."
+      "role": "actor",
+      "ref": "ACT-00022",
+      "name": "Lazarus Group"
     },
     {
-      "date": "2026-10-31",
-      "event": "The FBI publishes an alert attributing the theft to North Korea's TraderTraitor group."
+      "role": "actor",
+      "ref": "ACT-01073",
+      "name": "TraderTraitor"
     },
     {
-      "date": "2026-11-01",
-      "event": "Binance begins the first phase of resumed customer withdrawals and says it will cover the losses."
+      "role": "campaign",
+      "ref": "campaign/lazarus-cryptocurrency-theft-programme",
+      "name": "Lazarus cryptocurrency-theft programme"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "binance-2026-10-29"
+  },
   "references": [
     "https://www.bleepingcomputer.com/news/security/fbi-links-63-billion-binance-crypto-heist-to-north-korean-hackers/",
     "https://www.cybersecuritydive.com/news/binance-hack-north-korea-cryptocurrency-theft/873304/",
     "https://www.helpnetsecurity.com/2026/11/02/fbi-north-korea-binance-hack/",
     "https://www.csoonline.com/article/4243225/a-compromised-devops-laptop-caused-the-6-3b-binance-breach.html"
   ],
-  "crosswalk": {
-    "cyberbreaches": "binance-2026-10-29"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "integrity"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "FBI blames North Korea for $6.3 billion Binance crypto heist",
+      "summary": "The FBI attributed the theft of about $6.3 billion in cryptocurrency from Binance to North Korea's TraderTraitor group, which gained access through a compromised DevOps engineer's laptop.",
+      "body": "On **29 October 2026**, **Binance** — the world's largest cryptocurrency exchange by trading volume — suffered the theft of roughly **$6.3 billion** in digital assets, an amount the FBI described as the largest cryptocurrency heist on record. In an alert published on **31 October 2026**, the bureau attributed the attack to North Korea's **TraderTraitor** group, the state-linked crews also tracked as the Lazarus Group, Jade Sleet and APT38.\n\n## How the attack unfolded\n\nBinance's preliminary assessment traced the breach to a compromised laptop belonging to one of its DevOps engineers. According to the company, the attackers used that foothold to reach an internal service container and submit a series of unauthorised withdrawal transactions, moving the bulk of the funds in about twenty minutes. Binance has not said how the engineer's laptop was initially compromised. The intrusion fits the long-running pattern of North Korean operations against cryptocurrency firms, in which operators target the developers and infrastructure staff who hold privileged access rather than attacking the blockchain protocols themselves.\n\n## Scale and attribution\n\nEstimates of the loss vary with the volatility of the tokens involved: Binance cited about $6.3 billion, while blockchain-analytics firms Elliptic and TRM Labs put the figure closer to $6.36 billion across ten different blockchains. The FBI said TraderTraitor converted most of the stolen assets into Ethereum and warned that further laundering through decentralised-finance platforms and instant-swap services was likely. Alongside the Secret Service and IRS Criminal Investigation, the bureau asked exchanges and other virtual-asset providers to block transactions tied to 628 attacker-controlled addresses. TRM Labs and Chainalysis had independently linked the theft to TraderTraitor before the FBI's public attribution; North Korea denied any involvement.\n\n## Response\n\nBinance said it would bear the full financial impact of the theft and that customer deposits were unaffected. In successive updates the exchange reported that it had already covered around 95% of the stolen amount, with the remainder consisting of less-liquid tokens it was still repurchasing, and it confirmed that balances across its major assets remained fully backed. Binance began reopening withdrawals in phases on **1 November 2026**. The heist dwarfs the group's previous records — including the 2022 Ronin Bridge theft and the 2025 Bybit hack — and renews scrutiny of how centralised exchanges protect the privileged internal systems that sit behind their custody of customer funds.",
+      "timeline": [
+        {
+          "date": "2026-10-29",
+          "event": "Attackers drain about $6.3 billion in digital assets from Binance, most of it in roughly 20 minutes."
+        },
+        {
+          "date": "2026-10-31",
+          "event": "The FBI publishes an alert attributing the theft to North Korea's TraderTraitor group."
+        },
+        {
+          "date": "2026-11-01",
+          "event": "Binance begins the first phase of resumed customer withdrawals and says it will cover the losses."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Le FBI attribue à la Corée du Nord le vol de 6,3 milliards de dollars chez Binance",
+      "summary": "Le FBI a attribué le vol d'environ 6,3 milliards de dollars de cryptomonnaies chez Binance au groupe nord-coréen TraderTraitor, entré via l'ordinateur portable compromis d'un ingénieur DevOps.",
+      "body": "Le **29 octobre 2026**, **Binance** — la plus grande plateforme d'échange de cryptomonnaies au monde en volume de transactions — a subi le vol d'environ **6,3 milliards de dollars** d'actifs numériques, un montant que le FBI a qualifié de plus important vol de cryptomonnaies jamais enregistré. Dans une alerte publiée le **31 octobre 2026**, le bureau a attribué l'attaque au groupe nord-coréen **TraderTraitor**, les équipes liées à l'État également suivies sous les noms de Lazarus Group, Jade Sleet et APT38.\n\n## Déroulement de l'attaque\n\nL'évaluation préliminaire de Binance fait remonter la compromission à l'ordinateur portable d'un de ses ingénieurs DevOps. Selon l'entreprise, les attaquants ont utilisé ce point d'entrée pour atteindre un conteneur de service interne et soumettre une série de transactions de retrait non autorisées, déplaçant l'essentiel des fonds en une vingtaine de minutes. Binance n'a pas précisé comment l'ordinateur de l'ingénieur avait initialement été compromis. L'intrusion s'inscrit dans le schéma de longue date des opérations nord-coréennes visant les sociétés de cryptomonnaies, où les opérateurs ciblent les développeurs et le personnel d'infrastructure disposant d'accès privilégiés plutôt que d'attaquer les protocoles blockchain eux-mêmes.\n\n## Ampleur et attribution\n\nLes estimations de la perte varient selon la volatilité des jetons concernés : Binance a évoqué environ 6,3 milliards de dollars, tandis que les sociétés d'analyse blockchain Elliptic et TRM Labs situaient le chiffre plus près de 6,36 milliards de dollars, répartis sur dix blockchains différentes. Le FBI a indiqué que TraderTraitor avait converti la plupart des actifs dérobés en Ethereum et a averti qu'un blanchiment supplémentaire via des plateformes de finance décentralisée et des services d'échange instantané était probable. Avec le Secret Service et l'IRS Criminal Investigation, le bureau a demandé aux plateformes d'échange et aux autres prestataires d'actifs virtuels de bloquer les transactions liées à 628 adresses contrôlées par les attaquants. TRM Labs et Chainalysis avaient indépendamment relié le vol à TraderTraitor avant l'attribution publique du FBI ; la Corée du Nord a nié toute implication.\n\n## Réponse\n\nBinance a déclaré qu'elle assumerait l'intégralité de l'impact financier du vol et que les dépôts des clients n'étaient pas affectés. Dans des mises à jour successives, la plateforme a indiqué avoir déjà couvert environ 95 % du montant dérobé, le reste étant constitué de jetons moins liquides qu'elle continuait de racheter, et a confirmé que les soldes de ses principaux actifs demeuraient entièrement garantis. Binance a commencé à rouvrir les retraits par phases le **1er novembre 2026**. Ce casse éclipse les précédents records du groupe — dont le vol du Ronin Bridge en 2022 et le piratage de Bybit en 2025 — et ravive les interrogations sur la manière dont les plateformes centralisées protègent les systèmes internes privilégiés qui sous-tendent la garde des fonds de leurs clients.",
+      "timeline": [
+        {
+          "date": "2026-10-29",
+          "event": "Les attaquants dérobent environ 6,3 milliards de dollars d'actifs numériques à Binance, l'essentiel en une vingtaine de minutes."
+        },
+        {
+          "date": "2026-10-31",
+          "event": "Le FBI publie une alerte attribuant le vol au groupe nord-coréen TraderTraitor."
+        },
+        {
+          "date": "2026-11-01",
+          "event": "Binance entame la première phase de reprise des retraits clients et déclare qu'elle assumera les pertes."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-10-29T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:25.766Z",
+  "updatedAt": "2026-11-30T21:01:03.668Z"
 }

@@ -1,135 +1,66 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00614",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00614",
   "state": "published",
-  "lang": "en",
-  "title": "Polymarket frontend supply-chain attack drains $3 million",
-  "summary": "Attackers compromised a third-party frontend vendor and injected malicious JavaScript into Polymarket's website, tricking users into approving fraudulent transactions and draining about $3 million.",
-  "dates": {
-    "disclosed": "2026-06-26",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2026-06-26T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:56.523Z"
+  "source": {
+    "key": "cb:polymarket-2026-06-26",
+    "hash": "05d26fa2dd233738062d462abd8114a22f2c914e53a9db553f2bc5922ca8a91c"
   },
-  "claim": null,
+  "disclosedOn": "2026-06-26",
   "classification": {
-    "vector": "supply-chain",
-    "impact": "financial-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "impact": "financial-theft",
+    "vector": "supply-chain",
     "responseStatus": "contained"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2.3,
-    "base": 2.5,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 1.4,
-      "organisations": 1.4,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRO",
-        "severity": 2
-      },
-      {
-        "party": "organisations",
-        "kind": "SEC",
-        "severity": 2
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U",
-      "CO": "6"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:L/PS:2/OB:L/OS:2/SB:N/SS:0/H:P-PRO2+O-SEC2/AS:R/AC:U/CO:6"
+  "sectors": [
+    "finance",
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "supply-chain",
+    "polymarket",
+    "cryptocurrency",
+    "defi",
+    "frontend-compromise"
+  ],
+  "figures": {
+    "lossUsd": 3000000
   },
-  "harm": {
-    "data": null,
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "rated": "PB:L/PS:2/OB:L/OS:2/SB:N/SS:0/H:P-PRO2+O-SEC2",
   "victim": {
-    "id": "ORG-03350",
-    "name": "Polymarket",
-    "slug": "polymarket",
-    "sectors": [
-      "finance",
-      "information"
-    ],
-    "naics": [
-      "52",
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "name": "Polymarket"
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-03350",
+      "name": "Polymarket"
+    }
+  ],
+  "crosswalk": {
+    "cyberbreaches": "polymarket-2026-06-26"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": 3000000,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [],
   "references": [
     "https://www.bleepingcomputer.com/news/security/polymarket-customers-lose-3-million-in-supply-chain-attack/",
     "https://cybernews.com/security/polymarket-hit-by-cyberattack-via-third-party-dependency/",
     "https://www.rescana.com/post/polymarket-supply-chain-attack-analysis-3-million-cryptocurrency-theft-via-compromised-third-party-dependency"
   ],
-  "crosswalk": {
-    "cyberbreaches": "polymarket-2026-06-26"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "integrity"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Polymarket frontend supply-chain attack drains $3 million",
+      "summary": "Attackers compromised a third-party frontend vendor and injected malicious JavaScript into Polymarket's website, tricking users into approving fraudulent transactions and draining about $3 million.",
+      "body": "On **26 June 2026**, **Polymarket** — the large cryptocurrency-based prediction market — confirmed a **supply-chain attack** in which a compromised third-party frontend vendor was used to inject malicious JavaScript into the platform's website. The tampered code lured users into approving fraudulent transactions, draining roughly **$3 million** in crypto assets from **fewer than 15 accounts**.\n\nPolymarket stressed that its **backend infrastructure and servers were not compromised** — the breach was confined to the browser-side experience delivered to users. The company committed to **fully reimbursing** every affected customer.\n\n## What happened\n\nThe attackers did not break into Polymarket's own systems. Instead they compromised a **third-party dependency** loaded by Polymarket's frontend, allowing them to serve **malicious JavaScript** to visitors of the site. When users went to interact with the market, the injected code manipulated the transactions presented for signature, so that victims who approved what looked like a routine action were in fact authorising transfers that drained their wallets.\n\nAccording to incident analyses, the stolen assets — primarily **pUSD**, Polymarket's dollar-pegged token — were converted into roughly **1,893 ETH** and bridged from the **Polygon** network to the **Ethereum** blockchain, a common laundering step that complicates recovery.\n\n## Impact\n\n- Approximately **$3 million** in cryptocurrency assets stolen.\n- **Fewer than 15 user accounts** affected, but losses per account were substantial.\n- Polymarket's core platform and order-matching backend were **unaffected**; the compromise was limited to frontend user interactions.\n- The company pledged to **reimburse all affected customers** in full.\n\n## Why it matters\n\nThe incident is a textbook example of a **frontend / supply-chain compromise** against a financial platform: even when an organisation's own servers are well defended, a single tampered third-party dependency loaded in the browser can turn the legitimate site into a phishing surface that users have no reason to distrust. For decentralised-finance platforms in particular — where users routinely sign on-chain transactions through a web interface — the security of every script in the frontend supply chain is as load-bearing as the smart contracts themselves. The episode also drew renewed regulatory attention to Polymarket, which has separately faced scrutiny from U.S. derivatives regulators."
+    },
+    "fr": {
+      "title": "Attaque sur la chaîne d'approvisionnement du frontend de Polymarket : 3 millions de dollars détournés",
+      "summary": "Des attaquants ont compromis un prestataire frontend tiers et injecté du JavaScript malveillant sur le site de Polymarket, détournant environ 3 millions de dollars via des transactions frauduleuses.",
+      "body": "Le **26 juin 2026**, **Polymarket** — le grand marché prédictif fondé sur les cryptomonnaies — a confirmé une **attaque sur la chaîne d'approvisionnement** au cours de laquelle un prestataire frontend tiers compromis a servi à injecter du JavaScript malveillant sur le site de la plateforme. Le code falsifié a incité les utilisateurs à approuver des transactions frauduleuses, détournant environ **3 millions de dollars** d'actifs cryptographiques depuis **moins de 15 comptes**.\n\nPolymarket a souligné que son **infrastructure et ses serveurs backend n'ont pas été compromis** — la violation s'est limitée à l'expérience côté navigateur fournie aux utilisateurs. L'entreprise s'est engagée à **rembourser intégralement** tous les clients touchés.\n\n## Ce qui s'est passé\n\nLes attaquants n'ont pas pénétré les propres systèmes de Polymarket. Ils ont plutôt compromis une **dépendance tierce** chargée par le frontend de Polymarket, ce qui leur a permis de servir du **JavaScript malveillant** aux visiteurs du site. Lorsque les utilisateurs interagissaient avec un marché, le code injecté manipulait les transactions présentées à la signature, de sorte que les victimes qui approuvaient ce qui ressemblait à une action de routine autorisaient en réalité des transferts vidant leur portefeuille.\n\nSelon les analyses de l'incident, les actifs volés — principalement du **pUSD**, le jeton indexé sur le dollar de Polymarket — ont été convertis en environ **1 893 ETH** et transférés du réseau **Polygon** vers la blockchain **Ethereum**, une étape de blanchiment courante qui complique la récupération des fonds.\n\n## Impact\n\n- Environ **3 millions de dollars** d'actifs cryptographiques volés.\n- **Moins de 15 comptes d'utilisateurs** touchés, mais avec des pertes substantielles par compte.\n- La plateforme principale et le moteur d'appariement backend de Polymarket sont restés **intacts** ; la compromission s'est limitée aux interactions frontend des utilisateurs.\n- L'entreprise s'est engagée à **rembourser intégralement** tous les clients touchés.\n\n## Pourquoi c'est important\n\nL'incident est un exemple classique de **compromission du frontend / de la chaîne d'approvisionnement** visant une plateforme financière : même lorsque les serveurs d'une organisation sont bien défendus, une seule dépendance tierce falsifiée chargée dans le navigateur peut transformer le site légitime en surface d'hameçonnage que les utilisateurs n'ont aucune raison de soupçonner. Pour les plateformes de finance décentralisée en particulier — où les utilisateurs signent régulièrement des transactions on-chain via une interface web — la sécurité de chaque script de la chaîne d'approvisionnement frontend est aussi déterminante que celle des contrats intelligents eux-mêmes. L'épisode a également ravivé l'attention des régulateurs sur Polymarket, qui fait par ailleurs l'objet d'un examen de la part des autorités américaines de régulation des produits dérivés."
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-06-26T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:21.032Z",
+  "updatedAt": "2026-11-30T21:00:56.523Z"
 }

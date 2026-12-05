@@ -1,160 +1,133 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2017-00017",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2017-00017",
   "state": "published",
-  "lang": "en",
-  "title": "Cloudflare \"Cloudbleed\" memory leak",
-  "summary": "A buffer-overflow bug in Cloudflare's edge servers caused them to leak adjacent chunks of memory — including passwords, cookies, and private messages from other customers — into web pages, where some were cached by search engines. The flaw was active for months before Google's Project Zero discovered it.",
-  "dates": {
-    "disclosed": "2017-02-23",
-    "occurred": "2016-09-22",
-    "confirmed": null,
-    "published": "2017-02-23T12:00:00.000Z",
-    "updated": "2026-11-30T20:58:51.381Z"
+  "source": {
+    "key": "cb:cloudbleed-2017",
+    "hash": "34a980591c00358e4436725ab518e579cf502a6dd234d2f83ed6719472b71921"
   },
-  "claim": null,
+  "disclosedOn": "2017-02-23",
+  "occurredOn": "2016-09-22",
   "classification": {
-    "vector": "vulnerability-exploit",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit",
     "responseStatus": "resolved"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.7,
-    "base": 1.9,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 1.4,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 2
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:2/OB:L/OS:U/SB:U/SS:U/H:P-PRI2/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "credentials",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "vulnerability-exploit",
+    "memory-leak",
+    "buffer-overflow",
+    "cloudflare",
+    "project-zero",
+    "html-parser"
+  ],
   "victim": {
-    "id": "ORG-00358",
     "name": "Cloudflare, Inc.",
-    "slug": "cloudflare-inc",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 37.7676,
+      "lng": -122.3964,
+      "city": "San Francisco, California"
+    }
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [
+  "parties": [
     {
+      "role": "victim",
+      "ref": "ORG-00358",
+      "name": "Cloudflare, Inc."
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/openssl",
       "name": "OpenSSL",
-      "slug": "openssl"
+      "enriched": true
     }
   ],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [
-    "CVE-2014-0160"
-  ],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "cves": [
     {
-      "date": "2016-09-22",
-      "event": "The buffer-overrun bug becomes potentially exploitable — the earliest date from which Cloudflare's edge servers could have leaked memory."
-    },
-    {
-      "date": "2017-02-13",
-      "event": "A new feature (Automatic HTTP Rewrites) using the cf-html parser sharply increases the rate of memory leakage; the period of greatest impact begins."
-    },
-    {
-      "date": "2017-02-17",
-      "event": "Tavis Ormandy of Google's Project Zero notices corrupted, sensitive data in web responses while fuzzing, traces it to Cloudflare, and reports it. Cloudflare disables the affected features within hours."
-    },
-    {
-      "date": "2017-02-18",
-      "event": "Cloudflare globally disables the three features responsible (email obfuscation, Server-Side Excludes, Automatic HTTPS Rewrites); the peak leakage period ends."
-    },
-    {
-      "date": "2017-02-23",
-      "event": "Cloudflare publishes its public incident report, coining the bug's nickname 'Cloudbleed.'"
-    },
-    {
-      "date": "2017-03-01",
-      "event": "Cloudflare and search providers complete a sweep to purge leaked, cached data; investigators report no evidence of malicious exploitation."
+      "id": "CVE-2014-0160",
+      "basis": "named"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "cloudbleed-2017"
+  },
   "references": [
     "https://blog.cloudflare.com/incident-report-on-memory-leak-caused-by-cloudflare-parser-bug/",
     "https://en.wikipedia.org/wiki/Cloudbleed",
     "https://bugs.chromium.org/p/project-zero/issues/detail?id=1139",
     "https://www.rapid7.com/blog/post/2017/02/24/cloudflare-data-leakage-or-dare-i-saycloudbleed/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "cloudbleed-2017"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Cloudflare \"Cloudbleed\" memory leak",
+      "summary": "A buffer-overflow bug in Cloudflare's edge servers caused them to leak adjacent chunks of memory — including passwords, cookies, and private messages from other customers — into web pages, where some were cached by search engines. The flaw was active for months before Google's Project Zero discovered it.",
+      "body": "In **February 2017**, security researcher **Tavis Ormandy** of Google's **Project Zero** discovered that **Cloudflare** — the content-delivery and reverse-proxy network sitting in front of millions of websites — had been **leaking random fragments of its own server memory into web pages**. Those fragments could contain anything that had recently passed through Cloudflare's edge: **passwords, session cookies, authentication tokens, HTTP POST bodies, and private messages** belonging to entirely unrelated customers. Because some of the leaking pages were **cached by search engines**, sensitive data sat exposed in public caches long after the bug itself was fixed. The flaw was dubbed **\"Cloudbleed,\"** echoing the 2014 Heartbleed vulnerability.\n\n## What happened\n\nCloudflare's edge servers ran an **HTML parser** that rewrote pages on the fly — to obfuscate email addresses, apply Server-Side Excludes, and automatically rewrite HTTP links to HTTPS. A subtle **buffer-overrun bug** in this parsing code meant that when a web page's HTML was malformed in a particular way, the parser would **run past the end of a buffer and emit adjacent uninitialized memory** into the response sent back to visitors.\n\nThat leaked memory was not random noise — it was **live data from other requests** flowing through the same Cloudflare servers. A visitor to one site could, by chance, receive a chunk of another person's password or private message embedded in the page they loaded.\n\n## Scale and exposure\n\n- The bug could have leaked memory as early as **22 September 2016**, but the **period of greatest impact ran from roughly 13–18 February 2017**, when a newly deployed feature dramatically increased the leak rate.\n- At peak, about **1 in every 3.3 million HTTP requests** through Cloudflare potentially leaked memory — a small ratio, but across Cloudflare's enormous traffic volume that meant the bug fired **millions of times**.\n- The leaked data spanned a huge customer base: Cloudflare fronted millions of domains, so a single bug exposed fragments from across the web simultaneously.\n- The most acute risk came from **search-engine caches**, where leaked data had been crawled and stored. Cloudflare worked with Google, Bing, Yahoo, and others to **purge the cached pages**.\n\n## Response\n\nOrmandy reported the bug to Cloudflare on **17 February 2017**. Cloudflare's team **disabled the three offending features within hours** of receiving the report, globally shut them down by the next day, and rolled out a permanent fix within days. The company published a **detailed public incident report on 23 February**. Investigators found **no evidence that attackers had discovered or exploited the bug** before it was reported.\n\n## Why it matters\n\nCloudbleed is the textbook example of how a **single memory-safety bug in shared infrastructure can have outsized blast radius**. Because Cloudflare's proxies handle traffic for millions of unrelated sites, a flaw affecting one code path leaked data indiscriminately across all of them — and the involvement of **search-engine caching** meant the cleanup extended far beyond patching the original servers. The incident reinforced two lessons: that **memory-unsafe parsing code remains a critical risk** in high-throughput systems, and that **centralizing the web behind a handful of edge providers concentrates risk** as well as benefit. It is frequently cited alongside Heartbleed as a reason to prefer **memory-safe languages** for security-sensitive parsers.",
+      "timeline": [
+        {
+          "date": "2016-09-22",
+          "event": "The buffer-overrun bug becomes potentially exploitable — the earliest date from which Cloudflare's edge servers could have leaked memory."
+        },
+        {
+          "date": "2017-02-13",
+          "event": "A new feature (Automatic HTTP Rewrites) using the cf-html parser sharply increases the rate of memory leakage; the period of greatest impact begins."
+        },
+        {
+          "date": "2017-02-17",
+          "event": "Tavis Ormandy of Google's Project Zero notices corrupted, sensitive data in web responses while fuzzing, traces it to Cloudflare, and reports it. Cloudflare disables the affected features within hours."
+        },
+        {
+          "date": "2017-02-18",
+          "event": "Cloudflare globally disables the three features responsible (email obfuscation, Server-Side Excludes, Automatic HTTPS Rewrites); the peak leakage period ends."
+        },
+        {
+          "date": "2017-02-23",
+          "event": "Cloudflare publishes its public incident report, coining the bug's nickname 'Cloudbleed.'"
+        },
+        {
+          "date": "2017-03-01",
+          "event": "Cloudflare and search providers complete a sweep to purge leaked, cached data; investigators report no evidence of malicious exploitation."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Fuite mémoire « Cloudbleed » de Cloudflare",
+      "summary": "Un bug de dépassement de tampon dans les serveurs périphériques de Cloudflare les amenait à divulguer des fragments de mémoire adjacente — mots de passe, cookies et messages privés d'autres clients — dans des pages web, dont certains ont été mis en cache par les moteurs de recherche. La faille est restée active pendant des mois avant d'être découverte par Project Zero de Google.",
+      "body": "En **février 2017**, le chercheur en sécurité **Tavis Ormandy**, de **Project Zero** de Google, a découvert que **Cloudflare** — le réseau de diffusion de contenu et de proxy inverse placé devant des millions de sites web — **divulguait des fragments aléatoires de la mémoire de ses propres serveurs dans des pages web**. Ces fragments pouvaient contenir tout ce qui avait récemment transité par la périphérie de Cloudflare : **mots de passe, cookies de session, jetons d'authentification, corps de requêtes HTTP POST et messages privés** appartenant à des clients totalement étrangers les uns aux autres. Comme certaines des pages fuyant ces données étaient **mises en cache par les moteurs de recherche**, des données sensibles sont restées exposées dans des caches publics bien après la correction du bug lui-même. La faille a été baptisée **« Cloudbleed »**, en écho à la vulnérabilité Heartbleed de 2014.\n\n## Ce qui s'est passé\n\nLes serveurs périphériques de Cloudflare exécutaient un **analyseur HTML** qui réécrivait les pages à la volée — pour masquer les adresses électroniques, appliquer les Server-Side Excludes et réécrire automatiquement les liens HTTP en HTTPS. Un subtil **bug de dépassement de tampon** dans ce code d'analyse faisait que, lorsque le code HTML d'une page était malformé d'une certaine manière, l'analyseur **dépassait la fin d'un tampon et émettait la mémoire non initialisée adjacente** dans la réponse renvoyée aux visiteurs.\n\nCette mémoire divulguée n'était pas du bruit aléatoire — c'étaient des **données en direct provenant d'autres requêtes** transitant par les mêmes serveurs Cloudflare. Un visiteur d'un site pouvait, par hasard, recevoir un fragment du mot de passe ou du message privé d'une autre personne intégré dans la page qu'il chargeait.\n\n## Ampleur et exposition\n\n- Le bug a pu divulguer de la mémoire dès le **22 septembre 2016**, mais la **période d'impact maximal s'est étendue d'environ le 13 au 18 février 2017**, lorsqu'une fonctionnalité nouvellement déployée a fortement augmenté le taux de fuite.\n- Au pic, environ **1 requête HTTP sur 3,3 millions** transitant par Cloudflare risquait de divulguer de la mémoire — un faible ratio, mais qui, rapporté à l'énorme volume de trafic de Cloudflare, signifiait que le bug s'est déclenché **des millions de fois**.\n- Les données divulguées couvraient une vaste base de clients : Cloudflare protégeait des millions de domaines, de sorte qu'un seul bug exposait simultanément des fragments provenant de tout le web.\n- Le risque le plus aigu provenait des **caches des moteurs de recherche**, où les données divulguées avaient été indexées et stockées. Cloudflare a collaboré avec Google, Bing, Yahoo et d'autres pour **purger les pages mises en cache**.\n\n## Réaction\n\nOrmandy a signalé le bug à Cloudflare le **17 février 2017**. L'équipe de Cloudflare a **désactivé les trois fonctionnalités fautives en quelques heures** après réception du signalement, les a globalement coupées dès le lendemain et a déployé un correctif permanent en quelques jours. L'entreprise a publié un **rapport d'incident public détaillé le 23 février**. Les enquêteurs n'ont trouvé **aucune preuve que des attaquants aient découvert ou exploité le bug** avant qu'il ne soit signalé.\n\n## Pourquoi c'est important\n\nCloudbleed est l'exemple type de la manière dont un **seul bug de sécurité mémoire dans une infrastructure partagée peut avoir un rayon d'impact démesuré**. Parce que les proxys de Cloudflare traitent le trafic de millions de sites sans rapport entre eux, une faille affectant un seul chemin de code divulguait des données indistinctement à travers tous ces sites — et l'implication de la **mise en cache par les moteurs de recherche** a étendu le nettoyage bien au-delà du simple correctif des serveurs d'origine. L'incident a renforcé deux leçons : que le **code d'analyse non sûr en mémoire reste un risque critique** dans les systèmes à haut débit, et que la **centralisation du web derrière une poignée de fournisseurs périphériques concentre le risque** autant que les bénéfices. Il est fréquemment cité aux côtés de Heartbleed comme argument en faveur des **langages à sécurité mémoire** pour les analyseurs sensibles à la sécurité.",
+      "timeline": [
+        {
+          "date": "2016-09-22",
+          "event": "Le bug de dépassement de tampon devient potentiellement exploitable — la date la plus ancienne à partir de laquelle les serveurs périphériques de Cloudflare ont pu divulguer de la mémoire."
+        },
+        {
+          "date": "2017-02-13",
+          "event": "Une nouvelle fonctionnalité (Automatic HTTP Rewrites) utilisant l'analyseur cf-html augmente fortement le taux de fuite mémoire ; la période d'impact maximal commence."
+        },
+        {
+          "date": "2017-02-17",
+          "event": "Tavis Ormandy, de Project Zero de Google, remarque des données sensibles corrompues dans des réponses web lors d'un fuzzing, les relie à Cloudflare et les signale. Cloudflare désactive les fonctionnalités concernées en quelques heures."
+        },
+        {
+          "date": "2017-02-18",
+          "event": "Cloudflare désactive globalement les trois fonctionnalités responsables (obfuscation des courriels, Server-Side Excludes, Automatic HTTPS Rewrites) ; la période de fuite maximale prend fin."
+        },
+        {
+          "date": "2017-02-23",
+          "event": "Cloudflare publie son rapport d'incident public, donnant au bug son surnom de « Cloudbleed »."
+        },
+        {
+          "date": "2017-03-01",
+          "event": "Cloudflare et les moteurs de recherche achèvent un balayage pour purger les données mises en cache divulguées ; les enquêteurs ne relèvent aucune preuve d'exploitation malveillante."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2017-02-23T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:25:58.607Z",
+  "updatedAt": "2026-11-30T20:58:51.381Z"
 }

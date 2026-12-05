@@ -1,145 +1,60 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2018-00004",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2018-00004",
   "state": "published",
-  "lang": "en",
-  "title": "Dark Caracal global mobile espionage campaign",
-  "summary": "A multi-year cyber-espionage campaign tied to the Lebanese General Directorate of General Security (GDGS) stole hundreds of gigabytes of data from thousands of victims across 21+ countries using trojanized Android apps and desktop malware.",
-  "dates": {
-    "disclosed": "2018-01-18",
-    "occurred": "2012-01-01",
-    "confirmed": null,
-    "published": "2018-01-18T12:00:00.000Z",
-    "updated": "2026-11-30T20:58:53.701Z"
+  "source": {
+    "key": "cb:dark-caracal-2018",
+    "hash": "891367de098a10b2430a251b1db37e6b283ea63225506cff49ff0d3b19e5b942"
   },
-  "claim": null,
+  "disclosedOn": "2018-01-18",
+  "occurredOn": "2012-01-01",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "data-theft",
     "motive": "espionage",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "state",
-    "responseStatus": "resolved"
+    "responseStatus": "resolved",
+    "actorType": "state"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.1,
-    "base": 1.2,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:1/OB:L/OS:U/SB:U/SS:U/H:P-PRI1/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "LB"
+  ],
+  "tags": [
+    "espionage",
+    "mobile-malware",
+    "android",
+    "state-sponsored",
+    "surveillance",
+    "lebanon"
+  ],
   "victim": {
     "name": "Activists, journalists, lawyers, military and government targets",
     "kind": "group",
-    "slug": null,
-    "sectors": [
-      "public-administration"
-    ],
-    "naics": [
-      "92"
-    ],
-    "countries": [
-      "LB"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 33.8886,
+      "lng": 35.4955,
+      "city": "Beirut, Lebanon"
+    }
   },
-  "actors": [
+  "actorNames": [
+    "Dark Caracal"
+  ],
+  "parties": [
     {
-      "id": "ACT-00488",
-      "name": "Dark Caracal",
-      "slug": "dark-caracal",
-      "externalIds": {
-        "misp": "3d449c83-4426-431a-b06a-cb4f8a0fca94",
-        "mitre": "G0070",
-        "malpedia": "Dark Caracal"
-      }
+      "role": "actor",
+      "ref": "ACT-00488",
+      "name": "Dark Caracal"
+    },
+    {
+      "role": "campaign",
+      "ref": "campaign/dark-caracal-gdgs-surveillance",
+      "name": "dark-caracal-gdgs-surveillance"
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [
-    {
-      "name": "dark-caracal-gdgs-surveillance",
-      "slug": "dark-caracal-gdgs-surveillance"
-    }
-  ],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "dark-caracal-2018"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2012-01-01",
-      "event": "Earliest Dark Caracal activity identified by researchers; infrastructure later traced to a GDGS building in Beirut."
-    },
-    {
-      "date": "2015-01-01",
-      "event": "The campaign scales up, deploying the Android implant 'Pallas' via trojanized messaging apps distributed through fake app-store and phishing pages."
-    },
-    {
-      "date": "2017-07-01",
-      "event": "Lookout and EFF correlate command-and-control infrastructure to Wi-Fi networks and IP addresses inside a Lebanese GDGS office in Beirut."
-    },
-    {
-      "date": "2018-01-18",
-      "event": "EFF and Lookout publish 'Dark Caracal: Cyber-espionage at a Global Scale,' revealing thousands of victims across 21+ countries and hundreds of gigabytes of stolen data."
-    },
-    {
-      "date": "2018-01-18",
-      "event": "Researchers note the same server infrastructure was also used by the Pawn Storm / nation-state actors, suggesting shared or rented tooling."
-    }
-  ],
   "references": [
     "https://www.eff.org/press/releases/eff-and-lookout-uncover-new-malware-espionage-campaign-infecting-thousands-around",
     "https://en.wikipedia.org/wiki/Dark_Caracal",
@@ -147,20 +62,63 @@
     "https://www.schneier.com/blog/archives/2018/01/dark_caracal_gl.html",
     "https://www.helpnetsecurity.com/2018/01/19/dark-caracal/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "dark-caracal-2018"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Espionage"
+  "texts": {
+    "en": {
+      "title": "Dark Caracal global mobile espionage campaign",
+      "summary": "A multi-year cyber-espionage campaign tied to the Lebanese General Directorate of General Security (GDGS) stole hundreds of gigabytes of data from thousands of victims across 21+ countries using trojanized Android apps and desktop malware.",
+      "body": "On **18 January 2018**, the Electronic Frontier Foundation (**EFF**) and mobile-security firm **Lookout** published *Dark Caracal: Cyber-espionage at a Global Scale*, exposing one of the first publicly documented nation-state mobile-surveillance campaigns. The operators had stolen **hundreds of gigabytes** of data from **thousands of victims across more than 21 countries** — and researchers traced the command infrastructure to a building belonging to Lebanon's **General Directorate of General Security (GDGS)** in Beirut.\n\n## What happened\n\nDark Caracal relied primarily on **social-engineering and phishing** rather than expensive zero-day exploits. Victims were lured — often via Facebook groups, WhatsApp messages, and watering-hole pages — to fake app-store portals that served **trojanized Android applications** impersonating popular secure-messaging apps such as **Signal, WhatsApp, Telegram, and Threema**. The repackaged apps still functioned normally but bundled a custom implant Lookout named **Pallas**.\n\nOnce installed, Pallas could exfiltrate text messages, call logs, contacts, photos, browsing history, and account credentials; silently record audio; capture the camera; and harvest WhatsApp and other chat databases. The implant could also send attacker-controlled SMS messages to spread further. On the desktop side, the actor reused well-known tooling including **Bandook** and **FinFisher**-adjacent components, plus **CrossRAT**, a cross-platform Java RAT capable of infecting Windows, macOS, and Linux.\n\n## Impact\n\n- **Thousands of victims** across **21+ countries**, including Lebanon, Qatar, Saudi Arabia, the United States, France, Germany, Russia, China, and Nepal.\n- Targets included **military personnel, government officials, activists, journalists, lawyers, and educational institutions**.\n- **Hundreds of gigabytes** of stolen data — legal documents, audio recordings, chat logs, photos, and full browsing histories — much of it found on a **misconfigured, internet-exposed server**, which is partly how researchers mapped the operation.\n\n## Attribution\n\nEFF and Lookout linked the campaign to the **GDGS** after correlating the malware's command-and-control servers with **Wi-Fi networks and IP addresses physically located inside a GDGS office in Beirut**. The researchers were careful to note they could not prove whether this reflected official GDGS policy or the work of a rogue insider, but the geolocation evidence was direct. The same infrastructure showed overlap with other nation-state activity, hinting at shared or commercially rented attack tooling.\n\n## Why it matters\n\nDark Caracal demonstrated that a **persistent, global mobile-espionage operation** could be run cheaply, without zero-days, by leaning on trojanized apps and human deception. It was among the first campaigns to put a specific **government intelligence agency** at the center of large-scale Android surveillance, and it foreshadowed the mercenary-spyware era (NSO Group's Pegasus, etc.) by showing how lightly resourced state actors could achieve mass mobile compromise. The operators' sloppy server hygiene — leaving terabytes of loot publicly reachable — also became a teaching case in attribution through operational-security failures.",
+      "timeline": [
+        {
+          "date": "2012-01-01",
+          "event": "Earliest Dark Caracal activity identified by researchers; infrastructure later traced to a GDGS building in Beirut."
+        },
+        {
+          "date": "2015-01-01",
+          "event": "The campaign scales up, deploying the Android implant 'Pallas' via trojanized messaging apps distributed through fake app-store and phishing pages."
+        },
+        {
+          "date": "2017-07-01",
+          "event": "Lookout and EFF correlate command-and-control infrastructure to Wi-Fi networks and IP addresses inside a Lebanese GDGS office in Beirut."
+        },
+        {
+          "date": "2018-01-18",
+          "event": "EFF and Lookout publish 'Dark Caracal: Cyber-espionage at a Global Scale,' revealing thousands of victims across 21+ countries and hundreds of gigabytes of stolen data."
+        },
+        {
+          "date": "2018-01-18",
+          "event": "Researchers note the same server infrastructure was also used by the Pawn Storm / nation-state actors, suggesting shared or rented tooling."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Campagne mondiale d'espionnage mobile Dark Caracal",
+      "summary": "Une campagne de cyberespionnage pluriannuelle liée à la Direction générale de la Sûreté générale libanaise (GDGS) a dérobé des centaines de gigaoctets de données à des milliers de victimes dans plus de 21 pays, au moyen d'applications Android piégées et de logiciels malveillants pour ordinateurs.",
+      "body": "Le **18 janvier 2018**, l'Electronic Frontier Foundation (**EFF**) et la société de sécurité mobile **Lookout** ont publié *Dark Caracal : Cyber-espionage at a Global Scale*, dévoilant l'une des premières campagnes de surveillance mobile étatique publiquement documentées. Les opérateurs avaient dérobé **des centaines de gigaoctets** de données à **des milliers de victimes réparties dans plus de 21 pays** — et les chercheurs ont retracé l'infrastructure de commande jusqu'à un bâtiment appartenant à la **Direction générale de la Sûreté générale (GDGS)** libanaise, à Beyrouth.\n\n## Ce qui s'est passé\n\nDark Caracal s'appuyait principalement sur **l'ingénierie sociale et l'hameçonnage** plutôt que sur de coûteuses failles « zero-day ». Les victimes étaient appâtées — souvent via des groupes Facebook, des messages WhatsApp et des pages-pièges — vers de faux portails de boutiques d'applications qui distribuaient des **applications Android piégées** imitant des messageries chiffrées populaires telles que **Signal, WhatsApp, Telegram et Threema**. Ces applications recompilées fonctionnaient normalement, mais embarquaient un implant sur mesure que Lookout a nommé **Pallas**.\n\nUne fois installé, Pallas pouvait exfiltrer les SMS, les journaux d'appels, les contacts, les photos, l'historique de navigation et les identifiants ; enregistrer le son en silence ; capturer la caméra ; et siphonner les bases de données WhatsApp et autres messageries. L'implant pouvait aussi envoyer des SMS contrôlés par l'attaquant afin de se propager. Côté ordinateurs, l'acteur a réutilisé des outils bien connus, notamment **Bandook** et des composants proches de **FinFisher**, ainsi que **CrossRAT**, un cheval de Troie Java multiplateforme capable d'infecter Windows, macOS et Linux.\n\n## Impact\n\n- **Des milliers de victimes** dans **plus de 21 pays**, dont le Liban, le Qatar, l'Arabie saoudite, les États-Unis, la France, l'Allemagne, la Russie, la Chine et le Népal.\n- Les cibles comprenaient **des militaires, des responsables gouvernementaux, des militants, des journalistes, des avocats et des établissements d'enseignement**.\n- **Des centaines de gigaoctets** de données dérobées — documents juridiques, enregistrements audio, journaux de conversation, photos et historiques de navigation complets — en grande partie retrouvées sur un **serveur mal configuré et exposé sur Internet**, ce qui a en partie permis aux chercheurs de cartographier l'opération.\n\n## Attribution\n\nL'EFF et Lookout ont relié la campagne à la **GDGS** après avoir corrélé les serveurs de commande et de contrôle du logiciel malveillant avec des **réseaux Wi-Fi et des adresses IP physiquement situés à l'intérieur d'un bureau de la GDGS à Beyrouth**. Les chercheurs ont pris soin de préciser qu'ils ne pouvaient pas prouver si cela reflétait une politique officielle de la GDGS ou l'œuvre d'un employé indélicat, mais la preuve de géolocalisation était directe. La même infrastructure présentait des recoupements avec d'autres activités d'États-nations, laissant entrevoir un outillage d'attaque partagé ou loué commercialement.\n\n## Pourquoi c'est important\n\nDark Caracal a démontré qu'une **opération mondiale et persistante d'espionnage mobile** pouvait être menée à bas coût, sans « zero-day », en misant sur des applications piégées et la tromperie humaine. Ce fut l'une des premières campagnes à placer une **agence de renseignement gouvernementale** précise au cœur d'une surveillance Android à grande échelle, et elle a préfiguré l'ère des logiciels espions mercenaires (Pegasus de NSO Group, etc.) en montrant comment des acteurs étatiques peu dotés pouvaient parvenir à une compromission mobile de masse. La négligence des opérateurs dans la gestion de leurs serveurs — laisser des téraoctets de butin accessibles publiquement — est aussi devenue un cas d'école de l'attribution par les défaillances de sécurité opérationnelle.",
+      "timeline": [
+        {
+          "date": "2012-01-01",
+          "event": "Première activité de Dark Caracal identifiée par les chercheurs ; l'infrastructure sera plus tard reliée à un bâtiment de la GDGS à Beyrouth."
+        },
+        {
+          "date": "2015-01-01",
+          "event": "La campagne monte en puissance et déploie l'implant Android « Pallas » via des applications de messagerie piégées diffusées par de fausses pages de boutiques d'applications et d'hameçonnage."
+        },
+        {
+          "date": "2017-07-01",
+          "event": "Lookout et l'EFF corrèlent l'infrastructure de commande et de contrôle à des réseaux Wi-Fi et des adresses IP situés à l'intérieur d'un bureau de la GDGS libanaise à Beyrouth."
+        },
+        {
+          "date": "2018-01-18",
+          "event": "L'EFF et Lookout publient « Dark Caracal : Cyber-espionage at a Global Scale », révélant des milliers de victimes dans plus de 21 pays et des centaines de gigaoctets de données dérobées."
+        },
+        {
+          "date": "2018-01-18",
+          "event": "Les chercheurs notent que la même infrastructure de serveurs était aussi utilisée par les acteurs Pawn Storm / d'États-nations, ce qui suggère un outillage partagé ou loué."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2018-01-18T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:25:59.206Z",
+  "updatedAt": "2026-11-30T20:58:53.701Z"
 }

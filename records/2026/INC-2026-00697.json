@@ -1,162 +1,115 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00697",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00697",
   "state": "published",
-  "lang": "en",
-  "title": "Rhysida extorts Berlin after breach of two Senate administrations",
-  "summary": "The State of Berlin disclosed an extortion attempt after the Rhysida ransomware group stole data from the Senate administrations for urban development and for mobility, claiming 5.79 TB and demanding 30 bitcoin; Berlin refused to pay.",
-  "dates": {
-    "disclosed": "2026-08-28",
-    "occurred": "2026-08-07",
-    "confirmed": null,
-    "published": "2026-08-28T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:59.696Z"
+  "source": {
+    "key": "cb:berlin-senate-administrations-2026-08-28",
+    "hash": "4eb2886130e68b0dc5751711566490fa177da883e9aa2fdb33ad1fcd0911c3d6"
   },
-  "claim": null,
+  "disclosedOn": "2026-08-28",
+  "occurredOn": "2026-08-07",
   "classification": {
-    "vector": "unknown",
+    "confidence": "confirmed",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "confirmed",
-    "actorType": "criminal",
-    "responseStatus": "contained"
+    "responseStatus": "contained",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 3.2,
-    "base": 3.2,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 2.1,
-      "organisations": 1.4,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      },
-      {
-        "party": "organisations",
-        "kind": "PRI",
-        "severity": 2
-      },
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 1
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:3/OB:L/OS:2/SB:U/SS:U/H:P-PRI3+O-PRI2+O-FUN1/AS:C/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "DE"
+  ],
+  "tags": [
+    "ransomware",
+    "government",
+    "extortion",
+    "germany",
+    "rhysida",
+    "berlin"
+  ],
+  "rated": "PB:U/PS:3/OB:L/OS:2/SB:U/SS:U/H:P-PRI3+O-PRI2+O-FUN1",
   "victim": {
-    "id": "ORG-03431",
     "name": "State of Berlin",
-    "slug": "state-of-berlin",
-    "sectors": [
-      "public-administration"
-    ],
-    "naics": [
-      "92"
-    ],
-    "countries": [
-      "DE"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 52.52,
+      "lng": 13.405,
+      "city": "Berlin"
+    }
   },
-  "actors": [
+  "actorNames": [
+    "Rhysida"
+  ],
+  "parties": [
     {
-      "id": "ACT-00163",
-      "name": "Rhysida",
-      "slug": "rhysida"
+      "role": "victim",
+      "ref": "ORG-03431",
+      "name": "State of Berlin"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00163",
+      "name": "Rhysida"
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "berlin-senate-administrations-2026-08-28"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2026-08-07",
-      "event": "Attackers begin exfiltrating data from the networks of two Berlin Senate administrations."
-    },
-    {
-      "date": "2026-08-14",
-      "event": "After the state IT service provider ITDZ Berlin detects unusual network activity, both administrations are disconnected from the state network."
-    },
-    {
-      "date": "2026-08-28",
-      "event": "Berlin officials publicly disclose the extortion attempt; Rhysida claims the attack and offers 5.79 TB of data at auction for a minimum bid of 30 bitcoin."
-    },
-    {
-      "date": "2026-09-06",
-      "event": "The Senate Chancellery reports that a further data package, including access credentials, has been published."
-    }
-  ],
   "references": [
     "https://borncity.com/blog/2026/08/31/rhysida-cyberangreifer-erpressen-berlin-nach-hack-des-landesnetzes/",
     "https://borncity.com/blog/2026/09/04/rhysida-hat-sensible-daten-aus-hack-in-berlin-offen-gelegt/",
     "https://b2b-cyber-security.de/en/ransomware-gruppe-rhysida-erpresst-berlin-mit-behoerdendaten/",
     "https://de.wikipedia.org/wiki/Rhysida_(Ransomware)"
   ],
-  "crosswalk": {
-    "cyberbreaches": "berlin-senate-administrations-2026-08-28"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "Rhysida extorts Berlin after breach of two Senate administrations",
+      "summary": "The State of Berlin disclosed an extortion attempt after the Rhysida ransomware group stole data from the Senate administrations for urban development and for mobility, claiming 5.79 TB and demanding 30 bitcoin; Berlin refused to pay.",
+      "body": "On **28 August 2026**, the **State of Berlin** disclosed that it was being extorted after a cyberattack on two of its ministries: the **Senate Administration for Urban Development, Building and Housing** and the **Senate Administration for Mobility, Transport, Climate Protection and Environment**. The ransomware group **Rhysida** claimed responsibility the same day, saying it had stolen about **5.79 terabytes** of data and putting it up for auction with a minimum bid of **30 bitcoin** (just over 2 million euros at the time).\n\nAccording to the state's account, the attackers had access to the two administrations' networks from **7 to 14 August**. The state IT service provider **ITDZ Berlin** noticed unusual network activity, and on 14 August both administrations were cut off from the state network.\n\n## What was stolen\n\nRhysida's samples and the material it later published pointed to contracts, criminal case files, payment records, emails, salary lists, bank account numbers and analyses of **water supply infrastructure**. Screenshots from the leak showed passwords stored in plain text in a Word document. On 6 September, the Senate Chancellery said that another data package containing access credentials had been released.\n\n## Berlin's response\n\nGoverning Mayor **Kai Wegner** and Interior Senator **Iris Spranger** said the state would not be blackmailed, and the Senate decided not to pay any ransom. Law enforcement agencies opened an investigation.\n\n## Why it matters\n\nRhysida has a long record of attacking public bodies, hospitals and schools. The Berlin case is one of the most serious attacks on a German state government, both for the volume of data and for the sensitivity of material such as criminal case files and infrastructure analyses. The plain-text password file is a reminder that exfiltrated documents often expose secrets that let attackers, or anyone who downloads the leak, return later.",
+      "timeline": [
+        {
+          "date": "2026-08-07",
+          "event": "Attackers begin exfiltrating data from the networks of two Berlin Senate administrations."
+        },
+        {
+          "date": "2026-08-14",
+          "event": "After the state IT service provider ITDZ Berlin detects unusual network activity, both administrations are disconnected from the state network."
+        },
+        {
+          "date": "2026-08-28",
+          "event": "Berlin officials publicly disclose the extortion attempt; Rhysida claims the attack and offers 5.79 TB of data at auction for a minimum bid of 30 bitcoin."
+        },
+        {
+          "date": "2026-09-06",
+          "event": "The Senate Chancellery reports that a further data package, including access credentials, has been published."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Rhysida fait chanter Berlin après le piratage de deux administrations du Sénat",
+      "summary": "Le Land de Berlin a révélé une tentative d'extorsion après le vol de données par le groupe de rançongiciel Rhysida dans les administrations sénatoriales du développement urbain et de la mobilité ; le groupe revendique 5,79 To et réclame 30 bitcoins, Berlin refuse de payer.",
+      "body": "Le **28 août 2026**, le **Land de Berlin** a révélé faire l'objet d'une extorsion après une cyberattaque visant deux de ses ministères : l'**administration sénatoriale du Développement urbain, de la Construction et du Logement** et l'**administration sénatoriale de la Mobilité, des Transports, de la Protection du climat et de l'Environnement**. Le groupe de rançongiciel **Rhysida** a revendiqué l'attaque le jour même, affirmant avoir dérobé environ **5,79 téraoctets** de données et les mettant aux enchères avec une mise minimale de **30 bitcoins** (un peu plus de 2 millions d'euros à l'époque).\n\nSelon la version du Land, les attaquants ont eu accès aux réseaux des deux administrations du **7 au 14 août**. Le prestataire informatique régional **ITDZ Berlin** a repéré une activité réseau inhabituelle, et le 14 août les deux administrations ont été coupées du réseau du Land.\n\n## Ce qui a été volé\n\nLes échantillons de Rhysida et les données publiées par la suite font apparaître des contrats, des dossiers pénaux, des relevés de paiement, des e-mails, des listes de salaires, des numéros de comptes bancaires et des analyses de l'**infrastructure d'approvisionnement en eau**. Des captures d'écran issues de la fuite montrent des mots de passe stockés en clair dans un document Word. Le 6 septembre, la Chancellerie du Sénat a indiqué qu'un nouveau lot de données contenant des identifiants d'accès avait été diffusé.\n\n## La réponse de Berlin\n\nLe bourgmestre-gouverneur **Kai Wegner** et la sénatrice de l'Intérieur **Iris Spranger** ont déclaré que le Land ne céderait pas au chantage, et le Sénat a décidé de ne verser aucune rançon. Les services répressifs ont ouvert une enquête.\n\n## Pourquoi c'est important\n\nRhysida s'attaque depuis longtemps aux organismes publics, aux hôpitaux et aux établissements scolaires. Le cas berlinois compte parmi les attaques les plus graves contre le gouvernement d'un Land allemand, tant par le volume de données que par la sensibilité de documents tels que des dossiers pénaux et des analyses d'infrastructures. Le fichier de mots de passe en clair rappelle que les documents exfiltrés exposent souvent des secrets permettant aux attaquants, ou à quiconque télécharge la fuite, de revenir plus tard.",
+      "timeline": [
+        {
+          "date": "2026-08-07",
+          "event": "Les attaquants commencent à exfiltrer des données depuis les réseaux de deux administrations du Sénat de Berlin."
+        },
+        {
+          "date": "2026-08-14",
+          "event": "Après la détection d'une activité réseau inhabituelle par le prestataire informatique du Land, ITDZ Berlin, les deux administrations sont déconnectées du réseau régional."
+        },
+        {
+          "date": "2026-08-28",
+          "event": "Les autorités berlinoises révèlent publiquement la tentative d'extorsion ; Rhysida revendique l'attaque et met aux enchères 5,79 To de données avec une mise minimale de 30 bitcoins."
+        },
+        {
+          "date": "2026-09-06",
+          "event": "La Chancellerie du Sénat annonce la publication d'un nouveau lot de données contenant des identifiants d'accès."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-08-28T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:22.484Z",
+  "updatedAt": "2026-11-30T21:00:59.696Z"
 }

@@ -1,167 +1,137 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2023-00067",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2023-00067",
   "state": "published",
-  "lang": "en",
-  "title": "Okta support case-management system breach",
-  "summary": "A threat actor used a stolen service-account credential — exposed via an employee's personal Google account — to access Okta's customer support case-management system, reading HAR files that contained session tokens and enabling session-hijacking against customers including 1Password, BeyondTrust and Cloudflare.",
-  "dates": {
-    "disclosed": "2023-10-20",
-    "occurred": "2023-09-28",
-    "confirmed": null,
-    "published": "2023-10-20T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:15.963Z"
+  "source": {
+    "key": "cb:okta-support-2023",
+    "hash": "7420228bf47f40a1884f511eea496a24f55fee33add414fea26619931e6e72dc"
   },
-  "claim": null,
+  "disclosedOn": "2023-10-20",
+  "occurredOn": "2023-09-28",
   "classification": {
-    "vector": "credential-abuse",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "unknown",
+    "impact": "data-theft",
+    "vector": "credential-abuse",
     "responseStatus": "resolved"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2.8,
-    "base": 2.8,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 1,
-      "organisations": 2,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      },
-      {
-        "party": "organisations",
-        "kind": "SEC",
-        "severity": 2
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:M/PS:1/OB:M/OS:2/SB:N/SS:0/H:P-PRI1+O-SEC2/AS:C/AC:U"
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "credential-theft",
+    "session-hijacking",
+    "har-files",
+    "identity-provider",
+    "supply-chain-trust"
+  ],
+  "figures": {
+    "peopleAffected": 134
   },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "rated": "PB:M/PS:1/OB:M/OS:2/SB:N/SS:0/H:P-PRI1+O-SEC2",
   "victim": {
-    "id": "ORG-00849",
     "name": "Okta",
-    "slug": "okta",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 37.7895,
+      "lng": -122.3953,
+      "city": "San Francisco, California"
+    }
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [
+  "parties": [
     {
-      "name": "okta-support-har-token-theft",
-      "slug": "okta-support-har-token-theft"
+      "role": "victim",
+      "ref": "ORG-00849",
+      "name": "Okta"
+    },
+    {
+      "role": "campaign",
+      "ref": "campaign/okta-support-har-token-theft",
+      "name": "okta-support-har-token-theft"
     }
   ],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "okta-support-2023"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": 134,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2023-09-28",
-      "event": "A threat actor begins accessing files in Okta's customer support case-management system using a stolen service-account credential."
-    },
-    {
-      "date": "2023-09-29",
-      "event": "1Password detects and reports suspicious activity to Okta — the first customer to flag the intrusion."
-    },
-    {
-      "date": "2023-10-02",
-      "event": "BeyondTrust detects an attack on an in-house Okta administrator account after the actor uses a session cookie stolen from a HAR file uploaded to Okta support."
-    },
-    {
-      "date": "2023-10-17",
-      "event": "The threat actor's access to the support system ends; the intrusion window spans 28 September to 17 October."
-    },
-    {
-      "date": "2023-10-18",
-      "event": "Cloudflare detects an attack on its systems using a compromised authentication token taken from Okta's support case-management system."
-    },
-    {
-      "date": "2023-10-20",
-      "event": "Okta publicly discloses that its support case-management system was breached using a stolen credential."
-    },
-    {
-      "date": "2023-11-03",
-      "event": "Okta publishes its root-cause analysis: a service account's credentials had been saved in an employee's personal Google account, the likely point of exposure. 134 customers were affected."
-    }
-  ],
   "references": [
     "https://sec.okta.com/articles/2023/11/unauthorized-access-oktas-support-case-management-system-root-cause/",
     "https://www.beyondtrust.com/blog/entry/okta-support-unit-breach",
     "https://www.bleepingcomputer.com/news/security/okta-says-its-support-system-was-breached-using-stolen-credentials/",
     "https://thehackernews.com/2023/11/oktas-recent-customer-support-data.html"
   ],
-  "crosswalk": {
-    "cyberbreaches": "okta-support-2023"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Okta support case-management system breach",
+      "summary": "A threat actor used a stolen service-account credential — exposed via an employee's personal Google account — to access Okta's customer support case-management system, reading HAR files that contained session tokens and enabling session-hijacking against customers including 1Password, BeyondTrust and Cloudflare.",
+      "body": "On **20 October 2023**, the identity provider **Okta** disclosed that an attacker had accessed its **customer support case-management system** using a stolen credential. Because that system stored **HTTP Archive (HAR) files** — diagnostic captures that can embed live **session tokens and cookies** — the breach gave the attacker the means to **hijack legitimate Okta sessions** of affected customers. Several of those customers, including **1Password, BeyondTrust and Cloudflare**, detected and reported the activity before Okta confirmed it publicly.\n\n## What happened\n\nTo troubleshoot customer issues, Okta's support staff routinely ask customers to upload **HAR files** — recordings of browser traffic. These files are invaluable for reproducing errors but frequently contain **session cookies and bearer tokens** that, if stolen, allow an attacker to impersonate the authenticated user without needing a password or MFA.\n\nThe attacker accessed Okta's support case-management system using the credentials of a **service account** that had permission to view and update support cases. Between **28 September and 17 October 2023**, they read support files — including HAR files — and extracted session tokens, which were used to **hijack the Okta sessions of five customers**.\n\n## Root cause\n\nIn its **3 November 2023** root-cause report, Okta concluded that an employee had **signed into their personal Google account** within the Chrome browser on an Okta-managed laptop. The **service account's username and password had been saved into that personal Google account**. The most likely exposure path was the compromise of the employee's personal Google account or personal device, from which the credential was harvested and reused against Okta's support system.\n\n## Impact\n\n- Okta initially reported a small number of affected customers, then revised the total: **134 customers** (less than 1% of its base) had files accessed.\n- Session tokens from HAR files were used to **hijack the sessions of 5 customers**.\n- **1Password** reported suspicious activity on **29 September**; **BeyondTrust** detected an attack on an Okta admin account on **2 October**; **Cloudflare** detected token-based access to its Okta instance on **18 October**. All three contained the activity without confirmed downstream compromise of customer data.\n- Okta revoked the embedded session tokens, disabled the compromised service account, and tightened controls — including binding admin sessions to network location and disabling personal-account sign-in on managed devices.\n\n## Why it matters\n\nThe Okta support breach is a textbook case in **supply-chain trust concentration**: as an identity provider underpinning single sign-on for thousands of organizations, a compromise of Okta's own support tooling cascades directly into customer environments. It spotlighted two recurring failures — **sensitive tokens lingering in diagnostic HAR files**, and **corporate credentials leaking through personal cloud accounts on managed devices**. The incident drove broad adoption of **HAR-file sanitization**, shorter session-token lifetimes, **administrator session binding**, and stricter separation between corporate and personal identities on endpoints. It also reinforced that defenders frequently detect identity-provider compromises **before the provider does** — here, customers raised the alarm weeks ahead of public disclosure.",
+      "timeline": [
+        {
+          "date": "2023-09-28",
+          "event": "A threat actor begins accessing files in Okta's customer support case-management system using a stolen service-account credential."
+        },
+        {
+          "date": "2023-09-29",
+          "event": "1Password detects and reports suspicious activity to Okta — the first customer to flag the intrusion."
+        },
+        {
+          "date": "2023-10-02",
+          "event": "BeyondTrust detects an attack on an in-house Okta administrator account after the actor uses a session cookie stolen from a HAR file uploaded to Okta support."
+        },
+        {
+          "date": "2023-10-17",
+          "event": "The threat actor's access to the support system ends; the intrusion window spans 28 September to 17 October."
+        },
+        {
+          "date": "2023-10-18",
+          "event": "Cloudflare detects an attack on its systems using a compromised authentication token taken from Okta's support case-management system."
+        },
+        {
+          "date": "2023-10-20",
+          "event": "Okta publicly discloses that its support case-management system was breached using a stolen credential."
+        },
+        {
+          "date": "2023-11-03",
+          "event": "Okta publishes its root-cause analysis: a service account's credentials had been saved in an employee's personal Google account, the likely point of exposure. 134 customers were affected."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Compromission du système de gestion des dossiers de support d'Okta",
+      "summary": "Un acteur malveillant a utilisé l'identifiant volé d'un compte de service — exposé via le compte Google personnel d'un employé — pour accéder au système de gestion des dossiers de support client d'Okta, lisant des fichiers HAR contenant des jetons de session et permettant le détournement de session contre des clients dont 1Password, BeyondTrust et Cloudflare.",
+      "body": "Le **20 octobre 2023**, le fournisseur d'identité **Okta** a révélé qu'un attaquant avait accédé à son **système de gestion des dossiers de support client** à l'aide d'un identifiant volé. Comme ce système stockait des **fichiers HAR (HTTP Archive)** — des captures de diagnostic pouvant embarquer des **jetons de session et des cookies** actifs —, la compromission a donné à l'attaquant les moyens de **détourner des sessions Okta légitimes** des clients affectés. Plusieurs de ces clients, dont **1Password, BeyondTrust et Cloudflare**, ont détecté et signalé l'activité avant qu'Okta ne la confirme publiquement.\n\n## Ce qui s'est passé\n\nPour résoudre les problèmes des clients, le personnel de support d'Okta demande régulièrement aux clients de téléverser des **fichiers HAR** — des enregistrements du trafic du navigateur. Ces fichiers sont précieux pour reproduire les erreurs mais contiennent fréquemment des **cookies de session et des jetons bearer** qui, en cas de vol, permettent à un attaquant d'usurper l'identité de l'utilisateur authentifié sans mot de passe ni MFA.\n\nL'attaquant a accédé au système de gestion des dossiers de support d'Okta à l'aide des identifiants d'un **compte de service** autorisé à consulter et mettre à jour les dossiers de support. Entre le **28 septembre et le 17 octobre 2023**, il a lu des fichiers de support — dont des fichiers HAR — et extrait des jetons de session, utilisés pour **détourner les sessions Okta de cinq clients**.\n\n## Cause profonde\n\nDans son rapport d'analyse des causes profondes du **3 novembre 2023**, Okta a conclu qu'un employé s'était **connecté à son compte Google personnel** dans le navigateur Chrome d'un ordinateur portable géré par Okta. Le **nom d'utilisateur et le mot de passe du compte de service avaient été enregistrés dans ce compte Google personnel**. La voie d'exposition la plus probable était la compromission du compte Google personnel ou de l'appareil personnel de l'employé, d'où l'identifiant a été récolté puis réutilisé contre le système de support d'Okta.\n\n## Impact\n\n- Okta a d'abord signalé un petit nombre de clients affectés, puis révisé le total : **134 clients** (moins de 1 % de sa base) ont eu des fichiers consultés.\n- Des jetons de session issus de fichiers HAR ont été utilisés pour **détourner les sessions de 5 clients**.\n- **1Password** a signalé une activité suspecte le **29 septembre** ; **BeyondTrust** a détecté une attaque sur un compte administrateur Okta le **2 octobre** ; **Cloudflare** a détecté un accès par jeton à son instance Okta le **18 octobre**. Tous trois ont contenu l'activité sans compromission confirmée en aval des données clients.\n- Okta a révoqué les jetons de session intégrés, désactivé le compte de service compromis et renforcé les contrôles — notamment en liant les sessions administrateur à l'emplacement réseau et en désactivant la connexion par compte personnel sur les appareils gérés.\n\n## Pourquoi c'est important\n\nLa compromission du support d'Okta est un cas d'école de **concentration de la confiance dans la chaîne d'approvisionnement** : en tant que fournisseur d'identité sous-tendant l'authentification unique de milliers d'organisations, une compromission des propres outils de support d'Okta se répercute directement dans les environnements clients. Elle a mis en lumière deux défaillances récurrentes — **des jetons sensibles persistant dans les fichiers HAR de diagnostic** et **des identifiants d'entreprise fuyant via des comptes cloud personnels sur des appareils gérés**. L'incident a favorisé l'adoption généralisée de la **désinfection des fichiers HAR**, de durées de vie de jetons de session plus courtes, de la **liaison des sessions administrateur** et d'une séparation plus stricte entre identités professionnelles et personnelles sur les terminaux. Il a aussi confirmé que les défenseurs détectent fréquemment les compromissions de fournisseurs d'identité **avant le fournisseur lui-même** — ici, les clients ont donné l'alerte des semaines avant la divulgation publique.",
+      "timeline": [
+        {
+          "date": "2023-09-28",
+          "event": "Un acteur malveillant commence à accéder aux fichiers du système de gestion des dossiers de support client d'Okta à l'aide d'un identifiant de compte de service volé."
+        },
+        {
+          "date": "2023-09-29",
+          "event": "1Password détecte et signale une activité suspecte à Okta — le premier client à alerter sur l'intrusion."
+        },
+        {
+          "date": "2023-10-02",
+          "event": "BeyondTrust détecte une attaque sur un compte administrateur Okta interne après que l'acteur a utilisé un cookie de session dérobé d'un fichier HAR téléversé sur le support d'Okta."
+        },
+        {
+          "date": "2023-10-17",
+          "event": "L'accès de l'acteur malveillant au système de support prend fin ; la fenêtre d'intrusion s'étend du 28 septembre au 17 octobre."
+        },
+        {
+          "date": "2023-10-18",
+          "event": "Cloudflare détecte une attaque sur ses systèmes utilisant un jeton d'authentification compromis provenant du système de gestion des dossiers de support d'Okta."
+        },
+        {
+          "date": "2023-10-20",
+          "event": "Okta révèle publiquement que son système de gestion des dossiers de support a été compromis à l'aide d'un identifiant volé."
+        },
+        {
+          "date": "2023-11-03",
+          "event": "Okta publie son analyse des causes profondes : les identifiants d'un compte de service avaient été enregistrés dans le compte Google personnel d'un employé, point d'exposition probable. 134 clients ont été affectés."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2023-10-20T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:11.784Z",
+  "updatedAt": "2026-11-30T20:59:15.963Z"
 }

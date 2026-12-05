@@ -1,147 +1,102 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00827",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00827",
   "state": "published",
-  "lang": "en",
-  "title": "Microsoft says an Entra Connect Health API flaw was exploited to steal tenant metadata",
-  "summary": "Microsoft disclosed that a flaw in the Entra Connect Health API had been exploited to read tenant metadata and administrator contact details before it deployed a server-side fix in November 2026.",
-  "dates": {
-    "disclosed": "2026-11-20",
-    "occurred": "2026-07-23",
-    "confirmed": null,
-    "published": "2026-11-20T12:00:00.000Z",
-    "updated": "2026-11-30T21:01:05.165Z"
+  "source": {
+    "key": "cb:microsoft-entra-connect-health-2026-11-20",
+    "hash": "1cf265eda63298826555fc57d1abc77681fc53c66a593b22f9b35abfad068dfd"
   },
-  "claim": null,
+  "disclosedOn": "2026-11-20",
+  "occurredOn": "2026-07-23",
   "classification": {
-    "vector": "vulnerability-exploit",
-    "impact": "unknown",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "unknown",
+    "vector": "vulnerability-exploit",
     "responseStatus": "resolved"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.2,
-    "base": 1.2,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      },
-      {
-        "party": "organisations",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:1/OB:U/OS:1/SB:N/SS:0/H:P-PRI1+O-PRI1/AS:C/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "special",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "microsoft",
+    "entra",
+    "cloud",
+    "api"
+  ],
+  "rated": "PB:U/PS:1/OB:U/OS:1/SB:N/SS:0/H:P-PRI1+O-PRI1",
   "victim": {
-    "id": "ORG-03307",
     "name": "Microsoft",
-    "slug": "microsoft",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 47.6396,
+      "lng": -122.1283,
+      "city": "Redmond, Washington, USA"
+    }
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "parties": [
     {
-      "date": "2026-07-23",
-      "event": "A flaw is inadvertently introduced into the Entra Connect Health API."
-    },
-    {
-      "date": "2026-11-09",
-      "event": "Microsoft discovers the flaw."
-    },
-    {
-      "date": "2026-11-19",
-      "event": "Microsoft deploys a server-side fix; customers are told no patch is required on their part."
-    },
-    {
-      "date": "2026-11-20",
-      "event": "Microsoft's investigation confirms unauthorised reads of tenant metadata and the company begins notifying affected customers via Azure Service Health."
+      "role": "victim",
+      "ref": "ORG-03307",
+      "name": "Microsoft"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "microsoft-entra-connect-health-2026-11-20"
+  },
   "references": [
     "https://www.bleepingcomputer.com/news/security/microsoft-entra-connect-health-flaw-exploited-to-steal-tenant-data/",
     "https://cybersecuritynews.com/microsoft-entra-connect-health-flaw/",
     "https://www.techradar.com/pro/security/this-serious-microsoft-entra-flaw-could-have-let-hackers-infiltrate-any-user-so-patch-now"
   ],
-  "crosswalk": {
-    "cyberbreaches": "microsoft-entra-connect-health-2026-11-20"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Microsoft says an Entra Connect Health API flaw was exploited to steal tenant metadata",
+      "summary": "Microsoft disclosed that a flaw in the Entra Connect Health API had been exploited to read tenant metadata and administrator contact details before it deployed a server-side fix in November 2026.",
+      "body": "On **20 November 2026**, **Microsoft** disclosed that a flaw in the **Entra Connect Health API** had been exploited to read **tenant metadata** and administrator contact details from an unknown number of organisations. The company said it had deployed a **server-side fix on 19 November 2026** and that customers did not need to install a patch of their own.\n\nAccording to Microsoft, the flaw was **inadvertently introduced on 23 July 2026** and **discovered on 9 November 2026**; the following day, 20 November, investigators confirmed that unauthorised parties had read tenant data before the fix was applied. Microsoft has not said who exploited the flaw, when the activity began, or how many tenants were affected.\n\n## What was exposed — and what was not\n\nThe data read through the flaw was **read-only and limited to metadata**, Microsoft said. It included each affected tenant's **ID, display name, initial domain, country code, regional scope and Entra license tier**, along with configuration details such as whether directory synchronisation was enabled and when it last ran, plus **administrator and technical contact email addresses**. Microsoft stated that **passwords, password hashes, authentication tokens, valid cryptographic keys, on-premises Active Directory topology and Azure subscription details were not exposed**, and that attackers did not gain access to mailboxes or email content. The flaw could in principle have allowed changes to monitoring settings, but Microsoft said it found no evidence of any.\n\n## A social-engineering risk, not a credential leak\n\nBecause no credentials or keys were taken, the main residual risk is **social engineering**. Knowing who administers a tenant, its domain and its licensing posture can make a fraudulent \"help desk\" call or a targeted phishing message considerably more convincing — the same playbook seen in recent helpdesk-impersonation and subscription-bombing campaigns against Microsoft customers. Microsoft urged administrators to confirm their technical contact details, require phishing-resistant multi-factor authentication for privileged accounts, and review Entra audit and sign-in logs for unusual activity. At disclosure, the company had not published a CVE identifier for the issue. With the underlying flaw patched in Microsoft's cloud and the scope of exposure assessed, the incident was treated as resolved on the vendor side.",
+      "timeline": [
+        {
+          "date": "2026-07-23",
+          "event": "A flaw is inadvertently introduced into the Entra Connect Health API."
+        },
+        {
+          "date": "2026-11-09",
+          "event": "Microsoft discovers the flaw."
+        },
+        {
+          "date": "2026-11-19",
+          "event": "Microsoft deploys a server-side fix; customers are told no patch is required on their part."
+        },
+        {
+          "date": "2026-11-20",
+          "event": "Microsoft's investigation confirms unauthorised reads of tenant metadata and the company begins notifying affected customers via Azure Service Health."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Microsoft indique qu'une faille de l'API Entra Connect Health a été exploitée pour voler des métadonnées de locataires",
+      "summary": "Microsoft a révélé qu'une faille de l'API Entra Connect Health avait été exploitée pour lire des métadonnées de locataires et des coordonnées d'administrateurs avant un correctif déployé en novembre 2026.",
+      "body": "Le **20 novembre 2026**, **Microsoft** a révélé qu'une faille de l'**API Entra Connect Health** avait été exploitée pour lire les **métadonnées de locataires** et les coordonnées d'administrateurs d'un nombre indéterminé d'organisations. L'entreprise a indiqué avoir déployé un **correctif côté serveur le 19 novembre 2026** et que les clients n'avaient pas à installer de correctif de leur côté.\n\nSelon Microsoft, la faille a été **introduite par inadvertance le 23 juillet 2026** et **découverte le 9 novembre 2026** ; le lendemain, 20 novembre, les enquêteurs ont confirmé que des tiers non autorisés avaient lu des données de locataires avant l'application du correctif. Microsoft n'a pas indiqué qui avait exploité la faille, quand l'activité avait commencé, ni combien de locataires avaient été touchés.\n\n## Ce qui a été exposé — et ce qui ne l'a pas été\n\nLes données lues via la faille étaient **en lecture seule et limitées à des métadonnées**, a précisé Microsoft. Elles comprenaient, pour chaque locataire concerné, son **identifiant, son nom d'affichage, son domaine initial, son code pays, sa portée régionale et son niveau de licence Entra**, ainsi que des détails de configuration tels que l'activation ou non de la synchronisation d'annuaire et sa dernière exécution, de même que les **adresses e-mail des contacts administratifs et techniques**. Microsoft a déclaré que les **mots de passe, les empreintes de mots de passe, les jetons d'authentification, les clés cryptographiques valides, la topologie Active Directory sur site et les détails d'abonnement Azure n'avaient pas été exposés**, et que les attaquants n'avaient pas accédé aux boîtes aux lettres ni au contenu des e-mails. La faille aurait en principe pu permettre de modifier les paramètres de surveillance, mais Microsoft a indiqué n'en avoir trouvé aucune preuve.\n\n## Un risque d'ingénierie sociale, pas une fuite d'identifiants\n\nAucun identifiant ni clé n'ayant été dérobé, le principal risque résiduel est l'**ingénierie sociale**. Savoir qui administre un locataire, connaître son domaine et sa configuration de licences peut rendre un faux appel du « support » ou un message d'hameçonnage ciblé nettement plus crédible — le même scénario que celui observé lors des récentes campagnes d'usurpation de support et de « subscription bombing » visant les clients de Microsoft. Microsoft a invité les administrateurs à vérifier leurs coordonnées techniques, à exiger une authentification multifacteur résistante à l'hameçonnage pour les comptes privilégiés et à examiner les journaux d'audit et de connexion Entra à la recherche d'activités inhabituelles. Au moment de la divulgation, l'entreprise n'avait pas publié d'identifiant CVE pour cette faille. La faille sous-jacente étant corrigée dans le cloud de Microsoft et l'étendue de l'exposition évaluée, l'incident a été considéré comme résolu du côté de l'éditeur.",
+      "timeline": [
+        {
+          "date": "2026-07-23",
+          "event": "Une faille est introduite par inadvertance dans l'API Entra Connect Health."
+        },
+        {
+          "date": "2026-11-09",
+          "event": "Microsoft découvre la faille."
+        },
+        {
+          "date": "2026-11-19",
+          "event": "Microsoft déploie un correctif côté serveur ; les clients sont informés qu'aucune intervention de leur part n'est nécessaire."
+        },
+        {
+          "date": "2026-11-20",
+          "event": "L'enquête de Microsoft confirme des lectures non autorisées de métadonnées de locataires et l'entreprise commence à notifier les clients concernés via Azure Service Health."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-11-20T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:27.042Z",
+  "updatedAt": "2026-11-30T21:01:05.165Z"
 }

@@ -1,124 +1,55 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00726",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00726",
   "state": "published",
-  "lang": "en",
-  "title": "DriveWealth breach exposes data of Revolut, Stake and Hatch brokerage customers",
-  "summary": "US brokerage DriveWealth said a social-engineering attack exposed historic personal data of fintech customers, including Revolut, Stake and Hatch users who once traded US stocks through it.",
-  "dates": {
-    "disclosed": "2026-09-24",
-    "occurred": "2026-09-04",
-    "confirmed": "2026-09-30",
-    "published": "2026-09-24T12:00:00.000Z",
-    "updated": "2026-11-28T11:04:43.082Z"
+  "source": {
+    "key": "cb:drivewealth-2026-09-24",
+    "hash": "973c43198eb5047d9503c2807f50c9d073ae82f8eb5a6bbfad3b7271f0179b09"
   },
-  "claim": null,
+  "disclosedOn": "2026-09-24",
+  "occurredOn": "2026-09-04",
+  "confirmedOn": "2026-09-30",
+  "claim": {
+    "victimResponse": "confirmed",
+    "responseOn": "2026-09-30",
+    "responseSource": "https://oag.ca.gov/privacy/databreach/list",
+    "checkedOn": "2026-11-28"
+  },
   "classification": {
-    "vector": "social-engineering",
+    "confidence": "confirmed",
     "impact": "data-theft",
-    "motive": "unknown",
+    "vector": "social-engineering",
+    "responseStatus": "contained",
     "causes": [
       "ICE-302"
-    ],
-    "confidence": "confirmed",
-    "actorType": "unknown",
-    "responseStatus": "contained"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.4,
-    "base": 1.4,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 0.9,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      },
-      {
-        "party": "organisations",
-        "kind": "TRU",
-        "severity": 1
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "O"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:1/OB:M/OS:1/SB:N/SS:0/H:P-PRI1+O-TRU1/AS:C/AC:O"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "basic",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "data-breach",
+    "social-engineering",
+    "third-party",
+    "fintech",
+    "brokerage"
+  ],
+  "rated": "PB:U/PS:1/OB:M/OS:1/SB:N/SS:0/H:P-PRI1+O-TRU1",
   "victim": {
-    "id": "ORG-03459",
-    "name": "DriveWealth",
-    "slug": "drivewealth",
-    "sectors": [
-      "finance"
-    ],
-    "naics": [
-      "52"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "name": "DriveWealth"
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "parties": [
     {
-      "date": "2026-09-04",
-      "event": "Unauthorized access to DriveWealth's network begins, continuing into 5 September."
-    },
-    {
-      "date": "2026-09-24",
-      "event": "DriveWealth confirms the breach and affected fintechs, including Revolut, begin notifying customers whose historic data was exposed."
+      "role": "victim",
+      "ref": "ORG-03459",
+      "name": "DriveWealth"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "drivewealth-2026-09-24"
+  },
   "references": [
     "https://www.theregister.com/cyber-crime/2026/09/25/another-week-another-data-breach-for-revolut-customers/5299092",
     "https://financefeeds.com/drivewealth-blames-social-engineering-campaign-for-revolut-customer-data-breach/",
@@ -127,20 +58,39 @@
     "https://oag.ca.gov/privacy/databreach/list",
     "https://data.wa.gov/Consumer-Protection/Data-Breach-Notifications-Affecting-Washington-Res/sb4j-ca4h"
   ],
-  "crosswalk": {
-    "cyberbreaches": "drivewealth-2026-09-24"
-  },
-  "veris": {
-    "action": [
-      "social"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "DriveWealth breach exposes data of Revolut, Stake and Hatch brokerage customers",
+      "summary": "US brokerage DriveWealth said a social-engineering attack exposed historic personal data of fintech customers, including Revolut, Stake and Hatch users who once traded US stocks through it.",
+      "body": "On **24 September 2026**, US brokerage **DriveWealth** confirmed that a **social-engineering attack** had exposed historic personal data belonging to customers of fintech platforms that had used its embedded-investing infrastructure — among them **Revolut**, Australia's **Stake**, and New Zealand's **Hatch**. The intrusion into DriveWealth's network took place on **4 and 5 September 2026**; the company blamed a \"sophisticated social engineering campaign\" by unknown third parties rather than a technical exploit.\n\nFor Revolut customers, the data potentially at risk included **names, email addresses, phone numbers, postal addresses, employment details and part of a DriveWealth account number**. DriveWealth said it found no unauthorized trades, transfers, withdrawals or account-balance changes, and that no passwords, passcodes, card details or identity documents were compromised. Neither DriveWealth nor the affected fintechs disclosed a total number of impacted customers.\n\n## Historic data caught in the net\n\nRevolut used DriveWealth to support US stock trading for its customers, and the exposed records dated from the period when those customers held accounts directly with the broker — Revolut said it had transitioned users away from DriveWealth between December 2023 and June 2025. DriveWealth said regulatory record-retention requirements obliged it to keep the data even after the business relationship ended, which is why information on former users remained in its systems to be stolen.\n\n## Why it matters\n\nThe incident was the **second data-security episode to hit Revolut customers in September 2026 alone**, following an earlier case in which criminals abused a legitimate government agency's email domain to submit fraudulent data requests. Together they illustrate a recurring weakness of the embedded-finance model: a fintech's customers can be exposed through a back-end partner they never chose and may not even know exists. Because the stolen fields are exactly what attackers need for convincing phishing and impersonation, notified customers were urged to treat unexpected messages with caution. With access blocked and no financial loss reported, the incident's status was recorded as **contained**.",
+      "timeline": [
+        {
+          "date": "2026-09-04",
+          "event": "Unauthorized access to DriveWealth's network begins, continuing into 5 September."
+        },
+        {
+          "date": "2026-09-24",
+          "event": "DriveWealth confirms the breach and affected fintechs, including Revolut, begin notifying customers whose historic data was exposed."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Une brèche chez DriveWealth expose les données de clients de courtage de Revolut, Stake et Hatch",
+      "summary": "Le courtier américain DriveWealth a indiqué qu'une attaque par ingénierie sociale a exposé des données personnelles historiques de clients fintech de Revolut, Stake et Hatch.",
+      "body": "Le **24 septembre 2026**, le courtier américain **DriveWealth** a confirmé qu'une **attaque par ingénierie sociale** avait exposé des données personnelles historiques de clients de plateformes fintech ayant utilisé son infrastructure d'investissement intégrée — parmi lesquelles **Revolut**, l'australienne **Stake** et la néo-zélandaise **Hatch**. L'intrusion dans le réseau de DriveWealth a eu lieu les **4 et 5 septembre 2026** ; l'entreprise a imputé l'incident à une « campagne d'ingénierie sociale sophistiquée » menée par des tiers inconnus, plutôt qu'à une faille technique.\n\nPour les clients de Revolut, les données potentiellement exposées comprenaient les **noms, adresses e-mail, numéros de téléphone, adresses postales, informations professionnelles et une partie d'un numéro de compte DriveWealth**. DriveWealth a indiqué n'avoir constaté aucune transaction, aucun transfert, aucun retrait ni aucune modification de solde non autorisés, et qu'aucun mot de passe, code d'accès, donnée de carte ou document d'identité n'avait été compromis. Ni DriveWealth ni les fintechs concernées n'ont communiqué de nombre total de clients touchés.\n\n## Des données historiques prises dans les filets\n\nRevolut utilisait DriveWealth pour permettre à ses clients de négocier des actions américaines, et les dossiers exposés dataient de la période où ces clients détenaient des comptes directement chez le courtier — Revolut a indiqué avoir migré ses utilisateurs hors de DriveWealth entre décembre 2023 et juin 2025. DriveWealth a précisé que des obligations réglementaires de conservation l'avaient contraint à garder ces données même après la fin de la relation commerciale, raison pour laquelle des informations sur d'anciens utilisateurs subsistaient dans ses systèmes et ont pu être dérobées.\n\n## Pourquoi c'est important\n\nL'incident constitue le **deuxième épisode de sécurité des données touchant les clients de Revolut au seul mois de septembre 2026**, après une première affaire où des criminels avaient détourné le domaine de messagerie d'une véritable agence gouvernementale pour soumettre de fausses demandes de données. Ensemble, ils illustrent une faiblesse récurrente du modèle de la finance intégrée : les clients d'une fintech peuvent être exposés via un partenaire d'arrière-plan qu'ils n'ont pas choisi et dont ils ignorent parfois l'existence. Comme les champs dérobés sont précisément ceux dont les attaquants ont besoin pour des campagnes d'hameçonnage et d'usurpation convaincantes, les clients notifiés ont été invités à se méfier des messages inattendus. L'accès ayant été bloqué et aucune perte financière n'ayant été signalée, le statut de l'incident a été enregistré comme **contenu**.",
+      "timeline": [
+        {
+          "date": "2026-09-04",
+          "event": "L'accès non autorisé au réseau de DriveWealth débute et se poursuit le 5 septembre."
+        },
+        {
+          "date": "2026-09-24",
+          "event": "DriveWealth confirme la brèche et les fintechs concernées, dont Revolut, commencent à prévenir les clients dont les données historiques ont été exposées."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-09-24T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:23.397Z",
+  "updatedAt": "2026-11-28T11:04:43.082Z"
 }

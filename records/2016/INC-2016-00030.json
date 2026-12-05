@@ -1,129 +1,54 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2016-00030",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2016-00030",
   "state": "published",
-  "lang": "en",
-  "title": "Mexican voter database exposure (Mexico, 2016)",
-  "summary": "A misconfigured MongoDB database left the full Mexican national voter roll — 93.4 million records including names, addresses, birthdates and national ID numbers — publicly accessible on Amazon's cloud with no password, for months.",
-  "dates": {
-    "disclosed": "2016-04-14",
-    "occurred": "2015-09-01",
-    "confirmed": null,
-    "published": "2016-04-14T12:00:00.000Z",
-    "updated": "2026-11-30T20:58:46.459Z"
+  "source": {
+    "key": "cb:mexican-voter-database-2016",
+    "hash": "40261735a96338da557aeb285d72a55d5d52d274b7ad6405afbabf4f8ee3525e"
   },
-  "claim": null,
+  "disclosedOn": "2016-04-14",
+  "occurredOn": "2015-09-01",
   "classification": {
-    "vector": "unknown",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "impact": "data-theft",
     "responseStatus": "resolved"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 3.8,
-    "base": 4.2,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 3.8,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 2
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:V/PS:2/OB:L/OS:U/SB:N/SS:0/H:P-PRI2/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "financial",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00256",
-    "name": "Instituto Nacional Electoral (INE) — Mexican voter registry",
-    "slug": "instituto-nacional-electoral-ine-mexican-voter-registry",
-    "sectors": [
-      "public-administration"
-    ],
-    "naics": [
-      "92"
-    ],
-    "countries": [
-      "MX"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "MX"
+  ],
+  "tags": [
+    "data-exposure",
+    "misconfiguration",
+    "mongodb",
+    "voter-data",
+    "cloud",
+    "mexico"
+  ],
+  "figures": {
     "recordsAffected": 93400000,
-    "peopleAffected": 93400000,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "peopleAffected": 93400000
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:V/PS:2/OB:L/OS:U/SB:N/SS:0/H:P-PRI2",
+  "victim": {
+    "name": "Instituto Nacional Electoral (INE) — Mexican voter registry",
+    "hq": {
+      "lat": 19.3656,
+      "lng": -99.1872,
+      "city": "Mexico City, Mexico"
+    }
+  },
+  "parties": [
     {
-      "date": "2015-09",
-      "event": "The MongoDB instance hosting the Mexican voter roll is configured for public access on Amazon AWS, with no authentication required."
-    },
-    {
-      "date": "2016-04-14",
-      "event": "Researcher Chris Vickery discovers the 132 GB database open on the internet via Shodan and the default MongoDB port 27017."
-    },
-    {
-      "date": "2016-04-15",
-      "event": "Vickery reports the exposure to U.S. authorities, the Mexican Embassy, the INE and Amazon, but the database initially stays online."
-    },
-    {
-      "date": "2016-04-22",
-      "event": "After escalation, the database is taken offline; Mexico's INE confirms the records are authentic and opens an investigation."
-    },
-    {
-      "date": "2016-04-25",
-      "event": "The INE pursues legal action over the unauthorised extraction of voter data, which is classified as strictly confidential under Mexican law."
+      "role": "victim",
+      "ref": "ORG-00256",
+      "name": "Instituto Nacional Electoral (INE) — Mexican voter registry"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "mexican-voter-database-2016"
+  },
   "references": [
     "https://www.helpnetsecurity.com/2016/04/25/info-93-million-mexican-voters-leaked/",
     "https://databreaches.net/2016/04/22/personal-info-of-93-4-million-mexicans-exposed-on-amazon/",
@@ -131,20 +56,63 @@
     "https://www.theregister.com/2016/04/25/mexico_voter_data_breach/",
     "https://www.informationweek.com/cloud/infrastructure-as-a-service/93-million-mexican-voter-database-exposed-on-amazon-cloud/d/d-id/1325259"
   ],
-  "crosswalk": {
-    "cyberbreaches": "mexican-voter-database-2016"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Mexican voter database exposure (Mexico, 2016)",
+      "summary": "A misconfigured MongoDB database left the full Mexican national voter roll — 93.4 million records including names, addresses, birthdates and national ID numbers — publicly accessible on Amazon's cloud with no password, for months.",
+      "body": "In **April 2016**, security researcher **Chris Vickery** discovered that the **entire Mexican national voter registry** — **93.4 million records** — had been sitting on a **publicly accessible, password-free MongoDB database** hosted on **Amazon AWS** for months. It was, at the time, one of the largest exposures of government-held citizen data anywhere in the world.\n\n## What happened\n\nThe **132 GB** database was configured for **public access with no authentication of any kind** — anyone who knew the IP address could connect and read the full contents. Vickery located it using the **Shodan** search engine, which indexes internet-connected systems, by scanning for MongoDB's default port **27017**. Records had reportedly been exposed since **September 2015**.\n\nEach record corresponded to a registered Mexican voter and included the **full name, home address, date of birth, and national identification (credencial / CURP-linked) numbers** — precisely the data used for in-person voter identification. Mexico's electoral authority, the **Instituto Nacional Electoral (INE)**, later confirmed the records were authentic.\n\n## Impact\n\n- **93.4 million** voter records — effectively the entire adult electorate — were exposed.\n- The data included home addresses, a particularly sensitive detail in a country with serious concerns about **kidnapping, extortion and cartel violence**.\n- Under Mexican law, voter-roll data is **strictly confidential**, and its unauthorised extraction can carry penalties of **up to 12 years in prison**, making the exposure a potential criminal matter, not merely a privacy lapse.\n\n## Why it matters\n\nThe case is a defining example of **cloud-misconfiguration risk** applied to a **national-scale government dataset**. No firewall was breached and no malware was used — the entire electorate's personal data was exposed by a single insecure default. It intensified scrutiny of how third parties and political actors obtain copies of the voter roll, of weak controls on government data shared with vendors, and of the broader wave of **open-MongoDB exposures** that defined the mid-2010s, prompting database vendors to ship secure-by-default configurations.",
+      "timeline": [
+        {
+          "date": "2015-09",
+          "event": "The MongoDB instance hosting the Mexican voter roll is configured for public access on Amazon AWS, with no authentication required."
+        },
+        {
+          "date": "2016-04-14",
+          "event": "Researcher Chris Vickery discovers the 132 GB database open on the internet via Shodan and the default MongoDB port 27017."
+        },
+        {
+          "date": "2016-04-15",
+          "event": "Vickery reports the exposure to U.S. authorities, the Mexican Embassy, the INE and Amazon, but the database initially stays online."
+        },
+        {
+          "date": "2016-04-22",
+          "event": "After escalation, the database is taken offline; Mexico's INE confirms the records are authentic and opens an investigation."
+        },
+        {
+          "date": "2016-04-25",
+          "event": "The INE pursues legal action over the unauthorised extraction of voter data, which is classified as strictly confidential under Mexican law."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Exposition du fichier électoral mexicain (Mexique, 2016)",
+      "summary": "Une base de données MongoDB mal configurée a laissé l'intégralité du fichier électoral national mexicain — 93,4 millions d'enregistrements comprenant noms, adresses, dates de naissance et numéros d'identité nationale — accessible publiquement sur le cloud d'Amazon, sans mot de passe, pendant des mois.",
+      "body": "En **avril 2016**, le chercheur en sécurité **Chris Vickery** a découvert que **l'intégralité du registre électoral national mexicain** — **93,4 millions d'enregistrements** — était exposée sur une **base de données MongoDB accessible publiquement et sans mot de passe**, hébergée sur **Amazon AWS**, depuis des mois. C'était alors l'une des plus vastes expositions de données citoyennes détenues par un gouvernement, où que ce soit dans le monde.\n\n## Ce qui s'est passé\n\nLa base de **132 Go** était configurée en **accès public sans aucune authentification** — quiconque connaissait l'adresse IP pouvait se connecter et lire l'intégralité du contenu. Vickery l'a localisée à l'aide du moteur de recherche **Shodan**, qui indexe les systèmes connectés à Internet, en balayant le port MongoDB par défaut **27017**. Les enregistrements auraient été exposés depuis **septembre 2015**.\n\nChaque enregistrement correspondait à un électeur mexicain inscrit et comprenait le **nom complet, l'adresse du domicile, la date de naissance et les numéros d'identité nationale (credencial / liés au CURP)** — précisément les données utilisées pour l'identification des électeurs en personne. L'autorité électorale du Mexique, l'**Instituto Nacional Electoral (INE)**, a confirmé par la suite l'authenticité des enregistrements.\n\n## Impact\n\n- **93,4 millions** d'enregistrements électoraux — soit la quasi-totalité de l'électorat adulte — ont été exposés.\n- Les données incluaient les adresses des domiciles, un détail particulièrement sensible dans un pays confronté à de graves préoccupations liées aux **enlèvements, à l'extorsion et à la violence des cartels**.\n- Selon la loi mexicaine, les données du fichier électoral sont **strictement confidentielles**, et leur extraction non autorisée peut entraîner des peines pouvant aller **jusqu'à 12 ans de prison**, faisant de cette exposition une affaire potentiellement pénale, et non une simple négligence en matière de vie privée.\n\n## Pourquoi c'est important\n\nCe cas est un exemple emblématique du **risque de mauvaise configuration cloud** appliqué à un **jeu de données gouvernemental d'échelle nationale**. Aucun pare-feu n'a été franchi et aucun logiciel malveillant n'a été utilisé — les données personnelles de tout un électorat ont été exposées par un seul réglage par défaut non sécurisé. L'affaire a renforcé l'examen de la manière dont des tiers et des acteurs politiques obtiennent des copies du fichier électoral, des contrôles insuffisants sur les données gouvernementales partagées avec des prestataires, et de la vague plus large d'**expositions de MongoDB ouverts** qui a marqué le milieu des années 2010, incitant les éditeurs de bases de données à livrer des configurations sécurisées par défaut.",
+      "timeline": [
+        {
+          "date": "2015-09",
+          "event": "L'instance MongoDB hébergeant le fichier électoral mexicain est configurée en accès public sur Amazon AWS, sans authentification requise."
+        },
+        {
+          "date": "2016-04-14",
+          "event": "Le chercheur Chris Vickery découvre la base de 132 Go ouverte sur Internet via Shodan et le port MongoDB par défaut 27017."
+        },
+        {
+          "date": "2016-04-15",
+          "event": "Vickery signale l'exposition aux autorités américaines, à l'ambassade du Mexique, à l'INE et à Amazon, mais la base reste d'abord en ligne."
+        },
+        {
+          "date": "2016-04-22",
+          "event": "Après escalade, la base est mise hors ligne ; l'INE du Mexique confirme l'authenticité des enregistrements et ouvre une enquête."
+        },
+        {
+          "date": "2016-04-25",
+          "event": "L'INE engage des poursuites pour l'extraction non autorisée des données électorales, classées strictement confidentielles par la loi mexicaine."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2016-04-14T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:25:57.175Z",
+  "updatedAt": "2026-11-30T20:58:46.459Z"
 }

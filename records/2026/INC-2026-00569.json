@@ -1,138 +1,85 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00569",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00569",
   "state": "published",
-  "lang": "en",
-  "title": "Cisco SD-WAN Manager zero-day exploited in the wild (CVE-2026-20245)",
-  "summary": "Cisco warned that an unpatched high-severity zero-day in Catalyst SD-WAN Manager (CVE-2026-20245) was being actively exploited to execute arbitrary commands and escalate to root, after Mandiant reported a limited number of real-world attacks.",
-  "dates": {
-    "disclosed": "2026-06-05",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2026-06-05T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:54.638Z"
+  "source": {
+    "key": "cb:cisco-sd-wan-manager-2026-06-05",
+    "hash": "004ece4ad149bb25dba32c4f2a7899cdb3b17d3af434fb32fccca7f259538757"
   },
-  "claim": null,
+  "disclosedOn": "2026-06-05",
   "classification": {
-    "vector": "zero-day",
-    "impact": "unknown",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "unknown",
+    "vector": "zero-day",
     "responseStatus": "ongoing"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.4,
-    "base": 1.4,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 1.4,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "SEC",
-        "severity": 2
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:U/OS:2/SB:U/SS:U/H:O-SEC2/AS:C/AC:U"
-  },
-  "harm": {
-    "data": null,
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "zero-day",
+    "cisco",
+    "sd-wan",
+    "privilege-escalation",
+    "vulnerability"
+  ],
+  "rated": "PB:U/PS:U/OB:U/OS:2/SB:U/SS:U/H:O-SEC2",
   "victim": {
-    "id": "ORG-03306",
-    "name": "Cisco Catalyst SD-WAN Manager",
-    "slug": "cisco-catalyst-sd-wan-manager",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "name": "Cisco Catalyst SD-WAN Manager"
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [
+  "parties": [
     {
+      "role": "victim",
+      "ref": "ORG-03306",
+      "name": "Cisco Catalyst SD-WAN Manager"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/cisco-catalyst-sd-wan-manager",
       "name": "Cisco Catalyst SD-WAN Manager",
-      "slug": "cisco-catalyst-sd-wan-manager"
+      "enriched": true
     }
   ],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [
-    "CVE-2026-20245"
-  ],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "cves": [
     {
-      "date": "2026-06-05",
-      "event": "Cisco discloses CVE-2026-20245, confirms active exploitation, and notes no patch is yet available."
+      "id": "CVE-2026-20245"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "cisco-sd-wan-manager-2026-06-05"
+  },
   "references": [
     "https://www.bleepingcomputer.com/news/security/new-cisco-sd-wan-flaw-exploited-in-zero-day-attacks-to-gain-root/",
     "https://www.securityweek.com/cisco-warns-of-7th-sd-wan-zero-day-exploited-in-2026/",
     "https://www.theregister.com/security/2026/06/05/yet-another-cisco-sd-wan-0-day-under-attack-and-no-patch-in-sight/5251855",
     "https://www.cybersecuritydive.com/news/cisco-zero-day-flaw-sd-wan-exploited/822138/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "cisco-sd-wan-manager-2026-06-05"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Cisco SD-WAN Manager zero-day exploited in the wild (CVE-2026-20245)",
+      "summary": "Cisco warned that an unpatched high-severity zero-day in Catalyst SD-WAN Manager (CVE-2026-20245) was being actively exploited to execute arbitrary commands and escalate to root, after Mandiant reported a limited number of real-world attacks.",
+      "body": "On **5 June 2026**, **Cisco** warned that an unpatched, high-severity zero-day in its **Catalyst SD-WAN Manager** — tracked as **CVE-2026-20245** — was being actively exploited in the wild. The flaw stems from insufficient validation of user-supplied input and lets an attacker upload a crafted file to perform command injection and execute arbitrary commands as **root**.\n\n## What happened\n\nCisco's Product Security Incident Response Team (PSIRT) said it became aware of exploitation after Google Cloud's **Mandiant** reported the issue, confirming a limited number of cases in which the flaw was abused to push a configuration change to edge devices. To exploit the vulnerability, an attacker first needs `netadmin` privileges on the targeted system — obtainable with compromised credentials or by chaining other SD-WAN flaws such as CVE-2026-20182 or CVE-2026-20127.\n\nThe vulnerability affects all deployment types, including on-premises, Cisco SD-WAN Cloud-Pro, Cisco-managed cloud, and the FedRAMP-authorised SD-WAN for Government. At disclosure, Cisco had not released a patch for CVE-2026-20245 and advised customers to move to the software fixed for CVE-2026-20182.\n\n## Why it matters\n\nSD-WAN managers sit at the control plane of enterprise networks, orchestrating configuration for fleets of edge devices. Root code execution there turns a single compromised management console into leverage over an entire network's routing — and this marks one of a string of SD-WAN zero-days Cisco has had to address in 2026, several exploited before any fix was available.",
+      "timeline": [
+        {
+          "date": "2026-06-05",
+          "event": "Cisco discloses CVE-2026-20245, confirms active exploitation, and notes no patch is yet available."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Faille zero-day de Cisco SD-WAN Manager exploitée (CVE-2026-20245)",
+      "summary": "Cisco a alerté sur une faille zero-day non corrigée et de haute gravité dans Catalyst SD-WAN Manager (CVE-2026-20245), activement exploitée pour exécuter des commandes arbitraires et obtenir les privilèges root, après que Mandiant a signalé un nombre limité d'attaques réelles.",
+      "body": "Le **5 juin 2026**, **Cisco** a alerté sur une faille zero-day non corrigée et de haute gravité dans son **Catalyst SD-WAN Manager** — référencée **CVE-2026-20245** — activement exploitée dans la nature. La faille provient d'une validation insuffisante des entrées fournies par l'utilisateur et permet à un attaquant de téléverser un fichier malveillant pour effectuer une injection de commandes et exécuter des commandes arbitraires en tant que **root**.\n\n## Ce qui s'est passé\n\nL'équipe d'intervention de sécurité produit (PSIRT) de Cisco a indiqué avoir eu connaissance de l'exploitation après un signalement de **Mandiant** (Google Cloud), confirmant un nombre limité de cas où la faille a été exploitée pour pousser une modification de configuration vers des équipements de bordure. Pour exploiter la vulnérabilité, un attaquant doit d'abord disposer des privilèges `netadmin` sur le système ciblé — obtenus avec des identifiants compromis ou en enchaînant d'autres failles SD-WAN telles que CVE-2026-20182 ou CVE-2026-20127.\n\nLa vulnérabilité affecte tous les types de déploiement, y compris sur site, Cisco SD-WAN Cloud-Pro, le cloud géré par Cisco et le SD-WAN for Government homologué FedRAMP. Au moment de la divulgation, Cisco n'avait pas publié de correctif pour CVE-2026-20245 et conseillait aux clients de migrer vers la version corrigée pour CVE-2026-20182.\n\n## Pourquoi c'est important\n\nLes gestionnaires SD-WAN se situent au cœur du plan de contrôle des réseaux d'entreprise, orchestrant la configuration de flottes d'équipements de bordure. Une exécution de code en tant que root à cet endroit transforme une seule console de gestion compromise en levier sur tout le routage d'un réseau — et il s'agit de l'une d'une série de failles zero-day SD-WAN que Cisco a dû traiter en 2026, plusieurs exploitées avant tout correctif.",
+      "timeline": [
+        {
+          "date": "2026-06-05",
+          "event": "Cisco divulgue CVE-2026-20245, confirme une exploitation active et précise qu'aucun correctif n'est encore disponible."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-06-05T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:20.409Z",
+  "updatedAt": "2026-11-30T21:00:54.638Z"
 }

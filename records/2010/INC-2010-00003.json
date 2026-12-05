@@ -1,222 +1,190 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2010-00003",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2010-00003",
   "state": "published",
-  "lang": "en",
-  "title": "Stuxnet (Operation Olympic Games)",
-  "summary": "U.S. and Israeli intelligence services jointly developed and deployed Stuxnet — the first widely-known cyber weapon to cause physical damage. The worm targeted Iran's Natanz uranium enrichment facility and destroyed approximately 1,000 IR-1 centrifuges over 2009–2010.",
-  "dates": {
-    "disclosed": "2010-06-17",
-    "occurred": "2009-01-01",
-    "confirmed": null,
-    "published": "2010-06-17T12:00:00.000Z",
-    "updated": "2026-11-30T20:58:34.902Z"
+  "source": {
+    "key": "cb:stuxnet-2010",
+    "hash": "52bcc8dfe256ca79fea21ce1ffd8a1ebe65500e5cf04d3629b8dd6070dce9eae"
   },
-  "claim": null,
+  "disclosedOn": "2010-06-17",
+  "occurredOn": "2009-01-01",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "destruction",
     "motive": "sabotage",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "unknown",
     "responseStatus": "resolved"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 5.9,
-    "base": 6.5,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 2.1,
-      "society": 5.6
-    },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 3
-      },
-      {
-        "party": "organisations",
-        "kind": "PRO",
-        "severity": 3
-      },
-      {
-        "party": "society",
-        "kind": "SEC",
-        "severity": 3
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U",
-      "CO": "8"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:N/PS:0/OB:L/OS:3/SB:H/SS:3/H:O-FUN3+O-PRO3+S-SEC3/AS:R/AC:U/CO:8"
+  "sectors": [
+    "utilities",
+    "manufacturing",
+    "public-administration"
+  ],
+  "countries": [
+    "IR"
+  ],
+  "tags": [
+    "stuxnet",
+    "cyber-weapon",
+    "iran",
+    "natanz",
+    "ics",
+    "scada",
+    "olympic-games"
+  ],
+  "figures": {
+    "lossUsd": 100000000
   },
-  "harm": {
-    "data": null,
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": "destroyed",
-    "disrupted": true,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "rated": "PB:N/PS:0/OB:L/OS:3/SB:H/SS:3/H:O-FUN3+O-PRO3+S-SEC3",
   "victim": {
-    "id": "ORG-00011",
     "name": "Natanz uranium enrichment facility",
-    "slug": "natanz-uranium-enrichment-facility",
-    "sectors": [
-      "utilities",
-      "manufacturing",
-      "public-administration"
-    ],
-    "naics": [
-      "22",
-      "31-33",
-      "92"
-    ],
-    "countries": [
-      "IR"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 33.7222,
+      "lng": 51.7264,
+      "city": "Natanz, Iran"
+    }
   },
-  "actors": [
+  "actorNames": [
+    "Equation Group",
+    "Unit 8200"
+  ],
+  "parties": [
     {
-      "id": "ACT-00536",
-      "name": "Equation Group",
-      "slug": "equation-group",
-      "aliases": [
-        "Tilded Team",
-        "EQGRP"
-      ],
-      "externalIds": {
-        "misp": "7036fb3d-86b7-4d9c-bc66-1e1ead8b7840",
-        "mitre": "G0020",
-        "malpedia": "Equation Group"
-      }
+      "role": "victim",
+      "ref": "ORG-00011",
+      "name": "Natanz uranium enrichment facility"
     },
     {
-      "id": "ACT-01179",
-      "name": "Unit 8200",
-      "slug": "unit-8200",
-      "aliases": [
-        "Duqu Group"
-      ],
-      "externalIds": {
-        "misp": "e9a6cbd7-ca27-4894-ae20-9d11c06fdc02",
-        "malpedia": "Unit 8200"
-      }
-    }
-  ],
-  "individuals": [],
-  "malware": [],
-  "products": [
+      "role": "actor",
+      "ref": "ACT-00536",
+      "name": "Equation Group"
+    },
     {
+      "role": "actor",
+      "ref": "ACT-01179",
+      "name": "Unit 8200"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/microsoft-windows",
       "name": "Microsoft Windows",
-      "slug": "microsoft-windows"
-    }
-  ],
-  "campaigns": [
+      "enriched": true
+    },
     {
-      "name": "Operation Olympic Games",
-      "slug": "operation-olympic-games"
+      "role": "campaign",
+      "ref": "campaign/operation-olympic-games",
+      "name": "Operation Olympic Games"
     }
   ],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "cves": [
+    {
+      "id": "CVE-2010-2568"
+    },
+    {
+      "id": "CVE-2010-2729"
+    },
+    {
+      "id": "CVE-2010-2772"
+    },
+    {
+      "id": "CVE-2010-3338"
+    }
+  ],
+  "crosswalk": {
+    "cyberbreaches": "stuxnet-2010"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": 100000000,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [
-    "CVE-2010-2568",
-    "CVE-2010-2729",
-    "CVE-2010-2772",
-    "CVE-2010-3338"
-  ],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2005-2007",
-      "event": "U.S. NSA (Tailored Access Operations / Equation Group) and Israeli Unit 8200 begin joint development of a cyber capability to delay Iran's nuclear enrichment programme. Codename: 'Olympic Games' (later partial public name)."
-    },
-    {
-      "date": "2008-2009",
-      "event": "Early Stuxnet variants tested against a model centrifuge cascade in a U.S. or Israeli classified facility. The worm is engineered to recognise specific Siemens S7-315 PLCs controlling IR-1 centrifuges."
-    },
-    {
-      "date": "2009",
-      "event": "Stuxnet introduced into Natanz via compromised contractor laptops or USB drives. The air-gapped facility is reached via supply-chain infection of Siemens engineers and contractors."
-    },
-    {
-      "date": "2009-2010",
-      "event": "Stuxnet executes: subtly varies centrifuge rotor speeds outside operational parameters while reporting normal readings to operators. Approximately 1,000 IR-1 centrifuges destroyed over months without operators understanding the cause."
-    },
-    {
-      "date": "2010-06-17",
-      "event": "VirusBlokAda (a Belarussian antivirus firm) identifies a previously unknown worm propagating via USB drives. Initial reports describe it as 'Tmphider'."
-    },
-    {
-      "date": "2010-07-12",
-      "event": "Microsoft publishes MS10-046 (CVE-2010-2568) patching the .lnk-file zero-day Stuxnet uses for USB propagation."
-    },
-    {
-      "date": "2010-09-13",
-      "event": "Symantec and Kaspersky publish first detailed technical analyses. The worm's targeting of Siemens S7-315 PLCs with specific centrifuge-cascade parameters becomes public; the Iran-Natanz target is rapidly inferred."
-    },
-    {
-      "date": "2011-2012",
-      "event": "Multiple confirmed press reports (David Sanger, NYT; Kim Zetter, Wired) detail the joint U.S.-Israeli operation, codename 'Olympic Games', authorised by both Bush and Obama administrations."
-    },
-    {
-      "date": "2013-06",
-      "event": "Stuxnet variants and successor families (Duqu, Flame, Gauss) attributed to the same operational lineage. The Equation Group is publicly identified by Kaspersky in 2015 as the NSA-attributed cluster."
-    }
-  ],
   "references": [
     "https://www.nytimes.com/2012/06/01/world/middleeast/obama-ordered-wave-of-cyberattacks-against-iran.html",
     "https://www.symantec.com/content/en/us/enterprise/media/security_response/whitepapers/w32_stuxnet_dossier.pdf",
     "https://www.langner.com/wp-content/uploads/2017/03/to-kill-a-centrifuge.pdf"
   ],
-  "crosswalk": {
-    "cyberbreaches": "stuxnet-2010"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "integrity"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Grudge"
+  "texts": {
+    "en": {
+      "title": "Stuxnet (Operation Olympic Games)",
+      "summary": "U.S. and Israeli intelligence services jointly developed and deployed Stuxnet — the first widely-known cyber weapon to cause physical damage. The worm targeted Iran's Natanz uranium enrichment facility and destroyed approximately 1,000 IR-1 centrifuges over 2009–2010.",
+      "body": "In **June 2010**, an antivirus firm in Minsk identified a previously unknown computer worm spreading via Microsoft Windows `.lnk` files. Subsequent analysis by Symantec, Kaspersky, ESET, and the German industrial-control specialist Ralph Langner identified the worm — now known as **Stuxnet** — as the **first widely-known cyber weapon engineered to cause physical destruction**. Its target: Iran's **Natanz uranium enrichment facility**. Its effect: the destruction of approximately **1,000 IR-1 centrifuges**, materially delaying Iran's nuclear programme.\n\nStuxnet is the **defining incident of the cyber-physical era** and the canonical reference for all subsequent ICS/OT-targeting malware.\n\n## What Stuxnet did\n\nStuxnet was engineered to:\n\n1. **Propagate via removable media (USB drives)** and Microsoft Windows network shares, exploiting four previously-unknown zero-day vulnerabilities in Windows and one in Siemens Step 7 ICS programming software. The use of **four zero-days in a single malware package** was an unprecedented commitment of valuable intelligence resources — at the time, a single zero-day was a notable operational investment.\n2. **Identify Siemens S7-315 programmable logic controllers** running specific configurations associated with IR-1 centrifuge cascades.\n3. **Modify the PLC's control logic** to subtly vary centrifuge rotor speeds outside operational parameters — periodically accelerating to 1,410 Hz or decelerating to 2 Hz over engineered cycles.\n4. **Report normal readings** to operator workstations, masking the actual physical state of the centrifuges.\n5. **Cause centrifuges to mechanically fail** over time through the induced rotor-speed cycling. The failures appeared to operators as routine equipment problems with no clear cause.\n\nThe technical sophistication was historic. Stuxnet required:\n\n- Detailed engineering knowledge of **IR-1 centrifuge mechanical behaviour**.\n- Detailed knowledge of **Siemens Step 7 PLC programming and the specific configurations Natanz operators used**.\n- An operational testbed where the malware could be validated against real centrifuge hardware before deployment.\n- A supply-chain infiltration capability to reach **air-gapped Natanz infrastructure**.\n\nThe combination of these requirements has been publicly assessed as feasible only for a major intelligence service with state-level resources. **U.S. NSA and Israeli Unit 8200** are the publicly-named developers, per multi-source reporting (NYT, Wired, Spiegel) drawing on intelligence-community sources.\n\n## Operation Olympic Games\n\nThe codename **\"Olympic Games\"** was first reported publicly by David Sanger in **The New York Times** in June 2012. Per Sanger and subsequent reporting:\n\n- The operation was **authorised by President George W. Bush** in approximately 2006–2007 as part of a covert programme to delay Iran's nuclear capability.\n- The operation was **continued and expanded by President Barack Obama** following his 2009 inauguration.\n- Stuxnet's deployment was **a joint U.S.-Israeli effort**, with the NSA providing the offensive cyber capability and Israeli Unit 8200 contributing centrifuge-specific engineering knowledge from Israel's own nuclear programme.\n- The intent was to **delay Iran's enrichment programme by 1–2 years** without triggering kinetic conflict.\n\nThe U.S. government has never formally confirmed authorship. The attribution rests on Sanger's reporting and on technical analysis by Symantec, Kaspersky, and Ralph Langner identifying the engineering hallmarks of a specific state effort.\n\n## Impact\n\n- **~1,000 IR-1 centrifuges destroyed** at Natanz between 2009 and 2010 — approximately one-fifth of the operational enrichment capacity at the time.\n- **Iran's enrichment programme delayed** by an estimated 1–3 years, per public assessments by Western analysts.\n- **No fatalities or kinetic damage** beyond the equipment destruction.\n- **Iran subsequently formed the IRGC Cyber Command** in response, leading to a dramatic expansion of Iranian offensive cyber capability that became operationally visible in 2012 with the **Shamoon attack on Saudi Aramco**.\n\n## Why it matters\n\nStuxnet is the **canonical case for cyber-physical warfare**. It established:\n\n- That **cyber capabilities can cause sustained physical destruction** of industrial infrastructure without requiring kinetic action.\n- That **air-gapped facilities are not invulnerable**. The Natanz facility had no internet connectivity by design; Stuxnet reached it via USB drives carried by contractors and engineers, demonstrating that the air gap is a meaningful operational obstacle but not an absolute barrier.\n- That **ICS / SCADA / OT environments require security architectures distinct from conventional IT**. Stuxnet's PLC-targeting techniques have informed every subsequent ICS-security framework (IEC 62443, NIST SP 800-82, the Purdue Reference Model adaptations).\n- That **state cyber capability is a category of capability comparable to conventional military weapons** in its strategic implications. Stuxnet directly motivated the formal recognition of cyber as a warfighting domain by NATO (2014) and the establishment of dedicated cyber commands across major militaries.\n\nSubsequent ICS-targeting operations — **Industroyer** (Ukraine 2016), **TRITON / TRISIS** (Saudi Arabia 2017), **Industroyer2** (Ukraine 2022) — all trace operational lineage to the Stuxnet template, even though their attribution lies elsewhere (Sandworm for Ukraine; assessed-Russian or assessed-Iranian for the petrochemical attacks).",
+      "timeline": [
+        {
+          "date": "2005-2007",
+          "event": "U.S. NSA (Tailored Access Operations / Equation Group) and Israeli Unit 8200 begin joint development of a cyber capability to delay Iran's nuclear enrichment programme. Codename: 'Olympic Games' (later partial public name)."
+        },
+        {
+          "date": "2008-2009",
+          "event": "Early Stuxnet variants tested against a model centrifuge cascade in a U.S. or Israeli classified facility. The worm is engineered to recognise specific Siemens S7-315 PLCs controlling IR-1 centrifuges."
+        },
+        {
+          "date": "2009",
+          "event": "Stuxnet introduced into Natanz via compromised contractor laptops or USB drives. The air-gapped facility is reached via supply-chain infection of Siemens engineers and contractors."
+        },
+        {
+          "date": "2009-2010",
+          "event": "Stuxnet executes: subtly varies centrifuge rotor speeds outside operational parameters while reporting normal readings to operators. Approximately 1,000 IR-1 centrifuges destroyed over months without operators understanding the cause."
+        },
+        {
+          "date": "2010-06-17",
+          "event": "VirusBlokAda (a Belarussian antivirus firm) identifies a previously unknown worm propagating via USB drives. Initial reports describe it as 'Tmphider'."
+        },
+        {
+          "date": "2010-07-12",
+          "event": "Microsoft publishes MS10-046 (CVE-2010-2568) patching the .lnk-file zero-day Stuxnet uses for USB propagation."
+        },
+        {
+          "date": "2010-09-13",
+          "event": "Symantec and Kaspersky publish first detailed technical analyses. The worm's targeting of Siemens S7-315 PLCs with specific centrifuge-cascade parameters becomes public; the Iran-Natanz target is rapidly inferred."
+        },
+        {
+          "date": "2011-2012",
+          "event": "Multiple confirmed press reports (David Sanger, NYT; Kim Zetter, Wired) detail the joint U.S.-Israeli operation, codename 'Olympic Games', authorised by both Bush and Obama administrations."
+        },
+        {
+          "date": "2013-06",
+          "event": "Stuxnet variants and successor families (Duqu, Flame, Gauss) attributed to the same operational lineage. The Equation Group is publicly identified by Kaspersky in 2015 as the NSA-attributed cluster."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Stuxnet (Operation Olympic Games)",
+      "summary": "Les services de renseignement américains et israéliens ont conjointement développé et déployé Stuxnet — la première cyberarme largement connue à avoir causé des dommages physiques. Le ver visait l'installation d'enrichissement d'uranium iranienne de Natanz et a détruit environ 1 000 centrifugeuses IR-1 entre 2009 et 2010.",
+      "body": "En **juin 2010**, une société antivirus de Minsk a identifié un ver informatique jusqu'alors inconnu se propageant via les fichiers `.lnk` de Microsoft Windows. L'analyse ultérieure menée par Symantec, Kaspersky, ESET et le spécialiste allemand des systèmes de contrôle industriel Ralph Langner a identifié ce ver — désormais connu sous le nom de **Stuxnet** — comme la **première cyberarme largement connue conçue pour causer une destruction physique**. Sa cible : l'**installation d'enrichissement d'uranium iranienne de Natanz**. Son effet : la destruction d'environ **1 000 centrifugeuses IR-1**, retardant matériellement le programme nucléaire iranien.\n\nStuxnet est l'**incident emblématique de l'ère cyber-physique** et la référence canonique de tous les logiciels malveillants ultérieurs ciblant les systèmes ICS/OT.\n\n## Ce que Stuxnet a fait\n\nStuxnet a été conçu pour :\n\n1. **Se propager via des supports amovibles (clés USB)** et les partages réseau de Microsoft Windows, en exploitant quatre vulnérabilités zero-day jusqu'alors inconnues dans Windows et une dans le logiciel de programmation ICS Siemens Step 7. L'utilisation de **quatre zero-days dans un seul paquet de logiciel malveillant** constituait un engagement sans précédent de ressources de renseignement précieuses — à l'époque, un seul zero-day représentait un investissement opérationnel notable.\n2. **Identifier les automates programmables Siemens S7-315** exécutant des configurations spécifiques associées aux cascades de centrifugeuses IR-1.\n3. **Modifier la logique de commande de l'automate** afin de faire subtilement varier la vitesse des rotors des centrifugeuses au-delà des paramètres opérationnels — accélérant périodiquement jusqu'à 1 410 Hz ou décélérant jusqu'à 2 Hz selon des cycles préprogrammés.\n4. **Transmettre des relevés normaux** aux postes de travail des opérateurs, masquant l'état physique réel des centrifugeuses.\n5. **Provoquer la défaillance mécanique des centrifugeuses** au fil du temps par le cyclage induit de la vitesse des rotors. Les défaillances apparaissaient aux opérateurs comme des problèmes d'équipement courants sans cause évidente.\n\nLa sophistication technique fut historique. Stuxnet exigeait :\n\n- Une connaissance détaillée du **comportement mécanique des centrifugeuses IR-1**.\n- Une connaissance détaillée de la **programmation des automates Siemens Step 7 et des configurations spécifiques utilisées par les opérateurs de Natanz**.\n- Un banc d'essai opérationnel permettant de valider le logiciel malveillant contre du matériel de centrifugeuse réel avant son déploiement.\n- Une capacité d'infiltration de la chaîne d'approvisionnement permettant d'atteindre l'**infrastructure isolée du réseau de Natanz**.\n\nLa combinaison de ces exigences a été publiquement évaluée comme réalisable uniquement par un service de renseignement majeur disposant de ressources de niveau étatique. La **NSA américaine et l'unité 8200 israélienne** sont les développeurs publiquement nommés, selon des rapports multisources (NYT, Wired, Spiegel) s'appuyant sur des sources de la communauté du renseignement.\n\n## Operation Olympic Games\n\nLe nom de code **« Olympic Games »** a d'abord été rapporté publiquement par David Sanger dans **The New York Times** en juin 2012. Selon Sanger et les rapports ultérieurs :\n\n- L'opération a été **autorisée par le président George W. Bush** vers 2006-2007 dans le cadre d'un programme secret visant à retarder la capacité nucléaire iranienne.\n- L'opération a été **poursuivie et étendue par le président Barack Obama** après son investiture en 2009.\n- Le déploiement de Stuxnet fut **un effort conjoint américano-israélien**, la NSA fournissant la capacité cyber offensive et l'unité 8200 israélienne apportant des connaissances d'ingénierie spécifiques aux centrifugeuses, issues du propre programme nucléaire d'Israël.\n- L'intention était de **retarder le programme d'enrichissement iranien de 1 à 2 ans** sans déclencher de conflit cinétique.\n\nLe gouvernement américain n'a jamais officiellement confirmé sa paternité. L'attribution repose sur les rapports de Sanger et sur l'analyse technique de Symantec, Kaspersky et Ralph Langner identifiant les signatures d'ingénierie d'un effort étatique spécifique.\n\n## Impact\n\n- **~1 000 centrifugeuses IR-1 détruites** à Natanz entre 2009 et 2010 — soit environ un cinquième de la capacité d'enrichissement opérationnelle de l'époque.\n- **Programme d'enrichissement iranien retardé** d'une durée estimée à 1 à 3 ans, selon les évaluations publiques d'analystes occidentaux.\n- **Aucune victime ni dommage cinétique** au-delà de la destruction d'équipements.\n- **L'Iran a par la suite créé le commandement cyber du CGRI** en réponse, conduisant à une expansion spectaculaire de la capacité cyber offensive iranienne, devenue opérationnellement visible en 2012 avec l'**attaque Shamoon contre Saudi Aramco**.\n\n## Pourquoi c'est important\n\nStuxnet est le **cas canonique de la guerre cyber-physique**. Il a établi :\n\n- Que des **capacités cyber peuvent causer une destruction physique durable** d'infrastructures industrielles sans nécessiter d'action cinétique.\n- Que les **installations isolées du réseau ne sont pas invulnérables**. L'installation de Natanz n'avait aucune connectivité Internet par conception ; Stuxnet l'a atteinte via des clés USB transportées par des sous-traitants et des ingénieurs, démontrant que l'isolement physique constitue un obstacle opérationnel significatif mais non une barrière absolue.\n- Que les **environnements ICS / SCADA / OT requièrent des architectures de sécurité distinctes de l'informatique conventionnelle**. Les techniques de ciblage d'automates de Stuxnet ont nourri tous les cadres de sécurité ICS ultérieurs (IEC 62443, NIST SP 800-82, les adaptations du modèle de référence Purdue).\n- Que la **capacité cyber étatique constitue une catégorie de capacité comparable aux armes militaires conventionnelles** par ses implications stratégiques. Stuxnet a directement motivé la reconnaissance formelle du cyber comme domaine de combat par l'OTAN (2014) et la création de commandements cyber dédiés au sein des principales armées.\n\nLes opérations ultérieures ciblant les ICS — **Industroyer** (Ukraine 2016), **TRITON / TRISIS** (Arabie saoudite 2017), **Industroyer2** (Ukraine 2022) — tracent toutes une filiation opérationnelle remontant au modèle Stuxnet, même si leur attribution est différente (Sandworm pour l'Ukraine ; évaluée comme russe ou iranienne pour les attaques pétrochimiques).",
+      "timeline": [
+        {
+          "date": "2005-2007",
+          "event": "La NSA américaine (Tailored Access Operations / Equation Group) et l'unité 8200 israélienne entament le développement conjoint d'une capacité cyber destinée à retarder le programme d'enrichissement nucléaire iranien. Nom de code : « Olympic Games » (nom public partiel ultérieur)."
+        },
+        {
+          "date": "2008-2009",
+          "event": "Des variantes précoces de Stuxnet sont testées contre une cascade de centrifugeuses modèle dans une installation classifiée américaine ou israélienne. Le ver est conçu pour reconnaître des automates Siemens S7-315 spécifiques pilotant les centrifugeuses IR-1."
+        },
+        {
+          "date": "2009",
+          "event": "Stuxnet est introduit à Natanz via des ordinateurs portables ou des clés USB de sous-traitants compromis. L'installation isolée du réseau est atteinte par une infection de la chaîne d'approvisionnement visant des ingénieurs et sous-traitants de Siemens."
+        },
+        {
+          "date": "2009-2010",
+          "event": "Stuxnet s'exécute : il fait subtilement varier la vitesse des rotors des centrifugeuses au-delà des paramètres opérationnels tout en transmettant des relevés normaux aux opérateurs. Environ 1 000 centrifugeuses IR-1 sont détruites sur plusieurs mois sans que les opérateurs en comprennent la cause."
+        },
+        {
+          "date": "2010-06-17",
+          "event": "VirusBlokAda (une société antivirus biélorusse) identifie un ver jusque-là inconnu se propageant via des clés USB. Les premiers rapports le décrivent sous le nom de « Tmphider »."
+        },
+        {
+          "date": "2010-07-12",
+          "event": "Microsoft publie MS10-046 (CVE-2010-2568), corrigeant la faille zero-day des fichiers .lnk que Stuxnet exploite pour sa propagation par USB."
+        },
+        {
+          "date": "2010-09-13",
+          "event": "Symantec et Kaspersky publient les premières analyses techniques détaillées. Le ciblage par le ver des automates Siemens S7-315 dotés de paramètres de cascade de centrifugeuses spécifiques devient public ; la cible Iran-Natanz est rapidement déduite."
+        },
+        {
+          "date": "2011-2012",
+          "event": "De multiples rapports de presse confirmés (David Sanger, NYT ; Kim Zetter, Wired) détaillent l'opération conjointe américano-israélienne, nom de code « Olympic Games », autorisée par les administrations Bush et Obama."
+        },
+        {
+          "date": "2013-06",
+          "event": "Des variantes de Stuxnet et des familles successeurs (Duqu, Flame, Gauss) sont attribuées à la même filiation opérationnelle. L'Equation Group est publiquement identifiée par Kaspersky en 2015 comme le cluster attribué à la NSA."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2010-06-17T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:25:54.186Z",
+  "updatedAt": "2026-11-30T20:58:34.902Z"
 }

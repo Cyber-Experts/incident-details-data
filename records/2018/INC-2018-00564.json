@@ -1,167 +1,89 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2018-00564",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2018-00564",
   "state": "published",
-  "lang": "en",
-  "title": "Boeing: malware reported as WannaCry reaches systems at North Charleston",
-  "summary": "On 28 March 2018 the Seattle Times reported an internal Boeing memo warning that malware was spreading from the company's North Charleston, South Carolina, site, and press reports identified it as WannaCry. Boeing said its security operations centre had detected a limited intrusion affecting a small number of older systems, dozens of machines, that remediations had been applied and that there was no impact on production or deliveries; it called the reports overstated and did not name the malware.",
-  "dates": {
-    "disclosed": "2018-03-28",
-    "occurred": "2018-03-28",
-    "confirmed": null,
-    "published": "2026-12-02T18:45:46.477Z",
-    "updated": "2026-12-02T18:45:46.477Z"
+  "indexable": true,
+  "source": {
+    "key": "id:2018-03-28-boeing",
+    "hash": "aea6723f41e0de88f0b0eb3f1b66366966c5d7c290ef31b57f7ead64786bd36d"
   },
-  "claim": null,
+  "eventKey": "wannacry-2017",
+  "disclosedOn": "2018-03-28",
+  "occurredOn": "2018-03-28",
   "classification": {
-    "vector": "vulnerability-exploit",
-    "impact": "extortion",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "unknown",
-    "responseStatus": "unknown"
+    "impact": "extortion",
+    "vector": "vulnerability-exploit"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 0.6,
-    "base": 0.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 1
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U",
-      "SP": "C"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:N/PS:0/OB:L/OS:1/SB:N/SS:0/H:O-FUN1/AS:C/AC:U/SP:C"
-  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "ransomware",
+    "wannacry",
+    "eternalblue"
+  ],
   "harm": {
-    "data": "stolen",
-    "sensitivity": "basic",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": "none",
-    "reach": null,
-    "downstreamOrgs": null
+    "service": "none"
   },
+  "rated": "PB:N/PS:0/OB:L/OS:1/SB:N/SS:0/H:O-FUN1",
   "victim": {
-    "id": "ORG-04701",
-    "name": "The Boeing Company",
-    "slug": "the-boeing-company",
-    "sectors": [
-      "manufacturing"
-    ],
-    "naics": [
-      "31-33"
-    ],
-    "countries": [
-      "US"
-    ],
-    "sameEvent": [
-      "INC-2017-00034",
-      "INC-2017-00573",
-      "INC-2017-00574",
-      "INC-2017-00575",
-      "INC-2017-00576",
-      "INC-2017-00577",
-      "INC-2017-00578",
-      "INC-2017-00579",
-      "INC-2017-00580",
-      "INC-2017-00581",
-      "INC-2017-00582",
-      "INC-2017-00583",
-      "INC-2017-00584",
-      "INC-2017-00585",
-      "INC-2017-00586",
-      "INC-2017-00587",
-      "INC-2017-00588",
-      "INC-2017-00589",
-      "INC-2017-00590",
-      "INC-2017-00591",
-      "INC-2017-00618"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "name": "The Boeing Company"
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [
+  "parties": [
     {
-      "name": "WannaCry",
-      "slug": "wannacry",
-      "externalIds": {
-        "mitre": "S0366"
-      }
+      "role": "victim",
+      "ref": "ORG-04701",
+      "name": "The Boeing Company"
+    },
+    {
+      "role": "malware",
+      "ref": "malware/wannacry",
+      "name": "WannaCry"
     }
   ],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [
-      "INC-2017-00034"
-    ],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [
-    "CVE-2017-0144"
-  ],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "links": [
     {
-      "date": "2018-03-28",
-      "event": "An internal memo on malware spreading from North Charleston is reported; Boeing says the intrusion was limited."
+      "type": "downstream-of",
+      "to": "INC-2017-00034",
+      "source": "https://techcrunch.com/2018/03/28/boeing-reportedly-hit-by-wannacry-ransomware/",
+      "createdAt": "2026-12-02T18:45:46.481Z"
+    }
+  ],
+  "cves": [
+    {
+      "id": "CVE-2017-0144"
     }
   ],
   "references": [
     "https://techcrunch.com/2018/03/28/boeing-reportedly-hit-by-wannacry-ransomware/",
     "https://www.eset.com/blog/en/business-topics/threat-landscape/wannacryptor-hitting-boeings-computers"
   ],
-  "crosswalk": {},
-  "veris": {
-    "action": [
-      "hacking",
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Boeing: malware reported as WannaCry reaches systems at North Charleston",
+      "summary": "On 28 March 2018 the Seattle Times reported an internal Boeing memo warning that malware was spreading from the company's North Charleston, South Carolina, site, and press reports identified it as WannaCry. Boeing said its security operations centre had detected a limited intrusion affecting a small number of older systems, dozens of machines, that remediations had been applied and that there was no impact on production or deliveries; it called the reports overstated and did not name the malware.",
+      "timeline": [
+        {
+          "date": "2018-03-28",
+          "event": "An internal memo on malware spreading from North Charleston is reported; Boeing says the intrusion was limited."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Boeing : un logiciel malveillant présenté comme WannaCry atteint des systèmes à North Charleston",
+      "summary": "Le 28 mars 2018, le Seattle Times a fait état d’une note interne de Boeing alertant sur un logiciel malveillant qui se propageait depuis le site de North Charleston, en Caroline du Sud ; la presse l’a identifié comme WannaCry. Boeing a indiqué que son centre de sécurité avait détecté une intrusion limitée touchant un petit nombre de systèmes anciens, quelques dizaines de machines, que des mesures correctives avaient été appliquées et que la production et les livraisons n’avaient pas été affectées ; l’entreprise a jugé ces articles exagérés et n’a pas nommé le logiciel.",
+      "timeline": [
+        {
+          "date": "2018-03-28",
+          "event": "Une note interne sur un logiciel malveillant parti de North Charleston est révélée ; Boeing parle d’une intrusion limitée."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-12-02T18:45:46.477Z",
+  "createdAt": "2026-12-02T18:45:46.477Z",
+  "updatedAt": "2026-12-02T18:45:46.477Z"
 }

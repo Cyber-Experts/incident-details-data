@@ -1,140 +1,62 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2023-00034",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2023-00034",
   "state": "published",
-  "lang": "en",
-  "title": "Xplain ransomware attack and Swiss federal data leak",
-  "summary": "The Play ransomware gang breached Swiss IT supplier Xplain and leaked around 65,000 documents on the darknet, including sensitive Federal Administration files from the justice, police, and defence departments.",
-  "dates": {
-    "disclosed": "2023-05-23",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2023-05-23T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:14.562Z"
+  "source": {
+    "key": "cb:xplain-2023",
+    "hash": "e4b29c7401245fe20e3d3d2a9ff38f1e23b1a6457b3b7ebea37126f1b9ca4d21"
   },
-  "claim": null,
+  "disclosedOn": "2023-05-23",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "criminal",
-    "responseStatus": "resolved"
+    "responseStatus": "resolved",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.4,
-    "base": 1.5,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 1,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:M/PS:1/OB:L/OS:U/SB:U/SS:U/H:P-PRI1/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
+  "sectors": [
+    "public-administration",
+    "information"
+  ],
+  "countries": [
+    "CH"
+  ],
+  "tags": [
+    "ransomware",
+    "play-ransomware",
+    "supply-chain",
+    "government",
+    "switzerland"
+  ],
+  "figures": {
+    "recordsAffected": 65000
   },
   "victim": {
-    "id": "ORG-00957",
     "name": "Xplain AG",
-    "slug": "xplain-ag",
-    "sectors": [
-      "public-administration",
-      "information"
-    ],
-    "naics": [
-      "92",
-      "51"
-    ],
-    "countries": [
-      "CH"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 47.1118,
+      "lng": 7.2476,
+      "city": "Interlaken"
+    }
   },
-  "actors": [
+  "actorNames": [
+    "Play"
+  ],
+  "parties": [
     {
-      "id": "ACT-00153",
+      "role": "victim",
+      "ref": "ORG-00957",
+      "name": "Xplain AG"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00153",
       "name": "Play",
-      "slug": "play",
-      "externalIds": {
-        "mitre": "G1040"
-      }
+      "enriched": true
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "xplain-2023"
   },
-  "impact": {
-    "recordsAffected": 65000,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2023-05-23",
-      "event": "The Play ransomware group breaches Xplain AG, a Swiss IT supplier to federal and cantonal authorities."
-    },
-    {
-      "date": "2023-06-01",
-      "event": "Xplain detects the intrusion and notifies authorities; the company refuses to pay a ransom."
-    },
-    {
-      "date": "2023-06-14",
-      "event": "Play publishes around 65,000 stolen documents on the darknet, including Federal Administration files."
-    },
-    {
-      "date": "2023-06-15",
-      "event": "Switzerland's National Cyber Security Centre (NCSC) opens an investigation into the leaked government data."
-    },
-    {
-      "date": "2024-03-07",
-      "event": "The NCSC final report confirms 65,000 leaked files, with 9,040 belonging to the Federal Administration."
-    }
-  ],
   "references": [
     "https://www.bleepingcomputer.com/news/security/switzerland-says-government-data-stolen-in-ransomware-attack/",
     "https://www.bleepingcomputer.com/news/security/switzerland-play-ransomware-leaked-65-000-government-documents/",
@@ -143,21 +65,63 @@
     "https://hackread.com/xplain-hack-play-ransomware-leak-swiss-govt-data/",
     "https://www.theregister.com/2024/03/08/swiss_government_files_ransomware/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "xplain-2023"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "Xplain ransomware attack and Swiss federal data leak",
+      "summary": "The Play ransomware gang breached Swiss IT supplier Xplain and leaked around 65,000 documents on the darknet, including sensitive Federal Administration files from the justice, police, and defence departments.",
+      "body": "In **May 2023**, the **Play** ransomware gang compromised **Xplain AG**, a Swiss software and IT-services provider whose clients include the Swiss federal government, army, customs administration, and several cantonal police forces. The attackers exfiltrated and later published roughly **65,000 documents** on the darknet, exposing sensitive government data in one of Switzerland's most serious supply-chain breaches.\n\n## What happened\n\nOn **23 May 2023**, the Russia-linked **Play** ransomware operation breached Xplain's systems. Xplain — a long-standing supplier of specialised applications to police, judicial, and military bodies — refused to pay a ransom. On **14 June 2023**, Play dumped the stolen data on its leak site.\n\nSwitzerland's **National Cyber Security Centre (NCSC)** launched a months-long forensic review of the leak. Its final report, published in **March 2024**, found that around **65,000 files** had been exposed. Of these, **47,413 (about 70%)** belonged to Xplain itself and **9,040 (about 14%)** to the **Federal Administration**.\n\n## Impact\n\n- About **65,000 documents** were leaked, including approximately **9,040** Federal Administration files.\n- **Around 95%** of the federal files came from the **Federal Department of Justice and Police (FDJP)**, with a smaller share from the **Federal Department of Defence, Civil Protection and Sport (DDPS)**.\n- The exposed data included **personal information, technical documents, passwords, and login credentials**; roughly **5,000 files** contained sensitive content such as personal data, classified information, or security-relevant details.\n\n## Response\n\nThe NCSC, the Federal Office of Justice, and the Office of the Attorney General investigated. The government commissioned an external administrative inquiry that scrutinised procurement practices and the handling of operational data by third-party suppliers. The inquiry sharply criticised both Xplain's security posture and federal offices for storing live operational data in test and development environments managed by the vendor.\n\n## Why it matters\n\nThe Xplain breach is Switzerland's defining **third-party supply-chain** incident: classified and law-enforcement data leaked not because the government's own systems were hacked, but because a trusted contractor was. It triggered tighter federal rules on data handling by suppliers, restrictions on storing production data in vendor environments, and renewed scrutiny of procurement security across the Swiss Confederation, with the case repeatedly cited when subsequent supplier breaches (such as the 2025 Radix incident) occurred.",
+      "timeline": [
+        {
+          "date": "2023-05-23",
+          "event": "The Play ransomware group breaches Xplain AG, a Swiss IT supplier to federal and cantonal authorities."
+        },
+        {
+          "date": "2023-06-01",
+          "event": "Xplain detects the intrusion and notifies authorities; the company refuses to pay a ransom."
+        },
+        {
+          "date": "2023-06-14",
+          "event": "Play publishes around 65,000 stolen documents on the darknet, including Federal Administration files."
+        },
+        {
+          "date": "2023-06-15",
+          "event": "Switzerland's National Cyber Security Centre (NCSC) opens an investigation into the leaked government data."
+        },
+        {
+          "date": "2024-03-07",
+          "event": "The NCSC final report confirms 65,000 leaked files, with 9,040 belonging to the Federal Administration."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Xplain et fuite de données fédérales suisses",
+      "summary": "Le gang de rançongiciel Play a compromis le fournisseur informatique suisse Xplain et a divulgué environ 65 000 documents sur le darknet, dont des fichiers sensibles de l'Administration fédérale provenant des départements de la justice, de la police et de la défense.",
+      "body": "En **mai 2023**, le gang de rançongiciel **Play** a compromis **Xplain AG**, un fournisseur suisse de logiciels et de services informatiques dont les clients incluent le gouvernement fédéral suisse, l'armée, l'administration des douanes et plusieurs polices cantonales. Les attaquants ont exfiltré puis publié environ **65 000 documents** sur le darknet, exposant des données gouvernementales sensibles dans l'une des plus graves atteintes à la chaîne d'approvisionnement de la Suisse.\n\n## Ce qui s'est passé\n\nLe **23 mai 2023**, l'opération de rançongiciel **Play**, liée à la Russie, a compromis les systèmes d'Xplain. Xplain — fournisseur de longue date d'applications spécialisées pour les organes policiers, judiciaires et militaires — a refusé de payer une rançon. Le **14 juin 2023**, Play a déversé les données volées sur son site de fuite.\n\nLe **Centre national pour la cybersécurité (NCSC)** suisse a lancé un examen forensique de plusieurs mois sur la fuite. Son rapport final, publié en **mars 2024**, a établi qu'environ **65 000 fichiers** avaient été exposés. Parmi eux, **47 413 (environ 70 %)** appartenaient à Xplain elle-même et **9 040 (environ 14 %)** à l'**Administration fédérale**.\n\n## Impact\n\n- Environ **65 000 documents** ont été divulgués, dont approximativement **9 040** fichiers de l'Administration fédérale.\n- **Environ 95 %** des fichiers fédéraux provenaient du **Département fédéral de justice et police (DFJP)**, une part plus faible venant du **Département fédéral de la défense, de la protection de la population et des sports (DDPS)**.\n- Les données exposées comprenaient des **informations personnelles, des documents techniques, des mots de passe et des identifiants de connexion** ; environ **5 000 fichiers** contenaient du contenu sensible tel que des données personnelles, des informations classifiées ou des éléments relevant de la sécurité.\n\n## Réponse\n\nLe NCSC, l'Office fédéral de la justice et le Ministère public de la Confédération ont enquêté. Le gouvernement a commandé une enquête administrative externe qui a examiné les pratiques de marchés publics et le traitement des données opérationnelles par les fournisseurs tiers. L'enquête a vivement critiqué tant la posture de sécurité d'Xplain que les offices fédéraux pour avoir stocké des données opérationnelles réelles dans des environnements de test et de développement gérés par le prestataire.\n\n## Pourquoi c'est important\n\nL'affaire Xplain est l'incident emblématique de la **chaîne d'approvisionnement tierce** en Suisse : des données classifiées et policières ont fuité non pas parce que les propres systèmes du gouvernement ont été piratés, mais parce qu'un sous-traitant de confiance l'a été. Elle a déclenché un durcissement des règles fédérales sur le traitement des données par les fournisseurs, des restrictions sur le stockage de données de production dans les environnements des prestataires et un nouvel examen de la sécurité des marchés publics dans toute la Confédération suisse, cette affaire étant régulièrement citée lorsque des atteintes ultérieures à des fournisseurs (comme l'incident Radix de 2025) se sont produites.",
+      "timeline": [
+        {
+          "date": "2023-05-23",
+          "event": "Le groupe de rançongiciel Play compromet Xplain AG, un fournisseur informatique suisse des autorités fédérales et cantonales."
+        },
+        {
+          "date": "2023-06-01",
+          "event": "Xplain détecte l'intrusion et alerte les autorités ; l'entreprise refuse de payer une rançon."
+        },
+        {
+          "date": "2023-06-14",
+          "event": "Play publie environ 65 000 documents volés sur le darknet, dont des fichiers de l'Administration fédérale."
+        },
+        {
+          "date": "2023-06-15",
+          "event": "Le Centre national pour la cybersécurité (NCSC) suisse ouvre une enquête sur les données gouvernementales divulguées."
+        },
+        {
+          "date": "2024-03-07",
+          "event": "Le rapport final du NCSC confirme 65 000 fichiers divulgués, dont 9 040 appartenant à l'Administration fédérale."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2023-05-23T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:10.970Z",
+  "updatedAt": "2026-11-30T20:59:14.562Z"
 }

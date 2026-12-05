@@ -1,146 +1,102 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00740",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00740",
   "state": "published",
-  "lang": "en",
-  "title": "FortiMail zero-day (CVE-2026-104286) exploited in the wild before a patch is available",
-  "summary": "Fortinet disclosed CVE-2026-104286, a critical FortiMail flaw exploited in the wild to write arbitrary files to email gateways, prompting an emergency CISA patching order.",
-  "dates": {
-    "disclosed": "2026-10-01",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2026-10-01T12:00:00.000Z",
-    "updated": "2026-11-30T21:01:01.769Z"
+  "source": {
+    "key": "cb:fortinet-fortimail-cve-2026-104286-2026-10-01",
+    "hash": "4c9811ffcbcdb1645bc018fa8eba0639403d4baf5238d17f94a85c533529aca6"
   },
-  "claim": null,
+  "disclosedOn": "2026-10-01",
   "classification": {
-    "vector": "zero-day",
-    "impact": "unknown",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "unknown",
+    "vector": "zero-day",
     "responseStatus": "ongoing"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.4,
-    "base": 1.4,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 1.4,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "SEC",
-        "severity": 2
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:U/OS:2/SB:U/SS:U/H:O-SEC2/AS:C/AC:U"
-  },
-  "harm": {
-    "data": null,
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "zero-day",
+    "fortinet",
+    "fortimail",
+    "path-traversal",
+    "email-security",
+    "cisa-kev"
+  ],
+  "rated": "PB:U/PS:U/OB:U/OS:2/SB:U/SS:U/H:O-SEC2",
   "victim": {
-    "id": "ORG-03472",
-    "name": "Fortinet FortiMail",
-    "slug": "fortinet-fortimail",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "name": "Fortinet FortiMail"
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [
+  "parties": [
     {
+      "role": "victim",
+      "ref": "ORG-03472",
+      "name": "Fortinet FortiMail"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/fortinet-fortimail",
       "name": "Fortinet FortiMail",
-      "slug": "fortinet-fortimail"
+      "enriched": true
     }
   ],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [
-    "CVE-2026-104286"
-  ],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "cves": [
     {
-      "date": "2026-10-01",
-      "event": "Fortinet publishes advisory FG-IR-26-175, disclosing CVE-2026-104286 and warning it is being exploited in the wild."
-    },
-    {
-      "date": "2026-10-01",
-      "event": "CISA adds CVE-2026-104286 to its Known Exploited Vulnerabilities catalog."
-    },
-    {
-      "date": "2026-10-04",
-      "event": "CISA's remediation deadline for U.S. federal civilian agencies."
+      "id": "CVE-2026-104286"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "fortinet-fortimail-cve-2026-104286-2026-10-01"
+  },
   "references": [
     "https://fortiguard.fortinet.com/psirt/FG-IR-26-175",
     "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-104286",
     "https://www.securityweek.com/exploited-fortinet-fortimail-zero-day-calls-for-urgent-action/",
     "https://socradar.io/blog/fortimail-zero-day-under-active-exploitation/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "fortinet-fortimail-cve-2026-104286-2026-10-01"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "FortiMail zero-day (CVE-2026-104286) exploited in the wild before a patch is available",
+      "summary": "Fortinet disclosed CVE-2026-104286, a critical FortiMail flaw exploited in the wild to write arbitrary files to email gateways, prompting an emergency CISA patching order.",
+      "body": "On **1 October 2026**, **Fortinet** — the Sunnyvale-based network and email security vendor — disclosed **CVE-2026-104286**, a critical vulnerability in its **FortiMail** secure email gateway that was already being exploited in the wild at the time of disclosure. Published in advisory **FG-IR-26-175** and rated **9.8 on the CVSS scale**, the flaw lets an unauthenticated attacker write arbitrary files to an affected appliance by sending specially crafted HTTP or HTTPS requests — a foothold that can be escalated to full compromise of the mail gateway.\n\nThe bug combines a **path-traversal weakness** with **improper handling of null characters** in FortiMail's web interface, specifically reachable through its Identity-Based Encryption (IBE) feature. Fortinet's advisory states plainly that the vulnerability \"has been reported to be exploited in the wild\" and marks it as known-exploited, making it a true zero-day: defenders learned of the flaw and its active abuse on the same day.\n\n## Affected versions\n\nThe vulnerability affects multiple supported FortiMail branches: **8.0.0 through 8.0.1**, **7.6.0 through 7.6.6**, **7.4.0 through 7.4.8**, and **7.2.0 through 7.2.9**. At the time of disclosure, fixed builds for the affected branches were listed as upcoming rather than available, leaving many organisations dependent on workarounds. Fortinet advised customers to disable IBE support or restrict access to the FortiMail management interface from the internet until patches ship.\n\n## Emergency response\n\nThe same day, the U.S. Cybersecurity and Infrastructure Security Agency (**CISA**) added CVE-2026-104286 to its **Known Exploited Vulnerabilities catalog**, setting a remediation deadline of **4 October 2026** for federal civilian agencies — an unusually short window reflecting the severity and ongoing exploitation. Email security gateways are high-value targets because they sit at the perimeter, process untrusted inbound traffic, and often hold credentials and message archives; a write-anywhere primitive on such a device is close to a worst-case scenario.\n\n## Why it matters\n\nNo specific threat actor or set of victim organisations had been publicly identified at the time of disclosure, and the incident remains **ongoing**: attackers are actively exploiting internet-facing FortiMail appliances while comprehensive patches are still being rolled out. The episode continues a well-worn pattern in which perimeter security appliances — VPNs, firewalls, and mail gateways — are themselves turned into entry points, and underscores why exposed management interfaces should never be reachable from the open internet.",
+      "timeline": [
+        {
+          "date": "2026-10-01",
+          "event": "Fortinet publishes advisory FG-IR-26-175, disclosing CVE-2026-104286 and warning it is being exploited in the wild."
+        },
+        {
+          "date": "2026-10-01",
+          "event": "CISA adds CVE-2026-104286 to its Known Exploited Vulnerabilities catalog."
+        },
+        {
+          "date": "2026-10-04",
+          "event": "CISA's remediation deadline for U.S. federal civilian agencies."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Faille zero-day FortiMail (CVE-2026-104286) exploitée avant la disponibilité d'un correctif",
+      "summary": "Fortinet a révélé CVE-2026-104286, faille critique de FortiMail exploitée pour écrire des fichiers arbitraires, poussant la CISA à un correctif d'urgence.",
+      "body": "Le **1er octobre 2026**, **Fortinet** — l'éditeur de sécurité réseau et messagerie basé à Sunnyvale — a révélé **CVE-2026-104286**, une vulnérabilité critique de sa passerelle de messagerie sécurisée **FortiMail** qui était déjà exploitée dans la nature au moment de la divulgation. Publiée dans l'avis **FG-IR-26-175** et notée **9,8 sur l'échelle CVSS**, la faille permet à un attaquant non authentifié d'écrire des fichiers arbitraires sur un équipement affecté en envoyant des requêtes HTTP ou HTTPS spécialement conçues — un point d'appui qui peut être élevé jusqu'à la compromission totale de la passerelle de messagerie.\n\nLe défaut combine une **faiblesse de traversée de répertoire** et une **mauvaise gestion des caractères nuls** dans l'interface web de FortiMail, accessible en particulier via sa fonction de chiffrement basé sur l'identité (IBE). L'avis de Fortinet indique clairement que la vulnérabilité « a été signalée comme exploitée dans la nature » et la marque comme activement exploitée, ce qui en fait une véritable faille zero-day : les défenseurs ont découvert la faille et son exploitation active le même jour.\n\n## Versions affectées\n\nLa vulnérabilité touche plusieurs branches prises en charge de FortiMail : **8.0.0 à 8.0.1**, **7.6.0 à 7.6.6**, **7.4.0 à 7.4.8** et **7.2.0 à 7.2.9**. Au moment de la divulgation, les correctifs pour les branches affectées étaient annoncés comme à venir plutôt que disponibles, laissant de nombreuses organisations tributaires de mesures de contournement. Fortinet a conseillé à ses clients de désactiver la prise en charge de l'IBE ou de restreindre l'accès à l'interface d'administration de FortiMail depuis internet jusqu'à la publication des correctifs.\n\n## Réponse d'urgence\n\nLe même jour, l'agence américaine de cybersécurité (**CISA**) a ajouté CVE-2026-104286 à son **catalogue des vulnérabilités activement exploitées**, fixant une date limite de remédiation au **4 octobre 2026** pour les agences fédérales civiles — un délai inhabituellement court reflétant la gravité et l'exploitation en cours. Les passerelles de messagerie sont des cibles de grande valeur car elles se trouvent en périphérie, traitent du trafic entrant non fiable et contiennent souvent des identifiants et des archives de messages ; une primitive d'écriture arbitraire sur un tel équipement s'approche du pire scénario possible.\n\n## Pourquoi c'est important\n\nAucun acteur malveillant précis ni aucun ensemble d'organisations victimes n'avaient été publiquement identifiés au moment de la divulgation, et l'incident reste **en cours** : des attaquants exploitent activement des équipements FortiMail exposés sur internet tandis que les correctifs complets sont encore en cours de déploiement. L'épisode prolonge un schéma bien connu dans lequel les équipements de sécurité périmétriques — VPN, pare-feu et passerelles de messagerie — sont eux-mêmes transformés en points d'entrée, et rappelle pourquoi les interfaces d'administration exposées ne devraient jamais être accessibles depuis l'internet ouvert.",
+      "timeline": [
+        {
+          "date": "2026-10-01",
+          "event": "Fortinet publie l'avis FG-IR-26-175, révélant CVE-2026-104286 et avertissant qu'elle est exploitée dans la nature."
+        },
+        {
+          "date": "2026-10-01",
+          "event": "La CISA ajoute CVE-2026-104286 à son catalogue des vulnérabilités activement exploitées."
+        },
+        {
+          "date": "2026-10-04",
+          "event": "Date limite de remédiation fixée par la CISA pour les agences fédérales civiles américaines."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-10-01T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:24.004Z",
+  "updatedAt": "2026-11-30T21:01:01.769Z"
 }

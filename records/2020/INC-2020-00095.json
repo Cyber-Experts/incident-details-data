@@ -1,146 +1,106 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2020-00095",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2020-00095",
   "state": "published",
-  "lang": "en",
-  "title": "Gravatar data scraping (2020)",
-  "summary": "In October 2020, a researcher disclosed that Gravatar's profile API could be enumerated without rate limiting. 167 million names, usernames, and email-hash records were scraped, and 114 million of the MD5 hashes were cracked to reveal email addresses.",
-  "dates": {
-    "disclosed": "2020-10-03",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2020-10-03T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:04.089Z"
+  "source": {
+    "key": "cb:gravatar-2020-hibp",
+    "hash": "576265e0362d8181c6e93d2632002fe352b28ddcdc55e251c63fbe09a6b9a391"
   },
-  "claim": null,
+  "disclosedOn": "2020-10-03",
   "classification": {
-    "vector": "unknown",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "unknown",
+    "impact": "data-theft",
     "responseStatus": "resolved"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2.5,
-    "base": 2.5,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 2,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:X/PS:1/OB:L/OS:U/SB:N/SS:0/H:P-PRI1/AS:C/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "basic",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00684",
-    "name": "Gravatar",
-    "slug": "gravatar",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "data-breach",
+    "hibp",
+    "data-scraping",
+    "api-abuse",
+    "enumeration"
+  ],
+  "figures": {
     "recordsAffected": 113990759,
-    "peopleAffected": 113990759,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "peopleAffected": 113990759
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:X/PS:1/OB:L/OS:U/SB:N/SS:0/H:P-PRI1",
+  "victim": {
+    "name": "Gravatar",
+    "hq": {
+      "lat": 37.7749,
+      "lng": -122.4194,
+      "city": "San Francisco, United States"
+    }
+  },
+  "parties": [
     {
-      "date": "2020-10-03",
-      "event": "Security researcher Carlo Di Dato publicly demonstrates that Gravatar profile data can be enumerated via its JSON API with virtually no rate limiting."
-    },
-    {
-      "date": "2020-10",
-      "event": "Gravatar states it has taken steps to close the enumeration vector and limit further bulk downloads."
-    },
-    {
-      "date": "2021-12",
-      "event": "A dataset of roughly 167 million scraped records circulates in the hacking community; 114 million MD5 email hashes are cracked."
-    },
-    {
-      "date": "2021-12",
-      "event": "The 114 million-record dataset is loaded into Have I Been Pwned, prompting renewed public attention."
+      "role": "victim",
+      "ref": "ORG-00684",
+      "name": "Gravatar"
     }
   ],
+  "crosswalk": {
+    "hibp": "Gravatar",
+    "cyberbreaches": "gravatar-2020-hibp"
+  },
   "references": [
     "https://haveibeenpwned.com/PwnedWebsites#Gravatar",
     "https://www.bleepingcomputer.com/news/security/online-avatar-service-gravatar-allows-mass-collection-of-user-info/",
     "https://www.searchenginejournal.com/gravatar-breach/429282/",
     "https://www.itnews.com.au/news/gravatar-profile-add-on-leaks-data-on-millions-of-users-573607"
   ],
-  "crosswalk": {
-    "hibp": "Gravatar",
-    "cyberbreaches": "gravatar-2020-hibp"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Gravatar data scraping (2020)",
+      "summary": "In October 2020, a researcher disclosed that Gravatar's profile API could be enumerated without rate limiting. 167 million names, usernames, and email-hash records were scraped, and 114 million of the MD5 hashes were cracked to reveal email addresses.",
+      "timeline": [
+        {
+          "date": "2020-10-03",
+          "event": "Security researcher Carlo Di Dato publicly demonstrates that Gravatar profile data can be enumerated via its JSON API with virtually no rate limiting."
+        },
+        {
+          "date": "2020-10",
+          "event": "Gravatar states it has taken steps to close the enumeration vector and limit further bulk downloads."
+        },
+        {
+          "date": "2021-12",
+          "event": "A dataset of roughly 167 million scraped records circulates in the hacking community; 114 million MD5 email hashes are cracked."
+        },
+        {
+          "date": "2021-12",
+          "event": "The 114 million-record dataset is loaded into Have I Been Pwned, prompting renewed public attention."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Extraction de données Gravatar (2020)",
+      "summary": "En octobre 2020, un chercheur a révélé que l'API de profils de Gravatar pouvait être énumérée sans limitation de débit. 167 millions d'enregistrements (noms, pseudonymes et empreintes d'e-mails) ont été extraits, et 114 millions des hachages MD5 ont été craqués pour révéler les adresses e-mail.",
+      "timeline": [
+        {
+          "date": "2020-10-03",
+          "event": "Le chercheur en sécurité Carlo Di Dato démontre publiquement que les données de profil Gravatar peuvent être énumérées via son API JSON sans pratiquement aucune limitation de débit."
+        },
+        {
+          "date": "2020-10",
+          "event": "Gravatar déclare avoir pris des mesures pour fermer le vecteur d'énumération et limiter les téléchargements massifs ultérieurs."
+        },
+        {
+          "date": "2021-12",
+          "event": "Un jeu de données d'environ 167 millions d'enregistrements extraits circule dans la communauté du piratage ; 114 millions d'empreintes MD5 d'e-mails sont craquées."
+        },
+        {
+          "date": "2021-12",
+          "event": "Le jeu de données de 114 millions d'enregistrements est chargé dans Have I Been Pwned, suscitant un regain d'attention publique."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2020-10-03T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:04.283Z",
+  "updatedAt": "2026-11-30T20:59:04.089Z"
 }

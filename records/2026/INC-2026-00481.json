@@ -1,146 +1,81 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00481",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00481",
   "state": "published",
-  "lang": "en",
-  "title": "La Redoute: a logistics database of 96,000 customers tied to deliveries leaked",
-  "summary": "On 4 May 2026 a hacker using the alias Lagui published a database of roughly 96,000 La Redoute customers — names, postal addresses, phone numbers, emails and order/delivery histories — that the retailer traced to a January 2026 breach at its logistics partner Relais Colis.",
-  "dates": {
-    "disclosed": "2026-05-04",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2026-05-04T12:00:00.000Z",
-    "updated": "2026-11-28T10:30:54.385Z"
+  "source": {
+    "key": "cb:la-redoute-une-base-logistique-de-96-000-clients-liees-aux-livraisons-en-fuite",
+    "hash": "c2a1996fc4f144624f9451d51fe20b8106940a3f6c10be8be6507ba0f35161d2"
   },
-  "claim": null,
+  "eventKey": "chain:relais-colis",
+  "disclosedOn": "2026-05-04",
   "classification": {
-    "vector": "supply-chain",
+    "confidence": "reported",
     "impact": "data-theft",
-    "motive": "unknown",
+    "vector": "supply-chain",
     "causes": [
       "ICE-401"
-    ],
-    "confidence": "reported",
-    "actorType": "unknown",
-    "responseStatus": "unknown"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2.4,
-    "base": 2.7,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 2.3,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 2
-      },
-      {
-        "party": "organisations",
-        "kind": "TRU",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "O",
-      "SP": "C"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:M/PS:2/OB:L/OS:1/SB:N/SS:0/H:P-PRI2+O-TRU1/AS:R/AC:O/SP:C"
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "tags": [
+    "ecommerce",
+    "la redoute"
+  ],
+  "figures": {
+    "recordsAffected": 96000
   },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "basic",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "rated": "PB:M/PS:2/OB:L/OS:1/SB:N/SS:0/H:P-PRI2+O-TRU1",
   "victim": {
-    "id": "ORG-03217",
     "name": "La Redoute",
-    "slug": "la-redoute",
-    "sectors": [
-      "retail"
-    ],
-    "naics": [
-      "44-45"
-    ],
-    "countries": [
-      "FR"
-    ],
-    "sameEvent": [
-      "INC-2026-00043"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": -20.8819,
+      "lng": 55.4425,
+      "city": "La Redoute, Place Verdun"
+    }
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [
+  "parties": [
     {
-      "id": "ORG-02801",
+      "role": "victim",
+      "ref": "ORG-03217",
+      "name": "La Redoute"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-02801",
       "name": "Relais Colis",
-      "slug": "relais-colis"
+      "enriched": true
     }
   ],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [
-      "INC-2026-00043"
-    ],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-00043",
+      "createdAt": "2026-11-28T06:57:45.135Z"
+    }
+  ],
+  "crosswalk": {
+    "cyberbreaches": "la-redoute-une-base-logistique-de-96-000-clients-liees-aux-livraisons-en-fuite"
   },
-  "impact": {
-    "recordsAffected": 96000,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [],
   "references": [
     "https://www.cyberattaque.org/la-redoute-une-base-logistique-de-96-000-clients-liees-aux-livraisons-en-fuite/",
     "https://www.cnews.fr/vie-numerique/2026-01-16/un-risque-dexplosion-des-arnaques-la-livraison-relais-colis-confirme-avoir",
     "https://www.generation-nt.com/actualites/relais-colis-cyberattaque-donnees-personnelles-piratage-phishing-2069228"
   ],
-  "crosswalk": {
-    "cyberbreaches": "la-redoute-une-base-logistique-de-96-000-clients-liees-aux-livraisons-en-fuite"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "La Redoute: a logistics database of 96,000 customers tied to deliveries leaked",
+      "summary": "On 4 May 2026 a hacker using the alias Lagui published a database of roughly 96,000 La Redoute customers — names, postal addresses, phone numbers, emails and order/delivery histories — that the retailer traced to a January 2026 breach at its logistics partner Relais Colis."
+    },
+    "fr": {
+      "title": "La Redoute : une base logistique de 96 000 clients liées aux livraisons en fuite",
+      "summary": "Le 4 mai 2026, un hacker sous le pseudonyme Lagui a mis en ligne une base d’environ 96 000 clients de La Redoute — noms, adresses postales, téléphones, e-mails et historiques de commandes/livraisons — que l’enseigne attribue à un incident de janvier 2026 chez son partenaire logistique Relais Colis."
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-05-04T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:18.831Z",
+  "updatedAt": "2026-11-28T10:30:54.385Z"
 }

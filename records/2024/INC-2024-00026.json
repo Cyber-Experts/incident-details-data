@@ -1,171 +1,160 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2024-00026",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2024-00026",
   "state": "published",
-  "lang": "en",
-  "title": "XZ Utils backdoor (CVE-2024-3094)",
-  "summary": "A multi-year social-engineering campaign by a maintainer persona named 'Jia Tan' planted a hidden SSH backdoor in the XZ Utils compression library (liblzma) versions 5.6.0 and 5.6.1, scoring CVSS 10.0 — caught by chance days before it could reach stable Linux releases worldwide.",
-  "dates": {
-    "disclosed": "2024-03-29",
-    "occurred": "2023-01-01",
-    "confirmed": null,
-    "published": "2024-03-29T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:17.631Z"
+  "source": {
+    "key": "cb:xz-utils-2024",
+    "hash": "e5e1be75d8aa75f293bdaed21714dc4a7686fb5552e63f7d2f900b909ab2d8a6"
   },
-  "claim": null,
+  "disclosedOn": "2024-03-29",
+  "occurredOn": "2023-01-01",
   "classification": {
-    "vector": "supply-chain",
-    "impact": "unknown",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "vector": "supply-chain",
     "responseStatus": "contained"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 0.5,
-    "base": 0.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:L/OS:U/SB:U/SS:U/AS:R/AC:U"
-  },
-  "harm": {
-    "data": null,
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "supply-chain",
+    "open-source",
+    "backdoor",
+    "liblzma",
+    "sshd",
+    "social-engineering"
+  ],
   "victim": {
-    "id": "ORG-01028",
     "name": "XZ Utils / Linux open-source ecosystem",
-    "slug": "xz-utils-linux-open-source-ecosystem",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-01316",
-      "name": "Jia Tan",
-      "slug": "jia-tan"
+    "hq": {
+      "lat": 0,
+      "lng": 0,
+      "city": "Open-source project (distributed)"
     }
+  },
+  "actorNames": [
+    "Jia Tan"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [
+  "parties": [
     {
+      "role": "victim",
+      "ref": "ORG-01028",
+      "name": "XZ Utils / Linux open-source ecosystem"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01316",
+      "name": "Jia Tan"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/red-hat-enterprise-linux-10",
       "name": "Red Hat Enterprise Linux 10",
-      "slug": "red-hat-enterprise-linux-10"
-    }
-  ],
-  "campaigns": [
+      "enriched": true
+    },
     {
-      "name": "jia-tan-xz-backdoor",
-      "slug": "jia-tan-xz-backdoor"
+      "role": "campaign",
+      "ref": "campaign/jia-tan-xz-backdoor",
+      "name": "jia-tan-xz-backdoor"
     }
   ],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "cves": [
+    {
+      "id": "CVE-2024-3094"
+    }
+  ],
+  "crosswalk": {
+    "cyberbreaches": "xz-utils-2024"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [
-    "CVE-2024-3094"
-  ],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2021-2022",
-      "event": "A persona named 'Jia Tan' (JiaT75) begins contributing to the XZ Utils project, gradually building trust with the original maintainer over a multi-year campaign."
-    },
-    {
-      "date": "2023",
-      "event": "Amid pressure from sock-puppet accounts pushing the overworked maintainer to add a co-maintainer, Jia Tan is granted commit and release authority over XZ Utils."
-    },
-    {
-      "date": "2024-02-24",
-      "event": "XZ Utils 5.6.0 is released containing obfuscated malicious code hidden in disguised binary test files and a modified build-to-host.m4 in the release tarball."
-    },
-    {
-      "date": "2024-03-09",
-      "event": "XZ Utils 5.6.1 is released, refining the backdoor; the malicious build logic injects into liblzma during compilation on x86-64 glibc/GCC Linux systems."
-    },
-    {
-      "date": "2024-03-29",
-      "event": "Microsoft engineer Andres Freund, investigating ~500 ms SSH login latency and high CPU in liblzma, identifies the backdoor and reports it to the oss-security list."
-    },
-    {
-      "date": "2024-03-29",
-      "event": "CISA issues an alert; Red Hat, SUSE and Debian revert affected packages to safe versions; CVE-2024-3094 is assigned a CVSS 10.0 score."
-    },
-    {
-      "date": "2024-04-03",
-      "event": "Canonical delays the Ubuntu 24.04 LTS beta by a week as a precaution while the ecosystem audits the affected toolchain."
-    },
-    {
-      "date": "2024-05-29",
-      "event": "A clean XZ Utils 5.6.2 release is published; analysis of the multi-year operation and the Jia Tan persona continues across the security community."
-    }
-  ],
   "references": [
     "https://www.cisa.gov/news-events/alerts/2024/03/29/reported-supply-chain-compromise-affecting-xz-utils-data-compression-library-cve-2024-3094",
     "https://nvd.nist.gov/vuln/detail/CVE-2024-3094",
     "https://en.wikipedia.org/wiki/XZ_Utils_backdoor",
     "https://www.openwall.com/lists/oss-security/2024/03/29/4"
   ],
-  "crosswalk": {
-    "cyberbreaches": "xz-utils-2024"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "XZ Utils backdoor (CVE-2024-3094)",
+      "summary": "A multi-year social-engineering campaign by a maintainer persona named 'Jia Tan' planted a hidden SSH backdoor in the XZ Utils compression library (liblzma) versions 5.6.0 and 5.6.1, scoring CVSS 10.0 — caught by chance days before it could reach stable Linux releases worldwide.",
+      "body": "On **29 March 2024**, Microsoft engineer **Andres Freund** posted to the oss-security mailing list that he had found a **deliberately planted backdoor** in **XZ Utils**, a near-ubiquitous data-compression library whose `liblzma` component is linked by countless Linux programs — including, indirectly, **OpenSSH's sshd** on several distributions. Assigned **CVE-2024-3094** with the maximum **CVSS score of 10.0**, the backdoor was the culmination of a **multi-year social-engineering campaign** to take over a critical open-source project. It was caught **by chance**, days before the compromised versions reached widely-deployed stable releases.\n\n## How it was discovered\n\nFreund, a PostgreSQL developer, noticed that **SSH logins were taking roughly half a second longer** than expected and that **sshd processes were consuming unusual CPU**. Profiling traced the overhead to **liblzma**. Investigating further, he uncovered obfuscated code that hooked into the symbol-resolution path used by sshd, allowing an attacker holding a specific **Ed448 private key** to achieve **remote code execution** by sending a crafted authentication payload — a near-invisible, key-gated remote backdoor.\n\n## The long game\n\nThe backdoor was not a one-off commit. Beginning around **2021**, a maintainer persona named **\"Jia Tan\" (JiaT75)** built credibility in the XZ Utils community through legitimate contributions. Over 2022–2023, a chorus of **apparent sock-puppet accounts** pressured the project's overworked original maintainer to hand off responsibility, and Jia Tan was eventually granted **commit and release authority**.\n\nThe malicious payload was then introduced in stages. The dangerous code was **not present in the human-readable Git repository**; instead it was hidden in **disguised binary \"test\" files** and activated by a **modified `build-to-host.m4`** that existed only in the **release tarballs**. During compilation on **x86-64 Linux systems using glibc and GCC**, the build logic extracted and injected the malicious object into liblzma — ensuring ordinary source review of the Git tree would not reveal it.\n\n## Impact and containment\n\n- Affected versions were **XZ Utils 5.6.0 (24 February 2024)** and **5.6.1 (9 March 2024)**.\n- The backdoor reached **development and testing branches** of Fedora Rawhide/40-beta, Debian unstable/testing, Kali Linux and Arch Linux — but **most stable production releases had not yet shipped the compromised versions**.\n- **CISA** urged downgrading to a known-good release such as **5.4.6**; **Red Hat, SUSE and Debian** reverted packages on disclosure day; **Canonical** delayed the Ubuntu 24.04 LTS beta as a precaution.\n- A clean **5.6.2** was published in May 2024. No confirmed in-the-wild exploitation against production systems was established, because discovery preempted broad deployment.\n\n## Why it matters\n\nXZ Utils is the **defining case of open-source supply-chain subversion through trust, not technical exploitation**. The attacker did not breach a server; they **socially engineered their way into maintainership** of a foundational library and weaponized the **build pipeline** so the backdoor never appeared in reviewed source. Its discovery hinged on a **single engineer noticing a half-second of latency** — a sobering reminder of how thin the margin was. The incident catalyzed durable change: scrutiny of **maintainer burnout and single-maintainer projects**, funding initiatives for critical open-source infrastructure, wider adoption of **reproducible builds and tarball-vs-repository diffing**, and renewed attention to the assumption that \"many eyes\" automatically make open-source code safe.",
+      "timeline": [
+        {
+          "date": "2021-2022",
+          "event": "A persona named 'Jia Tan' (JiaT75) begins contributing to the XZ Utils project, gradually building trust with the original maintainer over a multi-year campaign."
+        },
+        {
+          "date": "2023",
+          "event": "Amid pressure from sock-puppet accounts pushing the overworked maintainer to add a co-maintainer, Jia Tan is granted commit and release authority over XZ Utils."
+        },
+        {
+          "date": "2024-02-24",
+          "event": "XZ Utils 5.6.0 is released containing obfuscated malicious code hidden in disguised binary test files and a modified build-to-host.m4 in the release tarball."
+        },
+        {
+          "date": "2024-03-09",
+          "event": "XZ Utils 5.6.1 is released, refining the backdoor; the malicious build logic injects into liblzma during compilation on x86-64 glibc/GCC Linux systems."
+        },
+        {
+          "date": "2024-03-29",
+          "event": "Microsoft engineer Andres Freund, investigating ~500 ms SSH login latency and high CPU in liblzma, identifies the backdoor and reports it to the oss-security list."
+        },
+        {
+          "date": "2024-03-29",
+          "event": "CISA issues an alert; Red Hat, SUSE and Debian revert affected packages to safe versions; CVE-2024-3094 is assigned a CVSS 10.0 score."
+        },
+        {
+          "date": "2024-04-03",
+          "event": "Canonical delays the Ubuntu 24.04 LTS beta by a week as a precaution while the ecosystem audits the affected toolchain."
+        },
+        {
+          "date": "2024-05-29",
+          "event": "A clean XZ Utils 5.6.2 release is published; analysis of the multi-year operation and the Jia Tan persona continues across the security community."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Porte dérobée dans XZ Utils (CVE-2024-3094)",
+      "summary": "Une campagne d'ingénierie sociale pluriannuelle menée par un personnage de mainteneur nommé « Jia Tan » a implanté une porte dérobée SSH dissimulée dans la bibliothèque de compression XZ Utils (liblzma) versions 5.6.0 et 5.6.1, notée CVSS 10,0 — découverte par hasard quelques jours avant qu'elle ne puisse atteindre les versions stables de Linux dans le monde entier.",
+      "body": "Le **29 mars 2024**, l'ingénieur de Microsoft **Andres Freund** a annoncé sur la liste de diffusion oss-security qu'il avait découvert une **porte dérobée délibérément implantée** dans **XZ Utils**, une bibliothèque de compression de données quasi omniprésente dont le composant `liblzma` est lié par d'innombrables programmes Linux — y compris, indirectement, le **sshd d'OpenSSH** sur plusieurs distributions. Référencée **CVE-2024-3094** avec le **score CVSS maximal de 10,0**, la porte dérobée était l'aboutissement d'une **campagne d'ingénierie sociale pluriannuelle** visant à prendre le contrôle d'un projet open source critique. Elle a été découverte **par hasard**, quelques jours avant que les versions compromises n'atteignent des versions stables largement déployées.\n\n## Comment elle a été découverte\n\nFreund, développeur de PostgreSQL, a remarqué que les **connexions SSH prenaient environ une demi-seconde de plus** que prévu et que les **processus sshd consommaient une quantité inhabituelle de CPU**. Le profilage a relié ce surcoût à **liblzma**. En enquêtant davantage, il a mis au jour du code obfusqué qui s'accrochait au chemin de résolution de symboles utilisé par sshd, permettant à un attaquant détenant une **clé privée Ed448** spécifique d'obtenir une **exécution de code à distance** en envoyant une charge d'authentification forgée — une porte dérobée distante quasi invisible, verrouillée par clé.\n\n## Le jeu de longue haleine\n\nLa porte dérobée n'était pas un commit isolé. À partir de **2021** environ, un personnage de mainteneur nommé **« Jia Tan » (JiaT75)** a bâti sa crédibilité dans la communauté XZ Utils par des contributions légitimes. En 2022–2023, un concert de **comptes fantoches apparents** a poussé le mainteneur d'origine surchargé à céder ses responsabilités, et Jia Tan s'est finalement vu accorder l'**autorité de commit et de publication**.\n\nLa charge malveillante a ensuite été introduite par étapes. Le code dangereux **n'était pas présent dans le dépôt Git lisible par l'humain** ; il était au contraire dissimulé dans des **fichiers « de test » binaires déguisés** et activé par un **`build-to-host.m4` modifié** qui n'existait que dans les **archives de publication**. Lors de la compilation sur les **systèmes Linux x86-64 utilisant glibc et GCC**, la logique de build extrayait et injectait l'objet malveillant dans liblzma — garantissant qu'une revue ordinaire du code source de l'arbre Git ne le révélerait pas.\n\n## Impact et confinement\n\n- Les versions affectées étaient **XZ Utils 5.6.0 (24 février 2024)** et **5.6.1 (9 mars 2024)**.\n- La porte dérobée a atteint les **branches de développement et de test** de Fedora Rawhide/40-bêta, Debian unstable/testing, Kali Linux et Arch Linux — mais **la plupart des versions stables de production n'avaient pas encore livré les versions compromises**.\n- La **CISA** a exhorté à revenir à une version saine connue telle que la **5.4.6** ; **Red Hat, SUSE et Debian** ont rétabli les paquets le jour de la divulgation ; **Canonical** a reporté la bêta d'Ubuntu 24.04 LTS par précaution.\n- Une **5.6.2** saine a été publiée en mai 2024. Aucune exploitation confirmée en conditions réelles contre des systèmes de production n'a été établie, la découverte ayant devancé un déploiement à grande échelle.\n\n## Pourquoi c'est important\n\nXZ Utils est le **cas emblématique de la subversion de la chaîne d'approvisionnement open source par la confiance, et non par l'exploitation technique**. L'attaquant n'a pas compromis un serveur ; il s'est **frayé un chemin par ingénierie sociale jusqu'au statut de mainteneur** d'une bibliothèque fondamentale et a militarisé le **pipeline de build** afin que la porte dérobée n'apparaisse jamais dans le code source révisé. Sa découverte a tenu à un **seul ingénieur remarquant une demi-seconde de latence** — un rappel inquiétant de l'étroitesse de la marge. L'incident a catalysé des changements durables : un examen attentif de l'**épuisement des mainteneurs et des projets à mainteneur unique**, des initiatives de financement pour les infrastructures open source critiques, une adoption plus large des **builds reproductibles et de la comparaison archive-contre-dépôt**, et une attention renouvelée à l'hypothèse selon laquelle « de nombreux yeux » rendraient automatiquement sûr le code open source.",
+      "timeline": [
+        {
+          "date": "2021-2022",
+          "event": "Un personnage nommé « Jia Tan » (JiaT75) commence à contribuer au projet XZ Utils, gagnant progressivement la confiance du mainteneur d'origine au fil d'une campagne pluriannuelle."
+        },
+        {
+          "date": "2023",
+          "event": "Sous la pression de comptes fantoches poussant le mainteneur surchargé à ajouter un co-mainteneur, Jia Tan se voit accorder l'autorité de commit et de publication sur XZ Utils."
+        },
+        {
+          "date": "2024-02-24",
+          "event": "XZ Utils 5.6.0 est publié, contenant du code malveillant obfusqué dissimulé dans des fichiers de test binaires déguisés et un build-to-host.m4 modifié dans l'archive de publication."
+        },
+        {
+          "date": "2024-03-09",
+          "event": "XZ Utils 5.6.1 est publié, affinant la porte dérobée ; la logique de build malveillante s'injecte dans liblzma lors de la compilation sur les systèmes Linux x86-64 glibc/GCC."
+        },
+        {
+          "date": "2024-03-29",
+          "event": "L'ingénieur de Microsoft Andres Freund, enquêtant sur une latence de connexion SSH d'environ 500 ms et une forte consommation CPU dans liblzma, identifie la porte dérobée et la signale à la liste oss-security."
+        },
+        {
+          "date": "2024-03-29",
+          "event": "La CISA émet une alerte ; Red Hat, SUSE et Debian rétablissent les paquets affectés vers des versions sûres ; CVE-2024-3094 reçoit un score CVSS de 10,0."
+        },
+        {
+          "date": "2024-04-03",
+          "event": "Canonical reporte d'une semaine la bêta d'Ubuntu 24.04 LTS par précaution, le temps que l'écosystème audite la chaîne d'outils affectée."
+        },
+        {
+          "date": "2024-05-29",
+          "event": "Une version XZ Utils 5.6.2 saine est publiée ; l'analyse de l'opération pluriannuelle et du personnage Jia Tan se poursuit dans la communauté de la sécurité."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2024-03-29T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:12.718Z",
+  "updatedAt": "2026-11-30T20:59:17.631Z"
 }

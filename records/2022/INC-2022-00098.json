@@ -1,145 +1,57 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2022-00098",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2022-00098",
   "state": "published",
-  "lang": "en",
-  "title": "SickKids hospital ransomware attack",
-  "summary": "Toronto's Hospital for Sick Children was hit by a ransomware attack over the December 2022 holidays that delayed lab and imaging results; in a rare move, the LockBit gang apologized, blamed a rogue affiliate, and released a free decryptor.",
-  "dates": {
-    "disclosed": "2022-12-18",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2022-12-18T12:00:00.000Z",
-    "updated": "2026-11-28T01:42:10.417Z"
+  "source": {
+    "key": "cb:sickkids-2022",
+    "hash": "dbf9f27c896ccfdbbe559097f48535dba10d2080cb0673ee56c941f00eafb8e9"
   },
-  "claim": null,
+  "disclosedOn": "2022-12-18",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "criminal",
-    "responseStatus": "resolved"
+    "responseStatus": "resolved",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2.3,
-    "base": 2.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 2.1,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:3/OB:L/OS:U/SB:U/SS:U/H:P-PRI3/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "special",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "CA"
+  ],
+  "tags": [
+    "ransomware",
+    "healthcare",
+    "lockbit",
+    "hospital",
+    "canada"
+  ],
   "victim": {
-    "id": "ORG-00921",
     "name": "The Hospital for Sick Children",
-    "slug": "the-hospital-for-sick-children",
-    "sectors": [
-      "healthcare"
-    ],
-    "naics": [
-      "62"
-    ],
-    "countries": [
-      "CA"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 43.6574,
+      "lng": -79.387,
+      "city": "Toronto, Ontario"
+    }
   },
-  "actors": [
+  "actorNames": [
+    "LockBit"
+  ],
+  "parties": [
     {
-      "id": "ACT-00135",
-      "name": "LockBit",
-      "slug": "lockbit",
-      "aliases": [
-        "LockBit 2.0",
-        "LockBit 3.0",
-        "LockBit Black",
-        "LockBit Green"
-      ]
+      "role": "victim",
+      "ref": "ORG-00921",
+      "name": "The Hospital for Sick Children"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00135",
+      "name": "LockBit"
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "sickkids-2022"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2022-12-18",
-      "event": "SickKids detects a ransomware attack affecting internal and corporate systems, phone lines, and its website."
-    },
-    {
-      "date": "2022-12-19",
-      "event": "The hospital declares a Code Grey (system failure) and reports delays in lab and imaging results."
-    },
-    {
-      "date": "2022-12-29",
-      "event": "SickKids says it has restored about half of its priority systems."
-    },
-    {
-      "date": "2022-12-31",
-      "event": "The LockBit gang apologizes, says an affiliate broke its rules by attacking a hospital, and offers a free decryptor."
-    },
-    {
-      "date": "2023-01-01",
-      "event": "SickKids confirms it is aware of the apology and is testing the decryptor while continuing its own restoration."
-    },
-    {
-      "date": "2023-01-12",
-      "event": "SickKids reports systems are back up and running, with no evidence of patient or employee data theft."
-    }
-  ],
   "references": [
     "https://www.bleepingcomputer.com/news/security/ransomware-gang-apologizes-gives-sickkids-hospital-free-decryptor/",
     "https://www.cbc.ca/news/canada/toronto/sickkids-attack-1.6705843",
@@ -147,21 +59,71 @@
     "https://www.healthcareitnews.com/news/lockbit-ransomware-group-apologizes-childrens-hospital-cyberattack",
     "https://www.theregister.com/2023/01/04/lockbit_sickkids_ransomware/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "sickkids-2022"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "SickKids hospital ransomware attack",
+      "summary": "Toronto's Hospital for Sick Children was hit by a ransomware attack over the December 2022 holidays that delayed lab and imaging results; in a rare move, the LockBit gang apologized, blamed a rogue affiliate, and released a free decryptor.",
+      "body": "On **18 December 2022**, **The Hospital for Sick Children (SickKids)** in Toronto — one of the largest and most respected pediatric hospitals in the world — was struck by a **ransomware attack** during the holiday period, disrupting clinical and corporate systems at a children's hospital and triggering an unusual sequence of events involving the **LockBit** ransomware cartel.\n\n## What happened\n\nThe attack impacted **internal and corporate systems, hospital phone lines, and the SickKids website**. The hospital activated a **Code Grey** — its designation for a system failure — and warned that the incident was causing **delays in retrieving lab and imaging results** and contributing to longer patient wait times. Critically, the attack encrypted only a limited number of systems, and SickKids emphasized that **no patient transfers or operational shutdowns** were required.\n\nSickKids worked through the holidays to restore service, reporting roughly **50% of priority systems** back online by 29 December and a near-complete recovery by **mid-January 2023**. The hospital stated it found **no evidence that personal information of patients or staff had been compromised**.\n\n## A rare apology from LockBit\n\nThe most notable feature of the incident was the response of the attacker. On **31 December 2022**, the **LockBit** ransomware-as-a-service group posted a public statement apologizing for the attack and offering SickKids a **free decryptor**. LockBit claimed that one of its **affiliates had violated the gang's stated rules** prohibiting attacks on healthcare and other \"critical\" institutions, and that the offending partner had been **blocked and expelled** from its affiliate program.\n\nSickKids acknowledged the apology and said it was **analyzing the decryptor** while continuing its own remediation. Security experts cautioned that such tools typically recover only about two-thirds of encrypted files and questioned whether LockBit's gesture was genuine remorse or a **reputation-management and recruitment tactic** — the group notoriously declined to extend the same courtesy to other victims.\n\n## Impact\n\n- Clinical delays in **lab and imaging results** and longer patient wait times over a multi-week period.\n- Disruption to **phone systems and the public website**.\n- No confirmed theft of patient or employee data.\n- A near-complete recovery within roughly **four weeks**.\n\n## Why it matters\n\nThe SickKids attack crystallized the debate over **ransomware affiliates targeting hospitals** and the hollowness of cybercriminal \"ethics.\" It demonstrated both the real-world clinical risk of attacks on pediatric care and the chaotic accountability inside ransomware-as-a-service operations, where a central brand like LockBit could publicly disclaim an affiliate's actions yet bear ultimate responsibility for arming them. The episode became a frequently cited example in healthcare cybersecurity and in the international law-enforcement campaign that would dismantle LockBit's infrastructure in 2024.",
+      "timeline": [
+        {
+          "date": "2022-12-18",
+          "event": "SickKids detects a ransomware attack affecting internal and corporate systems, phone lines, and its website."
+        },
+        {
+          "date": "2022-12-19",
+          "event": "The hospital declares a Code Grey (system failure) and reports delays in lab and imaging results."
+        },
+        {
+          "date": "2022-12-29",
+          "event": "SickKids says it has restored about half of its priority systems."
+        },
+        {
+          "date": "2022-12-31",
+          "event": "The LockBit gang apologizes, says an affiliate broke its rules by attacking a hospital, and offers a free decryptor."
+        },
+        {
+          "date": "2023-01-01",
+          "event": "SickKids confirms it is aware of the apology and is testing the decryptor while continuing its own restoration."
+        },
+        {
+          "date": "2023-01-12",
+          "event": "SickKids reports systems are back up and running, with no evidence of patient or employee data theft."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel de l'hôpital SickKids",
+      "summary": "L'Hôpital pour enfants malades de Toronto a été frappé par une attaque par rançongiciel durant les fêtes de décembre 2022, retardant les résultats de laboratoire et d'imagerie ; fait rare, le gang LockBit a présenté ses excuses, a blâmé un affilié rebelle et a fourni un déchiffreur gratuit.",
+      "body": "Le **18 décembre 2022**, l'**Hôpital pour enfants malades (SickKids)** de Toronto — l'un des plus grands et des plus respectés hôpitaux pédiatriques au monde — a été frappé par une **attaque par rançongiciel** pendant la période des fêtes, perturbant les systèmes cliniques et corporatifs d'un hôpital pour enfants et déclenchant une séquence d'événements inhabituelle impliquant le cartel de rançongiciels **LockBit**.\n\n## Ce qui s'est passé\n\nL'attaque a touché les **systèmes internes et corporatifs, les lignes téléphoniques de l'hôpital et le site Web de SickKids**. L'hôpital a activé un **Code Gris** — sa désignation pour une défaillance des systèmes — et a averti que l'incident provoquait des **retards dans la récupération des résultats de laboratoire et d'imagerie** et contribuait à allonger les temps d'attente des patients. Fait crucial, l'attaque n'a chiffré qu'un nombre limité de systèmes, et SickKids a souligné qu'**aucun transfert de patient ni arrêt opérationnel** n'avait été nécessaire.\n\nSickKids a travaillé tout au long des fêtes pour rétablir le service, rapportant qu'environ **50 % des systèmes prioritaires** étaient de nouveau en ligne le 29 décembre et une récupération quasi complète à la **mi-janvier 2023**. L'hôpital a déclaré n'avoir trouvé **aucune preuve que des informations personnelles de patients ou du personnel aient été compromises**.\n\n## Des excuses rares de la part de LockBit\n\nL'aspect le plus remarquable de l'incident a été la réponse de l'attaquant. Le **31 décembre 2022**, le groupe de rançongiciel-en-tant-que-service **LockBit** a publié une déclaration s'excusant pour l'attaque et offrant à SickKids un **déchiffreur gratuit**. LockBit a affirmé que l'un de ses **affiliés avait enfreint les règles déclarées du gang** interdisant les attaques contre les établissements de santé et autres institutions « critiques », et que le partenaire fautif avait été **bloqué et expulsé** de son programme d'affiliés.\n\nSickKids a pris acte des excuses et a déclaré qu'il **analysait le déchiffreur** tout en poursuivant sa propre remédiation. Les experts en sécurité ont mis en garde sur le fait que de tels outils ne récupèrent généralement qu'environ deux tiers des fichiers chiffrés et ont mis en doute la sincérité du geste de LockBit, y voyant plutôt une **tactique de gestion de réputation et de recrutement** — le groupe ayant notoirement refusé d'accorder la même courtoisie à d'autres victimes.\n\n## Impact\n\n- Retards cliniques dans les **résultats de laboratoire et d'imagerie** et allongement des temps d'attente des patients sur une période de plusieurs semaines.\n- Perturbation des **systèmes téléphoniques et du site Web public**.\n- Aucun vol confirmé de données de patients ou d'employés.\n- Une récupération quasi complète en environ **quatre semaines**.\n\n## Pourquoi c'est important\n\nL'attaque de SickKids a cristallisé le débat sur les **affiliés de rançongiciels ciblant les hôpitaux** et sur le vide de « l'éthique » cybercriminelle. Elle a démontré à la fois le risque clinique réel des attaques contre les soins pédiatriques et la responsabilité chaotique au sein des opérations de rançongiciel-en-tant-que-service, où une marque centrale comme LockBit pouvait désavouer publiquement les actions d'un affilié tout en portant la responsabilité ultime de les avoir armés. L'épisode est devenu un exemple fréquemment cité dans la cybersécurité du secteur de la santé et dans la campagne internationale d'application de la loi qui démantèlerait l'infrastructure de LockBit en 2024.",
+      "timeline": [
+        {
+          "date": "2022-12-18",
+          "event": "SickKids détecte une attaque par rançongiciel touchant les systèmes internes et corporatifs, les lignes téléphoniques et son site Web."
+        },
+        {
+          "date": "2022-12-19",
+          "event": "L'hôpital déclare un Code Gris (défaillance des systèmes) et signale des retards dans les résultats de laboratoire et d'imagerie."
+        },
+        {
+          "date": "2022-12-29",
+          "event": "SickKids indique avoir rétabli environ la moitié de ses systèmes prioritaires."
+        },
+        {
+          "date": "2022-12-31",
+          "event": "Le gang LockBit présente ses excuses, affirme qu'un affilié a enfreint ses règles en attaquant un hôpital et offre un déchiffreur gratuit."
+        },
+        {
+          "date": "2023-01-01",
+          "event": "SickKids confirme avoir connaissance des excuses et teste le déchiffreur tout en poursuivant sa propre restauration."
+        },
+        {
+          "date": "2023-01-12",
+          "event": "SickKids annonce que ses systèmes sont de nouveau opérationnels, sans preuve de vol de données de patients ou d'employés."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2022-12-18T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:10.414Z",
+  "updatedAt": "2026-11-28T01:42:10.417Z"
 }

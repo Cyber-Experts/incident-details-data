@@ -1,160 +1,124 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2024-00121",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2024-00121",
   "state": "published",
-  "lang": "en",
-  "title": "RECOPE RansomHub ransomware attack",
-  "summary": "RansomHub ransomware forced Costa Rica's state oil refiner RECOPE to switch its entire fuel-distribution network to manual operations, triggering the first real-world deployment of the U.S. State Department's FALCON cyber-response program.",
-  "dates": {
-    "disclosed": "2024-11-27",
-    "occurred": "2024-01-01",
-    "confirmed": null,
-    "published": "2024-11-27T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:21.675Z"
+  "source": {
+    "key": "cb:recope-costa-rica-2024",
+    "hash": "b17483fc1b13bb00737ff8c96ebf9fd2064dc5852c114cd5e47057fc7aac9efe"
   },
-  "claim": null,
+  "disclosedOn": "2024-11-27",
+  "occurredOn": "2024-01-01",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "criminal",
-    "responseStatus": "resolved"
+    "responseStatus": "resolved",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.1,
-    "base": 1.2,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:1/OB:L/OS:U/SB:U/SS:U/H:P-PRI1/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
+  "sectors": [
+    "utilities"
+  ],
+  "countries": [
+    "CR"
+  ],
+  "tags": [
+    "ransomware",
+    "ransomhub",
+    "energy",
+    "critical-infrastructure",
+    "costa-rica"
+  ],
+  "figures": {
+    "ransomDemandedUsd": 5000000
   },
   "victim": {
-    "id": "ORG-01120",
     "name": "Refinadora Costarricense de Petróleo",
-    "slug": "refinadora-costarricense-de-petroleo",
-    "sectors": [
-      "utilities"
-    ],
-    "naics": [
-      "22"
-    ],
-    "countries": [
-      "CR"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 9.981,
+      "lng": -84.208,
+      "city": "San José"
+    }
   },
-  "actors": [
+  "actorNames": [
+    "RansomHub"
+  ],
+  "parties": [
     {
-      "id": "ACT-00167",
-      "name": "RansomHub",
-      "slug": "ransomhub",
-      "externalIds": {
-        "misp": "9d218bb3-fc59-43e0-a273-a0a0fb5c463e",
-        "malpedia": "RansomHub"
-      }
+      "role": "victim",
+      "ref": "ORG-01120",
+      "name": "Refinadora Costarricense de Petróleo"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00167",
+      "name": "RansomHub"
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "recope-costa-rica-2024"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": 5000000,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2024",
-      "event": "Attackers gain initial access to RECOPE via a phishing email and dwell on the network for several months."
-    },
-    {
-      "date": "2024-11-27",
-      "event": "On the eve of U.S. Thanksgiving, ransomware is deployed and RECOPE's digital systems for fuel sales and payments are taken down."
-    },
-    {
-      "date": "2024-11-28",
-      "event": "RECOPE switches to fully manual fuel distribution; the U.S. FALCON response team arrives on-site within roughly 36 hours."
-    },
-    {
-      "date": "2024-11",
-      "event": "RansomHub claims responsibility and demands about $5 million, threatening to sell the stolen data; Costa Rica refuses to pay."
-    },
-    {
-      "date": "2024-12",
-      "event": "The FALCON team works on-site for around 10 days, restoring systems from backups and hardening them, then continues remote support through mid-December."
-    }
-  ],
   "references": [
     "https://therecord.media/costa-rica-state-energy-company-ransomware",
     "https://therecord.media/state-department-falcon-cyber-response-costa-rica-recope",
     "https://icsstrive.com/incident/costa-rica-recope-switches-to-manual-operations/",
     "https://ticotimes.net/2024/11/29/major-cyberattack-disrupts-costa-rica-recope-digital-systems"
   ],
-  "crosswalk": {
-    "cyberbreaches": "recope-costa-rica-2024"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "RECOPE RansomHub ransomware attack",
+      "summary": "RansomHub ransomware forced Costa Rica's state oil refiner RECOPE to switch its entire fuel-distribution network to manual operations, triggering the first real-world deployment of the U.S. State Department's FALCON cyber-response program.",
+      "body": "On **27 November 2024**, the eve of U.S. Thanksgiving, Costa Rica's state-owned oil refiner and fuel distributor **RECOPE (Refinadora Costarricense de Petróleo)** was hit by **RansomHub** ransomware. The attack knocked out the digital systems that handle fuel sales and payments, forcing the company to run the nation's fuel supply **by hand**.\n\n## What happened\n\nInvestigators determined the intrusion began with a **phishing email** that gave attackers an initial foothold. They then dwelled on RECOPE's network for **several months** before detonating the ransomware, encrypting the systems that control payment processing and fuel-dispatch logistics.\n\nWith its digital backbone down, RECOPE shifted to **entirely manual operations**. Terminal staff extended working hours late into the night to keep tanker trucks moving — roughly **203 fuel trucks** were filled during the initial response window — but the manual workflow slowed deliveries and caused fuel-supply delays at filling stations nationwide.\n\n## The U.S. FALCON response\n\nThe RECOPE incident became the **first operational deployment** of the U.S. State Department's new **FALCON** program — *Foreign Assistance Leveraged for Cybersecurity Operational Needs*. Designed to surge expert responders to allied nations facing major cyberattacks, FALCON had personnel on the ground in San José **within about 36 hours**, arriving on Thanksgiving afternoon.\n\nThe team helped RECOPE investigate the breach, **evict the ransomware actor**, restore data from backups, bring systems back online, and harden them against future attacks. They worked on-site for roughly **10 days**, followed by remote support through mid-December. The operation drew about **$500,000** from FALCON's roughly $10 million budget.\n\n## Attribution and demand\n\n**RansomHub** — at the time one of the most prolific ransomware-as-a-service brands — claimed responsibility, demanding around **$5 million** and threatening to auction the stolen data on the dark web. Consistent with Costa Rica's hard line since the 2022 Conti and Hive attacks, the government **refused to pay**.\n\n## Why it matters\n\nRECOPE underscored that **energy and fuel logistics** are prime ransomware targets: even when refining itself continues, losing the payment and dispatch IT layer can choke a country's fuel distribution. It also marked a turning point in **international cyber assistance** — FALCON's debut showed how the U.S. could rapidly project incident-response capacity to a partner nation in crisis, a model shaped directly by Costa Rica's earlier ordeal as the repeated victim of state-tolerated ransomware crews.",
+      "timeline": [
+        {
+          "date": "2024",
+          "event": "Attackers gain initial access to RECOPE via a phishing email and dwell on the network for several months."
+        },
+        {
+          "date": "2024-11-27",
+          "event": "On the eve of U.S. Thanksgiving, ransomware is deployed and RECOPE's digital systems for fuel sales and payments are taken down."
+        },
+        {
+          "date": "2024-11-28",
+          "event": "RECOPE switches to fully manual fuel distribution; the U.S. FALCON response team arrives on-site within roughly 36 hours."
+        },
+        {
+          "date": "2024-11",
+          "event": "RansomHub claims responsibility and demands about $5 million, threatening to sell the stolen data; Costa Rica refuses to pay."
+        },
+        {
+          "date": "2024-12",
+          "event": "The FALCON team works on-site for around 10 days, restoring systems from backups and hardening them, then continues remote support through mid-December."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel RansomHub contre RECOPE",
+      "summary": "Le rançongiciel RansomHub a contraint le raffineur public costaricien RECOPE à basculer tout son réseau de distribution de carburant en mode manuel, déclenchant le premier déploiement réel du programme de cyber-réponse FALCON du département d'État américain.",
+      "body": "Le **27 novembre 2024**, veille de Thanksgiving aux États-Unis, le raffineur et distributeur public de carburant du Costa Rica, **RECOPE (Refinadora Costarricense de Petróleo)**, a été frappé par le rançongiciel **RansomHub**. L'attaque a mis hors service les systèmes numériques de vente et de paiement de carburant, obligeant l'entreprise à gérer l'approvisionnement du pays **à la main**.\n\n## Ce qui s'est passé\n\nLes enquêteurs ont établi que l'intrusion avait commencé par un **courriel d'hameçonnage** qui a donné aux attaquants un premier point d'ancrage. Ils sont ensuite restés présents sur le réseau de RECOPE pendant **plusieurs mois** avant de déclencher le rançongiciel, chiffrant les systèmes qui contrôlent le traitement des paiements et la logistique d'expédition du carburant.\n\nPrivée de sa colonne vertébrale numérique, RECOPE est passée à des **opérations entièrement manuelles**. Le personnel des terminaux a prolongé ses horaires tard dans la nuit pour maintenir la circulation des camions-citernes — environ **203 camions de carburant** ont été remplis pendant la première phase de réponse — mais le fonctionnement manuel a ralenti les livraisons et causé des retards d'approvisionnement dans les stations-service du pays.\n\n## La réponse américaine FALCON\n\nL'incident RECOPE est devenu le **premier déploiement opérationnel** du nouveau programme **FALCON** du département d'État américain — *Foreign Assistance Leveraged for Cybersecurity Operational Needs*. Conçu pour envoyer en renfort des experts auprès de nations alliées confrontées à de graves cyberattaques, FALCON avait du personnel à San José **en environ 36 heures**, arrivé l'après-midi de Thanksgiving.\n\nL'équipe a aidé RECOPE à enquêter sur la compromission, à **expulser l'acteur du rançongiciel**, à restaurer les données à partir des sauvegardes, à remettre les systèmes en ligne et à les durcir contre de futures attaques. Elle a travaillé sur place environ **10 jours**, suivis d'un soutien à distance jusqu'à la mi-décembre. L'opération a mobilisé environ **500 000 dollars** sur le budget d'environ 10 millions de dollars de FALCON.\n\n## Attribution et rançon\n\n**RansomHub** — à l'époque l'une des marques de rançongiciel-as-a-service les plus prolifiques — a revendiqué l'attaque, réclamant environ **5 millions de dollars** et menaçant de mettre aux enchères les données volées sur le dark web. Conformément à la ligne dure du Costa Rica depuis les attaques Conti et Hive de 2022, le gouvernement a **refusé de payer**.\n\n## Pourquoi c'est important\n\nRECOPE a confirmé que l'**énergie et la logistique des carburants** sont des cibles privilégiées des rançongiciels : même lorsque le raffinage se poursuit, la perte de la couche informatique de paiement et d'expédition peut étrangler la distribution de carburant d'un pays. L'épisode a aussi marqué un tournant dans l'**assistance internationale en cybersécurité** — les débuts de FALCON ont montré comment les États-Unis pouvaient rapidement projeter une capacité de réponse aux incidents vers un pays partenaire en crise, un modèle façonné directement par les épreuves antérieures du Costa Rica, victime répétée de groupes de rançongiciels tolérés par des États.",
+      "timeline": [
+        {
+          "date": "2024",
+          "event": "Les attaquants obtiennent un accès initial à RECOPE via un courriel d'hameçonnage et restent présents sur le réseau pendant plusieurs mois."
+        },
+        {
+          "date": "2024-11-27",
+          "event": "À la veille de Thanksgiving aux États-Unis, le rançongiciel est déployé et les systèmes numériques de vente et de paiement de carburant de RECOPE sont mis hors service."
+        },
+        {
+          "date": "2024-11-28",
+          "event": "RECOPE passe à une distribution de carburant entièrement manuelle ; l'équipe de réponse américaine FALCON arrive sur place en environ 36 heures."
+        },
+        {
+          "date": "2024-11",
+          "event": "RansomHub revendique l'attaque et réclame environ 5 millions de dollars, menaçant de vendre les données volées ; le Costa Rica refuse de payer."
+        },
+        {
+          "date": "2024-12",
+          "event": "L'équipe FALCON travaille sur place environ 10 jours, restaure les systèmes à partir des sauvegardes et les durcit, puis poursuit un soutien à distance jusqu'à la mi-décembre."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2024-11-27T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:15.218Z",
+  "updatedAt": "2026-11-30T20:59:21.675Z"
 }

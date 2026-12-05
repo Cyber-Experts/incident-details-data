@@ -1,156 +1,124 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2023-00076",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2023-00076",
   "state": "published",
-  "lang": "en",
-  "title": "ALAB Laboratoria ransomware data leak",
-  "summary": "The RA World ransomware gang breached Poland's nationwide ALAB Laboratoria medical-lab network, stealing patient test results and PESEL identity numbers. ALAB refused to pay, and the criminals published sensitive medical data on tens of thousands of patients in what became Poland's largest medical data breach.",
-  "dates": {
-    "disclosed": "2023-11-19",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2023-11-19T12:00:00.000Z",
-    "updated": "2026-11-28T06:14:18.445Z"
+  "source": {
+    "key": "cb:alab-laboratoria-2023",
+    "hash": "1aedf7547419dc7c2873f50d7d87c6b0f50f220f81fccab1a75b9b76063f98ec"
   },
-  "claim": null,
+  "disclosedOn": "2023-11-19",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "criminal",
-    "responseStatus": "resolved"
+    "responseStatus": "resolved",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 3.5,
-    "base": 3.9,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 3.5,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:M/PS:3/OB:L/OS:U/SB:U/SS:U/H:P-PRI3/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "special",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "PL"
+  ],
+  "tags": [
+    "ransomware",
+    "healthcare",
+    "data-leak",
+    "medical-records",
+    "ra-world"
+  ],
+  "figures": {
+    "recordsAffected": 50000,
+    "peopleAffected": 50000
   },
   "victim": {
-    "id": "ORG-00997",
     "name": "ALAB Laboratoria",
-    "slug": "alab-laboratoria",
-    "sectors": [
-      "healthcare"
-    ],
-    "naics": [
-      "62"
-    ],
-    "countries": [
-      "PL"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 52.2297,
+      "lng": 21.0122,
+      "city": "Warsaw, Poland"
+    }
   },
-  "actors": [
+  "actorNames": [
+    "RA World"
+  ],
+  "parties": [
     {
-      "id": "ACT-01312",
-      "name": "RA World",
-      "slug": "ra-world"
+      "role": "victim",
+      "ref": "ORG-00997",
+      "name": "ALAB Laboratoria"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01312",
+      "name": "RA World"
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "alab-laboratoria-2023"
   },
-  "impact": {
-    "recordsAffected": 50000,
-    "peopleAffected": 50000,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2023-11-19",
-      "event": "ALAB Laboratoria detects a ransomware intrusion by the RA World gang affecting systems holding sensitive patient data."
-    },
-    {
-      "date": "2023-11-27",
-      "event": "ALAB publicly confirms the cyberattack and reports it to the Polish data-protection authority (UODO) and law enforcement."
-    },
-    {
-      "date": "2023-11-30",
-      "event": "Having refused to negotiate, ALAB sees the attackers begin publishing stolen medical data online, including test results and PESEL numbers."
-    },
-    {
-      "date": "2023-12-07",
-      "event": "RA World threatens to release a further 246 GB of patient PDF and XML files if no ransom is paid, escalating the extortion."
-    },
-    {
-      "date": "2023-12",
-      "event": "Polish authorities and CERT Polska assist affected patients; advice issued on PESEL-number freezes to prevent identity fraud."
-    }
-  ],
   "references": [
     "https://www.breachsense.com/breaches/alab-data-breach/",
     "https://www.medexpress.pl/en/patient/huge-leak-data-medical-hackers-published-results-of-research-50-thousand-patients/",
     "https://avlab.pl/alab-laboratoria-zaatakowane-przez-gang-ransomware-ra/",
     "https://politykazdrowotna.com/artykul/wyciek-danych-alab/1208274"
   ],
-  "crosswalk": {
-    "cyberbreaches": "alab-laboratoria-2023"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "ALAB Laboratoria ransomware data leak",
+      "summary": "The RA World ransomware gang breached Poland's nationwide ALAB Laboratoria medical-lab network, stealing patient test results and PESEL identity numbers. ALAB refused to pay, and the criminals published sensitive medical data on tens of thousands of patients in what became Poland's largest medical data breach.",
+      "body": "In **November 2023**, **ALAB Laboratoria**, one of Poland's largest networks of medical diagnostic laboratories, suffered a ransomware attack that exposed the sensitive medical records of tens of thousands of patients — widely described as the **largest leak of medical data in Polish history**.\n\n## What happened\n\nOn or around **19 November 2023**, the **RA World** ransomware gang (formerly operating as **RA Group**) penetrated ALAB's IT systems, encrypting machines that held sensitive patient data and exfiltrating large volumes of records before demanding a ransom for decryption and non-publication. ALAB publicly confirmed the incident on **27 November 2023** and notified Poland's data-protection authority (**UODO**) and law enforcement.\n\nALAB **declined to negotiate** with the attackers. In retaliation, the gang began publishing stolen data online at the end of November.\n\n## Impact\n\n- The published data related to roughly **50,000 patients** who had tests performed at ALAB laboratories between **2017 and 2023**.\n- Leaked records included **full names, PESEL national identity numbers, home addresses, and complete laboratory test results** — among the most sensitive categories of personal data.\n- The criminals claimed to have exfiltrated around **5 GB of medical data** plus **1 GB of ALAB contracts**, and threatened to dump a further **246 GB** of patient PDF and XML files if no ransom was paid.\n- Because PESEL numbers are used across Polish banking, healthcare, and government services, victims faced a heightened risk of **identity theft and fraudulent credit applications**.\n\n## Response\n\nALAB maintained its refusal to pay and worked with Polish authorities, including **CERT Polska**, on incident response and victim notification. Public guidance urged affected patients to **freeze their PESEL numbers** — a mechanism that blocks new credit agreements from being signed in a victim's name — to mitigate downstream identity-fraud risk. The breach intensified scrutiny of cybersecurity standards across Poland's private healthcare sector.\n\n## Why it matters\n\nThe ALAB breach demonstrated how **double-extortion ransomware against healthcare providers** weaponises the most intimate data citizens hold. Unlike credential dumps, leaked diagnostic results and identity numbers cannot be \"reset,\" exposing patients to permanent privacy harm and lasting fraud risk. The incident became a national case study in the consequences of inadequate medical-data protection and accelerated debate over mandatory breach safeguards and identity-protection tooling in Poland.",
+      "timeline": [
+        {
+          "date": "2023-11-19",
+          "event": "ALAB Laboratoria detects a ransomware intrusion by the RA World gang affecting systems holding sensitive patient data."
+        },
+        {
+          "date": "2023-11-27",
+          "event": "ALAB publicly confirms the cyberattack and reports it to the Polish data-protection authority (UODO) and law enforcement."
+        },
+        {
+          "date": "2023-11-30",
+          "event": "Having refused to negotiate, ALAB sees the attackers begin publishing stolen medical data online, including test results and PESEL numbers."
+        },
+        {
+          "date": "2023-12-07",
+          "event": "RA World threatens to release a further 246 GB of patient PDF and XML files if no ransom is paid, escalating the extortion."
+        },
+        {
+          "date": "2023-12",
+          "event": "Polish authorities and CERT Polska assist affected patients; advice issued on PESEL-number freezes to prevent identity fraud."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Fuite de données par rançongiciel chez ALAB Laboratoria",
+      "summary": "Le gang de rançongiciel RA World a compromis le réseau national de laboratoires médicaux ALAB Laboratoria en Pologne, dérobant des résultats d'analyses et des numéros d'identité PESEL de patients. ALAB a refusé de payer, et les criminels ont publié les données médicales sensibles de dizaines de milliers de patients, dans ce qui est devenu la plus grande fuite de données médicales de Pologne.",
+      "body": "En **novembre 2023**, **ALAB Laboratoria**, l'un des plus grands réseaux de laboratoires de diagnostic médical de Pologne, a subi une attaque par rançongiciel qui a exposé les dossiers médicaux sensibles de dizaines de milliers de patients — largement décrite comme la **plus grande fuite de données médicales de l'histoire polonaise**.\n\n## Ce qui s'est passé\n\nAux environs du **19 novembre 2023**, le gang de rançongiciel **RA World** (anciennement **RA Group**) a pénétré les systèmes informatiques d'ALAB, chiffrant les machines contenant des données sensibles de patients et exfiltrant de grands volumes de dossiers avant de réclamer une rançon pour le déchiffrement et la non-publication. ALAB a confirmé publiquement l'incident le **27 novembre 2023** et a notifié l'autorité polonaise de protection des données (**UODO**) ainsi que les forces de l'ordre.\n\nALAB a **refusé de négocier** avec les attaquants. En représailles, le gang a commencé à publier les données volées en ligne à la fin novembre.\n\n## Impact\n\n- Les données publiées concernaient environ **50 000 patients** ayant effectué des analyses dans les laboratoires ALAB entre **2017 et 2023**.\n- Les dossiers divulgués comprenaient **noms complets, numéros d'identité nationale PESEL, adresses du domicile et résultats complets d'analyses de laboratoire** — parmi les catégories de données personnelles les plus sensibles.\n- Les criminels affirmaient avoir exfiltré environ **5 Go de données médicales** plus **1 Go de contrats** d'ALAB, et menaçaient de divulguer **246 Go** supplémentaires de fichiers PDF et XML de patients en l'absence de paiement.\n- Les numéros PESEL étant utilisés dans la banque, la santé et les services publics polonais, les victimes étaient exposées à un risque accru de **vol d'identité et de demandes de crédit frauduleuses**.\n\n## Réponse\n\nALAB a maintenu son refus de payer et a collaboré avec les autorités polonaises, dont le **CERT Polska**, pour la réponse à incident et la notification des victimes. Les recommandations publiques exhortaient les patients concernés à **geler leur numéro PESEL** — un mécanisme qui bloque la signature de nouveaux contrats de crédit au nom d'une victime — afin d'atténuer le risque ultérieur de fraude à l'identité. La fuite a intensifié l'examen des normes de cybersécurité dans le secteur privé de la santé en Pologne.\n\n## Pourquoi c'est important\n\nLa fuite ALAB a montré comment le **rançongiciel à double extorsion contre les prestataires de santé** transforme en arme les données les plus intimes des citoyens. Contrairement aux vols d'identifiants, des résultats de diagnostic et des numéros d'identité divulgués ne peuvent pas être « réinitialisés », exposant les patients à un préjudice permanent à la vie privée et à un risque durable de fraude. L'incident est devenu une étude de cas nationale sur les conséquences d'une protection insuffisante des données médicales et a accéléré le débat sur les garanties obligatoires en cas de violation et les outils de protection de l'identité en Pologne.",
+      "timeline": [
+        {
+          "date": "2023-11-19",
+          "event": "ALAB Laboratoria détecte une intrusion par rançongiciel du gang RA World affectant des systèmes contenant des données sensibles de patients."
+        },
+        {
+          "date": "2023-11-27",
+          "event": "ALAB confirme publiquement la cyberattaque et la signale à l'autorité polonaise de protection des données (UODO) et aux forces de l'ordre."
+        },
+        {
+          "date": "2023-11-30",
+          "event": "Après avoir refusé de négocier, ALAB voit les attaquants commencer à publier en ligne des données médicales volées, dont des résultats d'analyses et des numéros PESEL."
+        },
+        {
+          "date": "2023-12-07",
+          "event": "RA World menace de divulguer 246 Go supplémentaires de fichiers PDF et XML de patients en l'absence de paiement, intensifiant l'extorsion."
+        },
+        {
+          "date": "2023-12",
+          "event": "Les autorités polonaises et le CERT Polska assistent les patients concernés ; des conseils sont émis sur le gel des numéros PESEL pour prévenir la fraude à l'identité."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2023-11-19T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:11.911Z",
+  "updatedAt": "2026-11-28T06:14:18.445Z"
 }

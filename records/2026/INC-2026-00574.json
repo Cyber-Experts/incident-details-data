@@ -1,136 +1,100 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00574",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00574",
   "state": "published",
-  "lang": "en",
-  "title": "Google patches actively exploited Chrome V8 zero-day (CVE-2026-11645)",
-  "summary": "Google shipped an emergency Chrome update fixing CVE-2026-11645, a high-severity out-of-bounds memory flaw in the V8 engine that lets a crafted web page run arbitrary code and for which an exploit already exists in the wild.",
-  "dates": {
-    "disclosed": "2026-06-09",
-    "occurred": "2026-04-27",
-    "confirmed": null,
-    "published": "2026-06-09T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:54.859Z"
+  "source": {
+    "key": "cb:google-chrome-cve-2026-11645-2026-06-09",
+    "hash": "690695d8a76a0e869de8d3a23acc5622aa13ae80e9c43fd28bb49ba9c015a2fa"
   },
-  "claim": null,
+  "disclosedOn": "2026-06-09",
+  "occurredOn": "2026-04-27",
   "classification": {
-    "vector": "zero-day",
-    "impact": "unknown",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "vector": "zero-day",
     "responseStatus": "contained"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": null,
-    "base": null,
-    "level": null,
-    "unscored": "no-harm-established",
-    "parties": {
-      "people": 0,
-      "organisations": 0,
-      "society": 0
-    },
-    "harms": [],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:U/OS:U/SB:U/SS:U/AS:R/AC:U"
-  },
-  "harm": {
-    "data": null,
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "zero-day",
+    "vulnerability-exploit",
+    "google",
+    "chrome",
+    "v8",
+    "browser"
+  ],
+  "rated": "PB:U/PS:U/OB:U/OS:U/SB:U/SS:U",
   "victim": {
-    "id": "ORG-03311",
     "name": "Google Chrome",
-    "slug": "google-chrome",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [
-    {
-      "name": "Google Chromium V8",
-      "slug": "google-chromium-v8"
+    "hq": {
+      "lat": 37.422,
+      "lng": -122.0841,
+      "city": "Mountain View, California, USA"
     }
-  ],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [
-    "CVE-2026-11645"
-  ],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "parties": [
     {
-      "date": "2026-04-27",
-      "event": "A researcher using the handle \"303f06e3\" reports the flaw to Google, later earning a $55,000 bug bounty."
+      "role": "victim",
+      "ref": "ORG-03311",
+      "name": "Google Chrome"
     },
     {
-      "date": "2026-06-09",
-      "event": "Google releases a Chrome Stable update (149.0.7827.102/.103) and confirms that an exploit for CVE-2026-11645 exists in the wild."
+      "role": "exploited-product",
+      "ref": "product/google-chromium-v8",
+      "name": "Google Chromium V8",
+      "enriched": true
     }
   ],
+  "cves": [
+    {
+      "id": "CVE-2026-11645"
+    }
+  ],
+  "crosswalk": {
+    "cyberbreaches": "google-chrome-cve-2026-11645-2026-06-09"
+  },
   "references": [
     "https://thehackernews.com/2026/06/chrome-v8-zero-day-cve-2026-11645.html",
     "https://www.helpnetsecurity.com/2026/06/09/google-chrome-zero-day-cve-2026-11645/",
     "https://socradar.io/blog/cve-2026-11645-chrome-v8-bug/",
     "https://socprime.com/blog/cve-2026-11645-chrome-zero-day-vulnerability-exploited-in-the-wild/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "google-chrome-cve-2026-11645-2026-06-09"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Google patches actively exploited Chrome V8 zero-day (CVE-2026-11645)",
+      "summary": "Google shipped an emergency Chrome update fixing CVE-2026-11645, a high-severity out-of-bounds memory flaw in the V8 engine that lets a crafted web page run arbitrary code and for which an exploit already exists in the wild.",
+      "body": "On **9 June 2026**, **Google** shipped an emergency update to its **Chrome** browser to fix **CVE-2026-11645**, a high-severity zero-day in the **V8** JavaScript and WebAssembly engine that it acknowledged is already being exploited in attacks. It is the fifth Chrome zero-day Google has patched in 2026.\n\n## What happened\n\nCVE-2026-11645 is an **out-of-bounds read and write** in V8, carrying a **CVSS score of 8.8**. By luring a victim to a malicious page, a remote attacker can corrupt memory in the engine and execute arbitrary code inside Chrome's renderer. As is standard practice, Google said an \"exploit for CVE-2026-11645 exists in the wild\" but withheld further technical detail to give users time to update before the bug is reverse-engineered from the patch.\n\nThe flaw was reported on **27 April 2026** by a researcher using the handle **\"303f06e3\"**, who received a **$55,000** bug bounty. Google addressed it in Chrome Stable versions **149.0.7827.102/.103** for Windows and macOS and **149.0.7827.102** for Linux, with the rollout reaching users over the following days.\n\n## Why it matters\n\nV8 is one of the most heavily targeted attack surfaces in the modern browser: a memory-corruption bug there can be chained with a sandbox escape to give an attacker code execution on the host, which is why these flaws are prized for drive-by compromise and targeted spyware delivery. With a working exploit already circulating, the gap between Google's disclosure and a user actually restarting Chrome to apply the fix is exactly the window attackers race to exploit — making prompt updating, including of the many Chromium-based browsers that inherit V8, the only meaningful mitigation.",
+      "timeline": [
+        {
+          "date": "2026-04-27",
+          "event": "A researcher using the handle \"303f06e3\" reports the flaw to Google, later earning a $55,000 bug bounty."
+        },
+        {
+          "date": "2026-06-09",
+          "event": "Google releases a Chrome Stable update (149.0.7827.102/.103) and confirms that an exploit for CVE-2026-11645 exists in the wild."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Google corrige une faille zero-day activement exploitée dans le moteur V8 de Chrome (CVE-2026-11645)",
+      "summary": "Google a publié une mise à jour d'urgence de Chrome corrigeant CVE-2026-11645, une faille mémoire de gravité élevée dans le moteur V8 qui permet à une page web piégée d'exécuter du code arbitraire et pour laquelle un exploit circule déjà.",
+      "body": "Le **9 juin 2026**, **Google** a publié une mise à jour d'urgence de son navigateur **Chrome** pour corriger **CVE-2026-11645**, une faille zero-day de gravité élevée dans le moteur JavaScript et WebAssembly **V8** dont l'éditeur reconnaît qu'elle est déjà exploitée dans des attaques. Il s'agit de la cinquième faille zero-day de Chrome corrigée par Google en 2026.\n\n## Ce qui s'est passé\n\nCVE-2026-11645 est une **lecture et écriture hors limites** (out-of-bounds) dans V8, avec un **score CVSS de 8,8**. En attirant une victime vers une page malveillante, un attaquant distant peut corrompre la mémoire du moteur et exécuter du code arbitraire au sein du processus de rendu de Chrome. Comme à son habitude, Google a indiqué qu'un « exploit pour CVE-2026-11645 existe dans la nature », sans dévoiler davantage de détails techniques afin de laisser aux utilisateurs le temps de se mettre à jour avant que la faille ne soit reconstituée à partir du correctif.\n\nLa faille a été signalée le **27 avril 2026** par un chercheur utilisant le pseudonyme **« 303f06e3 »**, qui a reçu une prime de **55 000 dollars**. Google l'a corrigée dans les versions Chrome Stable **149.0.7827.102/.103** pour Windows et macOS et **149.0.7827.102** pour Linux, le déploiement atteignant les utilisateurs au cours des jours suivants.\n\n## Pourquoi c'est important\n\nV8 est l'une des surfaces d'attaque les plus visées des navigateurs modernes : un bug de corruption mémoire à cet endroit peut être enchaîné avec une évasion du bac à sable pour donner à un attaquant l'exécution de code sur la machine hôte, ce qui explique pourquoi ces failles sont prisées pour la compromission « drive-by » et la diffusion ciblée de logiciels espions. Avec un exploit déjà en circulation, le délai entre la divulgation de Google et le redémarrage effectif de Chrome par l'utilisateur pour appliquer le correctif constitue précisément la fenêtre que les attaquants cherchent à exploiter — faisant de la mise à jour rapide, y compris des nombreux navigateurs basés sur Chromium qui héritent de V8, la seule véritable mesure d'atténuation.",
+      "timeline": [
+        {
+          "date": "2026-04-27",
+          "event": "Un chercheur utilisant le pseudonyme « 303f06e3 » signale la faille à Google, et reçoit par la suite une prime de 55 000 dollars."
+        },
+        {
+          "date": "2026-06-09",
+          "event": "Google publie une mise à jour Chrome Stable (149.0.7827.102/.103) et confirme qu'un exploit pour CVE-2026-11645 existe dans la nature."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-06-09T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:20.472Z",
+  "updatedAt": "2026-11-30T21:00:54.859Z"
 }

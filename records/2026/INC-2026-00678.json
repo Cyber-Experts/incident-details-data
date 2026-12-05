@@ -1,138 +1,94 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00678",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00678",
   "state": "published",
-  "lang": "en",
-  "title": "SafePal order-tracking data breach",
-  "summary": "Crypto-wallet maker SafePal disclosed that an authorization flaw in an order-tracking plugin let one customer view others' order records, exposing names, contact details and purchase information for about 39,798 customers without touching wallet keys or funds.",
-  "dates": {
-    "disclosed": "2026-08-16",
-    "occurred": "2025-03-02",
-    "confirmed": null,
-    "published": "2026-08-16T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:58.956Z"
+  "source": {
+    "key": "cb:safepal-2026-08-16",
+    "hash": "983531eee6e27243bc6d9f6f38c08f2e1cc669999802b976e9540a8cf52054f9"
   },
-  "claim": null,
+  "disclosedOn": "2026-08-16",
+  "occurredOn": "2025-03-02",
   "classification": {
-    "vector": "vulnerability-exploit",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "unknown",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit",
     "responseStatus": "contained"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.5,
-    "base": 1.5,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 1,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:M/PS:1/OB:L/OS:U/SB:N/SS:0/H:P-PRI1/AS:C/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "basic",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-03413",
-    "name": "SafePal",
-    "slug": "safepal",
-    "sectors": [
-      "finance",
-      "information"
-    ],
-    "naics": [
-      "52",
-      "51"
-    ],
-    "countries": [
-      "SG"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "sectors": [
+    "finance",
+    "information"
+  ],
+  "countries": [
+    "SG"
+  ],
+  "tags": [
+    "data-breach",
+    "crypto",
+    "wallet",
+    "vulnerability",
+    "phishing",
+    "safepal"
+  ],
+  "figures": {
     "recordsAffected": 39798,
-    "peopleAffected": 39798,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "peopleAffected": 39798
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:M/PS:1/OB:L/OS:U/SB:N/SS:0/H:P-PRI1",
+  "victim": {
+    "name": "SafePal",
+    "hq": {
+      "lat": 1.3521,
+      "lng": 103.8198,
+      "city": "Singapore"
+    }
+  },
+  "parties": [
     {
-      "date": "2025-03-02",
-      "event": "Window of customer orders whose data was later found to be exposed via the vulnerable order-tracking plugin."
-    },
-    {
-      "date": "2026-08-16",
-      "event": "SafePal publicly discloses the breach affecting approximately 39,798 customers, says it has fixed the flaw, and notifies affected customers by email."
+      "role": "victim",
+      "ref": "ORG-03413",
+      "name": "SafePal"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "safepal-2026-08-16"
+  },
   "references": [
     "https://www.coindesk.com/tech/2026/08/16/crypto-wallet-safepal-reveals-a-data-breach-exposing-nearly-40-000-customers-order-info",
     "https://www.helpnetsecurity.com/2026/08/17/safepal-data-breach-customer-order-information/",
     "https://www.rescana.com/post/safepal-order-tracking-plugin-data-breach-exposes-39-798-customers-to-phishing-risk"
   ],
-  "crosswalk": {
-    "cyberbreaches": "safepal-2026-08-16"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "SafePal order-tracking data breach",
+      "summary": "Crypto-wallet maker SafePal disclosed that an authorization flaw in an order-tracking plugin let one customer view others' order records, exposing names, contact details and purchase information for about 39,798 customers without touching wallet keys or funds.",
+      "body": "On **16 August 2026**, hardware- and software-wallet maker **SafePal** disclosed a data breach that exposed order information for approximately **39,798 customers**. The breach resulted not from a wallet compromise but from an **authorization flaw in an order-tracking plugin** tied to the company's e-commerce order handling.\n\n## What happened\n\nUnder certain conditions, the flaw in the order-tracking function let **one customer view another customer's order information** — an access-control failure rather than an external intrusion. The exposed data covered orders placed between **2 March 2025 and 11 April 2026** and included **names, email addresses, shipping addresses, phone numbers and purchase details**.\n\nSafePal was explicit about what was **not** affected: **seed phrases, private keys, wallet passwords, bank-account information, payment-card numbers and government-issued identification numbers** were not involved, so customers' crypto assets were not at direct risk from the breach.\n\nIn response, the company remediated the vulnerability, engaged a third-party security firm for an audit, **reduced its data-retention window to 90 days**, and took down more than **30 phishing websites** linked to the breach. All affected customers who placed orders in the vulnerable timeframe were notified individually by email from `security@safepal.com`.\n\n## Impact\n\n- Order and contact data for about **39,798 customers** exposed; the stolen dataset was also reported to be offered for sale.\n- No wallet keys, credentials or payment data compromised; customer funds were not at direct risk.\n- Elevated **phishing risk**, since attackers could pair a customer's identity and contact details with proof they own SafePal hardware.\n\n## Why it matters\n\nFor a crypto-wallet vendor, the danger of a breach like this is less about the data itself than about **who the data identifies**. A verified list of people who bought hardware wallets — complete with names, addresses and phone numbers — is a high-value targeting list for **social-engineering and phishing campaigns** aimed at draining wallets, which is why SafePal moved quickly to take down impersonation sites. The incident is a reminder that **peripheral systems** such as order tracking and e-commerce plugins can leak sensitive customer relationships even when the core product's cryptography is sound, and that **broad access-control review and short data-retention** are essential defences.",
+      "timeline": [
+        {
+          "date": "2025-03-02",
+          "event": "Window of customer orders whose data was later found to be exposed via the vulnerable order-tracking plugin."
+        },
+        {
+          "date": "2026-08-16",
+          "event": "SafePal publicly discloses the breach affecting approximately 39,798 customers, says it has fixed the flaw, and notifies affected customers by email."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Fuite de données de suivi de commandes SafePal",
+      "summary": "Le fabricant de portefeuilles crypto SafePal a révélé qu'une faille d'autorisation dans un plugin de suivi de commandes permettait à un client de consulter les commandes d'autres clients, exposant noms, coordonnées et informations d'achat d'environ 39 798 clients, sans toucher aux clés ni aux fonds des portefeuilles.",
+      "body": "Le **16 août 2026**, le fabricant de portefeuilles matériels et logiciels **SafePal** a révélé une fuite de données ayant exposé les informations de commande d'environ **39 798 clients**. La fuite ne résultait pas d'une compromission de portefeuille mais d'une **faille d'autorisation dans un plugin de suivi de commandes** lié à la gestion des commandes e-commerce de l'entreprise.\n\n## Ce qui s'est passé\n\nDans certaines conditions, la faille de la fonction de suivi de commandes permettait à **un client de consulter les informations de commande d'un autre client** — une défaillance de contrôle d'accès plutôt qu'une intrusion externe. Les données exposées concernaient des commandes passées entre le **2 mars 2025 et le 11 avril 2026** et comprenaient les **noms, adresses e-mail, adresses de livraison, numéros de téléphone et détails d'achat**.\n\nSafePal a été explicite sur ce qui n'a **pas** été touché : les **phrases de récupération, clés privées, mots de passe de portefeuille, informations de compte bancaire, numéros de carte de paiement et numéros de pièces d'identité** n'étaient pas concernés, de sorte que les actifs crypto des clients n'étaient pas directement menacés par la fuite.\n\nEn réponse, l'entreprise a corrigé la vulnérabilité, engagé un cabinet de sécurité tiers pour un audit, **réduit sa durée de conservation des données à 90 jours** et fait fermer plus de **30 sites de hameçonnage** liés à la fuite. Tous les clients concernés ayant passé commande durant la période vulnérable ont été notifiés individuellement par e-mail depuis `security@safepal.com`.\n\n## Impact\n\n- Les données de commande et de contact d'environ **39 798 clients** ont été exposées ; le jeu de données volé aurait également été mis en vente.\n- Aucune clé de portefeuille, identifiant ou donnée de paiement compromise ; les fonds des clients n'étaient pas directement menacés.\n- Risque accru de **hameçonnage**, les attaquants pouvant associer l'identité et les coordonnées d'un client à la preuve qu'il possède du matériel SafePal.\n\n## Pourquoi c'est important\n\nPour un fournisseur de portefeuilles crypto, le danger d'une telle fuite tient moins aux données elles-mêmes qu'à **ce qu'elles révèlent sur les personnes**. Une liste vérifiée de personnes ayant acheté des portefeuilles matériels — avec noms, adresses et numéros de téléphone — constitue une liste de ciblage de grande valeur pour des **campagnes d'ingénierie sociale et de hameçonnage** visant à vider les portefeuilles, ce qui explique pourquoi SafePal a agi rapidement pour faire fermer les sites d'usurpation. L'incident rappelle que les **systèmes périphériques** tels que le suivi de commandes et les plugins e-commerce peuvent divulguer des relations clients sensibles même lorsque la cryptographie du produit principal est solide, et qu'une **revue étendue des contrôles d'accès et une conservation courte des données** sont des défenses essentielles.",
+      "timeline": [
+        {
+          "date": "2025-03-02",
+          "event": "Période des commandes clients dont les données se sont ensuite révélées exposées via le plugin de suivi de commandes vulnérable."
+        },
+        {
+          "date": "2026-08-16",
+          "event": "SafePal divulgue publiquement la fuite touchant environ 39 798 clients, indique avoir corrigé la faille et notifie les clients concernés par e-mail."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-08-16T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:22.059Z",
+  "updatedAt": "2026-11-30T21:00:58.956Z"
 }

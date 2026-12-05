@@ -1,175 +1,124 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2022-00019",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2022-00019",
   "state": "published",
-  "lang": "en",
-  "title": "Mercado Libre source-code and user-data breach",
-  "summary": "The Lapsus$ extortion group accessed part of Mercado Libre's source code and the data of around 300,000 users, claiming to have reached 24,000 internal repositories of the Latin American e-commerce and fintech giant.",
-  "dates": {
-    "disclosed": "2022-03-07",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2022-03-07T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:10.320Z"
+  "source": {
+    "key": "cb:mercado-libre-2022",
+    "hash": "64110233a0d7019c3c5ae3e00f9eb2bfe4b73b02dfd5592f44c06c90340df895"
   },
-  "claim": null,
+  "disclosedOn": "2022-03-07",
   "classification": {
-    "vector": "unknown",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "impact": "data-theft",
     "responseStatus": "resolved"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2.3,
-    "base": 2.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 2.1,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      },
-      {
-        "party": "organisations",
-        "kind": "PRI",
-        "severity": 3
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U",
-      "CN": "H"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:1/OB:L/OS:3/SB:U/SS:U/H:P-PRI1+O-PRI3/AS:R/AC:U/CN:H"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": "protected",
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00844",
-    "name": "Mercado Libre",
-    "slug": "mercado-libre",
-    "sectors": [
-      "information",
-      "retail"
-    ],
-    "naics": [
-      "51",
-      "44-45"
-    ],
-    "countries": [
-      "AR"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00122",
-      "name": "LAPSUS",
-      "slug": "lapsus",
-      "aliases": [
-        "LAPSUS$",
-        "DEV-0537",
-        "SLIPPY SPIDER",
-        "Strawberry Tempest",
-        "UNC3661"
-      ],
-      "externalIds": {
-        "misp": "d9e5be22-1a04-4956-af6c-37af02330980",
-        "mitre": "G1004",
-        "malpedia": "LAPSUS"
-      }
-    }
+  "sectors": [
+    "information",
+    "retail"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "countries": [
+    "AR"
+  ],
+  "tags": [
+    "data-breach",
+    "lapsus",
+    "source-code",
+    "e-commerce",
+    "extortion"
+  ],
+  "figures": {
     "recordsAffected": 300000,
     "peopleAffected": 300000,
-    "countBasis": "claimed",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "basis": "claimed"
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "victim": {
+    "name": "Mercado Libre",
+    "hq": {
+      "lat": -34.5601,
+      "lng": -58.4584,
+      "city": "Buenos Aires"
+    }
+  },
+  "actorNames": [
+    "LAPSUS"
+  ],
+  "parties": [
     {
-      "date": "2022-03-07",
-      "event": "Lapsus$ runs a Telegram poll inviting followers to vote on whose data to leak next, listing Mercado Libre among the targets."
+      "role": "victim",
+      "ref": "ORG-00844",
+      "name": "Mercado Libre"
     },
     {
-      "date": "2022-03-07",
-      "event": "Mercado Libre files an 8-K with the U.S. SEC disclosing unauthorized access to part of its source code."
-    },
-    {
-      "date": "2022-03-08",
-      "event": "The company confirms the data of roughly 300,000 users was accessed but reports no compromise of passwords, balances, or payment data."
-    },
-    {
-      "date": "2022-03-13",
-      "event": "Lapsus$ poll deadline passes; the group's wider campaign also hits Samsung, NVIDIA, and Microsoft."
-    },
-    {
-      "date": "2022-03-24",
-      "event": "UK police arrest several teenagers linked to the Lapsus$ group as part of an international investigation."
+      "role": "actor",
+      "ref": "ACT-00122",
+      "name": "LAPSUS"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "mercado-libre-2022"
+  },
   "references": [
     "https://www.bleepingcomputer.com/news/security/e-commerce-giant-mercado-libre-confirms-source-code-data-breach/",
     "https://www.safetydetectives.com/news/argentinian-e-commerce-company-mercado-libre-confirms-source-code-data-breach/",
     "https://www.anvilogic.com/threat-reports/lapsus-breaches-mercado-libre",
     "https://thecyberwire.com/newsletters/privacy-briefing/4/46"
   ],
-  "crosswalk": {
-    "cyberbreaches": "mercado-libre-2022"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Mercado Libre source-code and user-data breach",
+      "summary": "The Lapsus$ extortion group accessed part of Mercado Libre's source code and the data of around 300,000 users, claiming to have reached 24,000 internal repositories of the Latin American e-commerce and fintech giant.",
+      "body": "In **March 2022**, **Mercado Libre** — the largest e-commerce and fintech company in Latin America, headquartered in Buenos Aires — confirmed that the **Lapsus$** extortion group had gained unauthorized access to part of its source code and the personal data of roughly **300,000 of its users**.\n\n## What happened\n\nThe breach came to light as part of Lapsus$'s aggressive early-2022 campaign. The group, which operated primarily through a **Telegram channel**, posted a public poll inviting its followers to vote on which victim's data it should leak next — listing Mercado Libre alongside other targets such as Vodafone and Impresa.\n\nMercado Libre responded by filing an **8-K disclosure with the U.S. Securities and Exchange Commission**, acknowledging that attackers had obtained access to \"a certain portion\" of its source code. Lapsus$ separately claimed to have reached **24,000 source-code repositories** belonging to both **Mercado Libre** and its payments arm **Mercado Pago**.\n\nCrucially, the company stated it found **no evidence** that its infrastructure systems were compromised, or that any user passwords, account balances, investments, financial information, or credit-card data had been obtained. The exposure was limited to a subset of user records and internal code.\n\n## Impact\n\n- Data of approximately **300,000 users** was accessed, per the company's initial analysis.\n- Lapsus$ claimed access to **24,000 repositories** spanning Mercado Libre and Mercado Pago.\n- No customer funds, credentials, or payment-card data were reported stolen, and there was no operational downtime to the platform.\n\n## The Lapsus$ context\n\nMercado Libre was one node in a remarkable spree by **Lapsus$**, a loosely organized extortion crew later attributed largely to **teenagers in the UK and Brazil**. In the same weeks, the group leaked roughly **190 GB of Samsung source code**, dumped data from **NVIDIA** (including more than 71,000 employee credentials), and breached **Microsoft** and identity provider **Okta**. Rather than deploying ransomware, Lapsus$ relied on **social engineering, SIM-swapping, insider recruitment, and stolen credentials** to reach source-code management systems.\n\n## Why it matters\n\nThe Mercado Libre breach demonstrated that **source-code repositories are now prime extortion targets**, valuable both as intellectual property and as a map for finding further vulnerabilities. It also showcased Lapsus$'s theatrical, social-media-driven extortion model, which pressured victims through public polls and leaks rather than private negotiation. For Latin America's flagship technology company, the swift, transparent SEC disclosure — and the fact that segmentation kept payment systems untouched — became a comparative case study in containment, even as the incident underscored how exposed even mature engineering organizations are to credential-based intrusions.",
+      "timeline": [
+        {
+          "date": "2022-03-07",
+          "event": "Lapsus$ runs a Telegram poll inviting followers to vote on whose data to leak next, listing Mercado Libre among the targets."
+        },
+        {
+          "date": "2022-03-07",
+          "event": "Mercado Libre files an 8-K with the U.S. SEC disclosing unauthorized access to part of its source code."
+        },
+        {
+          "date": "2022-03-08",
+          "event": "The company confirms the data of roughly 300,000 users was accessed but reports no compromise of passwords, balances, or payment data."
+        },
+        {
+          "date": "2022-03-13",
+          "event": "Lapsus$ poll deadline passes; the group's wider campaign also hits Samsung, NVIDIA, and Microsoft."
+        },
+        {
+          "date": "2022-03-24",
+          "event": "UK police arrest several teenagers linked to the Lapsus$ group as part of an international investigation."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Violation du code source et des données utilisateurs de Mercado Libre",
+      "summary": "Le groupe d'extorsion Lapsus$ a accédé à une partie du code source de Mercado Libre et aux données d'environ 300 000 utilisateurs, affirmant avoir atteint 24 000 dépôts internes du géant latino-américain du commerce électronique et de la fintech.",
+      "body": "En **mars 2022**, **Mercado Libre** — la plus grande entreprise de commerce électronique et de fintech d'Amérique latine, dont le siège est à Buenos Aires — a confirmé que le groupe d'extorsion **Lapsus$** avait obtenu un accès non autorisé à une partie de son code source et aux données personnelles d'environ **300 000 de ses utilisateurs**.\n\n## Ce qui s'est passé\n\nLa violation a été révélée dans le cadre de la campagne offensive de Lapsus$ au début de 2022. Le groupe, qui opérait principalement via un **canal Telegram**, a publié un sondage public invitant ses abonnés à voter sur la prochaine victime dont les données devraient être divulguées — citant Mercado Libre aux côtés d'autres cibles telles que Vodafone et Impresa.\n\nMercado Libre a réagi en déposant une **déclaration 8-K auprès de la Securities and Exchange Commission (SEC) américaine**, reconnaissant que des attaquants avaient obtenu l'accès à « une certaine portion » de son code source. Lapsus$ a affirmé de son côté avoir atteint **24 000 dépôts de code source** appartenant à la fois à **Mercado Libre** et à sa filiale de paiement **Mercado Pago**.\n\nFait crucial, l'entreprise a déclaré n'avoir trouvé **aucune preuve** que ses systèmes d'infrastructure aient été compromis, ni que des mots de passe d'utilisateurs, soldes de comptes, investissements, informations financières ou données de carte bancaire aient été obtenus. L'exposition s'est limitée à un sous-ensemble de dossiers d'utilisateurs et de code interne.\n\n## Conséquences\n\n- Les données d'environ **300 000 utilisateurs** ont été consultées, selon l'analyse initiale de l'entreprise.\n- Lapsus$ a revendiqué l'accès à **24 000 dépôts** couvrant Mercado Libre et Mercado Pago.\n- Aucun fonds de client, identifiant ou donnée de carte de paiement n'a été signalé volé, et la plateforme n'a connu aucune interruption opérationnelle.\n\n## Le contexte Lapsus$\n\nMercado Libre n'était qu'un maillon d'une série remarquable d'attaques menées par **Lapsus$**, un collectif d'extorsion peu structuré attribué par la suite en grande partie à des **adolescents au Royaume-Uni et au Brésil**. Au cours des mêmes semaines, le groupe a divulgué environ **190 Go de code source de Samsung**, exfiltré des données de **NVIDIA** (dont plus de 71 000 identifiants d'employés) et compromis **Microsoft** ainsi que le fournisseur d'identité **Okta**. Plutôt que de déployer un rançongiciel, Lapsus$ s'appuyait sur **l'ingénierie sociale, le SIM-swapping, le recrutement d'initiés et des identifiants volés** pour atteindre les systèmes de gestion de code source.\n\n## Pourquoi c'est important\n\nLa violation de Mercado Libre a démontré que **les dépôts de code source sont désormais des cibles d'extorsion de premier ordre**, précieux à la fois comme propriété intellectuelle et comme carte permettant de trouver d'autres vulnérabilités. Elle a également illustré le modèle d'extorsion théâtral et axé sur les réseaux sociaux de Lapsus$, qui faisait pression sur les victimes par des sondages et des fuites publics plutôt que par une négociation privée. Pour le fleuron technologique d'Amérique latine, la divulgation rapide et transparente à la SEC — et le fait que la segmentation ait préservé les systèmes de paiement — est devenue une étude de cas comparative en matière de confinement, même si l'incident a souligné à quel point même les organisations d'ingénierie matures restent exposées aux intrusions fondées sur les identifiants.",
+      "timeline": [
+        {
+          "date": "2022-03-07",
+          "event": "Lapsus$ lance un sondage Telegram invitant ses abonnés à voter sur la prochaine victime à divulguer, citant Mercado Libre parmi les cibles."
+        },
+        {
+          "date": "2022-03-07",
+          "event": "Mercado Libre dépose un formulaire 8-K auprès de la SEC américaine, révélant un accès non autorisé à une partie de son code source."
+        },
+        {
+          "date": "2022-03-08",
+          "event": "L'entreprise confirme que les données d'environ 300 000 utilisateurs ont été consultées, mais ne signale aucune compromission des mots de passe, soldes ou données de paiement."
+        },
+        {
+          "date": "2022-03-13",
+          "event": "Le sondage de Lapsus$ arrive à échéance ; la campagne plus large du groupe frappe également Samsung, NVIDIA et Microsoft."
+        },
+        {
+          "date": "2022-03-24",
+          "event": "La police britannique arrête plusieurs adolescents liés au groupe Lapsus$ dans le cadre d'une enquête internationale."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2022-03-07T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:08.579Z",
+  "updatedAt": "2026-11-30T20:59:10.320Z"
 }

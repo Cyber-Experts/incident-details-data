@@ -1,160 +1,106 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00674",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00674",
   "state": "published",
-  "lang": "en",
-  "title": "Questel Microsoft 365 breach via vishing (ShinyHunters extortion)",
-  "summary": "French intellectual property management company Questel confirmed that a voice-phishing attack gave ShinyHunters access to part of its Microsoft 365 environment, after the group leaked data that breach indexes tie to about 1.7 million records.",
-  "dates": {
-    "disclosed": "2026-08-13",
-    "occurred": "2026-08-01",
-    "confirmed": null,
-    "published": "2026-08-13T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:58.794Z"
+  "source": {
+    "key": "cb:questel-2026-08-13",
+    "hash": "9a8ad1183180bddb21f75bbc4d085616db90066a7912566af834e609531ca1fb"
   },
-  "claim": null,
+  "disclosedOn": "2026-08-13",
+  "occurredOn": "2026-08-01",
   "classification": {
-    "vector": "social-engineering",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "unknown",
+    "impact": "data-theft",
+    "vector": "social-engineering",
     "responseStatus": "contained"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 4.1,
-    "base": 4.1,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 3.2,
-      "organisations": 1.4,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 2
-      },
-      {
-        "party": "organisations",
-        "kind": "PRI",
-        "severity": 2
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:H/PS:2/OB:L/OS:2/SB:N/SS:0/H:P-PRI2+O-PRI2/AS:C/AC:U"
+  "sectors": [
+    "information",
+    "professional-services"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "tags": [
+    "vishing",
+    "microsoft-365",
+    "sharepoint",
+    "extortion",
+    "shinyhunters",
+    "questel"
+  ],
+  "figures": {
+    "recordsAffected": 1744241
   },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "rated": "PB:H/PS:2/OB:L/OS:2/SB:N/SS:0/H:P-PRI2+O-PRI2",
   "victim": {
-    "id": "ORG-03410",
-    "name": "Questel SAS",
-    "slug": "questel-sas",
-    "sectors": [
-      "information",
-      "professional-services"
-    ],
-    "naics": [
-      "51",
-      "54"
-    ],
-    "countries": [
-      "FR"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "name": "Questel SAS"
   },
-  "actors": [
-    {
-      "id": "ACT-00173",
-      "name": "ShinyHunters",
-      "slug": "shinyhunters",
-      "externalIds": {
-        "misp": "d4fd0a30-15d4-4dfd-bf98-beff5fe34c33",
-        "mitre": "G1057",
-        "malpedia": "ShinyHunters"
-      }
-    }
+  "actorNames": [
+    "ShinyHunters"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": 1744241,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "parties": [
     {
-      "date": "2026-08-01",
-      "event": "ShinyHunters lists Questel on its data-leak site with an extortion deadline of 4 August."
+      "role": "victim",
+      "ref": "ORG-03410",
+      "name": "Questel SAS"
     },
     {
-      "date": "2026-08-13",
-      "event": "Questel confirms that a vishing attack gave intruders access to part of its Microsoft 365 environment and that data has been published."
-    },
-    {
-      "date": "2026-08-25",
-      "event": "Breach index XposedOrNot adds the leaked dataset, counting 1,744,241 records."
+      "role": "actor",
+      "ref": "ACT-00173",
+      "name": "ShinyHunters"
     }
   ],
+  "crosswalk": {
+    "hibp": "Questel",
+    "cyberbreaches": "questel-2026-08-13"
+  },
   "references": [
     "https://sqmagazine.co.uk/questel-confirms-vishing-breach-shinyhunters-leak/",
     "https://xposedornot.com/breach/Questel",
     "https://www.dexpose.io/shinyhunters-breach-questel-sas-french-ip-giant-under-siege/",
     "https://haveibeenpwned.com/PwnedWebsites#Questel"
   ],
-  "crosswalk": {
-    "hibp": "Questel",
-    "cyberbreaches": "questel-2026-08-13"
-  },
-  "veris": {
-    "action": [
-      "social"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Questel Microsoft 365 breach via vishing (ShinyHunters extortion)",
+      "summary": "French intellectual property management company Questel confirmed that a voice-phishing attack gave ShinyHunters access to part of its Microsoft 365 environment, after the group leaked data that breach indexes tie to about 1.7 million records.",
+      "body": "On **13 August 2026**, **Questel** (a French company that manages patent and trademark portfolios for corporations and law firms) confirmed that attackers had gained **unauthorized access to part of its Microsoft 365 environment** after a **voice-phishing (vishing)** call aimed at an employee's credentials. The intruders reached a Sales SharePoint site and exfiltrated its contents.\n\nThe confirmation followed the extortion group **ShinyHunters** listing Questel on its data-leak site at the start of August with a 4 August payment deadline. When the deadline passed, the group published the stolen material. ShinyHunters claimed more than 21 million Salesforce records and 147 GB of internal files; Questel declined to confirm that figure, and the company's own account of a SharePoint entry point does not fully match the attacker's Salesforce claim.\n\n## What was exposed\n\nBreach index **XposedOrNot** later catalogued **1,744,241 records** from the leak, with roughly 1.7 million unique email addresses alongside physical addresses, dates of birth and phone numbers. Questel said its production IP platforms and SaaS services were not affected, that there was no evidence of lingering intruder presence, and that it was running a forensic review of the published data. The company notified France's data protection authority, the **CNIL**, filed criminal complaints and began contacting affected customers.\n\n## Why it matters\n\nQuestel holds sensitive commercial information about its clients' patent and trademark strategies, which makes its customer and sales data valuable well beyond the contact details themselves. The intrusion follows the 2026 ShinyHunters playbook seen at McKesson, RingCentral and others: no software exploit, just a convincing phone call to an employee, followed by bulk extraction from cloud collaboration and CRM tools and a pay-or-leak demand.",
+      "timeline": [
+        {
+          "date": "2026-08-01",
+          "event": "ShinyHunters lists Questel on its data-leak site with an extortion deadline of 4 August."
+        },
+        {
+          "date": "2026-08-13",
+          "event": "Questel confirms that a vishing attack gave intruders access to part of its Microsoft 365 environment and that data has been published."
+        },
+        {
+          "date": "2026-08-25",
+          "event": "Breach index XposedOrNot adds the leaked dataset, counting 1,744,241 records."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Violation de l'environnement Microsoft 365 de Questel par vishing (extorsion ShinyHunters)",
+      "summary": "L'entreprise française de gestion de la propriété intellectuelle Questel a confirmé qu'une attaque par hameçonnage vocal avait permis à ShinyHunters d'accéder à une partie de son environnement Microsoft 365, après que le groupe a publié des données que les index de fuites rattachent à environ 1,7 million d'enregistrements.",
+      "body": "Le **13 août 2026**, **Questel** (entreprise française qui gère les portefeuilles de brevets et de marques d'entreprises et de cabinets d'avocats) a confirmé que des attaquants avaient obtenu un **accès non autorisé à une partie de son environnement Microsoft 365** à la suite d'un appel d'**hameçonnage vocal (vishing)** visant les identifiants d'un employé. Les intrus ont atteint un site SharePoint de l'équipe commerciale et en ont exfiltré le contenu.\n\nCette confirmation fait suite à l'ajout de Questel, début août, sur le site de fuite du groupe d'extorsion **ShinyHunters**, avec un ultimatum de paiement fixé au 4 août. Une fois l'échéance passée, le groupe a publié les données dérobées. ShinyHunters revendiquait plus de 21 millions d'enregistrements Salesforce et 147 Go de fichiers internes ; Questel a refusé de confirmer ce chiffre, et la version de l'entreprise, qui situe le point d'entrée dans SharePoint, ne correspond pas entièrement à la revendication de l'attaquant portant sur Salesforce.\n\n## Données exposées\n\nL'index de fuites **XposedOrNot** a ensuite recensé **1 744 241 enregistrements** issus de la fuite, dont environ 1,7 million d'adresses e-mail uniques, accompagnées d'adresses postales, de dates de naissance et de numéros de téléphone. Questel a indiqué que ses plateformes de propriété intellectuelle en production et ses services SaaS n'avaient pas été touchés, qu'aucun indice ne montrait une présence persistante des intrus et qu'une analyse forensique des données publiées était en cours. L'entreprise a notifié la **CNIL**, déposé plainte et commencé à contacter les clients concernés.\n\n## Pourquoi c'est important\n\nQuestel détient des informations commerciales sensibles sur les stratégies de brevets et de marques de ses clients, ce qui donne à ses données clients et commerciales une valeur bien supérieure à de simples coordonnées. L'intrusion suit le mode opératoire de ShinyHunters observé en 2026 chez McKesson, RingCentral et d'autres : aucune exploitation logicielle, simplement un appel téléphonique convaincant à un employé, suivi d'une extraction massive depuis les outils de collaboration et de CRM dans le cloud et d'une demande de type « payer ou fuiter ».",
+      "timeline": [
+        {
+          "date": "2026-08-01",
+          "event": "ShinyHunters ajoute Questel à son site de fuite de données, avec un ultimatum fixé au 4 août."
+        },
+        {
+          "date": "2026-08-13",
+          "event": "Questel confirme qu'une attaque par vishing a donné aux intrus l'accès à une partie de son environnement Microsoft 365 et que des données ont été publiées."
+        },
+        {
+          "date": "2026-08-25",
+          "event": "L'index de fuites XposedOrNot ajoute le jeu de données divulgué, qui compte 1 744 241 enregistrements."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-08-13T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:22.002Z",
+  "updatedAt": "2026-11-30T21:00:58.794Z"
 }

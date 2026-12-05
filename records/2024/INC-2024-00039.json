@@ -1,138 +1,55 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2024-00039",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2024-00039",
   "state": "published",
-  "lang": "en",
-  "title": "MediSecure ransomware attack",
-  "summary": "A ransomware attack on Australian e-prescription provider MediSecure exposed the personal and health data of roughly 12.9 million Australians — one of the country's largest breaches — and pushed the company into administration and liquidation.",
-  "dates": {
-    "disclosed": "2024-05-16",
-    "occurred": "2024-04-13",
-    "confirmed": null,
-    "published": "2024-05-16T12:00:00.000Z",
-    "updated": "2026-11-28T01:36:42.329Z"
+  "source": {
+    "key": "cb:medisecure-2024",
+    "hash": "09d4512981b660e0792332f84a9ff3bfb3ae3ea1591f9eb4f261a7322aec6a5e"
   },
-  "claim": null,
+  "disclosedOn": "2024-05-16",
+  "occurredOn": "2024-04-13",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "criminal",
-    "responseStatus": "resolved"
+    "responseStatus": "resolved",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 6.5,
-    "base": 7.2,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 6,
-      "organisations": 3,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      },
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 4
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:V/PS:3/OB:L/OS:4/SB:N/SS:0/H:P-PRI3+O-FUN4/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "special",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-01041",
-    "name": "MediSecure",
-    "slug": "medisecure",
-    "sectors": [
-      "healthcare"
-    ],
-    "naics": [
-      "62"
-    ],
-    "countries": [
-      "AU"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "AU"
+  ],
+  "tags": [
+    "ransomware",
+    "healthcare",
+    "data-breach",
+    "e-prescription",
+    "australia"
+  ],
+  "figures": {
     "recordsAffected": 12900000,
-    "peopleAffected": 12900000,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "peopleAffected": 12900000
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:V/PS:3/OB:L/OS:4/SB:N/SS:0/H:P-PRI3+O-FUN4",
+  "victim": {
+    "name": "MediSecure",
+    "hq": {
+      "lat": -37.8136,
+      "lng": 144.9631,
+      "city": "Melbourne, Victoria"
+    }
+  },
+  "parties": [
     {
-      "date": "2024-04-13",
-      "event": "MediSecure later determines the ransomware attack on its systems was identified to have begun around this date."
-    },
-    {
-      "date": "2024-05-16",
-      "event": "MediSecure publicly confirms a 'large-scale ransomware data breach' affecting personal and health information."
-    },
-    {
-      "date": "2024-05-23",
-      "event": "A threat actor advertises the stolen MediSecure database for sale on a cybercrime forum for around US$50,000."
-    },
-    {
-      "date": "2024-06-03",
-      "event": "MediSecure enters voluntary administration after failing to secure a government bailout."
-    },
-    {
-      "date": "2024-07-18",
-      "event": "Authorities confirm the breach affected approximately 12.9 million Australians."
-    },
-    {
-      "date": "2024-10-01",
-      "event": "MediSecure moves into liquidation as the ransomware investigation concludes."
+      "role": "victim",
+      "ref": "ORG-01041",
+      "name": "MediSecure"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "medisecure-2024"
+  },
   "references": [
     "https://www.bleepingcomputer.com/news/security/medisecure-e-script-firm-hit-by-large-scale-ransomware-data-breach/",
     "https://www.hipaajournal.com/medisecure-ransomware-attack/",
@@ -140,21 +57,71 @@
     "https://ia.acs.org.au/article/2024/medisecure-in-administration-weeks-after-confirming-breach.html",
     "https://www.pulseit.news/australian-digital-health/medisecure-in-liquidation-as-it-ends-ransomware-investigation/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "medisecure-2024"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "MediSecure ransomware attack",
+      "summary": "A ransomware attack on Australian e-prescription provider MediSecure exposed the personal and health data of roughly 12.9 million Australians — one of the country's largest breaches — and pushed the company into administration and liquidation.",
+      "body": "In **May 2024**, **MediSecure** — one of Australia's two national **electronic prescription** providers — disclosed a **ransomware attack** that exposed the personal and health information of roughly **12.9 million Australians**, making it one of the **largest data breaches in Australian history** and ultimately destroying the company.\n\n## What happened\n\nMediSecure operated the digital infrastructure that allowed doctors to issue, and pharmacies to dispense, electronic prescriptions across Australia. The attack was later determined to have begun around **13 April 2024**, with the company publicly confirming a **\"large-scale ransomware data breach\"** on **16 May 2024**. The breach was traced to a **third-party vendor** in MediSecure's supply chain.\n\nThe stolen data was extensive. It included individuals' **names, dates of birth, postal and email addresses, phone numbers, Individual Healthcare Identifiers (IHI), and Medicare card numbers**, along with deeply sensitive clinical fields: **prescription medication details, the medical reason for each prescription, and dosage instructions**. The archive also contained **Pensioner Concession, Commonwealth Seniors, Healthcare Concession, and Department of Veterans' Affairs card numbers**.\n\n## Impact\n\n- Approximately **12.9 million Australians** had data exposed — close to half the national population.\n- A threat actor **advertised the stolen database for sale** on a cybercrime forum for around **US$50,000**, and analysts assessed the data was likely sold.\n- The exposure of **prescription and diagnosis data** created uniquely sensitive privacy harms, revealing individuals' medical conditions.\n\n## Collapse of the company\n\nUnable to absorb the costs of the incident and **denied a government bailout**, MediSecure entered **voluntary administration** in early **June 2024**, with FTI Consulting appointed as administrators. The company subsequently moved into **liquidation**, becoming one of the clearest cases of a business **driven out of existence by a single cyberattack**. Because MediSecure had already been superseded as the active national e-prescription provider, the breach did not disrupt ongoing prescription services, but it left a defunct company holding the liability for millions of records.\n\n## Why it matters\n\nThe MediSecure breach is a landmark Australian case on three fronts: the **uniquely sensitive nature of prescription and diagnosis data**, the **supply-chain origin** of the compromise, and the **existential business risk** of a major breach for a mid-sized health-tech firm. Arriving amid the post-Optus, post-Medibank reckoning over Australian data security, it reinforced national debates about **data minimization and retention** — why a legacy provider still held health records on nearly 13 million people — and accelerated reforms to Australia's privacy and critical-infrastructure regimes.",
+      "timeline": [
+        {
+          "date": "2024-04-13",
+          "event": "MediSecure later determines the ransomware attack on its systems was identified to have begun around this date."
+        },
+        {
+          "date": "2024-05-16",
+          "event": "MediSecure publicly confirms a 'large-scale ransomware data breach' affecting personal and health information."
+        },
+        {
+          "date": "2024-05-23",
+          "event": "A threat actor advertises the stolen MediSecure database for sale on a cybercrime forum for around US$50,000."
+        },
+        {
+          "date": "2024-06-03",
+          "event": "MediSecure enters voluntary administration after failing to secure a government bailout."
+        },
+        {
+          "date": "2024-07-18",
+          "event": "Authorities confirm the breach affected approximately 12.9 million Australians."
+        },
+        {
+          "date": "2024-10-01",
+          "event": "MediSecure moves into liquidation as the ransomware investigation concludes."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel de MediSecure",
+      "summary": "Une attaque par rançongiciel contre le fournisseur australien d'ordonnances électroniques MediSecure a exposé les données personnelles et de santé d'environ 12,9 millions d'Australiens — l'une des plus grandes violations du pays — et a précipité l'entreprise en redressement puis en liquidation.",
+      "body": "En **mai 2024**, **MediSecure** — l'un des deux fournisseurs nationaux d'**ordonnances électroniques** d'Australie — a révélé une **attaque par rançongiciel** qui a exposé les informations personnelles et de santé d'environ **12,9 millions d'Australiens**, ce qui en fait l'une des **plus grandes violations de données de l'histoire australienne** et a finalement détruit l'entreprise.\n\n## Ce qui s'est passé\n\nMediSecure exploitait l'infrastructure numérique qui permettait aux médecins d'émettre, et aux pharmacies de délivrer, des ordonnances électroniques partout en Australie. Il a été établi par la suite que l'attaque avait débuté vers le **13 avril 2024**, l'entreprise confirmant publiquement une **« violation de données par rançongiciel à grande échelle »** le **16 mai 2024**. La violation a été attribuée à un **fournisseur tiers** dans la chaîne d'approvisionnement de MediSecure.\n\nLes données volées étaient considérables. Elles comprenaient les **noms, dates de naissance, adresses postales et courriel, numéros de téléphone, identifiants de santé individuels (IHI) et numéros de carte Medicare** des personnes, ainsi que des champs cliniques profondément sensibles : **détails des médicaments prescrits, motif médical de chaque ordonnance et instructions posologiques**. L'archive contenait également des **numéros de cartes Pensioner Concession, Commonwealth Seniors, Healthcare Concession et du Department of Veterans' Affairs**.\n\n## Impact\n\n- Environ **12,9 millions d'Australiens** ont vu leurs données exposées — près de la moitié de la population nationale.\n- Un cybercriminel a **mis en vente la base de données volée** sur un forum criminel pour environ **50 000 dollars américains**, et les analystes ont estimé que les données avaient probablement été vendues.\n- L'exposition des **données d'ordonnances et de diagnostics** a créé des préjudices à la vie privée particulièrement sensibles, révélant les pathologies des individus.\n\n## Effondrement de l'entreprise\n\nIncapable d'absorber les coûts de l'incident et **privée d'un sauvetage gouvernemental**, MediSecure s'est placée sous **administration volontaire** début **juin 2024**, FTI Consulting étant nommé administrateur. L'entreprise est ensuite entrée en **liquidation**, devenant l'un des cas les plus nets d'une entreprise **anéantie par une seule cyberattaque**. Comme MediSecure avait déjà été remplacée en tant que fournisseur national actif d'ordonnances électroniques, la violation n'a pas perturbé les services d'ordonnances en cours, mais elle a laissé une entreprise défunte portant la responsabilité de millions de dossiers.\n\n## Pourquoi c'est important\n\nLa violation de MediSecure est un cas australien marquant sur trois plans : la **nature particulièrement sensible des données d'ordonnances et de diagnostics**, l'**origine dans la chaîne d'approvisionnement** de la compromission et le **risque existentiel pour l'entreprise** que représente une violation majeure pour une société de technologie de la santé de taille moyenne. Survenant en pleine prise de conscience post-Optus et post-Medibank sur la sécurité des données australiennes, elle a renforcé les débats nationaux sur la **minimisation et la conservation des données** — pourquoi un fournisseur historique détenait-il encore les dossiers de santé de près de 13 millions de personnes — et a accéléré les réformes des régimes australiens de protection de la vie privée et des infrastructures critiques.",
+      "timeline": [
+        {
+          "date": "2024-04-13",
+          "event": "MediSecure établira ultérieurement que l'attaque par rançongiciel contre ses systèmes a débuté vers cette date."
+        },
+        {
+          "date": "2024-05-16",
+          "event": "MediSecure confirme publiquement une « violation de données par rançongiciel à grande échelle » touchant des informations personnelles et de santé."
+        },
+        {
+          "date": "2024-05-23",
+          "event": "Un cybercriminel met en vente la base de données volée de MediSecure sur un forum criminel pour environ 50 000 dollars américains."
+        },
+        {
+          "date": "2024-06-03",
+          "event": "MediSecure se place sous administration volontaire après avoir échoué à obtenir un sauvetage gouvernemental."
+        },
+        {
+          "date": "2024-07-18",
+          "event": "Les autorités confirment que la violation a touché environ 12,9 millions d'Australiens."
+        },
+        {
+          "date": "2024-10-01",
+          "event": "MediSecure entre en liquidation à la clôture de l'enquête sur le rançongiciel."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2024-05-16T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:12.899Z",
+  "updatedAt": "2026-11-28T01:36:42.329Z"
 }

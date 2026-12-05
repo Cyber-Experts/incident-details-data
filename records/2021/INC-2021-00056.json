@@ -1,158 +1,126 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2021-00056",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2021-00056",
   "state": "published",
-  "lang": "en",
-  "title": "BPJS Kesehatan data leak",
-  "summary": "Personal data on an estimated 279 million Indonesians — more than the country's living population — was scraped from the national health-insurance agency BPJS Kesehatan and offered for sale on the RaidForums hacking forum.",
-  "dates": {
-    "disclosed": "2021-05-20",
-    "occurred": "2021-05-12",
-    "confirmed": null,
-    "published": "2021-05-20T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:06.997Z"
+  "source": {
+    "key": "cb:bpjs-kesehatan-2021",
+    "hash": "d0fdac6ca49dad7335f662e914a80410252ba74e59c629298c2585057bb570e4"
   },
-  "claim": null,
+  "disclosedOn": "2021-05-20",
+  "occurredOn": "2021-05-12",
   "classification": {
-    "vector": "unknown",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "criminal",
-    "responseStatus": "resolved"
+    "impact": "data-theft",
+    "responseStatus": "resolved",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2.3,
-    "base": 2.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 2.1,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U",
-      "CN": "X"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:3/OB:L/OS:U/SB:U/SS:U/H:P-PRI3/AS:R/AC:U/CN:X"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "special",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00762",
-    "name": "BPJS Kesehatan",
-    "slug": "bpjs-kesehatan",
-    "sectors": [
-      "healthcare",
-      "public-administration"
-    ],
-    "naics": [
-      "62",
-      "92"
-    ],
-    "countries": [
-      "ID"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-01300",
-      "name": "Kotz",
-      "slug": "kotz"
-    }
+  "sectors": [
+    "healthcare",
+    "public-administration"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "countries": [
+    "ID"
+  ],
+  "tags": [
+    "data-breach",
+    "raidforums",
+    "health-insurance",
+    "pii-exposure",
+    "indonesia"
+  ],
+  "figures": {
     "recordsAffected": 279000000,
     "peopleAffected": 279000000,
-    "countBasis": "claimed",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "basis": "claimed"
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "victim": {
+    "name": "BPJS Kesehatan",
+    "hq": {
+      "lat": -6.2293,
+      "lng": 106.8456,
+      "city": "Jakarta"
+    }
+  },
+  "actorNames": [
+    "Kotz"
+  ],
+  "parties": [
     {
-      "date": "2021-05-12",
-      "event": "A RaidForums user named 'Kotz' advertises a database of 279 million Indonesians for sale, posting a free sample of around 1 million records."
+      "role": "victim",
+      "ref": "ORG-00762",
+      "name": "BPJS Kesehatan"
     },
     {
-      "date": "2021-05-20",
-      "event": "Indonesian media and researchers link the data to BPJS Kesehatan, the national health-insurance agency."
-    },
-    {
-      "date": "2021-05-21",
-      "event": "The Ministry of Communication and Information (Kominfo) confirms the data originated from BPJS and begins blocking access to the forum and download links."
-    },
-    {
-      "date": "2021-05-22",
-      "event": "Kominfo coordinates with BPJS and the National Cyber and Crypto Agency (BSSN) to investigate the source of the leak."
-    },
-    {
-      "date": "2021-05-25",
-      "event": "BPJS leadership is summoned by lawmakers; the government acknowledges weak data-protection safeguards."
+      "role": "actor",
+      "ref": "ACT-01300",
+      "name": "Kotz"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "bpjs-kesehatan-2021"
+  },
   "references": [
     "https://www.dataguidance.com/news/indonesia-kominfo-confirms-breach-government-health",
     "https://www.thejakartapost.com/news/2021/05/23/alleged-breach-of-bpjs-data-points-to-indonesias-weak-data-protection-experts.html",
     "https://en.tempo.co/read/1469740/bpjs-kesehatan-massive-data-breach-investigation-update",
     "https://en.antaranews.com/news/195925/ministry-to-issue-decision-on-bpjs-data-leak-soon"
   ],
-  "crosswalk": {
-    "cyberbreaches": "bpjs-kesehatan-2021"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "BPJS Kesehatan data leak",
+      "summary": "Personal data on an estimated 279 million Indonesians — more than the country's living population — was scraped from the national health-insurance agency BPJS Kesehatan and offered for sale on the RaidForums hacking forum.",
+      "body": "In **May 2021**, a seller on the **RaidForums** hacking marketplace advertised a database containing the personal records of an estimated **279 million Indonesians** — a figure larger than the country's roughly 270 million living population, implying the trove included deceased individuals and duplicate entries. The data was traced to **BPJS Kesehatan**, Indonesia's national health-insurance administrator, making it one of the largest personal-data exposures ever recorded in Southeast Asia.\n\n## What happened\n\nOn **12 May 2021**, a RaidForums account using the handle **\"Kotz\"** posted an offer to sell the full dataset for **2 bitcoin** (roughly US$74,000 at the time), and published a free sample of about **1 million records** to prove authenticity. Researchers who examined the sample found it consistent with BPJS Kesehatan's membership records.\n\nThe exposed fields reportedly included full names, national identity (NIK) numbers, identity-card details, home addresses, phone numbers, email addresses, dates and places of birth, and — for some records — salary information. Because BPJS membership is effectively mandatory for Indonesian residents, the breach touched nearly the entire population.\n\n## Impact\n\n- An estimated **279 million records** were offered for sale, including data on living and deceased citizens.\n- The exposed combination of NIK numbers, addresses, and contact details created broad risk of identity theft, SIM-swap fraud, and targeted phishing.\n- Investigators determined the data was likely exfiltrated through compromised access rather than encrypted-system disruption; BPJS services remained operational.\n\n## Government response\n\nThe **Ministry of Communication and Information (Kominfo)** confirmed the breach originated from BPJS data and moved to block forum access and takedown the download mirrors hosted on cloud-storage services. Kominfo coordinated with **BPJS Kesehatan** and the **National Cyber and Crypto Agency (BSSN)** on a forensic investigation. BPJS executives were summoned by lawmakers, and officials publicly acknowledged that Indonesia's data-protection safeguards were inadequate.\n\n## Why it matters\n\nThe BPJS Kesehatan leak became the defining example of Indonesia's weak data-governance regime in the period before the country enacted its **Personal Data Protection Law (PDP Law)** in 2022. With no comprehensive privacy statute in force at the time, neither the agency nor the government faced statutory penalties, and no individual was ever held accountable. The incident — alongside the contemporaneous eHAC and PeduliLindungi exposures — drove sustained public and parliamentary pressure that ultimately produced Indonesia's first omnibus data-protection law.",
+      "timeline": [
+        {
+          "date": "2021-05-12",
+          "event": "A RaidForums user named 'Kotz' advertises a database of 279 million Indonesians for sale, posting a free sample of around 1 million records."
+        },
+        {
+          "date": "2021-05-20",
+          "event": "Indonesian media and researchers link the data to BPJS Kesehatan, the national health-insurance agency."
+        },
+        {
+          "date": "2021-05-21",
+          "event": "The Ministry of Communication and Information (Kominfo) confirms the data originated from BPJS and begins blocking access to the forum and download links."
+        },
+        {
+          "date": "2021-05-22",
+          "event": "Kominfo coordinates with BPJS and the National Cyber and Crypto Agency (BSSN) to investigate the source of the leak."
+        },
+        {
+          "date": "2021-05-25",
+          "event": "BPJS leadership is summoned by lawmakers; the government acknowledges weak data-protection safeguards."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Fuite de données BPJS Kesehatan",
+      "summary": "Les données personnelles d'environ 279 millions d'Indonésiens — plus que la population vivante du pays — ont été extraites de l'agence nationale d'assurance maladie BPJS Kesehatan et mises en vente sur le forum de piratage RaidForums.",
+      "body": "En **mai 2021**, un vendeur sur la place de marché de piratage **RaidForums** a mis en vente une base de données contenant les enregistrements personnels d'environ **279 millions d'Indonésiens** — un chiffre supérieur aux quelque 270 millions d'habitants vivants du pays, ce qui implique que le lot comprenait des personnes décédées et des doublons. Les données ont été rattachées à **BPJS Kesehatan**, l'administrateur national de l'assurance maladie indonésienne, ce qui en fait l'une des plus importantes expositions de données personnelles jamais enregistrées en Asie du Sud-Est.\n\n## Ce qui s'est passé\n\nLe **12 mai 2021**, un compte RaidForums utilisant le pseudonyme **« Kotz »** a publié une offre de vente de l'ensemble du jeu de données pour **2 bitcoins** (environ 74 000 dollars à l'époque), et a publié un échantillon gratuit d'environ **1 million d'enregistrements** pour en prouver l'authenticité. Les chercheurs ayant examiné l'échantillon l'ont jugé cohérent avec les registres d'affiliés de BPJS Kesehatan.\n\nLes champs exposés comprenaient des noms complets, des numéros d'identité nationale (NIK), des détails de cartes d'identité, des adresses de domicile, des numéros de téléphone, des adresses e-mail, des dates et lieux de naissance et — pour certains enregistrements — des informations salariales. L'affiliation à BPJS étant de fait obligatoire pour les résidents indonésiens, la fuite a touché la quasi-totalité de la population.\n\n## Impact\n\n- Environ **279 millions d'enregistrements** ont été mis en vente, incluant des données sur des citoyens vivants et décédés.\n- La combinaison exposée de numéros NIK, d'adresses et de coordonnées a créé un large risque d'usurpation d'identité, de fraude par échange de carte SIM et d'hameçonnage ciblé.\n- Les enquêteurs ont déterminé que les données avaient probablement été exfiltrées via un accès compromis plutôt que par une perturbation par chiffrement ; les services de BPJS sont restés opérationnels.\n\n## Réponse des autorités\n\nLe **ministère de la Communication et de l'Information (Kominfo)** a confirmé que la fuite provenait de données de BPJS et a entrepris de bloquer l'accès au forum et de retirer les miroirs de téléchargement hébergés sur des services de stockage cloud. Le Kominfo s'est coordonné avec **BPJS Kesehatan** et l'**Agence nationale de cybersécurité et de cryptographie (BSSN)** pour mener une enquête. Les dirigeants de BPJS ont été convoqués par les parlementaires, et les responsables ont publiquement reconnu que les protections des données en Indonésie étaient inadéquates.\n\n## Pourquoi c'est important\n\nLa fuite BPJS Kesehatan est devenue l'exemple emblématique de la faiblesse du régime de gouvernance des données en Indonésie avant l'adoption, en 2022, de sa **loi sur la protection des données personnelles (loi PDP)**. En l'absence d'un texte exhaustif sur la vie privée à l'époque, ni l'agence ni le gouvernement n'ont fait l'objet de sanctions légales, et aucun individu n'a jamais été tenu responsable. L'incident — aux côtés des expositions contemporaines eHAC et PeduliLindungi — a alimenté une pression publique et parlementaire durable qui a finalement produit la première loi omnibus de protection des données de l'Indonésie.",
+      "timeline": [
+        {
+          "date": "2021-05-12",
+          "event": "Un utilisateur de RaidForums nommé « Kotz » met en vente une base de données de 279 millions d'Indonésiens, en publiant un échantillon gratuit d'environ 1 million d'enregistrements."
+        },
+        {
+          "date": "2021-05-20",
+          "event": "Les médias indonésiens et des chercheurs relient les données à BPJS Kesehatan, l'agence nationale d'assurance maladie."
+        },
+        {
+          "date": "2021-05-21",
+          "event": "Le ministère de la Communication et de l'Information (Kominfo) confirme que les données proviennent de BPJS et commence à bloquer l'accès au forum et aux liens de téléchargement."
+        },
+        {
+          "date": "2021-05-22",
+          "event": "Le Kominfo se coordonne avec BPJS et l'Agence nationale de cybersécurité et de cryptographie (BSSN) pour enquêter sur l'origine de la fuite."
+        },
+        {
+          "date": "2021-05-25",
+          "event": "La direction de BPJS est convoquée par les parlementaires ; le gouvernement reconnaît la faiblesse des mesures de protection des données."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2021-05-20T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:06.545Z",
+  "updatedAt": "2026-11-30T20:59:06.997Z"
 }

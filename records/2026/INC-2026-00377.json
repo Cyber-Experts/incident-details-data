@@ -1,158 +1,109 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00377",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00377",
   "state": "published",
-  "lang": "en",
-  "title": "Rockstar Games confirms data breach via Anodot-linked Snowflake access (ShinyHunters extortion)",
-  "summary": "Rockstar Games confirmed that a limited amount of non-material company information was accessed in a third-party data breach after ShinyHunters claimed it had reached the studio's Snowflake instances through stolen tokens from analytics provider Anodot and issued a pay-or-leak demand.",
-  "dates": {
-    "disclosed": "2026-04-13",
-    "occurred": "2026-04-04",
-    "confirmed": null,
-    "published": "2026-04-13T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:47.763Z"
+  "source": {
+    "key": "cb:rockstar-games-2026-04-13",
+    "hash": "ead63ef609f78a621c11fae6306bcd791cafdb8eed8033b4f37c21dfb4207167"
   },
-  "claim": null,
+  "disclosedOn": "2026-04-13",
+  "occurredOn": "2026-04-04",
   "classification": {
-    "vector": "supply-chain",
+    "confidence": "confirmed",
     "impact": "data-theft",
-    "motive": "unknown",
+    "vector": "supply-chain",
+    "responseStatus": "contained",
     "causes": [
       "ICE-403"
-    ],
-    "confidence": "confirmed",
-    "actorType": "unknown",
-    "responseStatus": "contained"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 0.6,
-    "base": 0.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "O"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:N/PS:0/OB:L/OS:1/SB:N/SS:0/H:O-PRI1/AS:C/AC:O"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "data-breach",
+    "gaming",
+    "snowflake",
+    "third-party",
+    "extortion",
+    "shinyhunters",
+    "rockstar-games"
+  ],
+  "rated": "PB:N/PS:0/OB:L/OS:1/SB:N/SS:0/H:O-PRI1",
   "victim": {
-    "id": "ORG-00896",
-    "name": "Rockstar Games",
-    "slug": "rockstar-games",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "name": "Rockstar Games"
   },
-  "actors": [
-    {
-      "id": "ACT-00173",
-      "name": "ShinyHunters",
-      "slug": "shinyhunters",
-      "externalIds": {
-        "misp": "d4fd0a30-15d4-4dfd-bf98-beff5fe34c33",
-        "mitre": "G1057",
-        "malpedia": "ShinyHunters"
-      }
-    }
+  "actorNames": [
+    "ShinyHunters"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [
+  "parties": [
     {
-      "id": "ORG-03658",
+      "role": "victim",
+      "ref": "ORG-00896",
+      "name": "Rockstar Games"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00173",
+      "name": "ShinyHunters"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-03658",
       "name": "Snowflake",
-      "slug": "snowflake"
+      "enriched": true
     }
-  ],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2026-04-04",
-      "event": "Analytics provider Anodot reports connector outages across regions."
-    },
-    {
-      "date": "2026-04-11",
-      "event": "ShinyHunters lists Rockstar Games on its leak site, claiming its Snowflake instances were compromised through Anodot, and sets a 14 April payment deadline."
-    },
-    {
-      "date": "2026-04-13",
-      "event": "Rockstar confirms that a limited amount of non-material company information was accessed in a third-party data breach and says players are not affected."
-    }
-  ],
-  "references": [
-    "https://www.helpnetsecurity.com/2026/04/13/rockstar-games-data-breach-shinyhunters/",
-    "https://www.bitdefender.com/en-us/blog/hotforsecurity/rockstar-games-data-breach"
   ],
   "crosswalk": {
     "cyberbreaches": "rockstar-games-2026-04-13"
   },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "references": [
+    "https://www.helpnetsecurity.com/2026/04/13/rockstar-games-data-breach-shinyhunters/",
+    "https://www.bitdefender.com/en-us/blog/hotforsecurity/rockstar-games-data-breach"
+  ],
+  "texts": {
+    "en": {
+      "title": "Rockstar Games confirms data breach via Anodot-linked Snowflake access (ShinyHunters extortion)",
+      "summary": "Rockstar Games confirmed that a limited amount of non-material company information was accessed in a third-party data breach after ShinyHunters claimed it had reached the studio's Snowflake instances through stolen tokens from analytics provider Anodot and issued a pay-or-leak demand.",
+      "body": "On **13 April 2026**, **Rockstar Games**, the studio behind the *Grand Theft Auto* series, confirmed a data breach after the extortion group **ShinyHunters** claimed to have stolen its data. \"We can confirm that a limited amount of non-material company information was accessed in connection with a third-party data breach,\" the company said, adding that the incident had no impact on the organisation or its players.\n\n## A third-party route in\n\nThe intrusion did not target Rockstar's own network. On **11 April**, ShinyHunters posted a message on its leak site saying Rockstar's **Snowflake** cloud data warehouse instances had been compromised \"thanks to Anodot.com,\" an AI-driven analytics and cloud monitoring company. The attackers are reported to have used **authentication tokens stolen from Anodot** to reach the Snowflake environments of Anodot's customers. Anodot had reported connector outages across regions on 4 April.\n\nShinyHunters gave Rockstar until **14 April** to pay or see the data leaked. The group claimed more than 78 million records from analytics environments connected to Rockstar. Rockstar did not confirm that figure and declined to say whether a ransom had been demanded or paid; reporting indicated the exposed material was internal analytics, such as service monitoring, support metrics and business intelligence for *GTA Online* and *Red Dead Online*, rather than player account data. Snowflake said it had detected unusual activity in customer accounts connected to the Anodot integration.\n\n## Why it matters\n\nThe Rockstar case was one of several April 2026 incidents in which ShinyHunters used access tied to a single SaaS integration provider to reach multiple downstream companies' cloud data, a pattern that also affected other Anodot customers such as Vimeo. It echoes the 2024 Snowflake customer breaches: the cloud platform itself is not compromised, but trusted tokens and connectors held by third parties become a shortcut into many organisations at once. Rockstar had previously suffered a major intrusion in 2022, when a teenage Lapsus$ member leaked early footage of *Grand Theft Auto VI*.",
+      "timeline": [
+        {
+          "date": "2026-04-04",
+          "event": "Analytics provider Anodot reports connector outages across regions."
+        },
+        {
+          "date": "2026-04-11",
+          "event": "ShinyHunters lists Rockstar Games on its leak site, claiming its Snowflake instances were compromised through Anodot, and sets a 14 April payment deadline."
+        },
+        {
+          "date": "2026-04-13",
+          "event": "Rockstar confirms that a limited amount of non-material company information was accessed in a third-party data breach and says players are not affected."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Rockstar Games confirme une violation de données via un accès Snowflake lié à Anodot (extorsion ShinyHunters)",
+      "summary": "Rockstar Games a confirmé qu'une quantité limitée d'informations internes non significatives avait été consultée lors d'une violation chez un tiers, après que ShinyHunters a affirmé avoir atteint les instances Snowflake du studio grâce à des jetons volés chez le fournisseur d'analytique Anodot et lancé un ultimatum « payer ou fuiter ».",
+      "body": "Le **13 avril 2026**, **Rockstar Games**, le studio à l'origine de la série *Grand Theft Auto*, a confirmé une violation de données après que le groupe d'extorsion **ShinyHunters** a affirmé lui avoir dérobé des données. « Nous pouvons confirmer qu'une quantité limitée d'informations internes non significatives a été consultée dans le cadre d'une violation de données chez un tiers », a déclaré l'entreprise, ajoutant que l'incident n'avait aucun impact sur l'organisation ni sur ses joueurs.\n\n## Une entrée par un tiers\n\nL'intrusion ne visait pas directement le réseau de Rockstar. Le **11 avril**, ShinyHunters a publié sur son site de fuite un message affirmant que les instances de l'entrepôt de données cloud **Snowflake** de Rockstar avaient été compromises « grâce à Anodot.com », une société d'analytique et de supervision cloud fondée sur l'IA. Les attaquants auraient utilisé des **jetons d'authentification volés chez Anodot** pour accéder aux environnements Snowflake des clients d'Anodot. Anodot avait signalé des pannes de connecteurs dans plusieurs régions le 4 avril.\n\nShinyHunters a donné à Rockstar jusqu'au **14 avril** pour payer, faute de quoi les données seraient publiées. Le groupe a revendiqué plus de 78 millions d'enregistrements issus d'environnements d'analytique liés à Rockstar. Rockstar n'a pas confirmé ce chiffre et a refusé de dire si une rançon avait été exigée ou versée ; selon la presse, les données exposées étaient des analyses internes, comme la supervision des services, des indicateurs de support et de l'informatique décisionnelle pour *GTA Online* et *Red Dead Online*, et non des données de comptes joueurs. Snowflake a indiqué avoir détecté une activité inhabituelle sur des comptes clients liés à l'intégration Anodot.\n\n## Pourquoi c'est important\n\nLe cas de Rockstar fait partie de plusieurs incidents d'avril 2026 dans lesquels ShinyHunters a exploité un accès lié à un seul fournisseur d'intégration SaaS pour atteindre les données cloud de plusieurs entreprises en aval, un schéma qui a aussi touché d'autres clients d'Anodot comme Vimeo. Il rappelle les violations de clients Snowflake de 2024 : la plateforme cloud elle-même n'est pas compromise, mais des jetons et connecteurs de confiance détenus par des tiers deviennent un raccourci vers de nombreuses organisations à la fois. Rockstar avait déjà subi une intrusion majeure en 2022, lorsqu'un adolescent membre de Lapsus$ avait divulgué des images préliminaires de *Grand Theft Auto VI*.",
+      "timeline": [
+        {
+          "date": "2026-04-04",
+          "event": "Le fournisseur d'analytique Anodot signale des pannes de connecteurs dans plusieurs régions."
+        },
+        {
+          "date": "2026-04-11",
+          "event": "ShinyHunters inscrit Rockstar Games sur son site de fuite, affirmant que ses instances Snowflake ont été compromises via Anodot, et fixe une échéance de paiement au 14 avril."
+        },
+        {
+          "date": "2026-04-13",
+          "event": "Rockstar confirme qu'une quantité limitée d'informations internes non significatives a été consultée lors d'une violation chez un tiers et affirme que les joueurs ne sont pas concernés."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-04-13T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:15.043Z",
+  "updatedAt": "2026-11-30T21:00:47.763Z"
 }

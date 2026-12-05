@@ -1,142 +1,88 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00687",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00687",
   "state": "published",
-  "lang": "en",
-  "title": "SickKids employee data breach (third-party software flaw)",
-  "summary": "Toronto's Hospital for Sick Children (SickKids) disclosed that a vulnerability in a third-party software application exposed personal information of current and former employees and job applicants, while clinical systems and patient data were unaffected.",
-  "dates": {
-    "disclosed": "2026-08-20",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2026-08-20T12:00:00.000Z",
-    "updated": "2026-11-28T10:30:56.343Z"
+  "source": {
+    "key": "cb:sickkids-2026-08-20",
+    "hash": "b2532e63fbd0768a9482663ae9e30a15e079e390a6f396a4642209b3ee9323f1"
   },
-  "claim": null,
+  "disclosedOn": "2026-08-20",
   "classification": {
-    "vector": "vulnerability-exploit",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit",
     "responseStatus": "contained"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.1,
-    "base": 1.2,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      },
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:1/OB:L/OS:1/SB:N/SS:0/H:P-PRI1+O-FUN1/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "special",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "CA"
+  ],
+  "tags": [
+    "data-breach",
+    "vulnerability-exploit",
+    "healthcare",
+    "third-party",
+    "sickkids"
+  ],
+  "rated": "PB:U/PS:1/OB:L/OS:1/SB:N/SS:0/H:P-PRI1+O-FUN1",
   "victim": {
-    "id": "ORG-00921",
     "name": "The Hospital for Sick Children",
-    "slug": "the-hospital-for-sick-children",
-    "sectors": [
-      "healthcare"
-    ],
-    "naics": [
-      "62"
-    ],
-    "countries": [
-      "CA"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 43.6577,
+      "lng": -79.3872,
+      "city": "Toronto, Ontario"
+    }
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "parties": [
     {
-      "date": "2026-08-20",
-      "event": "SickKids publicly discloses a cybersecurity incident affecting personal information of current and former employees."
-    },
-    {
-      "date": "2026-08-21",
-      "event": "Reporting details that a third-party software vulnerability was exploited and that the external Careers website was temporarily affected and then restored."
+      "role": "victim",
+      "ref": "ORG-00921",
+      "name": "The Hospital for Sick Children"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "sickkids-2026-08-20"
+  },
   "references": [
     "https://www.sickkids.ca/en/news/archive/2026/SickKids-employee-information-impacted-by-cybersecurity-incident",
     "https://www.bleepingcomputer.com/news/security/sickkids-data-breach-exposes-employee-and-job-applicant-info/",
     "https://www.theregister.com/cyber-crime/2026/08/21/sickkids-childrens-hospital-bandages-up-careers-website-after-intruder-breaks-in/5291098",
     "https://cybernews.com/news/sickkids-breach-exposes-employee-and-applicant-data/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "sickkids-2026-08-20"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "SickKids employee data breach (third-party software flaw)",
+      "summary": "Toronto's Hospital for Sick Children (SickKids) disclosed that a vulnerability in a third-party software application exposed personal information of current and former employees and job applicants, while clinical systems and patient data were unaffected.",
+      "body": "On **20 August 2026**, **The Hospital for Sick Children (SickKids)** — a leading pediatric hospital and research center in Toronto — disclosed that a cybersecurity incident had resulted in unauthorized access to the personal information of some of its current and former employees. The hospital attributed the breach to a **vulnerability in a third-party software application** used by SickKids and other organizations; neither the application nor its vendor was named.\n\nCrucially, SickKids said **clinical systems and patient information were not affected** and that patient care continued as usual. The incident temporarily affected the hospital's external **Careers website**, which was subsequently taken down for remediation and safely restored.\n\n## What happened\n\nWorking with external cybersecurity experts, SickKids determined that personal information of current and former employees — including staff of **Boomerang Health** (a SickKids-owned pediatric clinic) and the **SickKids Foundation** — as well as **job applicants**, may have been affected. The hospital did not disclose the specific categories of data accessed or the number of people involved, saying that individuals confirmed to be affected would be notified directly.\n\nPotentially impacted individuals were alerted and offered **24 months of complimentary credit monitoring and identity-protection services**. The breach came less than four years after a separate, higher-profile 2022 ransomware incident at the hospital, though the two events are unrelated.\n\n## Impact\n\n- Personal information of current and former **employees and job applicants**, across SickKids, Boomerang Health and the SickKids Foundation, may have been exposed.\n- **Clinical systems and patient data were not affected**; patient care continued normally.\n- The external **Careers website** was temporarily disrupted; affected individuals were offered 24 months of credit and identity monitoring.\n\n## Why it matters\n\nThe SickKids breach highlights how **third-party software vulnerabilities** can expose sensitive data even when a hospital's own clinical systems remain secure. Recruitment and HR platforms hold identity documents and personal details for staff and applicants — a data set attractive to fraudsters and often managed outside a hospital's core security perimeter. The incident reinforces the need for healthcare organizations to inventory and assess the security of every third-party application touching employee and applicant data, not just clinical systems.",
+      "timeline": [
+        {
+          "date": "2026-08-20",
+          "event": "SickKids publicly discloses a cybersecurity incident affecting personal information of current and former employees."
+        },
+        {
+          "date": "2026-08-21",
+          "event": "Reporting details that a third-party software vulnerability was exploited and that the external Careers website was temporarily affected and then restored."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Fuite de données des employés de SickKids (faille logicielle tierce)",
+      "summary": "L'Hôpital pour enfants malades de Toronto (SickKids) a révélé qu'une vulnérabilité dans une application logicielle tierce avait exposé des informations personnelles d'employés actuels et anciens ainsi que de candidats à l'emploi, tandis que les systèmes cliniques et les données des patients n'ont pas été affectés.",
+      "body": "Le **20 août 2026**, **The Hospital for Sick Children (SickKids)** — un hôpital pédiatrique et centre de recherche de premier plan à Toronto — a révélé qu'un incident de cybersécurité avait entraîné un accès non autorisé aux informations personnelles de certains de ses employés actuels et anciens. L'hôpital a attribué la fuite à une **vulnérabilité dans une application logicielle tierce** utilisée par SickKids et d'autres organisations ; ni l'application ni son éditeur n'ont été nommés.\n\nFait crucial, SickKids a indiqué que les **systèmes cliniques et les informations des patients n'avaient pas été affectés** et que les soins aux patients se poursuivaient normalement. L'incident a temporairement affecté le site externe **Carrières** de l'hôpital, qui a ensuite été mis hors ligne pour remédiation puis rétabli en toute sécurité.\n\n## Ce qui s'est passé\n\nEn collaboration avec des experts externes en cybersécurité, SickKids a établi que des informations personnelles d'employés actuels et anciens — y compris le personnel de **Boomerang Health** (une clinique pédiatrique détenue par SickKids) et de la **SickKids Foundation** — ainsi que de **candidats à l'emploi**, pouvaient avoir été affectées. L'hôpital n'a pas divulgué les catégories précises de données consultées ni le nombre de personnes concernées, indiquant que les individus dont l'atteinte serait confirmée seraient notifiés directement.\n\nLes personnes potentiellement touchées ont été averties et se sont vu offrir **24 mois de surveillance de crédit et de services de protection de l'identité gratuits**. La fuite est survenue moins de quatre ans après un autre incident de rançongiciel plus médiatisé survenu à l'hôpital en 2022, bien que les deux événements soient sans lien.\n\n## Impact\n\n- Des informations personnelles d'**employés actuels et anciens et de candidats à l'emploi**, chez SickKids, Boomerang Health et la SickKids Foundation, pourraient avoir été exposées.\n- Les **systèmes cliniques et les données des patients n'ont pas été affectés** ; les soins aux patients se sont poursuivis normalement.\n- Le site externe **Carrières** a été temporairement perturbé ; les personnes concernées se sont vu offrir 24 mois de surveillance du crédit et de l'identité.\n\n## Pourquoi c'est important\n\nLa fuite de SickKids montre comment des **vulnérabilités logicielles tierces** peuvent exposer des données sensibles même lorsque les systèmes cliniques propres à un hôpital restent sécurisés. Les plateformes de recrutement et de RH conservent des pièces d'identité et des détails personnels pour le personnel et les candidats — un jeu de données attrayant pour les fraudeurs et souvent géré en dehors du périmètre de sécurité central d'un hôpital. L'incident renforce la nécessité pour les organisations de santé d'inventorier et d'évaluer la sécurité de chaque application tierce touchant aux données des employés et des candidats, et pas seulement des systèmes cliniques.",
+      "timeline": [
+        {
+          "date": "2026-08-20",
+          "event": "SickKids divulgue publiquement un incident de cybersécurité affectant les informations personnelles d'employés actuels et anciens."
+        },
+        {
+          "date": "2026-08-21",
+          "event": "Les rapports précisent qu'une vulnérabilité logicielle tierce a été exploitée et que le site externe Carrières a été temporairement affecté puis rétabli."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-08-20T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:22.220Z",
+  "updatedAt": "2026-11-28T10:30:56.343Z"
 }

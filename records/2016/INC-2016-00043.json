@@ -1,125 +1,62 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2016-00043",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2016-00043",
   "state": "published",
-  "lang": "en",
-  "title": "MySpace credentials breach",
-  "summary": "Credentials for roughly 360 million pre-2013 MySpace accounts surfaced for sale on the dark web in 2016. The passwords were stored as unsalted SHA-1 hashes, making one of the largest credential dumps ever disclosed trivially crackable.",
-  "dates": {
-    "disclosed": "2016-05-31",
-    "occurred": "2013-06-11",
-    "confirmed": "2016-06-03",
-    "published": "2016-05-31T12:00:00.000Z",
-    "updated": "2026-11-30T20:58:47.149Z"
+  "source": {
+    "key": "cb:myspace-2016",
+    "hash": "0784d3634fc2db10d2806734b7b8b00a07dbc7e703cc782c2e5f5b49d6a4e258"
   },
-  "claim": null,
+  "disclosedOn": "2016-05-31",
+  "occurredOn": "2013-06-11",
+  "confirmedOn": "2016-06-03",
+  "claim": {
+    "victimResponse": "confirmed",
+    "responseOn": "2016-06-03",
+    "responseSource": "https://oag.ca.gov/privacy/databreach/list",
+    "checkedOn": "2026-11-28"
+  },
   "classification": {
-    "vector": "unknown",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "unknown",
+    "impact": "data-theft",
     "responseStatus": "resolved"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 4.8,
-    "base": 4.8,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 4.5,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 2
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:X/PS:2/OB:L/OS:U/SB:N/SS:0/H:P-PRI2/AS:C/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "credentials",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00269",
-    "name": "MySpace",
-    "slug": "myspace",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "data-breach",
+    "password-breach",
+    "unsalted-sha1",
+    "credential-leak",
+    "dark-web",
+    "mega-breach"
+  ],
+  "figures": {
     "recordsAffected": 360000000,
-    "peopleAffected": 360000000,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "peopleAffected": 360000000
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:X/PS:2/OB:L/OS:U/SB:N/SS:0/H:P-PRI2",
+  "victim": {
+    "name": "MySpace",
+    "hq": {
+      "lat": 34.0928,
+      "lng": -118.3287,
+      "city": "Los Angeles, California"
+    }
+  },
+  "parties": [
     {
-      "date": "2013-06-11",
-      "event": "MySpace migrates to a new platform; accounts created before this date are the ones later found in the leaked dataset."
-    },
-    {
-      "date": "2016-05-27",
-      "event": "Reports surface that a hacker is selling more than 360 million MySpace credentials on a dark-web marketplace."
-    },
-    {
-      "date": "2016-05-31",
-      "event": "MySpace publicly confirms the breach, attributing it to data stolen before June 2013 and now being offered for sale."
-    },
-    {
-      "date": "2016-06-01",
-      "event": "LeakedSource reports the dataset contains 360,213,024 records with usernames, emails, and SHA-1 password hashes."
+      "role": "victim",
+      "ref": "ORG-00269",
+      "name": "MySpace"
     }
   ],
+  "crosswalk": {
+    "hibp": "MySpace",
+    "cyberbreaches": "myspace-2016"
+  },
   "references": [
     "https://www.welivesecurity.com/2016/06/01/myspace-data-breach-360-million-accounts-affected/",
     "https://www.infosecurity-magazine.com/news/hacker-steals-data-360-million/",
@@ -128,21 +65,55 @@
     "https://oag.ca.gov/privacy/databreach/list",
     "https://haveibeenpwned.com/PwnedWebsites#MySpace"
   ],
-  "crosswalk": {
-    "hibp": "MySpace",
-    "cyberbreaches": "myspace-2016"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "MySpace credentials breach",
+      "summary": "Credentials for roughly 360 million pre-2013 MySpace accounts surfaced for sale on the dark web in 2016. The passwords were stored as unsalted SHA-1 hashes, making one of the largest credential dumps ever disclosed trivially crackable.",
+      "body": "In late **May 2016**, credentials for roughly **360 million MySpace accounts** appeared for sale on a dark-web marketplace, and on **31 May 2016** the company — by then owned by Time Inc. — confirmed the breach. Though MySpace had long faded from cultural relevance, the dump was among the **largest credential leaks ever disclosed**, and it underscored how old, abandoned accounts remain a liability long after a platform's peak.\n\n## What happened\n\nThe breached data was old. MySpace migrated to a new platform on **11 June 2013**, and the leaked records all belonged to accounts created **before that date** — meaning the theft itself likely occurred years before the data surfaced publicly. The dataset was offered by a seller using the handle **\"Peace\"**, the same actor selling the LinkedIn and Tumblr breach data in the same period, as part of a wave of 2016 \"mega-breach\" disclosures.\n\nThe breach-indexing service **LeakedSource**, which obtained a copy, reported **360,213,024 records** containing usernames, email addresses, and passwords. Some accounts held a second password. The passwords were stored as **unsalted SHA-1 hashes** — the same weak scheme implicated in the LinkedIn breach — with the hashes computed over lowercased passwords, further reducing the keyspace and making mass cracking straightforward.\n\n## Impact\n\n- **~360 million accounts** had usernames, email addresses, and crackable SHA-1 password hashes exposed.\n- Because the data was tied to dormant accounts, the **direct fraud risk to MySpace itself was limited**, but the credentials were valuable for **credential-stuffing** attacks against the many users who had reused those passwords elsewhere over the years.\n- MySpace invalidated passwords for all affected accounts and notified users, but with the platform largely abandoned, many account holders never saw the warnings.\n- The breach formed part of a cluster of historic mega-breaches (LinkedIn, Tumblr, VK, Fling) that flooded dark-web markets in 2016 and were ingested into breach-notification services.\n\n## Why it matters\n\nMySpace is the canonical example of the **\"zombie account\" risk**: data that retains value years after users stop caring about a service. The same password-storage failure as LinkedIn — **unsalted SHA-1** — turned a stale database into a usable attack tool, reinforcing that legacy systems must be migrated or hardened, not simply left running.\n\nThe 2016 mega-breach wave, of which MySpace was a centerpiece, reshaped how the security community thinks about **credential reuse**. It made clear that a breach at one consumer platform is effectively a breach against every other service where users recycled the same password, accelerating the push toward password managers, **multi-factor authentication**, and proactive breach monitoring.",
+      "timeline": [
+        {
+          "date": "2013-06-11",
+          "event": "MySpace migrates to a new platform; accounts created before this date are the ones later found in the leaked dataset."
+        },
+        {
+          "date": "2016-05-27",
+          "event": "Reports surface that a hacker is selling more than 360 million MySpace credentials on a dark-web marketplace."
+        },
+        {
+          "date": "2016-05-31",
+          "event": "MySpace publicly confirms the breach, attributing it to data stolen before June 2013 and now being offered for sale."
+        },
+        {
+          "date": "2016-06-01",
+          "event": "LeakedSource reports the dataset contains 360,213,024 records with usernames, emails, and SHA-1 password hashes."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Fuite d'identifiants MySpace",
+      "summary": "Les identifiants d'environ 360 millions de comptes MySpace antérieurs à 2013 ont été mis en vente sur le dark web en 2016. Les mots de passe étaient stockés sous forme de hachages SHA-1 non salés, rendant trivialement cassable l'une des plus grandes fuites d'identifiants jamais divulguées.",
+      "body": "Fin **mai 2016**, les identifiants d'environ **360 millions de comptes MySpace** sont apparus en vente sur une place de marché du dark web, et le **31 mai 2016**, l'entreprise — alors détenue par Time Inc. — a confirmé la fuite. Bien que MySpace ait depuis longtemps perdu sa pertinence culturelle, ce vidage figurait parmi les **plus grandes fuites d'identifiants jamais divulguées** et a souligné à quel point d'anciens comptes abandonnés restent une vulnérabilité longtemps après l'apogée d'une plateforme.\n\n## Ce qui s'est passé\n\nLes données compromises étaient anciennes. MySpace a migré vers une nouvelle plateforme le **11 juin 2013**, et tous les enregistrements divulgués appartenaient à des comptes créés **avant cette date** — ce qui signifie que le vol lui-même a probablement eu lieu des années avant que les données ne fassent surface publiquement. Le jeu de données était proposé par un vendeur sous le pseudonyme **« Peace »**, le même acteur qui vendait les données des fuites LinkedIn et Tumblr à la même période, dans une vague de « méga-fuites » divulguées en 2016.\n\nLe service d'indexation de fuites **LeakedSource**, qui en a obtenu une copie, a fait état de **360 213 024 enregistrements** contenant noms d'utilisateurs, adresses e-mail et mots de passe. Certains comptes comportaient un second mot de passe. Les mots de passe étaient stockés sous forme de **hachages SHA-1 non salés** — le même schéma faible mis en cause dans la fuite LinkedIn — calculés sur des mots de passe mis en minuscules, réduisant encore l'espace de clés et facilitant la cassure de masse.\n\n## Impact\n\n- **~360 millions de comptes** ont vu leurs noms d'utilisateurs, adresses e-mail et hachages de mots de passe SHA-1 cassables exposés.\n- Comme les données étaient liées à des comptes dormants, le **risque de fraude direct pour MySpace lui-même était limité**, mais les identifiants avaient de la valeur pour des attaques par **bourrage d'identifiants** contre les nombreux utilisateurs ayant réutilisé ces mots de passe ailleurs au fil des ans.\n- MySpace a invalidé les mots de passe de tous les comptes concernés et averti les utilisateurs, mais la plateforme étant largement abandonnée, beaucoup de titulaires de comptes n'ont jamais vu les avertissements.\n- La fuite s'inscrivait dans un ensemble de méga-fuites historiques (LinkedIn, Tumblr, VK, Fling) qui ont inondé les marchés du dark web en 2016 et ont été intégrées aux services de notification de fuites.\n\n## Pourquoi c'est important\n\nMySpace est l'exemple canonique du **risque des « comptes zombies »** : des données qui conservent de la valeur des années après que les utilisateurs ont cessé de s'intéresser à un service. Le même échec de stockage des mots de passe que LinkedIn — le **SHA-1 non salé** — a transformé une base de données obsolète en outil d'attaque exploitable, rappelant que les systèmes hérités doivent être migrés ou durcis, et non simplement laissés en fonctionnement.\n\nLa vague de méga-fuites de 2016, dont MySpace fut une pièce maîtresse, a remodelé la façon dont la communauté de la sécurité conçoit la **réutilisation des mots de passe**. Elle a montré clairement qu'une fuite chez une plateforme grand public revient à une fuite contre tous les autres services où les utilisateurs ont recyclé le même mot de passe, accélérant l'essor des gestionnaires de mots de passe, de l'**authentification multifacteur** et de la surveillance proactive des fuites.",
+      "timeline": [
+        {
+          "date": "2013-06-11",
+          "event": "MySpace migre vers une nouvelle plateforme ; les comptes créés avant cette date sont ceux retrouvés plus tard dans le jeu de données divulgué."
+        },
+        {
+          "date": "2016-05-27",
+          "event": "Des informations font état d'un pirate vendant plus de 360 millions d'identifiants MySpace sur une place de marché du dark web."
+        },
+        {
+          "date": "2016-05-31",
+          "event": "MySpace confirme publiquement la fuite, l'attribuant à des données dérobées avant juin 2013 et désormais proposées à la vente."
+        },
+        {
+          "date": "2016-06-01",
+          "event": "LeakedSource indique que le jeu de données contient 360 213 024 enregistrements avec noms d'utilisateurs, e-mails et hachages de mots de passe SHA-1."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2016-05-31T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:25:57.368Z",
+  "updatedAt": "2026-11-30T20:58:47.149Z"
 }

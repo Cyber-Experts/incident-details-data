@@ -1,196 +1,168 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2021-00061",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2021-00061",
   "state": "published",
-  "lang": "en",
-  "title": "JBS Foods REvil ransomware",
-  "summary": "REvil affiliates encrypted the world's largest meat processor, shutting down beef and pork plants across the U.S., Canada, and Australia. JBS paid an $11 million ransom — one of the largest publicly-confirmed ransomware payments at the time.",
-  "dates": {
-    "disclosed": "2021-05-30",
-    "occurred": "2021-02-01",
-    "confirmed": null,
-    "published": "2021-05-30T12:00:00.000Z",
-    "updated": "2026-11-28T05:29:01.618Z"
+  "source": {
+    "key": "cb:jbs-foods-2021",
+    "hash": "121f4dad8df68c5dd536d4ee6ee2082ed44e43ec731a1b68acf0216cbe0085f9"
   },
-  "claim": null,
+  "disclosedOn": "2021-05-30",
+  "occurredOn": "2021-02-01",
   "classification": {
-    "vector": "unknown",
+    "confidence": "confirmed",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "confirmed",
-    "actorType": "criminal",
-    "responseStatus": "resolved"
+    "responseStatus": "resolved",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.4,
-    "base": 1.4,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 1.4,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 2
-      },
-      {
-        "party": "organisations",
-        "kind": "PRO",
-        "severity": 1
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U",
-      "CO": "8",
-      "RN": "P"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:L/OS:2/SB:N/SS:0/H:O-FUN2+O-PRO1/AS:C/AC:U/CO:8/RN:P"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00767",
-    "name": "JBS S.A. / JBS USA",
-    "slug": "jbs-s-a-jbs-usa",
-    "sectors": [
-      "manufacturing",
-      "retail"
-    ],
-    "naics": [
-      "31-33",
-      "44-45"
-    ],
-    "countries": [
-      "BR",
-      "US",
-      "AU",
-      "CA"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00072",
-      "name": "REvil",
-      "slug": "revil",
-      "aliases": [
-        "Sodinokibi"
-      ]
-    }
+  "sectors": [
+    "manufacturing",
+    "retail"
   ],
-  "individuals": [
-    {
-      "id": "ACT-01267",
-      "name": "Yaroslav Vasinskyi",
-      "slug": "yaroslav-vasinskyi",
-      "aliases": [
-        "Robotnik",
-        "Yaroslav Vasinskiy"
-      ]
-    }
+  "countries": [
+    "BR",
+    "US",
+    "AU",
+    "CA"
   ],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
+  "tags": [
+    "ransomware",
+    "revil",
+    "jbs",
+    "food-supply",
+    "indicted"
+  ],
+  "figures": {
     "lossUsd": 100000000,
     "ransomDemandedUsd": 22500000,
     "ransomPaidUsd": 11000000,
     "downtimeHours": 96
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:U/PS:U/OB:L/OS:2/SB:N/SS:0/H:O-FUN2+O-PRO1",
+  "victim": {
+    "name": "JBS S.A. / JBS USA",
+    "hq": {
+      "lat": -23.5613,
+      "lng": -46.6565,
+      "city": "São Paulo, Brazil"
+    }
+  },
+  "actorNames": [
+    "REvil"
+  ],
+  "parties": [
     {
-      "date": "2021-02",
-      "event": "Initial reconnaissance against JBS USA networks by REvil-affiliated operators."
+      "role": "victim",
+      "ref": "ORG-00767",
+      "name": "JBS S.A. / JBS USA"
     },
     {
-      "date": "2021-05-30",
-      "event": "REvil ransomware detonated across JBS USA, JBS Canada, and JBS Australia infrastructure simultaneously. Beef and pork processing plants halt operations."
+      "role": "actor",
+      "ref": "ACT-00072",
+      "name": "REvil"
     },
     {
-      "date": "2021-05-31",
-      "event": "JBS publicly confirms a 'cybersecurity attack' has affected operations in North America and Australia. Some plants attempt to operate with manual processes."
-    },
-    {
-      "date": "2021-06-01",
-      "event": "White House confirms it has been in contact with JBS and the Russian government, citing the attack's impact on U.S. food supply."
-    },
-    {
-      "date": "2021-06-02",
-      "event": "JBS pays $11 million in bitcoin ransom (per public statements from JBS USA CEO Andre Nogueira). Operations begin restoring within hours."
-    },
-    {
-      "date": "2021-06-09",
-      "event": "JBS publicly confirms payment, describing it as a 'difficult decision' necessary to prevent further disruption."
-    },
-    {
-      "date": "2021-07-13",
-      "event": "REvil infrastructure goes offline shortly after the Kaseya VSA attack. The operation reportedly reorganises under continued operator pressure."
-    },
-    {
-      "date": "2021-11-08",
-      "event": "U.S. DOJ unseals indictment against Yaroslav Vasinskyi (a REvil affiliate) for Kaseya and related operations; the DOJ also announces seizure of $6.1M from Yevgeniy Polyanin, another REvil affiliate accused of attacks including JBS."
-    },
-    {
-      "date": "2024-05-01",
-      "event": "Vasinskyi sentenced to 13y7m + $16M restitution for Kaseya and related REvil operations."
+      "role": "individual",
+      "ref": "ACT-01267",
+      "name": "Yaroslav Vasinskyi"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "jbs-foods-2021"
+  },
   "references": [
     "https://www.jbsfoods.com/items/our-statement-on-cyberattack",
     "https://www.justice.gov/opa/pr/department-justice-announces-arrest-and-charges-prolific-ransomware-criminals",
     "https://www.cbsnews.com/news/jbs-cyberattack-ransom-paid-meat-supply/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "jbs-foods-2021"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "JBS Foods REvil ransomware",
+      "summary": "REvil affiliates encrypted the world's largest meat processor, shutting down beef and pork plants across the U.S., Canada, and Australia. JBS paid an $11 million ransom — one of the largest publicly-confirmed ransomware payments at the time.",
+      "body": "On **30 May 2021**, the **REvil** ransomware operation simultaneously encrypted infrastructure at **JBS S.A.** — the **world's largest meat processor by revenue** — across its U.S., Canadian, and Australian subsidiaries. Beef and pork plants representing **roughly a fifth of U.S. meat processing capacity** halted operations. JBS USA's CEO subsequently confirmed an **$11 million ransom payment in bitcoin**, then one of the largest publicly-confirmed ransomware payments on record.\n\n## What happened\n\nThe intrusion began months before encryption. REvil-affiliated operators established reconnaissance access on JBS USA networks in **February 2021** and dwelled for approximately three months, mapping the environment and staging the payload. The vector for initial access was not publicly disclosed.\n\nOn **30 May 2021** — the Sunday of Memorial Day weekend in the United States — the operators detonated ransomware across:\n\n- **JBS USA** — beef and pork processing across multiple states\n- **JBS Canada** — beef processing operations in Brooks, Alberta\n- **JBS Australia** — pork and lamb processing\n\nBy Monday morning, **operations at JBS plants representing roughly 20% of U.S. beef and pork processing capacity were paused**. The U.S. meat-supply impact was rapid — wholesale beef prices began rising within 48 hours of the attack — and visible enough that the **White House publicly engaged**, with Press Secretary Jen Psaki confirming on **1 June** that the administration had:\n\n- Communicated directly with JBS leadership.\n- Engaged the **Russian government** to press for action against actors operating from Russian territory.\n- Activated U.S. Department of Agriculture coordination on alternative supply.\n\n## The payment\n\nOn **2 June 2021**, JBS paid **$11 million in bitcoin** to REvil. CEO Andre Nogueira publicly confirmed the payment on **9 June**, framing it as a \"difficult decision\" intended to prevent further disruption and to ensure data was not subsequently leaked.\n\nThe payment was politically controversial. At the time:\n\n- The Colonial Pipeline ransom payment ($4.4M) had been made only three weeks earlier and was still public-policy fresh.\n- The U.S. government's stated position was that ransom payment was discouraged but not prohibited.\n- REvil's principals had not yet been OFAC-designated (designation followed in 2023 with the [Yaroslav Vasinskyi indictment](/en/attacker/yaroslav-vasinskyi) era).\n\nJBS's payment did successfully unlock the decryptor; plants resumed operations within hours of payment. The full disruption was confined to approximately 48–96 hours of meaningful downtime.\n\n## Impact\n\n- **20% of U.S. beef and pork processing** capacity offline for ~48–96 hours.\n- **Wholesale beef prices** rose ~1% within days; lasting market impact was modest because of the rapid restoration.\n- **$11 million ransom** paid by JBS USA.\n- **JBS direct costs** beyond ransom: ~$9M in IR, forensics, and additional infrastructure rebuild.\n- **Total business impact** estimated by JBS at ~$100M+, including the export-customer concessions and accelerated security investments that followed.\n\n## Attribution\n\nThe U.S. FBI publicly attributed the attack to **REvil** on 2 June 2021. Specific named affiliate attribution emerged later through:\n\n- The **DOJ's November 2021 indictment** of [Yaroslav Vasinskyi](/en/attacker/yaroslav-vasinskyi) for the Kaseya VSA attack and related REvil operations.\n- The **$6.1 million seizure** from Yevgeniy Polyanin announced the same day; Polyanin was publicly named as a REvil affiliate connected to multiple attacks including the JBS operation. Polyanin remains in Russia and has not been arrested.\n\nVasinskyi's 2024 conviction and 13y7m sentence for the broader REvil operation makes the indicted-affiliate accountability for JBS-era REvil indirectly enforced — even though no individual has been specifically prosecuted for JBS.\n\n## Why it matters\n\nJBS is the **canonical case for ransomware against food-supply critical infrastructure** and the highest-profile early-2021 demonstration that **paying the ransom can restore operations quickly** — at the cost of all the downstream effects (criminal funding, normalization of payment, sanctions risk).\n\nIt established:\n\n- That **meat processing represents critical food-supply infrastructure** vulnerable to ransomware, with rapid market impact on consumer prices.\n- That **multi-country simultaneous deployment** is operationally achievable for sophisticated ransomware operators — REvil's coordination across U.S., Canada, and Australia in a single Sunday-night detonation was unusual at the time.\n- That **direct White House engagement** with private-sector ransomware victims is now a default response for critical-infrastructure events. The JBS, Colonial Pipeline, and Kaseya engagements within a 6-week window established the pattern.\n- That **food-supply sector cybersecurity** was, prior to JBS, materially under-invested. Subsequent U.S. CISA guidance and food-sector ISAC formation trace partly to the JBS incident.",
+      "timeline": [
+        {
+          "date": "2021-02",
+          "event": "Initial reconnaissance against JBS USA networks by REvil-affiliated operators."
+        },
+        {
+          "date": "2021-05-30",
+          "event": "REvil ransomware detonated across JBS USA, JBS Canada, and JBS Australia infrastructure simultaneously. Beef and pork processing plants halt operations."
+        },
+        {
+          "date": "2021-05-31",
+          "event": "JBS publicly confirms a 'cybersecurity attack' has affected operations in North America and Australia. Some plants attempt to operate with manual processes."
+        },
+        {
+          "date": "2021-06-01",
+          "event": "White House confirms it has been in contact with JBS and the Russian government, citing the attack's impact on U.S. food supply."
+        },
+        {
+          "date": "2021-06-02",
+          "event": "JBS pays $11 million in bitcoin ransom (per public statements from JBS USA CEO Andre Nogueira). Operations begin restoring within hours."
+        },
+        {
+          "date": "2021-06-09",
+          "event": "JBS publicly confirms payment, describing it as a 'difficult decision' necessary to prevent further disruption."
+        },
+        {
+          "date": "2021-07-13",
+          "event": "REvil infrastructure goes offline shortly after the Kaseya VSA attack. The operation reportedly reorganises under continued operator pressure."
+        },
+        {
+          "date": "2021-11-08",
+          "event": "U.S. DOJ unseals indictment against Yaroslav Vasinskyi (a REvil affiliate) for Kaseya and related operations; the DOJ also announces seizure of $6.1M from Yevgeniy Polyanin, another REvil affiliate accused of attacks including JBS."
+        },
+        {
+          "date": "2024-05-01",
+          "event": "Vasinskyi sentenced to 13y7m + $16M restitution for Kaseya and related REvil operations."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Rançongiciel REvil contre JBS Foods",
+      "summary": "Des affiliés de REvil ont chiffré les systèmes du plus grand transformateur de viande au monde, paralysant des usines de transformation de bœuf et de porc aux États-Unis, au Canada et en Australie. JBS a payé une rançon de 11 millions de dollars — l'un des plus importants paiements de rançongiciel publiquement confirmés à l'époque.",
+      "body": "Le **30 mai 2021**, l'opération de rançongiciel **REvil** a chiffré simultanément les infrastructures de **JBS S.A.** — le **plus grand transformateur de viande au monde en chiffre d'affaires** — au sein de ses filiales américaine, canadienne et australienne. Des usines de transformation de bœuf et de porc représentant **environ un cinquième de la capacité de transformation de viande des États-Unis** ont interrompu leurs activités. Le PDG de JBS USA a par la suite confirmé un **paiement de rançon de 11 millions de dollars en bitcoin**, alors l'un des plus importants paiements de rançongiciel publiquement confirmés jamais enregistrés.\n\n## Ce qui s'est passé\n\nL'intrusion a commencé des mois avant le chiffrement. Des opérateurs affiliés à REvil ont établi un accès de reconnaissance sur les réseaux de JBS USA en **février 2021** et y sont restés présents pendant environ trois mois, cartographiant l'environnement et préparant la charge utile. Le vecteur d'accès initial n'a pas été divulgué publiquement.\n\nLe **30 mai 2021** — le dimanche du week-end du Memorial Day aux États-Unis — les opérateurs ont déclenché le rançongiciel sur :\n\n- **JBS USA** — transformation de bœuf et de porc dans plusieurs États\n- **JBS Canada** — activités de transformation de bœuf à Brooks, en Alberta\n- **JBS Australie** — transformation de porc et d'agneau\n\nLundi matin, **les activités des usines JBS représentant environ 20 % de la capacité de transformation de bœuf et de porc des États-Unis étaient à l'arrêt**. L'impact sur l'approvisionnement en viande des États-Unis a été rapide — les prix de gros du bœuf ont commencé à grimper dans les 48 heures suivant l'attaque — et suffisamment visible pour que la **Maison-Blanche s'implique publiquement**, la porte-parole Jen Psaki confirmant le **1er juin** que l'administration avait :\n\n- Communiqué directement avec la direction de JBS.\n- Sollicité le **gouvernement russe** pour qu'il agisse contre les acteurs opérant depuis le territoire russe.\n- Activé la coordination du ministère américain de l'Agriculture sur des approvisionnements alternatifs.\n\n## Le paiement\n\nLe **2 juin 2021**, JBS a payé **11 millions de dollars en bitcoin** à REvil. Le PDG Andre Nogueira a confirmé publiquement le paiement le **9 juin**, le présentant comme une « décision difficile » destinée à éviter de nouvelles perturbations et à garantir que les données ne soient pas ensuite divulguées.\n\nLe paiement a été politiquement controversé. À l'époque :\n\n- Le paiement de la rançon de Colonial Pipeline (4,4 M$) avait été effectué seulement trois semaines plus tôt et restait au cœur de l'actualité des politiques publiques.\n- La position officielle du gouvernement américain était que le paiement de rançons était déconseillé mais non interdit.\n- Les responsables de REvil n'avaient pas encore été désignés par l'OFAC (la désignation a suivi en 2023, à l'époque de l'[acte d'accusation de Yaroslav Vasinskyi](/fr/attacker/yaroslav-vasinskyi)).\n\nLe paiement de JBS a effectivement permis de débloquer le déchiffreur ; les usines ont repris leurs activités dans les heures suivant le paiement. La perturbation totale s'est limitée à environ 48 à 96 heures d'arrêt significatif.\n\n## Impact\n\n- **20 % de la capacité de transformation de bœuf et de porc des États-Unis** à l'arrêt pendant environ 48 à 96 heures.\n- Les **prix de gros du bœuf** ont augmenté d'environ 1 % en quelques jours ; l'impact durable sur le marché a été modeste en raison du rétablissement rapide.\n- **11 millions de dollars de rançon** payés par JBS USA.\n- **Coûts directs de JBS** au-delà de la rançon : environ 9 M$ en réponse à incident, investigation forensique et reconstruction d'infrastructure supplémentaire.\n- **Impact commercial total** estimé par JBS à plus de 100 M$, incluant les concessions accordées aux clients à l'export et les investissements de sécurité accélérés qui ont suivi.\n\n## Attribution\n\nLe FBI américain a publiquement attribué l'attaque à **REvil** le 2 juin 2021. L'attribution à des affiliés nommément désignés est apparue plus tard à travers :\n\n- L'**acte d'accusation du DOJ de novembre 2021** contre [Yaroslav Vasinskyi](/fr/attacker/yaroslav-vasinskyi) pour l'attaque contre Kaseya VSA et les opérations REvil connexes.\n- La **saisie de 6,1 millions de dollars** auprès de Yevgeniy Polyanin annoncée le même jour ; Polyanin a été publiquement désigné comme un affilié de REvil lié à plusieurs attaques, dont l'opération contre JBS. Polyanin reste en Russie et n'a pas été arrêté.\n\nLa condamnation de Vasinskyi en 2024 et sa peine de 13 ans et 7 mois pour l'ensemble de l'opération REvil font que la responsabilité des affiliés inculpés pour le REvil de l'époque JBS est indirectement appliquée — même si aucun individu n'a été spécifiquement poursuivi pour JBS.\n\n## Pourquoi c'est important\n\nJBS est le **cas emblématique du rançongiciel contre une infrastructure critique de l'approvisionnement alimentaire** et la démonstration la plus médiatisée du début 2021 que **payer la rançon peut rétablir rapidement les activités** — au prix de tous les effets en aval (financement criminel, normalisation du paiement, risque de sanctions).\n\nIl a établi :\n\n- Que la **transformation de viande constitue une infrastructure critique d'approvisionnement alimentaire** vulnérable aux rançongiciels, avec un impact rapide sur les prix à la consommation.\n- Qu'un **déploiement simultané multi-pays** est opérationnellement réalisable pour des opérateurs de rançongiciel sophistiqués — la coordination de REvil entre les États-Unis, le Canada et l'Australie lors d'un seul déclenchement le dimanche soir était inhabituelle à l'époque.\n- Qu'une **implication directe de la Maison-Blanche** auprès des victimes de rançongiciel du secteur privé est désormais une réponse par défaut pour les événements touchant les infrastructures critiques. Les interventions concernant JBS, Colonial Pipeline et Kaseya en l'espace de six semaines ont établi ce modèle.\n- Que la **cybersécurité du secteur de l'approvisionnement alimentaire** était, avant JBS, matériellement sous-investie. Les recommandations ultérieures de la CISA américaine et la formation d'un ISAC pour le secteur alimentaire découlent en partie de l'incident JBS.",
+      "timeline": [
+        {
+          "date": "2021-02",
+          "event": "Reconnaissance initiale contre les réseaux de JBS USA par des opérateurs affiliés à REvil."
+        },
+        {
+          "date": "2021-05-30",
+          "event": "Le rançongiciel REvil est déclenché simultanément sur les infrastructures de JBS USA, JBS Canada et JBS Australie. Les usines de transformation de bœuf et de porc interrompent leurs activités."
+        },
+        {
+          "date": "2021-05-31",
+          "event": "JBS confirme publiquement qu'une « attaque de cybersécurité » a affecté ses activités en Amérique du Nord et en Australie. Certaines usines tentent de fonctionner avec des procédés manuels."
+        },
+        {
+          "date": "2021-06-01",
+          "event": "La Maison-Blanche confirme avoir été en contact avec JBS et le gouvernement russe, invoquant l'impact de l'attaque sur l'approvisionnement alimentaire des États-Unis."
+        },
+        {
+          "date": "2021-06-02",
+          "event": "JBS paie une rançon de 11 millions de dollars en bitcoin (selon les déclarations publiques du PDG de JBS USA, Andre Nogueira). Les activités commencent à être rétablies en quelques heures."
+        },
+        {
+          "date": "2021-06-09",
+          "event": "JBS confirme publiquement le paiement, le décrivant comme une « décision difficile » nécessaire pour éviter de nouvelles perturbations."
+        },
+        {
+          "date": "2021-07-13",
+          "event": "L'infrastructure de REvil est mise hors ligne peu après l'attaque contre Kaseya VSA. L'opération se réorganiserait sous la pression continue exercée sur les opérateurs."
+        },
+        {
+          "date": "2021-11-08",
+          "event": "Le DOJ américain rend public un acte d'accusation contre Yaroslav Vasinskyi (un affilié de REvil) pour les opérations Kaseya et connexes ; le DOJ annonce également la saisie de 6,1 M$ auprès de Yevgeniy Polyanin, un autre affilié de REvil accusé d'attaques incluant celle contre JBS."
+        },
+        {
+          "date": "2024-05-01",
+          "event": "Vasinskyi est condamné à 13 ans et 7 mois de prison + 16 M$ de dédommagement pour les opérations Kaseya et autres opérations REvil connexes."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2021-05-30T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:06.750Z",
+  "updatedAt": "2026-11-28T05:29:01.618Z"
 }

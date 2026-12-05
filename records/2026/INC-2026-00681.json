@@ -1,141 +1,94 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00681",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00681",
   "state": "published",
-  "lang": "en",
-  "title": "Fortune 500 Azure/Entra ID data theft (TheHatman)",
-  "summary": "A threat actor using the handle TheHatman advertised roughly 3.64 million employee directory records scraped from the Microsoft Azure and Entra ID tenants of multiple Fortune 500 companies, with access reportedly gained through stolen credentials harvested by infostealer malware.",
-  "dates": {
-    "disclosed": "2026-08-18",
-    "occurred": "2026-07-31",
-    "confirmed": null,
-    "published": "2026-08-18T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:59.075Z"
+  "source": {
+    "key": "cb:fortune-500-azure-entra-thehatman-2026-08-18",
+    "hash": "62b908d26e5701fb0f09b725152a51af6c9da051c10fcc71848d27110b7818c6"
   },
-  "claim": null,
+  "disclosedOn": "2026-08-18",
+  "occurredOn": "2026-07-31",
   "classification": {
-    "vector": "credential-abuse",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "impact": "data-theft",
+    "vector": "credential-abuse",
     "responseStatus": "ongoing"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": null,
-    "base": null,
-    "level": null,
-    "unscored": "no-harm-established",
-    "parties": {
-      "people": 0,
-      "organisations": 0,
-      "society": 0
-    },
-    "harms": [],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U",
-      "CN": "H"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:U/OS:U/SB:U/SS:U/AS:R/AC:U/CN:H"
+  "sectors": [
+    "information",
+    "retail"
+  ],
+  "countries": [
+    "US",
+    "GB",
+    "IN"
+  ],
+  "tags": [
+    "data-breach",
+    "credential-theft",
+    "infostealer",
+    "azure",
+    "entra-id"
+  ],
+  "figures": {
+    "recordsAffected": 3640000,
+    "basis": "claimed"
   },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "credentials",
-    "secrets": "internal",
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "rated": "PB:U/PS:U/OB:U/OS:U/SB:U/SS:U",
   "victim": {
     "name": "Multiple Fortune 500 companies",
-    "kind": "group",
-    "slug": null,
-    "sectors": [
-      "information",
-      "retail"
-    ],
-    "naics": [
-      "51",
-      "44-45"
-    ],
-    "countries": [
-      "US",
-      "GB",
-      "IN"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "kind": "group"
   },
-  "actors": [
+  "actorNames": [
+    "TheHatman"
+  ],
+  "parties": [
     {
-      "id": "ACT-00260",
-      "name": "TheHatman",
-      "slug": "thehatman"
+      "role": "actor",
+      "ref": "ACT-00260",
+      "name": "TheHatman"
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "fortune-500-azure-entra-thehatman-2026-08-18"
   },
-  "impact": {
-    "recordsAffected": 3640000,
-    "peopleAffected": null,
-    "countBasis": "claimed",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2026-07-31",
-      "event": "TheHatman begins posting corporate employee directories to a criminal forum."
-    },
-    {
-      "date": "2026-08-17",
-      "event": "The running total reaches roughly 3.64 million records; security researchers and vendors report the campaign publicly."
-    }
-  ],
   "references": [
     "https://www.helpnetsecurity.com/2026/08/18/azure-data-leak-fortune-500-companies/",
     "https://www.bleepingcomputer.com/news/security/hacker-claims-36-million-azure-account-records-stolen-from-major-companies/",
     "https://www.securityweek.com/fortune-500-companies-hit-in-azure-data-theft-campaign/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "fortune-500-azure-entra-thehatman-2026-08-18"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Fortune 500 Azure/Entra ID data theft (TheHatman)",
+      "summary": "A threat actor using the handle TheHatman advertised roughly 3.64 million employee directory records scraped from the Microsoft Azure and Entra ID tenants of multiple Fortune 500 companies, with access reportedly gained through stolen credentials harvested by infostealer malware.",
+      "body": "Beginning **31 July 2026** and drawing wide reporting by **18 August 2026**, a threat actor using the handle **TheHatman** advertised a growing set of corporate employee directories on a criminal forum, reaching a running total of roughly **3.64 million records** drawn from the **Microsoft Azure and Entra ID** tenants of multiple Fortune 500 companies. Named victims in reporting included **McDonald's, Gap Inc., Vodafone, Tata Consultancy Services, HCL Technologies, InterContinental Hotels Group, Kyndryl, Hexaware and Wyndham**.\n\nThere was no exotic exploit involved. As one analysis put it, \"TheHatman logged in\" — the access was reportedly obtained using **stolen credentials**, with strong evidence pointing to **infostealer malware** harvesting logins, aided by phishing and gaps in multi-factor authentication enforcement. Once inside a tenant, the actor exported directory data available to an authenticated account.\n\n## What happened\n\nThe single largest dump was attributed to **McDonald's**, at roughly **1.7 million employee records** — a figure reflecting the company's enormous global and franchise workforce rather than any particular weakness. Across the affected tenants, the exposed data included **names, employee IDs, email addresses, job titles, phone numbers, postal addresses, service accounts and other tenant-related account information**.\n\nBecause the data was directory information rather than, for example, financial or health records, the immediate harm centered on **enterprise-targeted phishing and business-email-compromise** rather than direct identity theft. But a validated map of a company's staff — names, roles, reporting structure and service accounts — is precisely the reconnaissance attackers need to craft convincing internal lures and to identify privileged accounts for follow-on intrusion.\n\n## Impact\n\n- Roughly **3.64 million employee directory records** across multiple Fortune 500 Azure/Entra ID tenants were offered for sale.\n- Exposed fields included **names, employee IDs, emails, job titles, phone numbers, addresses and service-account details**.\n- The largest single set, about **1.7 million records**, was attributed to McDonald's; affected organizations faced elevated **phishing and BEC risk** and follow-on intrusion potential.\n\n## Why it matters\n\nThe TheHatman campaign underscores a shift in how large enterprises are breached: not through a headline vulnerability but through **valid credentials stolen by infostealers** and reused against cloud-identity tenants that lack universally enforced, phishing-resistant MFA. Directory exports may look low-severity next to a ransomware dump, but they are premium raw material for the next attack — turning one tenant's staff list into a targeting database for social engineering across the organization and its suppliers. The incident is a reminder that **identity is the perimeter**, and that infostealer hygiene and MFA coverage are now core breach-prevention controls.",
+      "timeline": [
+        {
+          "date": "2026-07-31",
+          "event": "TheHatman begins posting corporate employee directories to a criminal forum."
+        },
+        {
+          "date": "2026-08-17",
+          "event": "The running total reaches roughly 3.64 million records; security researchers and vendors report the campaign publicly."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Vol de données Azure/Entra ID de Fortune 500 (TheHatman)",
+      "summary": "Un acteur malveillant utilisant le pseudonyme TheHatman a mis en vente environ 3,64 millions d'enregistrements d'annuaires d'employés extraits des locataires Microsoft Azure et Entra ID de plusieurs entreprises du Fortune 500, l'accès ayant apparemment été obtenu grâce à des identifiants volés par des logiciels voleurs d'informations.",
+      "body": "À partir du **31 juillet 2026** et jusqu'à une large couverture médiatique le **18 août 2026**, un acteur malveillant utilisant le pseudonyme **TheHatman** a mis en vente sur un forum criminel un ensemble croissant d'annuaires d'employés d'entreprises, atteignant un total cumulé d'environ **3,64 millions d'enregistrements** issus des locataires **Microsoft Azure et Entra ID** de plusieurs entreprises du Fortune 500. Parmi les victimes citées figuraient **McDonald's, Gap Inc., Vodafone, Tata Consultancy Services, HCL Technologies, InterContinental Hotels Group, Kyndryl, Hexaware et Wyndham**.\n\nAucun exploit exotique n'a été impliqué. Comme l'a résumé une analyse, « TheHatman s'est connecté » — l'accès aurait été obtenu à l'aide d'**identifiants volés**, de solides indices pointant vers des **logiciels voleurs d'informations (infostealers)** collectant les identifiants, aidés par l'hameçonnage et des lacunes dans l'application de l'authentification multifacteur. Une fois dans un locataire, l'acteur a exporté les données d'annuaire accessibles à un compte authentifié.\n\n## Ce qui s'est passé\n\nLe plus grand lot unique a été attribué à **McDonald's**, avec environ **1,7 million d'enregistrements d'employés** — un chiffre reflétant l'immense effectif mondial et en franchise de l'entreprise plutôt qu'une faiblesse particulière. Sur l'ensemble des locataires concernés, les données exposées comprenaient **noms, identifiants d'employés, adresses e-mail, intitulés de poste, numéros de téléphone, adresses postales, comptes de service et autres informations de compte liées au locataire**.\n\nParce qu'il s'agissait d'informations d'annuaire plutôt que, par exemple, de données financières ou de santé, le préjudice immédiat portait sur l'**hameçonnage ciblant les entreprises et la compromission de messagerie professionnelle** plutôt que sur le vol d'identité direct. Mais une cartographie validée du personnel d'une entreprise — noms, rôles, structure hiérarchique et comptes de service — est précisément la reconnaissance dont les attaquants ont besoin pour concevoir des leurres internes convaincants et repérer les comptes privilégiés en vue d'une intrusion ultérieure.\n\n## Impact\n\n- Environ **3,64 millions d'enregistrements d'annuaires d'employés** issus de plusieurs locataires Azure/Entra ID du Fortune 500 ont été proposés à la vente.\n- Les champs exposés comprenaient **noms, identifiants d'employés, e-mails, intitulés de poste, numéros de téléphone, adresses et détails de comptes de service**.\n- Le plus grand lot unique, environ **1,7 million d'enregistrements**, a été attribué à McDonald's ; les organisations concernées faisaient face à un risque accru d'**hameçonnage et de BEC** ainsi qu'à un potentiel d'intrusion ultérieure.\n\n## Pourquoi c'est important\n\nLa campagne TheHatman met en évidence une évolution dans la manière dont les grandes entreprises sont compromises : non pas par une vulnérabilité retentissante mais par des **identifiants valides volés par des infostealers** et réutilisés contre des locataires d'identité cloud dépourvus d'une MFA résistante à l'hameçonnage appliquée partout. Les exports d'annuaires peuvent sembler de faible gravité face à une fuite de rançongiciel, mais ils constituent une matière première de choix pour l'attaque suivante — transformant la liste du personnel d'un locataire en base de ciblage pour l'ingénierie sociale à travers l'organisation et ses fournisseurs. L'incident rappelle que l'**identité est le périmètre**, et que l'hygiène face aux infostealers et la couverture MFA sont désormais des contrôles essentiels de prévention des fuites.",
+      "timeline": [
+        {
+          "date": "2026-07-31",
+          "event": "TheHatman commence à publier des annuaires d'employés d'entreprises sur un forum criminel."
+        },
+        {
+          "date": "2026-08-17",
+          "event": "Le total cumulé atteint environ 3,64 millions d'enregistrements ; chercheurs et éditeurs de sécurité rapportent publiquement la campagne."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-08-18T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:22.096Z",
+  "updatedAt": "2026-11-30T21:00:59.075Z"
 }

@@ -1,160 +1,77 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00654",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00654",
   "state": "published",
-  "lang": "en",
-  "title": "Brinks Home Salesforce data theft via Entra vishing (ShinyHunters)",
-  "summary": "U.S. home security provider Brinks Home confirmed a cybersecurity incident after ShinyHunters claimed it stole 4.9 million Salesforce records and support chat logs through a Microsoft Entra voice-phishing call.",
-  "dates": {
-    "disclosed": "2026-07-27",
-    "occurred": "2026-07-13",
-    "confirmed": null,
-    "published": "2026-07-27T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:58.010Z"
+  "source": {
+    "key": "cb:brinks-home-2026-07-27",
+    "hash": "98ea3832fdfae493a6ce64a447e800e4c50a3b623eabf24faed3ce09274e783c"
   },
-  "claim": null,
+  "eventKey": "chain:rl-scattered-lapsus-hunters-salesforce",
+  "disclosedOn": "2026-07-27",
+  "occurredOn": "2026-07-13",
   "classification": {
-    "vector": "social-engineering",
+    "confidence": "confirmed",
     "impact": "data-theft",
-    "motive": "unknown",
+    "vector": "social-engineering",
+    "responseStatus": "contained",
     "causes": [
       "ICE-403"
-    ],
-    "confidence": "confirmed",
-    "actorType": "unknown",
-    "responseStatus": "contained"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 3.6,
-    "base": 3.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 3.2,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 2
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "O",
-      "SP": "C"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:H/PS:2/OB:L/OS:U/SB:N/SS:0/H:P-PRI2/AS:C/AC:O/SP:C"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-03390",
-    "name": "Brinks Home",
-    "slug": "brinks-home",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "sameEvent": [
-      "INC-2025-01502",
-      "INC-2025-01520",
-      "INC-2025-01529",
-      "INC-2025-05891",
-      "INC-2026-00304",
-      "INC-2026-00358",
-      "INC-2026-00378",
-      "INC-2026-00407",
-      "INC-2026-00560",
-      "INC-2026-00571",
-      "INC-2026-00684"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00173",
-      "name": "ShinyHunters",
-      "slug": "shinyhunters",
-      "externalIds": {
-        "misp": "d4fd0a30-15d4-4dfd-bf98-beff5fe34c33",
-        "mitre": "G1057",
-        "malpedia": "ShinyHunters"
-      }
-    }
+  "sectors": [
+    "information"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [
-    {
-      "id": "ORG-03660",
-      "name": "Salesforce",
-      "slug": "salesforce"
-    }
+  "countries": [
+    "US"
   ],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [
-      "INC-2025-05891"
-    ],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "tags": [
+    "vishing",
+    "salesforce",
+    "microsoft-entra",
+    "extortion",
+    "shinyhunters",
+    "brinks-home"
+  ],
+  "figures": {
     "recordsAffected": 4900000,
     "peopleAffected": 732200,
-    "countBasis": "claimed",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "basis": "claimed"
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:H/PS:2/OB:L/OS:U/SB:N/SS:0/H:P-PRI2",
+  "victim": {
+    "name": "Brinks Home"
+  },
+  "actorNames": [
+    "ShinyHunters"
+  ],
+  "parties": [
     {
-      "date": "2026-07-13",
-      "event": "According to ShinyHunters, attackers gain access through a Microsoft Entra voice-phishing call that tricks an employee into approving an authentication request."
+      "role": "victim",
+      "ref": "ORG-03390",
+      "name": "Brinks Home"
     },
     {
-      "date": "2026-07-20",
-      "event": "Brinks Home detects the intrusion and activates its incident response procedure."
+      "role": "actor",
+      "ref": "ACT-00173",
+      "name": "ShinyHunters"
     },
     {
-      "date": "2026-07-27",
-      "event": "ShinyHunters adds Brinks Home to its data-leak site, claiming 4.9 million Salesforce records, with a 30 July deadline."
-    },
-    {
-      "date": "2026-08-08",
-      "event": "Have I Been Pwned adds the leaked dataset, covering 732,200 unique email addresses."
+      "role": "third-party",
+      "ref": "ORG-03660",
+      "name": "Salesforce",
+      "enriched": true
     }
   ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2025-05891",
+      "createdAt": "2026-12-01T13:51:22.363Z"
+    }
+  ],
+  "crosswalk": {
+    "hibp": "BrinksHome",
+    "cyberbreaches": "brinks-home-2026-07-27"
+  },
   "references": [
     "https://www.bleepingcomputer.com/news/security/shinyhunters-claims-brinks-home-breach-threatens-to-leak-stolen-data/",
     "https://www.teiss.co.uk/news/shinyhunters-claims-brinks-home-breach-millions-of-salesforce-records-exposed-17926",
@@ -162,21 +79,55 @@
     "https://www.foxnews.com/tech/brinks-home-data-breach-puts-1m-customers-alert",
     "https://haveibeenpwned.com/PwnedWebsites#BrinksHome"
   ],
-  "crosswalk": {
-    "hibp": "BrinksHome",
-    "cyberbreaches": "brinks-home-2026-07-27"
-  },
-  "veris": {
-    "action": [
-      "social"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Brinks Home Salesforce data theft via Entra vishing (ShinyHunters)",
+      "summary": "U.S. home security provider Brinks Home confirmed a cybersecurity incident after ShinyHunters claimed it stole 4.9 million Salesforce records and support chat logs through a Microsoft Entra voice-phishing call.",
+      "body": "On **27 July 2026**, the extortion group **ShinyHunters** listed **Brinks Home**, a U.S. residential security and alarm-monitoring provider serving more than one million people across North America, on its data-leak site. The group claimed to have stolen **4.9 million records** from the company's Salesforce environment and threatened to publish them unless Brinks Home made contact by 30 July. Brinks Home confirmed it was investigating a corporate cybersecurity incident that it had detected on **20 July**.\n\nShinyHunters said it got in on **13 July** through a **Microsoft Entra voice-phishing (vishing)** call, in which a caller walks an employee through what looks like a routine authentication or registration step and ends up controlling the account. The company said its core security products and alarm monitoring services were not affected.\n\n## What was taken\n\nThe group claimed more than **1.1 million customer contact rows** from Salesforce, over 4,000 rows of employee data (names, emails, job titles and phone numbers) and roughly **3.8 million customer support chat logs** from the company's Cresta-based support platform, about 41 GB in total. Brinks Home initially said it had not yet confirmed exactly what information was involved and would notify affected individuals as required. The data was later published, and breach index **Have I Been Pwned** catalogued **732,200** unique email addresses alongside names, phone numbers, physical addresses, dates of birth, purchase history and partial payment card data.\n\n## Why it matters\n\nBrinks Home is one more victim of the 2026 ShinyHunters playbook also seen at Questel, McKesson and EY: no exploit, just a persuasive phone call that defeats MFA, followed by bulk export from a SaaS CRM and a pay-or-leak demand. For a home security company, exposed customer addresses and support conversations carry an added physical-safety dimension beyond ordinary phishing risk.",
+      "timeline": [
+        {
+          "date": "2026-07-13",
+          "event": "According to ShinyHunters, attackers gain access through a Microsoft Entra voice-phishing call that tricks an employee into approving an authentication request."
+        },
+        {
+          "date": "2026-07-20",
+          "event": "Brinks Home detects the intrusion and activates its incident response procedure."
+        },
+        {
+          "date": "2026-07-27",
+          "event": "ShinyHunters adds Brinks Home to its data-leak site, claiming 4.9 million Salesforce records, with a 30 July deadline."
+        },
+        {
+          "date": "2026-08-08",
+          "event": "Have I Been Pwned adds the leaked dataset, covering 732,200 unique email addresses."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Vol de données Salesforce chez Brinks Home via vishing Entra (ShinyHunters)",
+      "summary": "Le fournisseur américain de télésurveillance Brinks Home a confirmé un incident de cybersécurité après que ShinyHunters a affirmé avoir volé 4,9 millions d'enregistrements Salesforce et des journaux de chat du support via un appel de vishing Microsoft Entra.",
+      "body": "Le **27 juillet 2026**, le groupe d'extorsion **ShinyHunters** a ajouté **Brinks Home**, fournisseur américain de sécurité résidentielle et de télésurveillance protégeant plus d'un million de personnes en Amérique du Nord, à son site de fuite de données. Le groupe affirmait avoir volé **4,9 millions d'enregistrements** dans l'environnement Salesforce de l'entreprise et menaçait de les publier si Brinks Home ne prenait pas contact avant le 30 juillet. Brinks Home a confirmé enquêter sur un incident de cybersécurité détecté le **20 juillet**.\n\nShinyHunters dit être entré le **13 juillet** grâce à un appel de **vishing (hameçonnage vocal) Microsoft Entra** : un interlocuteur guide un employé à travers ce qui ressemble à une étape d'authentification ou d'enregistrement de routine et finit par prendre le contrôle du compte. L'entreprise a indiqué que ses produits de sécurité et ses services de télésurveillance n'avaient pas été affectés.\n\n## Ce qui a été volé\n\nLe groupe revendiquait plus de **1,1 million de lignes de contacts clients** issues de Salesforce, plus de 4 000 lignes de données d'employés (noms, e-mails, intitulés de poste et numéros de téléphone) et environ **3,8 millions de journaux de chat du support client** provenant de la plateforme de support de l'entreprise basée sur Cresta, soit environ 41 Go au total. Brinks Home a d'abord déclaré ne pas avoir encore confirmé quelles informations étaient concernées et qu'elle préviendrait les personnes touchées conformément à la loi. Les données ont ensuite été publiées, et l'index de fuites **Have I Been Pwned** a recensé **732 200** adresses e-mail uniques, accompagnées de noms, numéros de téléphone, adresses postales, dates de naissance, historiques d'achat et données partielles de cartes de paiement.\n\n## Pourquoi c'est important\n\nBrinks Home s'ajoute aux victimes de la méthode ShinyHunters de 2026, également observée chez Questel, McKesson et EY : aucun exploit, simplement un appel téléphonique convaincant qui contourne la MFA, suivi d'une extraction massive depuis un CRM SaaS et d'une demande de type « payer ou fuiter ». Pour une entreprise de sécurité résidentielle, l'exposition des adresses des clients et des conversations avec le support ajoute une dimension de sécurité physique qui dépasse le simple risque d'hameçonnage.",
+      "timeline": [
+        {
+          "date": "2026-07-13",
+          "event": "Selon ShinyHunters, les attaquants obtiennent un accès grâce à un appel de vishing Microsoft Entra qui amène un employé à approuver une demande d'authentification."
+        },
+        {
+          "date": "2026-07-20",
+          "event": "Brinks Home détecte l'intrusion et active sa procédure de réponse à incident."
+        },
+        {
+          "date": "2026-07-27",
+          "event": "ShinyHunters ajoute Brinks Home à son site de fuite, revendiquant 4,9 millions d'enregistrements Salesforce, avec un ultimatum au 30 juillet."
+        },
+        {
+          "date": "2026-08-08",
+          "event": "Have I Been Pwned ajoute le jeu de données divulgué, couvrant 732 200 adresses e-mail uniques."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-07-27T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:21.681Z",
+  "updatedAt": "2026-11-30T21:00:58.010Z"
 }

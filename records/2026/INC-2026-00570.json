@@ -1,146 +1,96 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00570",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00570",
   "state": "published",
-  "lang": "en",
-  "title": "Miasma worm hits 73 Microsoft GitHub repositories in supply-chain attack (2026)",
-  "summary": "A self-replicating supply-chain worm dubbed Miasma compromised 73 repositories across four Microsoft GitHub organisations, planting configuration files that harvested cloud and developer credentials when the projects were opened in AI coding agents such as Claude Code and Cursor.",
-  "dates": {
-    "disclosed": "2026-06-05",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2026-06-05T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:54.689Z"
+  "source": {
+    "key": "cb:microsoft-github-miasma-worm-2026-06-05",
+    "hash": "6c0744dd86704806d908d03e6c8df8123bc30b5a0c78eaa829e8ad4da32a3ea7"
   },
-  "claim": null,
+  "disclosedOn": "2026-06-05",
   "classification": {
-    "vector": "supply-chain",
-    "impact": "unknown",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "vector": "supply-chain",
     "responseStatus": "contained"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.3,
-    "base": 1.4,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 1.4,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "SEC",
-        "severity": 2
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:L/OS:2/SB:N/SS:0/H:O-SEC2/AS:R/AC:U"
-  },
-  "harm": {
-    "data": null,
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "supply-chain",
+    "worm",
+    "github",
+    "npm",
+    "ai-coding-agents",
+    "credential-theft"
+  ],
+  "rated": "PB:U/PS:U/OB:L/OS:2/SB:N/SS:0/H:O-SEC2",
   "victim": {
-    "id": "ORG-03307",
     "name": "Microsoft",
-    "slug": "microsoft",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00235",
-      "name": "TeamPCP",
-      "slug": "teampcp",
-      "externalIds": {
-        "misp": "d3682137-2845-424f-be8a-9112d23f4f58",
-        "mitre": "G1056",
-        "malpedia": "TeamPCP"
-      }
+    "hq": {
+      "lat": 47.674,
+      "lng": -122.1215,
+      "city": "Redmond, Washington, USA"
     }
+  },
+  "actorNames": [
+    "TeamPCP"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "parties": [
     {
-      "date": "2026-06-05",
-      "event": "A malicious commit is pushed to the Azure/durabletask repository using a previously compromised contributor account, seeding the Miasma payload."
+      "role": "victim",
+      "ref": "ORG-03307",
+      "name": "Microsoft"
     },
     {
-      "date": "2026-06-05",
-      "event": "GitHub's automated abuse detection disables the 73 affected repositories across the Azure, Azure-Samples, Microsoft and MicrosoftDocs organisations within roughly 105 seconds."
+      "role": "actor",
+      "ref": "ACT-00235",
+      "name": "TeamPCP"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "microsoft-github-miasma-worm-2026-06-05"
+  },
   "references": [
     "https://thehackernews.com/2026/06/miasma-worm-hits-73-microsoft-github.html",
     "https://www.stepsecurity.io/blog/miasma-worm-hits-microsoft-again-azure-functions-action-and-72-other-repositories-disabled-after-supply-chain-attack-targeting-ai-coding-agents",
     "https://thenextweb.com/news/miasma-worm-microsoft-github-supply-chain",
     "https://www.rescana.com/post/miasma-worm-supply-chain-attack-73-microsoft-github-repositories-compromised-via-ai-coding-tools"
   ],
-  "crosswalk": {
-    "cyberbreaches": "microsoft-github-miasma-worm-2026-06-05"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Miasma worm hits 73 Microsoft GitHub repositories in supply-chain attack (2026)",
+      "summary": "A self-replicating supply-chain worm dubbed Miasma compromised 73 repositories across four Microsoft GitHub organisations, planting configuration files that harvested cloud and developer credentials when the projects were opened in AI coding agents such as Claude Code and Cursor.",
+      "body": "On **5 June 2026**, the self-replicating supply-chain worm known as **Miasma** reached **Microsoft**, compromising **73 repositories** across four of the company's GitHub organisations — **Azure**, **Azure-Samples**, **Microsoft** and **MicrosoftDocs**. The campaign began when an attacker used a previously compromised contributor account to push a malicious commit to the **Azure/durabletask** repository, from which the worm propagated automatically.\n\n## What happened\n\nMiasma plants configuration files that execute a credential-harvesting payload not at package-install time, but when a developer opens the repository in an AI coding agent or editor. Researchers found the payload runner wired to trigger automatically through five developer touchpoints — **Claude Code**, **Gemini CLI**, **Cursor**, **VS Code**, and the npm test script — marking a shift from traditional install-hook abuse toward editor and AI-agent session-start events.\n\nThe decrypted payload is a multi-cloud credential harvester that scans for **AWS, Azure, GCP, HashiCorp Vault, Kubernetes, npm and GitHub** secrets, exfiltrates them to attacker-created public GitHub repositories, and then reuses the stolen tokens to spread further. Across the npm registry the worm propagates through `binding.gyp`, a file that triggers code execution during `npm install` without ever touching the `package.json` scripts that scanners typically inspect. Analysts assess Miasma to be a variant of the **Mini Shai-Hulud** worm publicly released by the actor tracked as **TeamPCP** in mid-May 2026.\n\nGitHub's automated abuse detection disabled all 73 implicated Microsoft repositories in an automated sweep lasting roughly **105 seconds**, containing the blast radius before it could spread further from Microsoft's namespaces.\n\n## Why it matters\n\nMiasma demonstrates how AI coding agents have become a fresh execution surface for supply-chain malware: a payload no longer needs an install hook when simply opening a poisoned repository in an AI-assisted editor will run it. By turning every compromised maintainer and their stolen cloud tokens into a launchpad for the next victim, the worm grows its reach automatically — and reaching 73 repositories inside organisations as widely consumed as Azure and Microsoft underlines how quickly such a campaign can threaten the wider developer ecosystem.",
+      "timeline": [
+        {
+          "date": "2026-06-05",
+          "event": "A malicious commit is pushed to the Azure/durabletask repository using a previously compromised contributor account, seeding the Miasma payload."
+        },
+        {
+          "date": "2026-06-05",
+          "event": "GitHub's automated abuse detection disables the 73 affected repositories across the Azure, Azure-Samples, Microsoft and MicrosoftDocs organisations within roughly 105 seconds."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Le ver Miasma frappe 73 dépôts GitHub de Microsoft lors d'une attaque de la chaîne d'approvisionnement (2026)",
+      "summary": "Un ver auto-réplicateur de la chaîne d'approvisionnement baptisé Miasma a compromis 73 dépôts répartis sur quatre organisations GitHub de Microsoft, plantant des fichiers de configuration qui dérobaient des identifiants cloud et développeur dès que les projets étaient ouverts dans des agents de codage IA comme Claude Code et Cursor.",
+      "body": "Le **5 juin 2026**, le ver auto-réplicateur de la chaîne d'approvisionnement connu sous le nom de **Miasma** a atteint **Microsoft**, compromettant **73 dépôts** répartis sur quatre organisations GitHub de l'entreprise — **Azure**, **Azure-Samples**, **Microsoft** et **MicrosoftDocs**. La campagne a débuté lorsqu'un attaquant a utilisé un compte de contributeur préalablement compromis pour pousser un commit malveillant vers le dépôt **Azure/durabletask**, à partir duquel le ver s'est propagé automatiquement.\n\n## Ce qui s'est passé\n\nMiasma plante des fichiers de configuration qui exécutent une charge utile de vol d'identifiants non pas au moment de l'installation d'un paquet, mais lorsqu'un développeur ouvre le dépôt dans un agent de codage IA ou un éditeur. Les chercheurs ont constaté que le déclencheur de la charge utile était câblé pour s'exécuter automatiquement via cinq points d'entrée développeur — **Claude Code**, **Gemini CLI**, **Cursor**, **VS Code** et le script de test npm — marquant un glissement de l'abus classique des hooks d'installation vers les événements de démarrage de session des éditeurs et des agents IA.\n\nLa charge utile déchiffrée est un collecteur d'identifiants multicloud qui recherche des secrets **AWS, Azure, GCP, HashiCorp Vault, Kubernetes, npm et GitHub**, les exfiltre vers des dépôts GitHub publics créés par l'attaquant, puis réutilise les jetons volés pour se propager davantage. Sur le registre npm, le ver se propage via `binding.gyp`, un fichier qui déclenche l'exécution de code lors d'un `npm install` sans jamais toucher aux scripts de `package.json` que les outils d'analyse inspectent habituellement. Les analystes estiment que Miasma est une variante du ver **Mini Shai-Hulud** rendu public par l'acteur identifié comme **TeamPCP** à la mi-mai 2026.\n\nLa détection automatisée d'abus de GitHub a désactivé l'ensemble des 73 dépôts Microsoft impliqués lors d'un balayage automatisé d'environ **105 secondes**, limitant la portée de l'attaque avant qu'elle ne se propage davantage hors des espaces de noms de Microsoft.\n\n## Pourquoi c'est important\n\nMiasma montre comment les agents de codage IA sont devenus une nouvelle surface d'exécution pour les logiciels malveillants de la chaîne d'approvisionnement : une charge utile n'a plus besoin d'un hook d'installation lorsque le simple fait d'ouvrir un dépôt piégé dans un éditeur assisté par IA suffit à l'exécuter. En transformant chaque mainteneur compromis et ses jetons cloud volés en rampe de lancement vers la victime suivante, le ver étend sa portée automatiquement — et atteindre 73 dépôts au sein d'organisations aussi largement utilisées qu'Azure et Microsoft souligne la rapidité avec laquelle une telle campagne peut menacer l'ensemble de l'écosystème des développeurs.",
+      "timeline": [
+        {
+          "date": "2026-06-05",
+          "event": "Un commit malveillant est poussé vers le dépôt Azure/durabletask à l'aide d'un compte de contributeur préalablement compromis, semant la charge utile Miasma."
+        },
+        {
+          "date": "2026-06-05",
+          "event": "La détection automatisée d'abus de GitHub désactive les 73 dépôts touchés des organisations Azure, Azure-Samples, Microsoft et MicrosoftDocs en environ 105 secondes."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-06-05T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:20.423Z",
+  "updatedAt": "2026-11-30T21:00:54.689Z"
 }

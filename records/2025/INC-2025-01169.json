@@ -1,143 +1,79 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2025-01169",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2025-01169",
   "state": "published",
-  "lang": "en",
-  "title": "Leak at Hertz",
-  "summary": "On 15 April 2025, car-rental company Hertz disclosed a data breach stemming from the late-2024 zero-day exploitation of Cleo's file-transfer software by the CL0P group, exposing customer names, contact details, dates of birth, driver's licences, credit-card and passport data.",
-  "dates": {
-    "disclosed": "2025-04-15",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2025-04-15T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:13.800Z"
+  "source": {
+    "key": "cb:hertz-2025-04-15-blf",
+    "hash": "c692c32f8801a4542e5145df14816db82454f414909edf5fa39eabf6564f11ab"
   },
-  "claim": null,
+  "disclosedOn": "2025-04-15",
   "classification": {
-    "vector": "supply-chain",
+    "confidence": "confirmed",
     "impact": "data-theft",
-    "motive": "unknown",
+    "vector": "supply-chain",
+    "responseStatus": "resolved",
     "causes": [
       "ICE-402"
-    ],
-    "confidence": "confirmed",
-    "actorType": "unknown",
-    "responseStatus": "resolved"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2.6,
-    "base": 2.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 2.1,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "A"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:3/OB:L/OS:U/SB:U/SS:U/H:P-PRI3/AS:C/AC:A"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "financial",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "transportation"
+  ],
+  "countries": [
+    "FR"
+  ],
   "victim": {
-    "id": "ORG-02302",
     "name": "Hertz",
-    "slug": "hertz",
-    "sectors": [
-      "transportation"
-    ],
-    "naics": [
-      "48-49"
-    ],
-    "countries": [
-      "FR"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 48.8839,
+      "lng": 2.3896,
+      "city": "Hertz, Rue Manin"
+    }
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [
+  "parties": [
     {
+      "role": "victim",
+      "ref": "ORG-02302",
+      "name": "Hertz"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/cleo-multiple-products",
       "name": "Cleo Multiple Products",
-      "slug": "cleo-multiple-products"
-    }
-  ],
-  "campaigns": [],
-  "thirdParties": [
+      "enriched": true
+    },
     {
-      "id": "ORG-03642",
+      "role": "third-party",
+      "ref": "ORG-03642",
       "name": "Cleo",
-      "slug": "cleo"
+      "enriched": true
     }
   ],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [
-    "CVE-2024-50623"
+  "cves": [
+    {
+      "id": "CVE-2024-50623",
+      "basis": "named"
+    }
   ],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [],
+  "crosswalk": {
+    "cyberbreaches": "hertz-2025-04-15-blf"
+  },
   "references": [
     "https://next.ink/brief_article/hertz-sest-fait-derober-des-donnees-clients-permis-passeports-cartes-de-credit/",
     "https://www.malwarebytes.com/blog/news/2025/04/hertz-data-breach-caused-by-cl0p-ransomware-attack-on-vendor",
     "https://www.infosecurity-magazine.com/news/hertz-data-breach-exposes-customer/",
     "https://www.computerweekly.com/news/366622655/Hertz-warns-UK-customers-of-Cleo-linked-data-breach"
   ],
-  "crosswalk": {
-    "cyberbreaches": "hertz-2025-04-15-blf"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Leak at Hertz",
+      "summary": "On 15 April 2025, car-rental company Hertz disclosed a data breach stemming from the late-2024 zero-day exploitation of Cleo's file-transfer software by the CL0P group, exposing customer names, contact details, dates of birth, driver's licences, credit-card and passport data."
+    },
+    "fr": {
+      "title": "Fuite chez Hertz",
+      "summary": "Le 15 avril 2025, le loueur de voitures Hertz a révélé une fuite de données provenant de l'exploitation fin 2024, par le groupe CL0P, de failles zero-day du logiciel de transfert de fichiers Cleo, exposant noms, coordonnées, dates de naissance, permis de conduire, données bancaires et passeports de clients."
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2025-04-15T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:47.610Z",
+  "updatedAt": "2026-11-30T21:00:13.800Z"
 }

@@ -1,135 +1,63 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2022-00066",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2022-00066",
   "state": "published",
-  "lang": "en",
-  "title": "TAP Air Portugal ransomware breach",
-  "summary": "The Ragnar Locker ransomware gang breached Portugal's flag carrier, exfiltrating and later publishing 581 GB of data on roughly 1.5 million customers, exposing names, dates of birth, addresses and contact details for over 5 million email accounts.",
-  "dates": {
-    "disclosed": "2022-08-26",
-    "occurred": "2022-08-25",
-    "confirmed": null,
-    "published": "2022-08-26T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:12.116Z"
+  "source": {
+    "key": "cb:tap-air-portugal-2022",
+    "hash": "614a4fc486bf32672f2a2353bca6a7db62522b3c0de178de59b3b83672dde3c2"
   },
-  "claim": null,
+  "disclosedOn": "2022-08-26",
+  "occurredOn": "2022-08-25",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "criminal",
-    "responseStatus": "resolved"
+    "responseStatus": "resolved",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.7,
-    "base": 1.9,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 1.4,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:H/PS:1/OB:L/OS:U/SB:U/SS:U/H:P-PRI1/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "basic",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
+  "sectors": [
+    "transportation"
+  ],
+  "countries": [
+    "PT"
+  ],
+  "tags": [
+    "ransomware",
+    "ragnar-locker",
+    "airline",
+    "data-leak",
+    "double-extortion"
+  ],
+  "figures": {
+    "recordsAffected": 1500000,
+    "peopleAffected": 6080000
   },
   "victim": {
-    "id": "ORG-00890",
     "name": "TAP Air Portugal",
-    "slug": "tap-air-portugal",
-    "sectors": [
-      "transportation"
-    ],
-    "naics": [
-      "48-49"
-    ],
-    "countries": [
-      "PT"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 38.7756,
+      "lng": -9.1354,
+      "city": "Lisbon, Portugal"
+    }
   },
-  "actors": [
+  "actorNames": [
+    "Ragnar Locker"
+  ],
+  "parties": [
     {
-      "id": "ACT-00136",
-      "name": "Ragnar Locker",
-      "slug": "ragnar-locker"
+      "role": "victim",
+      "ref": "ORG-00890",
+      "name": "TAP Air Portugal"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00136",
+      "name": "Ragnar Locker"
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "hibp": "TAPAirPortugal",
+    "cyberbreaches": "tap-air-portugal-2022"
   },
-  "impact": {
-    "recordsAffected": 1500000,
-    "peopleAffected": 6080000,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2022-08-25",
-      "event": "Attackers strike TAP Air Portugal's systems overnight; the airline says it detects and blocks the intrusion."
-    },
-    {
-      "date": "2022-08-26",
-      "event": "TAP publicly confirms a cyberattack, states services are operating normally and claims no evidence of improper access to customer data."
-    },
-    {
-      "date": "2022-08-31",
-      "event": "The Ragnar Locker ransomware gang names TAP on its leak site, claiming it breached the network and exfiltrated customer data, posting a sample."
-    },
-    {
-      "date": "2022-09-21",
-      "event": "Ragnar Locker begins publishing the stolen data — roughly 581 GB covering about 1.5 million customers — on its dark-web site."
-    },
-    {
-      "date": "2022-09-23",
-      "event": "The leaked dataset, containing over 5 million unique email addresses, is indexed by Have I Been Pwned."
-    }
-  ],
   "references": [
     "https://securityaffairs.com/135168/data-breach/ragnar-locker-ransomware-tap-air-portugal.html",
     "https://haveibeenpwned.com/Breach/TAPAirPortugal",
@@ -137,22 +65,63 @@
     "https://www.safecommunitiesportugal.com/hackers-share-personal-data-of-15-million-tap-customers/",
     "https://haveibeenpwned.com/PwnedWebsites#TAPAirPortugal"
   ],
-  "crosswalk": {
-    "hibp": "TAPAirPortugal",
-    "cyberbreaches": "tap-air-portugal-2022"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "TAP Air Portugal ransomware breach",
+      "summary": "The Ragnar Locker ransomware gang breached Portugal's flag carrier, exfiltrating and later publishing 581 GB of data on roughly 1.5 million customers, exposing names, dates of birth, addresses and contact details for over 5 million email accounts.",
+      "body": "On **26 August 2022**, **TAP Air Portugal** — Portugal's state-owned flag carrier — confirmed it had been hit by a cyberattack overnight. What the airline initially described as a contained, blocked intrusion turned into the largest customer-data leak in Portuguese aviation history once the **Ragnar Locker** ransomware gang published hundreds of gigabytes of stolen records weeks later.\n\n## What happened\n\nAccording to TAP, attackers struck its infrastructure on the night of **25 August 2022**. The airline activated its security mechanisms, said it had blocked unauthorized access, and reassured passengers that flight operations and safety were unaffected. Crucially, TAP's first statements asserted that \"no facts have been found that allow us to conclude that there has been improper access to customer data.\"\n\nThat position did not hold. On **31 August**, the Ragnar Locker ransomware operation publicly named TAP on its leak site, claiming it had penetrated the airline's network, stolen customer information, and posted a screenshot of sample records loaded with personally identifiable information. The group framed the airline's downplaying of the incident as a deception of its own customers — a hallmark double-extortion pressure tactic.\n\n## Impact\n\nBeginning around **21 September 2022**, Ragnar Locker started releasing the data it had exfiltrated:\n\n- A trove of roughly **581 GB** of files covering approximately **1.5 million customers**.\n- Exposed fields included names, dates of birth, genders, nationalities, email addresses, telephone numbers, physical addresses, salutations and spoken languages.\n- When the dataset was indexed by **Have I Been Pwned** on 23 September, it contained **over 5 million unique email addresses** and affected roughly **6.08 million accounts** in total.\n\nNo facts publicly confirm that ransomware encrypted core systems or grounded flights; the damage was overwhelmingly a confidentiality breach. TAP and Portugal's data-protection authority (CNPD) treated the exposure as a major personal-data incident requiring customer notification.\n\n## Attribution\n\n**Ragnar Locker** was a well-established ransomware-as-a-service operation known for targeting critical infrastructure and large enterprises, and for its aggressive naming-and-shaming leak site. The gang's infrastructure was later disrupted in an international law-enforcement takedown in October 2023, with arrests in several countries.\n\n## Why it matters\n\nThe TAP breach is a textbook example of the gap between **\"attack blocked\"** and **\"data safe.\"** TAP's early reassurances aged badly the moment the attacker published proof of exfiltration, eroding customer trust and inviting regulatory scrutiny. For a national carrier handling millions of frequent-flyer and booking records, the episode underscored that ransomware crews increasingly monetize stolen data through publication and extortion even when victims refuse to pay — and that incident communications must account for the possibility that the intruder, not the victim, controls the narrative.",
+      "timeline": [
+        {
+          "date": "2022-08-25",
+          "event": "Attackers strike TAP Air Portugal's systems overnight; the airline says it detects and blocks the intrusion."
+        },
+        {
+          "date": "2022-08-26",
+          "event": "TAP publicly confirms a cyberattack, states services are operating normally and claims no evidence of improper access to customer data."
+        },
+        {
+          "date": "2022-08-31",
+          "event": "The Ragnar Locker ransomware gang names TAP on its leak site, claiming it breached the network and exfiltrated customer data, posting a sample."
+        },
+        {
+          "date": "2022-09-21",
+          "event": "Ragnar Locker begins publishing the stolen data — roughly 581 GB covering about 1.5 million customers — on its dark-web site."
+        },
+        {
+          "date": "2022-09-23",
+          "event": "The leaked dataset, containing over 5 million unique email addresses, is indexed by Have I Been Pwned."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Cyberattaque par rançongiciel contre TAP Air Portugal",
+      "summary": "Le gang de rançongiciel Ragnar Locker a compromis la compagnie aérienne nationale du Portugal, exfiltrant puis publiant 581 Go de données concernant environ 1,5 million de clients, exposant noms, dates de naissance, adresses et coordonnées pour plus de 5 millions de comptes e-mail.",
+      "body": "Le **26 août 2022**, **TAP Air Portugal** — la compagnie aérienne nationale détenue par l'État portugais — a confirmé avoir été victime d'une cyberattaque dans la nuit. Ce que la compagnie a d'abord décrit comme une intrusion contenue et bloquée s'est transformé en la plus importante fuite de données clients de l'histoire de l'aviation portugaise lorsque le gang de rançongiciel **Ragnar Locker** a publié des centaines de gigaoctets de données volées quelques semaines plus tard.\n\n## Ce qui s'est passé\n\nSelon TAP, les attaquants ont frappé son infrastructure dans la nuit du **25 août 2022**. La compagnie a activé ses mécanismes de sécurité, a déclaré avoir bloqué tout accès non autorisé et a rassuré les passagers sur le fait que les opérations de vol et la sécurité n'étaient pas affectées. Surtout, les premières déclarations de TAP affirmaient qu'« aucun fait ne permet de conclure à un accès indu aux données clients ».\n\nCette position n'a pas tenu. Le **31 août**, l'opération de rançongiciel Ragnar Locker a publiquement nommé TAP sur son site de fuites, affirmant avoir pénétré le réseau de la compagnie, volé des informations clients et publié une capture d'écran d'échantillons de données chargées d'informations personnelles identifiables. Le groupe a présenté la minimisation de l'incident par la compagnie comme une tromperie envers ses propres clients — une tactique de pression caractéristique de la double extorsion.\n\n## Conséquences\n\nÀ partir d'environ le **21 septembre 2022**, Ragnar Locker a commencé à diffuser les données exfiltrées :\n\n- Un ensemble d'environ **581 Go** de fichiers couvrant approximativement **1,5 million de clients**.\n- Les champs exposés comprenaient noms, dates de naissance, genres, nationalités, adresses e-mail, numéros de téléphone, adresses postales, civilités et langues parlées.\n- Lorsque le jeu de données a été indexé par **Have I Been Pwned** le 23 septembre, il contenait **plus de 5 millions d'adresses e-mail uniques** et concernait au total environ **6,08 millions de comptes**.\n\nAucun fait ne confirme publiquement que le rançongiciel ait chiffré des systèmes critiques ou cloué des vols au sol ; le préjudice fut très majoritairement une atteinte à la confidentialité. TAP et l'autorité portugaise de protection des données (CNPD) ont traité cette exposition comme un incident majeur de données personnelles nécessitant la notification des clients.\n\n## Attribution\n\n**Ragnar Locker** était une opération de rançongiciel-as-a-service bien établie, connue pour cibler les infrastructures critiques et les grandes entreprises, et pour son site de fuites agressif de dénonciation publique. L'infrastructure du gang a ensuite été démantelée lors d'une opération internationale de maintien de l'ordre en octobre 2023, avec des arrestations dans plusieurs pays.\n\n## Pourquoi c'est important\n\nLa compromission de TAP est un exemple classique de l'écart entre **« attaque bloquée »** et **« données protégées »**. Les premières assurances de TAP ont mal vieilli dès l'instant où l'attaquant a publié la preuve de l'exfiltration, érodant la confiance des clients et invitant à un examen réglementaire. Pour une compagnie nationale gérant des millions de dossiers de réservation et de fidélité, l'épisode a souligné que les groupes de rançongiciel monétisent de plus en plus les données volées par la publication et l'extorsion, même lorsque les victimes refusent de payer — et que la communication de crise doit tenir compte du fait que c'est l'intrus, et non la victime, qui contrôle le récit.",
+      "timeline": [
+        {
+          "date": "2022-08-25",
+          "event": "Les attaquants frappent les systèmes de TAP Air Portugal pendant la nuit ; la compagnie affirme avoir détecté et bloqué l'intrusion."
+        },
+        {
+          "date": "2022-08-26",
+          "event": "TAP confirme publiquement une cyberattaque, indique que les services fonctionnent normalement et affirme n'avoir aucune preuve d'accès indu aux données clients."
+        },
+        {
+          "date": "2022-08-31",
+          "event": "Le gang de rançongiciel Ragnar Locker nomme TAP sur son site de fuites, affirmant avoir pénétré le réseau et exfiltré des données clients, et publie un échantillon."
+        },
+        {
+          "date": "2022-09-21",
+          "event": "Ragnar Locker commence à publier les données volées — environ 581 Go couvrant près de 1,5 million de clients — sur son site du dark web."
+        },
+        {
+          "date": "2022-09-23",
+          "event": "Le jeu de données divulgué, contenant plus de 5 millions d'adresses e-mail uniques, est indexé par Have I Been Pwned."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2022-08-26T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:09.692Z",
+  "updatedAt": "2026-11-30T20:59:12.116Z"
 }

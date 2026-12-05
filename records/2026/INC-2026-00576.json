@@ -1,142 +1,92 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00576",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00576",
   "state": "published",
-  "lang": "en",
-  "title": "French government Tchap messaging platform breached via hijacked account (2026)",
-  "summary": "French authorities confirmed that an attacker hijacked a Tchap user account to access public chat rooms on the French state's secure messaging platform, with the intruder claiming to have scraped tens of thousands of accounts and hundreds of thousands of messages.",
-  "dates": {
-    "disclosed": "2026-06-09",
-    "occurred": "2026-06-07",
-    "confirmed": null,
-    "published": "2026-06-09T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:54.932Z"
+  "source": {
+    "key": "cb:tchap-dinum-2026-06-09",
+    "hash": "a4ff59c75abc950d716035d1eb8545fc1baabe89038ffe41a521bd02c7a0e61f"
   },
-  "claim": null,
+  "disclosedOn": "2026-06-09",
+  "occurredOn": "2026-06-07",
   "classification": {
-    "vector": "social-engineering",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "impact": "data-theft",
+    "vector": "social-engineering",
     "responseStatus": "ongoing"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.1,
-    "base": 1.2,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      },
-      {
-        "party": "organisations",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:1/OB:L/OS:1/SB:U/SS:U/H:P-PRI1+O-PRI1/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "tags": [
+    "social-engineering",
+    "account-takeover",
+    "government",
+    "france",
+    "tchap",
+    "dinum",
+    "matrix",
+    "data-breach"
+  ],
+  "rated": "PB:U/PS:1/OB:L/OS:1/SB:U/SS:U/H:P-PRI1+O-PRI1",
   "victim": {
-    "id": "ORG-02699",
     "name": "DINUM",
-    "slug": "dinum",
-    "sectors": [
-      "public-administration"
-    ],
-    "naics": [
-      "92"
-    ],
-    "countries": [
-      "FR"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 48.8566,
+      "lng": 2.3522,
+      "city": "Paris, France"
+    }
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "parties": [
     {
-      "date": "2026-06-07",
-      "event": "France's national cybersecurity agency ANSSI detects the compromise of a Tchap account."
-    },
-    {
-      "date": "2026-06-09",
-      "event": "DINUM publicly confirms the intrusion; the incident is widely reported and an investigation is opened."
+      "role": "victim",
+      "ref": "ORG-02699",
+      "name": "DINUM"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "tchap-dinum-2026-06-09"
+  },
   "references": [
     "https://www.helpnetsecurity.com/2026/06/09/tchap-french-government-secure-messaging-platform-breach/",
     "https://www.theregister.com/security/2026/06/09/france-probes-compromise-of-gov-messaging-platform-after-account-hijack/5252717",
     "https://www.bleepingcomputer.com/news/security/french-govt-messaging-service-breached-in-account-hijacking-attack/",
     "https://www.scworld.com/brief/french-government-messaging-platform-tchap-breached-via-hijacked-account"
   ],
-  "crosswalk": {
-    "cyberbreaches": "tchap-dinum-2026-06-09"
-  },
-  "veris": {
-    "action": [
-      "social"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "French government Tchap messaging platform breached via hijacked account (2026)",
+      "summary": "French authorities confirmed that an attacker hijacked a Tchap user account to access public chat rooms on the French state's secure messaging platform, with the intruder claiming to have scraped tens of thousands of accounts and hundreds of thousands of messages.",
+      "body": "On **9 June 2026**, the **Interministerial Directorate for Digital Affairs (DINUM)** confirmed that **Tchap** — the French state's secure messaging platform for civil servants, ministries and public agencies — had been compromised after an attacker hijacked a legitimate user account. France's national cybersecurity agency, **ANSSI**, detected the intrusion on **7 June 2026**, and DINUM said it immediately moved to block the affected account and investigate.\n\n## What happened\n\nTchap is built on the open-source **Matrix** protocol and was developed so that government communications run on infrastructure managed by the French state rather than by foreign technology providers. According to DINUM, the attacker gained access through a **compromised user account** — reportedly obtained via social engineering of an account tied to Tchap's education environment — rather than by breaking the platform's cryptography.\n\nOfficials stressed that **private, end-to-end encrypted conversations were not affected**. DINUM said the information reachable through the hijacked account was limited to **public chat rooms**, which are open to all Tchap users and whose messages are not encrypted.\n\n## Attacker claims (unverified)\n\nThe alleged intruder claimed to have obtained **73,467 user accounts**, **643,459 messages**, **876 chat rooms** with message history, and **59,386 media files** totalling roughly **13.5 GB**, along with references to documents marked *\"Diffusion Restreinte\"* — a French government restricted-distribution classification. None of these claims have been independently verified, and it remains unclear how much data the attacker actually accessed.\n\n## Why it matters\n\nTchap was created precisely to give the French government **digital sovereignty** over sensitive internal communications, so a breach — even one limited to public rooms — is politically sensitive. The incident is a reminder that a platform's cryptography is only as strong as the **accounts and onboarding flows around it**: end-to-end encryption protected the private conversations, but a single hijacked account still gave an outsider a window into a state communications system.",
+      "timeline": [
+        {
+          "date": "2026-06-07",
+          "event": "France's national cybersecurity agency ANSSI detects the compromise of a Tchap account."
+        },
+        {
+          "date": "2026-06-09",
+          "event": "DINUM publicly confirms the intrusion; the incident is widely reported and an investigation is opened."
+        }
+      ]
+    },
+    "fr": {
+      "title": "La messagerie gouvernementale française Tchap compromise via un compte détourné (2026)",
+      "summary": "Les autorités françaises ont confirmé qu'un attaquant avait détourné un compte utilisateur de Tchap pour accéder à des salons publics de la messagerie sécurisée de l'État, l'intrus affirmant avoir aspiré des dizaines de milliers de comptes et des centaines de milliers de messages.",
+      "body": "Le **9 juin 2026**, la **Direction interministérielle du numérique (DINUM)** a confirmé que **Tchap** — la messagerie sécurisée de l'État français destinée aux agents publics, ministères et agences publiques — avait été compromise après le détournement d'un compte utilisateur légitime par un attaquant. L'agence nationale de cybersécurité, l'**ANSSI**, a détecté l'intrusion le **7 juin 2026**, et la DINUM a indiqué avoir immédiatement bloqué le compte concerné et lancé une enquête.\n\n## Ce qui s'est passé\n\nTchap repose sur le protocole open source **Matrix** et a été développée pour que les communications gouvernementales s'appuient sur une infrastructure gérée par l'État français plutôt que par des fournisseurs technologiques étrangers. Selon la DINUM, l'attaquant a obtenu l'accès via un **compte utilisateur compromis** — vraisemblablement obtenu par ingénierie sociale d'un compte lié à l'environnement éducatif de Tchap — et non en brisant la cryptographie de la plateforme.\n\nLes responsables ont souligné que les **conversations privées chiffrées de bout en bout n'ont pas été touchées**. La DINUM a indiqué que les informations accessibles via le compte détourné se limitaient aux **salons publics**, ouverts à tous les utilisateurs de Tchap et dont les messages ne sont pas chiffrés.\n\n## Revendications de l'attaquant (non vérifiées)\n\nL'intrus présumé a affirmé avoir obtenu **73 467 comptes utilisateurs**, **643 459 messages**, **876 salons** avec historique des messages et **59 386 fichiers multimédias** totalisant environ **13,5 Go**, ainsi que des références à des documents marqués *« Diffusion Restreinte »* — une classification gouvernementale française à diffusion restreinte. Aucune de ces affirmations n'a été vérifiée de manière indépendante, et l'ampleur réelle des données consultées reste incertaine.\n\n## Pourquoi c'est important\n\nTchap a précisément été créée pour donner au gouvernement français une **souveraineté numérique** sur ses communications internes sensibles ; une compromission — même limitée aux salons publics — est donc politiquement sensible. L'incident rappelle que la cryptographie d'une plateforme ne vaut que ce que valent les **comptes et les parcours d'inscription qui l'entourent** : le chiffrement de bout en bout a protégé les conversations privées, mais un seul compte détourné a tout de même ouvert à un tiers une fenêtre sur un système de communication de l'État.",
+      "timeline": [
+        {
+          "date": "2026-06-07",
+          "event": "L'agence nationale de cybersécurité ANSSI détecte la compromission d'un compte Tchap."
+        },
+        {
+          "date": "2026-06-09",
+          "event": "La DINUM confirme publiquement l'intrusion ; l'incident est largement relayé et une enquête est ouverte."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-06-09T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:20.491Z",
+  "updatedAt": "2026-11-30T21:00:54.932Z"
 }

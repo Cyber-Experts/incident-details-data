@@ -1,131 +1,63 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2023-00048",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2023-00048",
   "state": "published",
-  "lang": "en",
-  "title": "Norwegian government Ivanti zero-day breach",
-  "summary": "Attackers exploited an Ivanti Endpoint Manager Mobile zero-day (CVE-2023-35078, CVSS 10.0) to breach a shared ICT platform used by 12 Norwegian government ministries, with exploitation traced back to at least April 2023.",
-  "dates": {
-    "disclosed": "2023-07-24",
-    "occurred": "2023-04-01",
-    "confirmed": null,
-    "published": "2023-07-24T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:15.136Z"
+  "source": {
+    "key": "cb:norwegian-government-2023",
+    "hash": "e174595d59f538e4c981c19321ca95dd46edc17a377f0519d89d746619ce39cf"
   },
-  "claim": null,
+  "disclosedOn": "2023-07-24",
+  "occurredOn": "2023-04-01",
   "classification": {
-    "vector": "vulnerability-exploit",
-    "impact": "unknown",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "vector": "vulnerability-exploit",
     "responseStatus": "resolved"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 0.5,
-    "base": 0.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:L/OS:U/SB:U/SS:U/AS:R/AC:U"
-  },
-  "harm": {
-    "data": null,
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "NO"
+  ],
+  "tags": [
+    "vulnerability-exploit",
+    "zero-day",
+    "ivanti",
+    "epmm",
+    "government",
+    "supply-chain"
+  ],
   "victim": {
-    "id": "ORG-00970",
     "name": "Norwegian government",
-    "slug": "norwegian-government",
-    "sectors": [
-      "public-administration"
-    ],
-    "naics": [
-      "92"
-    ],
-    "countries": [
-      "NO"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 59.9152,
+      "lng": 10.7361,
+      "city": "Oslo"
+    }
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [
+  "parties": [
     {
+      "role": "victim",
+      "ref": "ORG-00970",
+      "name": "Norwegian government"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/ivanti-endpoint-manager-mobile-epmm",
       "name": "Ivanti Endpoint Manager Mobile (EPMM)",
-      "slug": "ivanti-endpoint-manager-mobile-epmm"
+      "enriched": true
     }
   ],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [
-    "CVE-2023-35078",
-    "CVE-2023-35081"
-  ],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "cves": [
     {
-      "date": "2023-04",
-      "event": "Earliest observed exploitation of the Ivanti EPMM zero-day against the Norwegian government platform, per later forensic analysis."
+      "id": "CVE-2023-35078"
     },
     {
-      "date": "2023-07-24",
-      "event": "Norwegian authorities disclose that a zero-day in Ivanti Endpoint Manager Mobile was used to breach a shared ICT platform serving 12 ministries."
-    },
-    {
-      "date": "2023-07-24",
-      "event": "Ivanti and CISA release details and a patch for CVE-2023-35078, an authentication-bypass flaw rated CVSS 10.0."
-    },
-    {
-      "date": "2023-08-02",
-      "event": "Ivanti confirms a second zero-day, CVE-2023-35081, was chained with CVE-2023-35078 in the Norwegian government attack."
-    },
-    {
-      "date": "2023-08",
-      "event": "CISA adds both vulnerabilities to its Known Exploited Vulnerabilities catalog amid widespread scanning and exploitation."
+      "id": "CVE-2023-35081"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "norwegian-government-2023"
+  },
   "references": [
     "https://therecord.media/hackers-use-ivanti-zero-day-to-attack-norway-ministries",
     "https://www.securityweek.com/ivanti-zero-day-vulnerability-exploited-in-attack-on-norwegian-government/",
@@ -133,18 +65,63 @@
     "https://www.helpnetsecurity.com/2023/07/25/cve-2023-35078/",
     "https://unit42.paloaltonetworks.com/threat-brief-cve-2023-35078/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "norwegian-government-2023"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Norwegian government Ivanti zero-day breach",
+      "summary": "Attackers exploited an Ivanti Endpoint Manager Mobile zero-day (CVE-2023-35078, CVSS 10.0) to breach a shared ICT platform used by 12 Norwegian government ministries, with exploitation traced back to at least April 2023.",
+      "body": "On **24 July 2023**, Norwegian authorities disclosed that attackers had exploited a **zero-day vulnerability in Ivanti Endpoint Manager Mobile (EPMM)** — software used to manage mobile devices — to breach a **shared ICT platform serving 12 Norwegian government ministries**. It was one of the most significant intrusions into central government infrastructure in Norway's history and an early flashpoint in a wave of Ivanti exploitation that would batter governments worldwide.\n\n## What happened\n\nThe flaw, **CVE-2023-35078**, is an **authentication-bypass** vulnerability allowing remote, unauthenticated access to specific API paths in Ivanti EPMM (formerly MobileIron Core). It carries the maximum **CVSS score of 10.0**. An attacker reaching those paths could read personally identifiable information — names, phone numbers, device details — for managed users, and could create administrative accounts to deepen control of the system.\n\nThe compromised platform, operated by the **Norwegian Government Security and Service Organisation (DSS)**, provided IT services to a dozen ministries. Authorities emphasized that the most sensitive bodies — the **Prime Minister's Office, the Ministry of Defence, the Ministry of Justice, and the Ministry of Foreign Affairs** — ran on separate infrastructure and were **not affected**.\n\nSubsequent forensic analysis indicated the zero-day had been exploited against the Norwegian platform **since at least April 2023**, giving the attackers months of undetected access before the flaw was publicly known.\n\n## The second zero-day\n\nOn **2 August 2023**, Ivanti confirmed that a **second zero-day, CVE-2023-35081**, had been **chained** with CVE-2023-35078 in the Norwegian attack. The combination let attackers bypass authentication and access-control restrictions, then write malicious files (such as web shells) to the appliance. Both flaws were added to CISA's Known Exploited Vulnerabilities catalog as opportunistic scanning and exploitation spread globally.\n\n## Impact\n\n- Communications networks at **12 ministries** were affected, disrupting employees' access to mobile services and email.\n- Norway's national security authorities treated the breach as a serious compromise of government infrastructure and coordinated emergency patching across affected systems.\n- No public attribution to a specific nation-state was confirmed, though the targeting of central government and the months-long dwell time pointed to an advanced actor.\n\n## Why it matters\n\nThe Norwegian government breach was a defining example of the **risk concentrated in security and device-management products**: the very tools meant to protect and administer government fleets became the single point of catastrophic failure. It helped trigger global emergency directives on Ivanti products and reinforced a hard lesson — **internet-facing management appliances must be patched on a zero-day footing**, because a single authentication bypass can expose an entire government's mobile estate.",
+      "timeline": [
+        {
+          "date": "2023-04",
+          "event": "Earliest observed exploitation of the Ivanti EPMM zero-day against the Norwegian government platform, per later forensic analysis."
+        },
+        {
+          "date": "2023-07-24",
+          "event": "Norwegian authorities disclose that a zero-day in Ivanti Endpoint Manager Mobile was used to breach a shared ICT platform serving 12 ministries."
+        },
+        {
+          "date": "2023-07-24",
+          "event": "Ivanti and CISA release details and a patch for CVE-2023-35078, an authentication-bypass flaw rated CVSS 10.0."
+        },
+        {
+          "date": "2023-08-02",
+          "event": "Ivanti confirms a second zero-day, CVE-2023-35081, was chained with CVE-2023-35078 in the Norwegian government attack."
+        },
+        {
+          "date": "2023-08",
+          "event": "CISA adds both vulnerabilities to its Known Exploited Vulnerabilities catalog amid widespread scanning and exploitation."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Violation du gouvernement norvégien via une faille zero-day Ivanti",
+      "summary": "Des attaquants ont exploité une faille zero-day d'Ivanti Endpoint Manager Mobile (CVE-2023-35078, CVSS 10.0) pour compromettre une plateforme TIC partagée par 12 ministères norvégiens, l'exploitation remontant à au moins avril 2023.",
+      "body": "Le **24 juillet 2023**, les autorités norvégiennes ont révélé que des attaquants avaient exploité une **vulnérabilité zero-day dans Ivanti Endpoint Manager Mobile (EPMM)** — un logiciel de gestion des appareils mobiles — pour compromettre une **plateforme TIC partagée desservant 12 ministères norvégiens**. Ce fut l'une des intrusions les plus importantes dans l'infrastructure du gouvernement central de l'histoire de la Norvège et un déclencheur précoce d'une vague d'exploitation d'Ivanti qui allait frapper des gouvernements du monde entier.\n\n## Ce qui s'est passé\n\nLa faille, **CVE-2023-35078**, est une vulnérabilité de **contournement d'authentification** permettant un accès distant et non authentifié à certains chemins d'API dans Ivanti EPMM (anciennement MobileIron Core). Elle porte le **score CVSS maximal de 10.0**. Un attaquant atteignant ces chemins pouvait lire des informations personnelles identifiables — noms, numéros de téléphone, détails des appareils — des utilisateurs gérés, et pouvait créer des comptes administratifs pour approfondir son contrôle du système.\n\nLa plateforme compromise, exploitée par l'**Organisation norvégienne de sécurité et de services gouvernementaux (DSS)**, fournissait des services informatiques à une douzaine de ministères. Les autorités ont souligné que les organes les plus sensibles — le **cabinet du Premier ministre, le ministère de la Défense, le ministère de la Justice et le ministère des Affaires étrangères** — fonctionnaient sur une infrastructure distincte et n'ont **pas été affectés**.\n\nUne analyse forensique ultérieure a indiqué que la faille zero-day avait été exploitée contre la plateforme norvégienne **depuis au moins avril 2023**, donnant aux attaquants plusieurs mois d'accès non détecté avant que la faille ne soit publiquement connue.\n\n## La seconde faille zero-day\n\nLe **2 août 2023**, Ivanti a confirmé qu'une **seconde faille zero-day, CVE-2023-35081**, avait été **enchaînée** avec CVE-2023-35078 dans l'attaque norvégienne. La combinaison a permis aux attaquants de contourner les restrictions d'authentification et de contrôle d'accès, puis d'écrire des fichiers malveillants (tels que des web shells) sur l'appliance. Les deux failles ont été ajoutées au catalogue des vulnérabilités activement exploitées de la CISA à mesure que le balayage et l'exploitation opportunistes se répandaient à l'échelle mondiale.\n\n## Impact\n\n- Les réseaux de communication de **12 ministères** ont été affectés, perturbant l'accès des employés aux services mobiles et à la messagerie.\n- Les autorités de sécurité nationale norvégiennes ont traité la violation comme une compromission grave de l'infrastructure gouvernementale et ont coordonné des correctifs d'urgence sur les systèmes affectés.\n- Aucune attribution publique à un État-nation spécifique n'a été confirmée, bien que le ciblage du gouvernement central et la durée de plusieurs mois aient pointé vers un acteur avancé.\n\n## Pourquoi c'est important\n\nLa violation du gouvernement norvégien a été un exemple déterminant du **risque concentré dans les produits de sécurité et de gestion des appareils** : les outils mêmes censés protéger et administrer les parcs gouvernementaux sont devenus le point unique de défaillance catastrophique. Elle a contribué à déclencher des directives d'urgence mondiales sur les produits Ivanti et a renforcé une dure leçon — **les appliances de gestion exposées à Internet doivent être corrigées sur un pied de guerre zero-day**, car un seul contournement d'authentification peut exposer l'ensemble du parc mobile d'un gouvernement.",
+      "timeline": [
+        {
+          "date": "2023-04",
+          "event": "Première exploitation observée de la faille zero-day Ivanti EPMM contre la plateforme du gouvernement norvégien, selon une analyse forensique ultérieure."
+        },
+        {
+          "date": "2023-07-24",
+          "event": "Les autorités norvégiennes révèlent qu'une faille zero-day d'Ivanti Endpoint Manager Mobile a été utilisée pour compromettre une plateforme TIC partagée desservant 12 ministères."
+        },
+        {
+          "date": "2023-07-24",
+          "event": "Ivanti et la CISA publient des détails et un correctif pour CVE-2023-35078, une faille de contournement d'authentification notée CVSS 10.0."
+        },
+        {
+          "date": "2023-08-02",
+          "event": "Ivanti confirme qu'une seconde faille zero-day, CVE-2023-35081, a été enchaînée avec CVE-2023-35078 dans l'attaque contre le gouvernement norvégien."
+        },
+        {
+          "date": "2023-08",
+          "event": "La CISA ajoute les deux vulnérabilités à son catalogue des vulnérabilités activement exploitées dans un contexte de balayage et d'exploitation généralisés."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2023-07-24T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:11.351Z",
+  "updatedAt": "2026-11-30T20:59:15.136Z"
 }

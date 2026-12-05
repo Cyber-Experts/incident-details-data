@@ -1,171 +1,72 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2023-07111",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2023-07111",
   "state": "published",
-  "lang": "en",
-  "title": "Postbank: account-switching customers' data taken at service provider Majorel",
-  "summary": "Postbank, owned by Deutsche Bank, was among the German banks whose customers' data was taken at the account-switching service provider Majorel, breached through MOVEit Transfer. Press reports say data of customers who used the account-switching service in 2016, 2017, 2018 and 2020 was exposed, reportedly names and IBANs; Postbank reported only a limited impact and gave no number of customers.",
-  "dates": {
-    "disclosed": "2023-07-08",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2026-12-02T18:45:49.269Z",
-    "updated": "2026-12-02T18:45:49.270Z"
+  "indexable": true,
+  "source": {
+    "key": "id:2023-07-08-postbank",
+    "hash": "a22175c27e9898f3ec720c2588f4b59d576c68ed86c3876e1a556eb2829ac188"
   },
-  "claim": null,
+  "eventKey": "moveit-2023",
+  "disclosedOn": "2023-07-08",
   "classification": {
-    "vector": "supply-chain",
+    "confidence": "reported",
     "impact": "data-theft",
+    "vector": "supply-chain",
     "motive": "financial",
+    "actorType": "criminal",
     "causes": [
       "ICE-401"
-    ],
-    "confidence": "reported",
-    "actorType": "criminal",
-    "responseStatus": "unknown"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.7,
-    "base": 1.9,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 1.4,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 2
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "O",
-      "SP": "C"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:2/OB:L/OS:U/SB:U/SS:U/H:P-PRI2/AS:R/AC:O/SP:C"
-  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "DE"
+  ],
   "harm": {
     "data": "stolen",
-    "sensitivity": "financial",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
+    "sensitivity": "financial"
   },
   "victim": {
-    "id": "ORG-48236",
-    "name": "Postbank",
-    "slug": "postbank",
-    "sectors": [
-      "finance"
-    ],
-    "naics": [
-      "52"
-    ],
-    "countries": [
-      "DE"
-    ],
-    "sameEvent": [
-      "INC-2023-00039",
-      "INC-2023-07092",
-      "INC-2023-07093",
-      "INC-2023-07094",
-      "INC-2023-07095",
-      "INC-2023-07096",
-      "INC-2023-07097",
-      "INC-2023-07098",
-      "INC-2023-07099",
-      "INC-2023-07100",
-      "INC-2023-07101",
-      "INC-2023-07102",
-      "INC-2023-07103",
-      "INC-2023-07104",
-      "INC-2023-07105",
-      "INC-2023-07106",
-      "INC-2023-07107",
-      "INC-2023-07108",
-      "INC-2023-07109",
-      "INC-2023-07110",
-      "INC-2023-07112",
-      "INC-2023-07113",
-      "INC-2023-07114",
-      "INC-2023-07115",
-      "INC-2023-07116",
-      "INC-2023-07117",
-      "INC-2023-07118"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "name": "Postbank"
   },
-  "actors": [
-    {
-      "id": "ACT-00070",
-      "name": "Clop",
-      "slug": "clop",
-      "aliases": [
-        "Cl0p"
-      ]
-    }
+  "actorNames": [
+    "Clop"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [
+  "parties": [
     {
-      "name": "MOVEit Transfer",
-      "slug": "moveit-transfer"
-    }
-  ],
-  "campaigns": [],
-  "thirdParties": [
-    {
-      "id": "ORG-48235",
-      "name": "Majorel",
-      "slug": "majorel"
-    }
-  ],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [
-      "INC-2023-00039"
-    ],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [
-    "CVE-2023-34362"
-  ],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2023-07-08",
-      "event": "Postbank and Deutsche Bank customers are told their data was exposed at a service provider."
+      "role": "victim",
+      "ref": "ORG-48236",
+      "name": "Postbank"
     },
     {
-      "date": "2023-07-11",
-      "event": "Majorel is named as the provider, breached through MOVEit."
+      "role": "actor",
+      "ref": "ACT-00070",
+      "name": "Clop"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/moveit-transfer",
+      "name": "MOVEit Transfer"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-48235",
+      "name": "Majorel"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2023-00039",
+      "source": "https://www.bleepingcomputer.com/news/security/deutsche-bank-confirms-provider-breach-exposed-customer-data/",
+      "createdAt": "2026-12-02T18:45:49.273Z"
+    }
+  ],
+  "cves": [
+    {
+      "id": "CVE-2023-34362"
     }
   ],
   "references": [
@@ -173,18 +74,37 @@
     "https://borncity.com/blog/2023/07/08/datenleck-bei-postbank-und-deutscher-bank/",
     "https://www.giga.de/news/gefahr-fuer-mehr-kunden-als-gedacht-deutsche-bank-und-ing-betroffen/"
   ],
-  "crosswalk": {},
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "Postbank: account-switching customers' data taken at service provider Majorel",
+      "summary": "Postbank, owned by Deutsche Bank, was among the German banks whose customers' data was taken at the account-switching service provider Majorel, breached through MOVEit Transfer. Press reports say data of customers who used the account-switching service in 2016, 2017, 2018 and 2020 was exposed, reportedly names and IBANs; Postbank reported only a limited impact and gave no number of customers.",
+      "timeline": [
+        {
+          "date": "2023-07-08",
+          "event": "Postbank and Deutsche Bank customers are told their data was exposed at a service provider."
+        },
+        {
+          "date": "2023-07-11",
+          "event": "Majorel is named as the provider, breached through MOVEit."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Postbank : des données de clients du service de changement de compte dérobées chez le prestataire Majorel",
+      "summary": "Postbank, filiale de Deutsche Bank, fait partie des banques allemandes dont les données clients ont été dérobées chez Majorel, prestataire du service de changement de compte compromis via MOVEit Transfer. Selon la presse, les données de clients ayant utilisé ce service en 2016, 2017, 2018 et 2020 ont été exposées, notamment les noms et IBAN ; Postbank a fait état d’un impact limité sans préciser le nombre de clients concernés.",
+      "timeline": [
+        {
+          "date": "2023-07-08",
+          "event": "Des clients de Postbank et de Deutsche Bank apprennent que leurs données ont été exposées chez un prestataire."
+        },
+        {
+          "date": "2023-07-11",
+          "event": "Majorel est désigné comme le prestataire, compromis via MOVEit."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-12-02T18:45:49.269Z",
+  "createdAt": "2026-12-02T18:45:49.270Z",
+  "updatedAt": "2026-12-02T18:45:49.270Z"
 }

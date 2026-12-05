@@ -1,174 +1,118 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2017-00021",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2017-00021",
   "state": "published",
-  "lang": "en",
-  "title": "StoneDrill wiper attacks on Saudi organizations",
-  "summary": "Kaspersky uncovered StoneDrill, a sophisticated new wiper that destroyed data at Saudi petrochemical and industrial targets alongside the Shamoon 2 campaign, and which had spread as far as a victim in Europe.",
-  "dates": {
-    "disclosed": "2017-03-07",
-    "occurred": "2016-10-01",
-    "confirmed": null,
-    "published": "2017-03-07T12:00:00.000Z",
-    "updated": "2026-11-30T20:58:51.542Z"
+  "source": {
+    "key": "cb:stonedrill-saudi-2017",
+    "hash": "386ba7b9696c4dd21cc7b8f318d27adc5ebfd17483aa31263dcd61c317f45542"
   },
-  "claim": null,
+  "disclosedOn": "2017-03-07",
+  "occurredOn": "2016-10-01",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "destruction",
     "motive": "sabotage",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "unknown",
     "responseStatus": "resolved"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2.9,
-    "base": 3.2,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 3.2,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 3
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:M/OS:3/SB:N/SS:0/H:O-FUN3/AS:R/AC:U"
-  },
-  "harm": {
-    "data": null,
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": "destroyed",
-    "disrupted": true,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "manufacturing",
+    "utilities"
+  ],
+  "countries": [
+    "SA"
+  ],
+  "tags": [
+    "wiper",
+    "stonedrill",
+    "shamoon",
+    "iran-attribution",
+    "industrial"
+  ],
+  "rated": "PB:U/PS:U/OB:M/OS:3/SB:N/SS:0/H:O-FUN3",
   "victim": {
     "name": "Saudi petrochemical and industrial organizations",
     "kind": "group",
-    "slug": null,
-    "sectors": [
-      "manufacturing",
-      "utilities"
-    ],
-    "naics": [
-      "31-33",
-      "22"
-    ],
-    "countries": [
-      "SA"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 26.4207,
+      "lng": 50.1063,
+      "city": "Jubail"
+    }
   },
-  "actors": [
+  "actorNames": [
+    "Charming Kitten"
+  ],
+  "parties": [
     {
-      "id": "ACT-00428",
-      "name": "Charming Kitten",
-      "slug": "charming-kitten",
-      "aliases": [
-        "Newscaster",
-        "Parastoo",
-        "iKittens",
-        "Group 83",
-        "NewsBeef",
-        "CharmingCypress",
-        "Mint Sandstorm",
-        "PHOSPHORUS",
-        "APT35"
-      ],
-      "externalIds": {
-        "misp": "f98bac6b-12fd-4cad-be84-c84666932232",
-        "mitre": "G0058",
-        "malpedia": "Charming Kitten"
-      }
+      "role": "actor",
+      "ref": "ACT-00428",
+      "name": "Charming Kitten"
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "stonedrill-saudi-2017"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2016-10-01",
-      "event": "StoneDrill and Shamoon 2 samples begin appearing against Saudi organizations during the same October–November window."
-    },
-    {
-      "date": "2016-11-17",
-      "event": "The first Shamoon 2 wave detonates; while investigating, Kaspersky finds an unrelated, more advanced wiper on a Saudi network."
-    },
-    {
-      "date": "2017-01-23",
-      "event": "A further Shamoon 2 wave hits Saudi petrochemical targets, deepening the destructive campaign against industrial firms."
-    },
-    {
-      "date": "2017-03-07",
-      "event": "Kaspersky publicly discloses StoneDrill, detailing memory-only execution, anti-emulation tricks and a victim found in Europe."
-    },
-    {
-      "date": "2017-03-08",
-      "event": "Researchers link old StoneDrill samples to base code shared with the NewsBeef / Charming Kitten group, pointing to Iranian alignment."
-    }
-  ],
   "references": [
     "https://securelist.com/from-shamoon-to-stonedrill/77725/",
     "https://usa.kaspersky.com/about/press-releases/from-shamoon-to-stonedrill-advanced-new-destructive-malware-discovered-in-the-wild-by-kaspersky-lab",
     "https://www.securityweek.com/shamoon-2-variant-targets-virtualization-products/",
     "https://www.kaspersky.com/blog/shamoon-stonedrill/15170/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "stonedrill-saudi-2017"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "integrity"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Grudge"
+  "texts": {
+    "en": {
+      "title": "StoneDrill wiper attacks on Saudi organizations",
+      "summary": "Kaspersky uncovered StoneDrill, a sophisticated new wiper that destroyed data at Saudi petrochemical and industrial targets alongside the Shamoon 2 campaign, and which had spread as far as a victim in Europe.",
+      "body": "While investigating the **Shamoon 2** wiper campaign against Saudi Arabia in early 2017, Kaspersky Lab's GReAT team stumbled upon a **second, previously unknown destructive malware** on a Saudi network. They named it **StoneDrill** — a more sophisticated wiper that was attacking **petrochemical and industrial organizations** during the same window, and which had already reached at least one victim in **Europe**.\n\n## What happened\n\nStoneDrill and Shamoon 2 were used against Saudi targets in the same **October–November 2016** timeframe and into 2017, but they were technically distinct. Where Shamoon relied on a signed third-party driver to gain raw disk access, **StoneDrill executed entirely in memory**, injecting its wiping module into the victim's preferred browser process to evade detection. It also carried elaborate **anti-emulation and anti-sandbox** techniques, marking it as a notably more advanced tool.\n\nKaspersky's \"From Shamoon to StoneDrill\" research, published on **7 March 2017**, concluded that the two wipers were **aligned in interest but operated by separate actors**. Intriguingly, older StoneDrill samples from 2014 shared base code with the **NewsBeef** group — also tracked as **Charming Kitten** — an Iranian-linked espionage actor, suggesting a common heritage.\n\n## Impact\n\n- Multiple Saudi **petrochemical and industrial** organizations had systems wiped, with data destroyed and machines rendered unbootable, mirroring the Shamoon destruction model.\n- The discovery of a StoneDrill victim **in Europe** signalled the campaign's operators were **expanding their wiping operations beyond the Gulf**, a significant escalation in geographic scope.\n- As a purely destructive operation, StoneDrill caused recovery costs and downtime rather than data theft or ransom.\n\n## Attribution\n\nNo government issued a formal indictment, but the **code overlaps with Charming Kitten** and the parallel timing with Shamoon 2 pointed researchers toward **Iranian-aligned actors**. The relationship between the Shamoon and StoneDrill operators remained ambiguous — distinct teams pursuing a shared agenda of disruption against Saudi and Gulf interests.\n\n## Why it matters\n\nStoneDrill proved that the wave of destructive attacks hammering Saudi Arabia in 2016–2017 was **not a single tool but an ecosystem** of wipers, some far stealthier than Shamoon. Its memory-only execution and anti-analysis sophistication raised the bar for **endpoint detection** in the region, and its European victim was an early warning that **Gulf-focused wiper campaigns could metastasize globally** — a pattern later echoed by NotPetya and the Shamoon 3 attack on Saipem in 2018.",
+      "timeline": [
+        {
+          "date": "2016-10-01",
+          "event": "StoneDrill and Shamoon 2 samples begin appearing against Saudi organizations during the same October–November window."
+        },
+        {
+          "date": "2016-11-17",
+          "event": "The first Shamoon 2 wave detonates; while investigating, Kaspersky finds an unrelated, more advanced wiper on a Saudi network."
+        },
+        {
+          "date": "2017-01-23",
+          "event": "A further Shamoon 2 wave hits Saudi petrochemical targets, deepening the destructive campaign against industrial firms."
+        },
+        {
+          "date": "2017-03-07",
+          "event": "Kaspersky publicly discloses StoneDrill, detailing memory-only execution, anti-emulation tricks and a victim found in Europe."
+        },
+        {
+          "date": "2017-03-08",
+          "event": "Researchers link old StoneDrill samples to base code shared with the NewsBeef / Charming Kitten group, pointing to Iranian alignment."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Attaques du wiper StoneDrill contre des organisations saoudiennes",
+      "summary": "Kaspersky a découvert StoneDrill, un nouveau wiper sophistiqué qui a détruit des données chez des cibles pétrochimiques et industrielles saoudiennes parallèlement à la campagne Shamoon 2, et qui s'était propagé jusqu'à une victime en Europe.",
+      "body": "Alors qu'elle enquêtait sur la campagne du wiper **Shamoon 2** contre l'Arabie saoudite au début de 2017, l'équipe GReAT de Kaspersky Lab est tombée sur un **second logiciel malveillant destructeur, jusqu'alors inconnu**, sur un réseau saoudien. Ils l'ont baptisé **StoneDrill** — un wiper plus sophistiqué qui attaquait des **organisations pétrochimiques et industrielles** durant la même période, et qui avait déjà atteint au moins une victime en **Europe**.\n\n## Ce qui s'est passé\n\nStoneDrill et Shamoon 2 ont été utilisés contre des cibles saoudiennes durant la même période d'**octobre-novembre 2016** et jusqu'en 2017, mais ils étaient techniquement distincts. Là où Shamoon s'appuyait sur un pilote tiers signé pour obtenir un accès brut au disque, **StoneDrill s'exécutait entièrement en mémoire**, injectant son module d'effacement dans le processus du navigateur préféré de la victime pour échapper à la détection. Il embarquait également d'élaborées techniques **anti-émulation et anti-sandbox**, ce qui en faisait un outil nettement plus avancé.\n\nLa recherche « From Shamoon to StoneDrill » de Kaspersky, publiée le **7 mars 2017**, a conclu que les deux wipers étaient **alignés dans leurs intérêts mais exploités par des acteurs distincts**. Fait intrigant, d'anciens échantillons de StoneDrill datant de 2014 partageaient un code de base avec le groupe **NewsBeef** — également suivi sous le nom de **Charming Kitten** — un acteur d'espionnage lié à l'Iran, suggérant un héritage commun.\n\n## Impact\n\n- Plusieurs organisations **pétrochimiques et industrielles** saoudiennes ont vu leurs systèmes effacés, avec des données détruites et des machines rendues incapables de démarrer, reproduisant le modèle de destruction de Shamoon.\n- La découverte d'une victime de StoneDrill **en Europe** a signalé que les opérateurs de la campagne **étendaient leurs opérations d'effacement au-delà du Golfe**, une escalade significative de portée géographique.\n- En tant qu'opération purement destructrice, StoneDrill a engendré des coûts de récupération et des temps d'arrêt plutôt qu'un vol de données ou une rançon.\n\n## Attribution\n\nAucun gouvernement n'a émis d'inculpation formelle, mais les **recoupements de code avec Charming Kitten** et la concomitance avec Shamoon 2 ont orienté les chercheurs vers des **acteurs alignés sur l'Iran**. La relation entre les opérateurs de Shamoon et de StoneDrill est restée ambiguë — des équipes distinctes poursuivant un programme partagé de perturbation contre les intérêts saoudiens et du Golfe.\n\n## Pourquoi c'est important\n\nStoneDrill a prouvé que la vague d'attaques destructrices qui s'est abattue sur l'Arabie saoudite en 2016-2017 n'était **pas un outil unique mais un écosystème** de wipers, certains bien plus furtifs que Shamoon. Son exécution uniquement en mémoire et sa sophistication anti-analyse ont relevé la barre de la **détection sur les terminaux** dans la région, et sa victime européenne a constitué un avertissement précoce que les **campagnes de wipers ciblant le Golfe pouvaient se propager mondialement** — un schéma repris plus tard par NotPetya et l'attaque Shamoon 3 contre Saipem en 2018.",
+      "timeline": [
+        {
+          "date": "2016-10-01",
+          "event": "Des échantillons de StoneDrill et de Shamoon 2 commencent à apparaître contre des organisations saoudiennes durant la même fenêtre d'octobre-novembre."
+        },
+        {
+          "date": "2016-11-17",
+          "event": "La première vague de Shamoon 2 se déclenche ; en enquêtant, Kaspersky découvre un wiper distinct et plus avancé sur un réseau saoudien."
+        },
+        {
+          "date": "2017-01-23",
+          "event": "Une nouvelle vague de Shamoon 2 frappe des cibles pétrochimiques saoudiennes, approfondissant la campagne destructrice contre les entreprises industrielles."
+        },
+        {
+          "date": "2017-03-07",
+          "event": "Kaspersky révèle publiquement StoneDrill, détaillant l'exécution en mémoire, les techniques anti-émulation et une victime trouvée en Europe."
+        },
+        {
+          "date": "2017-03-08",
+          "event": "Les chercheurs relient d'anciens échantillons de StoneDrill à un code de base partagé avec le groupe NewsBeef / Charming Kitten, pointant vers un alignement iranien."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2017-03-07T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:25:58.661Z",
+  "updatedAt": "2026-11-30T20:58:51.542Z"
 }

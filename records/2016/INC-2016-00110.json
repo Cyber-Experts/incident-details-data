@@ -1,121 +1,53 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2016-00110",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2016-00110",
   "state": "published",
-  "lang": "en",
-  "title": "Youku data breach (2016)",
-  "summary": "In late 2016, China's leading online video platform Youku suffered a data breach exposing roughly 92 million unique user accounts together with usernames and MD5-hashed passwords, which later circulated on dark-web marketplaces.",
-  "dates": {
-    "disclosed": "2016-12-01",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2016-12-01T12:00:00.000Z",
-    "updated": "2026-11-30T21:15:47.588Z"
+  "source": {
+    "key": "cb:youku-2016-hibp",
+    "hash": "ee4c4b59416997650ccce7bfc238baa899ead2d0fd1e3361015eb96c0d5b5bc4"
   },
-  "claim": null,
+  "disclosedOn": "2016-12-01",
   "classification": {
-    "vector": "unknown",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "impact": "data-theft",
     "responseStatus": "resolved"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 3.8,
-    "base": 4.2,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 3.8,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 2
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:V/PS:2/OB:L/OS:U/SB:N/SS:0/H:P-PRI2/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "credentials",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00334",
-    "name": "Youku",
-    "slug": "youku",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "CN"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "CN"
+  ],
+  "tags": [
+    "data-breach",
+    "hibp",
+    "md5",
+    "china",
+    "dark-web-sale"
+  ],
+  "figures": {
     "recordsAffected": 91890110,
-    "peopleAffected": 91890110,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "peopleAffected": 91890110
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:V/PS:2/OB:L/OS:U/SB:N/SS:0/H:P-PRI2",
+  "victim": {
+    "name": "Youku",
+    "hq": {
+      "lat": 39.9042,
+      "lng": 116.4074,
+      "city": "Beijing, China"
+    }
+  },
+  "parties": [
     {
-      "date": "2016-12-01",
-      "event": "The Youku user database is compromised; the breach data is dated to around this period."
-    },
-    {
-      "date": "2017-03",
-      "event": "A listing offering roughly 100 million Youku accounts appears for sale on a dark-web marketplace."
-    },
-    {
-      "date": "2017-04-15",
-      "event": "A verified dataset of 91,890,110 unique accounts is added to Have I Been Pwned, contributed via rip@creep.im."
+      "role": "victim",
+      "ref": "ORG-00334",
+      "name": "Youku"
     }
   ],
+  "crosswalk": {
+    "hibp": "Youku",
+    "cyberbreaches": "youku-2016-hibp"
+  },
   "references": [
     "https://haveibeenpwned.com/Breach/Youku",
     "https://hackread.com/chinese-video-service-youku-hacked-accounts-sold-on-darkweb/",
@@ -123,21 +55,47 @@
     "https://monitor.mozilla.org/breach-details/Youku",
     "https://haveibeenpwned.com/PwnedWebsites#Youku"
   ],
-  "crosswalk": {
-    "hibp": "Youku",
-    "cyberbreaches": "youku-2016-hibp"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Youku data breach (2016)",
+      "summary": "In late 2016, China's leading online video platform Youku suffered a data breach exposing roughly 92 million unique user accounts together with usernames and MD5-hashed passwords, which later circulated on dark-web marketplaces.",
+      "body": "In late **2016**, **Youku** (优酷) — one of China's largest online video-streaming platforms, often described as the \"Chinese YouTube\" and owned by Alibaba Group — suffered a data breach that exposed roughly **92 million** unique user accounts. The data later surfaced on dark-web marketplaces before being contributed to Have I Been Pwned in April 2017.\n\n## What happened\n\nThe compromised database, dated to around **1 December 2016**, contained **91,890,110 unique user accounts**. Each record included a **username and a corresponding MD5 password hash**. MD5 is a fast, unsalted hashing algorithm long considered cryptographically broken for password storage — meaning the hashes could be reversed at scale using precomputed rainbow tables and commodity GPU cracking, exposing large numbers of plaintext passwords.\n\nIn **March 2017**, security reporters noted a dark-web listing offering around **100 million Youku accounts** for sale. The following month, a verified dataset of **91.8 million accounts** was loaded into Have I Been Pwned, contributed by a source identified as **rip@creep.im**.\n\n## Impact\n\n- Approximately **92 million** unique accounts were exposed, comprising usernames and MD5-hashed passwords.\n- Because the passwords were protected only by **unsalted MD5**, a substantial share were trivially recoverable, exposing affected users to **credential-stuffing** attacks across other services where they reused passwords.\n- The dataset's appearance on dark-web marketplaces meant the credentials were monetised and broadly distributed rather than confined to the original intruder.\n\n## Why it matters\n\nThe Youku breach sits within a wave of mega-breaches at major Chinese internet platforms surfacing in 2016–2017, several of which relied on **weak, unsalted MD5 password hashing**. It illustrates a recurring failure pattern: even very large, well-resourced platforms continued to store credentials with an algorithm unfit for the purpose, turning a database theft into an effectively instant password leak.\n\nFor users, the lasting risk is **password reuse**. Credentials harvested from breaches like Youku feed the combolists that power automated credential-stuffing campaigns worldwide. The incident reinforces the case for **salted, slow password hashing** (bcrypt, scrypt or Argon2) and for unique passwords backed by a password manager and multi-factor authentication.",
+      "timeline": [
+        {
+          "date": "2016-12-01",
+          "event": "The Youku user database is compromised; the breach data is dated to around this period."
+        },
+        {
+          "date": "2017-03",
+          "event": "A listing offering roughly 100 million Youku accounts appears for sale on a dark-web marketplace."
+        },
+        {
+          "date": "2017-04-15",
+          "event": "A verified dataset of 91,890,110 unique accounts is added to Have I Been Pwned, contributed via rip@creep.im."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Fuite de données Youku (2016)",
+      "summary": "Fin 2016, la principale plateforme vidéo en ligne chinoise Youku a subi une fuite de données exposant environ 92 millions de comptes utilisateur uniques ainsi que des noms d'utilisateur et des mots de passe hachés en MD5, qui ont ensuite circulé sur des places de marché du dark web.",
+      "body": "Fin **2016**, **Youku** (优酷) — l'une des plus grandes plateformes chinoises de diffusion vidéo en ligne, souvent décrite comme le « YouTube chinois » et détenue par le groupe Alibaba — a subi une fuite de données exposant environ **92 millions** de comptes utilisateur uniques. Les données ont ensuite refait surface sur des places de marché du dark web avant d'être communiquées à Have I Been Pwned en avril 2017.\n\n## Ce qui s'est passé\n\nLa base de données compromise, datée d'environ le **1er décembre 2016**, contenait **91 890 110 comptes utilisateur uniques**. Chaque enregistrement comprenait un **nom d'utilisateur et une empreinte MD5 du mot de passe correspondant**. Le MD5 est un algorithme de hachage rapide et non salé, considéré depuis longtemps comme cryptographiquement cassé pour le stockage de mots de passe — ce qui signifie que les empreintes pouvaient être inversées à grande échelle à l'aide de tables arc-en-ciel précalculées et de craquage GPU grand public, exposant de grandes quantités de mots de passe en clair.\n\nEn **mars 2017**, des journalistes en sécurité ont signalé une annonce sur le dark web proposant environ **100 millions de comptes Youku** à la vente. Le mois suivant, un jeu de données vérifié de **91,8 millions de comptes** a été chargé dans Have I Been Pwned, communiqué par une source identifiée comme **rip@creep.im**.\n\n## Impact\n\n- Environ **92 millions** de comptes uniques ont été exposés, comprenant des noms d'utilisateur et des mots de passe hachés en MD5.\n- Comme les mots de passe n'étaient protégés que par un **MD5 non salé**, une part substantielle était trivialement récupérable, exposant les utilisateurs concernés à des attaques de **credential stuffing** sur d'autres services où ils réutilisaient leurs mots de passe.\n- L'apparition du jeu de données sur les places de marché du dark web signifie que les identifiants ont été monétisés et largement diffusés, plutôt que confinés à l'intrus d'origine.\n\n## Pourquoi c'est important\n\nLa fuite Youku s'inscrit dans une vague de méga-fuites touchant de grandes plateformes Internet chinoises révélées en 2016-2017, dont plusieurs reposaient sur un **hachage de mots de passe MD5 faible et non salé**. Elle illustre un schéma d'échec récurrent : même des plateformes très vastes et bien dotées continuaient de stocker des identifiants avec un algorithme inadapté, transformant le vol d'une base de données en une fuite de mots de passe quasi instantanée.\n\nPour les utilisateurs, le risque durable est la **réutilisation des mots de passe**. Les identifiants récoltés lors de fuites comme celle de Youku alimentent les combolists qui propulsent les campagnes automatisées de credential stuffing dans le monde entier. L'incident renforce la nécessité d'un **hachage de mots de passe salé et lent** (bcrypt, scrypt ou Argon2) et de mots de passe uniques gérés par un gestionnaire de mots de passe avec authentification multifacteur.",
+      "timeline": [
+        {
+          "date": "2016-12-01",
+          "event": "La base de données utilisateurs de Youku est compromise ; les données de la fuite sont datées d'environ cette période."
+        },
+        {
+          "date": "2017-03",
+          "event": "Une annonce proposant environ 100 millions de comptes Youku apparaît à la vente sur une place de marché du dark web."
+        },
+        {
+          "date": "2017-04-15",
+          "event": "Un jeu de données vérifié de 91 890 110 comptes uniques est ajouté à Have I Been Pwned, communiqué via rip@creep.im."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2016-12-01T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:25:58.343Z",
+  "updatedAt": "2026-11-30T21:15:47.588Z"
 }

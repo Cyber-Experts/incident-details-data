@@ -1,223 +1,136 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2021-03847",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2021-03847",
   "state": "published",
-  "lang": "en",
-  "title": "U.S. Department of Justice: email of 27 U.S. Attorneys' offices read in the SolarWinds campaign",
-  "summary": "The U.S. Department of Justice disclosed on 6 January 2021 that malicious activity linked to the SolarWinds campaign had reached its Microsoft Office 365 email environment, potentially exposing around 3 percent of its mailboxes, with no sign that classified systems were affected. In a July 2021 update it said the intruders had access to compromised accounts from about 7 May to 27 December 2020, that at least one employee's account was compromised in 27 U.S. Attorneys' offices, and that at least 80 percent of employees in the four New York districts were affected; it treats all sent, received and stored email and attachments in those accounts as exposed. The department classed the incident as a major incident under FISMA. The United States attributed the campaign to Russia's foreign intelligence service (SVR) in April 2021.",
-  "dates": {
-    "disclosed": "2021-01-06",
-    "occurred": "2020-05-07",
-    "confirmed": "2021-01-06",
-    "published": "2026-12-02T18:45:46.982Z",
-    "updated": "2026-12-02T18:45:46.982Z"
+  "indexable": true,
+  "source": {
+    "key": "id:2021-01-06-us-department-of-justice",
+    "hash": "d01f1989d5d532c75364e8d043a2113b94c76af986b59d51fe17ffc4544e42a1"
   },
-  "claim": null,
+  "eventKey": "solarwinds-2020",
+  "disclosedOn": "2021-01-06",
+  "occurredOn": "2020-05-07",
+  "confirmedOn": "2021-01-06",
   "classification": {
-    "vector": "supply-chain",
+    "confidence": "confirmed",
     "impact": "data-theft",
+    "vector": "supply-chain",
     "motive": "espionage",
+    "actorType": "state",
     "causes": [
       "ICE-402"
-    ],
-    "confidence": "confirmed",
-    "actorType": "state",
-    "responseStatus": "unknown"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 6.2,
-    "base": 6.2,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 1.4,
-      "society": 5.6
-    },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "PRI",
-        "severity": 2
-      },
-      {
-        "party": "society",
-        "kind": "SEC",
-        "severity": 3
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "A",
-      "SP": "C"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:N/PS:0/OB:L/OS:2/SB:H/SS:3/H:O-PRI2+S-SEC3/AS:C/AC:A/SP:C"
-  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "US"
+  ],
+  "stateAttributions": [
+    {
+      "by": "US",
+      "basis": "government-attribution",
+      "source": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2021/04/15/fact-sheet-imposing-costs-for-harmful-foreign-activities-by-the-russian-government/",
+      "country": "RU",
+      "certainty": "stated"
+    }
+  ],
   "harm": {
-    "data": "exposed",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
+    "data": "exposed"
   },
+  "rated": "PB:N/PS:0/OB:L/OS:2/SB:H/SS:3/H:O-PRI2+S-SEC3",
   "victim": {
-    "id": "ORG-48211",
-    "name": "U.S. Department of Justice",
-    "slug": "u-s-department-of-justice",
-    "sectors": [
-      "public-administration"
-    ],
-    "naics": [
-      "92"
-    ],
-    "countries": [
-      "US"
-    ],
-    "sameEvent": [
-      "INC-2020-00112",
-      "INC-2020-02015",
-      "INC-2020-02016",
-      "INC-2020-02017",
-      "INC-2020-02018",
-      "INC-2020-02019",
-      "INC-2021-03846",
-      "INC-2021-03848",
-      "INC-2021-03849",
-      "INC-2021-03853"
-    ],
-    "stateAttributions": [
-      {
-        "by": "US",
-        "basis": "government-attribution",
-        "source": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2021/04/15/fact-sheet-imposing-costs-for-harmful-foreign-activities-by-the-russian-government/",
-        "country": "RU",
-        "certainty": "stated"
-      }
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "name": "U.S. Department of Justice"
   },
-  "actors": [
+  "actorNames": [
+    "APT29"
+  ],
+  "parties": [
     {
-      "id": "ACT-00087",
+      "role": "victim",
+      "ref": "ORG-48211",
+      "name": "U.S. Department of Justice"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00087",
       "name": "APT29",
-      "slug": "apt29",
-      "aliases": [
-        "Group 100",
-        "COZY BEAR",
-        "The Dukes",
-        "Minidionis",
-        "SeaDuke",
-        "YTTRIUM",
-        "IRON HEMLOCK",
-        "Grizzly Steppe",
-        "ATK7",
-        "Cloaked Ursa",
-        "TA421",
-        "Blue Kitsune",
-        "ITG11",
-        "BlueBravo",
-        "Nobelium",
-        "UAC-0029",
-        "Midnight Blizzard",
-        "UNC2452",
-        "DarkHalo",
-        "StellarParticle",
-        "Solar Phoenix"
-      ],
-      "externalIds": {
-        "misp": "b2056ff0-00b9-482e-b11c-c771daa5f28a",
-        "mitre": "G0016",
-        "malpedia": "APT29"
-      },
-      "attribution": {
-        "basis": "government-attribution",
-        "certainty": "stated",
-        "source": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2021/04/15/fact-sheet-imposing-costs-for-harmful-foreign-activities-by-the-russian-government/"
-      }
+      "basis": "government-attribution",
+      "source": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2021/04/15/fact-sheet-imposing-costs-for-harmful-foreign-activities-by-the-russian-government/"
+    },
+    {
+      "role": "malware",
+      "ref": "malware/sunburst",
+      "name": "SUNBURST"
     }
   ],
-  "individuals": [],
-  "malware": [
+  "links": [
     {
-      "name": "SUNBURST",
-      "slug": "sunburst",
-      "externalIds": {
-        "mitre": "S0559"
-      }
-    }
-  ],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [
-      "INC-2020-00112"
-    ],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2020-05-07",
-      "event": "Earliest access to compromised Justice Department accounts."
-    },
-    {
-      "date": "2020-12-27",
-      "event": "Last known access."
-    },
-    {
-      "date": "2021-01-06",
-      "event": "The department discloses that about 3 percent of its Office 365 mailboxes may have been accessed."
-    },
-    {
-      "date": "2021-04-15",
-      "event": "The United States names the SVR as the author of the campaign."
-    },
-    {
-      "date": "2021-07-30",
-      "event": "The department lists 27 U.S. Attorneys' offices with compromised accounts."
+      "type": "downstream-of",
+      "to": "INC-2020-00112",
+      "source": "https://www.justice.gov/opcl/department-justice-statement-solarwinds-update",
+      "createdAt": "2026-12-02T18:45:46.986Z"
     }
   ],
   "references": [
     "https://www.justice.gov/opcl/department-justice-statement-solarwinds-update",
     "https://www.pbs.org/newshour/nation/justice-department-says-its-been-affected-by-russian-hack"
   ],
-  "crosswalk": {},
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Espionage"
+  "texts": {
+    "en": {
+      "title": "U.S. Department of Justice: email of 27 U.S. Attorneys' offices read in the SolarWinds campaign",
+      "summary": "The U.S. Department of Justice disclosed on 6 January 2021 that malicious activity linked to the SolarWinds campaign had reached its Microsoft Office 365 email environment, potentially exposing around 3 percent of its mailboxes, with no sign that classified systems were affected. In a July 2021 update it said the intruders had access to compromised accounts from about 7 May to 27 December 2020, that at least one employee's account was compromised in 27 U.S. Attorneys' offices, and that at least 80 percent of employees in the four New York districts were affected; it treats all sent, received and stored email and attachments in those accounts as exposed. The department classed the incident as a major incident under FISMA. The United States attributed the campaign to Russia's foreign intelligence service (SVR) in April 2021.",
+      "timeline": [
+        {
+          "date": "2020-05-07",
+          "event": "Earliest access to compromised Justice Department accounts."
+        },
+        {
+          "date": "2020-12-27",
+          "event": "Last known access."
+        },
+        {
+          "date": "2021-01-06",
+          "event": "The department discloses that about 3 percent of its Office 365 mailboxes may have been accessed."
+        },
+        {
+          "date": "2021-04-15",
+          "event": "The United States names the SVR as the author of the campaign."
+        },
+        {
+          "date": "2021-07-30",
+          "event": "The department lists 27 U.S. Attorneys' offices with compromised accounts."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Département de la Justice des États-Unis : la messagerie de 27 bureaux de procureurs fédéraux lue lors de la campagne SolarWinds",
+      "summary": "Le département de la Justice des États-Unis a révélé le 6 janvier 2021 qu’une activité malveillante liée à la campagne SolarWinds avait atteint sa messagerie Microsoft Office 365, exposant potentiellement environ 3 % de ses boîtes, sans signe d’atteinte aux systèmes classifiés. Dans une mise à jour de juillet 2021, il a précisé que les intrus avaient eu accès aux comptes compromis d’environ le 7 mai au 27 décembre 2020, qu’au moins un compte avait été compromis dans 27 bureaux de procureurs fédéraux et qu’au moins 80 % des agents des quatre districts de New York étaient touchés ; il considère comme exposés tous les messages envoyés, reçus et conservés dans ces comptes, pièces jointes comprises. Le ministère a qualifié l’incident d’incident majeur au sens de la loi FISMA. Les États-Unis ont attribué la campagne au service de renseignement extérieur russe (SVR) en avril 2021.",
+      "timeline": [
+        {
+          "date": "2020-05-07",
+          "event": "Premier accès connu aux comptes compromis du ministère."
+        },
+        {
+          "date": "2020-12-27",
+          "event": "Dernier accès connu."
+        },
+        {
+          "date": "2021-01-06",
+          "event": "Le ministère annonce qu’environ 3 % de ses boîtes Office 365 ont pu être consultées."
+        },
+        {
+          "date": "2021-04-15",
+          "event": "Les États-Unis désignent le SVR comme auteur de la campagne."
+        },
+        {
+          "date": "2021-07-30",
+          "event": "Le ministère publie la liste des 27 bureaux de procureurs fédéraux touchés."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-12-02T18:45:46.982Z",
+  "createdAt": "2026-12-02T18:45:46.982Z",
+  "updatedAt": "2026-12-02T18:45:46.982Z"
 }

@@ -1,192 +1,165 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2018-00052",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2018-00052",
   "state": "published",
-  "lang": "en",
-  "title": "SingHealth data breach",
-  "summary": "Chinese state-attributed actors exfiltrated personal and outpatient medication records on 1.5 million SingHealth patients — including Prime Minister Lee Hsien Loong — in Singapore's most serious cyber incident.",
-  "dates": {
-    "disclosed": "2018-07-20",
-    "occurred": "2017-08-01",
-    "confirmed": null,
-    "published": "2018-07-20T12:00:00.000Z",
-    "updated": "2026-11-28T06:02:32.907Z"
+  "source": {
+    "key": "cb:singhealth-2018",
+    "hash": "f7f38bb099d7e7fad74ee75675e80a39c5f3124cdf29e25e17309ad17fdd5727"
   },
-  "claim": null,
+  "disclosedOn": "2018-07-20",
+  "occurredOn": "2017-08-01",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "data-theft",
     "motive": "espionage",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "state",
-    "responseStatus": "contained"
+    "responseStatus": "contained",
+    "actorType": "state"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 7.3,
-    "base": 8.1,
-    "level": "high",
-    "unscored": null,
-    "parties": {
-      "people": 4.9,
-      "organisations": 1.4,
-      "society": 5.6
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      },
-      {
-        "party": "organisations",
-        "kind": "SEC",
-        "severity": 2
-      },
-      {
-        "party": "society",
-        "kind": "SEC",
-        "severity": 3
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U",
-      "CO": "6"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:H/PS:3/OB:L/OS:2/SB:H/SS:3/H:P-PRI3+O-SEC2+S-SEC3/AS:R/AC:U/CO:6"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "special",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00459",
-    "name": "Singapore Health Services",
-    "slug": "singapore-health-services",
-    "sectors": [
-      "healthcare"
-    ],
-    "naics": [
-      "62"
-    ],
-    "countries": [
-      "SG"
-    ],
-    "stateAttributions": [
-      {
-        "country": "CN",
-        "certainty": "suspected"
-      }
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "SG"
+  ],
+  "stateAttributions": [
     {
-      "id": "ACT-01226",
-      "name": "Whitefly",
-      "slug": "whitefly",
-      "externalIds": {
-        "misp": "943f490e-ac7f-40fe-b6f3-33e2623649d2",
-        "mitre": "G0107",
-        "malpedia": "Whitefly"
-      }
+      "country": "CN",
+      "certainty": "suspected"
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "tags": [
+    "espionage",
+    "state-sponsored",
+    "healthcare",
+    "singapore",
+    "singhealth",
+    "whitefly"
+  ],
+  "figures": {
     "recordsAffected": 1500000,
     "peopleAffected": 1500000,
-    "countBasis": "stated",
-    "lossUsd": 7500000,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "lossUsd": 7500000
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:H/PS:3/OB:L/OS:2/SB:H/SS:3/H:P-PRI3+O-SEC2+S-SEC3",
+  "victim": {
+    "name": "Singapore Health Services",
+    "hq": {
+      "lat": 1.2787,
+      "lng": 103.8358,
+      "city": "Outram, Singapore"
+    }
+  },
+  "actorNames": [
+    "Whitefly"
+  ],
+  "parties": [
     {
-      "date": "2017-08",
-      "event": "Initial intrusion into SingHealth's Integrated Health Information Systems (IHiS) network via a compromised end-user workstation."
+      "role": "victim",
+      "ref": "ORG-00459",
+      "name": "Singapore Health Services"
     },
     {
-      "date": "2017-12 / ",
-      "event": "Operators conduct reconnaissance, harvest credentials, and identify the Sunrise Clinical Manager (SCM) database used to store outpatient electronic medical records."
-    },
-    {
-      "date": "2018-06-27",
-      "event": "Operators begin querying the SCM database, focusing on the Prime Minister's medical record. Multiple targeted queries for PM Lee Hsien Loong's data are recovered from logs."
-    },
-    {
-      "date": "2018-07-04",
-      "event": "IHiS database administrator detects unusual queries and disables the compromised account."
-    },
-    {
-      "date": "2018-07-10",
-      "event": "IHiS confirms that data has been exfiltrated."
-    },
-    {
-      "date": "2018-07-20",
-      "event": "Ministry of Health publicly discloses the breach affecting 1.5 million patients, including PM Lee."
-    },
-    {
-      "date": "2018-07-24",
-      "event": "Singapore convenes a Committee of Inquiry (COI), chaired by retired senior judge Richard Magnus."
-    },
-    {
-      "date": "2019-01-10",
-      "event": "COI publishes 454-page final report identifying systemic failures and recommending personnel and process reforms."
-    },
-    {
-      "date": "2019-01-15",
-      "event": "IHiS fined SGD $750,000 and SingHealth SGD $250,000 by the Personal Data Protection Commission (PDPC) — at the time the largest PDPC fines on record."
+      "role": "actor",
+      "ref": "ACT-01226",
+      "name": "Whitefly"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "singhealth-2018"
+  },
   "references": [
     "https://www.mci.gov.sg/coi-report",
     "https://www.mha.gov.sg/mediaroom/press-releases/cyber-attack-on-singhealth-database",
     "https://www.straitstimes.com/singapore/16-things-we-learnt-from-the-coi-report-on-singhealth-attack"
   ],
-  "crosswalk": {
-    "cyberbreaches": "singhealth-2018"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Espionage"
+  "texts": {
+    "en": {
+      "title": "SingHealth data breach",
+      "summary": "Chinese state-attributed actors exfiltrated personal and outpatient medication records on 1.5 million SingHealth patients — including Prime Minister Lee Hsien Loong — in Singapore's most serious cyber incident.",
+      "body": "On **20 July 2018**, the Singapore Ministry of Health publicly disclosed that an \"**advanced, sophisticated and very deliberate**\" actor had exfiltrated personal and outpatient medication records on **1.5 million SingHealth patients**, with a specific focus on the medical records of **Prime Minister Lee Hsien Loong**. It was, and remains, **Singapore's most serious cyber incident**.\n\n## What happened\n\nThe intrusion began in **August 2017** with the compromise of an end-user workstation at SingHealth's IT services provider, **Integrated Health Information Systems (IHiS)**. From that foothold, the operators spent **eleven months** mapping the environment and harvesting credentials with a focus on access to **Sunrise Clinical Manager (SCM)** — the electronic medical record system holding outpatient data.\n\nThe post-incident **Committee of Inquiry** (COI) reconstructed the operation in detail:\n\n- The operators were **selective and targeted** rather than opportunistic. They specifically sought access to PM Lee's records and the records of other senior officials.\n- They demonstrated **advanced tradecraft**: tool customisation, careful credential staging, anti-forensic clean-up, and reconnaissance that suggested prior knowledge of Singapore's healthcare IT environment.\n- Multiple queries against the SCM database for **PM Lee's outpatient records** were recovered from database logs.\n\nA **database administrator** at IHiS noticed unusual query patterns on **4 July 2018** and disabled the compromised account, ending the active exfiltration. The data had been leaving the network for at least a week by that point.\n\n## Impact\n\n- **1.5 million SingHealth patients** had personal data exposed: NRIC numbers, names, addresses, gender, race, dates of birth.\n- **160,000 patients** additionally had outpatient medication dispensing records exfiltrated — revealing diagnoses for any condition treated with prescription medication.\n- **PM Lee Hsien Loong** personally targeted; his records were among those confirmed accessed.\n- **PDPC fines** in January 2019: SGD $750,000 to IHiS, SGD $250,000 to SingHealth — the largest Singapore data-protection fines on record at the time.\n\nThe Singapore government's framing was deliberately measured: **\"a state-linked actor\"** was attributed publicly, but no specific country was named in the official COI report. Industry analysis (Symantec, FireEye) tied the operation to the **Whitefly** actor cluster, which has been linked elsewhere to Chinese state interests, though the Singapore government has neither confirmed nor denied that attribution publicly.\n\n## The Committee of Inquiry\n\nThe COI process — chaired by retired senior judge **Richard Magnus** — was unusual in scope and transparency for a state cyber incident:\n\n- **454-page public report** published on 10 January 2019.\n- **Public hearings** with named IHiS and SingHealth personnel testifying about the technical failures.\n- **Specific personnel sanctioned**: IHiS staff who had failed to escalate alerts were named and disciplined. SingHealth and IHiS senior leadership were faulted but not personally fined.\n- **16 recommendations** covering technical, operational, and governance reforms.\n\nThe Singapore government implemented all 16 recommendations, including:\n\n- **National Cybersecurity Centre** elevation to operational status with sectoral responsibilities.\n- **Internet-isolation policy for public sector**: a controversial mandatory internet-air-gap for the workstations of all 143,000 Singapore public servants. The policy went into effect in stages from 2017–2019 and remains in place at the time of writing — Singapore's distinctive response to civil-service cyber-risk.\n- **Mandatory cyber-hygiene baselines** for healthcare operators with patient-record access.\n\n## Why it matters\n\nSingHealth is the **canonical case for state cyberespionage against a national healthcare system targeting a head of government**. It established:\n\n- That **outpatient medication records** function as an intelligence-collection target — they reveal medical conditions that may affect a leader's decision-making, succession planning, or vulnerability to influence.\n- That **internet-isolation for public-sector workstations** is a viable national policy response when conventional defences fail. Singapore's air-gap policy remains the most visible structural response to a single breach in any G20-equivalent jurisdiction.\n- That **public, judge-led inquiries** with named personnel can co-exist with sensitive state-attribution issues. The COI made detailed technical failures public without forcing the government to formally name a state actor.\n\nThe SingHealth case is required reading in healthcare cybersecurity and remains the most-cited Asian state cyber-incident reference.",
+      "timeline": [
+        {
+          "date": "2017-08",
+          "event": "Initial intrusion into SingHealth's Integrated Health Information Systems (IHiS) network via a compromised end-user workstation."
+        },
+        {
+          "date": "2017-12 / ",
+          "event": "Operators conduct reconnaissance, harvest credentials, and identify the Sunrise Clinical Manager (SCM) database used to store outpatient electronic medical records."
+        },
+        {
+          "date": "2018-06-27",
+          "event": "Operators begin querying the SCM database, focusing on the Prime Minister's medical record. Multiple targeted queries for PM Lee Hsien Loong's data are recovered from logs."
+        },
+        {
+          "date": "2018-07-04",
+          "event": "IHiS database administrator detects unusual queries and disables the compromised account."
+        },
+        {
+          "date": "2018-07-10",
+          "event": "IHiS confirms that data has been exfiltrated."
+        },
+        {
+          "date": "2018-07-20",
+          "event": "Ministry of Health publicly discloses the breach affecting 1.5 million patients, including PM Lee."
+        },
+        {
+          "date": "2018-07-24",
+          "event": "Singapore convenes a Committee of Inquiry (COI), chaired by retired senior judge Richard Magnus."
+        },
+        {
+          "date": "2019-01-10",
+          "event": "COI publishes 454-page final report identifying systemic failures and recommending personnel and process reforms."
+        },
+        {
+          "date": "2019-01-15",
+          "event": "IHiS fined SGD $750,000 and SingHealth SGD $250,000 by the Personal Data Protection Commission (PDPC) — at the time the largest PDPC fines on record."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Violation de données SingHealth",
+      "summary": "Des acteurs attribués à l'État chinois ont exfiltré les données personnelles et les dossiers de médication ambulatoire de 1,5 million de patients de SingHealth — dont le Premier ministre Lee Hsien Loong — dans le plus grave incident cyber de Singapour.",
+      "body": "Le **20 juillet 2018**, le ministère de la Santé de Singapour a révélé publiquement qu'un acteur « **avancé, sophistiqué et très délibéré** » avait exfiltré les données personnelles et les dossiers de médication ambulatoire de **1,5 million de patients de SingHealth**, avec une attention particulière portée aux dossiers médicaux du **Premier ministre Lee Hsien Loong**. Ce fut, et cela demeure, **le plus grave incident cyber de Singapour**.\n\n## Ce qui s'est passé\n\nL'intrusion a débuté en **août 2017** avec la compromission d'un poste de travail d'utilisateur final chez le prestataire de services informatiques de SingHealth, **Integrated Health Information Systems (IHiS)**. À partir de ce point d'ancrage, les opérateurs ont passé **onze mois** à cartographier l'environnement et à récolter des identifiants, avec pour objectif d'accéder à **Sunrise Clinical Manager (SCM)** — le système de dossiers médicaux électroniques contenant les données ambulatoires.\n\nLa **Committee of Inquiry** (COI) post-incident a reconstitué l'opération en détail :\n\n- Les opérateurs étaient **sélectifs et ciblés** plutôt qu'opportunistes. Ils cherchaient spécifiquement à accéder aux dossiers du PM Lee et à ceux d'autres hauts responsables.\n- Ils ont fait preuve d'un **savoir-faire avancé** : personnalisation d'outils, préparation minutieuse des identifiants, nettoyage anti-forensique et reconnaissance suggérant une connaissance préalable de l'environnement informatique de santé de Singapour.\n- De multiples requêtes contre la base de données SCM portant sur les **dossiers ambulatoires du PM Lee** ont été retrouvées dans les journaux de la base de données.\n\nUn **administrateur de base de données** d'IHiS a remarqué des schémas de requêtes inhabituels le **4 juillet 2018** et a désactivé le compte compromis, mettant fin à l'exfiltration active. Les données quittaient le réseau depuis au moins une semaine à ce moment-là.\n\n## Impact\n\n- **1,5 million de patients de SingHealth** ont eu leurs données personnelles exposées : numéros NRIC, noms, adresses, sexe, origine ethnique, dates de naissance.\n- **160 000 patients** ont en outre eu leurs dossiers de délivrance de médicaments ambulatoires exfiltrés — révélant les diagnostics de toute affection traitée par médicament sur ordonnance.\n- **Le PM Lee Hsien Loong** personnellement ciblé ; ses dossiers figuraient parmi ceux dont l'accès a été confirmé.\n- **Amendes de la PDPC** en janvier 2019 : 750 000 SGD pour IHiS, 250 000 SGD pour SingHealth — les plus fortes amendes de protection des données jamais infligées à Singapour à l'époque.\n\nLe cadrage du gouvernement singapourien fut délibérément mesuré : **« un acteur lié à un État »** a été attribué publiquement, mais aucun pays spécifique n'a été nommé dans le rapport officiel de la COI. Les analyses sectorielles (Symantec, FireEye) ont rattaché l'opération au groupe d'acteurs **Whitefly**, lié par ailleurs aux intérêts de l'État chinois, bien que le gouvernement singapourien n'ait ni confirmé ni démenti publiquement cette attribution.\n\n## La Committee of Inquiry\n\nLe processus de la COI — présidé par le juge senior à la retraite **Richard Magnus** — était inhabituel par son ampleur et sa transparence pour un incident cyber étatique :\n\n- **Rapport public de 454 pages** publié le 10 janvier 2019.\n- **Audiences publiques** où des personnels nommés d'IHiS et de SingHealth ont témoigné des défaillances techniques.\n- **Personnels spécifiques sanctionnés** : les agents d'IHiS qui avaient omis de remonter les alertes ont été nommés et sanctionnés. Les dirigeants seniors de SingHealth et d'IHiS ont été mis en cause mais non sanctionnés financièrement à titre personnel.\n- **16 recommandations** couvrant des réformes techniques, opérationnelles et de gouvernance.\n\nLe gouvernement singapourien a mis en œuvre l'ensemble des 16 recommandations, notamment :\n\n- L'élévation du **National Cybersecurity Centre** au statut opérationnel avec des responsabilités sectorielles.\n- Une **politique d'isolement d'Internet pour le secteur public** : un cloisonnement obligatoire et controversé d'Internet par air-gap pour les postes de travail des 143 000 fonctionnaires singapouriens. La politique est entrée en vigueur par étapes de 2017 à 2019 et reste en place à l'heure où ces lignes sont écrites — la réponse singapourienne distinctive au cyber-risque de la fonction publique.\n- Des **socles d'hygiène cyber obligatoires** pour les opérateurs de santé disposant d'un accès aux dossiers des patients.\n\n## Pourquoi c'est important\n\nSingHealth est le **cas canonique du cyberespionnage étatique contre un système de santé national ciblant un chef de gouvernement**. Il a établi :\n\n- Que les **dossiers de médication ambulatoire** constituent une cible de collecte de renseignement — ils révèlent des affections médicales susceptibles d'influer sur la prise de décision d'un dirigeant, sa planification de succession ou sa vulnérabilité à l'influence.\n- Que l'**isolement d'Internet pour les postes de travail du secteur public** est une réponse politique nationale viable lorsque les défenses conventionnelles échouent. La politique d'air-gap de Singapour reste la réponse structurelle la plus visible à une violation unique dans toute juridiction de niveau équivalent au G20.\n- Que des **enquêtes publiques menées par des juges** avec des personnels nommés peuvent coexister avec des enjeux sensibles d'attribution étatique. La COI a rendu publiques des défaillances techniques détaillées sans contraindre le gouvernement à nommer formellement un acteur étatique.\n\nL'affaire SingHealth est une lecture incontournable en cybersécurité de la santé et demeure la référence d'incident cyber étatique asiatique la plus citée.",
+      "timeline": [
+        {
+          "date": "2017-08",
+          "event": "Intrusion initiale dans le réseau Integrated Health Information Systems (IHiS) de SingHealth via un poste de travail d'utilisateur final compromis."
+        },
+        {
+          "date": "2017-12 / ",
+          "event": "Les opérateurs mènent une reconnaissance, récoltent des identifiants et identifient la base de données Sunrise Clinical Manager (SCM) utilisée pour stocker les dossiers médicaux électroniques ambulatoires."
+        },
+        {
+          "date": "2018-06-27",
+          "event": "Les opérateurs commencent à interroger la base de données SCM, en se concentrant sur le dossier médical du Premier ministre. De multiples requêtes ciblées sur les données du PM Lee Hsien Loong sont retrouvées dans les journaux."
+        },
+        {
+          "date": "2018-07-04",
+          "event": "Un administrateur de base de données d'IHiS détecte des requêtes inhabituelles et désactive le compte compromis."
+        },
+        {
+          "date": "2018-07-10",
+          "event": "IHiS confirme que des données ont été exfiltrées."
+        },
+        {
+          "date": "2018-07-20",
+          "event": "Le ministère de la Santé révèle publiquement la violation affectant 1,5 million de patients, dont le PM Lee."
+        },
+        {
+          "date": "2018-07-24",
+          "event": "Singapour convoque une Committee of Inquiry (COI), présidée par le juge senior à la retraite Richard Magnus."
+        },
+        {
+          "date": "2019-01-10",
+          "event": "La COI publie un rapport final de 454 pages identifiant des défaillances systémiques et recommandant des réformes du personnel et des processus."
+        },
+        {
+          "date": "2019-01-15",
+          "event": "IHiS condamné à une amende de 750 000 SGD et SingHealth de 250 000 SGD par la Personal Data Protection Commission (PDPC) — à l'époque les plus fortes amendes jamais infligées par la PDPC."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2018-07-20T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:25:59.744Z",
+  "updatedAt": "2026-11-28T06:02:32.907Z"
 }

@@ -1,145 +1,75 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2025-01582",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2025-01582",
   "state": "published",
-  "lang": "en",
-  "title": "Leak at APRS (via Itelis)",
-  "summary": "APRS members were exposed in the November 2025 breach of Itelis, AXA's third-party optical-care platform, after an attacker posed as a partner optician; leaked data included names, dates of birth, social security numbers, optical reimbursement records and vision-correction details.",
-  "dates": {
-    "disclosed": "2025-11-24",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2025-11-24T12:00:00.000Z",
-    "updated": "2026-11-28T10:30:49.627Z"
+  "source": {
+    "key": "cb:aprs-2025-11-24-blf",
+    "hash": "251a5c4c73caff50aeba0782df4c4e60e923d89f2e24703c8bd7803b9796c8f2"
   },
-  "claim": null,
+  "eventKey": "chain:itelis-2025-11-25-blf",
+  "disclosedOn": "2025-11-24",
   "classification": {
-    "vector": "supply-chain",
+    "confidence": "reported",
     "impact": "data-theft",
-    "motive": "unknown",
+    "vector": "supply-chain",
+    "responseStatus": "contained",
     "causes": [
       "ICE-401"
-    ],
-    "confidence": "reported",
-    "actorType": "unknown",
-    "responseStatus": "contained"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2.3,
-    "base": 2.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 2.1,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "O",
-      "SP": "C"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:3/OB:L/OS:U/SB:U/SS:U/H:P-PRI3/AS:R/AC:O/SP:C"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "financial",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "FR"
+  ],
   "victim": {
-    "id": "ORG-02706",
     "name": "APRS",
-    "slug": "aprs",
-    "sectors": [
-      "healthcare"
-    ],
-    "naics": [
-      "62"
-    ],
-    "countries": [
-      "FR"
-    ],
-    "sameEvent": [
-      "INC-2025-01586",
-      "INC-2025-01587",
-      "INC-2025-01590",
-      "INC-2025-01601"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 53.3731,
+      "lng": 19.5441,
+      "city": "APRS S.A., Nielbark"
+    }
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [
+  "parties": [
     {
-      "id": "ORG-02714",
+      "role": "victim",
+      "ref": "ORG-02706",
+      "name": "APRS"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-02714",
       "name": "Itelis",
-      "slug": "itelis"
+      "enriched": true
     }
   ],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [
-      "INC-2025-01590"
-    ],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2025-01590",
+      "createdAt": "2026-11-28T01:46:06.706Z"
+    }
+  ],
+  "crosswalk": {
+    "cyberbreaches": "aprs-2025-11-24-blf"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [],
   "references": [
     "https://frenchbreaches.com/alertes/itelis-impactant-aprs-axa-malakoff-humanis-ag2r--b73e8c179406",
     "https://next.ink/brief_article/fuite-de-donnees-personnelles-chez-itelis-axa-nom-dossier-correction-numero-secu/",
     "https://www.stroople.com/data-breach-observatory/data-breach-itelis-november-2025/",
     "https://www.acuite.fr/actualite/ocam/323834/la-plateforme-de-soins-itelis-victime-dune-cyberattaque-concernant-des-donnees"
   ],
-  "crosswalk": {
-    "cyberbreaches": "aprs-2025-11-24-blf"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Leak at APRS (via Itelis)",
+      "summary": "APRS members were exposed in the November 2025 breach of Itelis, AXA's third-party optical-care platform, after an attacker posed as a partner optician; leaked data included names, dates of birth, social security numbers, optical reimbursement records and vision-correction details."
+    },
+    "fr": {
+      "title": "Fuite chez APRS (via Itelis)",
+      "summary": "Les adhérents d'APRS ont été touchés par la fuite de novembre 2025 chez Itelis, la plateforme de soins optiques tierce d'AXA, après qu'un attaquant s'est fait passer pour un opticien partenaire ; les données exposées comprenaient nom, date de naissance, numéro de sécurité sociale, dossiers de remboursement optique et données de correction visuelle."
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2025-11-24T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:00.435Z",
+  "updatedAt": "2026-11-28T10:30:49.627Z"
 }

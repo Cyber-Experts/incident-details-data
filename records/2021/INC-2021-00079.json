@@ -1,165 +1,130 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2021-00079",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2021-00079",
   "state": "published",
-  "lang": "en",
-  "title": "Lazio Region ransomware attack",
-  "summary": "A RansomEXX ransomware attack encrypted the datacenter of Italy's Lazio Region, knocking the COVID-19 vaccination booking portal offline for days and triggering a domestic terrorism investigation.",
-  "dates": {
-    "disclosed": "2021-08-01",
-    "occurred": "2021-07-31",
-    "confirmed": null,
-    "published": "2021-08-01T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:07.908Z"
+  "source": {
+    "key": "cb:lazio-region-2021",
+    "hash": "278bd5109627a7a58e0353dc296dd1589e4011447225d112a51d22041c2c9ae2"
   },
-  "claim": null,
+  "disclosedOn": "2021-08-01",
+  "occurredOn": "2021-07-31",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "criminal",
-    "responseStatus": "resolved"
+    "responseStatus": "resolved",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.1,
-    "base": 1.2,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:1/OB:L/OS:U/SB:U/SS:U/H:P-PRI1/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "public-administration",
+    "healthcare"
+  ],
+  "countries": [
+    "IT"
+  ],
+  "tags": [
+    "ransomware",
+    "ransomexx",
+    "critical-infrastructure",
+    "covid-19",
+    "public-sector"
+  ],
   "victim": {
-    "id": "ORG-00785",
     "name": "Regione Lazio",
-    "slug": "regione-lazio",
-    "sectors": [
-      "public-administration",
-      "healthcare"
-    ],
-    "naics": [
-      "92",
-      "62"
-    ],
-    "countries": [
-      "IT"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 41.9028,
+      "lng": 12.4964,
+      "city": "Rome"
+    }
   },
-  "actors": [
+  "actorNames": [
+    "RansomEXX"
+  ],
+  "parties": [
     {
-      "id": "ACT-00108",
-      "name": "RansomEXX",
-      "slug": "ransomexx",
-      "aliases": [
-        "Defray777"
-      ]
+      "role": "victim",
+      "ref": "ORG-00785",
+      "name": "Regione Lazio"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00108",
+      "name": "RansomEXX"
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "lazio-region-2021"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2021-07-31",
-      "event": "Overnight between 31 July and 1 August, attackers deploy RansomEXX against the Lazio Region's datacenter."
-    },
-    {
-      "date": "2021-08-01",
-      "event": "Region IT systems are encrypted; the COVID-19 vaccination booking portal goes offline, halting new appointments."
-    },
-    {
-      "date": "2021-08-02",
-      "event": "Italian authorities open a domestic terrorism investigation; the region declines to pay any ransom."
-    },
-    {
-      "date": "2021-08-03",
-      "event": "Officials state vaccination booking services will be restored within 72 hours."
-    },
-    {
-      "date": "2021-08-05",
-      "event": "A temporary vaccination booking website comes online while restoration continues."
-    },
-    {
-      "date": "2021-08-09",
-      "event": "Services are progressively restored from backups that were not encrypted by the attackers."
-    }
-  ],
   "references": [
     "https://www.bleepingcomputer.com/news/security/ransomware-attack-hits-italys-lazio-region-affects-covid-19-site/",
     "https://www.aha.org/hc3-analyst-note/2021-08-06-hc3-tlp-white-analyst-note-ransomware-attack-covid-19-vaccination",
     "https://www.msspalert.com/news/ransomexx-hits-italy",
     "https://www.hhs.gov/sites/default/files/lazio-ransomware-attack.pdf"
   ],
-  "crosswalk": {
-    "cyberbreaches": "lazio-region-2021"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "Lazio Region ransomware attack",
+      "summary": "A RansomEXX ransomware attack encrypted the datacenter of Italy's Lazio Region, knocking the COVID-19 vaccination booking portal offline for days and triggering a domestic terrorism investigation.",
+      "body": "In the early hours of **1 August 2021**, the **Lazio Region** — the Italian administrative region surrounding Rome and home to nearly six million people — suffered a **RansomEXX ransomware attack** that encrypted its central datacenter and knocked critical public services offline, most visibly the region's **COVID-19 vaccination booking portal**. It was one of the most disruptive public-sector cyberattacks in Italian history.\n\n## What happened\n\nOvernight between **31 July and 1 August 2021**, attackers deployed the **RansomEXX** ransomware against the Lazio Region's IT infrastructure, encrypting \"almost every file in the datacenter,\" according to officials. The attack disabled the systems that citizens used to **book COVID-19 vaccination appointments**, suspending all new bookings at the height of Italy's vaccination campaign.\n\nWhile most reporting attributed the attack to **RansomEXX**, at least one Italian security researcher claimed evidence linking it to **LockBit 2.0** affiliates as well — a reminder that ransomware operations frequently overlap. Regional president Nicola Zingaretti described the perpetrators as operating \"from a foreign country,\" and Italian prosecutors opened a **terrorism investigation**, with the FBI and Interpol assisting.\n\n## Impact\n\n- New **COVID-19 vaccine bookings were suspended for several days**; appointments already scheduled were honoured, but the disruption hit during a critical public-health window.\n- A range of regional administrative IT services were rendered unavailable while the datacenter was rebuilt.\n- The region stated that **no sensitive personal data was exfiltrated**, distinguishing this from double-extortion incidents.\n- A **temporary booking website** was stood up by 5 August, with broader restoration progressing the following week.\n\n## Recovery and controversy\n\nCrucially, the region was able to **restore systems from backups that the attackers had not encrypted**. This generated public controversy: officials had initially implied the backups were also encrypted, prompting speculation — never substantiated — that a ransom had been secretly paid. The region maintained it **did not pay**, and no evidence emerged to the contrary.\n\n## Why it matters\n\nThe Lazio attack demonstrated how ransomware against **regional government** can directly threaten **public health and safety**, not merely data confidentiality. By striking the vaccination booking system during a pandemic, the attackers turned an IT outage into a civil-protection emergency, justifying the extraordinary step of a terrorism investigation. The incident reinforced two lessons for the public sector: that **offline, tested backups** are the single most important ransomware control, and that critical citizen-facing services require resilient architectures capable of failing over quickly under attack.",
+      "timeline": [
+        {
+          "date": "2021-07-31",
+          "event": "Overnight between 31 July and 1 August, attackers deploy RansomEXX against the Lazio Region's datacenter."
+        },
+        {
+          "date": "2021-08-01",
+          "event": "Region IT systems are encrypted; the COVID-19 vaccination booking portal goes offline, halting new appointments."
+        },
+        {
+          "date": "2021-08-02",
+          "event": "Italian authorities open a domestic terrorism investigation; the region declines to pay any ransom."
+        },
+        {
+          "date": "2021-08-03",
+          "event": "Officials state vaccination booking services will be restored within 72 hours."
+        },
+        {
+          "date": "2021-08-05",
+          "event": "A temporary vaccination booking website comes online while restoration continues."
+        },
+        {
+          "date": "2021-08-09",
+          "event": "Services are progressively restored from backups that were not encrypted by the attackers."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel de la région du Latium",
+      "summary": "Une attaque par le rançongiciel RansomEXX a chiffré le centre de données de la région italienne du Latium, mettant hors ligne pendant plusieurs jours le portail de réservation de vaccination COVID-19 et déclenchant une enquête antiterroriste.",
+      "body": "Aux premières heures du **1er août 2021**, la **région du Latium** (Regione Lazio) — la région administrative italienne entourant Rome et abritant près de six millions d'habitants — a subi une **attaque par le rançongiciel RansomEXX** qui a chiffré son centre de données central et mis hors ligne des services publics critiques, au premier rang desquels le **portail de réservation de vaccination COVID-19** de la région. Il s'agit de l'une des cyberattaques les plus perturbatrices du secteur public de l'histoire italienne.\n\n## Ce qui s'est passé\n\nDans la nuit du **31 juillet au 1er août 2021**, les attaquants ont déployé le rançongiciel **RansomEXX** contre l'infrastructure informatique de la région du Latium, chiffrant « presque tous les fichiers du centre de données », selon les responsables. L'attaque a désactivé les systèmes utilisés par les citoyens pour **réserver des rendez-vous de vaccination COVID-19**, suspendant toutes les nouvelles réservations au plus fort de la campagne de vaccination italienne.\n\nSi la plupart des médias ont attribué l'attaque à **RansomEXX**, au moins un chercheur en sécurité italien a affirmé disposer de preuves la reliant également à des affiliés de **LockBit 2.0** — un rappel du fait que les opérations de rançongiciel se recoupent fréquemment. Le président de la région, Nicola Zingaretti, a décrit les auteurs comme opérant « depuis un pays étranger », et le parquet italien a ouvert une **enquête antiterroriste**, avec l'assistance du FBI et d'Interpol.\n\n## Impact\n\n- Les **nouvelles réservations de vaccin COVID-19 ont été suspendues pendant plusieurs jours** ; les rendez-vous déjà programmés ont été honorés, mais la perturbation est survenue durant une période critique de santé publique.\n- Toute une série de services informatiques administratifs régionaux ont été rendus indisponibles pendant la reconstruction du centre de données.\n- La région a déclaré qu'**aucune donnée personnelle sensible n'avait été exfiltrée**, distinguant cet incident des attaques à double extorsion.\n- Un **site temporaire de réservation** a été mis en place dès le 5 août, la restauration plus large progressant la semaine suivante.\n\n## Rétablissement et controverse\n\nDe manière cruciale, la région a pu **restaurer ses systèmes à partir de sauvegardes que les attaquants n'avaient pas chiffrées**. Cela a suscité une controverse publique : les responsables avaient initialement laissé entendre que les sauvegardes étaient elles aussi chiffrées, alimentant des spéculations — jamais étayées — selon lesquelles une rançon aurait été secrètement payée. La région a maintenu qu'elle **n'avait pas payé**, et aucune preuve du contraire n'a été établie.\n\n## Pourquoi c'est important\n\nL'attaque du Latium a démontré comment un rançongiciel visant un **gouvernement régional** peut menacer directement la **santé et la sécurité publiques**, et non seulement la confidentialité des données. En frappant le système de réservation de vaccination en pleine pandémie, les attaquants ont transformé une panne informatique en une urgence de protection civile, justifiant la mesure exceptionnelle d'une enquête antiterroriste. L'incident a renforcé deux leçons pour le secteur public : les **sauvegardes hors ligne et testées** constituent le contrôle anti-rançongiciel le plus important, et les services critiques destinés aux citoyens nécessitent des architectures résilientes capables de basculer rapidement en cas d'attaque.",
+      "timeline": [
+        {
+          "date": "2021-07-31",
+          "event": "Dans la nuit du 31 juillet au 1er août, les attaquants déploient RansomEXX contre le centre de données de la région du Latium."
+        },
+        {
+          "date": "2021-08-01",
+          "event": "Les systèmes informatiques régionaux sont chiffrés ; le portail de réservation de vaccination COVID-19 est mis hors ligne, interrompant les nouveaux rendez-vous."
+        },
+        {
+          "date": "2021-08-02",
+          "event": "Les autorités italiennes ouvrent une enquête antiterroriste ; la région refuse de payer toute rançon."
+        },
+        {
+          "date": "2021-08-03",
+          "event": "Les responsables annoncent que les services de réservation de vaccination seront rétablis sous 72 heures."
+        },
+        {
+          "date": "2021-08-05",
+          "event": "Un site temporaire de réservation de vaccination est mis en ligne pendant que la restauration se poursuit."
+        },
+        {
+          "date": "2021-08-09",
+          "event": "Les services sont progressivement rétablis à partir de sauvegardes qui n'avaient pas été chiffrées par les attaquants."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2021-08-01T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:07.051Z",
+  "updatedAt": "2026-11-30T20:59:07.908Z"
 }

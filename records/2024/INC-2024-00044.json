@@ -1,188 +1,77 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2024-00044",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2024-00044",
   "state": "published",
-  "lang": "en",
-  "title": "Snowflake customer-account credential-stuffing campaign (UNC5537, 2024)",
-  "summary": "A threat cluster tracked as UNC5537 / ShinyHunters used credentials harvested by infostealer malware to log into ~160 Snowflake customer tenants that lacked MFA. Victims included AT&T, Ticketmaster, Santander, LendingTree, Advance Auto Parts, Neiman Marcus, and Bausch Health. Ticketmaster alone exposed data for ~560 million users.",
-  "dates": {
-    "disclosed": "2024-05-30",
-    "occurred": "2024-04-01",
-    "confirmed": null,
-    "published": "2024-05-30T12:00:00.000Z",
-    "updated": "2026-12-02T16:11:57.736Z"
+  "source": {
+    "key": "cb:snowflake-shinyhunters-2024",
+    "hash": "ff9d0f91eff34b1f39ad9ed89e995dd1003582191ac83ad78bcab1facb6335f5"
   },
-  "claim": null,
+  "eventKey": "chain:snowflake-shinyhunters-2024",
+  "disclosedOn": "2024-05-30",
+  "occurredOn": "2024-04-01",
   "classification": {
-    "vector": "credential-abuse",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "unknown",
+    "impact": "data-theft",
+    "vector": "credential-abuse",
     "responseStatus": "contained"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 6.5,
-    "base": 6.5,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 4.5,
-      "organisations": 3.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 2
-      },
-      {
-        "party": "organisations",
-        "kind": "TRU",
-        "severity": 2
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U",
-      "CO": "8",
-      "SP": "O"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:X/PS:2/OB:V/OS:2/SB:N/SS:0/H:P-PRI2+O-TRU2/AS:C/AC:U/CO:8/SP:O"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "special",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-01046",
-    "name": "Snowflake customer tenants",
-    "slug": "snowflake-customer-tenants",
-    "sectors": [
-      "information",
-      "finance",
-      "retail"
-    ],
-    "naics": [
-      "51",
-      "52",
-      "44-45"
-    ],
-    "countries": [
-      "US",
-      "ES",
-      "CL",
-      "UY"
-    ],
-    "sameEvent": [
-      "INC-2024-00029",
-      "INC-2024-00048",
-      "INC-2024-00067",
-      "INC-2024-07815",
-      "INC-2024-07819",
-      "INC-2024-07820",
-      "INC-2024-07821"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00173",
-      "name": "ShinyHunters",
-      "slug": "shinyhunters",
-      "externalIds": {
-        "misp": "d4fd0a30-15d4-4dfd-bf98-beff5fe34c33",
-        "mitre": "G1057",
-        "malpedia": "ShinyHunters"
-      }
-    },
-    {
-      "id": "ACT-00174",
-      "name": "UNC5537",
-      "slug": "unc5537",
-      "externalIds": {
-        "misp": "b8c6da46-4c9a-4075-b9f3-3b5ef7bd3534",
-        "malpedia": "UNC5537"
-      }
-    }
+  "sectors": [
+    "information",
+    "finance",
+    "retail"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": "origin",
-    "origins": [],
-    "downstream": [
-      "INC-2024-07821",
-      "INC-2024-00067",
-      "INC-2024-07820",
-      "INC-2024-07819",
-      "INC-2024-00048",
-      "INC-2024-07815",
-      "INC-2024-00029"
-    ],
-    "downstreamTotal": 7,
-    "affected": []
-  },
-  "impact": {
+  "countries": [
+    "US",
+    "ES",
+    "CL",
+    "UY"
+  ],
+  "tags": [
+    "credential-stuffing",
+    "shinyhunters",
+    "unc5537",
+    "infostealer",
+    "no-mfa",
+    "saas",
+    "snowflake",
+    "extortion"
+  ],
+  "figures": {
     "recordsAffected": 560000000,
-    "peopleAffected": 560000000,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "peopleAffected": 560000000
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:X/PS:2/OB:V/OS:2/SB:N/SS:0/H:P-PRI2+O-TRU2",
+  "victim": {
+    "name": "Snowflake customer tenants",
+    "hq": {
+      "lat": 37.4419,
+      "lng": -122.143,
+      "city": "Bozeman, Montana (Snowflake) / global customer base"
+    }
+  },
+  "actorNames": [
+    "ShinyHunters",
+    "UNC5537"
+  ],
+  "parties": [
     {
-      "date": "2024-04",
-      "event": "UNC5537 begins systematically logging into Snowflake customer tenants using credentials harvested by infostealer malware on contractor and employee endpoints. Tenants without enforced MFA are easy targets."
+      "role": "victim",
+      "ref": "ORG-01046",
+      "name": "Snowflake customer tenants"
     },
     {
-      "date": "2024-05-30",
-      "event": "Santander confirms a breach of staff and 30 million customers across Spain, Chile, and Uruguay; ShinyHunters takes credit."
+      "role": "actor",
+      "ref": "ACT-00173",
+      "name": "ShinyHunters"
     },
     {
-      "date": "2024-05-31",
-      "event": "Ticketmaster/Live Nation confirms a breach affecting ~560 million users via Snowflake."
-    },
-    {
-      "date": "2024-06-02",
-      "event": "Snowflake states the activity is the result of stolen end-user credentials, not a Snowflake product compromise, but also discloses unauthorised access to a former Snowflake employee's account."
-    },
-    {
-      "date": "2024-06-05",
-      "event": "TechCrunch reports it has seen over 500 stolen Snowflake-customer credentials, including web addresses of the corresponding login pages."
-    },
-    {
-      "date": "2024-06-10",
-      "event": "Mandiant attributes the campaign to UNC5537; affected tenant count grows to approximately 160 organisations."
-    },
-    {
-      "date": "2024-07",
-      "event": "AT&T discloses Snowflake-related exposure of call and text records spanning roughly six months of 2022 for nearly all wireless customers (~110M)."
+      "role": "actor",
+      "ref": "ACT-00174",
+      "name": "UNC5537"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "snowflake-shinyhunters-2024"
+  },
   "references": [
     "https://en.wikipedia.org/wiki/Snowflake_data_breach",
     "https://therecord.media/live-nation-confirms-ticketmaster-breach-snowflake",
@@ -190,20 +79,79 @@
     "https://en.wikipedia.org/wiki/ShinyHunters",
     "https://www.informationweek.com/cyber-resilience/-it-wasn-t-me-snowflake-denies-attack-responsibility-admits-hack-of-former-worker"
   ],
-  "crosswalk": {
-    "cyberbreaches": "snowflake-shinyhunters-2024"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Snowflake customer-account credential-stuffing campaign (UNC5537, 2024)",
+      "summary": "A threat cluster tracked as UNC5537 / ShinyHunters used credentials harvested by infostealer malware to log into ~160 Snowflake customer tenants that lacked MFA. Victims included AT&T, Ticketmaster, Santander, LendingTree, Advance Auto Parts, Neiman Marcus, and Bausch Health. Ticketmaster alone exposed data for ~560 million users.",
+      "body": "Across mid-2024, a single threat cluster tracked variously as **UNC5537** and **ShinyHunters** ran one of the most consequential SaaS-credential campaigns ever publicly documented: roughly **160 Snowflake customer tenants** were logged into using stolen credentials, exposing data on hundreds of millions of consumers across Ticketmaster, Santander, AT&T, LendingTree, Advance Auto Parts, Neiman Marcus, Bausch Health, and others.\n\n## What happened\n\nSnowflake is a cloud data-warehouse platform — most large enterprises store some of their most concentrated analytical data there. UNC5537 did not exploit a Snowflake product vulnerability. Instead, the group:\n\n1. **Harvested credentials at scale** from contractor and employee endpoints already infected with infostealer malware (Lumma, Redline, Vidar, Raccoon).\n2. **Identified Snowflake-tenant logins** in the harvested credential dumps.\n3. **Logged in directly** to tenants that did not enforce MFA on user accounts.\n\nOnce in, the attackers exfiltrated the customer's data tables and used the haul to extort the tenant — first privately, then publicly on extortion forums and ShinyHunters' leak channels.\n\n**Santander** disclosed the breach on **30 May 2024**: staff and **30 million customers** across Spain, Chile, and Uruguay affected. **Ticketmaster/Live Nation** disclosed the next day: data on approximately **560 million users**. AT&T's separately disclosed Snowflake exposure (call/text metadata for ~110M wireless customers across six months of 2022) is also part of this campaign.\n\nSnowflake publicly stated that this was not a product compromise but a **customer-credential** issue — while also disclosing that **a former Snowflake employee's account** had been accessed by attackers, complicating the narrative. The company later moved to **require MFA by default** on customer tenants in response.\n\n## Impact\n\n- Approximately **160 Snowflake customer tenants** breached.\n- **~560 million** Ticketmaster user records exposed.\n- **~30 million** Santander customer records exposed across three countries.\n- **~110 million** AT&T wireless-customer metadata records exposed (separately disclosed).\n- ShinyHunters extorted multiple victims; some paid, some did not.\n\n## Why it matters\n\nUNC5537 demonstrated, at industrial scale, that **the credential layer is the new perimeter for SaaS data warehouses** — and that a customer's failure to enforce MFA can compromise hundreds of millions of consumers downstream. Snowflake's subsequent decision to **enforce MFA by default** is now widely regarded as the post-incident standard for SaaS platforms holding concentrated customer data.",
+      "timeline": [
+        {
+          "date": "2024-04",
+          "event": "UNC5537 begins systematically logging into Snowflake customer tenants using credentials harvested by infostealer malware on contractor and employee endpoints. Tenants without enforced MFA are easy targets."
+        },
+        {
+          "date": "2024-05-30",
+          "event": "Santander confirms a breach of staff and 30 million customers across Spain, Chile, and Uruguay; ShinyHunters takes credit."
+        },
+        {
+          "date": "2024-05-31",
+          "event": "Ticketmaster/Live Nation confirms a breach affecting ~560 million users via Snowflake."
+        },
+        {
+          "date": "2024-06-02",
+          "event": "Snowflake states the activity is the result of stolen end-user credentials, not a Snowflake product compromise, but also discloses unauthorised access to a former Snowflake employee's account."
+        },
+        {
+          "date": "2024-06-05",
+          "event": "TechCrunch reports it has seen over 500 stolen Snowflake-customer credentials, including web addresses of the corresponding login pages."
+        },
+        {
+          "date": "2024-06-10",
+          "event": "Mandiant attributes the campaign to UNC5537; affected tenant count grows to approximately 160 organisations."
+        },
+        {
+          "date": "2024-07",
+          "event": "AT&T discloses Snowflake-related exposure of call and text records spanning roughly six months of 2022 for nearly all wireless customers (~110M)."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Campagne de credential-stuffing contre les comptes clients Snowflake (UNC5537, 2024)",
+      "summary": "Un cluster malveillant suivi sous le nom d'UNC5537 / ShinyHunters a utilisé des identifiants collectés par des logiciels infostealers pour se connecter à environ 160 tenants clients Snowflake dépourvus de MFA. Parmi les victimes : AT&T, Ticketmaster, Santander, LendingTree, Advance Auto Parts, Neiman Marcus et Bausch Health. Ticketmaster à elle seule a exposé les données d'environ 560 millions d'utilisateurs.",
+      "body": "Au cours de la mi-2024, un seul cluster malveillant suivi sous les noms d'**UNC5537** et de **ShinyHunters** a mené l'une des campagnes d'identifiants SaaS les plus lourdes de conséquences jamais documentées publiquement : environ **160 tenants clients de Snowflake** ont été utilisés via des identifiants dérobés, exposant les données de centaines de millions de consommateurs chez Ticketmaster, Santander, AT&T, LendingTree, Advance Auto Parts, Neiman Marcus, Bausch Health, et d'autres.\n\n## Ce qui s'est passé\n\nSnowflake est une plateforme d'entrepôt de données cloud — la plupart des grandes entreprises y stockent une partie de leurs données analytiques les plus concentrées. UNC5537 n'a pas exploité de vulnérabilité du produit Snowflake. Au lieu de cela, le groupe a :\n\n1. **Collecté des identifiants à grande échelle** sur des terminaux de contractants et d'employés déjà infectés par des logiciels infostealers (Lumma, Redline, Vidar, Raccoon).\n2. **Identifié des connexions de tenants Snowflake** dans les lots d'identifiants collectés.\n3. **Connecté directement** aux tenants qui n'imposaient pas la MFA sur les comptes utilisateurs.\n\nUne fois à l'intérieur, les attaquants ont exfiltré les tables de données du client et ont utilisé le butin pour extorquer le tenant — d'abord en privé, puis publiquement sur les forums d'extorsion et les canaux de fuite de ShinyHunters.\n\n**Santander** a divulgué la brèche le **30 mai 2024** : personnel et **30 millions de clients** en Espagne, au Chili et en Uruguay touchés. **Ticketmaster/Live Nation** a divulgué le lendemain : données d'environ **560 millions d'utilisateurs**. L'exposition Snowflake d'AT&T, divulguée séparément (métadonnées d'appels/SMS pour ~110 M de clients mobiles sur six mois de 2022), fait également partie de cette campagne.\n\nSnowflake a publiquement déclaré qu'il ne s'agissait pas d'une compromission du produit mais d'un problème d'**identifiants clients** — tout en divulguant également que **le compte d'un ancien employé de Snowflake** avait été accédé par des attaquants, ce qui complique le récit. L'entreprise a par la suite décidé d'**exiger la MFA par défaut** sur les tenants clients en réponse.\n\n## Impact\n\n- Environ **160 tenants clients de Snowflake** compromis.\n- **~560 millions** d'enregistrements d'utilisateurs Ticketmaster exposés.\n- **~30 millions** d'enregistrements clients Santander exposés dans trois pays.\n- **~110 millions** d'enregistrements de métadonnées de clients mobiles AT&T exposés (divulgués séparément).\n- ShinyHunters a extorqué plusieurs victimes ; certaines ont payé, d'autres non.\n\n## Pourquoi cela compte\n\nUNC5537 a démontré, à l'échelle industrielle, que **la couche d'identifiants est le nouveau périmètre des entrepôts de données SaaS** — et que le défaut d'imposition de la MFA par un client peut compromettre des centaines de millions de consommateurs en aval. La décision subséquente de Snowflake d'**imposer la MFA par défaut** est désormais largement considérée comme le standard post-incident pour les plateformes SaaS détenant des données clients concentrées.",
+      "timeline": [
+        {
+          "date": "2024-04",
+          "event": "UNC5537 commence à se connecter systématiquement aux tenants clients de Snowflake en utilisant des identifiants collectés par des logiciels infostealers sur des terminaux de contractants et d'employés. Les tenants sans MFA imposée sont des cibles faciles."
+        },
+        {
+          "date": "2024-05-30",
+          "event": "Santander confirme une brèche touchant son personnel et 30 millions de clients en Espagne, au Chili et en Uruguay ; ShinyHunters revendique."
+        },
+        {
+          "date": "2024-05-31",
+          "event": "Ticketmaster/Live Nation confirme une brèche affectant environ 560 millions d'utilisateurs via Snowflake."
+        },
+        {
+          "date": "2024-06-02",
+          "event": "Snowflake déclare que l'activité résulte d'identifiants utilisateurs dérobés, et non d'une compromission du produit Snowflake, mais divulgue également un accès non autorisé au compte d'un ancien employé de Snowflake."
+        },
+        {
+          "date": "2024-06-05",
+          "event": "TechCrunch rapporte avoir vu plus de 500 identifiants de clients Snowflake dérobés, y compris les adresses web des pages de connexion correspondantes."
+        },
+        {
+          "date": "2024-06-10",
+          "event": "Mandiant attribue la campagne à UNC5537 ; le nombre de tenants touchés atteint environ 160 organisations."
+        },
+        {
+          "date": "2024-07",
+          "event": "AT&T divulgue une exposition liée à Snowflake portant sur des enregistrements d'appels et de SMS couvrant environ six mois de 2022 pour la quasi-totalité de ses clients mobiles (~110 M)."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2024-05-30T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:13.003Z",
+  "updatedAt": "2026-12-02T16:11:57.736Z"
 }

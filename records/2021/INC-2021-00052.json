@@ -1,178 +1,145 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2021-00052",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2021-00052",
   "state": "published",
-  "lang": "en",
-  "title": "Colonial Pipeline ransomware (DarkSide)",
-  "summary": "A reused VPN password let DarkSide encrypt Colonial Pipeline's billing systems. The operator shut down 5,500 miles of fuel pipeline for six days, paid $4.4M, and triggered a federal emergency.",
-  "dates": {
-    "disclosed": "2021-05-07",
-    "occurred": "2021-04-29",
-    "confirmed": null,
-    "published": "2021-05-07T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:06.879Z"
+  "source": {
+    "key": "cb:colonial-pipeline-2021",
+    "hash": "94e2a95a6e470bbcb76a6da5314749727f9d5786e46ce1a69e325cdf78e75364"
   },
-  "claim": null,
+  "disclosedOn": "2021-05-07",
+  "occurredOn": "2021-04-29",
   "classification": {
-    "vector": "credential-abuse",
-    "impact": "extortion",
-    "motive": "financial",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "criminal",
-    "responseStatus": "resolved"
+    "impact": "extortion",
+    "vector": "credential-abuse",
+    "motive": "financial",
+    "responseStatus": "resolved",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 7.3,
-    "base": 7.3,
-    "level": "high",
-    "unscored": null,
-    "parties": {
-      "people": 2.3,
-      "organisations": 2.1,
-      "society": 5.6
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 2
-      },
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 3
-      },
-      {
-        "party": "society",
-        "kind": "FUN",
-        "severity": 3
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U",
-      "CO": "6",
-      "RN": "P"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:M/PS:2/OB:L/OS:3/SB:H/SS:3/H:P-PRI2+O-FUN3+S-FUN3/AS:C/AC:U/CO:6/RN:P"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "credentials",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00759",
-    "name": "Colonial Pipeline Company",
-    "slug": "colonial-pipeline-company",
-    "sectors": [
-      "utilities",
-      "transportation"
-    ],
-    "naics": [
-      "22",
-      "48-49"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00099",
-      "name": "DarkSide",
-      "slug": "darkside"
-    }
+  "sectors": [
+    "utilities",
+    "transportation"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "ransomware",
+    "darkside",
+    "energy",
+    "pipeline",
+    "vpn"
+  ],
+  "figures": {
     "lossUsd": 4400000,
     "ransomDemandedUsd": 4400000,
     "ransomPaidUsd": 4400000,
     "downtimeHours": 144
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:M/PS:2/OB:L/OS:3/SB:H/SS:3/H:P-PRI2+O-FUN3+S-FUN3",
+  "victim": {
+    "name": "Colonial Pipeline Company",
+    "hq": {
+      "lat": 33.8743,
+      "lng": -84.3905,
+      "city": "Alpharetta, Georgia"
+    }
+  },
+  "actorNames": [
+    "DarkSide"
+  ],
+  "parties": [
     {
-      "date": "2021-04-29",
-      "event": "DarkSide operators authenticate to a legacy Colonial Pipeline VPN account using a reused password. The account had no multi-factor authentication."
+      "role": "victim",
+      "ref": "ORG-00759",
+      "name": "Colonial Pipeline Company"
     },
     {
-      "date": "2021-05-06",
-      "event": "About 100 GB of corporate data is exfiltrated from Colonial's network."
-    },
-    {
-      "date": "2021-05-07",
-      "event": "Ransomware is deployed against billing and operational-support systems. Colonial proactively shuts down the pipeline."
-    },
-    {
-      "date": "2021-05-08",
-      "event": "Colonial pays a 75 BTC ransom (≈$4.4M) for a decryptor that proves too slow to use."
-    },
-    {
-      "date": "2021-05-09",
-      "event": "U.S. Department of Transportation issues a regional emergency declaration covering 17 states."
-    },
-    {
-      "date": "2021-05-12",
-      "event": "Pipeline operations resume after six days of shutdown."
-    },
-    {
-      "date": "2021-06-07",
-      "event": "The DOJ announces the seizure of 63.7 BTC (≈$2.3M) of the ransom payment."
+      "role": "actor",
+      "ref": "ACT-00099",
+      "name": "DarkSide"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "colonial-pipeline-2021"
+  },
   "references": [
     "https://www.cisa.gov/news-events/cybersecurity-advisories/aa21-131a",
     "https://www.justice.gov/opa/pr/department-justice-seizes-23-million-cryptocurrency-paid-ransomware-extortionists-darkside",
     "https://www.bloomberg.com/news/articles/2021-06-04/hackers-breached-colonial-pipeline-using-compromised-password"
   ],
-  "crosswalk": {
-    "cyberbreaches": "colonial-pipeline-2021"
-  },
-  "veris": {
-    "action": [
-      "hacking",
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "Colonial Pipeline ransomware (DarkSide)",
+      "summary": "A reused VPN password let DarkSide encrypt Colonial Pipeline's billing systems. The operator shut down 5,500 miles of fuel pipeline for six days, paid $4.4M, and triggered a federal emergency.",
+      "body": "On **7 May 2021**, the ransomware affiliate group **DarkSide** encrypted the billing systems of **Colonial Pipeline**, which moves roughly **45% of the U.S. East Coast's fuel**. Out of caution, Colonial took down the pipeline itself.\n\n## What happened\n\nThe initial access was unglamorous: a **legacy VPN account, with a reused password, and no multi-factor authentication**. The credential had likely appeared in a prior third-party breach and circulated on criminal markets. DarkSide operators logged in on **29 April**, dwelled for a week, exfiltrated ~100 GB of corporate data, and detonated ransomware on **7 May**.\n\nColonial preemptively shut down the pipeline because its **billing systems** were down — the OT (operational technology) was not directly affected, but the company could not measure or invoice fuel deliveries, so it had no commercial path to keep operating.\n\n## Impact\n\n- **Six-day shutdown** of the 5,500-mile pipeline; widespread fuel shortages and panic-buying across the U.S. Southeast.\n- **U.S. DOT regional emergency declaration** covering 17 states and Washington, D.C.\n- Colonial paid a **75 BTC (≈$4.4 million) ransom**. The decryptor worked but was too slow to be useful; restoration proceeded from backups.\n- The **DOJ subsequently seized 63.7 BTC (≈$2.3 million)** of the payment from a DarkSide-controlled wallet — one of the earliest high-profile ransom clawbacks.\n- DarkSide's operators disbanded the brand within weeks amid attention from U.S. law enforcement; the affiliates and tooling re-emerged as **BlackMatter** and ultimately fed the **ALPHV/BlackCat** ecosystem.\n\n## Why it matters\n\nColonial is the reference case for **cyber attacks on energy infrastructure causing real-world physical disruption**. It catalyzed CISA's mandatory **pipeline cybersecurity directives**, the **TSA Pipeline Security Directives**, executive Order 14028, and a generation of board-level attention to OT/IT segmentation, third-party password hygiene, and the resilience of single-point-of-failure logistics infrastructure.",
+      "timeline": [
+        {
+          "date": "2021-04-29",
+          "event": "DarkSide operators authenticate to a legacy Colonial Pipeline VPN account using a reused password. The account had no multi-factor authentication."
+        },
+        {
+          "date": "2021-05-06",
+          "event": "About 100 GB of corporate data is exfiltrated from Colonial's network."
+        },
+        {
+          "date": "2021-05-07",
+          "event": "Ransomware is deployed against billing and operational-support systems. Colonial proactively shuts down the pipeline."
+        },
+        {
+          "date": "2021-05-08",
+          "event": "Colonial pays a 75 BTC ransom (≈$4.4M) for a decryptor that proves too slow to use."
+        },
+        {
+          "date": "2021-05-09",
+          "event": "U.S. Department of Transportation issues a regional emergency declaration covering 17 states."
+        },
+        {
+          "date": "2021-05-12",
+          "event": "Pipeline operations resume after six days of shutdown."
+        },
+        {
+          "date": "2021-06-07",
+          "event": "The DOJ announces the seizure of 63.7 BTC (≈$2.3M) of the ransom payment."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Rançongiciel Colonial Pipeline (DarkSide)",
+      "summary": "Un mot de passe VPN réutilisé a permis à DarkSide de chiffrer les systèmes de facturation de Colonial Pipeline. L’opérateur a arrêté 5 500 miles de pipeline pendant six jours, payé 4,4 M$, et déclenché une urgence fédérale.",
+      "body": "Le **7 mai 2021**, le groupe affilié de rançongiciels **DarkSide** a chiffré les systèmes de facturation de **Colonial Pipeline**, qui achemine environ **45 % du carburant de la côte Est américaine**. Par précaution, Colonial a aussi arrêté le pipeline lui-même.\n\n## Ce qui s’est passé\n\nL’accès initial était banal : un **ancien compte VPN, avec un mot de passe réutilisé, sans authentification multifacteur**. L’identifiant avait probablement figuré dans une précédente fuite tierce et circulait sur des marchés criminels. Les opérateurs DarkSide se sont connectés le **29 avril**, ont rôdé une semaine, exfiltré environ 100 Go de données et déclenché le rançongiciel le **7 mai**.\n\nColonial a préventivement arrêté le pipeline parce que ses **systèmes de facturation** étaient en panne — l’OT (technologie opérationnelle) n’était pas directement touché, mais l’entreprise ne pouvait plus mesurer ni facturer les livraisons de carburant, donc n’avait plus de moyen commercial de continuer.\n\n## Conséquences\n\n- **Six jours d’arrêt** du pipeline de 5 500 miles ; pénurie généralisée de carburant et achats de panique dans le sud-est des États-Unis.\n- **Déclaration d’urgence régionale du DOT américain** couvrant 17 États et le District de Columbia.\n- Colonial a payé une rançon de **75 BTC (≈ 4,4 M$)**. Le déchiffreur fonctionnait mais était trop lent ; la restauration s’est faite à partir des sauvegardes.\n- Le **DOJ a ensuite saisi 63,7 BTC (≈ 2,3 M$)** du paiement depuis une adresse contrôlée par DarkSide — l’une des premières récupérations de rançon très médiatisées.\n- Les opérateurs DarkSide ont dissous la marque en quelques semaines sous la pression des forces de l’ordre américaines ; les affiliés et outils ont réémergé sous **BlackMatter** puis nourri l’écosystème **ALPHV/BlackCat**.\n\n## Pourquoi c’est important\n\nColonial est le cas de référence pour les **cyberattaques sur les infrastructures énergétiques provoquant une perturbation physique réelle**. L’incident a catalysé les **directives obligatoires de cybersécurité pipeline** de la CISA, les **directives de sécurité pipeline** de la TSA, l’ordre exécutif 14028, et une génération d’attention au niveau des conseils d’administration sur la segmentation OT/IT, l’hygiène des mots de passe des tiers et la résilience d’infrastructures logistiques à point unique de défaillance.",
+      "timeline": [
+        {
+          "date": "2021-04-29",
+          "event": "Les opérateurs DarkSide s’authentifient sur un ancien compte VPN Colonial avec un mot de passe réutilisé. Le compte n’avait pas de MFA."
+        },
+        {
+          "date": "2021-05-06",
+          "event": "Environ 100 Go de données d’entreprise sont exfiltrés du réseau de Colonial."
+        },
+        {
+          "date": "2021-05-07",
+          "event": "Le rançongiciel est déployé sur les systèmes de facturation et d’assistance opérationnelle. Colonial arrête le pipeline par précaution."
+        },
+        {
+          "date": "2021-05-08",
+          "event": "Colonial paie une rançon de 75 BTC (≈ 4,4 M$) pour un déchiffreur qui s’avère trop lent à utiliser."
+        },
+        {
+          "date": "2021-05-09",
+          "event": "Le département américain des Transports émet une déclaration d’urgence régionale couvrant 17 États."
+        },
+        {
+          "date": "2021-05-12",
+          "event": "Les opérations du pipeline reprennent après six jours d’arrêt."
+        },
+        {
+          "date": "2021-06-07",
+          "event": "Le DOJ annonce la saisie de 63,7 BTC (≈ 2,3 M$) du paiement de la rançon."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2021-05-07T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:06.499Z",
+  "updatedAt": "2026-11-30T20:59:06.879Z"
 }

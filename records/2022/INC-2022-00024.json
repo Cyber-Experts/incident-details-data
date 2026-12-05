@@ -1,163 +1,77 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2022-00024",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2022-00024",
   "state": "published",
-  "lang": "en",
-  "title": "Okta Lapsus$ third-party support breach",
-  "summary": "The Lapsus$ extortion group compromised a laptop belonging to a support engineer at Okta subprocessor Sitel, gaining a 25-minute window of access in January 2022 that touched two customer tenants. The breach only became public when Lapsus$ posted screenshots in March.",
-  "dates": {
-    "disclosed": "2022-03-22",
-    "occurred": "2022-01-16",
-    "confirmed": null,
-    "published": "2022-03-22T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:10.521Z"
+  "source": {
+    "key": "cb:okta-lapsus-2022",
+    "hash": "f20309208c5c706b5c901951b0ab03b9a60048cd9e5791aabf644d625d7e84cb"
   },
-  "claim": null,
+  "eventKey": "chain:origin-sitel",
+  "disclosedOn": "2022-03-22",
+  "occurredOn": "2022-01-16",
   "classification": {
+    "confidence": "reported",
     "vector": "social-engineering",
-    "impact": "unknown",
-    "motive": "unknown",
+    "responseStatus": "contained",
     "causes": [
       "ICE-401"
-    ],
-    "confidence": "reported",
-    "actorType": "unknown",
-    "responseStatus": "contained"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 0.5,
-    "base": 0.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "O",
-      "SP": "C"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:L/OS:U/SB:U/SS:U/AS:R/AC:O/SP:C"
-  },
-  "harm": {
-    "data": null,
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "social-engineering",
+    "lapsus",
+    "supply-chain",
+    "third-party-risk",
+    "okta",
+    "identity"
+  ],
+  "figures": {
+    "peopleAffected": 2
   },
   "victim": {
-    "id": "ORG-00849",
     "name": "Okta",
-    "slug": "okta",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "sameEvent": [
-      "INC-2022-00102"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00122",
-      "name": "LAPSUS",
-      "slug": "lapsus",
-      "aliases": [
-        "LAPSUS$",
-        "DEV-0537",
-        "SLIPPY SPIDER",
-        "Strawberry Tempest",
-        "UNC3661"
-      ],
-      "externalIds": {
-        "misp": "d9e5be22-1a04-4956-af6c-37af02330980",
-        "mitre": "G1004",
-        "malpedia": "LAPSUS"
-      }
+    "hq": {
+      "lat": 37.7903,
+      "lng": -122.4009,
+      "city": "San Francisco, California"
     }
+  },
+  "actorNames": [
+    "LAPSUS"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [
+  "parties": [
     {
-      "id": "ORG-03714",
+      "role": "victim",
+      "ref": "ORG-00849",
+      "name": "Okta"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00122",
+      "name": "LAPSUS"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-03714",
       "name": "Sitel",
-      "slug": "sitel"
+      "enriched": true
     }
   ],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [
-      "INC-2022-00102"
-    ],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": 2,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "links": [
     {
-      "date": "2022-01-16",
-      "event": "Lapsus$ begins its intrusion into the network of Sitel, an Okta third-party customer-support provider."
-    },
-    {
-      "date": "2022-01-20",
-      "event": "Okta's security team receives an alert that a new MFA factor was added to a Sitel employee's Okta account from a new location."
-    },
-    {
-      "date": "2022-01-21",
-      "event": "The threat actor actively controls a single Sitel support engineer's workstation via RDP for 25 consecutive minutes; access touches two Okta customer tenants."
-    },
-    {
-      "date": "2022-01-21",
-      "event": "Okta detects and contains the suspicious activity; the Sitel account is suspended and an investigation begins."
-    },
-    {
-      "date": "2022-03-22",
-      "event": "Lapsus$ posts screenshots of Okta's internal systems to its Telegram channel, forcing public disclosure of the January compromise."
-    },
-    {
-      "date": "2022-03-23",
-      "event": "Okta states the maximum potential impact is 366 customers (~2.5% of its base), with full Sitel access limited to a five-day window (16–21 January)."
-    },
-    {
-      "date": "2022-04-19",
-      "event": "Okta concludes its investigation, confirming only two customer tenants were actually accessed and no configuration or password changes were made."
+      "type": "downstream-of",
+      "to": "INC-2022-00102",
+      "createdAt": "2026-11-28T09:47:21.213Z"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "okta-lapsus-2022"
+  },
   "references": [
     "https://www.okta.com/blog/2022/03/updated-okta-statement-on-lapsus/",
     "https://www.okta.com/blog/2022/04/okta-concludes-its-investigation-into-the-january-2022-compromise/",
@@ -165,18 +79,79 @@
     "https://www.darkreading.com/cyberattacks-data-breaches/okta-says-366-customers-impacted-via-third-party-breach",
     "https://krebsonsecurity.com/2022/03/a-closer-look-at-the-lapsus-data-extortion-group/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "okta-lapsus-2022"
-  },
-  "veris": {
-    "action": [
-      "social"
-    ],
-    "attribute": [],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Okta Lapsus$ third-party support breach",
+      "summary": "The Lapsus$ extortion group compromised a laptop belonging to a support engineer at Okta subprocessor Sitel, gaining a 25-minute window of access in January 2022 that touched two customer tenants. The breach only became public when Lapsus$ posted screenshots in March.",
+      "body": "On **22 March 2022**, the extortion group **Lapsus$** posted screenshots of **Okta's** internal systems to its Telegram channel. Okta — an identity-and-access-management provider whose single-sign-on platform guards the logins of more than 15,000 organisations — was forced to confirm a security incident that had actually occurred **two months earlier**, in January, and had gone undisclosed.\n\n## What happened\n\nThe intrusion did not target Okta's own infrastructure directly. Instead, Lapsus$ compromised the network of **Sitel** (formerly Sykes), a **third-party customer-support subprocessor** Okta used. The group gained access to a Sitel support engineer's workstation and, on **21 January 2022**, controlled it via **Remote Desktop Protocol (RDP)** for **25 consecutive minutes** while it was logged into Okta's support tooling.\n\nOkta's first warning came on **20 January 2022**, when its security team received an alert that a **new multi-factor-authentication factor** had been added to a Sitel employee's Okta account from a new location. Okta suspended the account and launched an investigation, but the full scope only became clear once Lapsus$ went public.\n\n## Scope and limits\n\nSupport engineers operate with deliberately constrained privileges. They **cannot create or delete users, cannot download customer databases, and cannot obtain plaintext passwords**. They can view limited data such as Jira tickets and user lists, and can facilitate password and MFA resets.\n\nOkta's messaging evolved as the investigation progressed:\n\n- Initially, Okta stated the **maximum potential impact was 366 customers** — roughly 2.5% of its customer base — corresponding to everyone whose data the Sitel engineer's account could theoretically have touched during a five-day window (16–21 January).\n- Its concluding April investigation confirmed that **only two customer tenants were actually accessed**, and that the attacker **made no configuration changes, MFA/password resets, or customer-support \"impersonation\" actions**.\n\n## The disclosure controversy\n\nThe most damaging aspect for Okta was not the technical scope — which was narrow — but the **two-month gap between detection and disclosure**. Customers and regulators criticised Okta for not notifying them when the incident was detected in January, learning of it only when Lapsus$ chose to publish. Okta itself acknowledged it should have moved faster and more transparently, and that it had relied too heavily on Sitel's own forensic timeline rather than demanding direct evidence sooner.\n\n## Why it matters\n\nThe Okta breach is a defining case in **third-party and supply-chain identity risk**. Okta sits at the centre of the trust web for thousands of organisations; a compromise of its support tooling — even a narrow, 25-minute one through a subcontractor — had outsized psychological and reputational impact precisely because of that position. The incident reinforced several hard lessons: that **subprocessors inherit the blast radius of the principal**, that **detection without prompt disclosure erodes trust faster than the breach itself**, and that even tightly-scoped support access must be monitored as a privileged path. It was also part of Lapsus$'s 2022 spree — alongside Microsoft, Nvidia, Samsung, and Uber — that showcased how a loosely-organised group of young actors could repeatedly defeat enterprise defences through social engineering rather than technical sophistication.",
+      "timeline": [
+        {
+          "date": "2022-01-16",
+          "event": "Lapsus$ begins its intrusion into the network of Sitel, an Okta third-party customer-support provider."
+        },
+        {
+          "date": "2022-01-20",
+          "event": "Okta's security team receives an alert that a new MFA factor was added to a Sitel employee's Okta account from a new location."
+        },
+        {
+          "date": "2022-01-21",
+          "event": "The threat actor actively controls a single Sitel support engineer's workstation via RDP for 25 consecutive minutes; access touches two Okta customer tenants."
+        },
+        {
+          "date": "2022-01-21",
+          "event": "Okta detects and contains the suspicious activity; the Sitel account is suspended and an investigation begins."
+        },
+        {
+          "date": "2022-03-22",
+          "event": "Lapsus$ posts screenshots of Okta's internal systems to its Telegram channel, forcing public disclosure of the January compromise."
+        },
+        {
+          "date": "2022-03-23",
+          "event": "Okta states the maximum potential impact is 366 customers (~2.5% of its base), with full Sitel access limited to a five-day window (16–21 January)."
+        },
+        {
+          "date": "2022-04-19",
+          "event": "Okta concludes its investigation, confirming only two customer tenants were actually accessed and no configuration or password changes were made."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Intrusion Okta via le support tiers par Lapsus$",
+      "summary": "Le groupe d'extorsion Lapsus$ a compromis l'ordinateur portable d'un ingénieur de support du sous-traitant Sitel d'Okta, obtenant une fenêtre d'accès de 25 minutes en janvier 2022 qui a touché deux locataires clients. L'intrusion n'est devenue publique que lorsque Lapsus$ a diffusé des captures d'écran en mars.",
+      "body": "Le **22 mars 2022**, le groupe d'extorsion **Lapsus$** a diffusé des captures d'écran des systèmes internes d'**Okta** sur son canal Telegram. Okta — fournisseur de gestion des identités et des accès dont la plateforme d'authentification unique protège les connexions de plus de 15 000 organisations — a été contraint de confirmer un incident de sécurité survenu en réalité **deux mois plus tôt**, en janvier, et resté non divulgué.\n\n## Ce qui s'est passé\n\nL'intrusion ne visait pas directement l'infrastructure propre d'Okta. Lapsus$ a plutôt compromis le réseau de **Sitel** (anciennement Sykes), un **sous-traitant tiers de support client** utilisé par Okta. Le groupe a obtenu l'accès au poste de travail d'un ingénieur de support de Sitel et, le **21 janvier 2022**, l'a contrôlé via le **protocole RDP (Remote Desktop Protocol)** pendant **25 minutes consécutives**, alors qu'il était connecté aux outils de support d'Okta.\n\nLe premier signal d'alerte d'Okta est survenu le **20 janvier 2022**, lorsque son équipe de sécurité a reçu une alerte indiquant qu'un **nouveau facteur d'authentification multifacteur** avait été ajouté au compte Okta d'un employé de Sitel depuis un nouvel emplacement. Okta a suspendu le compte et lancé une enquête, mais l'ampleur réelle n'est devenue claire qu'une fois que Lapsus$ a rendu l'affaire publique.\n\n## Portée et limites\n\nLes ingénieurs de support opèrent avec des privilèges délibérément restreints. Ils **ne peuvent ni créer ni supprimer d'utilisateurs, ne peuvent pas télécharger de bases de données clients et ne peuvent pas obtenir de mots de passe en clair**. Ils peuvent consulter des données limitées telles que des tickets Jira et des listes d'utilisateurs, et faciliter des réinitialisations de mot de passe et de MFA.\n\nLa communication d'Okta a évolué au fil de l'enquête :\n\n- Initialement, Okta a indiqué que l'**impact potentiel maximal était de 366 clients** — environ 2,5 % de sa base de clients — correspondant à tous ceux dont les données auraient théoriquement pu être touchées par le compte de l'ingénieur Sitel durant une fenêtre de cinq jours (16-21 janvier).\n- Son enquête conclusive d'avril a confirmé que **seuls deux locataires clients ont réellement été consultés**, et que l'attaquant **n'a effectué aucune modification de configuration, réinitialisation de MFA/mot de passe ni action d'« usurpation » du support client**.\n\n## La controverse sur la divulgation\n\nL'aspect le plus dommageable pour Okta n'a pas été la portée technique — étroite — mais le **délai de deux mois entre la détection et la divulgation**. Clients et régulateurs ont reproché à Okta de ne pas les avoir notifiés lorsque l'incident a été détecté en janvier, ne l'apprenant que lorsque Lapsus$ a choisi de le publier. Okta a elle-même reconnu qu'elle aurait dû agir plus vite et avec plus de transparence, et qu'elle s'était trop fiée à la chronologie médico-légale de Sitel au lieu d'exiger plus tôt des preuves directes.\n\n## Pourquoi c'est important\n\nL'intrusion d'Okta est un cas emblématique du **risque d'identité lié aux tiers et à la chaîne d'approvisionnement**. Okta se situe au cœur du réseau de confiance de milliers d'organisations ; une compromission de ses outils de support — même étroite, de 25 minutes, via un sous-traitant — a eu un impact psychologique et réputationnel démesuré précisément en raison de cette position. L'incident a renforcé plusieurs leçons difficiles : les **sous-traitants héritent du rayon d'impact du donneur d'ordre**, la **détection sans divulgation rapide érode la confiance plus vite que l'intrusion elle-même**, et même un accès de support étroitement délimité doit être surveillé comme un chemin privilégié. Il s'inscrivait aussi dans la série de 2022 de Lapsus$ — aux côtés de Microsoft, Nvidia, Samsung et Uber — qui a montré comment un groupe peu structuré de jeunes acteurs pouvait déjouer à répétition les défenses des entreprises par l'ingénierie sociale plutôt que par la sophistication technique.",
+      "timeline": [
+        {
+          "date": "2022-01-16",
+          "event": "Lapsus$ entame son intrusion dans le réseau de Sitel, prestataire de support client tiers d'Okta."
+        },
+        {
+          "date": "2022-01-20",
+          "event": "L'équipe de sécurité d'Okta reçoit une alerte indiquant qu'un nouveau facteur MFA a été ajouté au compte Okta d'un employé de Sitel depuis un nouvel emplacement."
+        },
+        {
+          "date": "2022-01-21",
+          "event": "L'acteur malveillant contrôle activement le poste de travail d'un ingénieur de support de Sitel via RDP pendant 25 minutes consécutives ; l'accès touche deux locataires clients d'Okta."
+        },
+        {
+          "date": "2022-01-21",
+          "event": "Okta détecte et contient l'activité suspecte ; le compte Sitel est suspendu et une enquête débute."
+        },
+        {
+          "date": "2022-03-22",
+          "event": "Lapsus$ diffuse des captures d'écran des systèmes internes d'Okta sur son canal Telegram, forçant la divulgation publique de la compromission de janvier."
+        },
+        {
+          "date": "2022-03-23",
+          "event": "Okta indique que l'impact potentiel maximal est de 366 clients (~2,5 % de sa base), l'accès complet de Sitel étant limité à une fenêtre de cinq jours (16-21 janvier)."
+        },
+        {
+          "date": "2022-04-19",
+          "event": "Okta conclut son enquête, confirmant que seuls deux locataires clients ont réellement été consultés et qu'aucune modification de configuration ou de mot de passe n'a été effectuée."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2022-03-22T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:08.660Z",
+  "updatedAt": "2026-11-30T20:59:10.521Z"
 }

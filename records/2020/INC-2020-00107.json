@@ -1,168 +1,133 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2020-00107",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2020-00107",
   "state": "published",
-  "lang": "en",
-  "title": "Brazil Superior Court (STJ) RansomExx attack",
-  "summary": "The RansomExx gang encrypted more than 1,000 servers at Brazil's Superior Tribunal de Justiça, paralysing the country's second-highest court for over a week in the most severe cyberattack ever against a Brazilian public institution.",
-  "dates": {
-    "disclosed": "2020-11-03",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2020-11-03T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:04.452Z"
+  "source": {
+    "key": "cb:stj-ransomware-2020",
+    "hash": "31f24ab947457cc02088b62f3f1092ddb2ee939bd7926f1158bcfd5cc32cec05"
   },
-  "claim": null,
+  "disclosedOn": "2020-11-03",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "criminal",
-    "responseStatus": "resolved"
+    "responseStatus": "resolved",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 5.9,
-    "base": 6.5,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 2.1,
-      "society": 5.6
-    },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 3
-      },
-      {
-        "party": "society",
-        "kind": "FUN",
-        "severity": 3
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:L/OS:3/SB:H/SS:3/H:O-FUN3+S-FUN3/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00695",
-    "name": "Superior Tribunal de Justiça",
-    "slug": "superior-tribunal-de-justica",
-    "sectors": [
-      "public-administration"
-    ],
-    "naics": [
-      "92"
-    ],
-    "countries": [
-      "BR"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00108",
-      "name": "RansomEXX",
-      "slug": "ransomexx",
-      "aliases": [
-        "Defray777"
-      ]
-    }
+  "sectors": [
+    "public-administration"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
+  "countries": [
+    "BR"
+  ],
+  "tags": [
+    "ransomware",
+    "ransomexx",
+    "judiciary",
+    "public-sector",
+    "virtual-machines",
+    "brazil"
+  ],
+  "figures": {
     "downtimeHours": 168
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:U/PS:U/OB:L/OS:3/SB:H/SS:3/H:O-FUN3+S-FUN3",
+  "victim": {
+    "name": "Superior Tribunal de Justiça",
+    "hq": {
+      "lat": -15.7989,
+      "lng": -47.8694,
+      "city": "Brasília"
+    }
+  },
+  "actorNames": [
+    "RansomEXX"
+  ],
+  "parties": [
     {
-      "date": "2020-11-03",
-      "event": "RansomExx ransomware detonates mid-afternoon during judgment sessions; the STJ shuts down systems to contain the spread."
+      "role": "victim",
+      "ref": "ORG-00695",
+      "name": "Superior Tribunal de Justiça"
     },
     {
-      "date": "2020-11-03",
-      "event": "Attackers leverage a compromised Domain Admin account to reach the virtual infrastructure and encrypt the bulk of the court's virtual machines."
-    },
-    {
-      "date": "2020-11-05",
-      "event": "The STJ suspends judicial deadlines and sessions; email, telephony and case-management systems remain offline."
-    },
-    {
-      "date": "2020-11-09",
-      "event": "Recovery work continues with help from the Federal Police, the Army's intelligence sector and Microsoft; backups are restored."
-    },
-    {
-      "date": "2020-11-11",
-      "event": "The STJ begins bringing core systems and the electronic case portal back online."
-    },
-    {
-      "date": "2020-11-19",
-      "event": "STJ president confirms data was recovered from backups and no case files were permanently lost."
+      "role": "actor",
+      "ref": "ACT-00108",
+      "name": "RansomEXX"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "stj-ransomware-2020"
+  },
   "references": [
     "https://www.bleepingcomputer.com/news/security/brazils-court-system-under-massive-ransomexx-ransomware-attack/",
     "https://www.theregister.com/2020/11/06/brazil_court_ransomware/",
     "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/19112020-Comunicado-da-Presidencia-do-STJ.aspx",
     "https://pt.wikipedia.org/wiki/Ataque_cibern%C3%A9tico_ao_Superior_Tribunal_de_Justi%C3%A7a"
   ],
-  "crosswalk": {
-    "cyberbreaches": "stj-ransomware-2020"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "Brazil Superior Court (STJ) RansomExx attack",
+      "summary": "The RansomExx gang encrypted more than 1,000 servers at Brazil's Superior Tribunal de Justiça, paralysing the country's second-highest court for over a week in the most severe cyberattack ever against a Brazilian public institution.",
+      "body": "On **3 November 2020**, during live judgment sessions, the **Superior Tribunal de Justiça (STJ)** — Brazil's highest court for non-constitutional federal matters — was hit by the **RansomExx** ransomware in what officials called the most severe cyberattack ever carried out against a Brazilian public institution.\n\n## What happened\n\nThe ransomware detonated mid-afternoon. To stop the encryption from spreading across the network, the court's IT team **shut down every system**, including email and telephony. According to an STJ technician, the attackers had compromised a **Domain Admin account**, which let them reach the administration groups of the court's **virtualised environment** and encrypt **more than 1,000 virtual machines** — the bulk of the court's infrastructure — along with reachable backups.\n\nRansomExx (also tracked as **Defray777**) left a ransom note inviting the victim to send an encrypted file for \"test decryption\" before receiving instructions. The court did **not disclose any ransom demand amount** and there is no public evidence that a ransom was paid.\n\n## Impact\n\n- The STJ was effectively **paralysed for over a week**. Judicial deadlines and sessions were suspended, and the electronic case-management portal — through which Brazilian litigation flows — was unavailable.\n- More than **1,200 servers**, mostly virtual machines, were affected.\n- The incident disrupted the work of thousands of judges, clerks and lawyers nationwide and froze a large volume of pending cases.\n\n## Response\n\nRecovery was led by the STJ's IT department with assistance from the **Federal Police**, the **Brazilian Army's cyber-intelligence** unit, and **Microsoft**. Critically, the court was able to **restore case files and systems from backups**, and on 19 November the STJ president confirmed that **no case data had been permanently lost**. The Supreme Federal Court (STF) ordered the creation of a committee to harden the wider judiciary against future attacks.\n\n## Why it matters\n\nThe STJ attack was a watershed for the **Brazilian public sector**. It demonstrated how a single over-privileged administrator account can hand an entire virtualised data centre to a ransomware crew, and how dependent a modern judiciary has become on uninterrupted IT. It accelerated investment in segmented administration, managed privileged access, and resilient offline backups across Brazil's federal institutions, and remains the reference case in national discussions of critical-infrastructure cyber-resilience.",
+      "timeline": [
+        {
+          "date": "2020-11-03",
+          "event": "RansomExx ransomware detonates mid-afternoon during judgment sessions; the STJ shuts down systems to contain the spread."
+        },
+        {
+          "date": "2020-11-03",
+          "event": "Attackers leverage a compromised Domain Admin account to reach the virtual infrastructure and encrypt the bulk of the court's virtual machines."
+        },
+        {
+          "date": "2020-11-05",
+          "event": "The STJ suspends judicial deadlines and sessions; email, telephony and case-management systems remain offline."
+        },
+        {
+          "date": "2020-11-09",
+          "event": "Recovery work continues with help from the Federal Police, the Army's intelligence sector and Microsoft; backups are restored."
+        },
+        {
+          "date": "2020-11-11",
+          "event": "The STJ begins bringing core systems and the electronic case portal back online."
+        },
+        {
+          "date": "2020-11-19",
+          "event": "STJ president confirms data was recovered from backups and no case files were permanently lost."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Attaque RansomExx contre la Cour supérieure du Brésil (STJ)",
+      "summary": "Le groupe RansomExx a chiffré plus de 1 000 serveurs du Superior Tribunal de Justiça du Brésil, paralysant pendant plus d'une semaine la deuxième plus haute juridiction du pays, lors de la cyberattaque la plus grave jamais menée contre une institution publique brésilienne.",
+      "body": "Le **3 novembre 2020**, en pleine séance de jugement, le **Superior Tribunal de Justiça (STJ)** — la plus haute juridiction brésilienne pour les matières fédérales non constitutionnelles — a été frappé par le rançongiciel **RansomExx**, dans ce que les autorités ont qualifié de cyberattaque la plus grave jamais menée contre une institution publique brésilienne.\n\n## Ce qui s'est passé\n\nLe rançongiciel s'est déclenché en milieu d'après-midi. Pour empêcher le chiffrement de se propager sur le réseau, l'équipe informatique de la cour a **éteint tous les systèmes**, y compris la messagerie et la téléphonie. Selon un technicien du STJ, les attaquants avaient compromis un **compte Domain Admin**, ce qui leur a permis d'atteindre les groupes d'administration de l'**environnement virtualisé** de la cour et de chiffrer **plus de 1 000 machines virtuelles** — l'essentiel de l'infrastructure — ainsi que les sauvegardes accessibles.\n\nRansomExx (également suivi sous le nom de **Defray777**) a laissé une note de rançon invitant la victime à envoyer un fichier chiffré pour un « déchiffrement test » avant de recevoir des instructions. La cour n'a **divulgué aucun montant de rançon** et il n'existe aucune preuve publique qu'une rançon ait été versée.\n\n## Impact\n\n- Le STJ a été de fait **paralysé pendant plus d'une semaine**. Les délais et les séances judiciaires ont été suspendus, et le portail électronique de gestion des dossiers — par lequel transite le contentieux brésilien — était indisponible.\n- Plus de **1 200 serveurs**, en majorité des machines virtuelles, ont été touchés.\n- L'incident a perturbé le travail de milliers de juges, greffiers et avocats à l'échelle nationale et a gelé un grand volume d'affaires en cours.\n\n## Réponse\n\nLa restauration a été menée par le service informatique du STJ avec l'aide de la **Police fédérale**, de l'unité de **cyber-renseignement de l'Armée brésilienne** et de **Microsoft**. Élément essentiel, la cour a pu **restaurer les dossiers et les systèmes à partir des sauvegardes**, et le 19 novembre, le président du STJ a confirmé qu'**aucune donnée de dossier n'avait été définitivement perdue**. Le Tribunal fédéral suprême (STF) a ordonné la création d'un comité chargé de renforcer l'ensemble de la justice contre de futures attaques.\n\n## Pourquoi c'est important\n\nL'attaque du STJ a constitué un tournant pour le **secteur public brésilien**. Elle a montré comment un unique compte d'administrateur surprivilégié peut livrer tout un centre de données virtualisé à un groupe de rançongiciel, et à quel point une justice moderne dépend d'une informatique ininterrompue. Elle a accéléré les investissements dans l'administration segmentée, la gestion des accès privilégiés et des sauvegardes hors ligne résilientes au sein des institutions fédérales brésiliennes, et demeure le cas de référence des discussions nationales sur la cyber-résilience des infrastructures critiques.",
+      "timeline": [
+        {
+          "date": "2020-11-03",
+          "event": "Le rançongiciel RansomExx se déclenche en milieu d'après-midi pendant les séances de jugement ; le STJ éteint ses systèmes pour contenir la propagation."
+        },
+        {
+          "date": "2020-11-03",
+          "event": "Les attaquants exploitent un compte Domain Admin compromis pour atteindre l'infrastructure virtuelle et chiffrer la majeure partie des machines virtuelles de la cour."
+        },
+        {
+          "date": "2020-11-05",
+          "event": "Le STJ suspend les délais judiciaires et les séances ; messagerie, téléphonie et systèmes de gestion des dossiers restent hors ligne."
+        },
+        {
+          "date": "2020-11-09",
+          "event": "Les travaux de restauration se poursuivent avec l'aide de la Police fédérale, du renseignement de l'Armée et de Microsoft ; les sauvegardes sont restaurées."
+        },
+        {
+          "date": "2020-11-11",
+          "event": "Le STJ commence à remettre en ligne les systèmes essentiels et le portail électronique des dossiers."
+        },
+        {
+          "date": "2020-11-19",
+          "event": "Le président du STJ confirme que les données ont été récupérées à partir des sauvegardes et qu'aucun dossier n'a été définitivement perdu."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2020-11-03T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:04.499Z",
+  "updatedAt": "2026-11-30T20:59:04.452Z"
 }

@@ -1,149 +1,72 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2025-01502",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2025-01502",
   "state": "published",
-  "lang": "en",
-  "title": "Vietnam Airlines data breach (2025)",
-  "summary": "In October 2025, data stolen from the Salesforce instances of multiple companies by a hacking group calling itself \"Scattered LAPSUS$ Hunters\" was publicly released.",
-  "dates": {
-    "disclosed": "2025-06-20",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2025-06-20T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:28.609Z"
+  "source": {
+    "key": "cb:vietnam-airlines-2025-hibp",
+    "hash": "885f2d022eae985a66d8db2cbd550bf4191d14b480cf179f59df18dee6645fd7"
   },
-  "claim": null,
+  "eventKey": "chain:rl-scattered-lapsus-hunters-salesforce",
+  "disclosedOn": "2025-06-20",
   "classification": {
-    "vector": "unknown",
+    "confidence": "confirmed",
     "impact": "data-theft",
-    "motive": "unknown",
+    "responseStatus": "resolved",
     "causes": [
       "ICE-403"
-    ],
-    "confidence": "confirmed",
-    "actorType": "unknown",
-    "responseStatus": "resolved"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.9,
-    "base": 1.9,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 1.4,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "O",
-      "SP": "C"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:H/PS:1/OB:L/OS:U/SB:U/SS:U/H:P-PRI1/AS:C/AC:O/SP:C"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
+  "sectors": [
+    "transportation"
+  ],
+  "tags": [
+    "data-breach",
+    "hibp"
+  ],
+  "figures": {
+    "recordsAffected": 7316915
   },
   "victim": {
-    "id": "ORG-02635",
-    "name": "Vietnam Airlines",
-    "slug": "vietnam-airlines",
-    "sectors": [
-      "transportation"
-    ],
-    "naics": [
-      "48-49"
-    ],
-    "countries": [],
-    "sameEvent": [
-      "INC-2025-01520",
-      "INC-2025-01529",
-      "INC-2025-05891",
-      "INC-2026-00304",
-      "INC-2026-00358",
-      "INC-2026-00378",
-      "INC-2026-00407",
-      "INC-2026-00560",
-      "INC-2026-00571",
-      "INC-2026-00654",
-      "INC-2026-00684"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "name": "Vietnam Airlines"
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [
+  "parties": [
     {
-      "id": "ORG-03660",
+      "role": "victim",
+      "ref": "ORG-02635",
+      "name": "Vietnam Airlines"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-03660",
       "name": "Salesforce",
-      "slug": "salesforce"
+      "enriched": true
     }
   ],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [
-      "INC-2025-05891"
-    ],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": 7316915,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [],
-  "references": [
-    "https://haveibeenpwned.com/PwnedWebsites#VietnamAirlines",
-    "https://vietnamairlines.com"
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2025-05891",
+      "createdAt": "2026-12-01T13:51:22.048Z"
+    }
   ],
   "crosswalk": {
     "hibp": "VietnamAirlines",
     "cyberbreaches": "vietnam-airlines-2025-hibp"
   },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "references": [
+    "https://haveibeenpwned.com/PwnedWebsites#VietnamAirlines",
+    "https://vietnamairlines.com"
+  ],
+  "texts": {
+    "en": {
+      "title": "Vietnam Airlines data breach (2025)",
+      "summary": "In October 2025, data stolen from the Salesforce instances of multiple companies by a hacking group calling itself \"Scattered LAPSUS$ Hunters\" was publicly released."
+    },
+    "fr": {
+      "title": "Fuite de données Vietnam Airlines (2025)",
+      "summary": "En octobre 2025, des données dérobées des instances Salesforce de plusieurs entreprises par un groupe de pirates se faisant appeler « Scattered LAPSUS$ Hunters » ont été divulguées publiquement."
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2025-06-20T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:57.736Z",
+  "updatedAt": "2026-11-30T21:00:28.609Z"
 }

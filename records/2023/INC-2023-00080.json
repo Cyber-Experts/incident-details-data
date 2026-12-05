@@ -1,174 +1,64 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2023-00080",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2023-00080",
   "state": "published",
-  "lang": "en",
-  "title": "Kyivstar wiper attack",
-  "summary": "Russia's Sandworm group destroyed thousands of virtual servers and workstations at Kyivstar, Ukraine's largest mobile operator, knocking out service for some 24 million subscribers and disrupting air-raid alerts, banking and payments in the most damaging cyberattack on Ukrainian telecoms since the 2022 invasion.",
-  "dates": {
-    "disclosed": "2023-12-12",
-    "occurred": "2023-05-01",
-    "confirmed": null,
-    "published": "2023-12-12T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:16.483Z"
+  "source": {
+    "key": "cb:kyivstar-2023",
+    "hash": "0af9735416e88a4793eb2426202839e73550297dc61e99ae48538597fac946db"
   },
-  "claim": null,
+  "disclosedOn": "2023-12-12",
+  "occurredOn": "2023-05-01",
   "classification": {
-    "vector": "credential-abuse",
-    "impact": "destruction",
-    "motive": "sabotage",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "unknown",
+    "impact": "destruction",
+    "vector": "credential-abuse",
+    "motive": "sabotage",
     "responseStatus": "resolved"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 7.9,
-    "base": 7.9,
-    "level": "high",
-    "unscored": null,
-    "parties": {
-      "people": 3.8,
-      "organisations": 2.1,
-      "society": 5.6
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "FUN",
-        "severity": 2
-      },
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 3
-      },
-      {
-        "party": "society",
-        "kind": "FUN",
-        "severity": 3
-      },
-      {
-        "party": "society",
-        "kind": "SEC",
-        "severity": 3
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U",
-      "CO": "7"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:V/PS:2/OB:L/OS:3/SB:H/SS:3/H:P-FUN2+O-FUN3+S-FUN3+S-SEC3/AS:C/AC:U/CO:7"
-  },
-  "harm": {
-    "data": null,
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": "destroyed",
-    "disrupted": true,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-01001",
-    "name": "Kyivstar",
-    "slug": "kyivstar",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "UA"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00900",
-      "name": "Sandworm",
-      "slug": "sandworm",
-      "aliases": [
-        "Quedagh",
-        "VOODOO BEAR",
-        "TEMP.Noble",
-        "IRON VIKING",
-        "ELECTRUM",
-        "TeleBots",
-        "IRIDIUM",
-        "Blue Echidna",
-        "FROZENBARENTS",
-        "UAC-0113",
-        "Seashell Blizzard",
-        "UAC-0082",
-        "APT44",
-        "BE2",
-        "PHANTOM",
-        "BlackEnergy Lite"
-      ],
-      "externalIds": {
-        "misp": "f512de42-f76b-40d2-9923-59e7dbdfec35",
-        "mitre": "G0034",
-        "malpedia": "Sandworm"
-      }
-    }
+  "sectors": [
+    "information"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
+  "countries": [
+    "UA"
+  ],
+  "tags": [
+    "wiper",
+    "telecommunications",
+    "sandworm",
+    "critical-infrastructure",
+    "ukraine"
+  ],
+  "figures": {
     "peopleAffected": 24000000,
-    "countBasis": "stated",
     "lossUsd": 95000000,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
     "downtimeHours": 48
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:V/PS:2/OB:L/OS:3/SB:H/SS:3/H:P-FUN2+O-FUN3+S-FUN3+S-SEC3",
+  "victim": {
+    "name": "Kyivstar",
+    "hq": {
+      "lat": 50.4501,
+      "lng": 30.5234,
+      "city": "Kyiv, Ukraine"
+    }
+  },
+  "actorNames": [
+    "Sandworm"
+  ],
+  "parties": [
     {
-      "date": "2023-05",
-      "event": "Sandworm operatives gain access to Kyivstar's network, likely via a compromised employee account, and dwell undetected for months."
+      "role": "victim",
+      "ref": "ORG-01001",
+      "name": "Kyivstar"
     },
     {
-      "date": "2023-11",
-      "event": "Attackers achieve full access to the operator's infrastructure, positioning for a destructive strike."
-    },
-    {
-      "date": "2023-12-12",
-      "event": "A large-scale wiper attack erases thousands of virtual servers and PCs, taking mobile and Internet service offline for ~24 million subscribers."
-    },
-    {
-      "date": "2023-12-12",
-      "event": "Air-raid alert systems, ATMs, card payments and some retail point-of-sale terminals are disrupted as the outage cascades."
-    },
-    {
-      "date": "2023-12-20",
-      "event": "Kyivstar substantially restores mobile and Internet services after about a week of recovery."
+      "role": "actor",
+      "ref": "ACT-00900",
+      "name": "Sandworm"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "kyivstar-2023"
+  },
   "references": [
     "https://en.wikipedia.org/wiki/2023_Kyivstar_cyberattack",
     "https://www.bankinfosecurity.com/russian-sandworm-group-snooped-kyivstar-networks-for-months-a-24027",
@@ -176,22 +66,63 @@
     "https://cyberscoop.com/russia-ukraine-kyivstar-vitiuk/",
     "https://www.theregister.com/2024/01/05/sandworm_kyivstar_hack/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "kyivstar-2023"
-  },
-  "veris": {
-    "action": [
-      "hacking",
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "integrity"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Grudge"
+  "texts": {
+    "en": {
+      "title": "Kyivstar wiper attack",
+      "summary": "Russia's Sandworm group destroyed thousands of virtual servers and workstations at Kyivstar, Ukraine's largest mobile operator, knocking out service for some 24 million subscribers and disrupting air-raid alerts, banking and payments in the most damaging cyberattack on Ukrainian telecoms since the 2022 invasion.",
+      "body": "On **12 December 2023**, **Kyivstar**, Ukraine's largest mobile operator, suffered what officials called **one of the most damaging cyberattacks on Ukrainian infrastructure** since Russia's full-scale invasion. A **wiper attack** destroyed thousands of virtual servers and workstations, knocking out mobile and Internet service for roughly **24 million subscribers** and cascading into air-raid alerts, banking and payments.\n\n## What happened\n\nAccording to Ukraine's **SBU** security service, **Sandworm** operatives had been inside Kyivstar's network since at least **May 2023**, likely entering through a **compromised employee account**. By November they had achieved **full access** to the company's IT infrastructure, giving them months of reconnaissance before striking.\n\nOn 12 December the attackers detonated a **large-scale wiper**, erasing **\"almost everything\"** — thousands of **virtual servers and personal computers** across Kyivstar's core systems. The destruction was so comprehensive that Kyivstar had to **rebuild much of its IT environment from backups**, a process that kept services down for days.\n\n## Impact\n\n- **~24 million subscribers** lost mobile voice, SMS and Internet connectivity; for many, service was unavailable for **several days**.\n- The outage disrupted **air-raid warning systems** in some areas, **ATM and card-payment networks**, and retail point-of-sale terminals, as people queued to buy rival SIM cards.\n- Mobile and Internet services were largely restored by **20 December**, about a week after the attack.\n- Kyivstar's parent, VEON, reported the incident did not breach subscriber personal data, but the operational and financial impact ran into the tens of millions of dollars.\n\n## Attribution\n\nUkrainian authorities attributed the attack to **Sandworm**, the cyber-sabotage unit of Russia's military intelligence (**GRU Unit 74455**). The pro-Russian hacktivist group **Solntsepyok** claimed responsibility, but the SBU assessed it as a front for Sandworm. Ukraine announced it was gathering evidence to potentially prosecute those responsible as **war crimes** at international tribunals, given the attack's impact on civilian emergency-warning systems.\n\n## Why it matters\n\nThe Kyivstar attack demonstrated that **telecommunications networks are prime wartime targets**: disabling a single carrier rippled into emergency alerts, finance and daily life for millions. It underscored the danger of **long-dwell intrusions** — months of undetected access enabling a single, catastrophic destructive event — and the strategic value adversaries place on **civilian connectivity**. Western agencies treated it as a warning that similar destructive operations could be turned against telecom providers beyond Ukraine.",
+      "timeline": [
+        {
+          "date": "2023-05",
+          "event": "Sandworm operatives gain access to Kyivstar's network, likely via a compromised employee account, and dwell undetected for months."
+        },
+        {
+          "date": "2023-11",
+          "event": "Attackers achieve full access to the operator's infrastructure, positioning for a destructive strike."
+        },
+        {
+          "date": "2023-12-12",
+          "event": "A large-scale wiper attack erases thousands of virtual servers and PCs, taking mobile and Internet service offline for ~24 million subscribers."
+        },
+        {
+          "date": "2023-12-12",
+          "event": "Air-raid alert systems, ATMs, card payments and some retail point-of-sale terminals are disrupted as the outage cascades."
+        },
+        {
+          "date": "2023-12-20",
+          "event": "Kyivstar substantially restores mobile and Internet services after about a week of recovery."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Attaque par effaceur contre Kyivstar",
+      "summary": "Le groupe Sandworm, lié à la Russie, a détruit des milliers de serveurs virtuels et de postes de travail chez Kyivstar, le premier opérateur mobile ukrainien, privant de service quelque 24 millions d'abonnés et perturbant les alertes aériennes, la banque et les paiements lors de la plus dommageable cyberattaque contre les télécoms ukrainiens depuis l'invasion de 2022.",
+      "body": "Le **12 décembre 2023**, **Kyivstar**, le premier opérateur mobile ukrainien, a subi ce que les responsables ont qualifié de **l'une des cyberattaques les plus dommageables contre les infrastructures ukrainiennes** depuis l'invasion à grande échelle de la Russie. Une **attaque par effaceur** a détruit des milliers de serveurs virtuels et de postes de travail, privant de service mobile et Internet environ **24 millions d'abonnés** et se répercutant sur les alertes aériennes, la banque et les paiements.\n\n## Ce qui s'est passé\n\nSelon le service de sécurité ukrainien (**SBU**), des opérateurs de **Sandworm** étaient présents dans le réseau de Kyivstar depuis au moins **mai 2023**, probablement entrés via un **compte employé compromis**. En novembre, ils avaient obtenu un **accès complet** à l'infrastructure informatique de l'entreprise, leur offrant des mois de reconnaissance avant de frapper.\n\nLe 12 décembre, les attaquants ont déclenché un **effaceur à grande échelle**, effaçant **« presque tout »** — des milliers de **serveurs virtuels et d'ordinateurs personnels** dans les systèmes centraux de Kyivstar. La destruction fut si complète que Kyivstar a dû **reconstruire une grande partie de son environnement informatique à partir de sauvegardes**, un processus qui a maintenu les services hors ligne pendant plusieurs jours.\n\n## Impact\n\n- **~24 millions d'abonnés** ont perdu la voix mobile, les SMS et la connectivité Internet ; pour beaucoup, le service est resté indisponible pendant **plusieurs jours**.\n- La panne a perturbé les **systèmes d'alerte aérienne** dans certaines zones, les **réseaux de distributeurs et de paiement par carte**, ainsi que les terminaux de point de vente, les usagers faisant la queue pour acheter des cartes SIM concurrentes.\n- Les services mobiles et Internet ont été en grande partie rétablis le **20 décembre**, environ une semaine après l'attaque.\n- VEON, la maison mère de Kyivstar, a indiqué que l'incident n'avait pas compromis les données personnelles des abonnés, mais l'impact opérationnel et financier s'est chiffré en dizaines de millions de dollars.\n\n## Attribution\n\nLes autorités ukrainiennes ont attribué l'attaque à **Sandworm**, l'unité de cyber-sabotage du renseignement militaire russe (**unité 74455 du GRU**). Le groupe hacktiviste pro-russe **Solntsepyok** en a revendiqué la responsabilité, mais le SBU l'a évalué comme une façade pour Sandworm. L'Ukraine a annoncé rassembler des preuves pour éventuellement poursuivre les responsables pour **crimes de guerre** devant des tribunaux internationaux, compte tenu de l'impact de l'attaque sur les systèmes d'alerte des populations civiles.\n\n## Pourquoi c'est important\n\nL'attaque de Kyivstar a démontré que les **réseaux de télécommunications sont des cibles de premier plan en temps de guerre** : neutraliser un seul opérateur s'est répercuté sur les alertes d'urgence, la finance et la vie quotidienne de millions de personnes. Elle a souligné le danger des **intrusions à dormance longue** — des mois d'accès indétecté permettant un unique événement destructeur catastrophique — et la valeur stratégique que les adversaires accordent à la **connectivité civile**. Les agences occidentales l'ont traitée comme un avertissement : des opérations destructrices similaires pourraient être dirigées contre des opérateurs télécoms au-delà de l'Ukraine.",
+      "timeline": [
+        {
+          "date": "2023-05",
+          "event": "Des opérateurs de Sandworm accèdent au réseau de Kyivstar, probablement via un compte employé compromis, et y restent indétectés pendant des mois."
+        },
+        {
+          "date": "2023-11",
+          "event": "Les attaquants obtiennent un accès complet à l'infrastructure de l'opérateur, se positionnant pour une frappe destructrice."
+        },
+        {
+          "date": "2023-12-12",
+          "event": "Une attaque par effaceur à grande échelle efface des milliers de serveurs virtuels et de PC, mettant hors ligne le service mobile et Internet d'environ 24 millions d'abonnés."
+        },
+        {
+          "date": "2023-12-12",
+          "event": "Les systèmes d'alerte aérienne, les distributeurs automatiques, les paiements par carte et certains terminaux de point de vente sont perturbés à mesure que la panne se propage."
+        },
+        {
+          "date": "2023-12-20",
+          "event": "Kyivstar rétablit l'essentiel des services mobiles et Internet après environ une semaine de reprise."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2023-12-12T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:11.955Z",
+  "updatedAt": "2026-11-30T20:59:16.483Z"
 }

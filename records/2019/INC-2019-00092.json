@@ -1,169 +1,72 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2019-00092",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2019-00092",
   "state": "published",
-  "lang": "en",
-  "title": "Maastricht University Clop ransomware (Netherlands, 2019)",
-  "summary": "TA505 used Clop ransomware to encrypt 267 Maastricht University servers over Christmas 2019 after two phishing emails on 15–16 October had compromised the network. The university paid 30 BTC (~$220,000). The ransom Bitcoin — later seized from a money mule — was returned and had appreciated, leaving the university ahead by ~$300,000.",
-  "dates": {
-    "disclosed": "2019-12-23",
-    "occurred": "2019-10-15",
-    "confirmed": null,
-    "published": "2019-12-23T12:00:00.000Z",
-    "updated": "2026-11-28T06:14:10.757Z"
+  "source": {
+    "key": "cb:maastricht-university-2019",
+    "hash": "03867165eef5714506eb025f2fa7dd3ecf3eb5b9ffd251faa19f74efc559aba7"
   },
-  "claim": null,
+  "disclosedOn": "2019-12-23",
+  "occurredOn": "2019-10-15",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "criminal",
-    "responseStatus": "resolved"
+    "responseStatus": "resolved",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.1,
-    "base": 1.2,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U",
-      "CO": "5",
-      "RN": "P"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:1/OB:L/OS:U/SB:U/SS:U/H:P-PRI1/AS:R/AC:U/CO:5/RN:P"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00590",
-    "name": "Maastricht University",
-    "slug": "maastricht-university",
-    "sectors": [
-      "education"
-    ],
-    "naics": [
-      "61"
-    ],
-    "countries": [
-      "NL"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00070",
-      "name": "Clop",
-      "slug": "clop",
-      "aliases": [
-        "Cl0p"
-      ]
-    },
-    {
-      "id": "ACT-01014",
-      "name": "TA505",
-      "slug": "ta505",
-      "aliases": [
-        "SectorJ04",
-        "SectorJ04 Group",
-        "GRACEFUL SPIDER",
-        "GOLD TAHOE",
-        "Dudear",
-        "ATK103",
-        "Hive0065",
-        "CHIMBORAZO",
-        "Spandex Tempest",
-        "Lace Tempest",
-        "DEV-0950",
-        "FIN11",
-        "MONTY SPIDER"
-      ],
-      "externalIds": {
-        "misp": "03c80674-35f8-4fe0-be2b-226ed0fcd69f",
-        "mitre": "G0092",
-        "malpedia": "TA505"
-      }
-    }
+  "sectors": [
+    "education"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
+  "countries": [
+    "NL"
+  ],
+  "tags": [
+    "ransomware",
+    "clop",
+    "ta505",
+    "education",
+    "phishing",
+    "ransom-paid",
+    "netherlands",
+    "bitcoin-recovery"
+  ],
+  "figures": {
     "lossUsd": 220000,
     "ransomDemandedUsd": 220000,
-    "ransomPaidUsd": 220000,
-    "downtimeHours": null
+    "ransomPaidUsd": 220000
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "victim": {
+    "name": "Maastricht University",
+    "hq": {
+      "lat": 50.8474,
+      "lng": 5.6889,
+      "city": "Maastricht, Netherlands"
+    }
+  },
+  "actorNames": [
+    "TA505",
+    "Clop"
+  ],
+  "parties": [
     {
-      "date": "2019-10-15",
-      "event": "Two phishing emails reach Maastricht University staff; one is opened. TA505 establishes initial access."
+      "role": "victim",
+      "ref": "ORG-00590",
+      "name": "Maastricht University"
     },
     {
-      "date": "2019-10-15",
-      "event": "Attackers move laterally through the network; on 21 November they gain administrative rights on an unpatched machine."
+      "role": "actor",
+      "ref": "ACT-00070",
+      "name": "Clop"
     },
     {
-      "date": "2019-12-23",
-      "event": "Clop ransomware encrypts 267 of the university's Windows servers, including backups."
-    },
-    {
-      "date": "2019-12-30",
-      "event": "After weighing options including rebuilding from scratch, Maastricht pays 30 BTC (~$220,000)."
-    },
-    {
-      "date": "2020-02",
-      "event": "Fox-IT publishes its investigation: a single unpatched server was the pivot point that allowed the malware to spread to all 267 affected machines."
-    },
-    {
-      "date": "2022-07",
-      "event": "A portion of the Bitcoin ransom — earlier seized by Dutch police from a money mule — is returned to the university. Bitcoin appreciation means the university ends up roughly $300,000 ahead of the original payment."
+      "role": "actor",
+      "ref": "ACT-01014",
+      "name": "TA505"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "maastricht-university-2019"
+  },
   "references": [
     "https://www.bleepingcomputer.com/news/security/ta505-hackers-behind-maastricht-university-ransomware-attack/",
     "https://www.securityweek.com/netherlands-university-pays-240000-after-targeted-ransomware-attack/",
@@ -171,21 +74,71 @@
     "https://fortune.com/2022/07/06/university-of-maastricht-recovered-bitcoin-paid-in-ransomware-attackand-worth-510000-twice-value-at-time/",
     "https://grahamcluley.com/dutch-university-ransomware/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "maastricht-university-2019"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "Maastricht University Clop ransomware (Netherlands, 2019)",
+      "summary": "TA505 used Clop ransomware to encrypt 267 Maastricht University servers over Christmas 2019 after two phishing emails on 15–16 October had compromised the network. The university paid 30 BTC (~$220,000). The ransom Bitcoin — later seized from a money mule — was returned and had appreciated, leaving the university ahead by ~$300,000.",
+      "body": "In December 2019, **Maastricht University** in the Netherlands suffered a **Clop ransomware** attack delivered by the **TA505** crew. The encryption hit at one of the worst possible times — **23 December**, just as students and most staff were leaving for Christmas — and shut down 267 servers including backups. The university paid 30 BTC (~$220,000) on 30 December to restore operations.\n\n## What happened\n\nThe intrusion started small. On **15 October 2019** two phishing emails were sent to university staff; one was opened, and TA505 had its foothold. Over the next five weeks the attackers moved laterally through the network. On **21 November**, they gained admin rights on an **unpatched server** — a single missing patch on a single host. That box became the pivot from which Clop ransomware spread to **267 Windows servers**, including the backup infrastructure.\n\nDetection came on **23 December**. Fox-IT was engaged for forensics. The university weighed two options: pay the ransom or rebuild every affected system from scratch with no guarantee of timeline. After a week of analysis the university **paid 30 BTC** (~$220,000) on **30 December**.\n\nThe case had an unusual coda. Dutch police later seized a portion of the ransom Bitcoin from a money mule. By the time the funds were returned to the university in **July 2022**, Bitcoin had appreciated enough that the university ended up roughly **$300,000 ahead** of its original payment.\n\n## Impact\n\n- **267 servers** encrypted, including backups.\n- ~**$220,000** ransom paid.\n- Operations restored within days of payment.\n- Root cause: a single **unpatched server**.\n- Coda: Dutch police seized a portion of the Bitcoin; appreciation left the university with a net profit on the ransom payment.\n\n## Why it matters\n\nMaastricht University is a textbook public-sector ransomware case: a single unpatched host enabled lateral movement to backup servers, removing the \"restore from backup\" option. The Fox-IT report has been cited widely in European higher-education security planning. The Bitcoin-recovery coda — paying a criminal in Bitcoin and ending up ahead — is also one of cybercrime's stranger outcomes.",
+      "timeline": [
+        {
+          "date": "2019-10-15",
+          "event": "Two phishing emails reach Maastricht University staff; one is opened. TA505 establishes initial access."
+        },
+        {
+          "date": "2019-10-15",
+          "event": "Attackers move laterally through the network; on 21 November they gain administrative rights on an unpatched machine."
+        },
+        {
+          "date": "2019-12-23",
+          "event": "Clop ransomware encrypts 267 of the university's Windows servers, including backups."
+        },
+        {
+          "date": "2019-12-30",
+          "event": "After weighing options including rebuilding from scratch, Maastricht pays 30 BTC (~$220,000)."
+        },
+        {
+          "date": "2020-02",
+          "event": "Fox-IT publishes its investigation: a single unpatched server was the pivot point that allowed the malware to spread to all 267 affected machines."
+        },
+        {
+          "date": "2022-07",
+          "event": "A portion of the Bitcoin ransom — earlier seized by Dutch police from a money mule — is returned to the university. Bitcoin appreciation means the university ends up roughly $300,000 ahead of the original payment."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Rançongiciel Clop à l'Université de Maastricht (Pays-Bas, 2019)",
+      "summary": "TA505 a utilisé le rançongiciel Clop pour chiffrer 267 serveurs de l'Université de Maastricht pendant les fêtes de Noël 2019, après que deux courriels d'hameçonnage envoyés les 15 et 16 octobre eurent compromis le réseau. L'université a payé 30 BTC (~220 000 $). La rançon en Bitcoin — saisie par la suite auprès d'une mule financière — a été restituée et avait pris de la valeur, laissant l'université avec un gain net d'environ 300 000 $.",
+      "body": "En décembre 2019, l'**Université de Maastricht** aux Pays-Bas a subi une attaque par le **rançongiciel Clop** opérée par l'équipe **TA505**. Le chiffrement est intervenu à l'un des pires moments possibles — le **23 décembre**, juste au moment où étudiants et personnel partaient pour Noël — et a mis hors service 267 serveurs, sauvegardes comprises. L'université a payé 30 BTC (~220 000 $) le 30 décembre pour rétablir ses opérations.\n\n## Ce qui s'est passé\n\nL'intrusion a commencé modestement. Le **15 octobre 2019**, deux courriels d'hameçonnage ont été envoyés au personnel de l'université ; l'un d'eux a été ouvert et TA505 disposait de son point d'ancrage. Au cours des cinq semaines suivantes, les attaquants se sont déplacés latéralement dans le réseau. Le **21 novembre**, ils ont obtenu les droits administrateur sur un **serveur non corrigé** — un seul correctif manquant sur un seul hôte. Cette machine est devenue le pivot à partir duquel le rançongiciel Clop s'est propagé à **267 serveurs Windows**, y compris l'infrastructure de sauvegarde.\n\nLa détection a eu lieu le **23 décembre**. Fox-IT a été mobilisé pour la forensique. L'université a pesé deux options : payer la rançon ou reconstruire chaque système touché à partir de zéro, sans aucune garantie de délai. Après une semaine d'analyse, l'université a **payé 30 BTC** (~220 000 $) le **30 décembre**.\n\nL'affaire a connu une suite inhabituelle. La police néerlandaise a ensuite saisi une partie de la rançon en Bitcoin auprès d'une mule financière. Au moment où les fonds ont été restitués à l'université en **juillet 2022**, le Bitcoin avait suffisamment pris de valeur pour que l'université se retrouve avec environ **300 000 $ de plus** que son paiement initial.\n\n## Impact\n\n- **267 serveurs** chiffrés, sauvegardes comprises.\n- Environ **220 000 $** de rançon payée.\n- Opérations rétablies quelques jours après le paiement.\n- Cause racine : un unique **serveur non corrigé**.\n- Suite inhabituelle : la police néerlandaise a saisi une partie des Bitcoins ; leur appréciation a laissé l'université avec un bénéfice net sur le paiement de la rançon.\n\n## Pourquoi cela compte\n\nL'Université de Maastricht est un cas d'école de rançongiciel dans le secteur public : un unique hôte non corrigé a permis un déplacement latéral jusqu'aux serveurs de sauvegarde, supprimant l'option « restauration depuis sauvegarde ». Le rapport Fox-IT a été largement cité dans la planification de sécurité de l'enseignement supérieur européen. La suite « récupération de Bitcoin » — payer un criminel en Bitcoin et finir avec un gain — figure aussi parmi les dénouements les plus étranges de la cybercriminalité.",
+      "timeline": [
+        {
+          "date": "2019-10-15",
+          "event": "Deux courriels d'hameçonnage parviennent au personnel de l'Université de Maastricht ; l'un d'eux est ouvert. TA505 obtient son accès initial."
+        },
+        {
+          "date": "2019-10-15",
+          "event": "Les attaquants se déplacent latéralement dans le réseau ; le 21 novembre, ils obtiennent les droits administrateur sur une machine non corrigée."
+        },
+        {
+          "date": "2019-12-23",
+          "event": "Le rançongiciel Clop chiffre 267 serveurs Windows de l'université, sauvegardes comprises."
+        },
+        {
+          "date": "2019-12-30",
+          "event": "Après avoir pesé les options, dont une reconstruction complète, Maastricht paie 30 BTC (~220 000 $)."
+        },
+        {
+          "date": "2020-02",
+          "event": "Fox-IT publie son enquête : un unique serveur non corrigé a servi de point de pivot, permettant au logiciel malveillant de se propager aux 267 machines touchées."
+        },
+        {
+          "date": "2022-07",
+          "event": "Une partie de la rançon en Bitcoin — saisie auparavant par la police néerlandaise auprès d'une mule financière — est restituée à l'université. L'appréciation du Bitcoin fait que l'université se retrouve avec environ 300 000 $ de plus que le paiement initial."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2019-12-23T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:01.949Z",
+  "updatedAt": "2026-11-28T06:14:10.757Z"
 }

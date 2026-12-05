@@ -1,139 +1,66 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00638",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00638",
   "state": "published",
-  "lang": "en",
-  "title": "World Leaks publishes Kudankulam nuclear plant files from a Reliance Group data breach",
-  "summary": "The extortion group World Leaks leaked roughly 19,000 files tied to India's Kudankulam nuclear plant, taken from what Reliance Group called a partial breach of its data at a third-party data centre.",
-  "dates": {
-    "disclosed": "2026-07-15",
-    "occurred": "2026-05-29",
-    "confirmed": null,
-    "published": "2026-07-15T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:57.446Z"
+  "source": {
+    "key": "cb:reliance-group-kudankulam-2026-07-15",
+    "hash": "9a32473011d14ab924e45cf089df54bcc1cb51338dc535a47bfd135e4df89d38"
   },
-  "claim": null,
+  "disclosedOn": "2026-07-15",
+  "occurredOn": "2026-05-29",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "data-theft",
-    "motive": "unknown",
     "causes": [
       "ICE-401"
-    ],
-    "confidence": "reported",
-    "actorType": "unknown",
-    "responseStatus": "unknown"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.9,
-    "base": 2.1,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 2.1,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "PRI",
-        "severity": 3
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "O"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:L/OS:3/SB:N/SS:0/H:O-PRI3/AS:R/AC:O"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "utilities"
+  ],
+  "countries": [
+    "IN"
+  ],
+  "tags": [
+    "data-breach",
+    "data-extortion",
+    "world-leaks",
+    "critical-infrastructure",
+    "nuclear",
+    "third-party-risk"
+  ],
+  "rated": "PB:U/PS:U/OB:L/OS:3/SB:N/SS:0/H:O-PRI3",
   "victim": {
-    "id": "ORG-03374",
     "name": "Reliance Group",
-    "slug": "reliance-group",
-    "sectors": [
-      "utilities"
-    ],
-    "naics": [
-      "22"
-    ],
-    "countries": [
-      "IN"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00232",
-      "name": "World Leaks",
-      "slug": "world-leaks"
+    "hq": {
+      "lat": 18.943,
+      "lng": 72.837,
+      "city": "Mumbai"
     }
+  },
+  "actorNames": [
+    "World Leaks"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [
+  "parties": [
     {
-      "id": "ORG-03778",
+      "role": "victim",
+      "ref": "ORG-03374",
+      "name": "Reliance Group"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00232",
+      "name": "World Leaks"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-03778",
       "name": "Yotta",
-      "slug": "yotta"
+      "enriched": true
     }
   ],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "reliance-group-kudankulam-2026-07-15"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2026-05-29",
-      "event": "Data-centre provider Yotta says it detected and terminated suspicious activity on a server it hosts for Reliance Infrastructure, adding that a suspected ransomware execution was prevented."
-    },
-    {
-      "date": "2026-06-11",
-      "event": "Roughly 19,000 files tagged 'KKNP' (Kudankulam Nuclear Power Plant), totalling about 14.3 GB, appear on the World Leaks dark-web leak site."
-    },
-    {
-      "date": "2026-06-30",
-      "event": "Reliance Infrastructure informs Yotta that external threat actors have claimed a data breach."
-    },
-    {
-      "date": "2026-07-15",
-      "event": "Indian media report the leak widely; Reliance Group acknowledges a 'partial breach' and says the government has been informed, while NPCIL says no sensitive nuclear-security information was exposed and CERT-In investigates."
-    }
-  ],
   "references": [
     "https://www.aljazeera.com/news/2026/7/16/data-breach-reportedly-targets-indias-kudankulam-nuclear-power-plant",
     "https://www.business-standard.com/technology/tech-news/files-relating-to-kudankulam-nuclear-power-plant-exposed-in-data-breach-126071500819_1.html",
@@ -142,20 +69,55 @@
     "https://www.outlookindia.com/national/ransomware-group-reportedly-leaks-kudankulam-nuclear-plant-blueprints",
     "https://www.freepressjournal.in/india/kudankulam-nuclear-power-plant-files-leaked-reliance-confirms-partial-data-breach-probe-underway"
   ],
-  "crosswalk": {
-    "cyberbreaches": "reliance-group-kudankulam-2026-07-15"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "World Leaks publishes Kudankulam nuclear plant files from a Reliance Group data breach",
+      "summary": "The extortion group World Leaks leaked roughly 19,000 files tied to India's Kudankulam nuclear plant, taken from what Reliance Group called a partial breach of its data at a third-party data centre.",
+      "body": "On or around **15 July 2026**, Indian media reported that the data-extortion group **World Leaks** had published a large cache of files relating to India's **Kudankulam Nuclear Power Plant (KKNP)** — the country's largest nuclear generating station, in **Tamil Nadu** — on its dark-web leak site. The roughly **19,000 files, totalling about 14.3 GB**, had reportedly been online since **11 June 2026** and formed part of a far larger trove — some **858,000 files** — that the group attributed to **Reliance Group**. **Reliance Group acknowledged a \"partial breach\"** of its data and said the Indian government had been informed.\n\nThe exposed documents did not come from the plant operator's own network but from a **Reliance** server hosted at a **third-party data centre run by Yotta**. According to Yotta, it **detected and terminated suspicious activity on 29 May 2026** on a server it hosts for **Reliance Infrastructure**, saying it prevented a suspected ransomware execution; **Reliance Infrastructure later informed Yotta, at the end of June, that external threat actors had claimed a data breach**. The episode underscored how a contractor's exposure at a shared hosting provider can put sensitive material about **critical national infrastructure** into criminal hands.\n\n## What was in the leak\n\nReviews of the KKNP-tagged files described **purported blueprints for ventilation and cooling systems** used in the plant's **Units 3 and 4**, as well as what appeared to be the **complete floor layout of a \"common control room.\"** The cache also reportedly contained **vendor proposals, a list of approved suppliers,** and a record of a **2024 meeting on a joint inspection** by the **Nuclear Power Corporation of India (NPCIL)** and Reliance, complete with **photographs of equipment**. The files appeared to be engineering, procurement and project-management records tied to Reliance's contractor role rather than operational reactor data.\n\n## Official response and reactor safety\n\nThe **Nuclear Power Corporation of India (NPCIL)**, which operates the country's nuclear plants, said the breach **did not reveal any sensitive information related to nuclear security**, and reporting noted that the leaked documents **did not appear to relate to the reactors' core systems**, which are supplied by Russia's state-owned **Rosatom**. India's national computer-emergency team, **CERT-In**, opened an investigation, and NPCIL said it was in communication with Reliance. Because the intrusion was attributed to a **third-party hosting environment**, the leaked material was already public, and the full scope of what was taken had not been independently established at the time of reporting, the incident's status remained **unknown**.",
+      "timeline": [
+        {
+          "date": "2026-05-29",
+          "event": "Data-centre provider Yotta says it detected and terminated suspicious activity on a server it hosts for Reliance Infrastructure, adding that a suspected ransomware execution was prevented."
+        },
+        {
+          "date": "2026-06-11",
+          "event": "Roughly 19,000 files tagged 'KKNP' (Kudankulam Nuclear Power Plant), totalling about 14.3 GB, appear on the World Leaks dark-web leak site."
+        },
+        {
+          "date": "2026-06-30",
+          "event": "Reliance Infrastructure informs Yotta that external threat actors have claimed a data breach."
+        },
+        {
+          "date": "2026-07-15",
+          "event": "Indian media report the leak widely; Reliance Group acknowledges a 'partial breach' and says the government has been informed, while NPCIL says no sensitive nuclear-security information was exposed and CERT-In investigates."
+        }
+      ]
+    },
+    "fr": {
+      "title": "World Leaks publie des fichiers de la centrale nucléaire de Kudankulam issus d'une fuite chez Reliance Group",
+      "summary": "Le groupe d'extorsion World Leaks a divulgué environ 19 000 fichiers liés à la centrale nucléaire indienne de Kudankulam, provenant de ce que Reliance Group a qualifié de fuite partielle de ses données hébergées dans un centre de données tiers.",
+      "body": "Aux alentours du **15 juillet 2026**, les médias indiens ont rapporté que le groupe d'extorsion de données **World Leaks** avait publié un vaste ensemble de fichiers relatifs à la **centrale nucléaire de Kudankulam (KKNP)** — la plus grande centrale nucléaire du pays, située au **Tamil Nadu** — sur son site de fuite du dark web. Ces quelque **19 000 fichiers, totalisant environ 14,3 Go**, étaient en ligne depuis le **11 juin 2026** et faisaient partie d'un ensemble bien plus vaste — quelque **858 000 fichiers** — que le groupe attribuait à **Reliance Group**. **Reliance Group a reconnu une « fuite partielle »** de ses données et déclaré que le gouvernement indien avait été informé.\n\nLes documents exposés ne provenaient pas du réseau de l'exploitant de la centrale mais d'un serveur **Reliance** hébergé dans un **centre de données tiers exploité par Yotta**. Selon Yotta, l'entreprise a **détecté et interrompu une activité suspecte le 29 mai 2026** sur un serveur qu'elle héberge pour **Reliance Infrastructure**, affirmant avoir empêché une exécution présumée de rançongiciel ; **Reliance Infrastructure a ensuite informé Yotta, fin juin, que des acteurs malveillants externes revendiquaient une fuite de données**. L'affaire a mis en évidence la façon dont l'exposition d'un sous-traitant chez un hébergeur mutualisé peut faire tomber entre des mains criminelles des documents sensibles concernant des **infrastructures nationales critiques**.\n\n## Le contenu de la fuite\n\nL'examen des fichiers étiquetés KKNP faisait état de **prétendus plans des systèmes de ventilation et de refroidissement** utilisés dans les **unités 3 et 4** de la centrale, ainsi que de ce qui semblait être le **plan complet d'une « salle de commande commune »**. L'ensemble contenait également, selon les rapports, des **propositions de fournisseurs, une liste de fournisseurs agréés** et le compte rendu d'une **réunion de 2024 sur une inspection conjointe** menée par la **Nuclear Power Corporation of India (NPCIL)** et Reliance, accompagné de **photographies d'équipements**. Les fichiers semblaient être des documents d'ingénierie, d'approvisionnement et de gestion de projet liés au rôle de sous-traitant de Reliance, plutôt que des données opérationnelles du réacteur.\n\n## Réponse officielle et sûreté des réacteurs\n\nLa **Nuclear Power Corporation of India (NPCIL)**, qui exploite les centrales nucléaires du pays, a déclaré que la fuite **ne révélait aucune information sensible liée à la sûreté nucléaire**, et les rapports notaient que les documents divulgués **ne semblaient pas concerner les systèmes de cœur des réacteurs**, fournis par le russe **Rosatom**, entreprise d'État. L'équipe nationale de réponse aux urgences informatiques, le **CERT-In**, a ouvert une enquête, et la NPCIL a indiqué être en communication avec Reliance. L'intrusion étant attribuée à un **environnement d'hébergement tiers**, les documents divulgués étant déjà publics et l'ampleur exacte des données dérobées n'ayant pas été établie de manière indépendante au moment des faits, le statut de l'incident restait **inconnu**.",
+      "timeline": [
+        {
+          "date": "2026-05-29",
+          "event": "Le fournisseur de centre de données Yotta indique avoir détecté et interrompu une activité suspecte sur un serveur qu'il héberge pour Reliance Infrastructure, ajoutant qu'une exécution présumée de rançongiciel a été empêchée."
+        },
+        {
+          "date": "2026-06-11",
+          "event": "Environ 19 000 fichiers étiquetés « KKNP » (centrale nucléaire de Kudankulam), totalisant près de 14,3 Go, apparaissent sur le site de fuite de World Leaks sur le dark web."
+        },
+        {
+          "date": "2026-06-30",
+          "event": "Reliance Infrastructure informe Yotta que des acteurs malveillants externes revendiquent une fuite de données."
+        },
+        {
+          "date": "2026-07-15",
+          "event": "Les médias indiens rapportent largement la fuite ; Reliance Group reconnaît une « fuite partielle » et affirme que le gouvernement a été informé, tandis que la NPCIL indique qu'aucune information sensible de sûreté nucléaire n'a été exposée et que le CERT-In enquête."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-07-15T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:21.388Z",
+  "updatedAt": "2026-11-30T21:00:57.446Z"
 }

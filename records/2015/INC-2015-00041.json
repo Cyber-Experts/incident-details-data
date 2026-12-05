@@ -1,153 +1,65 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2015-00041",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2015-00041",
   "state": "published",
-  "lang": "en",
-  "title": "Ashley Madison (Avid Life Media) breach",
-  "summary": "A group calling itself the Impact Team breached infidelity dating site Ashley Madison, then dumped the account data of roughly 32 million users — names, emails, sexual preferences and payment records — after parent company Avid Life Media refused to shut the site down.",
-  "dates": {
-    "disclosed": "2015-07-19",
-    "occurred": "2015-07-15",
-    "confirmed": null,
-    "published": "2015-07-19T12:00:00.000Z",
-    "updated": "2026-11-30T20:58:42.653Z"
+  "source": {
+    "key": "cb:ashley-madison-2015",
+    "hash": "b70bbc5a57a19036fcc5cd937cbc551837f226ae86f86b44b81bfef92486433a"
   },
-  "claim": null,
+  "disclosedOn": "2015-07-19",
+  "occurredOn": "2015-07-15",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "data-theft",
     "motive": "hacktivism",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "hacktivist",
-    "responseStatus": "resolved"
+    "responseStatus": "resolved",
+    "actorType": "hacktivist"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 5.6,
-    "base": 6.2,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 6,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      },
-      {
-        "party": "organisations",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U",
-      "CO": "6"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:V/PS:3/OB:L/OS:1/SB:N/SS:0/H:P-PRI3+O-PRI1/AS:R/AC:U/CO:6"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "special",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00186",
-    "name": "Avid Life Media",
-    "slug": "avid-life-media",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "CA"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00027",
-      "name": "The Impact Team",
-      "slug": "the-impact-team"
-    }
+  "sectors": [
+    "information"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "countries": [
+    "CA"
+  ],
+  "tags": [
+    "data-breach",
+    "extortion",
+    "hacktivism",
+    "ftc-settlement",
+    "data-dump"
+  ],
+  "figures": {
     "recordsAffected": 32000000,
     "peopleAffected": 32000000,
-    "countBasis": "stated",
-    "lossUsd": 1600000,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "lossUsd": 1600000
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:V/PS:3/OB:L/OS:1/SB:N/SS:0/H:P-PRI3+O-PRI1",
+  "victim": {
+    "name": "Avid Life Media",
+    "hq": {
+      "lat": 43.6532,
+      "lng": -79.3832,
+      "city": "Toronto, Ontario"
+    }
+  },
+  "actorNames": [
+    "The Impact Team"
+  ],
+  "parties": [
     {
-      "date": "2015-07-15",
-      "event": "The Impact Team breaches Avid Life Media and warns the company to permanently shut down Ashley Madison and Established Men or face full data exposure."
+      "role": "victim",
+      "ref": "ORG-00186",
+      "name": "Avid Life Media"
     },
     {
-      "date": "2015-07-19",
-      "event": "The breach becomes public; Avid Life Media's CEO Noel Biderman calls it a criminal act and the company refuses to close the sites."
-    },
-    {
-      "date": "2015-07-20",
-      "event": "The Impact Team releases an initial sample of customer records to prove the breach is real."
-    },
-    {
-      "date": "2015-08-18",
-      "event": "More than 60 GB of stolen data — covering roughly 32 million accounts — is published via BitTorrent."
-    },
-    {
-      "date": "2015-08-20",
-      "event": "A second dump releases internal corporate emails, including CEO correspondence."
-    },
-    {
-      "date": "2015-08-28",
-      "event": "Noel Biderman resigns as CEO of Avid Life Media amid the fallout."
-    },
-    {
-      "date": "2016-12-14",
-      "event": "The FTC and 13 states announce a settlement; the company pays $1.6 million of a $17.5 million judgment (largely suspended)."
-    },
-    {
-      "date": "2017-07",
-      "event": "Ruby Corp (formerly Avid Life Media) agrees to an $11.2 million settlement of consumer class-action claims."
+      "role": "actor",
+      "ref": "ACT-00027",
+      "name": "The Impact Team"
     }
   ],
+  "crosswalk": {
+    "hibp": "AshleyMadison",
+    "cyberbreaches": "ashley-madison-2015"
+  },
   "references": [
     "https://en.wikipedia.org/wiki/Ashley_Madison_data_breach",
     "https://www.ftc.gov/news-events/news/press-releases/2016/12/operators-ashleymadisoncom-settle-ftc-state-charges-resulting-2015-data-breach-exposed-36-million",
@@ -155,21 +67,87 @@
     "https://www.wired.com/2015/08/happened-hackers-posted-stolen-ashley-madison-data/",
     "https://haveibeenpwned.com/PwnedWebsites#AshleyMadison"
   ],
-  "crosswalk": {
-    "hibp": "AshleyMadison",
-    "cyberbreaches": "ashley-madison-2015"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Ideology"
+  "texts": {
+    "en": {
+      "title": "Ashley Madison (Avid Life Media) breach",
+      "summary": "A group calling itself the Impact Team breached infidelity dating site Ashley Madison, then dumped the account data of roughly 32 million users — names, emails, sexual preferences and payment records — after parent company Avid Life Media refused to shut the site down.",
+      "body": "In **July 2015**, a group calling itself the **Impact Team** announced it had breached **Ashley Madison**, the Toronto-based dating site that marketed extramarital affairs under the slogan \"Life is short. Have an affair.\" The attackers demanded that parent company **Avid Life Media** permanently shut down Ashley Madison and a sister site, **Established Men**, or they would publish the site's entire customer database. The company refused — and the attackers followed through.\n\n## What happened\n\nThe Impact Team obtained access to Avid Life Media's systems and exfiltrated the company's account database along with internal corporate records. On **15 July 2015** they issued their ultimatum; by **19 July** the breach was public, and CEO **Noel Biderman** characterised it as a criminal act. When the company declined to close the sites, the attackers escalated.\n\nOn **18 August 2015** the Impact Team published **more than 60 GB of data** via BitTorrent, covering roughly **32 million accounts**. A second dump on **20 August** released internal corporate emails, including the CEO's correspondence.\n\n## What was exposed\n\nThe leaked data included:\n\n- Real names, email addresses, and home addresses provided at sign-up\n- Sexual preferences and account activity\n- Partial credit-card and payment-transaction records\n\nThe dump exposed a particularly damaging fact: Ashley Madison's **paid \"full delete\" service**, which charged users to erase their profiles, had **not actually removed their data** — directly contradicting the company's marketing.\n\n## Impact\n\nThe fallout was severe and personal. The exposure of named users triggered widespread **extortion campaigns** demanding Bitcoin payments, and was linked to reports of suicides. CEO Noel Biderman **resigned on 28 August 2015**.\n\nRegulators acted on the underlying security and marketing failures. In **December 2016**, the **U.S. FTC and 13 states plus the District of Columbia** settled with the company (by then renamed Ruby Corp), which agreed to a **$17.5 million judgment, largely suspended, paying $1.6 million**. The FTC alleged both **lax data-security practices** and the use of **fake \"engager\" profiles** to lure users. In 2017, Ruby Corp agreed to an additional **$11.2 million** settlement of consumer class-action claims.\n\n## Why it matters\n\nThe Ashley Madison breach reshaped thinking about the **real-world harm of data exposure**. Unlike payment-card breaches, where the damage is largely financial and reversible, this leak exposed intimate personal information that could not be undone — fuelling extortion, reputational ruin, and tragedy. It also became a landmark **data-deletion and truth-in-marketing case**: charging users to erase data the company quietly retained drew direct regulatory action and foreshadowed later \"right to erasure\" requirements under regimes such as the GDPR.",
+      "timeline": [
+        {
+          "date": "2015-07-15",
+          "event": "The Impact Team breaches Avid Life Media and warns the company to permanently shut down Ashley Madison and Established Men or face full data exposure."
+        },
+        {
+          "date": "2015-07-19",
+          "event": "The breach becomes public; Avid Life Media's CEO Noel Biderman calls it a criminal act and the company refuses to close the sites."
+        },
+        {
+          "date": "2015-07-20",
+          "event": "The Impact Team releases an initial sample of customer records to prove the breach is real."
+        },
+        {
+          "date": "2015-08-18",
+          "event": "More than 60 GB of stolen data — covering roughly 32 million accounts — is published via BitTorrent."
+        },
+        {
+          "date": "2015-08-20",
+          "event": "A second dump releases internal corporate emails, including CEO correspondence."
+        },
+        {
+          "date": "2015-08-28",
+          "event": "Noel Biderman resigns as CEO of Avid Life Media amid the fallout."
+        },
+        {
+          "date": "2016-12-14",
+          "event": "The FTC and 13 states announce a settlement; the company pays $1.6 million of a $17.5 million judgment (largely suspended)."
+        },
+        {
+          "date": "2017-07",
+          "event": "Ruby Corp (formerly Avid Life Media) agrees to an $11.2 million settlement of consumer class-action claims."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Compromission d'Ashley Madison (Avid Life Media)",
+      "summary": "Un groupe se nommant l'Impact Team a piraté le site de rencontres adultères Ashley Madison, puis a divulgué les données de compte d'environ 32 millions d'utilisateurs — noms, e-mails, préférences sexuelles et historiques de paiement — après que la société mère Avid Life Media a refusé de fermer le site.",
+      "body": "En **juillet 2015**, un groupe se nommant l'**Impact Team** a annoncé avoir piraté **Ashley Madison**, le site de rencontres basé à Toronto qui faisait la promotion des relations extraconjugales sous le slogan « La vie est courte. Ayez une aventure. » Les attaquants ont exigé que la société mère **Avid Life Media** ferme définitivement Ashley Madison et un site jumeau, **Established Men**, faute de quoi ils publieraient l'intégralité de la base de données clients du site. L'entreprise a refusé — et les attaquants ont mis leur menace à exécution.\n\n## Ce qui s'est passé\n\nL'Impact Team a obtenu l'accès aux systèmes d'Avid Life Media et exfiltré la base de données des comptes de l'entreprise ainsi que des dossiers internes. Le **15 juillet 2015**, ils ont lancé leur ultimatum ; le **19 juillet**, la compromission était publique, et le PDG **Noel Biderman** la qualifiait d'acte criminel. Lorsque l'entreprise a refusé de fermer les sites, les attaquants ont intensifié leur action.\n\nLe **18 août 2015**, l'Impact Team a publié **plus de 60 Go de données** via BitTorrent, couvrant environ **32 millions de comptes**. Une seconde divulgation, le **20 août**, a révélé des e-mails internes de l'entreprise, dont la correspondance du PDG.\n\n## Ce qui a été exposé\n\nLes données divulguées comprenaient :\n\n- Noms réels, adresses e-mail et adresses postales fournis à l'inscription\n- Préférences sexuelles et activité des comptes\n- Données partielles de carte de crédit et historiques de transactions de paiement\n\nLa divulgation a mis au jour un fait particulièrement dommageable : le **service payant de « suppression complète »** d'Ashley Madison, qui facturait aux utilisateurs l'effacement de leur profil, **n'avait en réalité pas supprimé leurs données** — contredisant directement la communication de l'entreprise.\n\n## Impact\n\nLes conséquences furent graves et personnelles. L'exposition d'utilisateurs nommément identifiés a déclenché de vastes **campagnes d'extorsion** réclamant des paiements en Bitcoin, et a été reliée à des cas de suicide rapportés. Le PDG Noel Biderman a **démissionné le 28 août 2015**.\n\nLes régulateurs ont réagi aux manquements sous-jacents en matière de sécurité et de communication commerciale. En **décembre 2016**, la **FTC américaine et 13 États plus le district de Columbia** ont conclu un accord avec l'entreprise (alors renommée Ruby Corp), qui a accepté un **jugement de 17,5 millions de dollars, en grande partie suspendu, en versant 1,6 million**. La FTC reprochait à la fois des **pratiques laxistes de sécurité des données** et l'utilisation de **faux profils « engageurs »** pour appâter les utilisateurs. En 2017, Ruby Corp a accepté un règlement supplémentaire de **11,2 millions de dollars** des plaintes d'action collective de consommateurs.\n\n## Pourquoi c'est important\n\nLa compromission d'Ashley Madison a transformé la réflexion sur le **préjudice réel de l'exposition des données**. Contrairement aux compromissions de cartes de paiement, où le dommage est largement financier et réversible, cette fuite a exposé des informations personnelles intimes irréversibles — alimentant extorsion, ruine de réputation et drames. Elle est également devenue une affaire emblématique de **suppression des données et de loyauté de la communication commerciale** : facturer aux utilisateurs l'effacement de données que l'entreprise conservait discrètement a entraîné une action réglementaire directe et préfiguré les exigences ultérieures de « droit à l'effacement » de régimes tels que le RGPD.",
+      "timeline": [
+        {
+          "date": "2015-07-15",
+          "event": "L'Impact Team pénètre chez Avid Life Media et somme l'entreprise de fermer définitivement Ashley Madison et Established Men, sous peine d'une exposition totale des données."
+        },
+        {
+          "date": "2015-07-19",
+          "event": "La compromission devient publique ; le PDG d'Avid Life Media, Noel Biderman, la qualifie d'acte criminel et l'entreprise refuse de fermer les sites."
+        },
+        {
+          "date": "2015-07-20",
+          "event": "L'Impact Team publie un premier échantillon de dossiers clients pour prouver la réalité de la compromission."
+        },
+        {
+          "date": "2015-08-18",
+          "event": "Plus de 60 Go de données volées — couvrant environ 32 millions de comptes — sont publiés via BitTorrent."
+        },
+        {
+          "date": "2015-08-20",
+          "event": "Une seconde divulgation publie des e-mails internes de l'entreprise, dont la correspondance du PDG."
+        },
+        {
+          "date": "2015-08-28",
+          "event": "Noel Biderman démissionne de son poste de PDG d'Avid Life Media dans la tourmente."
+        },
+        {
+          "date": "2016-12-14",
+          "event": "La FTC et 13 États annoncent un règlement ; l'entreprise verse 1,6 million de dollars sur un jugement de 17,5 millions (en grande partie suspendu)."
+        },
+        {
+          "date": "2017-07",
+          "event": "Ruby Corp (anciennement Avid Life Media) accepte un règlement de 11,2 millions de dollars des plaintes d'action collective de consommateurs."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2015-07-19T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:25:56.250Z",
+  "updatedAt": "2026-11-30T20:58:42.653Z"
 }

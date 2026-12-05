@@ -1,175 +1,145 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2017-00059",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2017-00059",
   "state": "published",
-  "lang": "en",
-  "title": "Uber 2016 data breach and cover-up",
-  "summary": "Attackers stole personal data on 57 million Uber riders and drivers in October 2016. Rather than disclose, Uber paid the hackers a $100,000 ransom and disguised it as a bug bounty — a cover-up that led to a $148 million multistate settlement and the criminal conviction of Uber's security chief.",
-  "dates": {
-    "disclosed": "2017-11-21",
-    "occurred": "2016-10-01",
-    "confirmed": null,
-    "published": "2017-11-21T12:00:00.000Z",
-    "updated": "2026-11-30T20:58:53.172Z"
+  "source": {
+    "key": "cb:uber-2016",
+    "hash": "a9c6a710f256f81d66761765682aed199290dd9dd287c44cfc37b17a86d6445f"
   },
-  "claim": null,
+  "disclosedOn": "2017-11-21",
+  "occurredOn": "2016-10-01",
   "classification": {
-    "vector": "unknown",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "unknown",
+    "impact": "data-theft",
     "responseStatus": "resolved"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 5.6,
-    "base": 5.6,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 4.9,
-      "organisations": 1.4,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      },
-      {
-        "party": "organisations",
-        "kind": "PRO",
-        "severity": 1
-      },
-      {
-        "party": "organisations",
-        "kind": "TRU",
-        "severity": 2
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U",
-      "CO": "8",
-      "RN": "P"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:H/PS:3/OB:L/OS:2/SB:N/SS:0/H:P-PRI3+O-PRO1+O-TRU2/AS:C/AC:U/CO:8/RN:P"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "basic",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00398",
-    "name": "Uber Technologies, Inc.",
-    "slug": "uber-technologies-inc",
-    "sectors": [
-      "information",
-      "transportation"
-    ],
-    "naics": [
-      "51",
-      "48-49"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "sectors": [
+    "information",
+    "transportation"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "data-breach",
+    "cover-up",
+    "ransom",
+    "bug-bounty-abuse",
+    "insider-accountability",
+    "ftc-settlement"
+  ],
+  "figures": {
     "recordsAffected": 57000000,
     "peopleAffected": 57000000,
-    "countBasis": "stated",
     "lossUsd": 148000000,
     "ransomDemandedUsd": 100000,
-    "ransomPaidUsd": 100000,
-    "downtimeHours": null
+    "ransomPaidUsd": 100000
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:H/PS:3/OB:L/OS:2/SB:N/SS:0/H:P-PRI3+O-PRO1+O-TRU2",
+  "victim": {
+    "name": "Uber Technologies, Inc.",
+    "hq": {
+      "lat": 37.7749,
+      "lng": -122.4194,
+      "city": "San Francisco, California"
+    }
+  },
+  "parties": [
     {
-      "date": "2016-10",
-      "event": "Attackers access an Uber private GitHub repository, find AWS credentials, and download a backup containing data on 57 million riders and drivers."
-    },
-    {
-      "date": "2016-11",
-      "event": "The attackers email Uber demanding payment. Uber's security team, led by CSO Joe Sullivan, pays $100,000 in bitcoin and has the hackers sign non-disclosure agreements."
-    },
-    {
-      "date": "2016-11",
-      "event": "Uber disguises the payment as a 'bug bounty' award and does not notify regulators or affected users."
-    },
-    {
-      "date": "2017-11-21",
-      "event": "New Uber CEO Dara Khosrowshahi publicly discloses the breach and the cover-up, more than a year after the fact."
-    },
-    {
-      "date": "2018-04-12",
-      "event": "Uber agrees to an expanded settlement with the U.S. Federal Trade Commission over the breach and its handling."
-    },
-    {
-      "date": "2018-09-26",
-      "event": "Uber settles with the attorneys general of all 50 states and Washington, D.C. for $148 million."
-    },
-    {
-      "date": "2019-10-30",
-      "event": "Brandon Glover and Vasile Mereacre plead guilty to federal computer fraud charges for the extortion."
-    },
-    {
-      "date": "2022-10-05",
-      "event": "A federal jury convicts former CSO Joe Sullivan of obstructing an FTC proceeding and misprision of a felony for concealing the breach."
+      "role": "victim",
+      "ref": "ORG-00398",
+      "name": "Uber Technologies, Inc."
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "uber-2016"
+  },
   "references": [
     "https://www.justice.gov/usao-ndca/pr/former-chief-security-officer-uber-convicted-federal-charges-covering-data-breach",
     "https://www.npr.org/2018/09/27/652119109/uber-pays-148-million-over-year-long-cover-up-of-data-breach",
     "https://www.ftc.gov/news-events/news/press-releases/2018/04/uber-agrees-expanded-settlement-ftc-related-privacy-security-claims",
     "https://www.techtarget.com/searchsecurity/news/252525808/Former-Uber-CSO-Joe-Sullivan-found-guilty-in-breach-cover-up"
   ],
-  "crosswalk": {
-    "cyberbreaches": "uber-2016"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Uber 2016 data breach and cover-up",
+      "summary": "Attackers stole personal data on 57 million Uber riders and drivers in October 2016. Rather than disclose, Uber paid the hackers a $100,000 ransom and disguised it as a bug bounty — a cover-up that led to a $148 million multistate settlement and the criminal conviction of Uber's security chief.",
+      "body": "On **21 November 2017**, more than a year after the fact, **Uber** disclosed that attackers had stolen the personal data of **57 million riders and drivers** in **October 2016** — and that the company had **paid the hackers $100,000 to keep quiet** rather than report the breach. The incident became the defining case study in corporate breach cover-ups and the first U.S. prosecution of an executive for concealing one.\n\n## What happened\n\nIn October 2016, two attackers — later identified as **Brandon Glover** and **Vasile Mereacre** — gained access to a **private Uber GitHub repository** used by the company's engineers. Inside, they found **Amazon Web Services credentials** that were valid for Uber's cloud storage. Using those keys, they downloaded a backup archive containing rider and driver records.\n\nThe haul included the names, email addresses, and mobile phone numbers of roughly **57 million users worldwide**, plus the **driver's license numbers of around 600,000 U.S. drivers**.\n\n## The cover-up\n\nInstead of disclosing the breach to regulators and affected individuals — as required under data-breach notification laws, and while Uber was already under active FTC investigation over an earlier 2014 incident — Uber's security leadership chose concealment.\n\nChief Security Officer **Joe Sullivan** and his team **paid the attackers $100,000 in bitcoin** and had them **sign non-disclosure agreements** falsely attesting that no data had been taken. The payment was routed through Uber's **HackerOne bug-bounty program** to make it look like a routine security reward, even though the typical bounty ceiling at the time was a fraction of that sum.\n\nThe breach stayed hidden until new CEO **Dara Khosrowshahi** learned of it and went public in November 2017.\n\n## Impact\n\n- **57 million** rider and driver records exposed, including **600,000 driver's license numbers**.\n- A **$148 million** settlement in September 2018 with the attorneys general of **all 50 U.S. states** and the District of Columbia — at the time the largest multistate data-breach settlement on record.\n- An **expanded FTC consent order** requiring 20 years of privacy audits.\n- The two extortionists, Glover and Mereacre, **pleaded guilty** to federal computer-fraud charges in 2019.\n- CSO **Joe Sullivan was criminally convicted** in 2022 of obstructing the FTC and misprision of a felony, and sentenced to three years' probation plus a $50,000 fine — the first time a corporate security executive faced criminal liability for a breach cover-up.\n\n## Why it matters\n\nThe Uber case redrew the line between a security incident and a crime. The breach itself was unremarkable — leaked cloud credentials in a code repository, a pattern repeated across the industry. What made it historic was the **decision to conceal it and dress up an extortion payment as a bug bounty**. Sullivan's conviction sent an unambiguous message to every CISO: **the duty to disclose is a legal obligation, not a discretionary call**, and an executive who buries a breach can be held personally and criminally accountable.",
+      "timeline": [
+        {
+          "date": "2016-10",
+          "event": "Attackers access an Uber private GitHub repository, find AWS credentials, and download a backup containing data on 57 million riders and drivers."
+        },
+        {
+          "date": "2016-11",
+          "event": "The attackers email Uber demanding payment. Uber's security team, led by CSO Joe Sullivan, pays $100,000 in bitcoin and has the hackers sign non-disclosure agreements."
+        },
+        {
+          "date": "2016-11",
+          "event": "Uber disguises the payment as a 'bug bounty' award and does not notify regulators or affected users."
+        },
+        {
+          "date": "2017-11-21",
+          "event": "New Uber CEO Dara Khosrowshahi publicly discloses the breach and the cover-up, more than a year after the fact."
+        },
+        {
+          "date": "2018-04-12",
+          "event": "Uber agrees to an expanded settlement with the U.S. Federal Trade Commission over the breach and its handling."
+        },
+        {
+          "date": "2018-09-26",
+          "event": "Uber settles with the attorneys general of all 50 states and Washington, D.C. for $148 million."
+        },
+        {
+          "date": "2019-10-30",
+          "event": "Brandon Glover and Vasile Mereacre plead guilty to federal computer fraud charges for the extortion."
+        },
+        {
+          "date": "2022-10-05",
+          "event": "A federal jury convicts former CSO Joe Sullivan of obstructing an FTC proceeding and misprision of a felony for concealing the breach."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Violation de données et dissimulation Uber 2016",
+      "summary": "Des attaquants ont volé les données personnelles de 57 millions de passagers et chauffeurs Uber en octobre 2016. Plutôt que de divulguer l'incident, Uber a versé aux pirates une rançon de 100 000 dollars en la déguisant en prime de bug — une dissimulation qui a entraîné un règlement de 148 millions de dollars avec les États et la condamnation pénale du responsable de la sécurité d'Uber.",
+      "body": "Le **21 novembre 2017**, plus d'un an après les faits, **Uber** a révélé que des attaquants avaient volé les données personnelles de **57 millions de passagers et chauffeurs** en **octobre 2016** — et que l'entreprise avait **payé les pirates 100 000 dollars pour acheter leur silence** plutôt que de signaler la violation. L'incident est devenu l'étude de cas de référence en matière de dissimulation de violation par une entreprise, et la première poursuite américaine d'un dirigeant pour avoir caché un tel incident.\n\n## Ce qui s'est passé\n\nEn octobre 2016, deux attaquants — identifiés par la suite comme **Brandon Glover** et **Vasile Mereacre** — ont obtenu l'accès à un **dépôt GitHub privé d'Uber** utilisé par les ingénieurs de l'entreprise. Ils y ont trouvé des **identifiants Amazon Web Services** valides pour le stockage cloud d'Uber. À l'aide de ces clés, ils ont téléchargé une archive de sauvegarde contenant des dossiers de passagers et de chauffeurs.\n\nLe butin comprenait les noms, adresses électroniques et numéros de téléphone mobile d'environ **57 millions d'utilisateurs dans le monde**, ainsi que les **numéros de permis de conduire d'environ 600 000 chauffeurs américains**.\n\n## La dissimulation\n\nAu lieu de divulguer la violation aux régulateurs et aux personnes concernées — comme l'exigent les lois sur la notification des violations de données, et alors qu'Uber faisait déjà l'objet d'une enquête active de la FTC à la suite d'un incident antérieur en 2014 — la direction de la sécurité d'Uber a choisi la dissimulation.\n\nLe directeur de la sécurité (RSSI) **Joe Sullivan** et son équipe ont **payé aux attaquants 100 000 dollars en bitcoin** et leur ont fait **signer des accords de confidentialité** attestant faussement qu'aucune donnée n'avait été dérobée. Le paiement a été acheminé via le **programme de prime de bug HackerOne** d'Uber pour le faire passer pour une récompense de sécurité de routine, alors même que le plafond habituel de ces primes à l'époque ne représentait qu'une fraction de cette somme.\n\nLa violation est restée cachée jusqu'à ce que le nouveau PDG **Dara Khosrowshahi** en prenne connaissance et la rende publique en novembre 2017.\n\n## Impact\n\n- **57 millions** de dossiers de passagers et de chauffeurs exposés, dont **600 000 numéros de permis de conduire**.\n- Un règlement de **148 millions de dollars** en septembre 2018 avec les procureurs généraux des **50 États américains** et du district de Columbia — à l'époque le plus important règlement multi-États jamais conclu pour une violation de données.\n- Une **ordonnance élargie de la FTC** imposant 20 ans d'audits de confidentialité.\n- Les deux extorqueurs, Glover et Mereacre, ont **plaidé coupables** d'accusations fédérales de fraude informatique en 2019.\n- Le RSSI **Joe Sullivan a été condamné au pénal** en 2022 pour entrave à la FTC et non-dénonciation d'un crime, et condamné à trois ans de probation et à une amende de 50 000 dollars — la première fois qu'un cadre dirigeant de la sécurité d'une entreprise encourait une responsabilité pénale pour la dissimulation d'une violation.\n\n## Pourquoi c'est important\n\nL'affaire Uber a redessiné la frontière entre un incident de sécurité et un délit. La violation elle-même était banale — des identifiants cloud divulgués dans un dépôt de code, un schéma répété dans tout le secteur. Ce qui l'a rendue historique, c'est la **décision de la dissimuler et de déguiser un paiement d'extorsion en prime de bug**. La condamnation de Sullivan a envoyé un message sans ambiguïté à chaque RSSI : **l'obligation de divulguer est une obligation légale, et non un choix discrétionnaire**, et un dirigeant qui enterre une violation peut être tenu personnellement et pénalement responsable.",
+      "timeline": [
+        {
+          "date": "2016-10",
+          "event": "Des attaquants accèdent à un dépôt GitHub privé d'Uber, y trouvent des identifiants AWS et téléchargent une sauvegarde contenant les données de 57 millions de passagers et chauffeurs."
+        },
+        {
+          "date": "2016-11",
+          "event": "Les attaquants envoient un courriel à Uber réclamant un paiement. L'équipe de sécurité, dirigée par le RSSI Joe Sullivan, verse 100 000 dollars en bitcoin et fait signer aux pirates des accords de confidentialité."
+        },
+        {
+          "date": "2016-11",
+          "event": "Uber déguise le paiement en récompense de « prime de bug » et n'avertit ni les régulateurs ni les utilisateurs concernés."
+        },
+        {
+          "date": "2017-11-21",
+          "event": "Le nouveau PDG d'Uber, Dara Khosrowshahi, divulgue publiquement la violation et la dissimulation, plus d'un an après les faits."
+        },
+        {
+          "date": "2018-04-12",
+          "event": "Uber accepte un règlement élargi avec la Federal Trade Commission américaine au sujet de la violation et de sa gestion."
+        },
+        {
+          "date": "2018-09-26",
+          "event": "Uber conclut un règlement de 148 millions de dollars avec les procureurs généraux des 50 États et de Washington, D.C."
+        },
+        {
+          "date": "2019-10-30",
+          "event": "Brandon Glover et Vasile Mereacre plaident coupables d'accusations fédérales de fraude informatique pour l'extorsion."
+        },
+        {
+          "date": "2022-10-05",
+          "event": "Un jury fédéral reconnaît l'ancien RSSI Joe Sullivan coupable d'entrave à une procédure de la FTC et de non-dénonciation d'un crime pour avoir dissimulé la violation."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2017-11-21T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:25:59.086Z",
+  "updatedAt": "2026-11-30T20:58:53.172Z"
 }

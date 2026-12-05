@@ -1,149 +1,117 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2024-00036",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2024-00036",
   "state": "published",
-  "lang": "en",
-  "title": "City of Helsinki Education Division breach",
-  "summary": "An attacker exploited an unpatched vulnerability in a remote access server to breach the City of Helsinki's Education Division, exposing personal data of tens of thousands of students, guardians, and staff, plus sensitive welfare records.",
-  "dates": {
-    "disclosed": "2024-05-02",
-    "occurred": "2024-04-30",
-    "confirmed": null,
-    "published": "2024-05-02T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:17.989Z"
+  "source": {
+    "key": "cb:city-of-helsinki-2024",
+    "hash": "dd007ddee982d8faeac9ef72f4f8bba5c980dbecab331f140c0f86eff0dfc707"
   },
-  "claim": null,
+  "disclosedOn": "2024-05-02",
+  "occurredOn": "2024-04-30",
   "classification": {
-    "vector": "vulnerability-exploit",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit",
     "responseStatus": "resolved"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.7,
-    "base": 1.9,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 1.4,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:H/PS:1/OB:L/OS:U/SB:U/SS:U/H:P-PRI1/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "basic",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "FI"
+  ],
+  "tags": [
+    "vulnerability-exploit",
+    "data-breach",
+    "government",
+    "education",
+    "unpatched-server",
+    "finland"
+  ],
+  "figures": {
+    "recordsAffected": 120000,
+    "peopleAffected": 120000
   },
   "victim": {
-    "id": "ORG-01038",
     "name": "City of Helsinki",
-    "slug": "city-of-helsinki",
-    "sectors": [
-      "public-administration"
-    ],
-    "naics": [
-      "92"
-    ],
-    "countries": [
-      "FI"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 60.1699,
+      "lng": 24.9384,
+      "city": "Helsinki"
+    }
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": 120000,
-    "peopleAffected": 120000,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "parties": [
     {
-      "date": "2024-04-30",
-      "event": "An attacker exploits a vulnerability in a remote access server to enter the Education Division network."
-    },
-    {
-      "date": "2024-05-02",
-      "event": "The City of Helsinki publicly announces that its Education Division was the target of a data breach."
-    },
-    {
-      "date": "2024-05-13",
-      "event": "The city reveals the breach is far larger than first thought, potentially affecting all city personnel and over 80,000 students and guardians."
-    },
-    {
-      "date": "2024-06",
-      "event": "Investigation confirms the attacker accessed network drives containing sensitive student welfare and special-support records."
-    },
-    {
-      "date": "2024-12",
-      "event": "Finland's Safety Investigation Authority finalises its report on the breach."
+      "role": "victim",
+      "ref": "ORG-01038",
+      "name": "City of Helsinki"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "city-of-helsinki-2024"
+  },
   "references": [
     "https://www.hel.fi/en/news/city-of-helsinkis-education-division-target-of-data-breach",
     "https://www.bleepingcomputer.com/news/security/helsinki-suffers-data-breach-after-hackers-exploit-unpatched-flaw/",
     "https://www.hel.fi/en/news/investigation-into-helsinki-education-division-data-breach-proceeds",
     "https://securityaffairs.com/163088/data-breach/city-of-helsinki-data-breach.html"
   ],
-  "crosswalk": {
-    "cyberbreaches": "city-of-helsinki-2024"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "City of Helsinki Education Division breach",
+      "summary": "An attacker exploited an unpatched vulnerability in a remote access server to breach the City of Helsinki's Education Division, exposing personal data of tens of thousands of students, guardians, and staff, plus sensitive welfare records.",
+      "body": "On **2 May 2024**, the **City of Helsinki** disclosed that its **Education Division** had suffered a major data breach. The intrusion, traced to an **unpatched remote access server**, ranks among the largest breaches of personal data ever to hit a Finnish municipality, ultimately touching students, guardians, and the city's entire workforce.\n\n## What happened\n\nThe attacker gained entry by exploiting a **known vulnerability in a remote access (VPN) server** operated by the Education Division. A vendor **hotfix patch was already available** to close the flaw, but it had not been installed on the affected server — a lapse strikingly similar to other landmark breaches caused by unpatched internet-facing infrastructure.\n\nOnce inside the Education Division network, the intruder reached **network drives** containing a broad range of files. The City of Helsinki emphasised that the attacker did **not** obtain passwords or the contents of email accounts, but did access a large volume of identifying and sensitive personal data.\n\n## Impact\n\n- The breach potentially affected **over 80,000 students and their guardians**, as well as **all City of Helsinki personnel** — by some counts well over 120,000 individuals in total.\n- Exposed data included **usernames and email addresses of all city staff**, plus **personal identity codes and addresses** of students, guardians, and Education Division employees.\n- Most seriously, the attacker reached network drives holding **sensitive welfare records** — including information about early-childhood-education fees, the status of children, student-welfare requests, and records concerning children's need for special support.\n- The city reported **no confirmed misuse** of the stolen data at the time, but warned affected individuals to remain vigilant.\n\n## Response\n\nThe City of Helsinki notified the Finnish Data Protection Ombudsman, the police, and the National Cyber Security Centre, and launched a public-notice campaign to reach affected groups. Finland's **Safety Investigation Authority** conducted an independent investigation, publishing findings on the failures that allowed the breach.\n\n## Why it matters\n\nThe Helsinki Education Division breach is a cautionary tale about **patch management in the public sector**. A single unpatched VPN server exposed the most sensitive records a municipality holds — data about vulnerable children and their families. It reinforced, at the local-government level, the same lesson that Equifax taught at corporate scale: that known, fixable vulnerabilities on internet-facing systems are the most common and most preventable path to catastrophic compromise.",
+      "timeline": [
+        {
+          "date": "2024-04-30",
+          "event": "An attacker exploits a vulnerability in a remote access server to enter the Education Division network."
+        },
+        {
+          "date": "2024-05-02",
+          "event": "The City of Helsinki publicly announces that its Education Division was the target of a data breach."
+        },
+        {
+          "date": "2024-05-13",
+          "event": "The city reveals the breach is far larger than first thought, potentially affecting all city personnel and over 80,000 students and guardians."
+        },
+        {
+          "date": "2024-06",
+          "event": "Investigation confirms the attacker accessed network drives containing sensitive student welfare and special-support records."
+        },
+        {
+          "date": "2024-12",
+          "event": "Finland's Safety Investigation Authority finalises its report on the breach."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Violation de la division Éducation de la Ville d'Helsinki",
+      "summary": "Un attaquant a exploité une vulnérabilité non corrigée sur un serveur d'accès distant pour s'introduire dans la division Éducation de la Ville d'Helsinki, exposant les données personnelles de dizaines de milliers d'élèves, de tuteurs et d'agents, ainsi que des dossiers sensibles d'aide sociale.",
+      "body": "Le **2 mai 2024**, la **Ville d'Helsinki** a révélé que sa **division Éducation** avait subi une violation de données majeure. L'intrusion, attribuée à un **serveur d'accès distant non corrigé**, figure parmi les plus importantes violations de données personnelles jamais subies par une municipalité finlandaise, touchant finalement élèves, tuteurs et l'ensemble du personnel de la Ville.\n\n## Ce qui s'est passé\n\nL'attaquant a obtenu l'accès en exploitant une **vulnérabilité connue sur un serveur d'accès distant (VPN)** exploité par la division Éducation. Un **correctif (hotfix) du fournisseur était déjà disponible** pour combler la faille, mais il n'avait pas été installé sur le serveur concerné — une défaillance étonnamment proche d'autres violations marquantes causées par des infrastructures exposées à Internet non corrigées.\n\nUne fois à l'intérieur du réseau de la division Éducation, l'intrus a atteint des **disques réseau** contenant une large gamme de fichiers. La Ville d'Helsinki a souligné que l'attaquant **n'a pas** obtenu de mots de passe ni le contenu de comptes de messagerie, mais a bien accédé à un grand volume de données personnelles identifiantes et sensibles.\n\n## Impact\n\n- La violation a potentiellement touché **plus de 80 000 élèves et leurs tuteurs**, ainsi que **l'ensemble du personnel de la Ville d'Helsinki** — selon certains décomptes, bien plus de 120 000 personnes au total.\n- Les données exposées comprenaient **les noms d'utilisateur et adresses e-mail de tout le personnel municipal**, ainsi que **les codes d'identité personnels et adresses** des élèves, tuteurs et agents de la division Éducation.\n- Plus grave encore, l'attaquant a atteint des disques réseau hébergeant des **dossiers sensibles d'aide sociale** — incluant des informations sur les frais d'éducation de la petite enfance, le statut d'enfants, les demandes d'aide aux élèves et des dossiers relatifs au besoin de soutien spécialisé d'enfants.\n- La Ville n'a signalé **aucune utilisation abusive confirmée** des données dérobées à ce moment, mais a appelé les personnes concernées à rester vigilantes.\n\n## Réponse\n\nLa Ville d'Helsinki a notifié le Médiateur finlandais à la protection des données, la police et le Centre national de cybersécurité, et a lancé une campagne d'avis public pour atteindre les groupes concernés. L'**Autorité finlandaise d'enquête de sécurité** a mené une enquête indépendante, publiant ses conclusions sur les défaillances ayant permis la violation.\n\n## Pourquoi c'est important\n\nLa violation de la division Éducation d'Helsinki est un avertissement sur la **gestion des correctifs dans le secteur public**. Un seul serveur VPN non corrigé a exposé les dossiers les plus sensibles que détient une municipalité — des données sur des enfants vulnérables et leurs familles. Elle a renforcé, à l'échelon des collectivités locales, la même leçon qu'Equifax avait enseignée à l'échelle de l'entreprise : les vulnérabilités connues et corrigeables sur les systèmes exposés à Internet constituent la voie la plus courante et la plus évitable vers une compromission catastrophique.",
+      "timeline": [
+        {
+          "date": "2024-04-30",
+          "event": "Un attaquant exploite une vulnérabilité sur un serveur d'accès distant pour pénétrer le réseau de la division Éducation."
+        },
+        {
+          "date": "2024-05-02",
+          "event": "La Ville d'Helsinki annonce publiquement que sa division Éducation a été la cible d'une violation de données."
+        },
+        {
+          "date": "2024-05-13",
+          "event": "La Ville révèle que la violation est bien plus vaste qu'estimé initialement, touchant potentiellement l'ensemble du personnel municipal et plus de 80 000 élèves et tuteurs."
+        },
+        {
+          "date": "2024-06",
+          "event": "L'enquête confirme que l'attaquant a accédé à des disques réseau contenant des dossiers sensibles d'aide aux élèves et de soutien spécialisé."
+        },
+        {
+          "date": "2024-12",
+          "event": "L'Autorité finlandaise d'enquête de sécurité finalise son rapport sur la violation."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2024-05-02T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:12.875Z",
+  "updatedAt": "2026-11-30T20:59:17.989Z"
 }

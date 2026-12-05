@@ -1,132 +1,65 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00622",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00622",
   "state": "published",
-  "lang": "en",
-  "title": "AdaptHealth reports material breach of patient data after social-engineering attack",
-  "summary": "Home medical equipment provider AdaptHealth disclosed a material cybersecurity incident in which a social-engineering attack on a third-party contractor let a threat actor into its cloud systems and reach patient personal and health information.",
-  "dates": {
-    "disclosed": "2026-07-02",
-    "occurred": "2026-06-15",
-    "confirmed": "2026-08-14",
-    "published": "2026-07-02T12:00:00.000Z",
-    "updated": "2026-11-28T05:16:52.360Z"
+  "source": {
+    "key": "cb:adapthealth-2026-07-02",
+    "hash": "fb1bf7875ff04bbddd548447b57b72602824aba14aa3b239d038bfd7c19f118e"
   },
-  "claim": null,
+  "disclosedOn": "2026-07-02",
+  "occurredOn": "2026-06-15",
+  "confirmedOn": "2026-08-14",
+  "claim": {
+    "victimResponse": "confirmed",
+    "responseOn": "2026-08-14",
+    "responseSource": "https://oag.ca.gov/privacy/databreach/list",
+    "checkedOn": "2026-11-28"
+  },
   "classification": {
-    "vector": "unknown",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "unknown",
+    "impact": "data-theft",
     "responseStatus": "ongoing"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2.6,
-    "base": 2.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 2.1,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:3/OB:L/OS:U/SB:N/SS:0/H:P-PRI3/AS:C/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "special",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "data-breach",
+    "adapthealth",
+    "healthcare",
+    "social-engineering",
+    "extortion",
+    "third-party"
+  ],
+  "rated": "PB:U/PS:3/OB:L/OS:U/SB:N/SS:0/H:P-PRI3",
   "victim": {
-    "id": "ORG-03358",
     "name": "AdaptHealth",
-    "slug": "adapthealth",
-    "sectors": [
-      "healthcare"
-    ],
-    "naics": [
-      "62"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00173",
-      "name": "ShinyHunters",
-      "slug": "shinyhunters",
-      "externalIds": {
-        "misp": "d4fd0a30-15d4-4dfd-bf98-beff5fe34c33",
-        "mitre": "G1057",
-        "malpedia": "ShinyHunters"
-      }
+    "hq": {
+      "lat": 40.1057,
+      "lng": -75.2807,
+      "city": "Plymouth Meeting, Pennsylvania"
     }
+  },
+  "actorNames": [
+    "ShinyHunters"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "parties": [
     {
-      "date": "2026-06-15",
-      "event": "A threat actor contacts AdaptHealth claiming to have obtained data from its systems, prompting the company to activate its incident response procedures."
+      "role": "victim",
+      "ref": "ORG-03358",
+      "name": "AdaptHealth"
     },
     {
-      "date": "2026-06-27",
-      "event": "AdaptHealth determines the incident is material given the nature and potential volume of data at risk."
-    },
-    {
-      "date": "2026-07-02",
-      "event": "AdaptHealth discloses the incident to the U.S. Securities and Exchange Commission in a Form 8-K filing."
+      "role": "actor",
+      "ref": "ACT-00173",
+      "name": "ShinyHunters"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "adapthealth-2026-07-02"
+  },
   "references": [
     "https://www.theregister.com/security/2026/07/03/adapthealth-crooks-stole-our-passwords-patient-health-data/5266512",
     "https://www.hipaajournal.com/adapthealth-data-breach/",
@@ -135,20 +68,47 @@
     "https://oag.ca.gov/privacy/databreach/list",
     "https://data.wa.gov/Consumer-Protection/Data-Breach-Notifications-Affecting-Washington-Res/sb4j-ca4h"
   ],
-  "crosswalk": {
-    "cyberbreaches": "adapthealth-2026-07-02"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "AdaptHealth reports material breach of patient data after social-engineering attack",
+      "summary": "Home medical equipment provider AdaptHealth disclosed a material cybersecurity incident in which a social-engineering attack on a third-party contractor let a threat actor into its cloud systems and reach patient personal and health information.",
+      "body": "On **2 July 2026**, **AdaptHealth** — one of the largest U.S. providers of home medical equipment and supplies, headquartered in Plymouth Meeting, Pennsylvania — disclosed a **material cybersecurity incident** in a filing with the U.S. Securities and Exchange Commission, confirming that a threat actor had reached internal systems holding patient personal and health information. The company said the intrusion began with a **social-engineering attack on a third-party contractor**, whose credentials were then used to enter AdaptHealth's cloud environment.\n\nAccording to the company, it first learned something was wrong on **15 June 2026**, when a threat actor contacted AdaptHealth claiming to have obtained certain data from its systems. AdaptHealth activated its incident response procedures, engaged external cybersecurity advisers, and notified law enforcement. On **27 June 2026**, the company determined that the incident was **material** given the nature and potential volume of the data at risk, and it filed a Form 8-K disclosing the matter in early July.\n\n## What was accessed\n\nAdaptHealth said the attacker gained unauthorised access to several of its **cloud-based business applications**, including certain **internal patient management systems and document storage platforms**, and confirmed that **external electronic health record system portals** were accessed. The data implicated includes **passwords associated with insurance billing** along with **personally identifiable information and protected health information** of patients. The company cautioned that the full scope of the affected data sets had not yet been determined and that it could not yet quantify the volume of data involved.\n\n## Threat actor\n\nAdaptHealth did not name an attacker in its regulatory filing. Subsequent reporting indicated that the data-theft and extortion group **ShinyHunters** had added AdaptHealth to its leak site and threatened to publish the stolen data unless a ransom was paid — a claim consistent with the group's 2026 pattern of extortion against large enterprises, though AdaptHealth has not publicly confirmed the attribution.\n\n## Why it matters\n\nThe breach is a textbook example of how attackers increasingly reach protected health information not by defeating a hospital's defences directly but by **compromising a trusted third party** and riding valid credentials into cloud systems. Because the exposed material spans billing passwords, PII, and PHI across patient management and EHR portals, affected individuals face a durable risk of medical-identity fraud and targeted phishing, and AdaptHealth faces the prospect of regulatory scrutiny under U.S. health-privacy rules once the forensic review establishes how many people were affected.",
+      "timeline": [
+        {
+          "date": "2026-06-15",
+          "event": "A threat actor contacts AdaptHealth claiming to have obtained data from its systems, prompting the company to activate its incident response procedures."
+        },
+        {
+          "date": "2026-06-27",
+          "event": "AdaptHealth determines the incident is material given the nature and potential volume of data at risk."
+        },
+        {
+          "date": "2026-07-02",
+          "event": "AdaptHealth discloses the incident to the U.S. Securities and Exchange Commission in a Form 8-K filing."
+        }
+      ]
+    },
+    "fr": {
+      "title": "AdaptHealth signale une fuite majeure de données patients après une attaque par ingénierie sociale",
+      "summary": "Le fournisseur de matériel médical à domicile AdaptHealth a divulgué un incident de cybersécurité majeur : une attaque par ingénierie sociale visant un sous-traitant a permis à un acteur malveillant d'accéder à ses systèmes cloud et aux informations personnelles et de santé de patients.",
+      "body": "Le **2 juillet 2026**, **AdaptHealth** — l'un des plus grands fournisseurs américains de matériel et de fournitures médicales à domicile, dont le siège se trouve à Plymouth Meeting (Pennsylvanie) — a divulgué un **incident de cybersécurité significatif** dans un dépôt auprès de la Securities and Exchange Commission américaine, confirmant qu'un acteur malveillant avait atteint des systèmes internes contenant des informations personnelles et de santé de patients. L'entreprise indique que l'intrusion a débuté par une **attaque par ingénierie sociale visant un sous-traitant**, dont les identifiants ont ensuite servi à pénétrer l'environnement cloud d'AdaptHealth.\n\nSelon l'entreprise, elle a pris connaissance du problème le **15 juin 2026**, lorsqu'un acteur malveillant a contacté AdaptHealth en affirmant avoir obtenu certaines données de ses systèmes. AdaptHealth a activé ses procédures de réponse à incident, fait appel à des conseillers externes en cybersécurité et prévenu les forces de l'ordre. Le **27 juin 2026**, l'entreprise a déterminé que l'incident était **significatif** compte tenu de la nature et du volume potentiel des données exposées, et elle a déposé un formulaire 8-K divulguant l'affaire au début du mois de juillet.\n\n## Ce qui a été consulté\n\nAdaptHealth indique que l'attaquant a obtenu un accès non autorisé à plusieurs de ses **applications métier hébergées dans le cloud**, dont certains **systèmes internes de gestion des patients et plateformes de stockage de documents**, et a confirmé que des **portails externes de dossiers de santé électroniques** avaient été consultés. Les données concernées comprennent des **mots de passe liés à la facturation des assurances** ainsi que des **informations personnelles identifiables et des informations de santé protégées** de patients. L'entreprise a précisé que l'étendue complète des ensembles de données touchés n'avait pas encore été déterminée et qu'elle ne pouvait pas encore quantifier le volume de données en jeu.\n\n## Auteur de la menace\n\nAdaptHealth n'a pas nommé d'attaquant dans son dépôt réglementaire. Des informations ultérieures ont indiqué que le groupe de vol de données et d'extorsion **ShinyHunters** avait ajouté AdaptHealth à son site de fuite et menacé de publier les données dérobées à défaut de paiement d'une rançon — une revendication cohérente avec le mode opératoire du groupe en 2026 en matière d'extorsion de grandes entreprises, mais qu'AdaptHealth n'a pas confirmée publiquement.\n\n## Pourquoi c'est important\n\nCette fuite illustre parfaitement la manière dont les attaquants atteignent de plus en plus les informations de santé protégées non pas en franchissant directement les défenses d'un établissement de soins, mais en **compromettant un tiers de confiance** et en utilisant des identifiants valides pour pénétrer les systèmes cloud. Comme les éléments exposés couvrent des mots de passe de facturation, des données personnelles et des données de santé à travers des systèmes de gestion des patients et des portails de dossiers médicaux, les personnes concernées s'exposent à un risque durable de fraude à l'identité médicale et d'hameçonnage ciblé, et AdaptHealth s'expose à un examen réglementaire au regard des règles américaines de protection des données de santé une fois que l'analyse forensique aura établi le nombre de personnes touchées.",
+      "timeline": [
+        {
+          "date": "2026-06-15",
+          "event": "Un acteur malveillant contacte AdaptHealth en affirmant avoir obtenu des données de ses systèmes, ce qui conduit l'entreprise à activer ses procédures de réponse à incident."
+        },
+        {
+          "date": "2026-06-27",
+          "event": "AdaptHealth conclut que l'incident est significatif compte tenu de la nature et du volume potentiel des données exposées."
+        },
+        {
+          "date": "2026-07-02",
+          "event": "AdaptHealth divulgue l'incident à la Securities and Exchange Commission américaine au moyen d'un dépôt de formulaire 8-K."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-07-02T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:21.137Z",
+  "updatedAt": "2026-11-28T05:16:52.360Z"
 }

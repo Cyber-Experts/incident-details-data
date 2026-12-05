@@ -1,172 +1,70 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2023-07115",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2023-07115",
   "state": "published",
-  "lang": "en",
-  "title": "Emerson: company data accessed through its MOVEit Transfer server",
-  "summary": "Emerson said company data was accessed through its MOVEit application and that the only system accessed was the one hosting MOVEit; its IT applications and infrastructure were not accessed or affected. Its investigation found that no data containing sensitive information affecting its business or customers was accessed. Cl0p had named Emerson on its leak site.",
-  "dates": {
-    "disclosed": "2023-07-11",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2026-12-02T18:45:49.795Z",
-    "updated": "2026-12-02T18:46:18.852Z"
+  "indexable": true,
+  "source": {
+    "key": "id:2023-07-12-emerson",
+    "hash": "b8c293c75c81c22bf8cfb067a5342dd306e2bb737cd16477ce0d946e49744ae4"
   },
+  "eventKey": "moveit-2023",
+  "disclosedOn": "2023-07-11",
   "claim": {
-    "claimedOn": "2023-07-11",
-    "victimResponse": null,
-    "responseOn": null,
-    "responseSource": null,
-    "checkedOn": null,
-    "checkMethod": null
+    "claimedOn": "2023-07-11"
   },
   "classification": {
-    "vector": "zero-day",
+    "confidence": "confirmed",
     "impact": "data-theft",
+    "vector": "zero-day",
     "motive": "financial",
+    "actorType": "criminal",
     "causes": [
       "ICE-202"
-    ],
-    "confidence": "confirmed",
-    "actorType": "criminal",
-    "responseStatus": "unknown"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.2,
-    "base": 1.2,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "A",
-      "SP": "C"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:1/OB:L/OS:U/SB:U/SS:U/H:P-PRI1/AS:C/AC:A/SP:C"
-  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "countries": [
+    "US"
+  ],
   "harm": {
-    "data": "exposed",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
+    "data": "exposed"
   },
   "victim": {
-    "id": "ORG-44116",
-    "name": "Emerson",
-    "slug": "emerson",
-    "sectors": [
-      "manufacturing"
-    ],
-    "naics": [
-      "31-33"
-    ],
-    "countries": [
-      "US"
-    ],
-    "sameEvent": [
-      "INC-2023-00039",
-      "INC-2023-07092",
-      "INC-2023-07093",
-      "INC-2023-07094",
-      "INC-2023-07095",
-      "INC-2023-07096",
-      "INC-2023-07097",
-      "INC-2023-07098",
-      "INC-2023-07099",
-      "INC-2023-07100",
-      "INC-2023-07101",
-      "INC-2023-07102",
-      "INC-2023-07103",
-      "INC-2023-07104",
-      "INC-2023-07105",
-      "INC-2023-07106",
-      "INC-2023-07107",
-      "INC-2023-07108",
-      "INC-2023-07109",
-      "INC-2023-07110",
-      "INC-2023-07111",
-      "INC-2023-07112",
-      "INC-2023-07113",
-      "INC-2023-07114",
-      "INC-2023-07116",
-      "INC-2023-07117",
-      "INC-2023-07118"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "name": "Emerson"
   },
-  "actors": [
-    {
-      "id": "ACT-00070",
-      "name": "Clop",
-      "slug": "clop",
-      "aliases": [
-        "Cl0p"
-      ]
-    }
+  "actorNames": [
+    "Clop"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [
+  "parties": [
     {
-      "name": "MOVEit Transfer",
-      "slug": "moveit-transfer"
-    }
-  ],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [
-      "INC-2023-00039"
-    ],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [
-    "CVE-2023-34362"
-  ],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2023-07-11",
-      "event": "Cl0p names Emerson on its leak site."
+      "role": "victim",
+      "ref": "ORG-44116",
+      "name": "Emerson"
     },
     {
-      "date": "2023-07-12",
-      "event": "Emerson states that company data was accessed through MOVEit."
+      "role": "actor",
+      "ref": "ACT-00070",
+      "name": "Clop",
+      "enriched": true
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/moveit-transfer",
+      "name": "MOVEit Transfer"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2023-00039",
+      "source": "https://therecord.media/more-companies-confirm-moveit-related-data-incidents-shutterfly-tjmaxx-tomtom",
+      "createdAt": "2026-12-02T18:45:49.799Z"
+    }
+  ],
+  "cves": [
+    {
+      "id": "CVE-2023-34362"
     }
   ],
   "references": [
@@ -175,18 +73,37 @@
     "https://www.ransomlook.io/group/clop",
     "https://www.ransomlook.io/group/clop%20torrents"
   ],
-  "crosswalk": {},
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "Emerson: company data accessed through its MOVEit Transfer server",
+      "summary": "Emerson said company data was accessed through its MOVEit application and that the only system accessed was the one hosting MOVEit; its IT applications and infrastructure were not accessed or affected. Its investigation found that no data containing sensitive information affecting its business or customers was accessed. Cl0p had named Emerson on its leak site.",
+      "timeline": [
+        {
+          "date": "2023-07-11",
+          "event": "Cl0p names Emerson on its leak site."
+        },
+        {
+          "date": "2023-07-12",
+          "event": "Emerson states that company data was accessed through MOVEit."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Emerson : des données de l’entreprise consultées via son serveur MOVEit Transfer",
+      "summary": "Emerson a indiqué que des données de l’entreprise avaient été consultées via son application MOVEit et que le seul système touché était celui qui l’hébergeait ; ses applications et son infrastructure informatiques n’ont été ni atteintes ni affectées. Son enquête a conclu qu’aucune donnée sensible touchant son activité ou ses clients n’avait été consultée. Cl0p avait cité Emerson sur son site de fuite.",
+      "timeline": [
+        {
+          "date": "2023-07-11",
+          "event": "Cl0p cite Emerson sur son site de fuite."
+        },
+        {
+          "date": "2023-07-12",
+          "event": "Emerson déclare que des données de l’entreprise ont été consultées via MOVEit."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-12-02T18:45:49.795Z",
+  "createdAt": "2026-12-02T18:45:49.796Z",
+  "updatedAt": "2026-12-02T18:46:18.852Z"
 }

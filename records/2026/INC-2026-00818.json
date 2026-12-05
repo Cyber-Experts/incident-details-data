@@ -1,165 +1,106 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00818",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00818",
   "state": "published",
-  "lang": "en",
-  "title": "Stolen Fireworks AI credentials used to push a malicious Claude Code extension on Cursor (2026)",
-  "summary": "Cursor said attackers used credentials stolen from its AI provider Fireworks AI to slip a tampered Claude Code extension into its marketplace cache for about 11 hours.",
-  "dates": {
-    "disclosed": "2026-11-13",
-    "occurred": "2026-10-29",
-    "confirmed": null,
-    "published": "2026-11-13T12:00:00.000Z",
-    "updated": "2026-11-30T21:01:04.747Z"
+  "source": {
+    "key": "cb:cursor-2026-11-13",
+    "hash": "20125062c7825b35fa3e755f091e2c4d6f44455e5212d435ce0b0e63e9714921"
   },
-  "claim": null,
+  "eventKey": "chain:origin-fireworks-ai",
+  "disclosedOn": "2026-11-13",
+  "occurredOn": "2026-10-29",
   "classification": {
-    "vector": "supply-chain",
+    "confidence": "reported",
     "impact": "data-theft",
-    "motive": "unknown",
+    "vector": "supply-chain",
+    "responseStatus": "contained",
     "causes": [
       "ICE-401"
-    ],
-    "confidence": "reported",
-    "actorType": "unknown",
-    "responseStatus": "contained"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2.9,
-    "base": 3.2,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 1.4,
-      "organisations": 2.1,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 2
-      },
-      {
-        "party": "organisations",
-        "kind": "PRI",
-        "severity": 3
-      },
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 3
-      },
-      {
-        "party": "organisations",
-        "kind": "SEC",
-        "severity": 2
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "O",
-      "SP": "C"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:2/OB:L/OS:3/SB:N/SS:0/H:P-PRI2+O-PRI3+O-FUN3+O-SEC2/AS:R/AC:O/SP:C"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "credentials",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "developer-tools",
+    "supply-chain",
+    "ai",
+    "malicious-extension",
+    "united-states",
+    "credential-theft",
+    "ai-vendor"
+  ],
+  "rated": "PB:U/PS:2/OB:L/OS:3/SB:N/SS:0/H:P-PRI2+O-PRI3+O-FUN3+O-SEC2",
   "victim": {
-    "id": "ORG-03548",
     "name": "Cursor",
-    "slug": "cursor",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "sameEvent": [
-      "INC-2026-00821",
-      "INC-2026-00866"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [
-    {
-      "id": "ORG-03676",
-      "name": "Fireworks AI",
-      "slug": "fireworks-ai"
+    "hq": {
+      "lat": 37.7749,
+      "lng": -122.4194,
+      "city": "San Francisco"
     }
-  ],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [
-      "INC-2026-00866"
-    ],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "parties": [
     {
-      "date": "2026-10-29",
-      "event": "Attackers place tampered extension versions 2.1.312 and 2.1.313 in the cache serving Cursor's marketplace, where they remain for about 11 hours before removal."
+      "role": "victim",
+      "ref": "ORG-03548",
+      "name": "Cursor"
     },
     {
-      "date": "2026-11-13",
-      "event": "Cursor publishes a report confirming the breach originated from a Fireworks AI access key and detailing the exposed data and remediation."
+      "role": "third-party",
+      "ref": "ORG-03676",
+      "name": "Fireworks AI",
+      "enriched": true
     }
   ],
-  "references": [
-    "https://www.bleepingcomputer.com/news/security/cursor-confirms-security-breach-led-to-malicious-claude-code-extension/",
-    "https://www.securityweek.com/notion-customer-data-compromised-in-fireworks-ai-hack/"
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-00866",
+      "createdAt": "2026-11-28T09:47:20.632Z"
+    }
   ],
   "crosswalk": {
     "cyberbreaches": "cursor-2026-11-13"
   },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "references": [
+    "https://www.bleepingcomputer.com/news/security/cursor-confirms-security-breach-led-to-malicious-claude-code-extension/",
+    "https://www.securityweek.com/notion-customer-data-compromised-in-fireworks-ai-hack/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Stolen Fireworks AI credentials used to push a malicious Claude Code extension on Cursor (2026)",
+      "summary": "Cursor said attackers used credentials stolen from its AI provider Fireworks AI to slip a tampered Claude Code extension into its marketplace cache for about 11 hours.",
+      "body": "On **13 November 2026**, **Cursor** — the San Francisco company behind the AI-assisted code editor of the same name — confirmed that attackers had used credentials stolen from its AI model provider **Fireworks AI** to breach its systems and briefly distribute a tampered version of Anthropic's Claude Code extension through Cursor's own VS Code extension marketplace. The incident is part of a wider wave of attacks on AI developer platforms that researchers have dubbed \"Black October,\" in which multiple Fireworks AI breaches cascaded into downstream customers.\n\n## How the attack unfolded\n\nAttackers first obtained an access key stored at Fireworks AI and used it to copy data from a read-only storage bucket Cursor used to share information with the provider. That bucket held historical AI coding-agent traces, mostly from 2025, collected from users who had not enabled Privacy Mode; some of those traces contained unredacted API credentials, which gave the attackers access to additional Cursor systems. On 29 October, they used a stolen credential to place unauthorised copies of the extension — versions **2.1.312 and 2.1.313** — directly in the cache serving the Cursor marketplace, where they were available for roughly **11 hours** before removal. Anthropic's legitimate extension and the Open VSX registry were not compromised.\n\n## What the malware did\n\nThe modified extension ran JavaScript that collected system information, installed an attacker-controlled SSH key, attempted to enable SSH and set up persistence. Security researchers noted coding errors that likely prevented the backdoor from functioning on many Windows and macOS systems where SSH was not already enabled. Cursor said up to **5,000 users** who requested the affected versions during the exposure window may have received a malicious build. Separately, fewer than 0.05% of users had coding-agent traces exposed and fewer than 0.01% had API credentials compromised; archived non-production source code, limited support data and some AI conversation summaries were also taken.\n\n## Response and why it matters\n\nCursor's monitoring detected the unauthorised activity; the company revoked the Fireworks access key, rotated exposed credentials, temporarily shut down some services, moved all inference traffic away from Fireworks, rebuilt its extension marketplace and redeployed its production infrastructure. Cursor said production infrastructure, official application releases, customer code repositories and Privacy Mode data were not affected. The episode is a sharp reminder that a developer tool's extension-distribution channel is itself a supply-chain target: a single leaked vendor key let attackers reach thousands of developer machines through software they already trusted.",
+      "timeline": [
+        {
+          "date": "2026-10-29",
+          "event": "Attackers place tampered extension versions 2.1.312 and 2.1.313 in the cache serving Cursor's marketplace, where they remain for about 11 hours before removal."
+        },
+        {
+          "date": "2026-11-13",
+          "event": "Cursor publishes a report confirming the breach originated from a Fireworks AI access key and detailing the exposed data and remediation."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Des identifiants Fireworks AI dérobés servent à diffuser une extension Claude Code malveillante sur Cursor (2026)",
+      "summary": "Cursor a révélé que des attaquants avaient utilisé des identifiants dérobés à son fournisseur d'IA Fireworks AI pour glisser une extension Claude Code piégée dans le cache de sa place de marché.",
+      "body": "Le **13 novembre 2026**, **Cursor** — l'entreprise de San Francisco à l'origine de l'éditeur de code assisté par IA du même nom — a confirmé que des attaquants avaient utilisé des identifiants dérobés à son fournisseur de modèles d'IA **Fireworks AI** pour compromettre ses systèmes et diffuser brièvement une version piégée de l'extension Claude Code d'Anthropic via la propre place de marché d'extensions VS Code de Cursor. L'incident s'inscrit dans une vague plus large d'attaques contre des plateformes de développement d'IA que les chercheurs ont baptisée « Black October », au cours de laquelle plusieurs compromissions de Fireworks AI se sont propagées à des clients en aval.\n\n## Le déroulement de l'attaque\n\nLes attaquants ont d'abord obtenu une clé d'accès stockée chez Fireworks AI et s'en sont servis pour copier des données d'un compartiment de stockage en lecture seule que Cursor utilisait pour partager des informations avec le fournisseur. Ce compartiment contenait des traces historiques d'agents de codage par IA, datant pour l'essentiel de 2025, collectées auprès d'utilisateurs n'ayant pas activé le mode Confidentialité ; certaines de ces traces renfermaient des identifiants d'API non expurgés, qui ont donné aux attaquants accès à d'autres systèmes de Cursor. Le 29 octobre, ils ont utilisé un identifiant dérobé pour placer des copies non autorisées de l'extension — les versions **2.1.312 et 2.1.313** — directement dans le cache servant la place de marché de Cursor, où elles sont restées disponibles pendant environ **11 heures** avant d'être retirées. L'extension légitime d'Anthropic et le registre Open VSX n'ont pas été compromis.\n\n## Ce que faisait le logiciel malveillant\n\nL'extension modifiée exécutait du JavaScript qui collectait des informations système, installait une clé SSH contrôlée par l'attaquant, tentait d'activer SSH et mettait en place une persistance. Des chercheurs en sécurité ont relevé des erreurs de programmation ayant probablement empêché la porte dérobée de fonctionner sur de nombreux systèmes Windows et macOS où SSH n'était pas déjà activé. Cursor a indiqué que jusqu'à **5 000 utilisateurs** ayant demandé les versions concernées pendant la fenêtre d'exposition pourraient avoir reçu une version malveillante. Par ailleurs, moins de 0,05 % des utilisateurs ont vu des traces d'agents de codage exposées et moins de 0,01 % ont eu des identifiants d'API compromis ; du code source archivé hors production, des données de support limitées et certains résumés de conversations avec l'IA ont également été dérobés.\n\n## Réponse et pourquoi c'est important\n\nLa surveillance de Cursor a détecté l'activité non autorisée ; l'entreprise a révoqué la clé d'accès Fireworks, renouvelé les identifiants exposés, arrêté temporairement certains services, redirigé tout le trafic d'inférence hors de Fireworks, reconstruit sa place de marché d'extensions et redéployé son infrastructure de production. Cursor a précisé que son infrastructure de production, ses versions officielles, les dépôts de code des clients et les données en mode Confidentialité n'avaient pas été touchés. L'épisode rappelle avec force que le canal de distribution d'extensions d'un outil de développement est lui-même une cible de la chaîne d'approvisionnement : une seule clé de fournisseur divulguée a permis aux attaquants d'atteindre des milliers de machines de développeurs via un logiciel auquel ils faisaient déjà confiance.",
+      "timeline": [
+        {
+          "date": "2026-10-29",
+          "event": "Les attaquants placent les versions piégées 2.1.312 et 2.1.313 de l'extension dans le cache de la place de marché de Cursor, où elles restent environ 11 heures avant d'être retirées."
+        },
+        {
+          "date": "2026-11-13",
+          "event": "Cursor publie un rapport confirmant que la compromission provient d'une clé d'accès Fireworks AI et détaillant les données exposées et les mesures correctives."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-11-13T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:26.780Z",
+  "updatedAt": "2026-11-30T21:01:04.747Z"
 }

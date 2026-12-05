@@ -1,141 +1,89 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00800",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00800",
   "state": "published",
-  "lang": "en",
-  "title": "WorkOS says an attacker used an AI offensive-security framework to breach an internal sales application",
-  "summary": "Identity platform WorkOS disclosed on 2 November 2026 that an attacker used an AI-assisted offensive-security framework to reach an internal sales tool and the CRM data it held.",
-  "dates": {
-    "disclosed": "2026-11-02",
-    "occurred": "2026-10-30",
-    "confirmed": null,
-    "published": "2026-11-02T12:00:00.000Z",
-    "updated": "2026-11-30T21:01:04.053Z"
+  "source": {
+    "key": "cb:workos-2026-11-02",
+    "hash": "b80ae54065a6d5f6003f463ca171bc06385334fd5c8bc1ae93cd276b40691cf7"
   },
-  "claim": null,
+  "disclosedOn": "2026-11-02",
+  "occurredOn": "2026-10-30",
   "classification": {
-    "vector": "unknown",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "unknown",
+    "impact": "data-theft",
     "responseStatus": "contained"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.9,
-    "base": 1.9,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 1.4,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      },
-      {
-        "party": "organisations",
-        "kind": "PRI",
-        "severity": 2
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:1/OB:L/OS:2/SB:N/SS:0/H:P-PRI1+O-PRI2/AS:C/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "technology",
+    "data-breach",
+    "ai-attack",
+    "agentic-ai",
+    "identity",
+    "crm",
+    "united-states"
+  ],
+  "rated": "PB:U/PS:1/OB:L/OS:2/SB:N/SS:0/H:P-PRI1+O-PRI2",
   "victim": {
-    "id": "ORG-03531",
     "name": "WorkOS",
-    "slug": "workos",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 37.7749,
+      "lng": -122.4194,
+      "city": "San Francisco"
+    }
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "parties": [
     {
-      "date": "2026-10-30",
-      "event": "WorkOS identifies unauthorized access to an internal application used by its sales team."
-    },
-    {
-      "date": "2026-11-02",
-      "event": "CEO Michael Grinich publishes a bulletin disclosing the incident and attributing it in part to an AI-assisted offensive-security framework."
+      "role": "victim",
+      "ref": "ORG-03531",
+      "name": "WorkOS"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "workos-2026-11-02"
+  },
   "references": [
     "https://workos.com/security/bulletins/october-30th-2026-data-security-incident",
     "https://bleepingcomputer.com/news/security/workos-says-attacker-used-artex-ai-to-breach-internal-sales-app",
     "https://runtimewire.com/article/workos-sales-tool-breach-artex-ai-agent"
   ],
-  "crosswalk": {
-    "cyberbreaches": "workos-2026-11-02"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "WorkOS says an attacker used an AI offensive-security framework to breach an internal sales application",
+      "summary": "Identity platform WorkOS disclosed on 2 November 2026 that an attacker used an AI-assisted offensive-security framework to reach an internal sales tool and the CRM data it held.",
+      "body": "On **2 November 2026**, **WorkOS** — a San Francisco identity-and-authentication platform whose software handles single sign-on, directory sync and user management for a large roster of technology companies — disclosed that an attacker had gained unauthorized access to an internal application used by its sales team. The company said it had identified the intrusion on **30 October 2026** and that its investigation had found the attacker used an **\"AI-assisted offensive security framework\"** to automate reconnaissance and exploitation attempts. Security outlets tied the activity to ARTEX, an autonomous AI penetration-testing framework that was circulating in other intrusions reported in the same window.\n\n## What was accessed\n\nAccording to WorkOS, the compromised tool was an internal sales application, not a production system. The data it held was customer-relationship information rather than application data: business contact details drawn from CRM systems — names, emails, phone numbers, job titles and company affiliations — along with account histories and summaries or excerpts of sales calls, support discussions and customer Slack conversations, plus operational metadata such as product-usage and connection-health signals. WorkOS said it had found **no evidence that production services or customer application data were accessed**, and that it was reviewing the affected records to determine the impact on individual organisations.\n\n## Response\n\nWorkOS disabled external access to the affected application, began a broader review of access controls on its internal tools, and retained an independent digital-forensics and incident-response firm to establish the full scope of the activity. It said it would contact affected customers directly and publish further updates as the investigation progressed.\n\n## Why it matters\n\nWorkOS sits in a sensitive position: its customer list includes prominent AI and developer-platform companies, and its product is the gatekeeper for other firms' logins. The breach reached only an internal sales tool, but it lands amid a cluster of late-2026 intrusions — including one disclosed by blockchain-analytics firm Chainalysis days earlier — in which defenders described attackers folding automated AI agents into their workflows. The episode illustrates how an AI-driven framework can accelerate reconnaissance and exploitation against even a security-focused vendor's secondary systems, and why internal CRM tooling, rich in customer contacts and call notes, is an attractive target in its own right.",
+      "timeline": [
+        {
+          "date": "2026-10-30",
+          "event": "WorkOS identifies unauthorized access to an internal application used by its sales team."
+        },
+        {
+          "date": "2026-11-02",
+          "event": "CEO Michael Grinich publishes a bulletin disclosing the incident and attributing it in part to an AI-assisted offensive-security framework."
+        }
+      ]
+    },
+    "fr": {
+      "title": "WorkOS affirme qu'un attaquant a utilisé un framework d'IA offensive pour compromettre une application commerciale interne",
+      "summary": "La plateforme d'identité WorkOS a révélé le 2 novembre 2026 qu'un attaquant avait utilisé un framework de sécurité offensive assisté par IA pour atteindre un outil commercial interne et les données CRM qu'il contenait.",
+      "body": "Le **2 novembre 2026**, **WorkOS** — plateforme d'identité et d'authentification basée à San Francisco, dont les logiciels gèrent l'authentification unique, la synchronisation d'annuaires et la gestion des utilisateurs pour un large éventail d'entreprises technologiques — a révélé qu'un attaquant avait obtenu un accès non autorisé à une application interne utilisée par son équipe commerciale. L'entreprise a indiqué avoir détecté l'intrusion le **30 octobre 2026** et que son enquête avait établi que l'attaquant s'était servi d'un **« framework de sécurité offensive assisté par IA »** pour automatiser des tentatives de reconnaissance et d'exploitation. Des médias spécialisés ont relié cette activité à ARTEX, un framework autonome de test d'intrusion fondé sur l'IA qui circulait dans d'autres intrusions signalées à la même période.\n\n## Ce qui a été consulté\n\nSelon WorkOS, l'outil compromis était une application commerciale interne, et non un système de production. Les données qu'il contenait relevaient de la relation client plutôt que des données applicatives : coordonnées professionnelles issues des systèmes CRM — noms, adresses e-mail, numéros de téléphone, intitulés de poste et rattachements d'entreprise — ainsi que des historiques de comptes et des résumés ou extraits d'appels commerciaux, de discussions de support et de conversations Slack avec les clients, en plus de métadonnées opérationnelles telles que des signaux d'usage produit et de santé des connexions. WorkOS a affirmé n'avoir trouvé **aucune preuve que des services de production ou des données applicatives des clients aient été consultés**, et examiner les enregistrements concernés pour évaluer l'impact sur chaque organisation.\n\n## Réponse\n\nWorkOS a désactivé l'accès externe à l'application touchée, lancé une revue plus large des contrôles d'accès de ses outils internes et mandaté un cabinet indépendant d'investigation numérique et de réponse à incident pour établir l'ampleur exacte de l'activité. L'entreprise a indiqué qu'elle contacterait directement les clients concernés et publierait d'autres mises à jour au fil de l'enquête.\n\n## Pourquoi c'est important\n\nWorkOS occupe une position sensible : sa clientèle compte des entreprises reconnues dans l'IA et les plateformes pour développeurs, et son produit sert de gardien aux connexions d'autres sociétés. La compromission n'a touché qu'un outil commercial interne, mais elle survient au milieu d'une série d'intrusions de fin 2026 — dont une révélée quelques jours plus tôt par la société d'analyse blockchain Chainalysis — où les défenseurs ont décrit des attaquants intégrant des agents IA automatisés à leurs opérations. L'épisode montre comment un framework piloté par IA peut accélérer la reconnaissance et l'exploitation même contre les systèmes secondaires d'un fournisseur spécialisé en sécurité, et pourquoi un outil CRM interne, riche en contacts clients et en notes d'appels, constitue en soi une cible de choix.",
+      "timeline": [
+        {
+          "date": "2026-10-30",
+          "event": "WorkOS détecte un accès non autorisé à une application interne utilisée par son équipe commerciale."
+        },
+        {
+          "date": "2026-11-02",
+          "event": "Le PDG Michael Grinich publie un bulletin révélant l'incident et l'attribuant en partie à un framework de sécurité offensive assisté par IA."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-11-02T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:26.091Z",
+  "updatedAt": "2026-11-30T21:01:04.053Z"
 }

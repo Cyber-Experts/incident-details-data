@@ -1,168 +1,101 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2024-07820",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2024-07820",
   "state": "published",
-  "lang": "en",
-  "title": "Los Angeles Unified School District: student and employee data held by vendors on Snowflake stolen",
-  "summary": "The Los Angeles Unified School District confirmed in June 2024 that data held by one or more of its vendors, which store data with Snowflake, had been compromised, after a seller offered district data on a hacking forum; it said a malicious actor had targeted it intending to sell student and employee data, and that the theft appeared consistent with the recent Snowflake-related incidents. The district said its investigation had found no evidence that its own systems were breached, that it had informed law enforcement and was working with the FBI, CISA and its vendors; it did not confirm the record counts claimed by the seller. Mandiant attributes the campaign against Snowflake customer accounts to UNC5537, a financially motivated actor that logged in with credentials stolen by infostealer malware to accounts without multi-factor authentication, then sold the data or extorted the victims; it found no breach of Snowflake's own environment.",
-  "dates": {
-    "disclosed": "2024-06-20",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2026-12-02T18:45:50.756Z",
-    "updated": "2026-12-02T18:45:50.756Z"
+  "indexable": true,
+  "source": {
+    "key": "id:2024-06-20-los-angeles-unified-school-district",
+    "hash": "00f10e30c699177a253aeaa3a3628a9ded23bc0d39a97acf6cb47398f75161b5"
   },
-  "claim": null,
+  "eventKey": "chain:snowflake-shinyhunters-2024",
+  "disclosedOn": "2024-06-20",
   "classification": {
-    "vector": "supply-chain",
+    "confidence": "confirmed",
     "impact": "data-theft",
+    "vector": "supply-chain",
     "motive": "financial",
+    "actorType": "criminal",
     "causes": [
       "ICE-401",
       "ICE-403"
-    ],
-    "confidence": "confirmed",
-    "actorType": "criminal",
-    "responseStatus": "unknown"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.9,
-    "base": 1.9,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 1.4,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 2
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "O",
-      "SP": "C"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:2/OB:L/OS:U/SB:U/SS:U/H:P-PRI2/AS:C/AC:O/SP:C"
-  },
+  "sectors": [
+    "education"
+  ],
+  "countries": [
+    "US"
+  ],
   "harm": {
-    "data": "stolen",
-    "sensitivity": "credentials",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
+    "data": "stolen"
   },
   "victim": {
-    "id": "ORG-09940",
-    "name": "Los Angeles Unified School District",
-    "slug": "los-angeles-unified-school-district",
-    "sectors": [
-      "education"
-    ],
-    "naics": [
-      "61"
-    ],
-    "countries": [
-      "US"
-    ],
-    "sameEvent": [
-      "INC-2024-00029",
-      "INC-2024-00044",
-      "INC-2024-00048",
-      "INC-2024-00067",
-      "INC-2024-07815",
-      "INC-2024-07819",
-      "INC-2024-07821"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "name": "Los Angeles Unified School District"
   },
-  "actors": [
-    {
-      "id": "ACT-00174",
-      "name": "UNC5537",
-      "slug": "unc5537",
-      "externalIds": {
-        "misp": "b8c6da46-4c9a-4075-b9f3-3b5ef7bd3534",
-        "malpedia": "UNC5537"
-      },
-      "attribution": {
-        "basis": "vendor-report",
-        "certainty": "suspected",
-        "source": "https://cloud.google.com/blog/topics/threat-intelligence/unc5537-snowflake-data-theft-extortion"
-      }
-    }
+  "actorNames": [
+    "UNC5537"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [
+  "parties": [
     {
-      "id": "ORG-03658",
-      "name": "Snowflake",
-      "slug": "snowflake"
-    }
-  ],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [
-      "INC-2024-00044"
-    ],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2024-06",
-      "event": "District data is offered for sale on a hacking forum."
+      "role": "victim",
+      "ref": "ORG-09940",
+      "name": "Los Angeles Unified School District"
     },
     {
-      "date": "2024-06-20",
-      "event": "The district confirms that vendor-held data was compromised."
+      "role": "actor",
+      "ref": "ACT-00174",
+      "name": "UNC5537",
+      "certainty": "suspected",
+      "basis": "vendor-report",
+      "source": "https://cloud.google.com/blog/topics/threat-intelligence/unc5537-snowflake-data-theft-extortion"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-03658",
+      "name": "Snowflake"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2024-00044",
+      "source": "https://statescoop.com/lausd-snowflake-cyberattack-2024/",
+      "createdAt": "2026-12-02T18:45:50.761Z"
     }
   ],
   "references": [
     "https://statescoop.com/lausd-snowflake-cyberattack-2024/"
   ],
-  "crosswalk": {},
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "Los Angeles Unified School District: student and employee data held by vendors on Snowflake stolen",
+      "summary": "The Los Angeles Unified School District confirmed in June 2024 that data held by one or more of its vendors, which store data with Snowflake, had been compromised, after a seller offered district data on a hacking forum; it said a malicious actor had targeted it intending to sell student and employee data, and that the theft appeared consistent with the recent Snowflake-related incidents. The district said its investigation had found no evidence that its own systems were breached, that it had informed law enforcement and was working with the FBI, CISA and its vendors; it did not confirm the record counts claimed by the seller. Mandiant attributes the campaign against Snowflake customer accounts to UNC5537, a financially motivated actor that logged in with credentials stolen by infostealer malware to accounts without multi-factor authentication, then sold the data or extorted the victims; it found no breach of Snowflake's own environment.",
+      "timeline": [
+        {
+          "date": "2024-06",
+          "event": "District data is offered for sale on a hacking forum."
+        },
+        {
+          "date": "2024-06-20",
+          "event": "The district confirms that vendor-held data was compromised."
+        }
+      ]
+    },
+    "fr": {
+      "title": "District scolaire unifié de Los Angeles : des données d’élèves et de personnels détenues par des prestataires sur Snowflake dérobées",
+      "summary": "Le district scolaire unifié de Los Angeles (LAUSD) a confirmé en juin 2024 que des données détenues par un ou plusieurs de ses prestataires, qui les stockent chez Snowflake, avaient été compromises, après la mise en vente de données du district sur un forum de pirates ; il a indiqué qu’un acteur malveillant l’avait visé pour revendre des données d’élèves et de personnels, et que le vol semblait correspondre aux incidents récents liés à Snowflake. Le district a précisé que son enquête n’avait trouvé aucune trace d’intrusion dans ses propres systèmes, qu’il avait saisi les forces de l’ordre et travaillait avec le FBI, la CISA et ses prestataires ; il n’a pas confirmé les volumes revendiqués par le vendeur. Mandiant attribue la campagne contre les comptes clients de Snowflake à UNC5537, un acteur à visée lucrative qui se connectait, avec des identifiants volés par des logiciels espions de type infostealer, à des comptes dépourvus d’authentification multifacteur, puis revendait les données ou faisait chanter les victimes ; il n’a relevé aucune intrusion dans l’environnement propre de Snowflake.",
+      "timeline": [
+        {
+          "date": "2024-06",
+          "event": "Des données du district sont mises en vente sur un forum de pirates."
+        },
+        {
+          "date": "2024-06-20",
+          "event": "Le district confirme la compromission de données détenues par des prestataires."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-12-02T18:45:50.756Z",
+  "createdAt": "2026-12-02T18:45:50.756Z",
+  "updatedAt": "2026-12-02T18:45:50.756Z"
 }

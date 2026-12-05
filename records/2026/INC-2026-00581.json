@@ -1,136 +1,99 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00581",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00581",
   "state": "published",
-  "lang": "en",
-  "title": "Microsoft Defender 'RoguePlanet' zero-day grants SYSTEM privileges (CVE-2026-47281)",
-  "summary": "Researchers disclosed a Microsoft Defender privilege-escalation zero-day dubbed RoguePlanet (CVE-2026-47281) that abuses a race condition to redirect a SYSTEM-level file operation and hand a local attacker full SYSTEM access on fully updated Windows machines.",
-  "dates": {
-    "disclosed": "2026-06-10",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2026-06-10T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:55.123Z"
+  "source": {
+    "key": "cb:microsoft-defender-rogueplanet-cve-2026-47281-2026-06-10",
+    "hash": "6b2caef35138e1a29da145e1d88f5c6a3811045db2dc98ed24b1c42b421ce6b8"
   },
-  "claim": null,
+  "disclosedOn": "2026-06-10",
   "classification": {
-    "vector": "zero-day",
-    "impact": "unknown",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "vector": "zero-day",
     "responseStatus": "ongoing"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": null,
-    "base": null,
-    "level": null,
-    "unscored": "no-harm-established",
-    "parties": {
-      "people": 0,
-      "organisations": 0,
-      "society": 0
-    },
-    "harms": [],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:U/OS:U/SB:U/SS:U/AS:R/AC:U"
-  },
-  "harm": {
-    "data": null,
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "zero-day",
+    "vulnerability-exploit",
+    "microsoft",
+    "windows-defender",
+    "privilege-escalation",
+    "toctou"
+  ],
+  "rated": "PB:U/PS:U/OB:U/OS:U/SB:U/SS:U",
   "victim": {
-    "id": "ORG-03316",
     "name": "Microsoft Defender",
-    "slug": "microsoft-defender",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [
-    {
-      "name": "Microsoft Visual Studio Code",
-      "slug": "microsoft-visual-studio-code"
+    "hq": {
+      "lat": 47.674,
+      "lng": -122.1215,
+      "city": "Redmond, Washington, USA"
     }
-  ],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [
-    "CVE-2026-47281"
-  ],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "parties": [
     {
-      "date": "2026-06-10",
-      "event": "Microsoft ships its June 2026 Patch Tuesday, addressing roughly 200 vulnerabilities."
+      "role": "victim",
+      "ref": "ORG-03316",
+      "name": "Microsoft Defender"
     },
     {
-      "date": "2026-06-10",
-      "event": "Researchers disclose the RoguePlanet (CVE-2026-47281) privilege-escalation technique against Microsoft Defender, reporting it elevates to SYSTEM on up-to-date Windows; Microsoft tracks the CVE and active exploitation is reported."
+      "role": "exploited-product",
+      "ref": "product/microsoft-visual-studio-code",
+      "name": "Microsoft Visual Studio Code",
+      "enriched": true
     }
   ],
+  "cves": [
+    {
+      "id": "CVE-2026-47281"
+    }
+  ],
+  "crosswalk": {
+    "cyberbreaches": "microsoft-defender-rogueplanet-cve-2026-47281-2026-06-10"
+  },
   "references": [
     "https://thehackernews.com/2026/06/microsoft-defender-rogueplanet-zero-day.html",
     "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-rogueplanet-zero-day-grants-system-privileges/amp/",
     "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-47281",
     "https://threat-modeling.com/windows-defender-rogueplanet-zero-day-cve-2026-47281/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "microsoft-defender-rogueplanet-cve-2026-47281-2026-06-10"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Microsoft Defender 'RoguePlanet' zero-day grants SYSTEM privileges (CVE-2026-47281)",
+      "summary": "Researchers disclosed a Microsoft Defender privilege-escalation zero-day dubbed RoguePlanet (CVE-2026-47281) that abuses a race condition to redirect a SYSTEM-level file operation and hand a local attacker full SYSTEM access on fully updated Windows machines.",
+      "body": "On **10 June 2026**, security researchers disclosed **RoguePlanet**, tracked as **CVE-2026-47281** — a privilege-escalation zero-day affecting **Microsoft Defender** that, according to the researchers, lets a local, unprivileged attacker elevate to **SYSTEM**, the highest privilege level on Windows. The disclosure landed alongside Microsoft's June 2026 Patch Tuesday, which addressed roughly 200 vulnerabilities, and the flaw carries a **CVSS score of 9.6**.\n\n## What happened\n\nResearchers describe RoguePlanet as a **time-of-check to time-of-use (TOCTOU) race condition** in Defender's internal file-handling logic. Because Defender runs as **SYSTEM**, an attacker who wins the race can redirect a file operation the antivirus is performing toward attacker-controlled code, ultimately spawning a command shell with full SYSTEM rights. Reports indicate the technique was demonstrated working on **Windows 10 and 11** systems that had already installed the June 2026 updates, underscoring that it was not closed by that month's batch of fixes.\n\nMicrosoft tracks the issue in its Security Update Guide as **CVE-2026-47281**, and active exploitation has been reported. As is typical with newly surfaced privilege-escalation flaws, the precise attack details, the full set of affected configurations, and the patch status were still developing at the time of disclosure.\n\n## Why it matters\n\nPrivilege escalation is rarely the opening move of an intrusion, but it is almost always a decisive one: attackers who already have a foothold — through phishing, a stolen credential, or a separate exploit — use bugs like this to jump from a limited user account to SYSTEM, from where they can disable defenses, harvest credentials, and move laterally. A flaw in **Defender itself** is especially sensitive, because the security control meant to detect and contain attackers becomes the very vehicle for full machine takeover.",
+      "timeline": [
+        {
+          "date": "2026-06-10",
+          "event": "Microsoft ships its June 2026 Patch Tuesday, addressing roughly 200 vulnerabilities."
+        },
+        {
+          "date": "2026-06-10",
+          "event": "Researchers disclose the RoguePlanet (CVE-2026-47281) privilege-escalation technique against Microsoft Defender, reporting it elevates to SYSTEM on up-to-date Windows; Microsoft tracks the CVE and active exploitation is reported."
+        }
+      ]
+    },
+    "fr": {
+      "title": "La faille zero-day « RoguePlanet » de Microsoft Defender octroie les privilèges SYSTEM (CVE-2026-47281)",
+      "summary": "Des chercheurs ont divulgué une faille zero-day d'élévation de privilèges dans Microsoft Defender, baptisée RoguePlanet (CVE-2026-47281), qui exploite une situation de compétition pour détourner une opération de fichier exécutée en tant que SYSTEM et accorder à un attaquant local un accès SYSTEM complet sur des machines Windows à jour.",
+      "body": "Le **10 juin 2026**, des chercheurs en sécurité ont divulgué **RoguePlanet**, référencée sous **CVE-2026-47281** — une faille zero-day d'élévation de privilèges affectant **Microsoft Defender** qui, selon ces chercheurs, permet à un attaquant local non privilégié d'obtenir les droits **SYSTEM**, le niveau de privilège le plus élevé sous Windows. La divulgation est intervenue en même temps que le Patch Tuesday de juin 2026 de Microsoft, qui corrigeait environ 200 vulnérabilités, et la faille affiche un **score CVSS de 9,6**.\n\n## Ce qui s'est passé\n\nLes chercheurs décrivent RoguePlanet comme une **situation de compétition de type « time-of-check to time-of-use » (TOCTOU)** dans la logique de traitement des fichiers de Defender. Comme Defender s'exécute en tant que **SYSTEM**, un attaquant qui remporte la course peut détourner une opération de fichier réalisée par l'antivirus vers du code qu'il contrôle, finissant par lancer un interpréteur de commandes doté des pleins droits SYSTEM. Selon les rapports, la technique a été démontrée comme fonctionnelle sur des systèmes **Windows 10 et 11** ayant déjà installé les mises à jour de juin 2026, ce qui souligne qu'elle n'a pas été corrigée par le lot de correctifs du mois.\n\nMicrosoft référence le problème dans son Security Update Guide sous **CVE-2026-47281**, et une exploitation active a été signalée. Comme souvent avec les failles d'élévation de privilèges nouvellement apparues, les détails précis de l'attaque, l'ensemble complet des configurations concernées et l'état du correctif étaient encore en cours de clarification au moment de la divulgation.\n\n## Pourquoi c'est important\n\nL'élévation de privilèges est rarement la première étape d'une intrusion, mais elle en est presque toujours une étape décisive : les attaquants disposant déjà d'un point d'ancrage — par hameçonnage, par un identifiant volé ou par un autre exploit — utilisent ce type de faille pour passer d'un compte utilisateur limité à SYSTEM, d'où ils peuvent désactiver les défenses, récolter des identifiants et se déplacer latéralement. Une faille dans **Defender lui-même** est particulièrement sensible, car le contrôle de sécurité censé détecter et contenir les attaquants devient le vecteur même de la prise de contrôle complète de la machine.",
+      "timeline": [
+        {
+          "date": "2026-06-10",
+          "event": "Microsoft publie son Patch Tuesday de juin 2026, corrigeant environ 200 vulnérabilités."
+        },
+        {
+          "date": "2026-06-10",
+          "event": "Des chercheurs divulguent la technique d'élévation de privilèges RoguePlanet (CVE-2026-47281) visant Microsoft Defender, indiquant qu'elle permet d'obtenir les privilèges SYSTEM sur des systèmes Windows à jour ; Microsoft référence la CVE et une exploitation active est signalée."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-06-10T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:20.562Z",
+  "updatedAt": "2026-11-30T21:00:55.123Z"
 }

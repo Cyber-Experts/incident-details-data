@@ -1,163 +1,132 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2024-00021",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2024-00021",
   "state": "published",
-  "lang": "en",
-  "title": "Nigeria NIN national-ID data exposure",
-  "summary": "Unauthorized websites such as XpressVerify and AnyVerify were caught selling Nigerians' National Identification Numbers, Bank Verification Numbers, passports, and other personal data for as little as ₦100 — exploiting improperly governed API access to the NIMC identity database.",
-  "dates": {
-    "disclosed": "2024-03-16",
-    "occurred": "2023-11-01",
-    "confirmed": null,
-    "published": "2024-03-16T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:17.437Z"
+  "source": {
+    "key": "cb:nimc-nin-exposure-2024",
+    "hash": "fc6fd683b643485cfaa45b00565b738443b1903781abae57e628e50c58d08222"
   },
-  "claim": null,
+  "disclosedOn": "2024-03-16",
+  "occurredOn": "2023-11-01",
   "classification": {
-    "vector": "unknown",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "impact": "data-theft",
     "responseStatus": "ongoing"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2.3,
-    "base": 2.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 2.1,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:3/OB:L/OS:U/SB:U/SS:U/H:P-PRI3/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "financial",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "NG"
+  ],
+  "tags": [
+    "data-breach",
+    "national-id",
+    "api-abuse",
+    "west-africa",
+    "privacy"
+  ],
   "victim": {
-    "id": "ORG-01023",
     "name": "National Identity Management Commission",
-    "slug": "national-identity-management-commission",
-    "sectors": [
-      "public-administration"
-    ],
-    "naics": [
-      "92"
-    ],
-    "countries": [
-      "NG"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 9.0579,
+      "lng": 7.4951,
+      "city": "Abuja, Nigeria"
+    }
   },
-  "actors": [
+  "actorNames": [
+    "XpressVerify",
+    "AnyVerify"
+  ],
+  "parties": [
     {
-      "id": "ACT-01315",
-      "name": "AnyVerify",
-      "slug": "anyverify"
+      "role": "victim",
+      "ref": "ORG-01023",
+      "name": "National Identity Management Commission"
     },
     {
-      "id": "ACT-01314",
-      "name": "XpressVerify",
-      "slug": "xpressverify"
+      "role": "actor",
+      "ref": "ACT-01314",
+      "name": "XpressVerify"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01315",
+      "name": "AnyVerify"
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "nimc-nin-exposure-2024"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2023-11-01",
-      "event": "AnyVerify.com.ng begins operating, commercialising recovery of Nigerians' NIN, BVN and other personal data."
-    },
-    {
-      "date": "2024-02-01",
-      "event": "AnyVerify receives an estimated 567,990 visits in a single month, underscoring the scale of demand for cheap identity lookups."
-    },
-    {
-      "date": "2024-03-16",
-      "event": "A Foundation for Investigative Journalism (FIJ) report exposes XpressVerify.com selling full NIN records; the site is taken down soon after."
-    },
-    {
-      "date": "2024-03-20",
-      "event": "NIMC and the Nigeria Data Protection Commission (NDPC) open an investigation; experts conclude there was no direct database hack but unauthorised API-style access."
-    },
-    {
-      "date": "2024-06-25",
-      "event": "NIMC publicly flags five data-harvesting websites — idfinder.com.ng, verify.ng, championtech.com.ng, trustyonline.com and anyverify.com — and denies its database was compromised."
-    },
-    {
-      "date": "2024-07-01",
-      "event": "Paradigm Initiative serves pre-action legal notices on eight federal agencies, seeking investigation and compensation for affected citizens."
-    }
-  ],
   "references": [
     "https://www.biometricupdate.com/202406/nigerias-nimc-fights-off-data-breach-accusations-flags-5-data-harvesting-websites",
     "https://punchng.com/nimc-facing-multiple-unauthorised-accesses-to-nin-data-stakeholders/",
     "https://paradigmhq.org/major-data-breach-sensitive-government-data-of-nigerian-citizens-available-online-for-just-100-naira/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "nimc-nin-exposure-2024"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Nigeria NIN national-ID data exposure",
+      "summary": "Unauthorized websites such as XpressVerify and AnyVerify were caught selling Nigerians' National Identification Numbers, Bank Verification Numbers, passports, and other personal data for as little as ₦100 — exploiting improperly governed API access to the NIMC identity database.",
+      "body": "Beginning in late 2023 and erupting publicly in **March 2024**, a cluster of unauthorized \"verification\" websites was caught selling the personal data of millions of Nigerians — drawn from the **National Identity Management Commission (NIMC)** identity database — for as little as **₦100 (about $0.07)** per record.\n\n## What happened\n\nSites including **XpressVerify.com** and **AnyVerify.com.ng** offered instant lookups of citizens' **National Identification Numbers (NIN)**, **Bank Verification Numbers (BVN)**, virtual NINs, driver's licences, passports, tax IDs, voter cards, and phone numbers. A **Foundation for Investigative Journalism (FIJ)** report on **16 March 2024** demonstrated that XpressVerify could return a complete NIN profile for a trivial fee; the site was taken offline shortly afterward.\n\nThe scale was substantial: **AnyVerify** alone recorded an estimated **567,990 visits in February 2024**. Crucially, security experts and the regulator concluded this was **not a direct hack of NIMC's database**. Instead, the sites exploited **improperly governed access** — likely API connections granted to licensed verification agents and then resold or abused outside regulatory rules. As one stakeholder put it, \"they haven't hacked into the database; instead, they have leveraged some form of access that is not in line with regulations.\"\n\n## Response\n\nNIMC publicly **denied that its database was compromised**, citing ISO 27001:2013 certification and compliance with the Nigeria Data Protection Act 2023, and on **25 June 2024** flagged five offending websites: *idfinder.com.ng, verify.ng, championtech.com.ng, trustyonline.com,* and *anyverify.com*. The **Nigeria Data Protection Commission (NDPC)** opened an investigation into the unauthorized processing and monetisation of citizens' data. Civil-society group **Paradigm Initiative** served pre-action legal notices on eight federal bodies — including NIMC, NDPC, the immigration service, the tax authority, the central bank, and INEC — demanding investigation, compensation, and stronger enforcement.\n\n## Impact\n\nBecause NIN and BVN underpin banking, SIM registration, and access to government services in Nigeria, the cheap availability of these identifiers created broad exposure to **SIM-swap fraud, account takeover, and identity theft**. The episode also intensified concern over the security of **centralised national-ID systems**, where a single layer of resold access can effectively leak an entire population's identity data without the core database ever being breached.\n\n## Why it matters\n\nThe NIMC case is a textbook example of **third-party and API-governance failure** rather than a classic intrusion. It demonstrated that a national identity system is only as secure as the **ecosystem of agents and integrators** authorised to query it, and it became a defining test of Nigeria's then-young **Data Protection Act 2023** and the NDPC's willingness to enforce it.",
+      "timeline": [
+        {
+          "date": "2023-11-01",
+          "event": "AnyVerify.com.ng begins operating, commercialising recovery of Nigerians' NIN, BVN and other personal data."
+        },
+        {
+          "date": "2024-02-01",
+          "event": "AnyVerify receives an estimated 567,990 visits in a single month, underscoring the scale of demand for cheap identity lookups."
+        },
+        {
+          "date": "2024-03-16",
+          "event": "A Foundation for Investigative Journalism (FIJ) report exposes XpressVerify.com selling full NIN records; the site is taken down soon after."
+        },
+        {
+          "date": "2024-03-20",
+          "event": "NIMC and the Nigeria Data Protection Commission (NDPC) open an investigation; experts conclude there was no direct database hack but unauthorised API-style access."
+        },
+        {
+          "date": "2024-06-25",
+          "event": "NIMC publicly flags five data-harvesting websites — idfinder.com.ng, verify.ng, championtech.com.ng, trustyonline.com and anyverify.com — and denies its database was compromised."
+        },
+        {
+          "date": "2024-07-01",
+          "event": "Paradigm Initiative serves pre-action legal notices on eight federal agencies, seeking investigation and compensation for affected citizens."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Exposition des données d'identité nationale (NIN) du Nigeria",
+      "summary": "Des sites web non autorisés comme XpressVerify et AnyVerify ont été surpris en train de vendre les numéros d'identification nationale, numéros de vérification bancaire, passeports et autres données personnelles des Nigérians pour aussi peu que 100 NGN — exploitant un accès API mal encadré à la base de données d'identité de la NIMC.",
+      "body": "À partir de fin 2023 et éclatant publiquement en **mars 2024**, un ensemble de sites web de « vérification » non autorisés a été surpris en train de vendre les données personnelles de millions de Nigérians — issues de la base de données d'identité de la **National Identity Management Commission (NIMC)** — pour aussi peu que **100 NGN (environ 0,07 $)** par dossier.\n\n## Ce qui s'est passé\n\nDes sites tels que **XpressVerify.com** et **AnyVerify.com.ng** proposaient des recherches instantanées des **numéros d'identification nationale (NIN)**, **numéros de vérification bancaire (BVN)**, NIN virtuels, permis de conduire, passeports, identifiants fiscaux, cartes d'électeur et numéros de téléphone des citoyens. Un rapport de la **Foundation for Investigative Journalism (FIJ)** du **16 mars 2024** a démontré que XpressVerify pouvait restituer un profil NIN complet pour une somme dérisoire ; le site a été mis hors ligne peu après.\n\nL'ampleur était considérable : **AnyVerify** à elle seule a enregistré environ **567 990 visites en février 2024**. Surtout, les experts en sécurité et le régulateur ont conclu qu'il ne s'agissait **pas d'un piratage direct de la base de données de la NIMC**. Les sites exploitaient plutôt un **accès mal encadré** — probablement des connexions API accordées à des agents de vérification agréés, puis revendues ou détournées hors des règles réglementaires. Comme l'a résumé un intervenant : « ils n'ont pas piraté la base de données ; ils ont plutôt exploité une forme d'accès non conforme à la réglementation ».\n\n## Réponse\n\nLa NIMC a publiquement **nié toute compromission de sa base de données**, invoquant sa certification ISO 27001:2013 et sa conformité à la loi nigériane sur la protection des données de 2023, et a signalé le **25 juin 2024** cinq sites fautifs : *idfinder.com.ng, verify.ng, championtech.com.ng, trustyonline.com* et *anyverify.com*. La **Nigeria Data Protection Commission (NDPC)** a ouvert une enquête sur le traitement et la monétisation non autorisés des données des citoyens. L'organisation de la société civile **Paradigm Initiative** a adressé des mises en demeure à huit organismes fédéraux — dont la NIMC, la NDPC, le service de l'immigration, l'administration fiscale, la banque centrale et l'INEC — exigeant une enquête, une indemnisation et un renforcement de l'application de la loi.\n\n## Impact\n\nComme le NIN et le BVN sont à la base des services bancaires, de l'enregistrement des cartes SIM et de l'accès aux services publics au Nigeria, la disponibilité à bas prix de ces identifiants a créé une large exposition à la **fraude par échange de carte SIM, à la prise de contrôle de comptes et à l'usurpation d'identité**. L'épisode a également intensifié les inquiétudes concernant la sécurité des **systèmes d'identité nationale centralisés**, où une seule couche d'accès revendu peut suffire à divulguer les données d'identité de toute une population sans que la base de données centrale ne soit jamais piratée.\n\n## Pourquoi c'est important\n\nLe cas de la NIMC est un exemple type de **défaillance de gouvernance des tiers et des API** plutôt qu'une intrusion classique. Il a démontré qu'un système d'identité nationale n'est aussi sûr que l'**écosystème d'agents et d'intégrateurs** autorisés à l'interroger, et il est devenu un test déterminant de la jeune **loi nigériane sur la protection des données de 2023** et de la volonté de la NDPC de la faire appliquer.",
+      "timeline": [
+        {
+          "date": "2023-11-01",
+          "event": "AnyVerify.com.ng commence à opérer, commercialisant la récupération des NIN, BVN et autres données personnelles des Nigérians."
+        },
+        {
+          "date": "2024-02-01",
+          "event": "AnyVerify reçoit environ 567 990 visites en un seul mois, soulignant l'ampleur de la demande de recherches d'identité à bas prix."
+        },
+        {
+          "date": "2024-03-16",
+          "event": "Un rapport de la Foundation for Investigative Journalism (FIJ) révèle que XpressVerify.com vend des dossiers NIN complets ; le site est fermé peu après."
+        },
+        {
+          "date": "2024-03-20",
+          "event": "La NIMC et la Nigeria Data Protection Commission (NDPC) ouvrent une enquête ; les experts concluent à l'absence de piratage direct de la base de données mais à un accès non autorisé de type API."
+        },
+        {
+          "date": "2024-06-25",
+          "event": "La NIMC signale publiquement cinq sites de collecte de données — idfinder.com.ng, verify.ng, championtech.com.ng, trustyonline.com et anyverify.com — et nie toute compromission de sa base de données."
+        },
+        {
+          "date": "2024-07-01",
+          "event": "Paradigm Initiative adresse des mises en demeure à huit agences fédérales, réclamant une enquête et une indemnisation des citoyens concernés."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2024-03-16T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:12.673Z",
+  "updatedAt": "2026-11-30T20:59:17.437Z"
 }

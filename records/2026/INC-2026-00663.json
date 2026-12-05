@@ -1,139 +1,84 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00663",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00663",
   "state": "published",
-  "lang": "en",
-  "title": "Ransomware wipes HostDZire VMware nodes, causing permanent data loss (2026)",
-  "summary": "Indian hosting provider HostDZire confirmed a 5 August 2026 ransomware attack that encrypted VMware ESXi nodes across three regions and left affected customer data unrecoverable.",
-  "dates": {
-    "disclosed": "2026-08-05",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2026-08-05T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:58.377Z"
+  "source": {
+    "key": "cb:hostdzire-2026-08-05",
+    "hash": "f16789802ddea29ee6c980ef06379105fe6556fd76e3d3cab23394dd821130cf"
   },
-  "claim": null,
+  "disclosedOn": "2026-08-05",
   "classification": {
-    "vector": "unknown",
+    "confidence": "confirmed",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "confirmed",
-    "actorType": "criminal",
-    "responseStatus": "contained"
+    "responseStatus": "contained",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 3.2,
-    "base": 3.2,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 3.2,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 3
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:M/OS:3/SB:N/SS:0/H:O-FUN3/AS:C/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "IN",
+    "NL",
+    "US"
+  ],
+  "tags": [
+    "vmware-esxi",
+    "hosting-provider",
+    "data-destruction",
+    "web-hosting"
+  ],
+  "rated": "PB:U/PS:U/OB:M/OS:3/SB:N/SS:0/H:O-FUN3",
   "victim": {
-    "id": "ORG-03399",
-    "name": "HostDZire",
-    "slug": "hostdzire",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "IN",
-      "NL",
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "name": "HostDZire"
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "parties": [
     {
-      "date": "2026-08-05",
-      "event": "At around 02:00 UTC, ransomware compromises HostDZire's VMware ESXi hypervisor hosts, encrypting virtual disks in India, the Netherlands, and the United States."
-    },
-    {
-      "date": "2026-08-05",
-      "event": "HostDZire confirms the attack, reporting that data on the affected nodes is permanently lost and that impacted systems must be rebuilt from scratch."
+      "role": "victim",
+      "ref": "ORG-03399",
+      "name": "HostDZire"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "hostdzire-2026-08-05"
+  },
   "references": [
     "https://securityonline.info/hostdzire-ransomware-attack/",
     "https://www.ababnews.com/news/39db0d35-993d-4a72-adda-0927ed44426e",
     "https://lowendtalk.com/discussion/219823/hostdzire-hit-by-ransomware-attack"
   ],
-  "crosswalk": {
-    "cyberbreaches": "hostdzire-2026-08-05"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "Ransomware wipes HostDZire VMware nodes, causing permanent data loss (2026)",
+      "summary": "Indian hosting provider HostDZire confirmed a 5 August 2026 ransomware attack that encrypted VMware ESXi nodes across three regions and left affected customer data unrecoverable.",
+      "body": "On **5 August 2026**, Indian web-hosting provider **HostDZire** confirmed a ransomware attack that compromised several of its VMware ESXi virtualization nodes and caused the permanent loss of customer data. The company said the intrusion began at approximately 02:00 UTC and targeted its multi-regional hypervisor hosts and the virtual machines running on them.\n\n## What happened\n\nAccording to HostDZire, the attackers encrypted the virtual disks on the affected ESXi hosts beyond any possibility of recovery. The compromise spanned infrastructure in **India**, the **Netherlands**, and the **United States**, meaning customers across all three regions saw their virtual servers knocked offline and their data destroyed. The provider said the encrypted data could not be restored and that it was rebuilding the affected systems from scratch, urging customers to recover their services from external backups where available.\n\nThe company launched a forensic investigation but did not publicly name the group responsible, and as of its disclosure there was no indication that stolen data had been published — the damage lay in the destruction rather than in extortion-style leaks.\n\n## Why it matters\n\nVMware ESXi hypervisors have become a favoured target for ransomware crews because a single compromised host can encrypt every virtual machine it runs, multiplying the blast radius. For a hosting provider, that dynamic is especially severe: one intrusion can wipe out the data of many downstream customers at once. The HostDZire incident is a stark reminder that shared-hosting tenants cannot assume their provider's snapshots are a substitute for their own independent, off-platform backups.",
+      "timeline": [
+        {
+          "date": "2026-08-05",
+          "event": "At around 02:00 UTC, ransomware compromises HostDZire's VMware ESXi hypervisor hosts, encrypting virtual disks in India, the Netherlands, and the United States."
+        },
+        {
+          "date": "2026-08-05",
+          "event": "HostDZire confirms the attack, reporting that data on the affected nodes is permanently lost and that impacted systems must be rebuilt from scratch."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Un rançongiciel efface les nœuds VMware de HostDZire, provoquant une perte de données définitive (2026)",
+      "summary": "L'hébergeur indien HostDZire a confirmé une attaque par rançongiciel le 5 août 2026 qui a chiffré des nœuds VMware ESXi dans trois régions et rendu irrécupérables les données des clients touchés.",
+      "body": "Le **5 août 2026**, l'hébergeur web indien **HostDZire** a confirmé une attaque par rançongiciel ayant compromis plusieurs de ses nœuds de virtualisation VMware ESXi et provoqué la perte définitive de données clients. L'entreprise a indiqué que l'intrusion avait débuté vers 02h00 UTC et visait ses hôtes hyperviseurs multi-régionaux ainsi que les machines virtuelles qui y étaient exécutées.\n\n## Ce qui s'est passé\n\nSelon HostDZire, les attaquants ont chiffré les disques virtuels des hôtes ESXi touchés au point de rendre toute récupération impossible. La compromission a concerné des infrastructures en **Inde**, aux **Pays-Bas** et aux **États-Unis**, si bien que des clients des trois régions ont vu leurs serveurs virtuels mis hors ligne et leurs données détruites. L'hébergeur a déclaré que les données chiffrées ne pouvaient pas être restaurées et qu'il reconstruisait les systèmes concernés de zéro, invitant ses clients à rétablir leurs services à partir de sauvegardes externes lorsqu'elles existaient.\n\nL'entreprise a lancé une enquête forensique mais n'a pas nommé publiquement le groupe responsable ; au moment de sa divulgation, rien n'indiquait que des données volées aient été publiées — le préjudice résidait dans la destruction plutôt que dans une fuite à visée extorsion.\n\n## Pourquoi c'est important\n\nLes hyperviseurs VMware ESXi sont devenus une cible privilégiée des groupes de rançongiciels, car un seul hôte compromis peut chiffrer toutes les machines virtuelles qu'il exécute, démultipliant l'impact. Pour un hébergeur, cette dynamique est particulièrement grave : une seule intrusion peut anéantir d'un coup les données de nombreux clients en aval. L'incident HostDZire rappelle brutalement que les locataires d'un hébergement mutualisé ne peuvent pas considérer les instantanés de leur fournisseur comme un substitut à leurs propres sauvegardes indépendantes et hors plateforme.",
+      "timeline": [
+        {
+          "date": "2026-08-05",
+          "event": "Vers 02h00 UTC, un rançongiciel compromet les hôtes hyperviseurs VMware ESXi de HostDZire, chiffrant des disques virtuels en Inde, aux Pays-Bas et aux États-Unis."
+        },
+        {
+          "date": "2026-08-05",
+          "event": "HostDZire confirme l'attaque et signale que les données des nœuds touchés sont définitivement perdues et que les systèmes concernés doivent être reconstruits de zéro."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-08-05T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:21.861Z",
+  "updatedAt": "2026-11-30T21:00:58.377Z"
 }

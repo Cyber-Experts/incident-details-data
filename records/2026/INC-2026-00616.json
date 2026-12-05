@@ -1,173 +1,141 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00616",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00616",
   "state": "published",
-  "lang": "en",
-  "title": "Nissan Americas discloses employee data breach via Oracle PeopleSoft zero-day",
-  "summary": "Nissan's Americas operations disclosed that attackers exploiting a zero-day in Oracle PeopleSoft accessed sensitive data belonging to current and former employees in the United States, Canada, Mexico and Brazil.",
-  "dates": {
-    "disclosed": "2026-06-29",
-    "occurred": "2026-05-27",
-    "confirmed": null,
-    "published": "2026-06-29T12:00:00.000Z",
-    "updated": "2026-11-28T17:02:59.860Z"
+  "source": {
+    "key": "cb:nissan-americas-2026-06-29",
+    "hash": "f6b8d0e16646736a49d517c8afee9d30429aed159cc458b76398cf08340e7709"
   },
-  "claim": null,
+  "disclosedOn": "2026-06-29",
+  "occurredOn": "2026-05-27",
   "classification": {
-    "vector": "zero-day",
+    "confidence": "confirmed",
     "impact": "data-theft",
-    "motive": "unknown",
+    "vector": "zero-day",
+    "responseStatus": "contained",
     "causes": [
       "ICE-202"
-    ],
-    "confidence": "confirmed",
-    "actorType": "unknown",
-    "responseStatus": "contained"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2.6,
-    "base": 2.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 2.1,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "A"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:L/PS:3/OB:L/OS:U/SB:N/SS:0/H:P-PRI3/AS:C/AC:A"
+  "sectors": [
+    "manufacturing"
+  ],
+  "countries": [
+    "US",
+    "CA",
+    "MX",
+    "BR"
+  ],
+  "tags": [
+    "data-breach",
+    "nissan",
+    "oracle",
+    "peoplesoft",
+    "shinyhunters",
+    "zero-day",
+    "automotive"
+  ],
+  "figures": {
+    "peopleAffected": 85
   },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "rated": "PB:L/PS:3/OB:L/OS:U/SB:N/SS:0/H:P-PRI3",
   "victim": {
-    "id": "ORG-03352",
     "name": "Nissan Americas",
-    "slug": "nissan-americas",
-    "sectors": [
-      "manufacturing"
-    ],
-    "naics": [
-      "31-33"
-    ],
-    "countries": [
-      "US",
-      "CA",
-      "MX",
-      "BR"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 35.9186,
+      "lng": -86.7797,
+      "city": "Franklin, Tennessee"
+    }
   },
-  "actors": [
+  "actorNames": [
+    "ShinyHunters",
+    "UNC6240"
+  ],
+  "parties": [
     {
-      "id": "ACT-00173",
-      "name": "ShinyHunters",
-      "slug": "shinyhunters",
-      "externalIds": {
-        "misp": "d4fd0a30-15d4-4dfd-bf98-beff5fe34c33",
-        "mitre": "G1057",
-        "malpedia": "ShinyHunters"
-      }
+      "role": "victim",
+      "ref": "ORG-03352",
+      "name": "Nissan Americas"
     },
     {
-      "id": "ACT-00238",
-      "name": "UNC6240",
-      "slug": "unc6240"
-    }
-  ],
-  "individuals": [],
-  "malware": [],
-  "products": [
+      "role": "actor",
+      "ref": "ACT-00173",
+      "name": "ShinyHunters"
+    },
     {
+      "role": "actor",
+      "ref": "ACT-00238",
+      "name": "UNC6240"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/oracle-peoplesoft-enterprise-peopletools",
       "name": "Oracle PeopleSoft Enterprise PeopleTools",
-      "slug": "oracle-peoplesoft-enterprise-peopletools"
+      "enriched": true
     }
   ],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": 85,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [
-    "CVE-2026-35273"
-  ],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "cves": [
     {
-      "date": "2026-05-27",
-      "event": "Earliest observed exploitation of the Oracle PeopleSoft zero-day (CVE-2026-35273) against internet-facing deployments, per Mandiant."
-    },
-    {
-      "date": "2026-06-09",
-      "event": "Exploitation activity against PeopleSoft instances runs through this date before Oracle's advisory is published."
-    },
-    {
-      "date": "2026-06-25",
-      "event": "Nissan begins mailing breach notification letters to affected employees."
-    },
-    {
-      "date": "2026-06-29",
-      "event": "Public reporting details the Nissan Americas employee data breach and its link to the PeopleSoft zero-day."
+      "id": "CVE-2026-35273"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "nissan-americas-2026-06-29"
+  },
   "references": [
     "https://www.theregister.com/security/2026/06/29/nissan-says-oracle-peoplesoft-break-in-may-have-spilled-payroll-records-ssns/5263534",
     "https://www.infosecurity-magazine.com/news/nissan-oracle-peoplesoft-zero-day/",
     "https://www.govinfosecurity.com/nissan-traces-data-breach-to-peoplesoft-zero-day-exploit-a-32113",
     "https://www.cyberdaily.au/security/13825-hacked-automotive-giant-nissan-discloses-multi-country-data-breach"
   ],
-  "crosswalk": {
-    "cyberbreaches": "nissan-americas-2026-06-29"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Nissan Americas discloses employee data breach via Oracle PeopleSoft zero-day",
+      "summary": "Nissan's Americas operations disclosed that attackers exploiting a zero-day in Oracle PeopleSoft accessed sensitive data belonging to current and former employees in the United States, Canada, Mexico and Brazil.",
+      "body": "On **29 June 2026**, reporting confirmed that **Nissan Americas** — the North, Central and South American operations of the Japanese automaker, headquartered in Franklin, Tennessee — had suffered a **data breach affecting current and former employees** after attackers exploited a zero-day vulnerability in **Oracle PeopleSoft**. Nissan began notifying affected individuals in late June, telling them that an unauthorised third party may have accessed a substantial amount of sensitive personnel data.\n\nThe intrusion is tied to **CVE-2026-35273**, a critical zero-day in Oracle PeopleSoft PeopleTools that was exploited in the wild between roughly **27 May and 9 June 2026** — before Oracle published an out-of-band fix. Google's Mandiant has attributed the broader PeopleSoft exploitation campaign to the data-theft and extortion crew **ShinyHunters**, tracked as **UNC6240**, which reportedly compromised more than 100 organisations and hundreds of internet-facing PeopleSoft instances during the campaign.\n\n## What was exposed\n\nAccording to Nissan's notifications, the data that may have been accessed includes **contact information, banking information and account numbers, Social Security numbers (or Social Insurance and other national identification numbers), financial and tax data, and dependent and beneficiary information**. Nissan said the exposure affected current and former employees across its operations in the **United States, Canada, Mexico and Brazil**. The company has not published a total headcount for those affected.\n\n## Response\n\nNissan said it acted to secure the affected systems, engaged external cybersecurity specialists to investigate, and is working with Oracle in the wake of the vulnerability's disclosure. The company is offering affected employees complimentary credit and dark-web monitoring and has notified relevant regulators, including filing breach notices with U.S. state authorities.\n\n## Why it matters\n\nThe Nissan disclosure shows how a single enterprise-software zero-day can cascade into breach notifications at some of the world's largest companies. PeopleSoft underpins payroll and human-resources functions for a vast base of large employers, so its compromise exposes exactly the concentrated personal and financial data — Social Security numbers, bank accounts, tax records — that extortion groups can monetise. For Nissan's workforce, the breach carries a long tail of identity-theft and fraud risk that persists well after the vulnerable systems are patched.",
+      "timeline": [
+        {
+          "date": "2026-05-27",
+          "event": "Earliest observed exploitation of the Oracle PeopleSoft zero-day (CVE-2026-35273) against internet-facing deployments, per Mandiant."
+        },
+        {
+          "date": "2026-06-09",
+          "event": "Exploitation activity against PeopleSoft instances runs through this date before Oracle's advisory is published."
+        },
+        {
+          "date": "2026-06-25",
+          "event": "Nissan begins mailing breach notification letters to affected employees."
+        },
+        {
+          "date": "2026-06-29",
+          "event": "Public reporting details the Nissan Americas employee data breach and its link to the PeopleSoft zero-day."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Nissan Americas divulgue une fuite de données d'employés via une faille zero-day d'Oracle PeopleSoft",
+      "summary": "Les activités de Nissan sur le continent américain ont révélé que des attaquants exploitant une faille zero-day d'Oracle PeopleSoft avaient accédé à des données sensibles d'employés actuels et anciens aux États-Unis, au Canada, au Mexique et au Brésil.",
+      "body": "Le **29 juin 2026**, des informations ont confirmé que **Nissan Americas** — les activités du constructeur automobile japonais pour l'Amérique du Nord, centrale et du Sud, dont le siège se trouve à Franklin (Tennessee) — avait subi une **fuite de données touchant des employés actuels et anciens** après que des attaquants ont exploité une faille zero-day d'**Oracle PeopleSoft**. Nissan a commencé à notifier les personnes concernées fin juin, les informant qu'un tiers non autorisé avait pu accéder à un volume important de données de personnel sensibles.\n\nL'intrusion est liée à **CVE-2026-35273**, une faille zero-day critique d'Oracle PeopleSoft PeopleTools qui a été exploitée dans la nature entre le **27 mai et le 9 juin 2026** environ — avant qu'Oracle ne publie un correctif hors cycle. Mandiant, filiale de Google, attribue la campagne d'exploitation de PeopleSoft au groupe de vol de données et d'extorsion **ShinyHunters**, suivi sous le nom d'**UNC6240**, qui aurait compromis plus de 100 organisations et des centaines d'instances PeopleSoft exposées sur Internet au cours de la campagne.\n\n## Ce qui a été exposé\n\nSelon les notifications de Nissan, les données susceptibles d'avoir été consultées comprennent les **coordonnées, informations et numéros de comptes bancaires, numéros de sécurité sociale (ou numéros d'assurance sociale et autres identifiants nationaux), données financières et fiscales, ainsi que les informations relatives aux personnes à charge et bénéficiaires**. Nissan indique que l'exposition a touché des employés actuels et anciens dans ses activités aux **États-Unis, au Canada, au Mexique et au Brésil**. L'entreprise n'a pas publié de nombre total de personnes concernées.\n\n## Réponse\n\nNissan indique avoir pris des mesures pour sécuriser les systèmes touchés, fait appel à des spécialistes externes en cybersécurité pour enquêter, et travaille avec Oracle à la suite de la divulgation de la vulnérabilité. L'entreprise offre aux employés concernés une surveillance gratuite du crédit et du dark web et a notifié les régulateurs concernés, notamment en déposant des avis de fuite auprès des autorités d'États américains.\n\n## Pourquoi c'est important\n\nLa divulgation de Nissan montre comment une seule faille zero-day dans un logiciel d'entreprise peut se répercuter en notifications de fuite chez certaines des plus grandes sociétés du monde. PeopleSoft sous-tend les fonctions de paie et de ressources humaines d'une vaste base de grands employeurs ; sa compromission expose précisément les données personnelles et financières concentrées — numéros de sécurité sociale, comptes bancaires, dossiers fiscaux — que les groupes d'extorsion peuvent monnayer. Pour les salariés de Nissan, la fuite entraîne un risque durable de vol d'identité et de fraude qui persiste bien après la correction des systèmes vulnérables.",
+      "timeline": [
+        {
+          "date": "2026-05-27",
+          "event": "Première exploitation observée de la faille zero-day d'Oracle PeopleSoft (CVE-2026-35273) contre des déploiements exposés sur Internet, selon Mandiant."
+        },
+        {
+          "date": "2026-06-09",
+          "event": "L'activité d'exploitation contre les instances PeopleSoft se poursuit jusqu'à cette date avant la publication de l'avis d'Oracle."
+        },
+        {
+          "date": "2026-06-25",
+          "event": "Nissan commence à envoyer des lettres de notification aux employés concernés."
+        },
+        {
+          "date": "2026-06-29",
+          "event": "Des informations publiques détaillent la fuite de données d'employés de Nissan Americas et son lien avec la faille zero-day de PeopleSoft."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-06-29T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:21.057Z",
+  "updatedAt": "2026-11-28T17:02:59.860Z"
 }

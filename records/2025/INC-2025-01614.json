@@ -1,142 +1,66 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2025-01614",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2025-01614",
   "state": "published",
-  "lang": "en",
-  "title": "Leak at PornHub",
-  "summary": "On 16 December 2025, adult-content platform Pornhub disclosed that historical analytics data on select Premium users — including email addresses and search/viewing history — was stolen via third-party provider Mixpanel; ShinyHunters claimed ~200 million records and demanded a ransom.",
-  "dates": {
-    "disclosed": "2025-12-16",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2025-12-16T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:32.619Z"
+  "source": {
+    "key": "cb:pornhub-2025-12-16-blf",
+    "hash": "53c1ba5c0e6d239cee264bef46724c5b311496045250671eb587e845f8c93e33"
   },
-  "claim": null,
+  "disclosedOn": "2025-12-16",
   "classification": {
-    "vector": "supply-chain",
+    "confidence": "confirmed",
     "impact": "extortion",
-    "motive": "unknown",
+    "vector": "supply-chain",
+    "responseStatus": "ongoing",
     "causes": [
       "ICE-401"
-    ],
-    "confidence": "confirmed",
-    "actorType": "unknown",
-    "responseStatus": "ongoing"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2.6,
-    "base": 2.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 2.1,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      },
-      {
-        "party": "organisations",
-        "kind": "TRU",
-        "severity": 1
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "O"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:3/OB:L/OS:1/SB:N/SS:0/H:P-PRI3+O-TRU1/AS:C/AC:O"
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "figures": {
+    "recordsAffected": 200000000,
+    "basis": "claimed"
   },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "basic",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "rated": "PB:U/PS:3/OB:L/OS:1/SB:N/SS:0/H:P-PRI3+O-TRU1",
   "victim": {
-    "id": "ORG-02736",
-    "name": "PornHub",
-    "slug": "pornhub",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "FR"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "name": "PornHub"
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [
+  "parties": [
     {
-      "id": "ORG-03665",
+      "role": "victim",
+      "ref": "ORG-02736",
+      "name": "PornHub"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-03665",
       "name": "Mixpanel",
-      "slug": "mixpanel"
+      "enriched": true
     }
   ],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "pornhub-2025-12-16-blf"
   },
-  "impact": {
-    "recordsAffected": 200000000,
-    "peopleAffected": null,
-    "countBasis": "claimed",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [],
   "references": [
     "https://help.pornhub.com/hc/en-us/articles/47334442459283-Important-Message-From-Pornhub",
     "https://cybersecuritynews.com/pornhub-breached/",
     "https://www.euronews.com/next/2025/12/18/pornhub-investigates-hack-affecting-data-of-more-than-200-million-users"
   ],
-  "crosswalk": {
-    "cyberbreaches": "pornhub-2025-12-16-blf"
-  },
-  "veris": {
-    "action": [
-      "hacking",
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Leak at PornHub",
+      "summary": "On 16 December 2025, adult-content platform Pornhub disclosed that historical analytics data on select Premium users — including email addresses and search/viewing history — was stolen via third-party provider Mixpanel; ShinyHunters claimed ~200 million records and demanded a ransom."
+    },
+    "fr": {
+      "title": "Fuite chez PornHub",
+      "summary": "Le 16 décembre 2025, la plateforme de contenu pour adultes Pornhub a révélé le vol de données analytiques historiques de certains abonnés Premium — adresses e-mail et historique de recherche/visionnage — via le prestataire tiers Mixpanel ; ShinyHunters revendique ~200 millions d'enregistrements et réclame une rançon."
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2025-12-16T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:01.589Z",
+  "updatedAt": "2026-11-30T21:00:32.619Z"
 }

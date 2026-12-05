@@ -1,154 +1,118 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00679",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00679",
   "state": "published",
-  "lang": "en",
-  "title": "Mass exploitation of Zimbra SNMP flaw (CVE-2026-73570) compromises hundreds of mail servers",
-  "summary": "Attackers exploited CVE-2026-73570, an unauthenticated command injection flaw in Zimbra Collaboration Suite's SNMP notification handling, compromising at least 274 internet-facing mail servers within days of CERT Polska confirming exploitation.",
-  "dates": {
-    "disclosed": "2026-08-17",
-    "occurred": "2026-07-20",
-    "confirmed": null,
-    "published": "2026-08-17T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:59.001Z"
+  "source": {
+    "key": "cb:zimbra-cve-2026-73570-2026-08-17",
+    "hash": "e75a06a0395f9f0f8f5ed5d5e7a3e2eafd39760d53e2b762d86f1fe7a8ae5ab8"
   },
-  "claim": null,
+  "disclosedOn": "2026-08-17",
+  "occurredOn": "2026-07-20",
   "classification": {
-    "vector": "vulnerability-exploit",
-    "impact": "unknown",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "vector": "vulnerability-exploit",
     "responseStatus": "ongoing"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 3.2,
-    "base": 3.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 3.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "SEC",
-        "severity": 2
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:V/OS:2/SB:U/SS:U/H:O-SEC2/AS:R/AC:U"
-  },
-  "harm": {
-    "data": null,
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "zimbra",
+    "email",
+    "rce",
+    "mass-exploitation",
+    "cisa-kev"
+  ],
+  "rated": "PB:U/PS:U/OB:V/OS:2/SB:U/SS:U/H:O-SEC2",
   "victim": {
-    "id": "ORG-03414",
-    "name": "Zimbra Collaboration Suite",
-    "slug": "zimbra-collaboration-suite",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "name": "Zimbra Collaboration Suite"
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [
+  "parties": [
     {
+      "role": "victim",
+      "ref": "ORG-03414",
+      "name": "Zimbra Collaboration Suite"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/synacor-zimbra-collaboration-suite-zcs",
       "name": "Synacor Zimbra Collaboration Suite (ZCS)",
-      "slug": "synacor-zimbra-collaboration-suite-zcs"
+      "enriched": true
     }
   ],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [
-    "CVE-2026-73570"
-  ],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "cves": [
     {
-      "date": "2026-07-20",
-      "event": "Zimbra releases ZCS 10.1.20, fixing CVE-2026-73570."
-    },
-    {
-      "date": "2026-08-17",
-      "event": "CERT Polska confirms active exploitation of the flaw."
-    },
-    {
-      "date": "2026-08-20",
-      "event": "Shadowserver flags 155 compromised Zimbra instances."
-    },
-    {
-      "date": "2026-08-21",
-      "event": "CISA adds CVE-2026-73570 to its Known Exploited Vulnerabilities catalog with a three-day federal remediation deadline."
-    },
-    {
-      "date": "2026-08-22",
-      "event": "Shadowserver's count of compromised instances reaches 274, with about 8,200 servers still unpatched."
+      "id": "CVE-2026-73570"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "zimbra-cve-2026-73570-2026-08-17"
+  },
   "references": [
     "https://www.helpnetsecurity.com/2026/08/25/zimbra-cve-2026-73570-compromised/",
     "https://thehackernews.com/2026/08/attackers-exploit-zimbra-snmp-flaw-for.html",
     "https://www.bleepingcomputer.com/news/security/cisa-orders-urgent-patching-of-actively-exploited-zimbra-flaw/",
     "https://labs.cloudsecurityalliance.org/research/csa-research-note-zimbra-cve-2026-73570-snmp-nation-state-20/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "zimbra-cve-2026-73570-2026-08-17"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Mass exploitation of Zimbra SNMP flaw (CVE-2026-73570) compromises hundreds of mail servers",
+      "summary": "Attackers exploited CVE-2026-73570, an unauthenticated command injection flaw in Zimbra Collaboration Suite's SNMP notification handling, compromising at least 274 internet-facing mail servers within days of CERT Polska confirming exploitation.",
+      "body": "On **17 August 2026**, **CERT Polska** confirmed that attackers were actively exploiting **CVE-2026-73570**, a command injection vulnerability in **Zimbra Collaboration Suite (ZCS)**. The flaw affects servers that run the optional **zimbra-snmp** package with SNMP notifications enabled, and lets an unauthenticated attacker run arbitrary operating system commands as the Zimbra user by sending specially crafted **SMTP requests**. It carries a CVSS score of 8.9.\n\nZimbra had fixed the bug in **version 10.1.20**, released on **20 July 2026**, but exploitation began about four weeks later against servers that had not been updated. Scanning by the **Shadowserver Foundation** found **155 compromised instances** by 20 August and **274** by 22 August, a 77 percent jump in 48 hours, while roughly **8,200** internet-facing instances remained unpatched (not all of them exposed through the non-default SNMP configuration).\n\n## Response\n\nOn **21 August**, **CISA** added CVE-2026-73570 to its Known Exploited Vulnerabilities catalog and gave U.S. federal civilian agencies just **three days** to patch and to look for signs of compromise. No specific threat actor had been publicly tied to the campaign. Zimbra flaws have previously been exploited both by state-sponsored espionage groups seeking access to government mailboxes and by financially motivated criminals.\n\n## Why it matters\n\nMail servers hold the correspondence, credentials and password-reset flows of entire organizations, which makes self-hosted Zimbra deployments in governments, universities and smaller companies a recurring target. The month-long gap between patch release and mass exploitation, followed by a near-doubling of victims in two days, illustrates how quickly unpatched on-premises email infrastructure is swept up once working exploits circulate.",
+      "timeline": [
+        {
+          "date": "2026-07-20",
+          "event": "Zimbra releases ZCS 10.1.20, fixing CVE-2026-73570."
+        },
+        {
+          "date": "2026-08-17",
+          "event": "CERT Polska confirms active exploitation of the flaw."
+        },
+        {
+          "date": "2026-08-20",
+          "event": "Shadowserver flags 155 compromised Zimbra instances."
+        },
+        {
+          "date": "2026-08-21",
+          "event": "CISA adds CVE-2026-73570 to its Known Exploited Vulnerabilities catalog with a three-day federal remediation deadline."
+        },
+        {
+          "date": "2026-08-22",
+          "event": "Shadowserver's count of compromised instances reaches 274, with about 8,200 servers still unpatched."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Exploitation massive de la faille SNMP de Zimbra (CVE-2026-73570) : des centaines de serveurs de messagerie compromis",
+      "summary": "Des attaquants ont exploité CVE-2026-73570, une injection de commandes sans authentification dans le traitement des notifications SNMP de Zimbra Collaboration Suite, compromettant au moins 274 serveurs de messagerie exposés sur Internet quelques jours après la confirmation de l'exploitation par CERT Polska.",
+      "body": "Le **17 août 2026**, **CERT Polska** a confirmé que des attaquants exploitaient activement **CVE-2026-73570**, une vulnérabilité d'injection de commandes dans **Zimbra Collaboration Suite (ZCS)**. La faille concerne les serveurs qui utilisent le paquet optionnel **zimbra-snmp** avec les notifications SNMP activées ; elle permet à un attaquant non authentifié d'exécuter des commandes système arbitraires avec les droits de l'utilisateur Zimbra en envoyant des **requêtes SMTP** spécialement conçues. Son score CVSS est de 8,9.\n\nZimbra avait corrigé le bogue dans la **version 10.1.20**, publiée le **20 juillet 2026**, mais l'exploitation a commencé environ quatre semaines plus tard contre les serveurs non mis à jour. Les analyses de la **Shadowserver Foundation** ont recensé **155 instances compromises** au 20 août et **274** au 22 août, soit une hausse de 77 % en 48 heures, tandis qu'environ **8 200** instances exposées sur Internet restaient non corrigées (toutes n'étant pas vulnérables via la configuration SNMP, qui n'est pas activée par défaut).\n\n## Réponse\n\nLe **21 août**, la **CISA** a ajouté CVE-2026-73570 à son catalogue des vulnérabilités connues comme exploitées et n'a laissé que **trois jours** aux agences fédérales civiles américaines pour appliquer le correctif et rechercher des traces de compromission. Aucun acteur malveillant précis n'a été publiquement associé à la campagne. Les failles de Zimbra ont déjà été exploitées aussi bien par des groupes d'espionnage étatiques en quête d'accès à des boîtes de messagerie gouvernementales que par des criminels motivés par l'argent.\n\n## Pourquoi c'est important\n\nLes serveurs de messagerie concentrent la correspondance, les identifiants et les mécanismes de réinitialisation de mot de passe d'organisations entières, ce qui fait des déploiements Zimbra auto-hébergés dans les administrations, les universités et les PME une cible récurrente. Le délai d'un mois entre la publication du correctif et l'exploitation massive, suivi d'un quasi-doublement des victimes en deux jours, montre à quelle vitesse les infrastructures de messagerie sur site non corrigées sont balayées dès que des exploits fonctionnels circulent.",
+      "timeline": [
+        {
+          "date": "2026-07-20",
+          "event": "Zimbra publie ZCS 10.1.20, qui corrige CVE-2026-73570."
+        },
+        {
+          "date": "2026-08-17",
+          "event": "CERT Polska confirme l'exploitation active de la faille."
+        },
+        {
+          "date": "2026-08-20",
+          "event": "Shadowserver signale 155 instances Zimbra compromises."
+        },
+        {
+          "date": "2026-08-21",
+          "event": "La CISA ajoute CVE-2026-73570 à son catalogue des vulnérabilités exploitées, avec un délai de correction de trois jours pour les agences fédérales."
+        },
+        {
+          "date": "2026-08-22",
+          "event": "Le décompte de Shadowserver atteint 274 instances compromises, environ 8 200 serveurs restant non corrigés."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-08-17T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:22.070Z",
+  "updatedAt": "2026-11-30T21:00:59.001Z"
 }

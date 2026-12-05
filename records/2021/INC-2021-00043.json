@@ -1,140 +1,57 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2021-00043",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2021-00043",
   "state": "published",
-  "lang": "en",
-  "title": "Facebook 533M scraped records leak",
-  "summary": "Data on 533 million Facebook users from 106 countries — including phone numbers, Facebook IDs, full names, locations, birthdates, and some email addresses — was posted free on a low-level hacking forum. The data had been scraped via a contact-importer flaw Facebook patched in 2019.",
-  "dates": {
-    "disclosed": "2021-04-03",
-    "occurred": "2019-01-01",
-    "confirmed": null,
-    "published": "2021-04-03T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:06.614Z"
+  "source": {
+    "key": "cb:facebook-533m-2019",
+    "hash": "4e69fbec298f645b82d0b70e521cd510aed81c0a1fe06965a3994b7e5ac1ea3a"
   },
-  "claim": null,
+  "disclosedOn": "2021-04-03",
+  "occurredOn": "2019-01-01",
   "classification": {
-    "vector": "unknown",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "impact": "data-theft",
     "responseStatus": "resolved"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 4.3,
-    "base": 4.8,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 4.5,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 2
-      },
-      {
-        "party": "organisations",
-        "kind": "PRO",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U",
-      "CO": "8"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:X/PS:2/OB:L/OS:1/SB:N/SS:0/H:P-PRI2+O-PRO1/AS:R/AC:U/CO:8"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "basic",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00424",
-    "name": "Facebook",
-    "slug": "facebook",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "US",
-      "GB"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US",
+    "GB"
+  ],
+  "tags": [
+    "data-breach",
+    "scraping",
+    "facebook",
+    "contact-importer",
+    "phone-numbers",
+    "gdpr"
+  ],
+  "figures": {
     "recordsAffected": 533000000,
     "peopleAffected": 533000000,
-    "countBasis": "stated",
-    "lossUsd": 290000000,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "lossUsd": 290000000
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:X/PS:2/OB:L/OS:1/SB:N/SS:0/H:P-PRI2+O-PRO1",
+  "victim": {
+    "name": "Facebook",
+    "hq": {
+      "lat": 37.4848,
+      "lng": -122.1484,
+      "city": "Menlo Park, California"
+    }
+  },
+  "parties": [
     {
-      "date": "2017-2018",
-      "event": "Attackers abuse Facebook's contact-importer feature at scale, querying it with large sets of phone numbers to map them to user profiles."
-    },
-    {
-      "date": "2019",
-      "event": "Facebook identifies and patches the contact-importer vulnerability after becoming aware it was being exploited."
-    },
-    {
-      "date": "2019-2020",
-      "event": "The scraped dataset circulates privately and is sold among cybercriminals; portions appear in a Telegram-based lookup bot."
-    },
-    {
-      "date": "2021-04-03",
-      "event": "The full dataset of 533 million records is posted for free on a low-level hacking forum, publicized by researcher Alon Gal."
-    },
-    {
-      "date": "2021-04-09",
-      "event": "Facebook states it will not individually notify affected users, characterizing the data as scraped rather than hacked."
-    },
-    {
-      "date": "2022-11-28",
-      "event": "Ireland's Data Protection Commission fines Meta €265 million for GDPR data-protection-by-design failures related to the scraping."
+      "role": "victim",
+      "ref": "ORG-00424",
+      "name": "Facebook"
     }
   ],
+  "crosswalk": {
+    "hibp": "Facebook",
+    "cyberbreaches": "facebook-533m-2019"
+  },
   "references": [
     "https://www.washingtonpost.com/business/2021/04/03/facebook-data-leak-insider/",
     "https://www.npr.org/2021/04/09/986005820/after-data-breach-exposes-530-million-facebook-says-it-will-not-notify-users",
@@ -142,21 +59,71 @@
     "https://www.theregister.com/2021/04/05/facebook_data_dump_update/",
     "https://haveibeenpwned.com/PwnedWebsites#Facebook"
   ],
-  "crosswalk": {
-    "hibp": "Facebook",
-    "cyberbreaches": "facebook-533m-2019"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Facebook 533M scraped records leak",
+      "summary": "Data on 533 million Facebook users from 106 countries — including phone numbers, Facebook IDs, full names, locations, birthdates, and some email addresses — was posted free on a low-level hacking forum. The data had been scraped via a contact-importer flaw Facebook patched in 2019.",
+      "body": "On **3 April 2021**, a dataset containing personal information on **533 million Facebook users** across **106 countries** was posted for free on a low-level hacking forum. Surfaced publicly by security researcher **Alon Gal**, the trove included phone numbers, Facebook IDs, full names, locations, birthdates, relationship statuses, and — for a subset — email addresses. It represented roughly **20% of Facebook's user base** at the time.\n\n## What happened\n\nThe data was not stolen in a conventional intrusion. It was **scraped** by abusing Facebook's **contact-importer** feature, which was designed to help users find friends by uploading their phone contacts. By feeding the importer enormous lists of phone numbers and harvesting the matching profile data returned, attackers were able to associate millions of phone numbers with real Facebook accounts and their public-profile fields.\n\nThe scraping occurred before **September 2019**, when Facebook identified the flaw and patched the contact-importer behaviour. The dataset then circulated privately within criminal markets — at one point accessible through a paid Telegram lookup bot — before being dumped in full and for free in April 2021.\n\n## What was exposed\n\nThe records included, depending on the user:\n\n- **Phone number** (the central and most damaging field, since phone numbers are rarely changed and widely used for account recovery and SIM-swap targeting).\n- **Facebook ID**, full name, gender, and location/hometown.\n- **Birthdate** and relationship status.\n- **Email address** for a minority of records.\n\nNotably, **passwords and financial data were not part of the dataset**.\n\n## Impact\n\n- **533 million users** exposed, including roughly **32 million U.S.**, **11 million U.K.**, and millions more across Europe, the Middle East, and Asia.\n- Because phone numbers are durable identifiers, the leak fueled **smishing, phishing, and SIM-swap** campaigns for years afterward.\n- Facebook declined to notify affected individuals, arguing the data was scraped rather than breached — a stance widely criticized.\n- In **November 2022**, Ireland's **Data Protection Commission fined Meta €265 million** (~$290 million) for failing to implement data-protection-by-design and -by-default measures under the GDPR.\n\n## Why it matters\n\nThe incident drew a sharp public line between **\"hacking\" and \"scraping\"** — and exposed how little that distinction matters to affected users. Whether data is exfiltrated through an intrusion or systematically pulled through an abused legitimate feature, the harm is identical once it is dumped publicly. The case established that **enumerable lookup features are a breach surface in their own right**, that platforms can be held liable under the GDPR for failing to design against bulk scraping, and that phone numbers — long treated as low-sensitivity — are in fact among the most durable and exploitable identifiers a platform can leak.",
+      "timeline": [
+        {
+          "date": "2017-2018",
+          "event": "Attackers abuse Facebook's contact-importer feature at scale, querying it with large sets of phone numbers to map them to user profiles."
+        },
+        {
+          "date": "2019",
+          "event": "Facebook identifies and patches the contact-importer vulnerability after becoming aware it was being exploited."
+        },
+        {
+          "date": "2019-2020",
+          "event": "The scraped dataset circulates privately and is sold among cybercriminals; portions appear in a Telegram-based lookup bot."
+        },
+        {
+          "date": "2021-04-03",
+          "event": "The full dataset of 533 million records is posted for free on a low-level hacking forum, publicized by researcher Alon Gal."
+        },
+        {
+          "date": "2021-04-09",
+          "event": "Facebook states it will not individually notify affected users, characterizing the data as scraped rather than hacked."
+        },
+        {
+          "date": "2022-11-28",
+          "event": "Ireland's Data Protection Commission fines Meta €265 million for GDPR data-protection-by-design failures related to the scraping."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Fuite de 533 M d'enregistrements Facebook collectés par scraping",
+      "summary": "Les données de 533 millions d'utilisateurs Facebook de 106 pays — dont numéros de téléphone, identifiants Facebook, noms complets, localisations, dates de naissance et certaines adresses e-mail — ont été publiées gratuitement sur un forum de piratage de bas niveau. Ces données avaient été collectées via une faille de l'importateur de contacts corrigée par Facebook en 2019.",
+      "body": "Le **3 avril 2021**, un jeu de données contenant les informations personnelles de **533 millions d'utilisateurs Facebook** répartis dans **106 pays** a été publié gratuitement sur un forum de piratage de bas niveau. Révélé publiquement par le chercheur en sécurité **Alon Gal**, ce trésor comprenait des numéros de téléphone, des identifiants Facebook, des noms complets, des localisations, des dates de naissance, des statuts relationnels et — pour une partie — des adresses e-mail. Il représentait environ **20 % de la base d'utilisateurs de Facebook** à l'époque.\n\n## Ce qui s'est passé\n\nLes données n'ont pas été dérobées lors d'une intrusion classique. Elles ont été **collectées par scraping** en détournant la fonction d'**importateur de contacts** de Facebook, conçue pour aider les utilisateurs à retrouver des amis en téléversant leurs contacts téléphoniques. En alimentant l'importateur avec d'énormes listes de numéros de téléphone et en récoltant les données de profil correspondantes renvoyées, les attaquants ont pu associer des millions de numéros de téléphone à de véritables comptes Facebook et à leurs champs de profil public.\n\nLe scraping a eu lieu avant **septembre 2019**, date à laquelle Facebook a identifié la faille et corrigé le comportement de l'importateur de contacts. Le jeu de données a ensuite circulé de manière privée sur les marchés criminels — accessible à un moment via un robot de recherche payant sur Telegram — avant d'être divulgué en intégralité et gratuitement en avril 2021.\n\n## Ce qui a été exposé\n\nLes enregistrements comprenaient, selon l'utilisateur :\n\n- **Numéro de téléphone** (le champ central et le plus dommageable, les numéros de téléphone étant rarement modifiés et largement utilisés pour la récupération de compte et le ciblage par SIM-swapping).\n- **Identifiant Facebook**, nom complet, sexe et localisation/ville d'origine.\n- **Date de naissance** et statut relationnel.\n- **Adresse e-mail** pour une minorité d'enregistrements.\n\nIl est à noter que **les mots de passe et les données financières ne faisaient pas partie du jeu de données**.\n\n## Impact\n\n- **533 millions d'utilisateurs** exposés, dont environ **32 millions aux États-Unis**, **11 millions au Royaume-Uni** et des millions d'autres en Europe, au Moyen-Orient et en Asie.\n- Les numéros de téléphone étant des identifiants durables, la fuite a alimenté des campagnes de **smishing, hameçonnage et SIM-swapping** pendant des années.\n- Facebook a refusé de notifier les personnes concernées, arguant que les données avaient été collectées par scraping et non piratées — une position largement critiquée.\n- En **novembre 2022**, la **Commission irlandaise de protection des données a infligé à Meta une amende de 265 millions d'euros** (~290 millions de dollars) pour ne pas avoir mis en œuvre de mesures de protection des données dès la conception et par défaut, conformément au RGPD.\n\n## Pourquoi c'est important\n\nL'incident a tracé une ligne publique nette entre le **« piratage » et le « scraping »** — tout en révélant à quel point cette distinction importe peu aux utilisateurs concernés. Que les données soient exfiltrées par une intrusion ou systématiquement extraites via une fonction légitime détournée, le préjudice est identique une fois les données diffusées publiquement. L'affaire a établi que **les fonctions de recherche énumérables constituent une surface de violation à part entière**, que les plateformes peuvent être tenues responsables au titre du RGPD pour ne pas avoir conçu de protection contre le scraping de masse, et que les numéros de téléphone — longtemps considérés comme peu sensibles — figurent en réalité parmi les identifiants les plus durables et exploitables qu'une plateforme puisse divulguer.",
+      "timeline": [
+        {
+          "date": "2017-2018",
+          "event": "Des attaquants détournent à grande échelle la fonction d'importateur de contacts de Facebook, en l'interrogeant avec de vastes ensembles de numéros de téléphone pour les associer à des profils d'utilisateurs."
+        },
+        {
+          "date": "2019",
+          "event": "Facebook identifie et corrige la vulnérabilité de l'importateur de contacts après avoir constaté qu'elle était exploitée."
+        },
+        {
+          "date": "2019-2020",
+          "event": "Le jeu de données collecté circule de manière privée et est vendu entre cybercriminels ; des portions apparaissent dans un robot de recherche basé sur Telegram."
+        },
+        {
+          "date": "2021-04-03",
+          "event": "L'intégralité du jeu de données de 533 millions d'enregistrements est publiée gratuitement sur un forum de piratage de bas niveau, révélée par le chercheur Alon Gal."
+        },
+        {
+          "date": "2021-04-09",
+          "event": "Facebook indique qu'il ne notifiera pas individuellement les utilisateurs concernés, qualifiant les données de collectées par scraping plutôt que piratées."
+        },
+        {
+          "date": "2022-11-28",
+          "event": "La Commission irlandaise de protection des données inflige à Meta une amende de 265 millions d'euros pour manquements à la protection des données dès la conception liés au scraping."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2021-04-03T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:06.254Z",
+  "updatedAt": "2026-11-30T20:59:06.614Z"
 }

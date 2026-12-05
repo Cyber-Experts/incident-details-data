@@ -1,156 +1,125 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2024-00100",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2024-00100",
   "state": "published",
-  "lang": "en",
-  "title": "Interbank Peru data breach",
-  "summary": "After a two-week extortion negotiation collapsed, a threat actor known as kzoldyck leaked 3.7 TB of data on roughly 3 million Interbank customers, including names, DNI numbers, card data, and plaintext credentials.",
-  "dates": {
-    "disclosed": "2024-10-30",
-    "occurred": "2024-10-17",
-    "confirmed": null,
-    "published": "2024-10-30T12:00:00.000Z",
-    "updated": "2026-11-30T01:29:28.318Z"
+  "source": {
+    "key": "cb:interbank-2024",
+    "hash": "060f59ee42da247f69921847e677eaf278610f43ccec4916a7635628c2967134"
   },
-  "claim": null,
+  "disclosedOn": "2024-10-30",
+  "occurredOn": "2024-10-17",
   "classification": {
-    "vector": "unknown",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "impact": "data-theft",
     "responseStatus": "resolved"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.7,
-    "base": 1.9,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 1.4,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 2
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U",
-      "CN": "H"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:2/OB:L/OS:U/SB:U/SS:U/H:P-PRI2/AS:R/AC:U/CN:H"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "credentials",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-01099",
-    "name": "Interbank",
-    "slug": "interbank",
-    "sectors": [
-      "finance"
-    ],
-    "naics": [
-      "52"
-    ],
-    "countries": [
-      "PE"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00184",
-      "name": "kzoldyck",
-      "slug": "kzoldyck"
-    }
+  "sectors": [
+    "finance"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "countries": [
+    "PE"
+  ],
+  "tags": [
+    "data-breach",
+    "extortion",
+    "banking",
+    "credit-card-data",
+    "breachforums"
+  ],
+  "figures": {
     "recordsAffected": 3300000,
     "peopleAffected": 3000000,
-    "countBasis": "claimed",
-    "lossUsd": null,
-    "ransomDemandedUsd": 4000000,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "basis": "claimed",
+    "ransomDemandedUsd": 4000000
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "victim": {
+    "name": "Interbank",
+    "hq": {
+      "lat": -12.0931,
+      "lng": -77.0465,
+      "city": "Lima, Peru"
+    }
+  },
+  "actorNames": [
+    "kzoldyck"
+  ],
+  "parties": [
     {
-      "date": "2024-10-17",
-      "event": "A threat actor using the alias 'kzoldyck' begins a roughly two-week extortion negotiation with Interbank, claiming to hold stolen customer data."
+      "role": "victim",
+      "ref": "ORG-01099",
+      "name": "Interbank"
     },
     {
-      "date": "2024-10-30",
-      "event": "After Interbank refuses to pay, the attacker publishes the stolen data on a dark-web forum; the bank acknowledges that some client data was exposed."
-    },
-    {
-      "date": "2024-10-31",
-      "event": "Media report the dataset totals about 3.7 TB covering more than 3 million customers; Interbank takes some services offline."
-    },
-    {
-      "date": "2024-11-01",
-      "event": "Peru's banking regulator (SBS) says it is monitoring the incident; Lima's cybercrime prosecutor opens an investigation."
-    },
-    {
-      "date": "2024-11-04",
-      "event": "Roughly 3.3 million records are indexed in public breach-tracking services as the bank restores normal operations."
+      "role": "actor",
+      "ref": "ACT-00184",
+      "name": "kzoldyck"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "interbank-2024"
+  },
   "references": [
     "https://www.bleepingcomputer.com/news/security/interbank-confirms-data-breach-following-failed-extortion-data-leak/",
     "https://therecord.media/interbank-peru-data-breach",
     "https://securityaffairs.com/170431/data-breach/interbank-refused-to-pay-the-ransom.html",
     "https://www.obscureiq.com/circulating-data-breach/interbank-2024-xml/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "interbank-2024"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Interbank Peru data breach",
+      "summary": "After a two-week extortion negotiation collapsed, a threat actor known as kzoldyck leaked 3.7 TB of data on roughly 3 million Interbank customers, including names, DNI numbers, card data, and plaintext credentials.",
+      "body": "On **30 October 2024**, **Interbank** — one of Peru's largest banks, formally **Banco Internacional del Perú** — confirmed a major data breach after a threat actor published stolen customer data on a dark-web forum, ending a failed two-week extortion attempt.\n\n## What happened\n\nA threat actor operating under the alias **kzoldyck** had contacted Interbank around **mid-October 2024**, claiming to possess a large trove of customer and internal data and demanding payment — reportedly around **US$4 million** — to keep it private. After roughly **two weeks of negotiation**, Interbank **refused to pay**, and the attacker dumped the data on **BreachForums**.\n\nThe bank acknowledged the incident publicly, stating that *\"some data of a group of clients has been exposed by a third party without our authorization,\"* while insisting that customer deposits and financial products remained secure.\n\n## Impact\n\nAccording to the attacker and breach-tracking services, the leaked dataset totaled roughly **3.7 terabytes** and covered **more than 3 million customers**, with about **3.3 million records** later indexed publicly. The compromised fields reportedly included:\n\n- **Full names, dates of birth, home addresses, phone numbers, and email addresses.**\n- Peruvian **national identification numbers (DNI)**.\n- **Credit card numbers, CVV codes, and expiration dates.**\n- **Banking transaction histories.**\n- More alarmingly, **plaintext usernames and passwords** and **internal system credentials**, including API, LDAP, and Azure access.\n\nDuring the disruption, customers reported difficulty logging in and changing passwords, and Interbank took some online services offline while it investigated.\n\n## Response\n\nPeru's banking regulator, the **Superintendencia de Banca, Seguros y AFP (SBS)**, announced it was monitoring the incident for potential regulatory breaches. **Lima's Cybercrime Prosecutor's Office** opened an investigation, bringing charges against the alleged hacker and demanding that Interbank produce a cybersecurity report and evidence that the underlying vulnerabilities had been remediated.\n\n## Why it matters\n\nThe Interbank breach is widely regarded as the **highest-profile financial-sector data breach in Peru's recent history**. The reported presence of **plaintext passwords and internal credentials** pointed to serious gaps in data-handling practice at a major bank. It also became a reference case for the **\"refuse to pay\" outcome**: declining the ransom did not prevent publication, exposing the limits of negotiation once data has already been exfiltrated — and underscoring why prevention and encryption-at-rest matter more than post-breach bargaining.",
+      "timeline": [
+        {
+          "date": "2024-10-17",
+          "event": "A threat actor using the alias 'kzoldyck' begins a roughly two-week extortion negotiation with Interbank, claiming to hold stolen customer data."
+        },
+        {
+          "date": "2024-10-30",
+          "event": "After Interbank refuses to pay, the attacker publishes the stolen data on a dark-web forum; the bank acknowledges that some client data was exposed."
+        },
+        {
+          "date": "2024-10-31",
+          "event": "Media report the dataset totals about 3.7 TB covering more than 3 million customers; Interbank takes some services offline."
+        },
+        {
+          "date": "2024-11-01",
+          "event": "Peru's banking regulator (SBS) says it is monitoring the incident; Lima's cybercrime prosecutor opens an investigation."
+        },
+        {
+          "date": "2024-11-04",
+          "event": "Roughly 3.3 million records are indexed in public breach-tracking services as the bank restores normal operations."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Fuite de données chez Interbank au Pérou",
+      "summary": "Après l'échec d'une négociation d'extorsion de deux semaines, un acteur malveillant connu sous le nom de kzoldyck a divulgué 3,7 To de données sur environ 3 millions de clients d'Interbank, dont noms, numéros DNI, données de cartes et identifiants en clair.",
+      "body": "Le **30 octobre 2024**, **Interbank** — l'une des plus grandes banques du Pérou, officiellement **Banco Internacional del Perú** — a confirmé une importante fuite de données après qu'un acteur malveillant a publié des données clients volées sur un forum du dark web, mettant fin à une tentative d'extorsion de deux semaines.\n\n## Ce qui s'est passé\n\nUn acteur malveillant opérant sous l'alias **kzoldyck** avait contacté Interbank vers la **mi-octobre 2024**, affirmant détenir un vaste ensemble de données clients et internes et exigeant un paiement — d'environ **4 millions de dollars US** selon les sources — pour le garder confidentiel. Après environ **deux semaines de négociation**, Interbank a **refusé de payer**, et l'attaquant a divulgué les données sur **BreachForums**.\n\nLa banque a reconnu l'incident publiquement, déclarant que *« certaines données d'un groupe de clients ont été exposées par un tiers sans notre autorisation »*, tout en affirmant que les dépôts et produits financiers des clients restaient sécurisés.\n\n## Conséquences\n\nSelon l'attaquant et les services de suivi des fuites, le jeu de données divulgué totalisait environ **3,7 téraoctets** et concernait **plus de 3 millions de clients**, dont environ **3,3 millions d'enregistrements** ultérieurement indexés publiquement. Les champs compromis comprenaient :\n\n- **Noms complets, dates de naissance, adresses de domicile, numéros de téléphone et adresses électroniques.**\n- Les **numéros d'identification nationale péruviens (DNI)**.\n- **Numéros de cartes de crédit, codes CVV et dates d'expiration.**\n- **Historiques de transactions bancaires.**\n- Plus inquiétant encore, des **identifiants et mots de passe en clair** ainsi que des **identifiants de systèmes internes**, dont des accès API, LDAP et Azure.\n\nDurant la perturbation, des clients ont signalé des difficultés à se connecter et à changer leur mot de passe, et Interbank a mis certains services en ligne hors service pendant l'enquête.\n\n## Réponse\n\nLe régulateur bancaire péruvien, la **Superintendencia de Banca, Seguros y AFP (SBS)**, a annoncé surveiller l'incident pour d'éventuels manquements réglementaires. Le **parquet anti-cybercriminalité de Lima** a ouvert une enquête, engageant des poursuites contre le pirate présumé et exigeant qu'Interbank produise un rapport de cybersécurité et la preuve que les vulnérabilités sous-jacentes avaient été corrigées.\n\n## Pourquoi c'est important\n\nLa fuite d'Interbank est largement considérée comme la **fuite de données la plus retentissante du secteur financier dans l'histoire récente du Pérou**. La présence signalée de **mots de passe en clair et d'identifiants internes** révélait de graves lacunes dans les pratiques de traitement des données d'une grande banque. L'affaire est aussi devenue un cas de référence du **scénario du « refus de payer »** : refuser la rançon n'a pas empêché la publication, exposant les limites de la négociation une fois les données déjà exfiltrées — et soulignant pourquoi la prévention et le chiffrement au repos importent davantage que le marchandage après l'incident.",
+      "timeline": [
+        {
+          "date": "2024-10-17",
+          "event": "Un acteur malveillant utilisant l'alias « kzoldyck » entame une négociation d'extorsion d'environ deux semaines avec Interbank, affirmant détenir des données clients volées."
+        },
+        {
+          "date": "2024-10-30",
+          "event": "Après le refus de paiement d'Interbank, l'attaquant publie les données volées sur un forum du dark web ; la banque reconnaît que certaines données clients ont été exposées."
+        },
+        {
+          "date": "2024-10-31",
+          "event": "Les médias rapportent que le jeu de données totalise environ 3,7 To et concerne plus de 3 millions de clients ; Interbank met certains services hors ligne."
+        },
+        {
+          "date": "2024-11-01",
+          "event": "Le régulateur bancaire péruvien (SBS) déclare surveiller l'incident ; le parquet anti-cybercriminalité de Lima ouvre une enquête."
+        },
+        {
+          "date": "2024-11-04",
+          "event": "Environ 3,3 millions d'enregistrements sont indexés dans les services publics de suivi de fuites tandis que la banque rétablit ses opérations normales."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2024-10-30T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:14.566Z",
+  "updatedAt": "2026-11-30T01:29:28.318Z"
 }

@@ -1,165 +1,133 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00813",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00813",
   "state": "published",
-  "lang": "en",
-  "title": "SEGA confirms 2.2 million customer email addresses exposed in Arara third-party newsletter breach (2026)",
-  "summary": "A breach at Arara, SEGA's third-party newsletter provider, exposed around 2.2 million customer email addresses; no names, passwords or payment data were affected.",
-  "dates": {
-    "disclosed": "2026-11-09",
-    "occurred": "2026-10-28",
-    "confirmed": null,
-    "published": "2026-11-09T12:00:00.000Z",
-    "updated": "2026-11-30T21:01:04.528Z"
+  "source": {
+    "key": "cb:sega-2026-11-09",
+    "hash": "405b3ba25a2be0fbc31f97532cc6b371d1e271df451d24d6a520fd182cdcedfd"
   },
-  "claim": null,
+  "eventKey": "chain:origin-arara",
+  "disclosedOn": "2026-11-09",
+  "occurredOn": "2026-10-28",
   "classification": {
+    "confidence": "confirmed",
     "vector": "supply-chain",
-    "impact": "unknown",
-    "motive": "unknown",
+    "responseStatus": "contained",
     "causes": [
       "ICE-401"
-    ],
-    "confidence": "confirmed",
-    "actorType": "unknown",
-    "responseStatus": "contained"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.9,
-    "base": 1.9,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 1.4,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      },
-      {
-        "party": "organisations",
-        "kind": "TRU",
-        "severity": 1
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "O",
-      "SP": "C"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:H/PS:1/OB:L/OS:1/SB:N/SS:0/H:P-PRI1+O-TRU1/AS:C/AC:O/SP:C"
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "tags": [
+    "media",
+    "gaming",
+    "supply-chain",
+    "data-breach",
+    "third-party",
+    "japan",
+    "customer-data"
+  ],
+  "figures": {
+    "peopleAffected": 2196044
   },
-  "harm": {
-    "data": "exposed",
-    "sensitivity": "credentials",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "rated": "PB:H/PS:1/OB:L/OS:1/SB:N/SS:0/H:P-PRI1+O-TRU1",
   "victim": {
-    "id": "ORG-03543",
     "name": "SEGA",
-    "slug": "sega",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "JP"
-    ],
-    "sameEvent": [
-      "INC-2026-00864"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 35.6092,
+      "lng": 139.7302,
+      "city": "Tokyo"
+    }
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [
+  "parties": [
     {
-      "id": "ORG-03675",
+      "role": "victim",
+      "ref": "ORG-03543",
+      "name": "SEGA"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-03675",
       "name": "Arara",
-      "slug": "arara"
+      "enriched": true
     }
   ],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [
-      "INC-2026-00864"
-    ],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": 2196044,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "links": [
     {
-      "date": "2026-10-28",
-      "event": "An attacker gains unauthorised access to Arara's server systems, reportedly after exploiting vulnerabilities in its web servers."
-    },
-    {
-      "date": "2026-10-29",
-      "event": "Arara publicly confirms the compromise; SEGA begins its own verification during a security review."
-    },
-    {
-      "date": "2026-10-31",
-      "event": "Arara suspends its 'Arara Message' distribution service, which remains offline."
-    },
-    {
-      "date": "2026-11-02",
-      "event": "Parent company Paycloud Holdings says the breach affected roughly 380 corporate clients and about 77 million email addresses in total."
-    },
-    {
-      "date": "2026-11-09",
-      "event": "SEGA publishes a notice confirming that 2,196,044 of its newsletter email addresses were exposed."
+      "type": "downstream-of",
+      "to": "INC-2026-00864",
+      "createdAt": "2026-11-28T09:47:20.422Z"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "sega-2026-11-09"
+  },
   "references": [
     "https://www.infosecurity-magazine.com/news/email-sega-customers-vendor-breach/",
     "https://cybersecuritynews.com/sega-confirms-data-breach/",
     "https://betanews.com/article/sega-newsletter-data-breach/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "sega-2026-11-09"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "SEGA confirms 2.2 million customer email addresses exposed in Arara third-party newsletter breach (2026)",
+      "summary": "A breach at Arara, SEGA's third-party newsletter provider, exposed around 2.2 million customer email addresses; no names, passwords or payment data were affected.",
+      "body": "On **9 November 2026**, **SEGA** — the Tokyo-based Japanese video-game developer and publisher behind Sonic the Hedgehog and a long roster of console and arcade franchises — confirmed that roughly **2.2 million customer email addresses** had been exposed, not through its own systems but through **Arara Inc.**, the third-party provider SEGA uses to distribute its email newsletters. SEGA said **2,196,044 email addresses** had been affected, along with a further **92,273 records** related to newsletter distribution.\n\n## What happened\n\nThe incident originated at Arara rather than at SEGA. According to the disclosures, an attacker gained unauthorised access to certain Arara server systems around **28 October 2026**, reportedly by exploiting vulnerabilities in its web servers. Arara confirmed the compromise the next day and suspended its \"Arara Message\" distribution platform on 31 October. On 2 November, Arara's parent company, Paycloud Holdings, said the intrusion had reached roughly **380 corporate clients** and around **77 million email addresses** in total — making SEGA one of many downstream victims of a single vendor breach.\n\n## What was exposed\n\nFor SEGA customers, the leaked data was limited to email addresses used for its marketing newsletters. SEGA stated that customer **names, dates of birth, genders, addresses, phone numbers, credit-card information and login passwords were not included**, because those details are held in separate systems. SEGA Account credentials use a different distribution system and were not part of the exposed data. The company said it had seen **no confirmed misuse** of the leaked addresses.\n\n## Why it matters\n\nThe breach is a textbook supply-chain exposure: SEGA's own defences were not breached, yet millions of its customers' contact details were still spilled because a shared marketing vendor was compromised. With a large pool of valid, brand-associated email addresses now circulating, the most immediate risk is targeted phishing. SEGA apologised to affected customers and warned them to be wary of suspicious emails claiming to come from SEGA or SEGA Fave, stressing that neither company would ever request passwords or payment details by email.",
+      "timeline": [
+        {
+          "date": "2026-10-28",
+          "event": "An attacker gains unauthorised access to Arara's server systems, reportedly after exploiting vulnerabilities in its web servers."
+        },
+        {
+          "date": "2026-10-29",
+          "event": "Arara publicly confirms the compromise; SEGA begins its own verification during a security review."
+        },
+        {
+          "date": "2026-10-31",
+          "event": "Arara suspends its 'Arara Message' distribution service, which remains offline."
+        },
+        {
+          "date": "2026-11-02",
+          "event": "Parent company Paycloud Holdings says the breach affected roughly 380 corporate clients and about 77 million email addresses in total."
+        },
+        {
+          "date": "2026-11-09",
+          "event": "SEGA publishes a notice confirming that 2,196,044 of its newsletter email addresses were exposed."
+        }
+      ]
+    },
+    "fr": {
+      "title": "SEGA confirme l'exposition de 2,2 millions d'adresses e-mail clients lors d'une fuite chez son prestataire Arara (2026)",
+      "summary": "Une fuite chez Arara, le prestataire de newsletters tiers de SEGA, a exposé environ 2,2 millions d'adresses e-mail clients ; ni les noms, mots de passe ou données de paiement n'ont été touchés.",
+      "body": "Le **9 novembre 2026**, **SEGA** — le développeur et éditeur japonais de jeux vidéo basé à Tokyo, à l'origine de Sonic the Hedgehog et d'une longue liste de franchises de console et d'arcade — a confirmé qu'environ **2,2 millions d'adresses e-mail clients** avaient été exposées, non pas via ses propres systèmes mais via **Arara Inc.**, le prestataire tiers que SEGA utilise pour distribuer ses newsletters. SEGA a précisé que **2 196 044 adresses e-mail** étaient concernées, ainsi que **92 273 enregistrements** supplémentaires liés à la distribution des newsletters.\n\n## Ce qui s'est passé\n\nL'incident trouve son origine chez Arara, et non chez SEGA. Selon les communications publiées, un attaquant a obtenu un accès non autorisé à certains serveurs d'Arara vers le **28 octobre 2026**, semble-t-il en exploitant des vulnérabilités de ses serveurs web. Arara a confirmé la compromission le lendemain et a suspendu sa plateforme de distribution « Arara Message » le 31 octobre. Le 2 novembre, la maison mère d'Arara, Paycloud Holdings, a indiqué que l'intrusion avait atteint environ **380 clients professionnels** et près de **77 millions d'adresses e-mail** au total — faisant de SEGA l'une des nombreuses victimes en aval d'une seule fuite chez un prestataire.\n\n## Ce qui a été exposé\n\nPour les clients de SEGA, les données divulguées se limitaient aux adresses e-mail utilisées pour ses newsletters marketing. SEGA a déclaré que les **noms, dates de naissance, sexes, adresses, numéros de téléphone, informations de carte bancaire et mots de passe de connexion n'étaient pas concernés**, car ces éléments sont conservés dans des systèmes distincts. Les identifiants des comptes SEGA Account utilisent un autre système de distribution et ne faisaient pas partie des données exposées. L'entreprise a indiqué n'avoir constaté **aucune utilisation abusive confirmée** des adresses divulguées.\n\n## Pourquoi c'est important\n\nCette fuite est un cas d'école d'exposition par la chaîne d'approvisionnement : les défenses propres de SEGA n'ont pas été percées, et pourtant les coordonnées de millions de ses clients ont tout de même été divulguées parce qu'un prestataire marketing partagé a été compromis. Avec un vaste ensemble d'adresses e-mail valides et associées à la marque désormais en circulation, le risque le plus immédiat est l'hameçonnage ciblé. SEGA a présenté ses excuses aux clients concernés et les a invités à se méfier des e-mails suspects se faisant passer pour SEGA ou SEGA Fave, en soulignant qu'aucune des deux entités ne demanderait jamais de mots de passe ou de coordonnées bancaires par e-mail.",
+      "timeline": [
+        {
+          "date": "2026-10-28",
+          "event": "Un attaquant obtient un accès non autorisé aux serveurs d'Arara, en exploitant semble-t-il des vulnérabilités de ses serveurs web."
+        },
+        {
+          "date": "2026-10-29",
+          "event": "Arara confirme publiquement la compromission ; SEGA lance sa propre vérification lors d'un contrôle de sécurité."
+        },
+        {
+          "date": "2026-10-31",
+          "event": "Arara suspend son service de distribution « Arara Message », qui reste hors ligne."
+        },
+        {
+          "date": "2026-11-02",
+          "event": "La maison mère Paycloud Holdings indique que la fuite a touché environ 380 clients professionnels et quelque 77 millions d'adresses e-mail au total."
+        },
+        {
+          "date": "2026-11-09",
+          "event": "SEGA publie un avis confirmant que 2 196 044 adresses e-mail de ses newsletters ont été exposées."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-11-09T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:26.607Z",
+  "updatedAt": "2026-11-30T21:01:04.528Z"
 }

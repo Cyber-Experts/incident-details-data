@@ -1,138 +1,54 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2021-00055",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2021-00055",
   "state": "published",
-  "lang": "en",
-  "title": "Waikato District Health Board ransomware attack",
-  "summary": "A Zeppelin ransomware attack crippled New Zealand's Waikato District Health Board, taking down clinical systems and phone lines across five hospitals for weeks, postponing surgeries, and leaking patient and staff data on the dark web.",
-  "dates": {
-    "disclosed": "2021-05-18",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2021-05-18T12:00:00.000Z",
-    "updated": "2026-11-28T06:02:38.593Z"
+  "source": {
+    "key": "cb:waikato-dhb-2021",
+    "hash": "aeedc70e3c6845588c9e3b25c855a130b2444f0ee2289b8d1acb2f4416d765f2"
   },
-  "claim": null,
+  "disclosedOn": "2021-05-18",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "criminal",
-    "responseStatus": "resolved"
+    "responseStatus": "resolved",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2.3,
-    "base": 2.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 2.1,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:3/OB:L/OS:U/SB:U/SS:U/H:P-PRI3/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "special",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "NZ"
+  ],
+  "tags": [
+    "ransomware",
+    "zeppelin",
+    "healthcare",
+    "data-leak",
+    "critical-infrastructure"
+  ],
   "victim": {
-    "id": "ORG-00761",
     "name": "Waikato District Health Board",
-    "slug": "waikato-district-health-board",
-    "sectors": [
-      "healthcare"
-    ],
-    "naics": [
-      "62"
-    ],
-    "countries": [
-      "NZ"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": -37.7965,
+      "lng": 175.271,
+      "city": "Hamilton, Waikato"
+    }
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [
+  "parties": [
     {
-      "name": "Zeppelin",
-      "slug": "zeppelin"
+      "role": "victim",
+      "ref": "ORG-00761",
+      "name": "Waikato District Health Board"
+    },
+    {
+      "role": "malware",
+      "ref": "malware/zeppelin",
+      "name": "Zeppelin"
     }
   ],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "waikato-dhb-2021"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2021-05-18",
-      "event": "Waikato DHB becomes aware that several of its digital systems are not operating normally."
-    },
-    {
-      "date": "2021-05-19",
-      "event": "The attack is confirmed as ransomware; hospital computer systems and phone lines across the region are knocked offline."
-    },
-    {
-      "date": "2021-05-25",
-      "event": "An unidentified group claims responsibility, says it has stolen patient, staff, and financial data, and issues a ransom ultimatum."
-    },
-    {
-      "date": "2021-05-26",
-      "event": "Waikato DHB and the New Zealand government rule out paying the ransom."
-    },
-    {
-      "date": "2021-06-01",
-      "event": "Stolen documents containing patient and staff data are released on the dark web by a third party."
-    },
-    {
-      "date": "2021-06-15",
-      "event": "Clinical services are largely restored, roughly four weeks after the attack, though manual workarounds continue in several areas."
-    }
-  ],
   "references": [
     "https://en.wikipedia.org/wiki/Waikato_District_Health_Board_ransomware_attack",
     "https://www.rnz.co.nz/news/national/442959/waikato-dhb-enters-third-day-affected-by-cyber-attack",
@@ -140,21 +56,71 @@
     "https://www.rnz.co.nz/news/national/443589/waikato-dhb-data-breach-likely-seven-eight-figure-cryptocurrency-ransom-expert",
     "https://cyberlaw.ccdcoe.org/wiki/Waikato_Hospitals_ransomware_attack_(2021)"
   ],
-  "crosswalk": {
-    "cyberbreaches": "waikato-dhb-2021"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "Waikato District Health Board ransomware attack",
+      "summary": "A Zeppelin ransomware attack crippled New Zealand's Waikato District Health Board, taking down clinical systems and phone lines across five hospitals for weeks, postponing surgeries, and leaking patient and staff data on the dark web.",
+      "body": "On **18 May 2021**, the **Waikato District Health Board (DHB)** — which ran five hospitals serving more than 400,000 people in New Zealand's central North Island — discovered that its digital systems were failing. Within a day it was confirmed as a **ransomware attack**, one of the most serious cyber incidents ever to strike New Zealand's public sector.\n\n## What happened\n\nThe attack, carried out using the **Zeppelin** ransomware, encrypted servers across the Waikato DHB and took down clinical IT systems and phone lines simultaneously. With patient-record systems, laboratory and radiology results, and internal communications offline, staff were forced into **manual, paper-based workarounds** to keep caring for patients.\n\nEmsisoft researcher **Fabian Wosar** described it as the largest **Zeppelin** breach he had seen. Estimates from security experts put the likely ransom demand in the range of a **seven- to eight-figure** cryptocurrency sum.\n\n## Impact\n\n- All five Waikato hospitals were affected; **elective surgeries and some outpatient appointments were postponed**, and radiation-therapy treatments were disrupted.\n- Phone systems failed, forcing the DHB to publish alternative contact numbers and divert some services.\n- On **25 May**, attackers claimed to have stolen sensitive **patient, staff, and financial data** and issued a ransom ultimatum.\n- The Waikato DHB and the New Zealand government **refused to pay** the ransom.\n- In early June, a third party **released stolen documents on the dark web**, confirming that patient and staff information had been exfiltrated.\n\n## Recovery\n\nRestoration was slow and laborious. By **2 June**, around half of the DHB's servers had been restored; radiation therapy resumed around **7 June**; and by **15 June** — roughly four weeks after the attack — most clinical services, record access, laboratory diagnostics, and radiology were back online. Even then, staff continued to rely on manual processes in several areas, and the DHB brought in large numbers of additional IT specialists to rebuild systems.\n\n## Why it matters\n\nThe Waikato DHB attack was a defining moment for **New Zealand cybersecurity**, exposing how fragile health-sector IT had become and how directly a ransomware event can endanger patient care. It hardened the government's stance against paying ransoms and fed directly into the national reform that consolidated the country's district health boards into a single entity, **Te Whatu Ora / Health New Zealand**, with cyber-resilience a central concern. It remains the canonical New Zealand example of ransomware as a **public-safety**, not merely an IT, emergency.",
+      "timeline": [
+        {
+          "date": "2021-05-18",
+          "event": "Waikato DHB becomes aware that several of its digital systems are not operating normally."
+        },
+        {
+          "date": "2021-05-19",
+          "event": "The attack is confirmed as ransomware; hospital computer systems and phone lines across the region are knocked offline."
+        },
+        {
+          "date": "2021-05-25",
+          "event": "An unidentified group claims responsibility, says it has stolen patient, staff, and financial data, and issues a ransom ultimatum."
+        },
+        {
+          "date": "2021-05-26",
+          "event": "Waikato DHB and the New Zealand government rule out paying the ransom."
+        },
+        {
+          "date": "2021-06-01",
+          "event": "Stolen documents containing patient and staff data are released on the dark web by a third party."
+        },
+        {
+          "date": "2021-06-15",
+          "event": "Clinical services are largely restored, roughly four weeks after the attack, though manual workarounds continue in several areas."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre le Waikato District Health Board",
+      "summary": "Une attaque par le rançongiciel Zeppelin a paralysé le Waikato District Health Board de Nouvelle-Zélande, mettant hors service les systèmes cliniques et les lignes téléphoniques de cinq hôpitaux pendant des semaines, reportant des interventions chirurgicales et divulguant des données de patients et de personnel sur le dark web.",
+      "body": "Le **18 mai 2021**, le **Waikato District Health Board (DHB)** — qui gérait cinq hôpitaux desservant plus de 400 000 personnes dans le centre de l'île du Nord de la Nouvelle-Zélande — a découvert que ses systèmes numériques défaillaient. En l'espace d'une journée, l'événement était confirmé comme une **attaque par rançongiciel**, l'un des incidents cybernétiques les plus graves jamais survenus dans le secteur public néo-zélandais.\n\n## Ce qui s'est passé\n\nL'attaque, menée à l'aide du rançongiciel **Zeppelin**, a chiffré des serveurs à travers le Waikato DHB et a mis hors service simultanément les systèmes informatiques cliniques et les lignes téléphoniques. Les systèmes de dossiers patients, les résultats de laboratoire et de radiologie ainsi que les communications internes étant hors ligne, le personnel a été contraint de recourir à des **solutions manuelles, sur papier**, pour continuer à soigner les patients.\n\nLe chercheur d'Emsisoft **Fabian Wosar** l'a décrit comme la plus grande violation **Zeppelin** qu'il ait vue. Les estimations des experts en sécurité situaient la demande de rançon probable dans une fourchette de **sept à huit chiffres** en cryptomonnaie.\n\n## Conséquences\n\n- Les cinq hôpitaux du Waikato ont été touchés ; **des interventions chirurgicales programmées et certains rendez-vous ambulatoires ont été reportés**, et les traitements de radiothérapie ont été perturbés.\n- Les systèmes téléphoniques sont tombés en panne, contraignant le DHB à publier d'autres numéros de contact et à dérouter certains services.\n- Le **25 mai**, les attaquants ont affirmé avoir dérobé des **données sensibles de patients, de personnel et financières** et ont lancé un ultimatum de rançon.\n- Le Waikato DHB et le gouvernement néo-zélandais ont **refusé de payer** la rançon.\n- Début juin, un tiers a **publié des documents dérobés sur le dark web**, confirmant que des informations de patients et de personnel avaient été exfiltrées.\n\n## Rétablissement\n\nLa restauration a été lente et laborieuse. Au **2 juin**, environ la moitié des serveurs du DHB avaient été rétablis ; la radiothérapie a repris vers le **7 juin** ; et au **15 juin** — environ quatre semaines après l'attaque — la plupart des services cliniques, l'accès aux dossiers, les diagnostics de laboratoire et la radiologie étaient de nouveau en ligne. Même alors, le personnel a continué de recourir à des processus manuels dans plusieurs domaines, et le DHB a fait appel à un grand nombre de spécialistes informatiques supplémentaires pour reconstruire ses systèmes.\n\n## Pourquoi c'est important\n\nL'attaque contre le Waikato DHB a été un moment décisif pour la **cybersécurité néo-zélandaise**, révélant à quel point l'informatique du secteur de la santé était devenue fragile et à quel point une attaque par rançongiciel peut directement mettre en danger les soins aux patients. Elle a durci la position du gouvernement contre le paiement de rançons et a directement alimenté la réforme nationale qui a consolidé les conseils de santé de district du pays en une entité unique, **Te Whatu Ora / Health New Zealand**, la cyber-résilience étant une préoccupation centrale. Elle demeure l'exemple néo-zélandais de référence du rançongiciel en tant qu'urgence de **sécurité publique**, et non simplement informatique.",
+      "timeline": [
+        {
+          "date": "2021-05-18",
+          "event": "Le Waikato DHB constate que plusieurs de ses systèmes numériques ne fonctionnent pas normalement."
+        },
+        {
+          "date": "2021-05-19",
+          "event": "L'attaque est confirmée comme étant un rançongiciel ; les systèmes informatiques hospitaliers et les lignes téléphoniques de la région sont mis hors ligne."
+        },
+        {
+          "date": "2021-05-25",
+          "event": "Un groupe non identifié revendique l'attaque, affirme avoir dérobé des données de patients, de personnel et financières, et lance un ultimatum de rançon."
+        },
+        {
+          "date": "2021-05-26",
+          "event": "Le Waikato DHB et le gouvernement néo-zélandais excluent de payer la rançon."
+        },
+        {
+          "date": "2021-06-01",
+          "event": "Des documents dérobés contenant des données de patients et de personnel sont publiés sur le dark web par un tiers."
+        },
+        {
+          "date": "2021-06-15",
+          "event": "Les services cliniques sont en grande partie rétablis, environ quatre semaines après l'attaque, bien que des solutions manuelles de contournement persistent dans plusieurs domaines."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2021-05-18T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:06.533Z",
+  "updatedAt": "2026-11-28T06:02:38.593Z"
 }

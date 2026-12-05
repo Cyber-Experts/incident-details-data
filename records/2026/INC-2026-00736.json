@@ -1,151 +1,105 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00736",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00736",
   "state": "published",
-  "lang": "en",
-  "title": "Fakturownia invoicing platform server breach",
-  "summary": "Polish online invoicing service Fakturownia, used by more than 600,000 businesses, disclosed that an attacker accessed its servers for about 38 hours and copied account, contractor, invoice and payment data, along with password hashes and API tokens.",
-  "dates": {
-    "disclosed": "2026-09-29",
-    "occurred": "2026-09-27",
-    "confirmed": null,
-    "published": "2026-09-29T12:00:00.000Z",
-    "updated": "2026-11-30T21:01:01.649Z"
+  "source": {
+    "key": "cb:fakturownia-2026-09-29",
+    "hash": "5f9f8a3e5c5f255b070530e59cf751d740106322fffdddf481bdcde958de4a32"
   },
-  "claim": null,
+  "disclosedOn": "2026-09-29",
+  "occurredOn": "2026-09-27",
   "classification": {
-    "vector": "unknown",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "unknown",
+    "impact": "data-theft",
     "responseStatus": "contained"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 5.2,
-    "base": 5.2,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 1.4,
-      "organisations": 4.5,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 2
-      },
-      {
-        "party": "organisations",
-        "kind": "PRI",
-        "severity": 2
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:2/OB:X/OS:2/SB:N/SS:0/H:P-PRI2+O-PRI2/AS:C/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "credentials",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "information",
+    "finance"
+  ],
+  "countries": [
+    "PL"
+  ],
+  "tags": [
+    "data-breach",
+    "saas",
+    "invoicing",
+    "api-tokens",
+    "poland",
+    "fakturownia"
+  ],
+  "rated": "PB:U/PS:2/OB:X/OS:2/SB:N/SS:0/H:P-PRI2+O-PRI2",
   "victim": {
-    "id": "ORG-03470",
     "name": "Fakturownia",
-    "slug": "fakturownia",
-    "sectors": [
-      "information",
-      "finance"
-    ],
-    "naics": [
-      "51",
-      "52"
-    ],
-    "countries": [
-      "PL"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 52.2297,
+      "lng": 21.0122,
+      "city": "Warsaw"
+    }
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "parties": [
     {
-      "date": "2026-09-27",
-      "event": "Unauthorized access to Fakturownia's servers begins at about 03:20."
-    },
-    {
-      "date": "2026-09-28",
-      "event": "Fakturownia detects the intrusion, blocks the attacker and migrates its service to new servers the same evening."
-    },
-    {
-      "date": "2026-09-29",
-      "event": "Fakturownia informs customers and the public, and reports the incident to UODO, CERT Polska and the CBZC."
-    },
-    {
-      "date": "2026-10-01",
-      "event": "Fakturownia invalidates all customer API tokens."
+      "role": "victim",
+      "ref": "ORG-03470",
+      "name": "Fakturownia"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "fakturownia-2026-09-29"
+  },
   "references": [
     "https://fakturownia.pl/incydent",
     "https://tvpworld.com/95653054/popular-polish-invoicing-service-fakturownia-hit-by-cyberattack",
     "https://www.portalspozywczy.pl/technologie/wiadomosci/wyciek-danych-z-popularnego-systemu-faktur-korzysta-z-niego-ponad-600-tys-firm,293620.html"
   ],
-  "crosswalk": {
-    "cyberbreaches": "fakturownia-2026-09-29"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Fakturownia invoicing platform server breach",
+      "summary": "Polish online invoicing service Fakturownia, used by more than 600,000 businesses, disclosed that an attacker accessed its servers for about 38 hours and copied account, contractor, invoice and payment data, along with password hashes and API tokens.",
+      "body": "On **29 September 2026**, **Fakturownia**, one of Poland's most widely used online invoicing platforms with more than **600,000 business customers**, disclosed that an attacker had gained unauthorized access to its servers. The company's incident notice says the access lasted from about **03:20 on 27 September** until **28 September**, when the intrusion was detected, the attacker's IP was blocked and the service was moved to newly built servers.\n\nFakturownia said the attacker copied extensive customer data, so the breach may concern account data of all users. The exposed material includes **account details, password hashes, API tokens**, contractor (counterparty) records added before October 2024, payment records and bank account information, and invoice data; full invoice contents dating from before March 2021 were taken, with partial exposure of newer invoices.\n\n## Response\n\nThe company reported the incident to Poland's data protection authority (**UODO**), **CERT Polska** and the Central Bureau for Combating Cybercrime (**CBZC**). It told customers it would **invalidate all API tokens on 1 October 2026** and recommended resetting passwords, regenerating API keys and confirming any request to change bank account details by phone. Poland's Minister of Digital Affairs publicly promised that those responsible would face severe consequences.\n\n## Why it matters\n\nInvoicing platforms hold both a company's own data and that of every business it trades with, including bank account numbers. Stolen invoices and counterparty records are ideal material for **invoice fraud and business email compromise**, in which criminals send convincing requests to change payment details, which is why the company stressed telephone verification of bank account changes.",
+      "timeline": [
+        {
+          "date": "2026-09-27",
+          "event": "Unauthorized access to Fakturownia's servers begins at about 03:20."
+        },
+        {
+          "date": "2026-09-28",
+          "event": "Fakturownia detects the intrusion, blocks the attacker and migrates its service to new servers the same evening."
+        },
+        {
+          "date": "2026-09-29",
+          "event": "Fakturownia informs customers and the public, and reports the incident to UODO, CERT Polska and the CBZC."
+        },
+        {
+          "date": "2026-10-01",
+          "event": "Fakturownia invalidates all customer API tokens."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Intrusion dans les serveurs de la plateforme de facturation Fakturownia",
+      "summary": "Le service polonais de facturation en ligne Fakturownia, utilisé par plus de 600 000 entreprises, a révélé qu'un attaquant avait accédé à ses serveurs pendant environ 38 heures et copié des données de comptes, de cocontractants, de factures et de paiements, ainsi que des empreintes de mots de passe et des jetons d'API.",
+      "body": "Le **29 septembre 2026**, **Fakturownia**, l'une des plateformes de facturation en ligne les plus utilisées en Pologne avec plus de **600 000 entreprises clientes**, a révélé qu'un attaquant avait obtenu un accès non autorisé à ses serveurs. Selon l'avis d'incident de l'entreprise, l'accès a duré d'environ **3 h 20 le 27 septembre** jusqu'au **28 septembre**, date à laquelle l'intrusion a été détectée, l'adresse IP de l'attaquant bloquée et le service transféré vers des serveurs reconstruits.\n\nFakturownia a indiqué que l'attaquant avait copié un volume important de données clients, de sorte que la violation peut concerner les données de compte de tous les utilisateurs. Les éléments exposés comprennent les **données de compte, des empreintes de mots de passe, des jetons d'API**, les fiches de cocontractants ajoutées avant octobre 2024, des enregistrements de paiements et des coordonnées bancaires, ainsi que des données de factures ; le contenu complet des factures antérieures à mars 2021 a été dérobé, et celui des factures plus récentes partiellement exposé.\n\n## Réponse\n\nL'entreprise a signalé l'incident à l'autorité polonaise de protection des données (**UODO**), au **CERT Polska** et au Bureau central de lutte contre la cybercriminalité (**CBZC**). Elle a informé ses clients qu'elle **invaliderait tous les jetons d'API le 1er octobre 2026** et a recommandé de réinitialiser les mots de passe, de régénérer les clés d'API et de confirmer par téléphone toute demande de modification de coordonnées bancaires. Le ministre polonais des Affaires numériques a publiquement promis que les responsables feraient face à de lourdes conséquences.\n\n## Pourquoi c'est important\n\nLes plateformes de facturation détiennent à la fois les données d'une entreprise et celles de tous ses partenaires commerciaux, y compris leurs numéros de compte bancaire. Les factures et fiches de cocontractants volées sont un matériau idéal pour la **fraude à la facture et la compromission de messagerie professionnelle**, où des criminels envoient des demandes crédibles de changement de coordonnées de paiement, d'où l'insistance de l'entreprise sur la vérification téléphonique des changements de RIB.",
+      "timeline": [
+        {
+          "date": "2026-09-27",
+          "event": "L'accès non autorisé aux serveurs de Fakturownia commence vers 3 h 20."
+        },
+        {
+          "date": "2026-09-28",
+          "event": "Fakturownia détecte l'intrusion, bloque l'attaquant et migre son service vers de nouveaux serveurs le soir même."
+        },
+        {
+          "date": "2026-09-29",
+          "event": "Fakturownia informe ses clients et le public, et signale l'incident à l'UODO, au CERT Polska et au CBZC."
+        },
+        {
+          "date": "2026-10-01",
+          "event": "Fakturownia invalide tous les jetons d'API de ses clients."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-09-29T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:23.859Z",
+  "updatedAt": "2026-11-30T21:01:01.649Z"
 }

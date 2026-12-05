@@ -1,170 +1,138 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2024-00051",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2024-00051",
   "state": "published",
-  "lang": "en",
-  "title": "CDK Global BlackSuit ransomware (2024)",
-  "summary": "BlackSuit operators encrypted CDK Global's dealer-management platform, knocking ~15,000 North American car dealerships offline for nearly two weeks. A second attack hit on day two of recovery. Industry losses estimated at over $1 billion; CDK reportedly paid a $25 million ransom.",
-  "dates": {
-    "disclosed": "2024-06-18",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2024-06-18T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:18.567Z"
+  "source": {
+    "key": "cb:cdk-global-2024",
+    "hash": "c09b3bfeb278506d698759a8933c1d17c9269cf85b614e739811ef4c89f8db33"
   },
-  "claim": null,
+  "disclosedOn": "2024-06-18",
   "classification": {
-    "vector": "unknown",
+    "confidence": "confirmed",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "confirmed",
-    "actorType": "criminal",
-    "responseStatus": "resolved"
+    "responseStatus": "resolved",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 7,
-    "base": 7,
-    "level": "high",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 7,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 3
-      },
-      {
-        "party": "organisations",
-        "kind": "PRO",
-        "severity": 2
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U",
-      "CO": "9",
-      "RN": "P"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:X/OS:3/SB:N/SS:0/H:O-FUN3+O-PRO2/AS:C/AC:U/CO:9/RN:P"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-01052",
-    "name": "CDK Global",
-    "slug": "cdk-global",
-    "sectors": [
-      "information",
-      "retail"
-    ],
-    "naics": [
-      "51",
-      "44-45"
-    ],
-    "countries": [
-      "US",
-      "CA"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00175",
-      "name": "BlackSuit",
-      "slug": "blacksuit"
-    }
+  "sectors": [
+    "information",
+    "retail"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
+  "countries": [
+    "US",
+    "CA"
+  ],
+  "tags": [
+    "ransomware",
+    "automotive",
+    "dealer-management",
+    "blacksuit",
+    "saas",
+    "supply-chain"
+  ],
+  "figures": {
     "lossUsd": 1000000000,
     "ransomDemandedUsd": 50000000,
     "ransomPaidUsd": 25000000,
     "downtimeHours": 384
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:U/PS:U/OB:X/OS:3/SB:N/SS:0/H:O-FUN3+O-PRO2",
+  "victim": {
+    "name": "CDK Global",
+    "hq": {
+      "lat": 41.7796,
+      "lng": -87.8503,
+      "city": "Hoffman Estates, Illinois"
+    }
+  },
+  "actorNames": [
+    "BlackSuit"
+  ],
+  "parties": [
     {
-      "date": "2024-06-18",
-      "event": "BlackSuit ransomware operators detonate against CDK Global's dealer-management platform. Approximately 15,000 North American car dealerships lose access to inventory, sales, financing, and service-bay systems."
+      "role": "victim",
+      "ref": "ORG-01052",
+      "name": "CDK Global"
     },
     {
-      "date": "2024-06-19",
-      "event": "A second wave attack hits CDK just as recovery begins."
-    },
-    {
-      "date": "2024-06-22",
-      "event": "CDK begins systematic restoration starting with smaller dealership groups."
-    },
-    {
-      "date": "2024-06-28",
-      "event": "Initial dealerships back online; full restoration targeted for 4 July."
-    },
-    {
-      "date": "2024-07",
-      "event": "Multiple sources tell CNN that CDK paid approximately $25 million ransom (negotiated down from a $50 million demand)."
-    },
-    {
-      "date": "2024-07",
-      "event": "Anderson Economic Group estimates collective dealer losses exceeded $1 billion."
+      "role": "actor",
+      "ref": "ACT-00175",
+      "name": "BlackSuit"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "cdk-global-2024"
+  },
   "references": [
     "https://edition.cnn.com/2024/07/11/business/cdk-hack-ransom-tweny-five-million-dollars",
     "https://www.blackfog.com/cdk-global-ransomware-attack/",
     "https://www.bleepingcomputer.com/news/security/cdk-cyberattack-takes-down-car-dealerships-software/",
     "https://www.techtarget.com/whatis/feature/The-CDK-Global-outage-Explaining-how-it-happened"
   ],
-  "crosswalk": {
-    "cyberbreaches": "cdk-global-2024"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "CDK Global BlackSuit ransomware (2024)",
+      "summary": "BlackSuit operators encrypted CDK Global's dealer-management platform, knocking ~15,000 North American car dealerships offline for nearly two weeks. A second attack hit on day two of recovery. Industry losses estimated at over $1 billion; CDK reportedly paid a $25 million ransom.",
+      "body": "On **18 June 2024**, the dealer-management software giant **CDK Global** was hit by **BlackSuit ransomware** — and as CDK's platform went offline, roughly **15,000 North American car dealerships** lost the systems they use to track inventory, run sales, process financing, and manage service bays. The result was the largest automotive-retail outage in U.S. history.\n\n## What happened\n\nCDK runs the dealer-management system that mid-size and large North American dealers depend on for nearly every digital workflow. When BlackSuit's encryption fired, dealers reverted to **paper and pen** — handwritten contracts, manual inventory counts, calls between dealers to coordinate financing.\n\nA **second attack** hit on **19 June**, just as CDK began bringing systems up — an unusually aggressive double-tap by BlackSuit that extended the outage. CDK started restoration with smaller dealer groups on **22 June** and projected full recovery by **4 July**.\n\nThe attackers escalated their demand from **$10 million** to over **$50 million**. Multiple sources told CNN in mid-July that **CDK ultimately paid approximately $25 million** in ransom.\n\nBlackSuit is a successor branch of the **Royal** ransomware operation, itself a re-skin of the older **Conti** crew — a lineage that has run continuously since the early 2020s under a series of brand names.\n\n## Impact\n\n- **~15,000 North American dealerships** offline for up to two weeks.\n- Estimated collective dealer losses: **over $1 billion** (Anderson Economic Group).\n- Reported **$25 million ransom** paid by CDK.\n- One of the clearest cases yet of how SaaS concentration risk plays out in a single retail vertical.\n\n## Why it matters\n\nWhen a dealer-management platform with this much market share goes offline, the entire vertical goes offline with it. CDK Global is the post-Change-Healthcare reference case for **vertical SaaS concentration risk** — and a reminder that the cybersecurity posture of a single software vendor can determine whether thousands of independent retailers can transact at all.",
+      "timeline": [
+        {
+          "date": "2024-06-18",
+          "event": "BlackSuit ransomware operators detonate against CDK Global's dealer-management platform. Approximately 15,000 North American car dealerships lose access to inventory, sales, financing, and service-bay systems."
+        },
+        {
+          "date": "2024-06-19",
+          "event": "A second wave attack hits CDK just as recovery begins."
+        },
+        {
+          "date": "2024-06-22",
+          "event": "CDK begins systematic restoration starting with smaller dealership groups."
+        },
+        {
+          "date": "2024-06-28",
+          "event": "Initial dealerships back online; full restoration targeted for 4 July."
+        },
+        {
+          "date": "2024-07",
+          "event": "Multiple sources tell CNN that CDK paid approximately $25 million ransom (negotiated down from a $50 million demand)."
+        },
+        {
+          "date": "2024-07",
+          "event": "Anderson Economic Group estimates collective dealer losses exceeded $1 billion."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Rançongiciel BlackSuit contre CDK Global (2024)",
+      "summary": "Les opérateurs de BlackSuit ont chiffré la plateforme de gestion des concessionnaires de CDK Global, mettant hors ligne environ 15 000 concessionnaires automobiles nord-américains pendant près de deux semaines. Une seconde attaque a frappé dès le deuxième jour de la reprise. Les pertes pour le secteur sont estimées à plus d'un milliard de dollars ; CDK aurait versé une rançon de 25 millions de dollars.",
+      "body": "Le **18 juin 2024**, le géant du logiciel de gestion de concessionnaires **CDK Global** a été frappé par le rançongiciel **BlackSuit** — et lorsque la plateforme de CDK est tombée hors ligne, environ **15 000 concessionnaires automobiles nord-américains** ont perdu l'accès aux systèmes qu'ils utilisent pour suivre l'inventaire, conduire les ventes, traiter les financements et gérer les ateliers. Le résultat fut la plus grande panne de la distribution automobile de l'histoire des États-Unis.\n\n## Ce qui s'est passé\n\nCDK exploite le système de gestion des concessionnaires dont dépendent les concessionnaires nord-américains de taille moyenne et grande pour presque tous leurs flux numériques. Lorsque le chiffrement de BlackSuit s'est déclenché, les concessionnaires sont revenus au **papier et au stylo** — contrats manuscrits, inventaires manuels, appels entre concessionnaires pour coordonner les financements.\n\nUne **seconde attaque** a frappé le **19 juin**, alors même que CDK commençait à relever les systèmes — un double coup inhabituellement agressif de BlackSuit qui a prolongé l'interruption. CDK a entamé la restauration avec les plus petits groupes de concessionnaires le **22 juin** et tablait sur un rétablissement complet pour le **4 juillet**.\n\nLes attaquants ont fait grimper leur demande de **10 millions de dollars** à plus de **50 millions de dollars**. Plusieurs sources ont déclaré à CNN à la mi-juillet que **CDK avait finalement versé environ 25 millions de dollars** de rançon.\n\nBlackSuit est une émanation du rançongiciel **Royal**, lui-même un changement de marque du groupe plus ancien **Conti** — une lignée qui opère en continu depuis le début des années 2020 sous une série de noms.\n\n## Impact\n\n- **~15 000 concessionnaires nord-américains** hors ligne pendant jusqu'à deux semaines.\n- Pertes cumulées estimées des concessionnaires : **plus d'un milliard de dollars** (Anderson Economic Group).\n- Rançon déclarée de **25 millions de dollars** versée par CDK.\n- L'un des cas les plus clairs à ce jour de la concrétisation du risque de concentration SaaS dans un seul segment de la distribution.\n\n## Pourquoi cela compte\n\nLorsqu'une plateforme de gestion des concessionnaires avec une telle part de marché tombe hors ligne, tout le segment tombe avec elle. CDK Global est, après Change Healthcare, la nouvelle référence du **risque de concentration SaaS vertical** — et le rappel que la posture cybersécurité d'un seul éditeur logiciel peut déterminer si des milliers de détaillants indépendants peuvent réaliser leurs transactions.",
+      "timeline": [
+        {
+          "date": "2024-06-18",
+          "event": "Les opérateurs du rançongiciel BlackSuit déclenchent leur charge contre la plateforme de gestion des concessionnaires de CDK Global. Environ 15 000 concessionnaires nord-américains perdent l'accès à leurs systèmes d'inventaire, de ventes, de financement et d'atelier."
+        },
+        {
+          "date": "2024-06-19",
+          "event": "Une seconde vague d'attaque frappe CDK juste au moment où la reprise commence."
+        },
+        {
+          "date": "2024-06-22",
+          "event": "CDK entame une restauration systématique en commençant par les plus petits groupes de concessionnaires."
+        },
+        {
+          "date": "2024-06-28",
+          "event": "Les premiers concessionnaires reviennent en ligne ; une restauration complète est visée pour le 4 juillet."
+        },
+        {
+          "date": "2024-07",
+          "event": "Plusieurs sources rapportent à CNN que CDK a versé environ 25 millions de dollars de rançon (négociée depuis une demande initiale de 50 millions)."
+        },
+        {
+          "date": "2024-07",
+          "event": "Anderson Economic Group estime que les pertes cumulées des concessionnaires ont dépassé un milliard de dollars."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2024-06-18T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:13.119Z",
+  "updatedAt": "2026-11-30T20:59:18.567Z"
 }

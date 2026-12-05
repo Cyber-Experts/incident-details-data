@@ -1,129 +1,58 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00733",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00733",
   "state": "published",
-  "lang": "en",
-  "title": "Citrix patches two actively exploited NetScaler zero-days enabling unauthenticated remote code execution",
-  "summary": "Citrix confirmed two critical NetScaler ADC and Gateway zero-days, CVE-2026-88771 and CVE-2026-88772, were exploited in the wild for unauthenticated remote code execution before patches shipped.",
-  "dates": {
-    "disclosed": "2026-09-27",
-    "occurred": "2026-09-26",
-    "confirmed": null,
-    "published": "2026-09-27T12:00:00.000Z",
-    "updated": "2026-11-30T21:01:01.515Z"
+  "source": {
+    "key": "cb:citrix-netscaler-zero-day-2026-09-27",
+    "hash": "a7bda9087a07d7952a990ac7c5fb045333d58dea85a8d00f00ba9058f676b554"
   },
-  "claim": null,
+  "disclosedOn": "2026-09-27",
+  "occurredOn": "2026-09-26",
   "classification": {
-    "vector": "zero-day",
-    "impact": "unknown",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "unknown",
+    "vector": "zero-day",
     "responseStatus": "ongoing"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.4,
-    "base": 1.4,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 1.4,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "SEC",
-        "severity": 2
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:U/OS:2/SB:U/SS:U/H:O-SEC2/AS:C/AC:U"
-  },
-  "harm": {
-    "data": null,
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "zero-day",
+    "remote-code-execution",
+    "citrix",
+    "netscaler",
+    "cisa-kev"
+  ],
+  "rated": "PB:U/PS:U/OB:U/OS:2/SB:U/SS:U/H:O-SEC2",
   "victim": {
-    "id": "ORG-03466",
-    "name": "Citrix NetScaler",
-    "slug": "citrix-netscaler",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "name": "Citrix NetScaler"
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [
+  "parties": [
     {
+      "role": "victim",
+      "ref": "ORG-03466",
+      "name": "Citrix NetScaler"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/citrix-netscaler",
       "name": "Citrix NetScaler",
-      "slug": "citrix-netscaler"
+      "enriched": true
     }
   ],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [
-    "CVE-2026-88771",
-    "CVE-2026-88772"
-  ],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "cves": [
     {
-      "date": "2026-09-26",
-      "event": "NetScaler administrators are urged to shut down internet-facing appliances following a private pre-notification from the Dutch NCSC, as reports of in-the-wild exploitation circulate."
+      "id": "CVE-2026-88771"
     },
     {
-      "date": "2026-09-27",
-      "event": "Citrix confirms both flaws and releases fixed builds in security bulletin CTX697096; CISA adds the CVEs to its Known Exploited Vulnerabilities catalog."
-    },
-    {
-      "date": "2026-09-29",
-      "event": "Security firms report exploitation escalating into mass attacks against unpatched appliances."
+      "id": "CVE-2026-88772"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "citrix-netscaler-zero-day-2026-09-27"
+  },
   "references": [
     "https://www.cisa.gov/news-events/alerts/2026/09/27/critical-zero-day-vulnerabilities-exploited-citrix-netscaler-adc-gateway",
     "https://www.rapid7.com/blog/post/etr-zero-day-exploitation-of-citrix-netscaler-adc-and-gateway-cve-2026-88771-and-cve-2026-88772/",
@@ -131,18 +60,47 @@
     "https://www.helpnetsecurity.com/2026/09/29/netscaler-zero-day-exploitation-escalates-into-mass-attacks-cve-2026-88771/",
     "https://support.citrix.com/external/article/CTX697096/citrix-netscaler-adc-and-citrix-netscaler-gateway-security-bulletin.html"
   ],
-  "crosswalk": {
-    "cyberbreaches": "citrix-netscaler-zero-day-2026-09-27"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Citrix patches two actively exploited NetScaler zero-days enabling unauthenticated remote code execution",
+      "summary": "Citrix confirmed two critical NetScaler ADC and Gateway zero-days, CVE-2026-88771 and CVE-2026-88772, were exploited in the wild for unauthenticated remote code execution before patches shipped.",
+      "body": "On **27 September 2026**, **Citrix** confirmed that two critical zero-day vulnerabilities in its **NetScaler ADC** and **NetScaler Gateway** appliances — tracked as **CVE-2026-88771** and **CVE-2026-88772** — had been exploited in the wild before fixes were available. The company published patched builds in security bulletin CTX697096 the same day, and the U.S. Cybersecurity and Infrastructure Security Agency (CISA) added both flaws to its Known Exploited Vulnerabilities catalog, warning that \"threat actors are actively exploiting these vulnerabilities globally.\"\n\nBoth bugs are rated critical, with a CVSSv4 score of **9.5**, and each can independently enable **remote code execution** on an affected appliance. CVE-2026-88771 stems from improper input validation and lets an unauthenticated attacker run arbitrary commands; CVE-2026-88772 similarly enables remote code execution or denial of service. Researchers at watchTowr, who discovered the issues during a forensic investigation, and vendors including Rapid7 warned that exploitation of CVE-2026-88771 works against NetScaler deployments in their default configuration with low attack complexity, making reliable exploitation likely against any exposed, unpatched appliance.\n\n## Emergency response\n\nThe zero-days first surfaced on 26 September, when NetScaler administrators reported being told by suppliers and security teams to shut their appliances down following a confidential pre-notification from the Dutch National Cyber Security Centre (NCSC-NL). Citrix released fixed builds — NetScaler ADC and Gateway 14.1-73.37 and later, and 13.1-64.23 and later — on 27 September. CISA urged defenders to check for indicators of compromise before patching, because applying updates can erase the forensic evidence needed to determine whether an appliance was already breached.\n\n## Why it matters\n\nNetScaler gateways sit at the network edge and broker remote access, making them a perennial, high-value target for both espionage crews and ransomware affiliates who prize a durable foothold. A pre-authentication remote-code-execution flaw on such a device is close to a worst case, and by 29 September security firms reported that exploitation had escalated into mass, opportunistic attacks against internet-exposed appliances. With unpatched systems still being targeted and compromise assessments ongoing, the incident's status was recorded as **ongoing**.",
+      "timeline": [
+        {
+          "date": "2026-09-26",
+          "event": "NetScaler administrators are urged to shut down internet-facing appliances following a private pre-notification from the Dutch NCSC, as reports of in-the-wild exploitation circulate."
+        },
+        {
+          "date": "2026-09-27",
+          "event": "Citrix confirms both flaws and releases fixed builds in security bulletin CTX697096; CISA adds the CVEs to its Known Exploited Vulnerabilities catalog."
+        },
+        {
+          "date": "2026-09-29",
+          "event": "Security firms report exploitation escalating into mass attacks against unpatched appliances."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Citrix corrige deux failles zero-day NetScaler activement exploitées permettant une exécution de code à distance sans authentification",
+      "summary": "Citrix a confirmé deux failles zero-day critiques de NetScaler ADC et Gateway, CVE-2026-88771 et CVE-2026-88772, exploitées pour une exécution de code à distance non authentifiée avant tout correctif.",
+      "body": "Le **27 septembre 2026**, **Citrix** a confirmé que deux vulnérabilités zero-day critiques de ses appareils **NetScaler ADC** et **NetScaler Gateway** — référencées **CVE-2026-88771** et **CVE-2026-88772** — avaient été exploitées dans la nature avant la disponibilité de correctifs. L'entreprise a publié des versions corrigées dans le bulletin de sécurité CTX697096 le jour même, et l'agence américaine de cybersécurité (CISA) a ajouté les deux failles à son catalogue des vulnérabilités activement exploitées, avertissant que « des acteurs malveillants exploitent activement ces vulnérabilités à l'échelle mondiale ».\n\nLes deux bogues sont classés critiques, avec un score CVSSv4 de **9,5**, et chacun peut à lui seul permettre une **exécution de code à distance** sur un appareil affecté. La CVE-2026-88771 provient d'une validation d'entrée incorrecte et permet à un attaquant non authentifié d'exécuter des commandes arbitraires ; la CVE-2026-88772 permet de la même façon une exécution de code à distance ou un déni de service. Les chercheurs de watchTowr, qui ont découvert les problèmes lors d'une investigation forensique, et des éditeurs comme Rapid7 ont averti que l'exploitation de la CVE-2026-88771 fonctionne contre les déploiements NetScaler en configuration par défaut avec une faible complexité, rendant probable une exploitation fiable contre tout appareil exposé et non corrigé.\n\n## Réponse d'urgence\n\nLes failles zero-day sont apparues pour la première fois le 26 septembre, lorsque des administrateurs NetScaler ont indiqué s'être vu conseiller par leurs fournisseurs et équipes de sécurité de couper leurs appareils, à la suite d'une pré-notification confidentielle du Centre national de cybersécurité néerlandais (NCSC-NL). Citrix a publié des versions corrigées — NetScaler ADC et Gateway 14.1-73.37 et ultérieures, ainsi que 13.1-64.23 et ultérieures — le 27 septembre. La CISA a exhorté les défenseurs à rechercher des indicateurs de compromission avant d'appliquer les correctifs, car ceux-ci peuvent effacer les preuves forensiques nécessaires pour déterminer si un appareil avait déjà été compromis.\n\n## Pourquoi c'est important\n\nLes passerelles NetScaler se situent en bordure de réseau et gèrent l'accès distant, ce qui en fait une cible pérenne et de grande valeur, tant pour les groupes d'espionnage que pour les affiliés de rançongiciels qui recherchent un point d'ancrage durable. Une faille d'exécution de code à distance pré-authentification sur un tel équipement est proche du pire scénario possible, et dès le 29 septembre, des sociétés de sécurité ont signalé que l'exploitation avait dégénéré en attaques de masse et opportunistes contre les appareils exposés sur Internet. Les systèmes non corrigés restant ciblés et les évaluations de compromission étant toujours en cours, le statut de l'incident a été enregistré comme **en cours**.",
+      "timeline": [
+        {
+          "date": "2026-09-26",
+          "event": "Les administrateurs NetScaler sont invités à couper les appareils exposés sur Internet après une pré-notification confidentielle du NCSC néerlandais, tandis que des signalements d'exploitation active circulent."
+        },
+        {
+          "date": "2026-09-27",
+          "event": "Citrix confirme les deux failles et publie des versions corrigées dans le bulletin de sécurité CTX697096 ; la CISA ajoute les CVE à son catalogue des vulnérabilités activement exploitées."
+        },
+        {
+          "date": "2026-09-29",
+          "event": "Des sociétés de sécurité signalent une escalade de l'exploitation vers des attaques de masse contre les appareils non corrigés."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-09-27T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:23.691Z",
+  "updatedAt": "2026-11-30T21:01:01.515Z"
 }

@@ -1,143 +1,61 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2011-00013",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2011-00013",
   "state": "published",
-  "lang": "en",
-  "title": "DigiNotar certificate authority compromise",
-  "summary": "An intruder gained total control of Dutch certificate authority DigiNotar, issuing more than 500 fraudulent SSL certificates — including a wildcard for *.google.com used to wiretap some 300,000 Iranian Gmail users — and triggering the company's collapse.",
-  "dates": {
-    "disclosed": "2011-08-30",
-    "occurred": "2011-06-17",
-    "confirmed": null,
-    "published": "2011-08-30T12:00:00.000Z",
-    "updated": "2026-11-30T20:58:35.543Z"
+  "source": {
+    "key": "cb:diginotar-2011",
+    "hash": "a84d99105d40d520691030c939eef08e7843df5a938c5f791d6bd453c1f4cc92"
   },
-  "claim": null,
+  "disclosedOn": "2011-08-30",
+  "occurredOn": "2011-06-17",
   "classification": {
-    "vector": "vulnerability-exploit",
-    "impact": "unknown",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "vector": "vulnerability-exploit",
     "responseStatus": "resolved"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 0.5,
-    "base": 0.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:L/OS:U/SB:U/SS:U/AS:R/AC:U"
-  },
-  "harm": {
-    "data": null,
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
+  "sectors": [
+    "information",
+    "public-administration"
+  ],
+  "countries": [
+    "NL"
+  ],
+  "tags": [
+    "certificate-authority",
+    "pki",
+    "man-in-the-middle",
+    "ssl-tls",
+    "nation-state"
+  ],
+  "figures": {
+    "peopleAffected": 300000
   },
   "victim": {
-    "id": "ORG-00026",
     "name": "DigiNotar",
-    "slug": "diginotar",
-    "sectors": [
-      "information",
-      "public-administration"
-    ],
-    "naics": [
-      "51",
-      "92"
-    ],
-    "countries": [
-      "NL"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 52.1561,
+      "lng": 5.3878,
+      "city": "Beverwijk"
+    }
   },
-  "actors": [
+  "actorNames": [
+    "ComodoHacker"
+  ],
+  "parties": [
     {
-      "id": "ACT-01287",
+      "role": "victim",
+      "ref": "ORG-00026",
+      "name": "DigiNotar"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01287",
       "name": "ComodoHacker",
-      "slug": "comodohacker",
-      "attribution": {
-        "basis": "self-claimed",
-        "certainty": "stated"
-      }
+      "basis": "self-claimed"
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "diginotar-2011"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": 300000,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2011-06-17",
-      "event": "The outer perimeter of DigiNotar's network is first breached, according to the later Fox-IT investigation."
-    },
-    {
-      "date": "2011-07-01",
-      "event": "The intruder tunnels through compromised systems to reach the certificate-issuing CA servers."
-    },
-    {
-      "date": "2011-07-10",
-      "event": "The first rogue certificate is successfully issued; between 10 and 20 July more than 500 fraudulent certificates are generated."
-    },
-    {
-      "date": "2011-07-19",
-      "event": "DigiNotar detects the intrusion internally but does not disclose it publicly."
-    },
-    {
-      "date": "2011-08-28",
-      "event": "A fraudulent *.google.com certificate is reported in the wild, used in man-in-the-middle attacks against Iranian users."
-    },
-    {
-      "date": "2011-08-29",
-      "event": "Major browsers and operating systems begin removing DigiNotar's root certificates from their trust stores."
-    },
-    {
-      "date": "2011-09-20",
-      "event": "DigiNotar is declared bankrupt by a Haarlem court."
-    }
-  ],
   "references": [
     "https://en.wikipedia.org/wiki/DigiNotar",
     "https://threatpost.com/final-report-diginotar-hack-shows-total-compromise-ca-servers-103112/77170/",
@@ -145,18 +63,79 @@
     "https://www.eff.org/deeplinks/2011/09/post-mortem-iranian-diginotar-attack",
     "https://www.theregister.com/2011/09/20/diginotar_bankrupt/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "diginotar-2011"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "DigiNotar certificate authority compromise",
+      "summary": "An intruder gained total control of Dutch certificate authority DigiNotar, issuing more than 500 fraudulent SSL certificates — including a wildcard for *.google.com used to wiretap some 300,000 Iranian Gmail users — and triggering the company's collapse.",
+      "body": "On **30 August 2011**, the Dutch certificate authority **DigiNotar** confirmed that an attacker had penetrated its network and abused its trusted position in the global Public Key Infrastructure (PKI) to issue **more than 500 fraudulent SSL/TLS certificates**. The incident is a landmark in internet security: it demonstrated that the entire web's trust model could be subverted through a single compromised CA, and it ended with DigiNotar's bankruptcy within weeks.\n\n## What happened\n\nDigiNotar was a small Dutch CA, acquired by VASCO Data Security in January 2011, that issued certificates trusted by every major browser. It also operated **PKIoverheid**, the certificate infrastructure underpinning much of the Dutch government's digital services.\n\nAccording to the forensic investigation by **Fox-IT** (the \"Operation Black Tulip\" report), the outer perimeter of DigiNotar's network was breached on **17 June 2011**. The intruder moved laterally — exploiting poor network segmentation, weak firewall rules, and out-of-date software — and reached the certificate-issuing servers by **1 July**. The attacker ultimately gained control of **all eight** CA servers.\n\nBetween **10 and 20 July 2011**, the intruder generated **over 500 rogue certificates** for high-value domains including a wildcard `*.google.com`, plus certificates impersonating Yahoo, Mozilla, Skype, Microsoft Update, the CIA, MI6, and Mossad.\n\n## Impact\n\n- A fraudulent `*.google.com` certificate was used in **man-in-the-middle attacks** to wiretap the Gmail traffic of roughly **300,000 Iranian internet users** — the attack's apparent real-world purpose.\n- On **29 August 2011**, Microsoft, Mozilla, Google, and Apple revoked trust in all DigiNotar root certificates. Because DigiNotar underpinned Dutch e-government, hospitals, courts, and financial services, the revocation **crippled parts of the Dutch national infrastructure**, forcing the government to take emergency operational control of the company.\n- DigiNotar was declared **bankrupt on 20 September 2011**, less than a month after disclosure.\n\n## Attribution\n\nA hacker using the alias **\"ComodoHacker\"** — who had compromised the Comodo CA months earlier in March 2011 — claimed responsibility, leaving a signature in a text file on DigiNotar's servers and posting messages framing the operation as retaliation. Investigators assessed the attacker was operating from **Iran**, and the targeting of Iranian Gmail users pointed strongly to state-aligned surveillance objectives.\n\n## Why it matters\n\nDigiNotar is the defining case study in **PKI fragility**: trust in the web depends on hundreds of CAs, and the compromise of any one of them can undermine all of them. The incident directly accelerated industry reforms — most notably **Certificate Transparency**, public logs that make rogue certificate issuance detectable, and stricter CA/Browser Forum audit requirements. It remains the textbook example of why certificate authorities are among the highest-value targets on the internet.",
+      "timeline": [
+        {
+          "date": "2011-06-17",
+          "event": "The outer perimeter of DigiNotar's network is first breached, according to the later Fox-IT investigation."
+        },
+        {
+          "date": "2011-07-01",
+          "event": "The intruder tunnels through compromised systems to reach the certificate-issuing CA servers."
+        },
+        {
+          "date": "2011-07-10",
+          "event": "The first rogue certificate is successfully issued; between 10 and 20 July more than 500 fraudulent certificates are generated."
+        },
+        {
+          "date": "2011-07-19",
+          "event": "DigiNotar detects the intrusion internally but does not disclose it publicly."
+        },
+        {
+          "date": "2011-08-28",
+          "event": "A fraudulent *.google.com certificate is reported in the wild, used in man-in-the-middle attacks against Iranian users."
+        },
+        {
+          "date": "2011-08-29",
+          "event": "Major browsers and operating systems begin removing DigiNotar's root certificates from their trust stores."
+        },
+        {
+          "date": "2011-09-20",
+          "event": "DigiNotar is declared bankrupt by a Haarlem court."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Compromission de l'autorité de certification DigiNotar",
+      "summary": "Un intrus a pris le contrôle total de l'autorité de certification néerlandaise DigiNotar, émettant plus de 500 certificats SSL frauduleux — dont un certificat générique *.google.com utilisé pour espionner quelque 300 000 utilisateurs iraniens de Gmail — et provoquant la faillite de l'entreprise.",
+      "body": "Le **30 août 2011**, l'autorité de certification néerlandaise **DigiNotar** a confirmé qu'un attaquant avait pénétré son réseau et abusé de sa position de confiance dans l'infrastructure à clés publiques (PKI) mondiale pour émettre **plus de 500 certificats SSL/TLS frauduleux**. L'incident constitue un jalon de la sécurité d'Internet : il a démontré que tout le modèle de confiance du web pouvait être subverti par la compromission d'une seule autorité de certification, et il s'est soldé par la faillite de DigiNotar en quelques semaines.\n\n## Ce qui s'est passé\n\nDigiNotar était une petite autorité de certification néerlandaise, rachetée par VASCO Data Security en janvier 2011, dont les certificats étaient approuvés par tous les principaux navigateurs. Elle exploitait également **PKIoverheid**, l'infrastructure de certificats sous-tendant une grande partie des services numériques du gouvernement néerlandais.\n\nSelon l'enquête médico-légale de **Fox-IT** (le rapport « Operation Black Tulip »), le périmètre externe du réseau de DigiNotar a été compromis le **17 juin 2011**. L'intrus s'est déplacé latéralement — exploitant une segmentation réseau déficiente, des règles de pare-feu faibles et des logiciels obsolètes — et a atteint les serveurs d'émission de certificats le **1er juillet**. L'attaquant a fini par prendre le contrôle des **huit** serveurs de l'autorité de certification.\n\nEntre le **10 et le 20 juillet 2011**, l'intrus a généré **plus de 500 certificats frauduleux** pour des domaines de grande valeur, dont un certificat générique `*.google.com`, ainsi que des certificats usurpant Yahoo, Mozilla, Skype, Microsoft Update, la CIA, le MI6 et le Mossad.\n\n## Impact\n\n- Un certificat frauduleux `*.google.com` a été utilisé dans des **attaques de type homme du milieu** pour intercepter le trafic Gmail d'environ **300 000 internautes iraniens** — la finalité réelle apparente de l'attaque.\n- Le **29 août 2011**, Microsoft, Mozilla, Google et Apple ont révoqué la confiance accordée à tous les certificats racine de DigiNotar. Comme DigiNotar sous-tendait l'administration électronique néerlandaise, les hôpitaux, les tribunaux et les services financiers, la révocation a **paralysé des pans de l'infrastructure nationale néerlandaise**, contraignant le gouvernement à prendre le contrôle opérationnel d'urgence de l'entreprise.\n- DigiNotar a été déclarée **en faillite le 20 septembre 2011**, moins d'un mois après la divulgation.\n\n## Attribution\n\nUn pirate utilisant l'alias **« ComodoHacker »** — qui avait compromis l'autorité de certification Comodo quelques mois plus tôt, en mars 2011 — a revendiqué l'attaque, laissant une signature dans un fichier texte sur les serveurs de DigiNotar et publiant des messages présentant l'opération comme une représaille. Les enquêteurs ont estimé que l'attaquant opérait depuis l'**Iran**, et le ciblage des utilisateurs iraniens de Gmail pointait fortement vers des objectifs de surveillance étatique.\n\n## Pourquoi c'est important\n\nDigiNotar est l'étude de cas de référence sur la **fragilité de la PKI** : la confiance dans le web repose sur des centaines d'autorités de certification, et la compromission de l'une d'entre elles peut toutes les compromettre. L'incident a directement accéléré des réformes du secteur — notamment la **Certificate Transparency**, des journaux publics qui rendent détectable l'émission de certificats frauduleux, et des exigences d'audit plus strictes du CA/Browser Forum. Il reste l'exemple type expliquant pourquoi les autorités de certification figurent parmi les cibles les plus précieuses sur Internet.",
+      "timeline": [
+        {
+          "date": "2011-06-17",
+          "event": "Le périmètre externe du réseau de DigiNotar est compromis pour la première fois, selon l'enquête ultérieure de Fox-IT."
+        },
+        {
+          "date": "2011-07-01",
+          "event": "L'intrus se déplace à travers des systèmes compromis pour atteindre les serveurs d'émission de certificats de l'autorité de certification."
+        },
+        {
+          "date": "2011-07-10",
+          "event": "Le premier certificat frauduleux est émis avec succès ; entre le 10 et le 20 juillet, plus de 500 certificats frauduleux sont générés."
+        },
+        {
+          "date": "2011-07-19",
+          "event": "DigiNotar détecte l'intrusion en interne mais ne la divulgue pas publiquement."
+        },
+        {
+          "date": "2011-08-28",
+          "event": "Un certificat frauduleux *.google.com est signalé dans la nature, utilisé dans des attaques de type homme du milieu contre des utilisateurs iraniens."
+        },
+        {
+          "date": "2011-08-29",
+          "event": "Les principaux navigateurs et systèmes d'exploitation commencent à retirer les certificats racine de DigiNotar de leurs magasins de confiance."
+        },
+        {
+          "date": "2011-09-20",
+          "event": "DigiNotar est déclarée en faillite par un tribunal de Haarlem."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2011-08-30T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:25:54.405Z",
+  "updatedAt": "2026-11-30T20:58:35.543Z"
 }

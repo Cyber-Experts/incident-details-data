@@ -1,165 +1,140 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2016-00035",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2016-00035",
   "state": "published",
-  "lang": "en",
-  "title": "Interpark customer data breach",
-  "summary": "South Korean police attributed a breach of online retailer Interpark — exposing the personal data of more than 10 million shoppers — to North Korea's intelligence agency, which used spearphishing and then demanded a multi-million-dollar bitcoin ransom.",
-  "dates": {
-    "disclosed": "2016-05-01",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2016-05-01T12:00:00.000Z",
-    "updated": "2026-11-28T10:30:30.425Z"
+  "source": {
+    "key": "cb:interpark-2016",
+    "hash": "91e4b8829f92a96379ba510ea669eb163ea7e4adccc4528aac1e8724f0690317"
   },
-  "claim": null,
+  "disclosedOn": "2016-05-01",
   "classification": {
-    "vector": "social-engineering",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "state",
-    "responseStatus": "resolved"
+    "impact": "data-theft",
+    "vector": "social-engineering",
+    "responseStatus": "resolved",
+    "actorType": "state"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2,
-    "base": 2.2,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 1.7,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:V/PS:1/OB:L/OS:U/SB:U/SS:U/H:P-PRI1/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "basic",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00261",
-    "name": "Interpark",
-    "slug": "interpark",
-    "sectors": [
-      "retail"
-    ],
-    "naics": [
-      "44-45"
-    ],
-    "countries": [
-      "KR"
-    ],
-    "stateAttributions": [
-      {
-        "country": "KP",
-        "certainty": "stated"
-      }
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "stateAttributions": [
     {
-      "id": "ACT-00020",
-      "name": "DPRK RGB",
-      "slug": "dprk-rgb"
+      "country": "KP",
+      "certainty": "stated"
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "tags": [
+    "social-engineering",
+    "spearphishing",
+    "north-korea-attribution",
+    "ransom",
+    "e-commerce",
+    "south-korea"
+  ],
+  "figures": {
     "recordsAffected": 10300000,
     "peopleAffected": 10300000,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": 2660000,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "ransomDemandedUsd": 2660000
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "victim": {
+    "name": "Interpark",
+    "hq": {
+      "lat": 37.5121,
+      "lng": 127.059,
+      "city": "Seoul"
+    }
+  },
+  "actorNames": [
+    "DPRK RGB"
+  ],
+  "parties": [
     {
-      "date": "2016-05-01",
-      "event": "North Korea's Reconnaissance General Bureau breaches Interpark's servers via a spearphishing email targeting an employee."
+      "role": "victim",
+      "ref": "ORG-00261",
+      "name": "Interpark"
     },
     {
-      "date": "2016-05",
-      "event": "Attackers exfiltrate personal data on more than 10 million Interpark shoppers."
-    },
-    {
-      "date": "2016-07",
-      "event": "The attackers email Interpark executives demanding about 3 billion won (~US$2.66 million) in bitcoin; the company refuses to pay and alerts authorities."
-    },
-    {
-      "date": "2016-07-28",
-      "event": "South Korean police publicly attribute the attack to North Korea."
-    },
-    {
-      "date": "2016-12",
-      "event": "The Korea Communications Commission fines Interpark about 4.5 billion won for failing to protect customer data."
-    },
-    {
-      "date": "2020-11-01",
-      "event": "A Seoul court orders Interpark to compensate more than 2,400 customers about 100,000 won each."
+      "role": "actor",
+      "ref": "ACT-00020",
+      "name": "DPRK RGB"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "interpark-2016"
+  },
   "references": [
     "https://www.koreatimes.co.kr/southkorea/20160728/breaking-n-korea-behind-interparks-massive-customer-data-leak-police",
     "https://securityaffairs.com/49821/cyber-warfare-2/north-korea-hacked-interpark.html",
     "https://www.washingtontimes.com/news/2016/jul/28/north-korean-spies-accused-massive-data-breach-aff/",
     "https://www.databreaches.net/kr-court-orders-online-mall-to-compensate-2400-customers-for-data-leak/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "interpark-2016"
-  },
-  "veris": {
-    "action": [
-      "social"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Interpark customer data breach",
+      "summary": "South Korean police attributed a breach of online retailer Interpark — exposing the personal data of more than 10 million shoppers — to North Korea's intelligence agency, which used spearphishing and then demanded a multi-million-dollar bitcoin ransom.",
+      "body": "In **2016**, South Korean police made a striking attribution: the breach of major online retailer **Interpark**, which exposed the data of more than **10 million customers**, had been carried out by **North Korea's intelligence service** — and was followed by a multi-million-dollar **ransom demand**.\n\n## What happened\n\nAccording to South Korea's National Police Agency, North Korea's **Reconnaissance General Bureau** breached Interpark's network in **May 2016** using a **spearphishing email** aimed at a specific employee. The malicious attachment let the attackers plant malware and move laterally across Interpark's servers, ultimately reaching the customer database.\n\nThe intruders exfiltrated personal data on **more than 10 million shoppers**, including **names, email addresses, phone numbers, home addresses and other account details**.\n\n## The ransom twist\n\nWhat made the incident unusual was the **financial demand**. After stealing the data, the attackers emailed Interpark executives demanding roughly **3 billion won — about US$2.66 million — in bitcoin**, threatening to leak the records otherwise. Interpark **refused to pay** and reported the extortion to authorities. Investigators concluded the operation blended **state intelligence tradecraft with criminal monetisation**, consistent with North Korea's pattern of using cyber operations to raise hard currency.\n\n## Impact and aftermath\n\n- Over **10 million** Interpark customers had personal data exposed.\n- In **December 2016**, the **Korea Communications Commission** fined Interpark about **4.5 billion won** for failing to adequately protect customer information — among the largest such penalties in Korea at the time.\n- In **November 2020**, a **Seoul court** ordered Interpark to compensate more than **2,400 customers** roughly **100,000 won each** for the leak.\n\n## Why it matters\n\nThe Interpark breach is a defining example of **state-sponsored hacking fused with extortion**. It showed that a nation-state actor would target a commercial retailer not only for intelligence but for **direct financial gain via ransom** — foreshadowing the ransomware-and-extortion playbook later associated with North Korean groups such as Lazarus. For South Korea, it reinforced that consumer-facing companies are squarely in the firing line of geopolitical cyber conflict, and it strengthened the regulatory expectation that retailers invest seriously in anti-phishing defences and data protection.",
+      "timeline": [
+        {
+          "date": "2016-05-01",
+          "event": "North Korea's Reconnaissance General Bureau breaches Interpark's servers via a spearphishing email targeting an employee."
+        },
+        {
+          "date": "2016-05",
+          "event": "Attackers exfiltrate personal data on more than 10 million Interpark shoppers."
+        },
+        {
+          "date": "2016-07",
+          "event": "The attackers email Interpark executives demanding about 3 billion won (~US$2.66 million) in bitcoin; the company refuses to pay and alerts authorities."
+        },
+        {
+          "date": "2016-07-28",
+          "event": "South Korean police publicly attribute the attack to North Korea."
+        },
+        {
+          "date": "2016-12",
+          "event": "The Korea Communications Commission fines Interpark about 4.5 billion won for failing to protect customer data."
+        },
+        {
+          "date": "2020-11-01",
+          "event": "A Seoul court orders Interpark to compensate more than 2,400 customers about 100,000 won each."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Violation de données clients d'Interpark",
+      "summary": "La police sud-coréenne a attribué la violation du détaillant en ligne Interpark — exposant les données personnelles de plus de 10 millions d'acheteurs — à l'agence de renseignement nord-coréenne, qui a utilisé le harponnage avant d'exiger une rançon en bitcoins de plusieurs millions de dollars.",
+      "body": "En **2016**, la police sud-coréenne a procédé à une attribution frappante : la violation du grand détaillant en ligne **Interpark**, qui a exposé les données de plus de **10 millions de clients**, avait été menée par le **service de renseignement nord-coréen** — et fut suivie d'une **demande de rançon** de plusieurs millions de dollars.\n\n## Ce qui s'est passé\n\nSelon l'Agence nationale de police sud-coréenne, le **Reconnaissance General Bureau** nord-coréen a pénétré le réseau d'Interpark en **mai 2016** au moyen d'un **e-mail de harponnage** visant un employé précis. La pièce jointe malveillante a permis aux attaquants d'implanter un logiciel malveillant et de se déplacer latéralement à travers les serveurs d'Interpark, atteignant finalement la base de données clients.\n\nLes intrus ont exfiltré les données personnelles de **plus de 10 millions d'acheteurs**, dont les **noms, adresses e-mail, numéros de téléphone, adresses et autres détails de compte**.\n\n## Le rebondissement de la rançon\n\nCe qui a rendu l'incident inhabituel, c'est la **demande financière**. Après avoir volé les données, les attaquants ont écrit aux dirigeants d'Interpark pour exiger environ **3 milliards de wons — soit quelque 2,66 millions de dollars — en bitcoins**, menaçant sinon de divulguer les enregistrements. Interpark a **refusé de payer** et a signalé l'extorsion aux autorités. Les enquêteurs ont conclu que l'opération mêlait **savoir-faire du renseignement d'État et monétisation criminelle**, conformément à la pratique nord-coréenne consistant à utiliser les cyberopérations pour se procurer des devises.\n\n## Impact et conséquences\n\n- Plus de **10 millions** de clients d'Interpark ont vu leurs données personnelles exposées.\n- En **décembre 2016**, la **Korea Communications Commission** a infligé à Interpark une amende d'environ **4,5 milliards de wons** pour défaut de protection adéquate des informations clients — parmi les plus lourdes sanctions de ce type en Corée à l'époque.\n- En **novembre 2020**, un **tribunal de Séoul** a condamné Interpark à indemniser plus de **2 400 clients** à hauteur d'environ **100 000 wons chacun** pour la fuite.\n\n## Pourquoi c'est important\n\nLa violation d'Interpark est un exemple déterminant de **piratage commandité par un État fusionné avec l'extorsion**. Elle a montré qu'un acteur étatique pouvait viser un détaillant commercial non seulement pour le renseignement mais aussi pour un **gain financier direct par rançon** — préfigurant le schéma rançongiciel-et-extorsion ultérieurement associé à des groupes nord-coréens comme Lazarus. Pour la Corée du Sud, l'épisode a confirmé que les entreprises grand public sont en première ligne du conflit cybernétique géopolitique, et a renforcé l'attente réglementaire que les détaillants investissent sérieusement dans les défenses anti-hameçonnage et la protection des données.",
+      "timeline": [
+        {
+          "date": "2016-05-01",
+          "event": "Le Reconnaissance General Bureau nord-coréen pénètre les serveurs d'Interpark via un e-mail de harponnage ciblant un employé."
+        },
+        {
+          "date": "2016-05",
+          "event": "Les attaquants exfiltrent les données personnelles de plus de 10 millions d'acheteurs d'Interpark."
+        },
+        {
+          "date": "2016-07",
+          "event": "Les attaquants écrivent aux dirigeants d'Interpark pour exiger environ 3 milliards de wons (~2,66 millions de dollars) en bitcoins ; l'entreprise refuse de payer et alerte les autorités."
+        },
+        {
+          "date": "2016-07-28",
+          "event": "La police sud-coréenne attribue publiquement l'attaque à la Corée du Nord."
+        },
+        {
+          "date": "2016-12",
+          "event": "La Korea Communications Commission inflige à Interpark une amende d'environ 4,5 milliards de wons pour défaut de protection des données clients."
+        },
+        {
+          "date": "2020-11-01",
+          "event": "Un tribunal de Séoul condamne Interpark à indemniser plus de 2 400 clients à hauteur d'environ 100 000 wons chacun."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2016-05-01T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:25:57.252Z",
+  "updatedAt": "2026-11-28T10:30:30.425Z"
 }

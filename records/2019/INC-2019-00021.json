@@ -1,181 +1,155 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2019-00021",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2019-00021",
   "state": "published",
-  "lang": "en",
-  "title": "Norsk Hydro LockerGoga ransomware",
-  "summary": "Aluminium producer Norsk Hydro lost most of its global IT estate to the LockerGoga ransomware. Hydro publicly refused to pay, ran operations on paper for weeks, and set the editorial standard for transparent incident communication.",
-  "dates": {
-    "disclosed": "2019-03-19",
-    "occurred": "2018-12-01",
-    "confirmed": null,
-    "published": "2019-03-19T12:00:00.000Z",
-    "updated": "2026-11-30T20:58:58.286Z"
+  "source": {
+    "key": "cb:norsk-hydro-2019",
+    "hash": "04a5b9135961c3c8744fd6f888c332deda951621977e15973b2fdb559cfb894c"
   },
-  "claim": null,
+  "disclosedOn": "2019-03-19",
+  "occurredOn": "2018-12-01",
   "classification": {
-    "vector": "unknown",
+    "confidence": "confirmed",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "confirmed",
-    "actorType": "criminal",
-    "responseStatus": "contained"
+    "responseStatus": "contained",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2.1,
-    "base": 2.1,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 2.1,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 3
-      },
-      {
-        "party": "organisations",
-        "kind": "PRO",
-        "severity": 1
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U",
-      "CO": "7"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:L/OS:3/SB:N/SS:0/H:O-FUN3+O-PRO1/AS:C/AC:U/CO:7"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00522",
-    "name": "Norsk Hydro",
-    "slug": "norsk-hydro",
-    "sectors": [
-      "manufacturing",
-      "utilities"
-    ],
-    "naics": [
-      "31-33",
-      "22"
-    ],
-    "countries": [
-      "NO"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [],
-  "individuals": [],
-  "malware": [
-    {
-      "name": "LockerGoga",
-      "slug": "lockergoga",
-      "externalIds": {
-        "mitre": "S0372"
-      }
-    }
+  "sectors": [
+    "manufacturing",
+    "utilities"
   ],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
+  "countries": [
+    "NO"
+  ],
+  "tags": [
+    "ransomware",
+    "lockergoga",
+    "norsk-hydro",
+    "norway",
+    "manufacturing"
+  ],
+  "figures": {
     "lossUsd": 75000000,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
     "downtimeHours": 720
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:U/PS:U/OB:L/OS:3/SB:N/SS:0/H:O-FUN3+O-PRO1",
+  "victim": {
+    "name": "Norsk Hydro",
+    "hq": {
+      "lat": 59.9139,
+      "lng": 10.7522,
+      "city": "Oslo, Norway"
+    }
+  },
+  "parties": [
     {
-      "date": "2018-12",
-      "event": "LockerGoga operators establish initial access to Norsk Hydro via spearphishing of a Hydro employee in Norway. The phishing email contains a trojanized invoice attachment that drops a Cobalt Strike beacon."
+      "role": "victim",
+      "ref": "ORG-00522",
+      "name": "Norsk Hydro"
     },
     {
-      "date": "2018-12 / ",
-      "event": "Operators dwell on Hydro's network for approximately three months, harvesting credentials and mapping the environment. Domain admin obtained; Active Directory compromised."
-    },
-    {
-      "date": "2019-03-18",
-      "event": "LockerGoga deployment begins. The malware spreads via SMB and Active Directory, encrypting files on Windows endpoints and servers across Hydro's global IT estate."
-    },
-    {
-      "date": "2019-03-19",
-      "event": "Hydro's IT operations team in Oslo discovers the encryption underway. Hydro takes the unusual decision to disconnect all global IT systems immediately to halt spread."
-    },
-    {
-      "date": "2019-03-19",
-      "event": "Hydro publicly confirms the cyberattack via a televised press conference held in Hydro's lobby. CFO Eivind Kallevik speaks transparently about the impact and Hydro's intent not to pay."
-    },
-    {
-      "date": "2019-03-19",
-      "event": "Hydro operations switch to manual processes. Aluminium smelters in Norway continue producing on standby procedures; extrusion plants in Europe and North America revert to paper order processing."
-    },
-    {
-      "date": "2019-04 / ",
-      "event": "Hydro gradually restores IT systems plant by plant from offline backups. Insurance covers an estimated $3.6M; most of the cost is uninsured."
-    },
-    {
-      "date": "2019-06-22",
-      "event": "Hydro reports the total cost as approximately NOK 800M (~$75M USD) for the calendar year."
-    },
-    {
-      "date": "2025-09-09",
-      "event": "U.S. DOJ unseals indictment against Ukrainian national Volodymyr Tymoshchuk ('Deus') for the LockerGoga and MegaCortex operations; Tymoshchuk remains a fugitive."
+      "role": "malware",
+      "ref": "malware/lockergoga",
+      "name": "LockerGoga"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "norsk-hydro-2019"
+  },
   "references": [
     "https://www.hydro.com/en/media/news/2019/cyber-attack-on-hydro/",
     "https://www.bbc.com/news/business-48661152",
     "https://www.nrk.no/dokumentar/xl/her-er-historien-om-en-cyberkrise-i-norge-1.15212017"
   ],
-  "crosswalk": {
-    "cyberbreaches": "norsk-hydro-2019"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "Norsk Hydro LockerGoga ransomware",
+      "summary": "Aluminium producer Norsk Hydro lost most of its global IT estate to the LockerGoga ransomware. Hydro publicly refused to pay, ran operations on paper for weeks, and set the editorial standard for transparent incident communication.",
+      "body": "In the early hours of **19 March 2019**, **Norsk Hydro** — one of the world's largest aluminium producers, with operations in over 40 countries — discovered that the **LockerGoga** ransomware was encrypting its global IT estate. Within hours, Hydro had taken the **unusual decision to disconnect all global IT systems** to halt the spread, then held a **televised press conference in its Oslo headquarters lobby** to publicly explain what had happened and to commit to **not paying the ransom**.\n\nThe Hydro response became the **gold-standard editorial template for transparent ransomware communication**.\n\n## What happened\n\nLockerGoga operators entered Hydro's network in approximately **December 2018** via a **spearphishing email** with a trojanized invoice attachment that dropped a **Cobalt Strike beacon**. Over the following three months they:\n\n- Established persistence across Hydro's Active Directory environment.\n- Obtained **domain administrator credentials**.\n- Mapped Hydro's global IT estate spanning operations in **Norway, Germany, the Netherlands, the United States, Brazil, Australia, and 35+ other countries**.\n\nAt **23:30 CET on 18 March 2019**, the operators deployed LockerGoga. Unlike modern ransomware, LockerGoga had no \"double extortion\" component — no data exfiltration prior to encryption, no leak site. It was pure encryption-and-ransom, with a comparatively simple deployment via SMB shares and Active Directory.\n\nBy **06:00 CET on 19 March**, Hydro's overnight IT operations team in Oslo had detected the encryption underway. Hydro's response was unusually decisive:\n\n- **Immediate global IT disconnect**: all systems isolated from each other and from external networks within hours.\n- **Manual operations**: aluminium smelters continued production using standby manual procedures; extrusion plants and customer-facing operations reverted to paper.\n- **Public press conference within hours**: held in Hydro's Oslo lobby, broadcast on Norwegian national television, with CFO **Eivind Kallevik** speaking directly to the camera.\n\n## The transparent response\n\nKallevik's press conference established what subsequent ransomware-incident communications would aspire to:\n\n- **Direct acknowledgement** of the attack as ransomware, by name.\n- **Explicit statement** that Hydro would not pay.\n- **Concrete operational status**: which plants were affected, which were operating manually, what customers should expect.\n- **Daily public briefings** for the following weeks as recovery progressed.\n\nThe decision not to pay was made on day one and held through the recovery. Hydro's insurance covered approximately **NOK 30 million (~$3.6 million)** of the eventual cost — a small fraction of the total. Most of the cost was uninsured.\n\n## Operations on paper\n\nThe most-cited operational detail from the Hydro response was the **return to paper-based operations** at extrusion plants. Plant managers across Europe and North America:\n\n- Took customer orders by phone.\n- Tracked production using hand-written shift sheets.\n- Sent samples and quality data via courier rather than email.\n- Reverted to **pre-IT manufacturing procedures** that many older employees still remembered from their early careers.\n\nAluminium **smelting itself** continued without interruption — the smelting process operates on dedicated industrial-control systems that were not affected by the LockerGoga encryption, and the procedural manuals for full-manual operation had been preserved. The downstream extrusion and customer-facing operations were the disrupted layers.\n\n## Impact\n\n- **~22,000 employees** affected by IT downtime across 40+ countries.\n- **All-up cost** to Hydro for the calendar year: ~NOK 800 million (~$75 million USD).\n- **Insurance coverage**: ~$3.6 million (only a small share of the loss).\n- **No data exfiltrated or leaked** — LockerGoga did not have a data-leakage component, and no subsequent leak occurred.\n\n## Attribution\n\nLockerGoga's operators were not publicly attributed at the time of the Hydro attack. The same operation hit **Altran Technologies** (France), **Hexion**, and **Momentive** in early 2019, and was associated with the **MegaCortex** ransomware family that followed.\n\nIn **September 2025**, the U.S. DOJ unsealed an indictment against **Ukrainian national Volodymyr Tymoshchuk** (online persona \"Deus\") for the LockerGoga and MegaCortex operations. Tymoshchuk remains a fugitive in Russia per public reporting.\n\n## Why it matters\n\nNorsk Hydro is the **canonical case for transparent ransomware incident communication**. It established:\n\n- That **public refusal to pay** is operationally survivable, given strong leadership commitment and the operational maturity to revert to manual processes.\n- That **direct CFO/CEO press-conference communication** during the first day of an active incident is reputationally beneficial. Hydro's customer trust did not collapse; its share price recovered within weeks; the company's brand emerged enhanced rather than damaged.\n- That **legacy operational procedures matter**: Hydro could revert to paper because the procedures still existed and older employees still knew them. Organisations that have fully eliminated manual fallback procedures cannot replicate this response.\n- That **insurance coverage of ransomware events is structurally limited**. Hydro's $75M loss against $3.6M coverage is a representative ratio for early-2019 cyber policies and a key driver of subsequent insurance-market repricing.\n\nThe Hydro response is required reading in incident-communication training and is the most-cited positive example in the canon. Subsequent transparent responses by **Maersk (NotPetya)**, **HSE Ireland (Conti)**, **Royal Mail (LockBit)**, and **Medibank (REvil-affiliated)** all explicitly cited Hydro as their reference template.",
+      "timeline": [
+        {
+          "date": "2018-12",
+          "event": "LockerGoga operators establish initial access to Norsk Hydro via spearphishing of a Hydro employee in Norway. The phishing email contains a trojanized invoice attachment that drops a Cobalt Strike beacon."
+        },
+        {
+          "date": "2018-12 / ",
+          "event": "Operators dwell on Hydro's network for approximately three months, harvesting credentials and mapping the environment. Domain admin obtained; Active Directory compromised."
+        },
+        {
+          "date": "2019-03-18",
+          "event": "LockerGoga deployment begins. The malware spreads via SMB and Active Directory, encrypting files on Windows endpoints and servers across Hydro's global IT estate."
+        },
+        {
+          "date": "2019-03-19",
+          "event": "Hydro's IT operations team in Oslo discovers the encryption underway. Hydro takes the unusual decision to disconnect all global IT systems immediately to halt spread."
+        },
+        {
+          "date": "2019-03-19",
+          "event": "Hydro publicly confirms the cyberattack via a televised press conference held in Hydro's lobby. CFO Eivind Kallevik speaks transparently about the impact and Hydro's intent not to pay."
+        },
+        {
+          "date": "2019-03-19",
+          "event": "Hydro operations switch to manual processes. Aluminium smelters in Norway continue producing on standby procedures; extrusion plants in Europe and North America revert to paper order processing."
+        },
+        {
+          "date": "2019-04 / ",
+          "event": "Hydro gradually restores IT systems plant by plant from offline backups. Insurance covers an estimated $3.6M; most of the cost is uninsured."
+        },
+        {
+          "date": "2019-06-22",
+          "event": "Hydro reports the total cost as approximately NOK 800M (~$75M USD) for the calendar year."
+        },
+        {
+          "date": "2025-09-09",
+          "event": "U.S. DOJ unseals indictment against Ukrainian national Volodymyr Tymoshchuk ('Deus') for the LockerGoga and MegaCortex operations; Tymoshchuk remains a fugitive."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Rançongiciel LockerGoga contre Norsk Hydro",
+      "summary": "Le producteur d'aluminium Norsk Hydro a perdu la majeure partie de son parc informatique mondial à cause du rançongiciel LockerGoga. Hydro a publiquement refusé de payer, a fait fonctionner ses activités sur papier pendant des semaines et a établi la référence éditoriale en matière de communication transparente sur les incidents.",
+      "body": "Aux premières heures du **19 mars 2019**, **Norsk Hydro** — l'un des plus grands producteurs d'aluminium au monde, avec des activités dans plus de 40 pays — a découvert que le rançongiciel **LockerGoga** chiffrait son parc informatique mondial. En l'espace de quelques heures, Hydro a pris la **décision inhabituelle de déconnecter tous les systèmes informatiques mondiaux** pour stopper la propagation, puis a tenu une **conférence de presse télévisée dans le hall de son siège d'Oslo** pour expliquer publiquement ce qui s'était passé et s'engager à **ne pas payer la rançon**.\n\nLa réponse de Hydro est devenue le **modèle éditorial de référence en matière de communication transparente sur les rançongiciels**.\n\n## Ce qui s'est passé\n\nLes opérateurs de LockerGoga ont pénétré dans le réseau de Hydro vers **décembre 2018** via un **e-mail de spearphishing** contenant une pièce jointe de facture trojanisée qui a déposé une **balise Cobalt Strike**. Au cours des trois mois suivants, ils ont :\n\n- Établi une persistance dans l'environnement Active Directory de Hydro.\n- Obtenu des **identifiants d'administrateur de domaine**.\n- Cartographié le parc informatique mondial de Hydro couvrant des activités en **Norvège, Allemagne, aux Pays-Bas, aux États-Unis, au Brésil, en Australie et dans plus de 35 autres pays**.\n\nÀ **23 h 30 CET le 18 mars 2019**, les opérateurs ont déployé LockerGoga. Contrairement aux rançongiciels modernes, LockerGoga ne comportait aucun volet de « double extorsion » — pas d'exfiltration de données préalable au chiffrement, pas de site de fuite. Il s'agissait d'un pur chiffrement-et-rançon, avec un déploiement relativement simple via les partages SMB et Active Directory.\n\nÀ **06 h 00 CET le 19 mars**, l'équipe des opérations informatiques de nuit de Hydro à Oslo avait détecté le chiffrement en cours. La réponse de Hydro a été exceptionnellement décisive :\n\n- **Déconnexion informatique mondiale immédiate** : tous les systèmes isolés les uns des autres et des réseaux externes en quelques heures.\n- **Opérations manuelles** : les fonderies d'aluminium ont poursuivi leur production en recourant à des procédures manuelles de secours ; les usines d'extrusion et les opérations en contact avec la clientèle sont revenues au papier.\n- **Conférence de presse publique en quelques heures** : tenue dans le hall d'Oslo de Hydro, diffusée à la télévision nationale norvégienne, avec le directeur financier **Eivind Kallevik** s'adressant directement à la caméra.\n\n## La réponse transparente\n\nLa conférence de presse de Kallevik a établi ce que les communications ultérieures sur les incidents de rançongiciel aspireraient à atteindre :\n\n- **Reconnaissance directe** de l'attaque comme un rançongiciel, nommément désigné.\n- **Déclaration explicite** que Hydro ne paierait pas.\n- **État opérationnel concret** : quelles usines étaient affectées, lesquelles fonctionnaient manuellement, ce à quoi les clients devaient s'attendre.\n- **Briefings publics quotidiens** au cours des semaines suivantes au fur et à mesure de la progression du rétablissement.\n\nLa décision de ne pas payer a été prise dès le premier jour et maintenue tout au long du rétablissement. L'assurance de Hydro a couvert environ **30 millions de NOK (~3,6 millions de dollars)** du coût final — une faible fraction du total. L'essentiel du coût n'était pas assuré.\n\n## Des opérations sur papier\n\nLe détail opérationnel le plus cité de la réponse de Hydro a été le **retour à des opérations sur papier** dans les usines d'extrusion. Les responsables d'usine en Europe et en Amérique du Nord ont :\n\n- Pris les commandes des clients par téléphone.\n- Suivi la production à l'aide de feuilles de poste manuscrites.\n- Envoyé des échantillons et des données qualité par coursier plutôt que par e-mail.\n- Sont revenus à des **procédés de fabrication pré-informatiques** que de nombreux employés plus âgés se rappelaient encore de leurs débuts de carrière.\n\nLa **fonte de l'aluminium en elle-même** s'est poursuivie sans interruption — le procédé de fonte fonctionne sur des systèmes de contrôle industriel dédiés qui n'ont pas été affectés par le chiffrement de LockerGoga, et les manuels de procédures pour un fonctionnement entièrement manuel avaient été conservés. Ce sont les opérations en aval d'extrusion et en contact avec la clientèle qui ont constitué les couches perturbées.\n\n## Impact\n\n- **~22 000 employés** affectés par l'arrêt informatique dans plus de 40 pays.\n- **Coût total** pour Hydro sur l'année civile : ~800 millions de NOK (~75 millions de dollars US).\n- **Couverture d'assurance** : ~3,6 millions de dollars (une faible part seulement de la perte).\n- **Aucune donnée exfiltrée ni divulguée** — LockerGoga ne comportait pas de volet de fuite de données, et aucune fuite ultérieure n'a eu lieu.\n\n## Attribution\n\nLes opérateurs de LockerGoga n'ont pas été publiquement attribués au moment de l'attaque contre Hydro. La même opération a frappé **Altran Technologies** (France), **Hexion** et **Momentive** début 2019, et était associée à la famille de rançongiciels **MegaCortex** qui a suivi.\n\nEn **septembre 2025**, le DOJ américain a rendu public un acte d'accusation contre le **ressortissant ukrainien Volodymyr Tymoshchuk** (persona en ligne « Deus ») pour les opérations LockerGoga et MegaCortex. Tymoshchuk reste en fuite en Russie selon les informations rapportées.\n\n## Pourquoi c'est important\n\nNorsk Hydro est le **cas emblématique de la communication transparente sur un incident de rançongiciel**. Il a établi :\n\n- Qu'un **refus public de payer** est opérationnellement viable, à condition d'un engagement fort de la direction et de la maturité opérationnelle nécessaire pour revenir à des procédés manuels.\n- Qu'une **communication directe en conférence de presse par le directeur financier ou le PDG** pendant le premier jour d'un incident actif est bénéfique sur le plan réputationnel. La confiance des clients de Hydro ne s'est pas effondrée ; le cours de son action s'est rétabli en quelques semaines ; la marque de l'entreprise est ressortie renforcée plutôt que ternie.\n- Que les **procédures opérationnelles héritées comptent** : Hydro a pu revenir au papier parce que les procédures existaient toujours et que les employés plus âgés les connaissaient encore. Les organisations ayant entièrement éliminé les procédures de repli manuelles ne peuvent reproduire cette réponse.\n- Que la **couverture d'assurance des événements de rançongiciel est structurellement limitée**. La perte de 75 M$ de Hydro face à une couverture de 3,6 M$ est un ratio représentatif des polices cyber du début 2019 et un moteur clé de la revalorisation ultérieure du marché de l'assurance.\n\nLa réponse de Hydro fait partie des lectures incontournables des formations à la communication de crise et constitue l'exemple positif le plus cité du canon. Les réponses transparentes ultérieures de **Maersk (NotPetya)**, du **HSE Ireland (Conti)**, de **Royal Mail (LockBit)** et de **Medibank (affilié à REvil)** ont toutes explicitement cité Hydro comme leur modèle de référence.",
+      "timeline": [
+        {
+          "date": "2018-12",
+          "event": "Les opérateurs de LockerGoga établissent un accès initial à Norsk Hydro via le spearphishing d'un employé de Hydro en Norvège. L'e-mail de phishing contient une pièce jointe de facture trojanisée qui dépose une balise Cobalt Strike."
+        },
+        {
+          "date": "2018-12 / ",
+          "event": "Les opérateurs restent présents sur le réseau de Hydro pendant environ trois mois, collectant des identifiants et cartographiant l'environnement. Compte administrateur de domaine obtenu ; Active Directory compromis."
+        },
+        {
+          "date": "2019-03-18",
+          "event": "Le déploiement de LockerGoga commence. Le maliciel se propage via SMB et Active Directory, chiffrant les fichiers sur les endpoints et serveurs Windows à travers le parc informatique mondial de Hydro."
+        },
+        {
+          "date": "2019-03-19",
+          "event": "L'équipe des opérations informatiques de Hydro à Oslo découvre le chiffrement en cours. Hydro prend la décision inhabituelle de déconnecter immédiatement tous les systèmes informatiques mondiaux pour stopper la propagation."
+        },
+        {
+          "date": "2019-03-19",
+          "event": "Hydro confirme publiquement la cyberattaque lors d'une conférence de presse télévisée tenue dans le hall de Hydro. Le directeur financier Eivind Kallevik s'exprime avec transparence sur l'impact et sur l'intention de Hydro de ne pas payer."
+        },
+        {
+          "date": "2019-03-19",
+          "event": "Les activités de Hydro basculent vers des procédés manuels. Les fonderies d'aluminium en Norvège poursuivent leur production selon des procédures de secours ; les usines d'extrusion en Europe et en Amérique du Nord reviennent au traitement des commandes sur papier."
+        },
+        {
+          "date": "2019-04 / ",
+          "event": "Hydro restaure progressivement ses systèmes informatiques usine par usine à partir de sauvegardes hors ligne. L'assurance couvre environ 3,6 M$ ; l'essentiel du coût n'est pas assuré."
+        },
+        {
+          "date": "2019-06-22",
+          "event": "Hydro estime le coût total à environ 800 M NOK (~75 M$ US) pour l'année civile."
+        },
+        {
+          "date": "2025-09-09",
+          "event": "Le DOJ américain rend public un acte d'accusation contre le ressortissant ukrainien Volodymyr Tymoshchuk (« Deus ») pour les opérations LockerGoga et MegaCortex ; Tymoshchuk reste en fuite."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2019-03-19T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:00.604Z",
+  "updatedAt": "2026-11-30T20:58:58.286Z"
 }

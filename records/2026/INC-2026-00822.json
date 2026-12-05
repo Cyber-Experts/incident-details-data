@@ -1,155 +1,125 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00822",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00822",
   "state": "published",
-  "lang": "en",
-  "title": "World Triathlon data breach exposes athlete medical and personal data via Metabase flaw (2026)",
-  "summary": "World Triathlon disclosed that an attacker exploited a critical flaw in its Metabase reporting tool to copy databases holding athletes' personal details, hashed passwords and medical information.",
-  "dates": {
-    "disclosed": "2026-11-13",
-    "occurred": "2026-08-06",
-    "confirmed": null,
-    "published": "2026-11-13T12:00:00.000Z",
-    "updated": "2026-11-30T21:15:47.588Z"
+  "source": {
+    "key": "cb:world-triathlon-2026-11-13",
+    "hash": "60357938b108317d350629642f8b8bae566aa9b454420d14b3ecec66e4474113"
   },
-  "claim": null,
+  "disclosedOn": "2026-11-13",
+  "occurredOn": "2026-08-06",
   "classification": {
-    "vector": "vulnerability-exploit",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "unknown",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit",
     "responseStatus": "contained"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2.6,
-    "base": 2.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 2.1,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:3/OB:L/OS:U/SB:N/SS:0/H:P-PRI3/AS:C/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "special",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "other-services"
+  ],
+  "countries": [
+    "CH"
+  ],
+  "tags": [
+    "sports",
+    "data-breach",
+    "metabase",
+    "vulnerability-exploit",
+    "sql-injection",
+    "medical-data",
+    "switzerland"
+  ],
+  "rated": "PB:U/PS:3/OB:L/OS:U/SB:N/SS:0/H:P-PRI3",
   "victim": {
-    "id": "ORG-03552",
     "name": "World Triathlon",
-    "slug": "world-triathlon",
-    "sectors": [
-      "other-services"
-    ],
-    "naics": [
-      "81"
-    ],
-    "countries": [
-      "CH"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 46.5197,
+      "lng": 6.6323,
+      "city": "Lausanne"
+    }
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [
+  "parties": [
     {
+      "role": "victim",
+      "ref": "ORG-03552",
+      "name": "World Triathlon"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/metabase",
       "name": "Metabase",
-      "slug": "metabase"
+      "enriched": true
     }
   ],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [
-    "CVE-2026-72898"
-  ],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "cves": [
     {
-      "date": "2026-08-06",
-      "event": "Metabase discloses CVE-2026-72898, an unauthenticated SQL-injection flaw (CVSS 10.0) in its password-reset endpoint."
-    },
-    {
-      "date": "2026-11-06",
-      "event": "An attacker exploits the Metabase flaw and copies complete database tables from World Triathlon's reporting tool."
-    },
-    {
-      "date": "2026-11-07",
-      "event": "A post on a hacking forum offers the stolen data for download."
-    },
-    {
-      "date": "2026-11-08",
-      "event": "World Triathlon identifies the breach, shuts down the affected tool, resets passwords and signs out all users."
-    },
-    {
-      "date": "2026-11-13",
-      "event": "World Triathlon's memo disclosing the incident to national federations is dated, and notification to affected individuals begins."
+      "id": "CVE-2026-72898"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "world-triathlon-2026-11-13"
+  },
   "references": [
     "https://www.slowtwitch.com/triathlon/world-triathlon-data-breach-exposed-athlete-medical-information-and-more/",
     "https://the5krunner.com/2026/11/15/quick-read-world-triathlon-breach/",
     "https://www.triathlonireland.com/news/data-security-incident-at-world-triathlon/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "world-triathlon-2026-11-13"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "World Triathlon data breach exposes athlete medical and personal data via Metabase flaw (2026)",
+      "summary": "World Triathlon disclosed that an attacker exploited a critical flaw in its Metabase reporting tool to copy databases holding athletes' personal details, hashed passwords and medical information.",
+      "body": "On **13 November 2026**, **World Triathlon** — the Lausanne-based international governing body for triathlon and its related multisport disciplines — disclosed a data security incident in which an external party exploited a vulnerability in a third-party reporting tool to copy databases holding personal information on members, athletes, officials and staff. The organisation said it identified the breach on 8 November 2026 and shut the affected tool down the same day, after complete database tables had been copied on 6 November.\n\n## How the attack happened\n\nThe breach stemmed from World Triathlon's use of **Metabase**, a business-intelligence and reporting platform. Attackers exploited a security flaw in a self-hosted Metabase instance to reach the underlying databases. World Triathlon has not stated which version it ran or confirmed the exact vulnerability, but the compromise aligns with active exploitation of **CVE-2026-72898**, an unauthenticated SQL-injection flaw in Metabase's password-reset endpoint rated CVSS 10.0 and disclosed on 6 August 2026. Singapore's Cyber Security Agency had warned on 4 November that the flaw was being actively exploited against self-hosted instances.\n\n## What was exposed\n\nThe copied tables included names, email addresses and postal addresses — including the national-federation contact list — along with member, athlete and entrant records (contact details, country, federation, and entries and results history), technical-official and coach records, and confederation contact details. Critically, the data also included medical information that athletes provide for event medical delegates, such as allergies, illnesses and medication, and account passwords for the NF Portal and Entries platforms, which World Triathlon said were stored in hashed form. The body said no financial data was accessed and has not published a count of affected individuals.\n\n## Response and why it matters\n\nWorld Triathlon engaged an external cybersecurity firm for a forensic investigation, reset all NF Portal and Entries passwords, rotated database credentials, and reported the incident to Swiss police, the Swiss Federal Data Protection and Information Commissioner, and EU and UK data-protection authorities under GDPR. It also warned federations that fraudsters were already using lookalike email domains to request payments to new bank accounts, advising recipients to verify any transfer request by phone. The incident highlights how a single internet-exposed analytics tool can expose an entire sports ecosystem's sensitive data — including athletes' health details — and underscores the urgency of patching critical, actively exploited vulnerabilities in self-hosted software.",
+      "timeline": [
+        {
+          "date": "2026-08-06",
+          "event": "Metabase discloses CVE-2026-72898, an unauthenticated SQL-injection flaw (CVSS 10.0) in its password-reset endpoint."
+        },
+        {
+          "date": "2026-11-06",
+          "event": "An attacker exploits the Metabase flaw and copies complete database tables from World Triathlon's reporting tool."
+        },
+        {
+          "date": "2026-11-07",
+          "event": "A post on a hacking forum offers the stolen data for download."
+        },
+        {
+          "date": "2026-11-08",
+          "event": "World Triathlon identifies the breach, shuts down the affected tool, resets passwords and signs out all users."
+        },
+        {
+          "date": "2026-11-13",
+          "event": "World Triathlon's memo disclosing the incident to national federations is dated, and notification to affected individuals begins."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Une fuite de données chez World Triathlon expose les données médicales et personnelles d'athlètes via une faille Metabase (2026)",
+      "summary": "World Triathlon a révélé qu'un attaquant avait exploité une faille critique de son outil de reporting Metabase pour copier des bases contenant les coordonnées d'athlètes, des mots de passe hachés et des informations médicales.",
+      "body": "Le **13 novembre 2026**, **World Triathlon** — l'instance internationale de gouvernance du triathlon et de ses disciplines associées, basée à Lausanne — a révélé un incident de sécurité des données au cours duquel une partie externe a exploité une vulnérabilité dans un outil de reporting tiers pour copier des bases de données contenant des informations personnelles sur des membres, des athlètes, des officiels et du personnel. L'organisation a indiqué avoir identifié la fuite le 8 novembre 2026 et mis l'outil concerné hors service le jour même, après que des tables complètes eurent été copiées le 6 novembre.\n\n## Comment l'attaque s'est produite\n\nLa fuite découle de l'utilisation par World Triathlon de **Metabase**, une plateforme de business intelligence et de reporting. Les attaquants ont exploité une faille de sécurité dans une instance Metabase auto-hébergée pour atteindre les bases de données sous-jacentes. World Triathlon n'a pas précisé la version utilisée ni confirmé la vulnérabilité exacte, mais la compromission correspond à l'exploitation active de la **CVE-2026-72898**, une faille d'injection SQL non authentifiée dans le point de terminaison de réinitialisation de mot de passe de Metabase, notée CVSS 10.0 et divulguée le 6 août 2026. L'agence de cybersécurité de Singapour avait averti le 4 novembre que la faille était activement exploitée contre des instances auto-hébergées.\n\n## Ce qui a été exposé\n\nLes tables copiées comprenaient des noms, adresses e-mail et adresses postales — dont la liste de contacts des fédérations nationales — ainsi que des dossiers de membres, d'athlètes et d'inscrits (coordonnées, pays, fédération, historique d'inscriptions et de résultats), des dossiers d'officiels techniques et d'entraîneurs, et des coordonnées de confédérations. Fait important, les données incluaient aussi des informations médicales fournies par les athlètes aux délégués médicaux des épreuves, telles qu'allergies, maladies et traitements, de même que des mots de passe des plateformes NF Portal et Entries, que World Triathlon a indiqué être stockés sous forme hachée. L'instance a déclaré qu'aucune donnée financière n'avait été consultée et n'a pas publié de décompte des personnes concernées.\n\n## Réponse et enjeux\n\nWorld Triathlon a mandaté une société de cybersécurité externe pour une investigation forensique, réinitialisé tous les mots de passe de NF Portal et d'Entries, changé les identifiants des bases de données et signalé l'incident à la police suisse, au Préposé fédéral suisse à la protection des données et à la transparence, ainsi qu'aux autorités de protection des données de l'UE et du Royaume-Uni au titre du RGPD. L'organisation a également averti les fédérations que des fraudeurs utilisaient déjà des domaines de messagerie imitant les siens pour demander des paiements vers de nouveaux comptes bancaires, recommandant de vérifier toute demande de virement par téléphone. L'incident illustre comment un seul outil d'analyse exposé sur Internet peut dévoiler les données sensibles de tout un écosystème sportif — y compris les informations de santé des athlètes — et souligne l'urgence de corriger les vulnérabilités critiques activement exploitées dans les logiciels auto-hébergés.",
+      "timeline": [
+        {
+          "date": "2026-08-06",
+          "event": "Metabase révèle la CVE-2026-72898, une faille d'injection SQL non authentifiée (CVSS 10.0) dans son point de terminaison de réinitialisation de mot de passe."
+        },
+        {
+          "date": "2026-11-06",
+          "event": "Un attaquant exploite la faille Metabase et copie des tables complètes de la base de données de l'outil de reporting de World Triathlon."
+        },
+        {
+          "date": "2026-11-07",
+          "event": "Une publication sur un forum de pirates propose au téléchargement les données dérobées."
+        },
+        {
+          "date": "2026-11-08",
+          "event": "World Triathlon identifie la fuite, met l'outil concerné hors service, réinitialise les mots de passe et déconnecte tous les utilisateurs."
+        },
+        {
+          "date": "2026-11-13",
+          "event": "Le mémo de World Triathlon révélant l'incident aux fédérations nationales est daté, et la notification des personnes concernées commence."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-11-13T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:26.902Z",
+  "updatedAt": "2026-11-30T21:15:47.588Z"
 }

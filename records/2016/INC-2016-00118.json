@@ -1,163 +1,122 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2016-00118",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2016-00118",
   "state": "published",
-  "lang": "en",
-  "title": "Vietnam Airlines & airports hack (1937CN)",
-  "summary": "Hackers claiming the name 1937CN hijacked flight-information displays and PA systems at major Vietnamese airports with anti-Vietnam South China Sea messages, and leaked data on 411,000 Vietnam Airlines frequent flyers.",
-  "dates": {
-    "disclosed": "2016-07-29",
-    "occurred": "2016-07-12",
-    "confirmed": null,
-    "published": "2016-07-29T12:00:00.000Z",
-    "updated": "2026-11-30T20:58:48.532Z"
+  "source": {
+    "key": "cb:vietnam-airlines-2016:noi-bai-international-airport",
+    "hash": "a572bf37ca4512c3b66e2c767d4af482d1e0b3cb0493540ac306ac9fa4ac8e85"
   },
-  "claim": null,
+  "eventKey": "cb:vietnam-airlines-2016",
+  "disclosedOn": "2016-07-29",
+  "occurredOn": "2016-07-12",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "data-theft",
     "motive": "hacktivism",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "hacktivist",
-    "responseStatus": "resolved"
+    "responseStatus": "resolved",
+    "actorType": "hacktivist"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.1,
-    "base": 1.2,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:1/OB:L/OS:U/SB:U/SS:U/H:P-PRI1/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "basic",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "transportation"
+  ],
+  "countries": [
+    "VN"
+  ],
+  "tags": [
+    "hacktivism",
+    "defacement",
+    "aviation",
+    "south-china-sea",
+    "1937cn"
+  ],
   "victim": {
-    "id": "ORG-03796",
     "name": "Noi Bai International Airport",
-    "slug": "noi-bai-international-airport",
-    "sectors": [
-      "transportation"
-    ],
-    "naics": [
-      "48-49"
-    ],
-    "countries": [
-      "VN"
-    ],
-    "sameEvent": [
-      "INC-2016-00071",
-      "INC-2016-00119"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 21.0285,
+      "lng": 105.8542,
+      "city": "Hanoi"
+    }
   },
-  "actors": [
+  "actorNames": [
+    "1937CN"
+  ],
+  "parties": [
     {
-      "id": "ACT-00285",
-      "name": "1937CN",
-      "slug": "1937cn",
-      "externalIds": {
-        "misp": "391573c5-9c21-4984-b6b8-97d42623d6cc",
-        "malpedia": "1937CN"
-      }
+      "role": "victim",
+      "ref": "ORG-03796",
+      "name": "Noi Bai International Airport"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00285",
+      "name": "1937CN"
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "vietnam-airlines-2016"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2016-07-12",
-      "event": "An international tribunal in The Hague rules against China's South China Sea territorial claims."
-    },
-    {
-      "date": "2016-07-29",
-      "event": "Attackers hijack flight-display screens and PA systems at Noi Bai and Tan Son Nhat airports with anti-Vietnam messages."
-    },
-    {
-      "date": "2016-07-29",
-      "event": "Vietnam Airlines' website is defaced and data on 411,000 Golden Lotus frequent flyers is leaked online."
-    },
-    {
-      "date": "2016-07-29",
-      "event": "Airport staff revert to manual check-in; roughly 100 flights are delayed, affecting about 2,000 passengers."
-    },
-    {
-      "date": "2016-07-30",
-      "event": "Vietnam Airlines urges frequent flyers to change their passwords and begins system restoration."
-    }
-  ],
   "references": [
     "https://en.wikipedia.org/wiki/Vietnamese_airports_hackings",
     "https://www.altexsoft.com/travel-industry-news/vietnam-airlines-breach-adds-to-rising-airline-cyberattacks/",
     "https://www.reuters.com/article/us-vietnam-cyberattack-idUSKCN1090F8",
     "https://www.bbc.com/news/world-asia-36927674"
   ],
-  "crosswalk": {
-    "cyberbreaches": "vietnam-airlines-2016"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Ideology"
+  "texts": {
+    "en": {
+      "title": "Vietnam Airlines & airports hack (1937CN)",
+      "summary": "Hackers claiming the name 1937CN hijacked flight-information displays and PA systems at major Vietnamese airports with anti-Vietnam South China Sea messages, and leaked data on 411,000 Vietnam Airlines frequent flyers.",
+      "body": "On **29 July 2016**, attackers claiming the banner of the Chinese hacker collective **1937CN** carried out one of Southeast Asia's most dramatic **hacktivist** operations: they seized control of **flight-information displays and public-address systems** at Vietnam's busiest airports, broadcast anti-Vietnam propaganda over the **South China Sea** dispute, and leaked the records of **411,000 Vietnam Airlines frequent flyers**.\n\n## What happened\n\nThe attack struck during the evening rush at **Noi Bai International Airport** (Hanoi) and **Tan Son Nhat International Airport** (Ho Chi Minh City), with other airports including Da Nang and Phu Quoc also reportedly affected. The hackers:\n\n- **Defaced flight-information screens** with derogatory messages against Vietnam and the Philippines over their territorial dispute with China.\n- **Hijacked airport PA / speaker systems** at Noi Bai to broadcast the same messaging.\n- **Defaced the Vietnam Airlines website**, redirecting it and posting hostile content.\n\nCheck-in systems were infected with malware and taken offline, forcing staff to **process passengers manually** with handwritten boarding documents and handheld speakers. Roughly **100 flights were delayed**, affecting about **2,000 passengers**.\n\n## The data leak\n\nAlongside the disruption, the attackers **published a database of 411,000 members** of Vietnam Airlines' **Golden Lotus** frequent-flyer program. The leaked file included member names and account credentials. Vietnam Airlines urged all Golden Lotus members to **change their passwords** immediately.\n\n## Political context\n\nThe timing was unmistakably political. The attack came just **17 days after the Permanent Court of Arbitration in The Hague ruled against China's claims** in the South China Sea on 12 July 2016 — a ruling Beijing rejected. The hackers used the compromised systems as a propaganda platform, framing the operation as retaliation in the maritime dispute.\n\n## Attribution\n\nThe operation was claimed under the name **1937CN**, a well-known Chinese hacktivist group. However, **attribution remains disputed**: the group's involvement was a claim rather than a confirmed finding, and security analysts have cautioned against assuming direct state sponsorship. The named group denied direct responsibility in some reports, a common pattern in politically charged regional incidents.\n\n## Why it matters\n\nThe 2016 incident was a landmark for **aviation cybersecurity in Asia**, showing how an attack could fuse **physical-world disruption** (departure boards, PA systems, manual check-in) with a **mass data leak** in a single politically motivated operation. It pushed Vietnamese authorities to harden critical-infrastructure defenses and remains a reference case for **hacktivism targeting transport hubs** to maximize visibility and public impact.",
+      "timeline": [
+        {
+          "date": "2016-07-12",
+          "event": "An international tribunal in The Hague rules against China's South China Sea territorial claims."
+        },
+        {
+          "date": "2016-07-29",
+          "event": "Attackers hijack flight-display screens and PA systems at Noi Bai and Tan Son Nhat airports with anti-Vietnam messages."
+        },
+        {
+          "date": "2016-07-29",
+          "event": "Vietnam Airlines' website is defaced and data on 411,000 Golden Lotus frequent flyers is leaked online."
+        },
+        {
+          "date": "2016-07-29",
+          "event": "Airport staff revert to manual check-in; roughly 100 flights are delayed, affecting about 2,000 passengers."
+        },
+        {
+          "date": "2016-07-30",
+          "event": "Vietnam Airlines urges frequent flyers to change their passwords and begins system restoration."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Piratage de Vietnam Airlines et des aéroports (1937CN)",
+      "summary": "Des pirates revendiquant le nom 1937CN ont détourné les écrans d'information des vols et les systèmes de sonorisation des principaux aéroports vietnamiens avec des messages anti-Vietnam sur la mer de Chine méridionale, et divulgué les données de 411 000 grands voyageurs de Vietnam Airlines.",
+      "body": "Le **29 juillet 2016**, des attaquants revendiquant la bannière du collectif de pirates chinois **1937CN** ont mené l'une des opérations **hacktivistes** les plus spectaculaires d'Asie du Sud-Est : ils ont pris le contrôle des **écrans d'information des vols et des systèmes de sonorisation** des aéroports les plus fréquentés du Vietnam, diffusé de la propagande anti-Vietnam au sujet du conflit en **mer de Chine méridionale**, et divulgué les dossiers de **411 000 grands voyageurs de Vietnam Airlines**.\n\n## Ce qui s'est passé\n\nL'attaque a frappé pendant l'heure de pointe du soir à l'**aéroport international de Noi Bai** (Hanoï) et à l'**aéroport international de Tan Son Nhat** (Hô Chi Minh-Ville), d'autres aéroports dont Da Nang et Phu Quoc étant également touchés selon les rapports. Les pirates ont :\n\n- **Défiguré les écrans d'information des vols** avec des messages injurieux contre le Vietnam et les Philippines au sujet de leur différend territorial avec la Chine.\n- **Détourné les systèmes de sonorisation / haut-parleurs** de l'aéroport de Noi Bai pour diffuser le même message.\n- **Défiguré le site web de Vietnam Airlines**, le redirigeant et y publiant un contenu hostile.\n\nLes systèmes d'enregistrement ont été infectés par un logiciel malveillant et mis hors ligne, contraignant le personnel à **traiter les passagers manuellement** avec des documents d'embarquement manuscrits et des haut-parleurs portatifs. Environ **100 vols ont été retardés**, touchant près de **2 000 passagers**.\n\n## La fuite de données\n\nParallèlement à la perturbation, les attaquants ont **publié une base de données de 411 000 membres** du programme de fidélité **Golden Lotus** de Vietnam Airlines. Le fichier divulgué comprenait les noms des membres et leurs identifiants de connexion. Vietnam Airlines a exhorté tous les membres Golden Lotus à **changer immédiatement leur mot de passe**.\n\n## Contexte politique\n\nLe calendrier était indéniablement politique. L'attaque est survenue à peine **17 jours après la décision de la Cour permanente d'arbitrage de La Haye contre les revendications de la Chine** en mer de Chine méridionale, le 12 juillet 2016 — une décision que Pékin a rejetée. Les pirates ont utilisé les systèmes compromis comme tribune de propagande, présentant l'opération comme des représailles dans le différend maritime.\n\n## Attribution\n\nL'opération a été revendiquée sous le nom de **1937CN**, un groupe hacktiviste chinois bien connu. Cependant, l'**attribution reste contestée** : l'implication du groupe relevait d'une revendication plutôt que d'une conclusion confirmée, et les analystes en sécurité ont mis en garde contre l'hypothèse d'un parrainage étatique direct. Le groupe nommé a nié toute responsabilité directe dans certains rapports, un schéma courant dans les incidents régionaux à forte charge politique.\n\n## Pourquoi c'est important\n\nL'incident de 2016 a marqué un tournant pour la **cybersécurité aéronautique en Asie**, montrant comment une attaque pouvait fusionner une **perturbation du monde physique** (tableaux des départs, systèmes de sonorisation, enregistrement manuel) avec une **fuite massive de données** au sein d'une seule opération à motivation politique. Il a poussé les autorités vietnamiennes à renforcer la défense des infrastructures critiques et reste une affaire de référence pour le **hacktivisme visant les pôles de transport** afin de maximiser la visibilité et l'impact public.",
+      "timeline": [
+        {
+          "date": "2016-07-12",
+          "event": "Un tribunal international de La Haye rend une décision contre les revendications territoriales de la Chine en mer de Chine méridionale."
+        },
+        {
+          "date": "2016-07-29",
+          "event": "Les attaquants détournent les écrans d'affichage des vols et les systèmes de sonorisation des aéroports de Noi Bai et Tan Son Nhat avec des messages anti-Vietnam."
+        },
+        {
+          "date": "2016-07-29",
+          "event": "Le site web de Vietnam Airlines est défiguré et les données de 411 000 grands voyageurs Golden Lotus sont divulguées en ligne."
+        },
+        {
+          "date": "2016-07-29",
+          "event": "Le personnel des aéroports revient à l'enregistrement manuel ; environ 100 vols sont retardés, touchant près de 2 000 passagers."
+        },
+        {
+          "date": "2016-07-30",
+          "event": "Vietnam Airlines exhorte les grands voyageurs à changer leur mot de passe et entame la restauration des systèmes."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2016-07-29T12:00:00.000Z",
+  "createdAt": "2026-11-28T07:11:26.043Z",
+  "updatedAt": "2026-11-30T20:58:48.532Z"
 }

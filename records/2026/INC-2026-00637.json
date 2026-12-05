@@ -1,130 +1,57 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00637",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00637",
   "state": "published",
-  "lang": "en",
-  "title": "Ernst & Young discloses data breach after intruders steal client tax records from a third-party support platform",
-  "summary": "Ernst & Young is notifying clients after intruders broke into an external IT support platform and downloaded documents containing tax-filing and financial data, including Social Security numbers.",
-  "dates": {
-    "disclosed": "2026-07-15",
-    "occurred": "2026-03-28",
-    "confirmed": "2026-07-15",
-    "published": "2026-07-15T12:00:00.000Z",
-    "updated": "2026-11-28T02:59:02.382Z"
+  "source": {
+    "key": "cb:ernst-young-2026-07-15",
+    "hash": "d0d0f8b624d61574bd5a16b2356bad117987662c72c863dfc77246e05b46a773"
   },
-  "claim": null,
+  "disclosedOn": "2026-07-15",
+  "occurredOn": "2026-03-28",
+  "confirmedOn": "2026-07-15",
+  "claim": {
+    "victimResponse": "confirmed",
+    "responseOn": "2026-07-15",
+    "responseSource": "https://oag.ca.gov/privacy/databreach/list",
+    "checkedOn": "2026-11-28"
+  },
   "classification": {
-    "vector": "unknown",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "unknown",
+    "impact": "data-theft",
     "responseStatus": "contained"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2.6,
-    "base": 2.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 2.1,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      },
-      {
-        "party": "organisations",
-        "kind": "TRU",
-        "severity": 1
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:3/OB:L/OS:1/SB:N/SS:0/H:P-PRI3+O-TRU1/AS:C/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "financial",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "data-breach",
+    "supply-chain",
+    "big-four",
+    "accounting",
+    "tax-data",
+    "third-party-breach"
+  ],
+  "rated": "PB:U/PS:3/OB:L/OS:1/SB:N/SS:0/H:P-PRI3+O-TRU1",
   "victim": {
-    "id": "ORG-03373",
     "name": "Ernst & Young",
-    "slug": "ernst-and-young",
-    "sectors": [
-      "finance"
-    ],
-    "naics": [
-      "52"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 40.7529,
+      "lng": -74.002,
+      "city": "New York City"
+    }
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "parties": [
     {
-      "date": "2026-03-28",
-      "event": "An unauthorized third party begins accessing the external IT support-ticket platform used by EY's technology staff."
-    },
-    {
-      "date": "2026-04-12",
-      "event": "The unauthorized access ends; the intruder had downloaded documents relating to a number of EY clients."
-    },
-    {
-      "date": "2026-04-23",
-      "event": "EY detects anomalous activity on its networks and launches an investigation with outside cybersecurity experts."
-    },
-    {
-      "date": "2026-07-15",
-      "event": "EY files data-breach notifications with the California and Vermont Attorneys General and begins notifying affected clients, offering 24 months of Experian identity monitoring."
+      "role": "victim",
+      "ref": "ORG-03373",
+      "name": "Ernst & Young"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "ernst-young-2026-07-15"
+  },
   "references": [
     "https://www.bleepingcomputer.com/news/security/ernst-and-young-discloses-data-breach-after-support-system-hack/",
     "https://securityaffairs.com/195550/data-breach/ernst-young-ey-investigates-data-breach-involving-third-party-support-tickets.html",
@@ -133,20 +60,55 @@
     "https://www.classaction.org/data-breach-lawsuits/ernst-and-young-july-2026",
     "https://oag.ca.gov/privacy/databreach/list"
   ],
-  "crosswalk": {
-    "cyberbreaches": "ernst-young-2026-07-15"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Ernst & Young discloses data breach after intruders steal client tax records from a third-party support platform",
+      "summary": "Ernst & Young is notifying clients after intruders broke into an external IT support platform and downloaded documents containing tax-filing and financial data, including Social Security numbers.",
+      "body": "On **15 July 2026**, **Ernst & Young** — one of the Big Four accounting, audit and tax-advisory firms — began notifying clients that an **unauthorized third party had broken into an external support-ticket platform** used by its IT personnel and downloaded documents containing sensitive client data. The compromise did not touch EY's core network directly; instead, attackers reached the firm's data through a **third-party software platform** that its technology teams relied on to manage support requests.\n\nAccording to breach notifications filed with the **California and Vermont Attorneys General**, the intruder accessed the platform between **28 March and 12 April 2026** and exfiltrated documents pertaining to a number of EY clients. EY says it **detected anomalous activity on 23 April 2026** and immediately launched an investigation with the help of outside cybersecurity experts, which confirmed both the access window and that documents had been downloaded.\n\n## What was exposed\n\nThe compromised documents contained **personal and financial information contained in, or used to prepare, tax filings**. The separate filing with the Vermont Attorney General's office indicated that the exposure may have included **Social Security numbers, financial account codes, and credit or debit account information**, as well as data tied to individuals' investment holdings with EY's institutional clients. EY said it had **no current evidence of misuse** of the exposed data, nor any indication that specific individuals had been deliberately targeted.\n\nTo mitigate the risk, the firm is offering affected clients **24 months of identity-monitoring and restoration services through Experian**, urging recipients to enrol by **31 October 2026**.\n\n## A third-party breach with Big Four reach\n\nThe incident is notable less for its technical sophistication than for its blast radius: EY sits at the centre of the financial and tax affairs of large institutional clients, so a breach of the documents it holds carries downstream exposure for those clients' customers and investors. As of the initial disclosures, **no ransomware or data-extortion group had claimed responsibility** for the attack, and EY had not published a figure for the total number of individuals affected. With the intrusion contained, the access window closed, and remediation and client notification under way, the incident's status was best characterised as **contained** — though the full scope of downstream impact remained under assessment, and at least one class-action law firm had already signalled potential litigation.",
+      "timeline": [
+        {
+          "date": "2026-03-28",
+          "event": "An unauthorized third party begins accessing the external IT support-ticket platform used by EY's technology staff."
+        },
+        {
+          "date": "2026-04-12",
+          "event": "The unauthorized access ends; the intruder had downloaded documents relating to a number of EY clients."
+        },
+        {
+          "date": "2026-04-23",
+          "event": "EY detects anomalous activity on its networks and launches an investigation with outside cybersecurity experts."
+        },
+        {
+          "date": "2026-07-15",
+          "event": "EY files data-breach notifications with the California and Vermont Attorneys General and begins notifying affected clients, offering 24 months of Experian identity monitoring."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Ernst & Young révèle une fuite de données après le vol de dossiers fiscaux de clients sur une plateforme de support tierce",
+      "summary": "Ernst & Young notifie ses clients après le vol de documents fiscaux et financiers, dont des numéros de sécurité sociale, lors de l'intrusion d'un tiers dans une plateforme externe de support.",
+      "body": "Le **15 juillet 2026**, **Ernst & Young** — l'un des « Big Four » de l'audit, de la comptabilité et du conseil fiscal — a commencé à notifier ses clients qu'un **tiers non autorisé s'était introduit dans une plateforme externe de tickets de support** utilisée par son personnel informatique et avait téléchargé des documents contenant des données clients sensibles. La compromission n'a pas touché directement le réseau central d'EY ; les attaquants ont atteint les données du cabinet via une **plateforme logicielle tierce** sur laquelle ses équipes techniques s'appuyaient pour gérer les demandes de support.\n\nSelon les notifications déposées auprès des **procureurs généraux de Californie et du Vermont**, l'intrus a accédé à la plateforme entre le **28 mars et le 12 avril 2026** et a exfiltré des documents concernant plusieurs clients d'EY. EY indique avoir **détecté une activité anormale le 23 avril 2026** et avoir immédiatement lancé une enquête avec l'aide d'experts externes en cybersécurité, qui a confirmé à la fois la fenêtre d'accès et le fait que des documents avaient été téléchargés.\n\n## Ce qui a été exposé\n\nLes documents compromis contenaient des **informations personnelles et financières figurant dans les déclarations fiscales, ou servant à les préparer**. Le dépôt distinct auprès du procureur général du Vermont indiquait que l'exposition pouvait inclure des **numéros de sécurité sociale, des codes de comptes financiers ainsi que des informations de cartes de crédit ou de débit**, de même que des données liées aux placements des particuliers auprès des clients institutionnels d'EY. EY a déclaré n'avoir **aucune preuve actuelle d'utilisation abusive** des données exposées, ni d'indication que des personnes précises auraient été délibérément ciblées.\n\nPour limiter le risque, le cabinet propose aux clients concernés **24 mois de services de surveillance et de restauration d'identité via Experian**, en invitant les destinataires à s'inscrire avant le **31 octobre 2026**.\n\n## Une fuite via un tiers, à la portée d'un Big Four\n\nL'incident est remarquable moins par sa sophistication technique que par son rayon d'action : EY se trouve au cœur des affaires fiscales et financières de grands clients institutionnels, de sorte qu'une fuite des documents qu'il détient entraîne une exposition en cascade pour les clients et investisseurs de ces derniers. Au moment des premières divulgations, **aucun groupe de rançongiciel ou d'extorsion n'avait revendiqué** l'attaque, et EY n'avait pas publié de chiffre sur le nombre total de personnes touchées. L'intrusion étant contenue, la fenêtre d'accès close et les opérations de remédiation et de notification en cours, le statut de l'incident était qualifié de **contenu** — même si l'ampleur complète des répercussions en aval restait à évaluer, et qu'au moins un cabinet spécialisé dans les actions collectives avait déjà évoqué de possibles poursuites.",
+      "timeline": [
+        {
+          "date": "2026-03-28",
+          "event": "Un tiers non autorisé commence à accéder à la plateforme externe de tickets de support utilisée par les équipes informatiques d'EY."
+        },
+        {
+          "date": "2026-04-12",
+          "event": "L'accès non autorisé prend fin ; l'intrus avait téléchargé des documents relatifs à plusieurs clients d'EY."
+        },
+        {
+          "date": "2026-04-23",
+          "event": "EY détecte une activité anormale sur ses réseaux et lance une enquête avec des experts externes en cybersécurité."
+        },
+        {
+          "date": "2026-07-15",
+          "event": "EY dépose des notifications de fuite de données auprès des procureurs généraux de Californie et du Vermont et commence à notifier les clients concernés, en offrant 24 mois de surveillance d'identité via Experian."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-07-15T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:21.372Z",
+  "updatedAt": "2026-11-28T02:59:02.382Z"
 }

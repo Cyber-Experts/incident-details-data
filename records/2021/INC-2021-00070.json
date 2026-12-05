@@ -1,157 +1,116 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2021-00070",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2021-00070",
   "state": "published",
-  "lang": "en",
-  "title": "Comparis ransomware attack",
-  "summary": "Swiss price-comparison portal Comparis was knocked offline by ransomware and faced a roughly $400,000 demand; investigators later found attackers had accessed some internal customer data.",
-  "dates": {
-    "disclosed": "2021-07-07",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2021-07-07T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:07.534Z"
+  "source": {
+    "key": "cb:comparis-2021",
+    "hash": "2ceb71fb87ce19e6b87a82670c6369d2bb3a24e6ca56bb012fb35ed786f06188"
   },
-  "claim": null,
+  "disclosedOn": "2021-07-07",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "criminal",
-    "responseStatus": "resolved"
+    "responseStatus": "resolved",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.7,
-    "base": 1.9,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 1.4,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      },
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 2
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:1/OB:L/OS:2/SB:U/SS:U/H:P-PRI1+O-FUN2/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00776",
-    "name": "Comparis",
-    "slug": "comparis",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "CH"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-01301",
-      "name": "Grief",
-      "slug": "grief"
-    }
+  "sectors": [
+    "information"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
+  "countries": [
+    "CH"
+  ],
+  "tags": [
+    "ransomware",
+    "grief",
+    "data-breach",
+    "price-comparison",
+    "switzerland"
+  ],
+  "figures": {
     "ransomDemandedUsd": 400000,
-    "ransomPaidUsd": null,
     "downtimeHours": 48
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "victim": {
+    "name": "Comparis",
+    "hq": {
+      "lat": 47.3769,
+      "lng": 8.5417,
+      "city": "Zurich"
+    }
+  },
+  "actorNames": [
+    "Grief"
+  ],
+  "parties": [
     {
-      "date": "2021-07-07",
-      "event": "Ransomware hits Comparis, beginning to take down the comparison portal."
+      "role": "victim",
+      "ref": "ORG-00776",
+      "name": "Comparis"
     },
     {
-      "date": "2021-07-08",
-      "event": "The Comparis website is fully offline; attackers demand around $400,000 (CHF 370,000) in cryptocurrency."
-    },
-    {
-      "date": "2021-07-09",
-      "event": "Comparis restores its website; the company states no ransom was paid."
-    },
-    {
-      "date": "2021-07-15",
-      "event": "Zurich cantonal police confirm forensic analysis showed attackers accessed certain internal customer data."
+      "role": "actor",
+      "ref": "ACT-01301",
+      "name": "Grief"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "comparis-2021"
+  },
   "references": [
     "https://www.swissinfo.ch/eng/sci-tech/ransomware-attackers-demand--400-000-from-swiss-website/46770612",
     "https://www.swissinfo.ch/eng/sci-tech/ransomware-attack-at-comparis-resulted-in-data-breach/46789448",
     "https://www.swissinfo.ch/eng/business/more-swiss-firms-facing-cyber-attacks-and-ransom-demands/47009868",
     "https://www.cyberlands.io/topsecuritybreachesswitzerland"
   ],
-  "crosswalk": {
-    "cyberbreaches": "comparis-2021"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "Comparis ransomware attack",
+      "summary": "Swiss price-comparison portal Comparis was knocked offline by ransomware and faced a roughly $400,000 demand; investigators later found attackers had accessed some internal customer data.",
+      "body": "In **July 2021**, **Comparis** — one of Switzerland's most-visited consumer websites, an insurance and price-comparison portal drawing some 80 million visits a year — was knocked offline by a ransomware attack. The attackers demanded roughly **US$400,000 (CHF 370,000)**, and a follow-up police investigation found they had accessed some of the company's internal customer data.\n\n## What happened\n\nThe attack began around **7 July 2021** and by the following day had taken the Comparis website fully **offline**. The attackers encrypted systems and demanded a ransom of approximately **CHF 370,000** in cryptocurrency. Comparis declined to pay and restored its website within about **48 hours**, by **9 July**.\n\nThe intrusion was attributed to **\"Grief,\"** a ransomware operation widely linked to the **Nefilim** family and the Russia-based **Evil Corp** cybercrime group. A week after the attack, **Zurich cantonal police** reported that detailed forensic analysis had shown the perpetrators **accessed certain internal customer data** — turning an initially service-disruption event into a confirmed data breach.\n\n## Impact\n\n- The Comparis website was **offline for roughly two days**, interrupting one of Switzerland's busiest consumer platforms.\n- Attackers demanded approximately **US$400,000 / CHF 370,000**; **no ransom was paid**.\n- Police confirmed the attackers had **accessed internal customer data**, though Comparis maintained that the exposure was limited.\n\n## Response\n\nComparis worked with the **Zurich cantonal police** and external security specialists to investigate and restore operations. The company emphasised it had refused the ransom demand and rebuilt affected systems from clean backups. Swiss authorities used the incident to renew warnings to domestic businesses about the rising tempo of ransomware and extortion campaigns targeting Swiss firms in 2021.\n\n## Why it matters\n\nThe Comparis attack was an early, high-visibility example of ransomware hitting a **mainstream Swiss consumer brand**, demonstrating that even well-resourced private companies serving millions of users were squarely in the crosshairs of extortion gangs. Its attribution to the **Grief/Nefilim** operation — part of the Evil Corp ecosystem subject to U.S. sanctions — also highlighted the legal peril of paying ransoms to sanctioned actors, reinforcing the \"do not pay\" posture that Comparis and later Swiss victims such as Xplain and Swissport would adopt.",
+      "timeline": [
+        {
+          "date": "2021-07-07",
+          "event": "Ransomware hits Comparis, beginning to take down the comparison portal."
+        },
+        {
+          "date": "2021-07-08",
+          "event": "The Comparis website is fully offline; attackers demand around $400,000 (CHF 370,000) in cryptocurrency."
+        },
+        {
+          "date": "2021-07-09",
+          "event": "Comparis restores its website; the company states no ransom was paid."
+        },
+        {
+          "date": "2021-07-15",
+          "event": "Zurich cantonal police confirm forensic analysis showed attackers accessed certain internal customer data."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Comparis",
+      "summary": "Le portail suisse de comparaison de prix Comparis a été mis hors ligne par un rançongiciel et a fait face à une demande d'environ 400 000 dollars ; les enquêteurs ont ensuite constaté que les attaquants avaient accédé à certaines données internes de clients.",
+      "body": "En **juillet 2021**, **Comparis** — l'un des sites web grand public les plus visités de Suisse, un portail de comparaison d'assurances et de prix attirant quelque 80 millions de visites par an — a été mis hors ligne par une attaque par rançongiciel. Les attaquants ont exigé environ **400 000 dollars américains (370 000 CHF)**, et une enquête policière de suivi a établi qu'ils avaient accédé à certaines données internes de clients de l'entreprise.\n\n## Ce qui s'est passé\n\nL'attaque a débuté vers le **7 juillet 2021** et, dès le lendemain, avait mis le site web de Comparis totalement **hors ligne**. Les attaquants ont chiffré les systèmes et exigé une rançon d'environ **370 000 CHF** en cryptomonnaie. Comparis a refusé de payer et a rétabli son site web en environ **48 heures**, le **9 juillet**.\n\nL'intrusion a été attribuée à **« Grief »**, une opération de rançongiciel largement reliée à la famille **Nefilim** et au groupe cybercriminel russe **Evil Corp**. Une semaine après l'attaque, la **police cantonale de Zurich** a indiqué qu'une analyse forensique détaillée avait montré que les auteurs avaient **accédé à certaines données internes de clients** — transformant un événement initialement de perturbation de service en atteinte aux données confirmée.\n\n## Impact\n\n- Le site web de Comparis a été **hors ligne pendant environ deux jours**, interrompant l'une des plateformes grand public les plus fréquentées de Suisse.\n- Les attaquants ont exigé environ **400 000 dollars américains / 370 000 CHF** ; **aucune rançon n'a été payée**.\n- La police a confirmé que les attaquants avaient **accédé à des données internes de clients**, bien que Comparis ait maintenu que l'exposition était limitée.\n\n## Réponse\n\nComparis a travaillé avec la **police cantonale de Zurich** et des spécialistes externes de la sécurité pour enquêter et rétablir ses opérations. L'entreprise a souligné avoir refusé la demande de rançon et reconstruit les systèmes affectés à partir de sauvegardes saines. Les autorités suisses ont utilisé l'incident pour renouveler leurs mises en garde auprès des entreprises nationales sur le rythme croissant des campagnes de rançongiciel et d'extorsion visant les sociétés suisses en 2021.\n\n## Pourquoi c'est important\n\nL'attaque de Comparis a été un exemple précoce et très médiatisé d'un rançongiciel frappant une **marque grand public suisse de premier plan**, démontrant que même des entreprises privées bien dotées servant des millions d'utilisateurs étaient en plein dans le viseur des gangs d'extorsion. Son attribution à l'opération **Grief/Nefilim** — qui fait partie de l'écosystème Evil Corp soumis aux sanctions américaines — a également mis en lumière le péril juridique du paiement de rançons à des acteurs sanctionnés, renforçant la posture du « non-paiement » que Comparis et, plus tard, des victimes suisses telles qu'Xplain et Swissport adopteraient.",
+      "timeline": [
+        {
+          "date": "2021-07-07",
+          "event": "Un rançongiciel frappe Comparis et commence à mettre hors service le portail de comparaison."
+        },
+        {
+          "date": "2021-07-08",
+          "event": "Le site web de Comparis est totalement hors ligne ; les attaquants exigent environ 400 000 dollars (370 000 CHF) en cryptomonnaie."
+        },
+        {
+          "date": "2021-07-09",
+          "event": "Comparis rétablit son site web ; l'entreprise déclare qu'aucune rançon n'a été payée."
+        },
+        {
+          "date": "2021-07-15",
+          "event": "La police cantonale de Zurich confirme qu'une analyse forensique a montré que les attaquants avaient accédé à certaines données internes de clients."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2021-07-07T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:06.920Z",
+  "updatedAt": "2026-11-30T20:59:07.534Z"
 }

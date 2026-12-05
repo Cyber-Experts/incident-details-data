@@ -1,19 +1,13 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2024-00009",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2024-00009",
   "state": "published",
-  "lang": "en",
-  "title": "Change Healthcare ransomware (ALPHV/BlackCat)",
-  "summary": "ALPHV/BlackCat compromised Change Healthcare via Citrix portal lacking MFA, paralyzed U.S. prescription claims for weeks, and exfiltrated data on an estimated 100 million people.",
-  "dates": {
-    "disclosed": "2024-02-21",
-    "occurred": "2024-02-12",
-    "confirmed": "2024-08-03",
-    "published": "2024-02-21T12:00:00.000Z",
-    "updated": "2026-12-02T04:00:07.976Z"
+  "source": {
+    "key": "cb:change-healthcare-2024",
+    "hash": "c3f50b763c1a7adde9d746949f19652f4665e27fd27d34f4fe032dfe6ffa3e1a"
   },
+  "disclosedOn": "2024-02-21",
+  "occurredOn": "2024-02-12",
+  "confirmedOn": "2024-08-03",
   "claim": {
     "claimedOn": "2024-02-28",
     "victimResponse": "confirmed",
@@ -23,160 +17,70 @@
     "checkMethod": "register"
   },
   "classification": {
-    "vector": "credential-abuse",
-    "impact": "extortion",
-    "motive": "financial",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "criminal",
-    "responseStatus": "resolved"
+    "impact": "extortion",
+    "vector": "credential-abuse",
+    "motive": "financial",
+    "responseStatus": "resolved",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 9.6,
-    "base": 9.6,
-    "level": "critical",
-    "unscored": null,
-    "parties": {
-      "people": 7,
-      "organisations": 7,
-      "society": 5.6
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      },
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 3
-      },
-      {
-        "party": "organisations",
-        "kind": "PRO",
-        "severity": 3
-      },
-      {
-        "party": "society",
-        "kind": "FUN",
-        "severity": 3
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U",
-      "CO": "9",
-      "RN": "P"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:X/PS:3/OB:X/OS:3/SB:H/SS:3/H:P-PRI3+O-FUN3+O-PRO3+S-FUN3/AS:C/AC:U/CO:9/RN:P"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "special",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-01011",
-    "name": "Change Healthcare",
-    "slug": "change-healthcare",
-    "sectors": [
-      "healthcare",
-      "finance"
-    ],
-    "naics": [
-      "62",
-      "52"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00158",
-      "name": "ALPHV",
-      "slug": "alphv",
-      "aliases": [
-        "BlackCat",
-        "Noberus"
-      ]
-    },
-    {
-      "id": "ACT-00167",
-      "name": "RansomHub",
-      "slug": "ransomhub",
-      "externalIds": {
-        "misp": "9d218bb3-fc59-43e0-a273-a0a0fb5c463e",
-        "malpedia": "RansomHub"
-      }
-    }
+  "sectors": [
+    "healthcare",
+    "finance"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "ransomware",
+    "healthcare",
+    "alphv",
+    "blackcat",
+    "unitedhealth"
+  ],
+  "figures": {
     "recordsAffected": 100000000,
     "peopleAffected": 192700000,
-    "countBasis": "stated",
     "lossUsd": 2870000000,
     "ransomDemandedUsd": 22000000,
     "ransomPaidUsd": 22000000,
     "downtimeHours": 720
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:X/PS:3/OB:X/OS:3/SB:H/SS:3/H:P-PRI3+O-FUN3+O-PRO3+S-FUN3",
+  "victim": {
+    "name": "Change Healthcare",
+    "hq": {
+      "lat": 36.0331,
+      "lng": -86.7828,
+      "city": "Nashville, Tennessee"
+    }
+  },
+  "actorNames": [
+    "ALPHV",
+    "RansomHub"
+  ],
+  "parties": [
     {
-      "date": "2024-02-12",
-      "event": "ALPHV/BlackCat actors gain access to Change Healthcare via a Citrix portal that lacked multi-factor authentication."
+      "role": "victim",
+      "ref": "ORG-01011",
+      "name": "Change Healthcare"
     },
     {
-      "date": "2024-02-21",
-      "event": "Change Healthcare detects the intrusion and takes systems offline, halting prescription claims processing across the U.S."
+      "role": "actor",
+      "ref": "ACT-00158",
+      "name": "ALPHV",
+      "enriched": true
     },
     {
-      "date": "2024-03-03",
-      "event": "A bitcoin transfer of approximately $22 million is reported to a wallet associated with ALPHV."
-    },
-    {
-      "date": "2024-04-22",
-      "event": "UnitedHealth Group confirms that personal and health information of a substantial proportion of Americans was stolen."
-    },
-    {
-      "date": "2024-04",
-      "event": "A second extortion attempt is launched by RansomHub, claiming to hold the same data."
-    },
-    {
-      "date": "2024-05-01",
-      "event": "UnitedHealth CEO testifies before Congress; total cost projected at over $2.4 billion."
-    },
-    {
-      "date": "2024-10-24",
-      "event": "HHS confirms an estimated 100 million individuals were affected — the largest U.S. healthcare data breach on record."
+      "role": "actor",
+      "ref": "ACT-00167",
+      "name": "RansomHub",
+      "enriched": true
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "change-healthcare-2024"
+  },
   "references": [
     "https://www.unitedhealthgroup.com/newsroom/2024/2024-04-22-uhg-update-cyberattack.html",
     "https://www.hhs.gov/about/news/2024/03/05/letter-to-health-care-leaders-cyberattack-change-healthcare.html",
@@ -186,22 +90,79 @@
     "https://www.ransomlook.io/group/alphv",
     "https://www.ransomlook.io/group/ransomhub"
   ],
-  "crosswalk": {
-    "cyberbreaches": "change-healthcare-2024"
-  },
-  "veris": {
-    "action": [
-      "hacking",
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "Change Healthcare ransomware (ALPHV/BlackCat)",
+      "summary": "ALPHV/BlackCat compromised Change Healthcare via Citrix portal lacking MFA, paralyzed U.S. prescription claims for weeks, and exfiltrated data on an estimated 100 million people.",
+      "body": "In February 2024, **ALPHV/BlackCat** operators compromised Change Healthcare, a UnitedHealth Group subsidiary that processes more than a third of U.S. health-claim transactions. The attackers entered through a Citrix remote-access portal that had no multi-factor authentication, used stolen credentials, and dwelled in the network for nine days before detonating their ransomware payload on **21 February 2024**.\n\n## What happened\n\nChange Healthcare took its systems offline immediately, but the operational blast radius was enormous: pharmacies across the United States could not verify insurance coverage, hospitals struggled to bill Medicare and private insurers, and small clinics ran out of cash. The disruption lasted weeks.\n\nOn **3 March 2024**, blockchain analysts identified a bitcoin transfer of about **22 million USD** to an ALPHV-affiliated wallet — widely interpreted as the ransom payment. ALPHV's operators then **exit-scammed** their own affiliate, who in turn leaked the stolen data and launched a second extortion attempt under the **RansomHub** brand.\n\n## Impact\n\n- **Estimated 100 million individuals** had personal and health information stolen — the largest U.S. healthcare data breach on record.\n- Total incident cost to UnitedHealth Group: **over $2.87 billion**.\n- Pharmacies, hospitals, and federal Medicare claims processing disrupted for weeks; HHS made emergency advance payments to providers.\n- Triggered congressional hearings on healthcare cybersecurity and the resilience of consolidated payment infrastructure.\n\n## Why it matters\n\nA single un-MFA'd remote-access portal at one billing intermediary brought a meaningful share of the U.S. healthcare system to a halt. The incident is now a reference case for **third-party concentration risk** in critical infrastructure — and for why **MFA on every external-facing portal is not optional**.",
+      "timeline": [
+        {
+          "date": "2024-02-12",
+          "event": "ALPHV/BlackCat actors gain access to Change Healthcare via a Citrix portal that lacked multi-factor authentication."
+        },
+        {
+          "date": "2024-02-21",
+          "event": "Change Healthcare detects the intrusion and takes systems offline, halting prescription claims processing across the U.S."
+        },
+        {
+          "date": "2024-03-03",
+          "event": "A bitcoin transfer of approximately $22 million is reported to a wallet associated with ALPHV."
+        },
+        {
+          "date": "2024-04-22",
+          "event": "UnitedHealth Group confirms that personal and health information of a substantial proportion of Americans was stolen."
+        },
+        {
+          "date": "2024-04",
+          "event": "A second extortion attempt is launched by RansomHub, claiming to hold the same data."
+        },
+        {
+          "date": "2024-05-01",
+          "event": "UnitedHealth CEO testifies before Congress; total cost projected at over $2.4 billion."
+        },
+        {
+          "date": "2024-10-24",
+          "event": "HHS confirms an estimated 100 million individuals were affected — the largest U.S. healthcare data breach on record."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Rançongiciel Change Healthcare (ALPHV/BlackCat)",
+      "summary": "ALPHV/BlackCat a compromis Change Healthcare via un portail Citrix sans MFA, paralysé les remboursements d’ordonnances aux États-Unis pendant des semaines et exfiltré les données d’environ 100 millions de personnes.",
+      "body": "En février 2024, les opérateurs de **ALPHV/BlackCat** ont compromis Change Healthcare, filiale de UnitedHealth Group qui traite plus du tiers des transactions de remboursement de santé aux États-Unis. Les attaquants sont entrés via un portail Citrix d’accès distant **sans authentification multifacteur**, ont utilisé des identifiants volés et sont restés neuf jours dans le réseau avant de déclencher leur charge utile le **21 février 2024**.\n\n## Ce qui s’est passé\n\nChange Healthcare a immédiatement déconnecté ses systèmes, mais l’onde de choc opérationnelle a été massive : les pharmacies américaines n’ont plus pu vérifier les couvertures, les hôpitaux n’ont plus pu facturer Medicare ou les assurances privées, et de petites cliniques se sont retrouvées en pénurie de trésorerie. La perturbation a duré des semaines.\n\nLe **3 mars 2024**, des analystes blockchain ont identifié un transfert d’environ **22 millions de dollars** en bitcoin vers une adresse liée à ALPHV — interprété comme le paiement de la rançon. Les opérateurs d’ALPHV ont ensuite **arnaqué leur propre affilié**, qui a divulgué les données volées et lancé une seconde tentative d’extorsion sous la marque **RansomHub**.\n\n## Conséquences\n\n- **Environ 100 millions de personnes** ont vu leurs informations personnelles et de santé volées — la plus grande fuite de données de santé jamais enregistrée aux États-Unis.\n- Coût total pour UnitedHealth Group : **plus de 2,87 milliards de dollars**.\n- Pharmacies, hôpitaux et traitement des demandes Medicare perturbés pendant des semaines ; le HHS a versé des paiements d’avance d’urgence aux prestataires.\n- Auditions au Congrès sur la cybersécurité dans la santé et la résilience des infrastructures de paiement consolidées.\n\n## Pourquoi c’est important\n\nUn seul portail d’accès distant sans MFA, chez un intermédiaire de facturation, a paralysé une part significative du système de santé américain. L’incident est désormais un cas de référence pour le **risque de concentration sur les tiers** dans les infrastructures critiques — et pour rappeler que **la MFA sur tous les portails exposés n’est pas optionnelle**.",
+      "timeline": [
+        {
+          "date": "2024-02-12",
+          "event": "ALPHV/BlackCat accède à Change Healthcare via un portail Citrix sans authentification multifacteur."
+        },
+        {
+          "date": "2024-02-21",
+          "event": "Change Healthcare détecte l’intrusion et déconnecte ses systèmes, interrompant le traitement des ordonnances aux États-Unis."
+        },
+        {
+          "date": "2024-03-03",
+          "event": "Un transfert d’environ 22 millions de dollars en bitcoin est observé vers une adresse associée à ALPHV."
+        },
+        {
+          "date": "2024-04-22",
+          "event": "UnitedHealth Group confirme que les données personnelles et de santé d’une part importante des Américains ont été volées."
+        },
+        {
+          "date": "2024-04",
+          "event": "Une seconde extorsion est lancée par RansomHub, qui prétend détenir les mêmes données."
+        },
+        {
+          "date": "2024-05-01",
+          "event": "Le PDG d’UnitedHealth témoigne au Congrès ; le coût total est estimé à plus de 2,4 milliards de dollars."
+        },
+        {
+          "date": "2024-10-24",
+          "event": "Le HHS confirme qu’environ 100 millions de personnes ont été touchées — la plus grande fuite de données de santé jamais enregistrée aux États-Unis."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2024-02-21T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:12.250Z",
+  "updatedAt": "2026-12-02T04:00:07.976Z"
 }

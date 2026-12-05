@@ -1,143 +1,91 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00770",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00770",
   "state": "published",
-  "lang": "en",
-  "title": "Stolen UpdraftCentral keys used to backdoor WordPress sites after TeamUpdraft breach",
-  "summary": "UK plugin maker TeamUpdraft said attackers breached its website and stole UpdraftCentral connection keys, then used them to backdoor WordPress sites running its UpdraftPlus plugin.",
-  "dates": {
-    "disclosed": "2026-10-18",
-    "occurred": "2026-10-17",
-    "confirmed": null,
-    "published": "2026-10-18T12:00:00.000Z",
-    "updated": "2026-11-30T21:01:02.927Z"
+  "source": {
+    "key": "cb:teamupdraft-2026-10-18",
+    "hash": "3f9bcb5a955084fc2b199923b9f7e147525b2f7b472fba3509c04634c1a59302"
   },
-  "claim": null,
+  "disclosedOn": "2026-10-18",
+  "occurredOn": "2026-10-17",
   "classification": {
-    "vector": "supply-chain",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "impact": "data-theft",
+    "vector": "supply-chain",
     "responseStatus": "contained"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2.8,
-    "base": 3.1,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 1.4,
-      "organisations": 2,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 2
-      },
-      {
-        "party": "organisations",
-        "kind": "SEC",
-        "severity": 2
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:2/OB:M/OS:2/SB:N/SS:0/H:P-PRI2+O-SEC2/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-03502",
-    "name": "TeamUpdraft",
-    "slug": "teamupdraft",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "GB"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2026-10-17",
-      "event": "TeamUpdraft identifies unauthorised access to its teamupdraft.com website over the weekend of 17-18 October."
-    },
-    {
-      "date": "2026-10-18",
-      "event": "Patchstack observes attacks beginning at 15:32 UTC, using stolen keys to run code and add administrator accounts on connected sites."
-    },
-    {
-      "date": "2026-10-18",
-      "event": "TeamUpdraft closes the access route, signs out all accounts, replaces affected keys, and releases patched plugin builds."
-    }
+  "sectors": [
+    "information"
   ],
-  "references": [
-    "https://www.bleepingcomputer.com/news/security/stolen-updraftcentral-keys-used-to-backdoor-wordpress-sites/"
+  "countries": [
+    "GB"
+  ],
+  "tags": [
+    "technology",
+    "supply-chain",
+    "teamupdraft",
+    "updraftplus",
+    "wordpress",
+    "backdoor",
+    "united-kingdom"
+  ],
+  "rated": "PB:U/PS:2/OB:M/OS:2/SB:N/SS:0/H:P-PRI2+O-SEC2",
+  "victim": {
+    "name": "TeamUpdraft"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-03502",
+      "name": "TeamUpdraft"
+    }
   ],
   "crosswalk": {
     "cyberbreaches": "teamupdraft-2026-10-18"
   },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "references": [
+    "https://www.bleepingcomputer.com/news/security/stolen-updraftcentral-keys-used-to-backdoor-wordpress-sites/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Stolen UpdraftCentral keys used to backdoor WordPress sites after TeamUpdraft breach",
+      "summary": "UK plugin maker TeamUpdraft said attackers breached its website and stole UpdraftCentral connection keys, then used them to backdoor WordPress sites running its UpdraftPlus plugin.",
+      "body": "On **18 October 2026**, **TeamUpdraft** — the UK-based developer behind the widely used **UpdraftPlus** WordPress backup plugin, which has more than 4 million downloads — disclosed that attackers had breached its website and were using stolen connection keys to plant backdoors on customers' sites. \"Over the weekend of 17-18 October we identified unauthorised access to the teamupdraft.com website,\" the company said, adding that it had closed the access route, signed out every account, and replaced the affected keys and credentials.\n\nThe company believes the intruders accessed its customer database, including password hashes, two-factor-authentication settings, and the connection keys for **UpdraftCentral**, **UpdraftVault** and **UpdraftClone**; no payment details were stored. UpdraftCentral is a dashboard for managing many WordPress sites remotely, so the stolen keys could be used to send commands to every site still connected to a compromised account.\n\n## Exploitation in the wild\n\nSecurity firm Patchstack said attacks began on **18 October at 15:32 UTC**, with attackers using the stolen keys to execute code and create full-administrator accounts on affected sites. Patchstack logged at least **99 malicious backdoor plugins** disguised as maintenance tools — one, for example, named \"Site Health Cache.\" Researchers at Nethemba reported that three of their own sites were targeted and that rogue plugins were installed on two of them, even though all three ran patched plugin versions. TeamUpdraft estimated that roughly **10%** of UpdraftPlus sites hold an UpdraftCentral or Migrator key, putting on the order of **400,000 websites** potentially within reach.\n\n## Remediation\n\nTeamUpdraft's first fix (versions 1.26.12 and 2.26.12) contained a bug that failed to remove UpdraftCentral Cloud keys, so the company urged users to update to **1.26.13 (free)** or **2.26.13 (Premium)**, delete their UpdraftCentral connection keys, rotate storage credentials, and reauthorise their connections. Site owners who may have been compromised were told to restore from clean backups, change their TeamUpdraft account password, revoke all sessions, and reset two-factor authentication. The UpdraftPlus plugin files and downloads themselves were not altered, and self-hosted UpdraftCentral instances were not impacted — the danger lay entirely in the stolen remote-control keys.",
+      "timeline": [
+        {
+          "date": "2026-10-17",
+          "event": "TeamUpdraft identifies unauthorised access to its teamupdraft.com website over the weekend of 17-18 October."
+        },
+        {
+          "date": "2026-10-18",
+          "event": "Patchstack observes attacks beginning at 15:32 UTC, using stolen keys to run code and add administrator accounts on connected sites."
+        },
+        {
+          "date": "2026-10-18",
+          "event": "TeamUpdraft closes the access route, signs out all accounts, replaces affected keys, and releases patched plugin builds."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Des clés UpdraftCentral dérobées utilisées pour piéger des sites WordPress après l'intrusion chez TeamUpdraft",
+      "summary": "L'éditeur britannique TeamUpdraft a indiqué que des attaquants avaient piraté son site et dérobé des clés UpdraftCentral, puis les avaient utilisées pour piéger des sites WordPress sous UpdraftPlus.",
+      "body": "Le **18 octobre 2026**, **TeamUpdraft** — l'éditeur britannique de l'extension de sauvegarde WordPress très répandue **UpdraftPlus**, qui totalise plus de 4 millions de téléchargements — a révélé que des attaquants avaient piraté son site et se servaient de clés de connexion dérobées pour implanter des portes dérobées sur les sites de ses clients. « Au cours du week-end des 17 et 18 octobre, nous avons identifié un accès non autorisé au site teamupdraft.com », a indiqué l'entreprise, ajoutant qu'elle avait fermé la voie d'accès, déconnecté tous les comptes et remplacé les clés et identifiants concernés.\n\nL'entreprise estime que les intrus ont accédé à sa base de clients, comprenant des empreintes de mots de passe, des paramètres d'authentification à deux facteurs et les clés de connexion pour **UpdraftCentral**, **UpdraftVault** et **UpdraftClone** ; aucune donnée de paiement n'était stockée. UpdraftCentral est un tableau de bord permettant de gérer à distance de nombreux sites WordPress : les clés dérobées pouvaient donc servir à envoyer des commandes à chaque site encore connecté à un compte compromis.\n\n## Exploitation dans la nature\n\nLa société de sécurité Patchstack a indiqué que les attaques avaient débuté le **18 octobre à 15h32 UTC**, les attaquants utilisant les clés dérobées pour exécuter du code et créer des comptes administrateurs complets sur les sites concernés. Patchstack a recensé au moins **99 extensions-portes dérobées malveillantes** déguisées en outils de maintenance — l'une d'elles, par exemple, nommée « Site Health Cache ». Les chercheurs de Nethemba ont signalé que trois de leurs propres sites avaient été ciblés et que des extensions malveillantes avaient été installées sur deux d'entre eux, bien que les trois utilisent des versions à jour de l'extension. TeamUpdraft a estimé qu'environ **10 %** des sites UpdraftPlus détiennent une clé UpdraftCentral ou Migrator, plaçant de l'ordre de **400 000 sites web** potentiellement à portée.\n\n## Remédiation\n\nLe premier correctif de TeamUpdraft (versions 1.26.12 et 2.26.12) comportait un bogue qui ne supprimait pas les clés UpdraftCentral Cloud ; l'entreprise a donc exhorté les utilisateurs à passer à la version **1.26.13 (gratuite)** ou **2.26.13 (Premium)**, à supprimer leurs clés de connexion UpdraftCentral, à renouveler les identifiants de stockage et à réautoriser leurs connexions. Les propriétaires de sites potentiellement compromis ont été invités à restaurer une sauvegarde saine, à changer le mot de passe de leur compte TeamUpdraft, à révoquer toutes les sessions et à réinitialiser l'authentification à deux facteurs. Les fichiers et téléchargements de l'extension UpdraftPlus eux-mêmes n'ont pas été altérés, et les instances UpdraftCentral auto-hébergées n'ont pas été touchées : le danger résidait entièrement dans les clés de contrôle à distance dérobées.",
+      "timeline": [
+        {
+          "date": "2026-10-17",
+          "event": "TeamUpdraft identifie un accès non autorisé à son site teamupdraft.com au cours du week-end des 17 et 18 octobre."
+        },
+        {
+          "date": "2026-10-18",
+          "event": "Patchstack observe le début des attaques à 15h32 UTC, utilisant les clés dérobées pour exécuter du code et créer des comptes administrateurs sur les sites connectés."
+        },
+        {
+          "date": "2026-10-18",
+          "event": "TeamUpdraft ferme la voie d'accès, déconnecte tous les comptes, remplace les clés concernées et publie des versions corrigées de l'extension."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-10-18T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:25.083Z",
+  "updatedAt": "2026-11-30T21:01:02.927Z"
 }

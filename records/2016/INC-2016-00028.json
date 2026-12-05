@@ -1,133 +1,53 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2016-00028",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2016-00028",
   "state": "published",
-  "lang": "en",
-  "title": "Turkish citizenship database (MERNIS) leak",
-  "summary": "A 6.6 GB database containing the national ID numbers, full names, parents' names, addresses, and dates of birth of 49.6 million Turkish citizens was dumped in cleartext online, exposing nearly the entire adult population.",
-  "dates": {
-    "disclosed": "2016-04-04",
-    "occurred": "2010-01-01",
-    "confirmed": null,
-    "published": "2016-04-04T12:00:00.000Z",
-    "updated": "2026-11-30T20:58:46.325Z"
+  "source": {
+    "key": "cb:turkish-citizenship-database-2016",
+    "hash": "20ac1de85ef1acf64211aee803d6640eb24cab7d0bf0af80a9fb76100ebcb6cc"
   },
-  "claim": null,
+  "disclosedOn": "2016-04-04",
+  "occurredOn": "2010-01-01",
   "classification": {
-    "vector": "unknown",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "impact": "data-theft",
     "responseStatus": "ongoing"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 5.6,
-    "base": 6.2,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 6,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:V/PS:3/OB:L/OS:U/SB:N/SS:0/H:P-PRI3/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "financial",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00254",
-    "name": "Republic of Turkey — MERNIS / Civil Registration",
-    "slug": "republic-of-turkey-mernis-civil-registration",
-    "sectors": [
-      "public-administration"
-    ],
-    "naics": [
-      "92"
-    ],
-    "countries": [
-      "TR"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "TR"
+  ],
+  "tags": [
+    "data-breach",
+    "national-id",
+    "mernis",
+    "government-leak",
+    "pii"
+  ],
+  "figures": {
     "recordsAffected": 49611709,
-    "peopleAffected": 49611709,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "peopleAffected": 49611709
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:V/PS:3/OB:L/OS:U/SB:N/SS:0/H:P-PRI3",
+  "victim": {
+    "name": "Republic of Turkey — MERNIS / Civil Registration",
+    "hq": {
+      "lat": 39.9208,
+      "lng": 32.8541,
+      "city": "Ankara"
+    }
+  },
+  "parties": [
     {
-      "date": "2010",
-      "event": "Earlier allegations surface that Turkish officials were selling fragments of the MERNIS civil-registration database; the government dismisses them."
-    },
-    {
-      "date": "2016-04-03",
-      "event": "A 6.6 GB torrent containing the leaked database is created and circulated; Turkish websites begin reporting the dump."
-    },
-    {
-      "date": "2016-04-04",
-      "event": "The leak goes global. A site hosted abroad offers the data for download in PostgreSQL format with a politically charged message mocking the Turkish government."
-    },
-    {
-      "date": "2016-04-05",
-      "event": "The Associated Press partially verifies the dump, matching 8 of 10 non-public Turkish ID numbers to names in the file."
-    },
-    {
-      "date": "2016-04-06",
-      "event": "Transport and Communications Minister Binali Yıldırım downplays the leak, calling it an 'old story' recycled from 2010."
-    },
-    {
-      "date": "2016-04-06",
-      "event": "The Justice Ministry confirms an investigation has been opened; no perpetrator is ever publicly identified."
+      "role": "victim",
+      "ref": "ORG-00254",
+      "name": "Republic of Turkey — MERNIS / Civil Registration"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "turkish-citizenship-database-2016"
+  },
   "references": [
     "https://en.wikipedia.org/wiki/2016_MERNIS_scandal",
     "https://www.cbc.ca/news/science/turkey-hack-1.3521108",
@@ -135,20 +55,71 @@
     "https://databreaches.net/2016/04/03/turkish-citizenship-database-leak/",
     "https://www.blackmoreops.com/2016/04/05/turkish-citizenship-database-dumped/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "turkish-citizenship-database-2016"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Turkish citizenship database (MERNIS) leak",
+      "summary": "A 6.6 GB database containing the national ID numbers, full names, parents' names, addresses, and dates of birth of 49.6 million Turkish citizens was dumped in cleartext online, exposing nearly the entire adult population.",
+      "body": "In **April 2016**, a **6.6 GB database** containing the personal records of **49,611,709 Turkish citizens** was dumped in cleartext on a website hosted outside Turkey — an exposure covering nearly the entire adult population of the country and one of the largest national-ID leaks in history.\n\n## What happened\n\nThe leaked file was a **PostgreSQL dump** drawn from **MERNIS** (Merkezi Nüfus İdare Sistemi), Turkey's Central Civil Registration System maintained by the Ministry of Interior. The records corresponded to citizens eligible to vote in the 2009 local elections. Each row contained a **TC Kimlik No** (national identity number), first and last name, mother's and father's names, gender, city of birth, date of birth, the city and district of ID registration, and a full residential address.\n\nThe dump was distributed via torrent and a dedicated `.onion`/mirror site beginning on **3 April 2016**. The site framed the release as politically motivated, taunting the Turkish government over its data-security practices and reproducing the same fields for President **Recep Tayyip Erdoğan** and other officials.\n\n## Verification\n\nIndependent confirmation came quickly. The **Associated Press** ran ten non-public Turkish ID numbers against the dataset and matched **eight** to the correct names, establishing that the data was genuine rather than fabricated or recycled marketing.\n\n## Impact\n\n- **49.6 million** citizens had immutable identity data — national ID numbers, parentage, birth details, and home addresses — published in plaintext, freely downloadable.\n- Because a TC Kimlik No cannot be changed, the exposure created a permanent foundation for **identity theft, financial fraud, and impersonation** that no password reset could remediate.\n- The data has continued to circulate for years on forums and Telegram channels, feeding later Turkish breach ecosystems.\n\n## Official response\n\nTurkish authorities largely minimized the incident. Then–Communications Minister **Binali Yıldırım** characterized it as an \"old story\" recycled from a **2010** episode in which officials had allegedly been selling registry fragments. The Justice Ministry opened an investigation, but **no perpetrator was ever publicly identified** and no remediation was offered to affected citizens.\n\n## Why it matters\n\nThe MERNIS leak is the foundational Turkish data-breach event: it demonstrated that a single centralized civil-registration database, once exfiltrated, can compromise an entire nation's population permanently. It also previewed a recurring pattern in Turkey — large government-held datasets leaking, official denial or minimization, and no accountability — that would repeat with the **e-Devlet** breaches years later.",
+      "timeline": [
+        {
+          "date": "2010",
+          "event": "Earlier allegations surface that Turkish officials were selling fragments of the MERNIS civil-registration database; the government dismisses them."
+        },
+        {
+          "date": "2016-04-03",
+          "event": "A 6.6 GB torrent containing the leaked database is created and circulated; Turkish websites begin reporting the dump."
+        },
+        {
+          "date": "2016-04-04",
+          "event": "The leak goes global. A site hosted abroad offers the data for download in PostgreSQL format with a politically charged message mocking the Turkish government."
+        },
+        {
+          "date": "2016-04-05",
+          "event": "The Associated Press partially verifies the dump, matching 8 of 10 non-public Turkish ID numbers to names in the file."
+        },
+        {
+          "date": "2016-04-06",
+          "event": "Transport and Communications Minister Binali Yıldırım downplays the leak, calling it an 'old story' recycled from 2010."
+        },
+        {
+          "date": "2016-04-06",
+          "event": "The Justice Ministry confirms an investigation has been opened; no perpetrator is ever publicly identified."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Fuite de la base de données de citoyenneté turque (MERNIS)",
+      "summary": "Une base de données de 6,6 Go contenant les numéros d'identité nationaux, noms complets, noms des parents, adresses et dates de naissance de 49,6 millions de citoyens turcs a été divulguée en clair en ligne, exposant la quasi-totalité de la population adulte.",
+      "body": "En **avril 2016**, une **base de données de 6,6 Go** contenant les dossiers personnels de **49 611 709 citoyens turcs** a été divulguée en clair sur un site hébergé hors de Turquie — une exposition couvrant la quasi-totalité de la population adulte du pays et l'une des plus grandes fuites d'identité nationale de l'histoire.\n\n## Ce qui s'est passé\n\nLe fichier divulgué était un **dump PostgreSQL** issu de **MERNIS** (Merkezi Nüfus İdare Sistemi), le système central de registre civil de la Turquie géré par le ministère de l'Intérieur. Les dossiers correspondaient aux citoyens inscrits pour voter aux élections locales de 2009. Chaque ligne contenait un **TC Kimlik No** (numéro d'identité national), le prénom et le nom, les noms de la mère et du père, le sexe, la ville de naissance, la date de naissance, la ville et le district d'enregistrement, ainsi qu'une adresse résidentielle complète.\n\nLe dump a été distribué via torrent et un site miroir/`.onion` dédié à partir du **3 avril 2016**. Le site présentait la divulgation comme politiquement motivée, raillant le gouvernement turc sur ses pratiques de sécurité des données et reproduisant les mêmes champs pour le président **Recep Tayyip Erdoğan** et d'autres responsables.\n\n## Vérification\n\nLa confirmation indépendante est venue rapidement. L'**Associated Press** a comparé dix numéros d'identité turcs non publics au jeu de données et en a fait correspondre **huit** aux noms exacts, établissant que les données étaient authentiques plutôt que fabriquées ou recyclées.\n\n## Conséquences\n\n- **49,6 millions** de citoyens ont vu des données d'identité immuables — numéros d'identité nationaux, filiation, détails de naissance et adresses — publiées en clair, librement téléchargeables.\n- Comme un TC Kimlik No ne peut pas être modifié, l'exposition a créé une base permanente pour l'**usurpation d'identité, la fraude financière et l'imposture** qu'aucune réinitialisation de mot de passe ne pouvait corriger.\n- Les données ont continué de circuler pendant des années sur des forums et canaux Telegram, alimentant l'écosystème ultérieur des fuites turques.\n\n## Réponse officielle\n\nLes autorités turques ont largement minimisé l'incident. Le ministre des Communications de l'époque, **Binali Yıldırım**, l'a qualifié de « vieille histoire » recyclée d'un épisode de **2010** où des fonctionnaires auraient vendu des fragments du registre. Le ministère de la Justice a ouvert une enquête, mais **aucun auteur n'a jamais été identifié publiquement** et aucune mesure de réparation n'a été offerte aux citoyens concernés.\n\n## Pourquoi c'est important\n\nLa fuite MERNIS est l'événement fondateur des fuites de données turques : elle a démontré qu'une unique base de registre civil centralisée, une fois exfiltrée, peut compromettre durablement toute la population d'une nation. Elle a aussi préfiguré un schéma récurrent en Turquie — fuite de vastes jeux de données détenus par l'État, déni ou minimisation officielle, et absence de responsabilité — qui se répétera avec les fuites **e-Devlet** des années plus tard.",
+      "timeline": [
+        {
+          "date": "2010",
+          "event": "De premières allégations émergent selon lesquelles des fonctionnaires turcs vendaient des fragments de la base de registre civil MERNIS ; le gouvernement les rejette."
+        },
+        {
+          "date": "2016-04-03",
+          "event": "Un torrent de 6,6 Go contenant la base de données divulguée est créé et diffusé ; des sites turcs commencent à signaler la fuite."
+        },
+        {
+          "date": "2016-04-04",
+          "event": "La fuite devient mondiale. Un site hébergé à l'étranger propose les données au téléchargement au format PostgreSQL avec un message politiquement chargé raillant le gouvernement turc."
+        },
+        {
+          "date": "2016-04-05",
+          "event": "L'Associated Press vérifie partiellement le dump, faisant correspondre 8 numéros d'identité turcs non publics sur 10 à des noms du fichier."
+        },
+        {
+          "date": "2016-04-06",
+          "event": "Le ministre des Transports et des Communications Binali Yıldırım minimise la fuite, la qualifiant de « vieille histoire » recyclée de 2010."
+        },
+        {
+          "date": "2016-04-06",
+          "event": "Le ministère de la Justice confirme l'ouverture d'une enquête ; aucun auteur n'est jamais identifié publiquement."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2016-04-04T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:25:57.150Z",
+  "updatedAt": "2026-11-30T20:58:46.325Z"
 }

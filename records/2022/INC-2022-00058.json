@@ -1,156 +1,63 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2022-00058",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2022-00058",
   "state": "published",
-  "lang": "en",
-  "title": "Advanced / NHS 111 ransomware attack",
-  "summary": "A LockBit 3.0 ransomware attack on NHS software supplier Advanced took down the NHS 111 triage service and forced clinicians back to pen and paper, exposing data on tens of thousands of patients and drawing a £3.07 million ICO fine.",
-  "dates": {
-    "disclosed": "2022-08-04",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2022-08-04T12:00:00.000Z",
-    "updated": "2026-11-28T01:42:10.417Z"
+  "source": {
+    "key": "cb:advanced-nhs-2022",
+    "hash": "eabdf2aa2c3c54933959121765b90381fd22b49e4ae0b8f81f685893c716b52a"
   },
-  "claim": null,
+  "disclosedOn": "2022-08-04",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "criminal",
-    "responseStatus": "resolved"
+    "responseStatus": "resolved",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 6.5,
-    "base": 7.2,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 3.5,
-      "organisations": 3.2,
-      "society": 3.6
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      },
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 3
-      },
-      {
-        "party": "society",
-        "kind": "FUN",
-        "severity": 2
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U",
-      "CO": "7"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:M/PS:3/OB:M/OS:3/SB:H/SS:2/H:P-PRI3+O-FUN3+S-FUN2/AS:R/AC:U/CO:7"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "special",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00882",
-    "name": "Advanced",
-    "slug": "advanced",
-    "sectors": [
-      "healthcare"
-    ],
-    "naics": [
-      "62"
-    ],
-    "countries": [
-      "GB"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00135",
-      "name": "LockBit",
-      "slug": "lockbit",
-      "aliases": [
-        "LockBit 2.0",
-        "LockBit 3.0",
-        "LockBit Black",
-        "LockBit Green"
-      ]
-    }
+  "sectors": [
+    "healthcare"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "countries": [
+    "GB"
+  ],
+  "tags": [
+    "ransomware",
+    "lockbit",
+    "nhs",
+    "supply-chain",
+    "ico-fine"
+  ],
+  "figures": {
     "recordsAffected": 82946,
     "peopleAffected": 82946,
-    "countBasis": "stated",
-    "lossUsd": 27000000,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "lossUsd": 27000000
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:M/PS:3/OB:M/OS:3/SB:H/SS:2/H:P-PRI3+O-FUN3+S-FUN2",
+  "victim": {
+    "name": "Advanced",
+    "hq": {
+      "lat": 52.4862,
+      "lng": -1.8904,
+      "city": "Birmingham, England"
+    }
+  },
+  "actorNames": [
+    "LockBit"
+  ],
+  "parties": [
     {
-      "date": "2022-08-04",
-      "event": "Advanced detects the LockBit 3.0 ransomware attack and pulls part of its infrastructure offline; NHS 111 and other health services are disrupted."
+      "role": "victim",
+      "ref": "ORG-00882",
+      "name": "Advanced"
     },
     {
-      "date": "2022-08",
-      "event": "The NHS triggers a COBR crisis meeting as clinicians revert to pen and paper across affected services."
-    },
-    {
-      "date": "2022-10-13",
-      "event": "It is confirmed the attackers exfiltrated client data, including patient records, before encryption."
-    },
-    {
-      "date": "2022-10-14",
-      "event": "The attack is publicly confirmed as LockBit 3.0, entering via a customer account without multi-factor authentication."
-    },
-    {
-      "date": "2024-08-07",
-      "event": "The ICO issues a provisional intent to fine Advanced £6.09 million for security failings."
-    },
-    {
-      "date": "2025-03-26",
-      "event": "The ICO finalises a reduced fine of £3.07 million against Advanced."
+      "role": "actor",
+      "ref": "ACT-00135",
+      "name": "LockBit"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "advanced-nhs-2022"
+  },
   "references": [
     "https://therecord.media/advanced-fined-3-million-ransomware-attack-ico",
     "https://www.computerweekly.com/news/366599880/Advanced-faces-fine-over-LockBit-attack-that-crippled-NHS-111",
@@ -158,21 +65,71 @@
     "https://www.digitalhealth.net/2022/10/client-data-exfiltrated-advanced-nhs-cyber-attack/",
     "https://www.bleepingcomputer.com/news/security/uk-fines-software-provider-307-million-for-2022-ransomware-breach/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "advanced-nhs-2022"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "Advanced / NHS 111 ransomware attack",
+      "summary": "A LockBit 3.0 ransomware attack on NHS software supplier Advanced took down the NHS 111 triage service and forced clinicians back to pen and paper, exposing data on tens of thousands of patients and drawing a £3.07 million ICO fine.",
+      "body": "On **4 August 2022**, **Advanced**, a major software and hosting supplier to the UK's National Health Service, was hit by **LockBit 3.0 ransomware** in an attack that rippled across British healthcare and forced clinicians back to **pen and paper**.\n\n## What happened\n\nThe attackers gained entry through a **customer account that lacked multi-factor authentication**, then deployed LockBit 3.0. Advanced detected the intrusion on **4 August** and immediately pulled part of its infrastructure offline to contain the spread.\n\nThat containment, while necessary, knocked out hosted clinical systems including **Adastra** — used by roughly **85% of NHS 111 services** to triage urgent but non-emergency calls — along with **Carenotes, Caretaker, Crosscare, Odyssey, and Staffplan**. The disruption was severe enough that the UK government convened a **COBR crisis meeting**, fearing the impact on patient care as staff resorted to manual record-keeping.\n\n## Impact\n\n- The **NHS 111** triage service and multiple community and mental-health systems were disrupted for weeks while Advanced restored services.\n- Attackers **exfiltrated data** before encryption. The ICO later confirmed that personal data — phone numbers and medical records — of **82,946 people** was taken, including **details of how to gain entry to the homes of 890 people** receiving care at home.\n- Advanced reported spending roughly **£18.3 million** on remediation, with further costs in the following financial year.\n\n## Regulatory action\n\nIn **August 2024**, the **ICO** announced its provisional intent to fine Advanced **£6.09 million**, finding the company had failed to implement appropriate measures — notably comprehensive **multi-factor authentication** and timely vulnerability scanning — before the attack. In **March 2025**, the ICO finalised a reduced penalty of **£3.07 million**, reflecting Advanced's cooperation and the voluntary settlement.\n\n## Why it matters\n\nThe Advanced incident is a defining UK example of **healthcare supply-chain risk**: a single hosting supplier's compromise cascaded into a national emergency-triage outage, demonstrating how concentrated dependence on one vendor can endanger patient safety. The absence of **MFA on a single account** as the entry point made it a recurring case study in NHS and ICO guidance on supplier security and basic access controls.",
+      "timeline": [
+        {
+          "date": "2022-08-04",
+          "event": "Advanced detects the LockBit 3.0 ransomware attack and pulls part of its infrastructure offline; NHS 111 and other health services are disrupted."
+        },
+        {
+          "date": "2022-08",
+          "event": "The NHS triggers a COBR crisis meeting as clinicians revert to pen and paper across affected services."
+        },
+        {
+          "date": "2022-10-13",
+          "event": "It is confirmed the attackers exfiltrated client data, including patient records, before encryption."
+        },
+        {
+          "date": "2022-10-14",
+          "event": "The attack is publicly confirmed as LockBit 3.0, entering via a customer account without multi-factor authentication."
+        },
+        {
+          "date": "2024-08-07",
+          "event": "The ICO issues a provisional intent to fine Advanced £6.09 million for security failings."
+        },
+        {
+          "date": "2025-03-26",
+          "event": "The ICO finalises a reduced fine of £3.07 million against Advanced."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel d'Advanced / NHS 111",
+      "summary": "Une attaque du rançongiciel LockBit 3.0 contre le fournisseur logiciel du NHS, Advanced, a paralysé le service de triage NHS 111 et contraint les soignants à revenir au papier et au crayon, exposant les données de dizaines de milliers de patients et entraînant une amende de 3,07 millions de livres de l'ICO.",
+      "body": "Le **4 août 2022**, **Advanced**, important fournisseur de logiciels et d'hébergement du National Health Service britannique, a été frappé par le **rançongiciel LockBit 3.0** dans une attaque qui s'est propagée à travers le système de santé britannique et a contraint les soignants à revenir au **papier et au crayon**.\n\n## Ce qui s'est passé\n\nLes attaquants ont pénétré via un **compte client dépourvu d'authentification multifacteur**, puis ont déployé LockBit 3.0. Advanced a détecté l'intrusion le **4 août** et a immédiatement déconnecté une partie de son infrastructure pour limiter la propagation.\n\nCe confinement, bien que nécessaire, a mis hors service des systèmes cliniques hébergés dont **Adastra** — utilisé par environ **85 % des services NHS 111** pour trier les appels urgents non vitaux — ainsi que **Carenotes, Caretaker, Crosscare, Odyssey et Staffplan**. La perturbation a été suffisamment grave pour que le gouvernement britannique convoque une **réunion de crise COBR**, craignant l'impact sur les soins aux patients alors que le personnel revenait à la tenue manuelle des dossiers.\n\n## Impact\n\n- Le service de triage **NHS 111** et plusieurs systèmes communautaires et de santé mentale ont été perturbés pendant des semaines, le temps qu'Advanced rétablisse les services.\n- Les attaquants ont **exfiltré des données** avant le chiffrement. L'ICO a confirmé par la suite que des données personnelles — numéros de téléphone et dossiers médicaux — de **82 946 personnes** avaient été dérobées, dont les **modalités d'accès aux domiciles de 890 personnes** recevant des soins à domicile.\n- Advanced a déclaré avoir dépensé environ **18,3 millions de livres** en remédiation, avec des coûts supplémentaires l'exercice suivant.\n\n## Action réglementaire\n\nEn **août 2024**, l'**ICO** a annoncé son intention provisoire d'infliger à Advanced une amende de **6,09 millions de livres**, estimant que l'entreprise n'avait pas mis en œuvre de mesures appropriées — notamment une **authentification multifacteur** complète et une analyse des vulnérabilités en temps voulu — avant l'attaque. En **mars 2025**, l'ICO a finalisé une sanction réduite de **3,07 millions de livres**, tenant compte de la coopération d'Advanced et du règlement amiable.\n\n## Pourquoi c'est important\n\nL'incident Advanced est un exemple britannique marquant du **risque de chaîne d'approvisionnement dans la santé** : la compromission d'un seul fournisseur d'hébergement a dégénéré en panne nationale du triage d'urgence, démontrant comment une dépendance concentrée envers un fournisseur peut mettre en danger la sécurité des patients. L'absence d'**authentification multifacteur sur un seul compte** comme point d'entrée en a fait un cas d'étude récurrent dans les recommandations du NHS et de l'ICO sur la sécurité des fournisseurs et les contrôles d'accès élémentaires.",
+      "timeline": [
+        {
+          "date": "2022-08-04",
+          "event": "Advanced détecte l'attaque du rançongiciel LockBit 3.0 et déconnecte une partie de son infrastructure ; le NHS 111 et d'autres services de santé sont perturbés."
+        },
+        {
+          "date": "2022-08",
+          "event": "Le NHS déclenche une réunion de crise COBR tandis que les soignants reviennent au papier et au crayon dans les services touchés."
+        },
+        {
+          "date": "2022-10-13",
+          "event": "Il est confirmé que les attaquants ont exfiltré des données clients, dont des dossiers de patients, avant le chiffrement."
+        },
+        {
+          "date": "2022-10-14",
+          "event": "L'attaque est publiquement confirmée comme étant LockBit 3.0, entrée via un compte client sans authentification multifacteur."
+        },
+        {
+          "date": "2024-08-07",
+          "event": "L'ICO annonce son intention provisoire d'infliger à Advanced une amende de 6,09 millions de livres pour manquements à la sécurité."
+        },
+        {
+          "date": "2025-03-26",
+          "event": "L'ICO finalise une amende réduite de 3,07 millions de livres à l'encontre d'Advanced."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2022-08-04T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:09.464Z",
+  "updatedAt": "2026-11-28T01:42:10.417Z"
 }

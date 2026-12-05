@@ -1,177 +1,167 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2019-00060",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2019-00060",
   "state": "published",
-  "lang": "en",
-  "title": "Capital One cloud misconfiguration breach",
-  "summary": "Former AWS engineer Paige Thompson exploited a misconfigured Web Application Firewall to extract personal data on roughly 106 million Capital One credit-card applicants and customers from S3.",
-  "dates": {
-    "disclosed": "2019-07-29",
-    "occurred": "2019-03-12",
-    "confirmed": null,
-    "published": "2019-07-29T12:00:00.000Z",
-    "updated": "2026-11-28T17:02:59.609Z"
+  "source": {
+    "key": "cb:capital-one-2019",
+    "hash": "9187b239845d3cbccc7ca03657fad62db2a7e14afce3b4b8b71831c6b6cf3653"
   },
-  "claim": null,
+  "disclosedOn": "2019-07-29",
+  "occurredOn": "2019-03-12",
   "classification": {
-    "vector": "vulnerability-exploit",
-    "impact": "unknown",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "lone-individual",
-    "responseStatus": "resolved"
+    "vector": "vulnerability-exploit",
+    "responseStatus": "resolved",
+    "actorType": "lone-individual"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 5.2,
-    "base": 5.2,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 4.9,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      },
-      {
-        "party": "organisations",
-        "kind": "PRO",
-        "severity": 1
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U",
-      "CO": "8"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:H/PS:3/OB:L/OS:1/SB:N/SS:0/H:P-PRI3+O-PRO1/AS:C/AC:U/CO:8"
-  },
-  "harm": {
-    "data": null,
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00558",
-    "name": "Capital One Financial Corporation",
-    "slug": "capital-one-financial-corporation",
-    "sectors": [
-      "finance"
-    ],
-    "naics": [
-      "52"
-    ],
-    "countries": [
-      "US",
-      "CA"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "US",
+    "CA"
+  ],
+  "tags": [
+    "cloud-misconfiguration",
+    "aws",
+    "ssrf",
+    "iam",
+    "capital-one",
+    "convicted"
+  ],
+  "figures": {
     "recordsAffected": 106000000,
     "peopleAffected": 106000000,
-    "countBasis": "stated",
-    "lossUsd": 270000000,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "lossUsd": 270000000
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:H/PS:3/OB:L/OS:1/SB:N/SS:0/H:P-PRI3+O-PRO1",
+  "victim": {
+    "name": "Capital One Financial Corporation",
+    "hq": {
+      "lat": 38.922,
+      "lng": -77.2289,
+      "city": "McLean, Virginia"
+    }
+  },
+  "parties": [
     {
-      "date": "2019-03-12",
-      "event": "Paige Thompson scans the public internet for misconfigured AWS Web Application Firewall instances. She identifies Capital One's WAF as exploitable via SSRF against the EC2 metadata service."
-    },
-    {
-      "date": "2019-03-22",
-      "event": "Thompson uses the SSRF to retrieve temporary IAM credentials from Capital One's WAF and uses them to list and read Capital One S3 objects."
-    },
-    {
-      "date": "2019-03-23",
-      "event": "Thompson exfiltrates personal data on approximately 106 million Capital One credit card applicants and existing customers."
-    },
-    {
-      "date": "2019-04 / ",
-      "event": "Thompson posts about the breach openly on Slack, GitHub, and Twitter under the handle 'erratic'. The exfiltrated bucket names appear in her public GitHub repositories."
-    },
-    {
-      "date": "2019-07-17",
-      "event": "A security researcher who saw Thompson's posts notifies Capital One via the bank's responsible disclosure programme."
-    },
-    {
-      "date": "2019-07-19",
-      "event": "Capital One contacts the FBI."
-    },
-    {
-      "date": "2019-07-29",
-      "event": "Capital One publicly discloses the breach the same day Thompson is arrested at her Seattle residence."
-    },
-    {
-      "date": "2020-08-06",
-      "event": "OCC announces an $80 million civil money penalty against Capital One for unsafe banking practices related to the breach."
-    },
-    {
-      "date": "2021-12-22",
-      "event": "$190 million class action settlement approved."
-    },
-    {
-      "date": "2022-06-17",
-      "event": "Federal jury in W.D. Wash. finds Thompson guilty on 5 of 7 counts."
-    },
-    {
-      "date": "2022-10-04",
-      "event": "Thompson sentenced to time served + 5 years probation."
+      "role": "victim",
+      "ref": "ORG-00558",
+      "name": "Capital One Financial Corporation"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "capital-one-2019"
+  },
   "references": [
     "https://www.justice.gov/usao-wdwa/pr/seattle-tech-worker-arrested-data-theft-involving-large-financial-services-company",
     "https://www.occ.treas.gov/news-issuances/news-releases/2020/nr-occ-2020-101.html",
     "https://krebsonsecurity.com/2019/08/what-we-can-learn-from-the-capital-one-hack/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "capital-one-2019"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Capital One cloud misconfiguration breach",
+      "summary": "Former AWS engineer Paige Thompson exploited a misconfigured Web Application Firewall to extract personal data on roughly 106 million Capital One credit-card applicants and customers from S3.",
+      "body": "On **29 July 2019**, **Capital One Financial Corporation** disclosed that a former Amazon Web Services engineer had extracted **personal information on approximately 106 million U.S. and Canadian credit-card applicants and customers** from the bank's AWS-hosted S3 buckets. The breach was unusual in two respects: the attacker was a **lone individual**, and the data had never been monetised or further distributed.\n\nIt became the **canonical case for cloud-misconfiguration risk in financial services**.\n\n## What happened\n\n[Paige Thompson](/en/attacker/paige-thompson), a former AWS engineer working independently, scanned the public internet in March 2019 for **misconfigured AWS Web Application Firewall (WAF) instances**. She was specifically hunting for WAFs whose IAM roles had been granted excessive privileges — a deployment pattern that turns a routine WAF into a path to the broader AWS tenant.\n\nShe found one at Capital One. The bank's WAF, deployed on EC2, had been configured with an IAM role permitting it to **list and read S3 objects across Capital One's AWS tenant**. The WAF itself did not have a vulnerability per se; the misconfiguration was the IAM scope. Thompson:\n\n1. **Identified the WAF** as exploitable via **server-side request forgery (SSRF)** against the EC2 metadata service.\n2. **Retrieved temporary IAM credentials** by tricking the WAF into making a request to `http://169.254.169.254/latest/meta-data/iam/security-credentials/`.\n3. **Used those credentials** with the AWS CLI to list and read Capital One's S3 buckets.\n4. **Exfiltrated data** including:\n   - **~100 million U.S. credit card applicants** (names, addresses, phone numbers, emails, dates of birth, income, credit scores, fragments of payment information).\n   - **~6 million Canadian customers** with similar fields.\n   - **~140,000 U.S. Social Security Numbers** that had been retained in old credit applications.\n   - **~80,000 U.S. bank account numbers**.\n   - **~1 million Canadian Social Insurance Numbers**.\n\nThe breach took place between **22 and 23 March 2019**.\n\n## Discovery\n\nThompson made **no attempt to monetise or further distribute the data**. Instead, she posted about her access openly on **Slack groups for security researchers**, **public GitHub repositories** that listed the exfiltrated S3 bucket names, and **Twitter** under the handle @0xA3A97B6C.\n\nA security researcher who saw her posts notified Capital One via the bank's responsible disclosure programme on **17 July 2019**. Capital One investigated within 48 hours, confirmed the breach, contacted the FBI on **19 July**, and on **29 July** simultaneously made the public disclosure as Thompson was arrested at her Seattle residence.\n\n## Impact\n\n- **~106 million customers** had personal information exposed.\n- **$80 million OCC civil money penalty** in August 2020 — at the time, the largest cybersecurity-related civil penalty levied by a U.S. banking regulator.\n- **$190 million class-action settlement** approved in December 2021.\n- **Direct remediation, customer notification, and credit-monitoring costs**: ~$100 million.\n- **Total disclosed costs**: ~$270M+ before insurance recovery.\n\n## Why it matters\n\nCapital One is the **canonical case for cloud-misconfiguration risk in regulated industries**. It established:\n\n- That **IAM role over-privileging** is a real-world breach vector at scale. The WAF in question worked exactly as Capital One had designed it; the design was the vulnerability.\n- That **server-side request forgery** is a primary cloud-tenancy threat — exploitable because the cloud metadata service is reachable from any process that can be tricked into making an HTTP request, and grants credentials with no out-of-band authentication.\n- That **regulator response to cloud breaches is now substantive**: the OCC's $80M penalty cited specific cloud-security control weaknesses, not just \"the breach happened.\"\n- That **lone-actor cloud breaches can scale** to the same magnitude as state-sponsored or organised criminal operations — given a sufficient cloud misconfiguration.\n\nAWS subsequently shipped **IMDSv2** (mandatory session-based metadata access) in **November 2019**, specifically motivated by the Capital One case. IMDSv2 prevents the exact SSRF chain Thompson used. Adoption across enterprise AWS estates has been slow; the vulnerability class persists in older deployments.",
+      "timeline": [
+        {
+          "date": "2019-03-12",
+          "event": "Paige Thompson scans the public internet for misconfigured AWS Web Application Firewall instances. She identifies Capital One's WAF as exploitable via SSRF against the EC2 metadata service."
+        },
+        {
+          "date": "2019-03-22",
+          "event": "Thompson uses the SSRF to retrieve temporary IAM credentials from Capital One's WAF and uses them to list and read Capital One S3 objects."
+        },
+        {
+          "date": "2019-03-23",
+          "event": "Thompson exfiltrates personal data on approximately 106 million Capital One credit card applicants and existing customers."
+        },
+        {
+          "date": "2019-04 / ",
+          "event": "Thompson posts about the breach openly on Slack, GitHub, and Twitter under the handle 'erratic'. The exfiltrated bucket names appear in her public GitHub repositories."
+        },
+        {
+          "date": "2019-07-17",
+          "event": "A security researcher who saw Thompson's posts notifies Capital One via the bank's responsible disclosure programme."
+        },
+        {
+          "date": "2019-07-19",
+          "event": "Capital One contacts the FBI."
+        },
+        {
+          "date": "2019-07-29",
+          "event": "Capital One publicly discloses the breach the same day Thompson is arrested at her Seattle residence."
+        },
+        {
+          "date": "2020-08-06",
+          "event": "OCC announces an $80 million civil money penalty against Capital One for unsafe banking practices related to the breach."
+        },
+        {
+          "date": "2021-12-22",
+          "event": "$190 million class action settlement approved."
+        },
+        {
+          "date": "2022-06-17",
+          "event": "Federal jury in W.D. Wash. finds Thompson guilty on 5 of 7 counts."
+        },
+        {
+          "date": "2022-10-04",
+          "event": "Thompson sentenced to time served + 5 years probation."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Violation de Capital One par mauvaise configuration cloud",
+      "summary": "L'ancienne ingénieure AWS Paige Thompson a exploité un pare-feu applicatif web mal configuré pour extraire les données personnelles d'environ 106 millions de demandeurs et clients de cartes de crédit Capital One depuis S3.",
+      "body": "Le **29 juillet 2019**, **Capital One Financial Corporation** a divulgué qu'une ancienne ingénieure d'Amazon Web Services avait extrait les **informations personnelles d'environ 106 millions de demandeurs et clients de cartes de crédit américains et canadiens** depuis les buckets S3 hébergés sur AWS de la banque. La violation était inhabituelle à deux égards : l'attaquante était une **personne isolée**, et les données n'avaient jamais été monétisées ni redistribuées.\n\nElle est devenue le **cas canonique du risque de mauvaise configuration cloud dans les services financiers**.\n\n## Ce qui s'est passé\n\n[Paige Thompson](/fr/attacker/paige-thompson), ancienne ingénieure AWS travaillant de manière indépendante, a scanné l'internet public en mars 2019 à la recherche d'**instances de pare-feu applicatif web (WAF) AWS mal configurées**. Elle traquait spécifiquement les WAF dont les rôles IAM avaient été dotés de privilèges excessifs — un modèle de déploiement qui transforme un WAF ordinaire en chemin d'accès vers l'ensemble du locataire AWS.\n\nElle en a trouvé un chez Capital One. Le WAF de la banque, déployé sur EC2, avait été configuré avec un rôle IAM lui permettant de **lister et lire les objets S3 à travers l'ensemble du locataire AWS de Capital One**. Le WAF lui-même n'avait pas de vulnérabilité à proprement parler ; la mauvaise configuration concernait la portée IAM. Thompson a :\n\n1. **Identifié le WAF** comme exploitable via une **falsification de requête côté serveur (SSRF)** contre le service de métadonnées EC2.\n2. **Récupéré des identifiants IAM temporaires** en trompant le WAF pour qu'il effectue une requête vers `http://169.254.169.254/latest/meta-data/iam/security-credentials/`.\n3. **Utilisé ces identifiants** avec l'AWS CLI pour lister et lire les buckets S3 de Capital One.\n4. **Exfiltré des données**, notamment :\n   - **~100 millions de demandeurs de cartes de crédit américains** (noms, adresses, numéros de téléphone, courriels, dates de naissance, revenus, scores de crédit, fragments d'informations de paiement).\n   - **~6 millions de clients canadiens** avec des champs similaires.\n   - **~140 000 numéros de sécurité sociale américains** qui avaient été conservés dans d'anciennes demandes de crédit.\n   - **~80 000 numéros de comptes bancaires américains**.\n   - **~1 million de numéros d'assurance sociale canadiens**.\n\nLa violation a eu lieu entre le **22 et le 23 mars 2019**.\n\n## Découverte\n\nThompson n'a fait **aucune tentative de monétisation ou de redistribution des données**. Elle a au contraire publié ouvertement au sujet de son accès sur des **groupes Slack pour chercheurs en sécurité**, des **dépôts GitHub publics** qui listaient les noms des buckets S3 exfiltrés, et **Twitter** sous le pseudonyme @0xA3A97B6C.\n\nUn chercheur en sécurité ayant vu ses publications a notifié Capital One via le programme de divulgation responsable de la banque le **17 juillet 2019**. Capital One a enquêté en 48 heures, confirmé la violation, contacté le FBI le **19 juillet**, et le **29 juillet** a simultanément procédé à la divulgation publique alors que Thompson était arrêtée à son domicile de Seattle.\n\n## Impact\n\n- **~106 millions de clients** dont les informations personnelles ont été exposées.\n- **Sanction pécuniaire civile de 80 millions de dollars de l'OCC** en août 2020 — à l'époque, la plus importante sanction civile liée à la cybersécurité infligée par un régulateur bancaire américain.\n- **Règlement d'action collective de 190 millions de dollars** approuvé en décembre 2021.\n- **Coûts directs de remédiation, de notification des clients et de surveillance du crédit** : ~100 millions de dollars.\n- **Coûts totaux divulgués** : ~270 M$+ avant récupération par l'assurance.\n\n## Pourquoi c'est important\n\nCapital One est le **cas canonique du risque de mauvaise configuration cloud dans les secteurs réglementés**. Il a établi :\n\n- Que le **sur-provisionnement de privilèges des rôles IAM** est un vecteur de violation réel à grande échelle. Le WAF en question fonctionnait exactement comme Capital One l'avait conçu ; la conception était la vulnérabilité.\n- Que la **falsification de requête côté serveur** est une menace primaire pour la tenance cloud — exploitable parce que le service de métadonnées cloud est accessible depuis tout processus que l'on peut amener à effectuer une requête HTTP, et qu'il accorde des identifiants sans authentification hors bande.\n- Que la **réponse des régulateurs aux violations cloud est désormais substantielle** : la sanction de 80 M$ de l'OCC citait des faiblesses spécifiques des contrôles de sécurité cloud, et pas seulement « la violation a eu lieu ».\n- Que les **violations cloud d'acteurs isolés peuvent atteindre la même ampleur** que les opérations parrainées par des États ou les opérations criminelles organisées — pour peu qu'il existe une mauvaise configuration cloud suffisante.\n\nAWS a par la suite livré l'**IMDSv2** (accès aux métadonnées obligatoire basé sur des sessions) en **novembre 2019**, spécifiquement motivé par l'affaire Capital One. IMDSv2 empêche exactement la chaîne SSRF utilisée par Thompson. L'adoption à travers les parcs AWS d'entreprise a été lente ; la classe de vulnérabilité persiste dans les déploiements plus anciens.",
+      "timeline": [
+        {
+          "date": "2019-03-12",
+          "event": "Paige Thompson scanne l'internet public à la recherche d'instances de pare-feu applicatif web AWS mal configurées. Elle identifie le WAF de Capital One comme exploitable via SSRF contre le service de métadonnées EC2."
+        },
+        {
+          "date": "2019-03-22",
+          "event": "Thompson utilise le SSRF pour récupérer des identifiants IAM temporaires depuis le WAF de Capital One et s'en sert pour lister et lire les objets S3 de Capital One."
+        },
+        {
+          "date": "2019-03-23",
+          "event": "Thompson exfiltre les données personnelles d'environ 106 millions de demandeurs et de clients existants de cartes de crédit Capital One."
+        },
+        {
+          "date": "2019-04 / ",
+          "event": "Thompson publie ouvertement au sujet de la violation sur Slack, GitHub et Twitter sous le pseudonyme « erratic ». Les noms des buckets exfiltrés apparaissent dans ses dépôts GitHub publics."
+        },
+        {
+          "date": "2019-07-17",
+          "event": "Un chercheur en sécurité ayant vu les publications de Thompson notifie Capital One via le programme de divulgation responsable de la banque."
+        },
+        {
+          "date": "2019-07-19",
+          "event": "Capital One contacte le FBI."
+        },
+        {
+          "date": "2019-07-29",
+          "event": "Capital One divulgue publiquement la violation le jour même de l'arrestation de Thompson à son domicile de Seattle."
+        },
+        {
+          "date": "2020-08-06",
+          "event": "L'OCC annonce une sanction pécuniaire civile de 80 millions de dollars contre Capital One pour des pratiques bancaires non conformes liées à la violation."
+        },
+        {
+          "date": "2021-12-22",
+          "event": "Règlement d'action collective de 190 millions de dollars approuvé."
+        },
+        {
+          "date": "2022-06-17",
+          "event": "Un jury fédéral du district ouest de Washington reconnaît Thompson coupable de 5 chefs d'accusation sur 7."
+        },
+        {
+          "date": "2022-10-04",
+          "event": "Thompson est condamnée à une peine couverte par la détention déjà purgée + 5 ans de probation."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2019-07-29T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:01.361Z",
+  "updatedAt": "2026-11-28T17:02:59.609Z"
 }

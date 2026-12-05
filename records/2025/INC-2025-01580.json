@@ -1,144 +1,77 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2025-01580",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2025-01580",
   "state": "published",
-  "lang": "en",
-  "title": "Leak at Michelin",
-  "summary": "In November 2025, the Cl0p extortion gang listed French tyre maker Michelin on its leak site, claiming to have stolen internal manufacturing, engineering, supply-chain, financial and HR files via the Oracle E-Business Suite zero-day (CVE-2025-61882).",
-  "dates": {
-    "disclosed": "2025-11-21",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2025-11-21T12:00:00.000Z",
-    "updated": "2026-11-28T11:04:36.218Z"
+  "source": {
+    "key": "cb:michelin-2025-11-21-blf",
+    "hash": "35eb931a9a2ca9b1182e27b641c1889fbef23226a7246fbafb73100c4019bfa4"
   },
-  "claim": null,
+  "eventKey": "chain:clop-oracle-e-business-suite-2026-08-13",
+  "disclosedOn": "2025-11-21",
   "classification": {
-    "vector": "zero-day",
+    "confidence": "reported",
     "impact": "extortion",
+    "vector": "zero-day",
     "motive": "financial",
+    "responseStatus": "ongoing",
+    "actorType": "criminal",
     "causes": [
       "ICE-202"
-    ],
-    "confidence": "reported",
-    "actorType": "criminal",
-    "responseStatus": "ongoing"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.1,
-    "base": 1.2,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "A",
-      "SP": "C"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:1/OB:L/OS:U/SB:U/SS:U/H:P-PRI1/AS:R/AC:A/SP:C"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "countries": [
+    "FR"
+  ],
   "victim": {
-    "id": "ORG-02704",
     "name": "Michelin",
-    "slug": "michelin",
-    "sectors": [
-      "manufacturing"
-    ],
-    "naics": [
-      "31-33"
-    ],
-    "countries": [
-      "FR"
-    ],
-    "sameEvent": [
-      "INC-2025-01547",
-      "INC-2026-00644"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 45.7832,
+      "lng": 3.0928,
+      "city": "Michelin, 23"
+    }
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [
+  "parties": [
     {
+      "role": "victim",
+      "ref": "ORG-02704",
+      "name": "Michelin"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/oracle-e-business-suite",
       "name": "Oracle E-Business Suite",
-      "slug": "oracle-e-business-suite"
+      "enriched": true
     }
   ],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [
-      "INC-2025-01547"
-    ],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2025-01547",
+      "createdAt": "2026-11-28T04:17:10.842Z"
+    }
+  ],
+  "crosswalk": {
+    "cyberbreaches": "michelin-2025-11-21-blf"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [],
   "references": [
     "https://botcrawl.com/michelin-data-breach/",
     "https://www.dexpose.io/clop-ransomware-hits-french-tyre-giant-michelin/",
     "https://www.ransomware.live/id/TUlDSEVMSU4uQ09NQGNsb3A=",
     "https://socradar.io/blog/cl0p-oracle-ebs-zeroday-campaign/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "michelin-2025-11-21-blf"
-  },
-  "veris": {
-    "action": [
-      "hacking",
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "Leak at Michelin",
+      "summary": "In November 2025, the Cl0p extortion gang listed French tyre maker Michelin on its leak site, claiming to have stolen internal manufacturing, engineering, supply-chain, financial and HR files via the Oracle E-Business Suite zero-day (CVE-2025-61882)."
+    },
+    "fr": {
+      "title": "Fuite chez Michelin",
+      "summary": "En novembre 2025, le groupe d'extorsion Cl0p a inscrit le manufacturier français de pneumatiques Michelin sur son site de fuites, affirmant avoir volé des fichiers internes (production, ingénierie, chaîne d'approvisionnement, finances, RH) via la faille zero-day Oracle E-Business Suite (CVE-2025-61882)."
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2025-11-21T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:00.368Z",
+  "updatedAt": "2026-11-28T11:04:36.218Z"
 }

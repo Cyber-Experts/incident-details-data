@@ -1,176 +1,143 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2019-00095",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2019-00095",
   "state": "published",
-  "lang": "en",
-  "title": "Travelex Sodinokibi ransomware and collapse (2019–2020)",
-  "summary": "REvil/Sodinokibi operators detonated against Travelex on New Year's Eve 2019 after dwelling in the network for six months via an unpatched Pulse Secure VPN. Travelex paid $2.3 million; parent Finablr failed; PwC put Travelex into administration with the loss of over 1,300 jobs.",
-  "dates": {
-    "disclosed": "2019-12-31",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2019-12-31T12:00:00.000Z",
-    "updated": "2026-11-28T11:04:16.097Z"
+  "source": {
+    "key": "cb:travelex-sodinokibi-2019",
+    "hash": "5582a1e14c89fb51ac06940217ea5162cee411ef33e80270947627f0ccf37ae5"
   },
-  "claim": null,
+  "disclosedOn": "2019-12-31",
   "classification": {
-    "vector": "vulnerability-exploit",
+    "confidence": "confirmed",
     "impact": "extortion",
+    "vector": "vulnerability-exploit",
     "motive": "financial",
+    "responseStatus": "resolved",
+    "actorType": "criminal",
     "causes": [
       "ICE-201"
-    ],
-    "confidence": "confirmed",
-    "actorType": "criminal",
-    "responseStatus": "resolved"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2.1,
-    "base": 2.1,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 2.1,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 3
-      },
-      {
-        "party": "organisations",
-        "kind": "PRO",
-        "severity": 3
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "O",
-      "CO": "6",
-      "RN": "P"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:L/OS:3/SB:N/SS:0/H:O-FUN3+O-PRO3/AS:C/AC:O/CO:6/RN:P"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00593",
-    "name": "Travelex",
-    "slug": "travelex",
-    "sectors": [
-      "finance"
-    ],
-    "naics": [
-      "52"
-    ],
-    "countries": [
-      "GB"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00072",
-      "name": "REvil",
-      "slug": "revil",
-      "aliases": [
-        "Sodinokibi"
-      ]
-    }
+  "sectors": [
+    "finance"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [
-    {
-      "name": "Ivanti Pulse Connect Secure",
-      "slug": "ivanti-pulse-connect-secure"
-    }
+  "countries": [
+    "GB"
   ],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
+  "tags": [
+    "ransomware",
+    "revil",
+    "sodinokibi",
+    "pulse-secure",
+    "vpn",
+    "finance",
+    "administration"
+  ],
+  "figures": {
     "lossUsd": 2300000,
     "ransomDemandedUsd": 6000000,
-    "ransomPaidUsd": 2300000,
-    "downtimeHours": null
+    "ransomPaidUsd": 2300000
   },
-  "vulnerabilities": [
-    "CVE-2019-11510"
+  "rated": "PB:U/PS:U/OB:L/OS:3/SB:N/SS:0/H:O-FUN3+O-PRO3",
+  "victim": {
+    "name": "Travelex",
+    "hq": {
+      "lat": 51.5074,
+      "lng": -0.1278,
+      "city": "London, United Kingdom"
+    }
+  },
+  "actorNames": [
+    "REvil"
   ],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "parties": [
     {
-      "date": "2019-mid",
-      "event": "REvil operators reportedly establish access to Travelex's network via an unpatched Pulse Secure VPN vulnerability (CVE-2019-11510) — a flaw the company had been warned about months earlier."
+      "role": "victim",
+      "ref": "ORG-00593",
+      "name": "Travelex"
     },
     {
-      "date": "2019-12-31",
-      "event": "On New Year's Eve, REvil/Sodinokibi detonates ransomware across Travelex's systems, taking the public website offline and disrupting currency-exchange operations in 26 countries."
+      "role": "actor",
+      "ref": "ACT-00072",
+      "name": "REvil"
     },
     {
-      "date": "2020-01-07",
-      "event": "Bloomberg reports Travelex remains crippled and that REvil is demanding $6 million."
-    },
-    {
-      "date": "2020",
-      "event": "Travelex pays approximately $2.3 million (~285 BTC) to regain access to its data."
-    },
-    {
-      "date": "2020",
-      "event": "Parent company Finablr fails its attempt to sell Travelex; PwC takes over restructuring; Travelex enters administration with the loss of over 1,300 jobs."
+      "role": "exploited-product",
+      "ref": "product/ivanti-pulse-connect-secure",
+      "name": "Ivanti Pulse Connect Secure",
+      "enriched": true
     }
   ],
+  "cves": [
+    {
+      "id": "CVE-2019-11510"
+    }
+  ],
+  "crosswalk": {
+    "cyberbreaches": "travelex-sodinokibi-2019"
+  },
   "references": [
     "https://www.bankinfosecurity.com/travelex-paid-23-million-to-ransomware-attackers-report-a-14094",
     "https://www.bloomberg.com/news/articles/2020-01-07/travelex-crippled-since-new-year-s-eve-by-ransomware-attack",
     "https://www.techradar.com/news/travelex-website-was-hit-by-sodinokibi-ransomware",
     "https://securityboulevard.com/2020/01/travelex-still-down-two-weeks-after-sodinokibi-ransomware-infection/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "travelex-sodinokibi-2019"
-  },
-  "veris": {
-    "action": [
-      "hacking",
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "Travelex Sodinokibi ransomware and collapse (2019–2020)",
+      "summary": "REvil/Sodinokibi operators detonated against Travelex on New Year's Eve 2019 after dwelling in the network for six months via an unpatched Pulse Secure VPN. Travelex paid $2.3 million; parent Finablr failed; PwC put Travelex into administration with the loss of over 1,300 jobs.",
+      "body": "On **New Year's Eve 2019**, the London-based currency-exchange company **Travelex** was hit by **REvil/Sodinokibi** ransomware. The attack — exploiting an unpatched **Pulse Secure VPN** flaw the company had been warned about months earlier — set in motion a chain of events that ultimately ended in the collapse of Travelex's parent **Finablr** and the loss of more than **1,300 jobs**.\n\n## What happened\n\nREvil operators reportedly entered the Travelex network in mid-2019 via **CVE-2019-11510**, a Pulse Secure VPN vulnerability that allowed unauthenticated remote credential disclosure. Security researchers had publicly warned Travelex about exposure on this specific vector before the attack; the patch was not applied.\n\nThe attackers dwelled in the network for approximately **six months** and exfiltrated about **5 GB** of sensitive customer data — dates of birth, credit-card information, National Insurance numbers — before detonating ransomware on **31 December 2019**. Travelex's public website went offline and its currency-exchange operations across 26 countries were severely disrupted.\n\nREvil initially demanded **$6 million**. After weeks of negotiation, Travelex paid approximately **$2.3 million** (~285 BTC).\n\nThe ransomware was only the start of the problem. The reputational and operational damage compounded with a Finablr accounting scandal already in motion. Parent **Finablr** failed in its attempt to sell Travelex, and **PwC** stepped in as administrator — eventually winding down Travelex with the loss of more than **1,300 jobs**.\n\n## Impact\n\n- Currency-exchange operations across 26 countries disrupted.\n- Approximately **5 GB** of customer data including DOB, credit-card details, NI numbers exfiltrated.\n- **$2.3 million** ransom paid.\n- Travelex entered administration; over **1,300 jobs** lost.\n- Finablr's collapse compounded by the ransomware fallout.\n\n## Why it matters\n\nTravelex is the foundational case study for **why patching matters and why ransomware can outlast the company that pays it**. An unpatched VPN flaw, ignored despite specific public warnings, killed a 50-year-old foreign-exchange brand. Every modern board-level cyber-risk discussion in UK finance can be traced back to it.",
+      "timeline": [
+        {
+          "date": "2019-mid",
+          "event": "REvil operators reportedly establish access to Travelex's network via an unpatched Pulse Secure VPN vulnerability (CVE-2019-11510) — a flaw the company had been warned about months earlier."
+        },
+        {
+          "date": "2019-12-31",
+          "event": "On New Year's Eve, REvil/Sodinokibi detonates ransomware across Travelex's systems, taking the public website offline and disrupting currency-exchange operations in 26 countries."
+        },
+        {
+          "date": "2020-01-07",
+          "event": "Bloomberg reports Travelex remains crippled and that REvil is demanding $6 million."
+        },
+        {
+          "date": "2020",
+          "event": "Travelex pays approximately $2.3 million (~285 BTC) to regain access to its data."
+        },
+        {
+          "date": "2020",
+          "event": "Parent company Finablr fails its attempt to sell Travelex; PwC takes over restructuring; Travelex enters administration with the loss of over 1,300 jobs."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Rançongiciel Sodinokibi et effondrement de Travelex (2019–2020)",
+      "summary": "Les opérateurs de REvil/Sodinokibi ont déclenché leur charge contre Travelex le soir du Nouvel An 2019 après avoir séjourné dans le réseau pendant six mois via un VPN Pulse Secure non corrigé. Travelex a versé 2,3 millions de dollars ; la maison mère Finablr a fait défaut ; PwC a placé Travelex en liquidation, avec la perte de plus de 1 300 emplois.",
+      "body": "Le soir du **Nouvel An 2019**, l'entreprise londonienne de change **Travelex** a été frappée par le rançongiciel **REvil/Sodinokibi**. L'attaque — exploitant une faille **Pulse Secure VPN** non corrigée au sujet de laquelle l'entreprise avait été alertée plusieurs mois plus tôt — a déclenché une chaîne d'événements qui s'est finalement achevée par l'effondrement de la maison mère de Travelex, **Finablr**, et la perte de plus de **1 300 emplois**.\n\n## Ce qui s'est passé\n\nLes opérateurs de REvil seraient entrés dans le réseau de Travelex à la mi-2019 via **CVE-2019-11510**, une vulnérabilité Pulse Secure VPN qui permettait la divulgation non authentifiée d'identifiants à distance. Les chercheurs en sécurité avaient publiquement averti Travelex de l'exposition sur ce vecteur spécifique avant l'attaque ; le correctif n'avait pas été appliqué.\n\nLes attaquants ont séjourné dans le réseau pendant environ **six mois** et exfiltré environ **5 Go** de données clients sensibles — dates de naissance, informations de carte de crédit, numéros National Insurance — avant de déclencher le rançongiciel le **31 décembre 2019**. Le site public de Travelex est tombé hors ligne et ses opérations de change à travers 26 pays ont été gravement perturbées.\n\nREvil a d'abord exigé **6 millions de dollars**. Après des semaines de négociation, Travelex a versé environ **2,3 millions de dollars** (~285 BTC).\n\nLe rançongiciel n'était que le début du problème. Les dommages réputationnels et opérationnels se sont aggravés avec un scandale comptable déjà en cours chez Finablr. La maison mère **Finablr** a échoué dans sa tentative de céder Travelex, et **PwC** est intervenu comme administrateur — avant de finalement liquider Travelex, avec la perte de plus de **1 300 emplois**.\n\n## Impact\n\n- Opérations de change perturbées dans 26 pays.\n- Environ **5 Go** de données clients incluant date de naissance, détails de carte de crédit et numéros NI exfiltrés.\n- Rançon de **2,3 millions de dollars** payée.\n- Travelex entré en liquidation ; plus de **1 300 emplois** perdus.\n- L'effondrement de Finablr aggravé par les retombées du rançongiciel.\n\n## Pourquoi cela compte\n\nTravelex est l'étude de cas fondatrice qui démontre **pourquoi le patching importe et pourquoi un rançongiciel peut survivre à l'entreprise qui le paie**. Une faille VPN non corrigée, ignorée malgré des avertissements publics spécifiques, a tué une marque de change de 50 ans. Toute discussion moderne sur le risque cyber au niveau du conseil d'administration dans la finance britannique trouve son origine ici.",
+      "timeline": [
+        {
+          "date": "2019-mid",
+          "event": "Les opérateurs de REvil auraient établi un accès au réseau de Travelex via une vulnérabilité Pulse Secure VPN non corrigée (CVE-2019-11510) — une faille au sujet de laquelle l'entreprise avait été alertée plusieurs mois plus tôt."
+        },
+        {
+          "date": "2019-12-31",
+          "event": "Le soir du Nouvel An, REvil/Sodinokibi déclenche son rançongiciel sur les systèmes de Travelex, mettant le site public hors ligne et perturbant les opérations de change dans 26 pays."
+        },
+        {
+          "date": "2020-01-07",
+          "event": "Bloomberg rapporte que Travelex reste paralysée et que REvil exige 6 millions de dollars."
+        },
+        {
+          "date": "2020",
+          "event": "Travelex verse environ 2,3 millions de dollars (~285 BTC) pour récupérer l'accès à ses données."
+        },
+        {
+          "date": "2020",
+          "event": "La maison mère Finablr échoue dans sa tentative de céder Travelex ; PwC reprend la restructuration ; Travelex entre en liquidation, avec la perte de plus de 1 300 emplois."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2019-12-31T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:02.058Z",
+  "updatedAt": "2026-11-28T11:04:16.097Z"
 }

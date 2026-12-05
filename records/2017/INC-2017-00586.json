@@ -1,213 +1,126 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2017-00586",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2017-00586",
   "state": "published",
-  "lang": "en",
-  "title": "PetroChina: WannaCry cuts card and mobile payments at petrol stations",
-  "summary": "Petrol stations run by China National Petroleum Corp. (PetroChina) in several cities could not take card or mobile payments on Saturday 13 May 2017 because their computers were affected by the ransomware, the company said. It said more than 80% of the affected stations had recovered by Sunday 14 May.",
-  "dates": {
-    "disclosed": "2017-05-13",
-    "occurred": "2017-05-13",
-    "confirmed": null,
-    "published": "2026-12-02T18:45:43.944Z",
-    "updated": "2026-12-02T18:45:43.944Z"
+  "indexable": true,
+  "source": {
+    "key": "id:2017-05-13-petrochina",
+    "hash": "bfa6c9d8ee878a43d64e652bcd85713558cf875d4218e58b55cab1c53dc7d026"
   },
-  "claim": null,
+  "eventKey": "wannacry-2017",
+  "disclosedOn": "2017-05-13",
+  "occurredOn": "2017-05-13",
   "classification": {
-    "vector": "vulnerability-exploit",
-    "impact": "extortion",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "state",
-    "responseStatus": "unknown"
+    "impact": "extortion",
+    "vector": "vulnerability-exploit",
+    "actorType": "state"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 3.1,
-    "base": 3.1,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 0.6,
-      "society": 2.7
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "CN"
+  ],
+  "stateAttributions": [
+    {
+      "by": "US",
+      "basis": "government-attribution",
+      "source": "https://trumpwhitehouse.archives.gov/briefings-statements/press-briefing-on-the-attribution-of-the-wannacry-malware-attack-to-north-korea-121917/",
+      "country": "KP",
+      "certainty": "stated"
     },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 1
-      },
-      {
-        "party": "society",
-        "kind": "FUN",
-        "severity": 2
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U",
-      "SP": "C"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:N/PS:0/OB:L/OS:1/SB:M/SS:2/H:O-FUN1+S-FUN2/AS:C/AC:U/SP:C"
-  },
+    {
+      "by": "GB",
+      "basis": "government-attribution",
+      "source": "https://www.gov.uk/government/news/foreign-office-minister-condemns-north-korean-actor-for-wannacry-attacks",
+      "country": "KP",
+      "certainty": "stated"
+    }
+  ],
+  "tags": [
+    "ransomware",
+    "wannacry",
+    "eternalblue"
+  ],
   "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
     "disrupted": true,
-    "safety": null,
     "service": "degraded",
-    "reach": "national",
-    "downstreamOrgs": null
+    "reach": "national"
   },
+  "rated": "PB:N/PS:0/OB:L/OS:1/SB:M/SS:2/H:O-FUN1+S-FUN2",
   "victim": {
-    "id": "ORG-48180",
-    "name": "PetroChina",
-    "slug": "petrochina",
-    "sectors": [
-      "retail"
-    ],
-    "naics": [
-      "44-45"
-    ],
-    "countries": [
-      "CN"
-    ],
-    "sameEvent": [
-      "INC-2017-00034",
-      "INC-2017-00573",
-      "INC-2017-00574",
-      "INC-2017-00575",
-      "INC-2017-00576",
-      "INC-2017-00577",
-      "INC-2017-00578",
-      "INC-2017-00579",
-      "INC-2017-00580",
-      "INC-2017-00581",
-      "INC-2017-00582",
-      "INC-2017-00583",
-      "INC-2017-00584",
-      "INC-2017-00585",
-      "INC-2017-00587",
-      "INC-2017-00588",
-      "INC-2017-00589",
-      "INC-2017-00590",
-      "INC-2017-00591",
-      "INC-2017-00618",
-      "INC-2018-00564"
-    ],
-    "stateAttributions": [
-      {
-        "by": "US",
-        "basis": "government-attribution",
-        "source": "https://trumpwhitehouse.archives.gov/briefings-statements/press-briefing-on-the-attribution-of-the-wannacry-malware-attack-to-north-korea-121917/",
-        "country": "KP",
-        "certainty": "stated"
-      },
-      {
-        "by": "GB",
-        "basis": "government-attribution",
-        "source": "https://www.gov.uk/government/news/foreign-office-minister-condemns-north-korean-actor-for-wannacry-attacks",
-        "country": "KP",
-        "certainty": "stated"
-      }
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "name": "PetroChina"
   },
-  "actors": [
-    {
-      "id": "ACT-00022",
-      "name": "Lazarus Group",
-      "slug": "lazarus-group",
-      "aliases": [
-        "APT38",
-        "Hidden Cobra",
-        "Zinc",
-        "TraderTraitor",
-        "Stardust Chollima"
-      ],
-      "externalIds": {
-        "mitre": "G0082"
-      },
-      "attribution": {
-        "basis": "government-attribution",
-        "certainty": "stated",
-        "source": "https://www.gov.uk/government/news/foreign-office-minister-condemns-north-korean-actor-for-wannacry-attacks"
-      }
-    }
+  "actorNames": [
+    "Lazarus Group"
   ],
-  "individuals": [],
-  "malware": [
+  "parties": [
     {
-      "name": "WannaCry",
-      "slug": "wannacry",
-      "externalIds": {
-        "mitre": "S0366"
-      }
-    }
-  ],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [
-      "INC-2017-00034"
-    ],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [
-    "CVE-2017-0144"
-  ],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2017-05-13",
-      "event": "Card and mobile payments fail at PetroChina petrol stations."
+      "role": "victim",
+      "ref": "ORG-48180",
+      "name": "PetroChina"
     },
     {
-      "date": "2017-05-14",
-      "event": "The company says over 80% of affected stations have recovered."
+      "role": "actor",
+      "ref": "ACT-00022",
+      "name": "Lazarus Group",
+      "basis": "government-attribution",
+      "source": "https://www.gov.uk/government/news/foreign-office-minister-condemns-north-korean-actor-for-wannacry-attacks"
+    },
+    {
+      "role": "malware",
+      "ref": "malware/wannacry",
+      "name": "WannaCry"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2017-00034",
+      "source": "https://www.caixinglobal.com/2017-05-15/wannacry-ransomware-hijacks-chinas-schools-government-agencies-101090744.html",
+      "createdAt": "2026-12-02T18:45:43.948Z"
+    }
+  ],
+  "cves": [
+    {
+      "id": "CVE-2017-0144"
     }
   ],
   "references": [
     "https://www.caixinglobal.com/2017-05-15/wannacry-ransomware-hijacks-chinas-schools-government-agencies-101090744.html",
     "https://www.chinadaily.com.cn/a/201705/18/WS59bbe322a310ded8ac189cd5.html"
   ],
-  "crosswalk": {},
-  "veris": {
-    "action": [
-      "hacking",
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "PetroChina: WannaCry cuts card and mobile payments at petrol stations",
+      "summary": "Petrol stations run by China National Petroleum Corp. (PetroChina) in several cities could not take card or mobile payments on Saturday 13 May 2017 because their computers were affected by the ransomware, the company said. It said more than 80% of the affected stations had recovered by Sunday 14 May.",
+      "timeline": [
+        {
+          "date": "2017-05-13",
+          "event": "Card and mobile payments fail at PetroChina petrol stations."
+        },
+        {
+          "date": "2017-05-14",
+          "event": "The company says over 80% of affected stations have recovered."
+        }
+      ]
+    },
+    "fr": {
+      "title": "PetroChina : WannaCry coupe les paiements par carte et mobile dans des stations-service",
+      "summary": "Des stations-service exploitées par China National Petroleum Corp. (PetroChina) dans plusieurs villes n’ont pas pu accepter de paiements par carte ou par mobile le samedi 13 mai 2017, leurs ordinateurs étant touchés par le rançongiciel, a indiqué l’entreprise. Elle a précisé que plus de 80 % des stations concernées avaient été rétablies le dimanche 14 mai.",
+      "timeline": [
+        {
+          "date": "2017-05-13",
+          "event": "Les paiements par carte et par mobile échouent dans des stations PetroChina."
+        },
+        {
+          "date": "2017-05-14",
+          "event": "L’entreprise indique que plus de 80 % des stations touchées sont rétablies."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-12-02T18:45:43.944Z",
+  "createdAt": "2026-12-02T18:45:43.944Z",
+  "updatedAt": "2026-12-02T18:45:43.944Z"
 }

@@ -1,129 +1,53 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2021-00093",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2021-00093",
   "state": "published",
-  "lang": "en",
-  "title": "Thailand 106-million traveller database exposure",
-  "summary": "An unsecured Elasticsearch database left the passport numbers, visa data and arrival-card details of more than 106 million foreign visitors to Thailand openly accessible on the internet.",
-  "dates": {
-    "disclosed": "2021-09-21",
-    "occurred": "2021-08-20",
-    "confirmed": null,
-    "published": "2021-09-21T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:08.415Z"
+  "source": {
+    "key": "cb:thailand-travelers-2021",
+    "hash": "54e9b65ee94aa0fc861725c7de13f6318a8075aa9c3a9991183b1d3d0488d2d3"
   },
-  "claim": null,
+  "disclosedOn": "2021-09-21",
+  "occurredOn": "2021-08-20",
   "classification": {
-    "vector": "misconfiguration",
-    "impact": "exposure",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "impact": "exposure",
+    "vector": "misconfiguration",
     "responseStatus": "resolved"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 4.3,
-    "base": 4.8,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 4.5,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 2
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:X/PS:2/OB:L/OS:U/SB:U/SS:U/H:P-PRI2/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "exposed",
-    "sensitivity": "financial",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "TH"
+  ],
+  "tags": [
+    "misconfiguration",
+    "elasticsearch",
+    "data-exposure",
+    "immigration",
+    "passport-data"
+  ],
+  "figures": {
+    "recordsAffected": 106000000,
+    "peopleAffected": 106000000
   },
   "victim": {
-    "id": "ORG-00798",
     "name": "Royal Thai Government",
-    "slug": "royal-thai-government",
-    "sectors": [
-      "public-administration"
-    ],
-    "naics": [
-      "92"
-    ],
-    "countries": [
-      "TH"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 13.7563,
+      "lng": 100.5018,
+      "city": "Bangkok"
+    }
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": 106000000,
-    "peopleAffected": 106000000,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "parties": [
     {
-      "date": "2021-08-20",
-      "event": "The 200GB Elasticsearch database is indexed by the Censys search engine, making it publicly discoverable."
-    },
-    {
-      "date": "2021-08-22",
-      "event": "Security researcher Bob Diachenko discovers the open database and finds his own travel record inside it."
-    },
-    {
-      "date": "2021-08-22",
-      "event": "Diachenko notifies the Thai authorities under responsible-disclosure protocol."
-    },
-    {
-      "date": "2021-08-23",
-      "event": "Thai authorities acknowledge the incident and secure the database the following day."
-    },
-    {
-      "date": "2021-09-21",
-      "event": "The exposure is publicly reported, covering records of more than 106 million visitors dating back to 2011."
+      "role": "victim",
+      "ref": "ORG-00798",
+      "name": "Royal Thai Government"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "thailand-travelers-2021"
+  },
   "references": [
     "https://securityaffairs.com/122418/data-breach/thailand-visitors-leaked-online.html",
     "https://www.comparitech.com/blog/information-security/thai-traveler-data-leak/",
@@ -131,20 +55,63 @@
     "https://www.bangkokpost.com/business/2185963/personal-data-of-106m-travellers-exposed-online",
     "https://www.theregister.com/2021/09/21/thailand_traveler_info/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "thailand-travelers-2021"
-  },
-  "veris": {
-    "action": [
-      "error"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Thailand 106-million traveller database exposure",
+      "summary": "An unsecured Elasticsearch database left the passport numbers, visa data and arrival-card details of more than 106 million foreign visitors to Thailand openly accessible on the internet.",
+      "body": "In **September 2021**, researchers revealed that a database holding the personal records of **more than 106 million foreign visitors to Thailand** had been left **completely unsecured** on the public internet — no password, no firewall, indexed by a search engine and downloadable by anyone who found it.\n\n## What happened\n\nOn **22 August 2021**, security researcher **Bob Diachenko** of Comparitech located an exposed **Elasticsearch** instance roughly **200GB** in size. It had been indexed by the **Censys** search engine two days earlier, on 20 August. The database contained **106,000,000+ records** of people who had entered Thailand, with dates ranging from **2011 to the present day**.\n\nDiachenko confirmed the data was genuine in the most direct way possible: he found **his own arrival record** in it from an earlier trip to the country.\n\n## What was exposed\n\nEach record contained the kind of information collected on a Thai immigration **arrival card**:\n\n- Full name\n- Arrival date\n- Gender\n- Residency status\n- **Passport number**\n- **Visa information and type**\n- **Thai arrival-card number**\n\nNotably, **no financial data** (credit cards, bank details) was present, which limited the immediate fraud risk. But passport numbers, names and travel history are precisely the identifiers used for identity theft, document forgery and targeted phishing.\n\n## Response\n\nDiachenko followed responsible-disclosure practice and alerted the Thai authorities on the day of discovery. **Thai officials acknowledged the report on 23 August** and **secured the database the next day**. The exposed instance was reportedly replaced with a **honeypot** to study any continued access attempts.\n\nThe Thai government maintained that **no unauthorised third party had accessed the data** before it was locked down — though, as is typical with open databases, the precise window of exposure before Diachenko's discovery could not be established with certainty.\n\n## Why it matters\n\nThe incident is a textbook example of **breach-by-misconfiguration**: there was no sophisticated intrusion, no malware and no ransom — simply a government-held dataset of national scale left open by default. Because the records reached back a decade, the exposure potentially affected **any foreigner who travelled to Thailand since 2011**, making it one of the largest known exposures of cross-border traveller data anywhere.\n\nIt underscored a recurring lesson for the public sector across Southeast Asia: large citizen and visitor datasets accumulate quietly, and a single mis-deployed search index can place tens of millions of people's identity documents within reach of anyone with a browser. The case also fed directly into Thailand's tightening enforcement of its **Personal Data Protection Act (PDPA)**, which came into force in 2022.",
+      "timeline": [
+        {
+          "date": "2021-08-20",
+          "event": "The 200GB Elasticsearch database is indexed by the Censys search engine, making it publicly discoverable."
+        },
+        {
+          "date": "2021-08-22",
+          "event": "Security researcher Bob Diachenko discovers the open database and finds his own travel record inside it."
+        },
+        {
+          "date": "2021-08-22",
+          "event": "Diachenko notifies the Thai authorities under responsible-disclosure protocol."
+        },
+        {
+          "date": "2021-08-23",
+          "event": "Thai authorities acknowledge the incident and secure the database the following day."
+        },
+        {
+          "date": "2021-09-21",
+          "event": "The exposure is publicly reported, covering records of more than 106 million visitors dating back to 2011."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Exposition d'une base de 106 millions de voyageurs en Thaïlande",
+      "summary": "Une base de données Elasticsearch non sécurisée a rendu librement accessibles sur Internet les numéros de passeport, données de visa et cartes d'arrivée de plus de 106 millions de visiteurs étrangers de la Thaïlande.",
+      "body": "En **septembre 2021**, des chercheurs ont révélé qu'une base de données contenant les dossiers personnels de **plus de 106 millions de visiteurs étrangers de la Thaïlande** avait été laissée **totalement non sécurisée** sur l'Internet public — sans mot de passe, sans pare-feu, indexée par un moteur de recherche et téléchargeable par quiconque la trouvait.\n\n## Ce qui s'est passé\n\nLe **22 août 2021**, le chercheur en sécurité **Bob Diachenko** de Comparitech a localisé une instance **Elasticsearch** exposée, d'une taille d'environ **200 Go**. Elle avait été indexée par le moteur de recherche **Censys** deux jours plus tôt, le 20 août. La base contenait **plus de 106 000 000 de dossiers** de personnes entrées en Thaïlande, avec des dates allant de **2011 à nos jours**.\n\nDiachenko a confirmé l'authenticité des données de la manière la plus directe possible : il y a trouvé **son propre dossier d'arrivée** d'un voyage antérieur dans le pays.\n\n## Ce qui a été exposé\n\nChaque dossier contenait le type d'informations recueillies sur une **carte d'arrivée** d'immigration thaïlandaise :\n\n- Nom complet\n- Date d'arrivée\n- Sexe\n- Statut de résidence\n- **Numéro de passeport**\n- **Informations et type de visa**\n- **Numéro de carte d'arrivée thaïlandaise**\n\nNotamment, **aucune donnée financière** (cartes de crédit, coordonnées bancaires) n'était présente, ce qui limitait le risque immédiat de fraude. Mais les numéros de passeport, les noms et l'historique de voyage sont précisément les identifiants utilisés pour l'usurpation d'identité, la falsification de documents et le hameçonnage ciblé.\n\n## Réponse\n\nDiachenko a suivi la pratique de divulgation responsable et alerté les autorités thaïlandaises le jour même de la découverte. **Les responsables thaïlandais ont reconnu le signalement le 23 août** et **sécurisé la base le lendemain**. L'instance exposée aurait été remplacée par un **pot de miel** (honeypot) afin d'étudier d'éventuelles tentatives d'accès ultérieures.\n\nLe gouvernement thaïlandais a soutenu qu'**aucun tiers non autorisé n'avait accédé aux données** avant leur verrouillage — bien que, comme c'est souvent le cas avec les bases ouvertes, la fenêtre précise d'exposition avant la découverte de Diachenko n'ait pu être établie avec certitude.\n\n## Pourquoi c'est important\n\nL'incident est un exemple classique de **violation par mauvaise configuration** : pas d'intrusion sophistiquée, pas de logiciel malveillant et pas de rançon — simplement un jeu de données détenu par l'État, d'ampleur nationale, laissé ouvert par défaut. Comme les dossiers remontaient à une décennie, l'exposition a potentiellement touché **tout étranger ayant voyagé en Thaïlande depuis 2011**, ce qui en fait l'une des plus vastes expositions connues de données de voyageurs transfrontaliers au monde.\n\nIl a souligné une leçon récurrente pour le secteur public en Asie du Sud-Est : de grands ensembles de données sur les citoyens et les visiteurs s'accumulent discrètement, et un seul index de recherche mal déployé peut placer les documents d'identité de dizaines de millions de personnes à la portée de quiconque dispose d'un navigateur. L'affaire a également alimenté directement le durcissement de l'application de la **loi thaïlandaise sur la protection des données personnelles (PDPA)**, entrée en vigueur en 2022.",
+      "timeline": [
+        {
+          "date": "2021-08-20",
+          "event": "La base Elasticsearch de 200 Go est indexée par le moteur de recherche Censys, la rendant publiquement détectable."
+        },
+        {
+          "date": "2021-08-22",
+          "event": "Le chercheur en sécurité Bob Diachenko découvre la base ouverte et y trouve son propre dossier de voyage."
+        },
+        {
+          "date": "2021-08-22",
+          "event": "Diachenko alerte les autorités thaïlandaises selon le protocole de divulgation responsable."
+        },
+        {
+          "date": "2021-08-23",
+          "event": "Les autorités thaïlandaises reconnaissent l'incident et sécurisent la base le lendemain."
+        },
+        {
+          "date": "2021-09-21",
+          "event": "L'exposition est rendue publique, couvrant les dossiers de plus de 106 millions de visiteurs remontant à 2011."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2021-09-21T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:07.658Z",
+  "updatedAt": "2026-11-30T20:59:08.415Z"
 }

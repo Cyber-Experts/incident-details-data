@@ -1,155 +1,124 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2015-00073",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2015-00073",
   "state": "published",
-  "lang": "en",
-  "title": "InvestBank UAE breach and Hacker Buba extortion",
-  "summary": "A hacker calling himself Hacker Buba breached Sharjah-based InvestBank, demanded a $3 million ransom, and then leaked tens of thousands of customer records including credit card numbers, passports and account details when the bank refused to pay.",
-  "dates": {
-    "disclosed": "2015-12-01",
-    "occurred": "2015-11-01",
-    "confirmed": null,
-    "published": "2015-12-01T12:00:00.000Z",
-    "updated": "2026-11-28T01:36:23.261Z"
+  "source": {
+    "key": "cb:invest-bank-uae-2015",
+    "hash": "7895b45af1e5189a7cce1801c646d2ac3e93f52b7bfeffb9d26dd547c68a3c4d"
   },
-  "claim": null,
+  "disclosedOn": "2015-12-01",
+  "occurredOn": "2015-11-01",
   "classification": {
-    "vector": "unknown",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "impact": "data-theft",
     "responseStatus": "resolved"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 3.5,
-    "base": 3.9,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 3.5,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:M/PS:3/OB:L/OS:U/SB:U/SS:U/H:P-PRI3/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "financial",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00218",
-    "name": "InvestBank",
-    "slug": "investbank",
-    "sectors": [
-      "finance"
-    ],
-    "naics": [
-      "52"
-    ],
-    "countries": [
-      "AE"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00029",
-      "name": "Hacker Buba",
-      "slug": "hacker-buba"
-    }
+  "sectors": [
+    "finance"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "countries": [
+    "AE"
+  ],
+  "tags": [
+    "data-breach",
+    "extortion",
+    "banking",
+    "data-leak",
+    "dark-web"
+  ],
+  "figures": {
     "recordsAffected": 40000,
     "peopleAffected": 40000,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": 3000000,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "ransomDemandedUsd": 3000000
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "victim": {
+    "name": "InvestBank",
+    "hq": {
+      "lat": 25.3463,
+      "lng": 55.4209,
+      "city": "Sharjah"
+    }
+  },
+  "actorNames": [
+    "Hacker Buba"
+  ],
+  "parties": [
     {
-      "date": "2015-11-01",
-      "event": "A hacker using the alias 'Hacker Buba' compromises InvestBank's systems and exfiltrates customer data."
+      "role": "victim",
+      "ref": "ORG-00218",
+      "name": "InvestBank"
     },
     {
-      "date": "2015-12-01",
-      "event": "Hacker Buba demands a $3 million ransom from InvestBank to prevent publication of the stolen data."
-    },
-    {
-      "date": "2015-12-15",
-      "event": "After the bank refuses to pay, the attacker begins leaking customer records publicly via social media and file-sharing."
-    },
-    {
-      "date": "2016-01-31",
-      "event": "Hacker Buba continues to advertise and sell the dataset via Twitter into late January."
-    },
-    {
-      "date": "2016-05-01",
-      "event": "A group called Bozkurt Hackers re-releases a 10 GB dump; InvestBank says it is the same data stolen the previous year, not a new breach."
+      "role": "actor",
+      "ref": "ACT-00029",
+      "name": "Hacker Buba"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "invest-bank-uae-2015"
+  },
   "references": [
     "https://www.securityweek.com/investbank-says-leaked-data-old-breach/",
     "https://www.databreachtoday.com/investbank-uae-breached-a-9086",
     "https://hackread.com/uae-investbank-qatar-national-bank-data-dark-web/",
     "https://www.bitdefender.com/en-us/blog/hotforsecurity/hacker-demands-3-million-ransom-for-keeping-the-lid-on-stolen-uae-bank-customer-information"
   ],
-  "crosswalk": {
-    "cyberbreaches": "invest-bank-uae-2015"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "InvestBank UAE breach and Hacker Buba extortion",
+      "summary": "A hacker calling himself Hacker Buba breached Sharjah-based InvestBank, demanded a $3 million ransom, and then leaked tens of thousands of customer records including credit card numbers, passports and account details when the bank refused to pay.",
+      "body": "In late **2015**, a hacker operating under the alias **Hacker Buba** breached **InvestBank**, a commercial bank headquartered in **Sharjah, United Arab Emirates**, and attempted to extort **$3 million** in exchange for not publishing the stolen data. When the bank refused, the attacker dumped tens of thousands of sensitive customer records online — one of the first high-profile **bank-extortion-and-leak** incidents in the Gulf.\n\n## What happened\n\nHacker Buba claimed to have penetrated InvestBank's systems and exfiltrated a large trove of customer information. In **December 2015**, the attacker contacted the bank demanding **$3 million** to keep the data private. InvestBank declined to pay. In the weeks that followed, the hacker released customer records publicly and continued to **advertise and sell the dataset via Twitter** into late January 2016.\n\nThe leaked data was unusually sensitive for a financial institution. According to reporting, it included **full customer names, dates of birth, credit card numbers, account details, passport information and CVV codes** — effectively everything needed to commit large-scale financial fraud.\n\n## Impact\n\n- Roughly **40,000 customers** were reported affected, with personal and financial data exposed.\n- The exposure of **card numbers and CVV codes** created direct fraud risk, forcing card reissuance and heightened monitoring.\n- In **May 2016**, a separate group calling itself **Bozkurt Hackers** re-released a **10 GB** dump; InvestBank stated this was the **same data** stolen the previous year, not a new breach, and researchers doubted Bozkurt was the original intruder.\n- The repeated re-circulation kept the stolen records in play on the **dark web**, where copies were reportedly sold for trivial sums.\n\n## Attribution\n\nThe original breach was claimed by the lone actor **Hacker Buba**, whose real identity was never established. The later re-release by **Bozkurt Hackers** appeared to be opportunistic recycling — analysts assessed the group was seeking notoriety rather than having carried out the original intrusion. No arrests were publicly reported.\n\n## Why it matters\n\nThe InvestBank case was an early, vivid demonstration of the **extort-then-leak** playbook against Gulf financial institutions — years before ransomware gangs industrialized the model with leak sites. It showed that refusing to pay does not guarantee containment once data is exfiltrated, and that **leaked banking data resurfaces repeatedly**. The incident helped push UAE regulators and banks toward stricter breach-notification expectations and stronger protection of cardholder data.",
+      "timeline": [
+        {
+          "date": "2015-11-01",
+          "event": "A hacker using the alias 'Hacker Buba' compromises InvestBank's systems and exfiltrates customer data."
+        },
+        {
+          "date": "2015-12-01",
+          "event": "Hacker Buba demands a $3 million ransom from InvestBank to prevent publication of the stolen data."
+        },
+        {
+          "date": "2015-12-15",
+          "event": "After the bank refuses to pay, the attacker begins leaking customer records publicly via social media and file-sharing."
+        },
+        {
+          "date": "2016-01-31",
+          "event": "Hacker Buba continues to advertise and sell the dataset via Twitter into late January."
+        },
+        {
+          "date": "2016-05-01",
+          "event": "A group called Bozkurt Hackers re-releases a 10 GB dump; InvestBank says it is the same data stolen the previous year, not a new breach."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Violation d'InvestBank aux Émirats arabes unis et extorsion par Hacker Buba",
+      "summary": "Un pirate se faisant appeler Hacker Buba a compromis InvestBank, basée à Sharjah, exigé une rançon de 3 millions de dollars, puis divulgué des dizaines de milliers de dossiers clients — dont numéros de cartes de crédit, passeports et détails de comptes — lorsque la banque a refusé de payer.",
+      "body": "Fin **2015**, un pirate opérant sous l'alias **Hacker Buba** a compromis **InvestBank**, une banque commerciale dont le siège est à **Sharjah, aux Émirats arabes unis**, et a tenté d'extorquer **3 millions de dollars** en échange de la non-publication des données volées. Lorsque la banque a refusé, l'attaquant a divulgué en ligne des dizaines de milliers de dossiers clients sensibles — l'un des premiers incidents médiatisés d'**extorsion-puis-divulgation** bancaire dans le Golfe.\n\n## Ce qui s'est passé\n\nHacker Buba a affirmé avoir pénétré les systèmes d'InvestBank et exfiltré un vaste ensemble d'informations clients. En **décembre 2015**, l'attaquant a contacté la banque en exigeant **3 millions de dollars** pour garder les données confidentielles. InvestBank a refusé de payer. Dans les semaines qui ont suivi, le pirate a publié des dossiers clients et a continué à **promouvoir et vendre le jeu de données via Twitter** jusqu'à fin janvier 2016.\n\nLes données divulguées étaient exceptionnellement sensibles pour un établissement financier. Selon les rapports, elles comprenaient **noms complets des clients, dates de naissance, numéros de cartes de crédit, détails de comptes, informations de passeport et codes CVV** — en somme, tout ce qui est nécessaire pour commettre une fraude financière à grande échelle.\n\n## Impact\n\n- Environ **40 000 clients** auraient été touchés, avec des données personnelles et financières exposées.\n- L'exposition des **numéros de cartes et des codes CVV** a créé un risque direct de fraude, imposant la réémission de cartes et un renforcement de la surveillance.\n- En **mai 2016**, un groupe distinct se faisant appeler **Bozkurt Hackers** a republié un dump de **10 Go** ; InvestBank a déclaré qu'il s'agissait des **mêmes données** volées l'année précédente, et non d'une nouvelle violation, et les chercheurs doutaient que Bozkurt soit l'intrus d'origine.\n- La recirculation répétée a maintenu les dossiers volés en circulation sur le **dark web**, où des copies auraient été vendues pour des sommes dérisoires.\n\n## Attribution\n\nLa violation initiale a été revendiquée par l'acteur isolé **Hacker Buba**, dont la véritable identité n'a jamais été établie. La republication ultérieure par les **Bozkurt Hackers** est apparue comme un recyclage opportuniste — les analystes ont estimé que le groupe cherchait la notoriété plutôt que d'avoir mené l'intrusion d'origine. Aucune arrestation n'a été rendue publique.\n\n## Pourquoi c'est important\n\nL'affaire InvestBank a été une démonstration précoce et frappante du mode opératoire **extorsion-puis-divulgation** contre les établissements financiers du Golfe — des années avant que les gangs de rançongiciels n'industrialisent ce modèle avec des sites de fuite. Elle a montré que refuser de payer ne garantit pas le confinement une fois les données exfiltrées, et que les **données bancaires divulguées resurgissent à répétition**. L'incident a contribué à pousser les régulateurs et les banques des Émirats vers des exigences plus strictes de notification des violations et une meilleure protection des données des porteurs de cartes.",
+      "timeline": [
+        {
+          "date": "2015-11-01",
+          "event": "Un pirate utilisant l'alias « Hacker Buba » compromet les systèmes d'InvestBank et exfiltre des données de clients."
+        },
+        {
+          "date": "2015-12-01",
+          "event": "Hacker Buba exige une rançon de 3 millions de dollars d'InvestBank pour empêcher la publication des données volées."
+        },
+        {
+          "date": "2015-12-15",
+          "event": "Après le refus de la banque de payer, l'attaquant commence à divulguer publiquement des dossiers clients via les réseaux sociaux et le partage de fichiers."
+        },
+        {
+          "date": "2016-01-31",
+          "event": "Hacker Buba continue de promouvoir et de vendre le jeu de données via Twitter jusqu'à fin janvier."
+        },
+        {
+          "date": "2016-05-01",
+          "event": "Un groupe nommé Bozkurt Hackers republie un dump de 10 Go ; InvestBank affirme qu'il s'agit des mêmes données volées l'année précédente, et non d'une nouvelle violation."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2015-12-01T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:25:56.646Z",
+  "updatedAt": "2026-11-28T01:36:23.261Z"
 }

@@ -1,284 +1,176 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2017-00041",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2017-00041",
   "state": "published",
-  "lang": "en",
-  "title": "NotPetya destructive wiper",
-  "summary": "A destructive wiper disguised as ransomware, propagated via a compromised Ukrainian accounting software update. Estimated $10 billion in global damage — the most economically destructive cyberattack in history.",
-  "dates": {
-    "disclosed": "2017-06-27",
-    "occurred": "2017-04-14",
-    "confirmed": null,
-    "published": "2017-06-27T12:00:00.000Z",
-    "updated": "2026-12-02T18:45:44.435Z"
+  "source": {
+    "key": "cb:notpetya-2017",
+    "hash": "7eafdb8f46b591801a0bc321193c0109542aa9764859bc9253474a641958e9cf"
   },
-  "claim": null,
+  "eventKey": "notpetya-2017",
+  "disclosedOn": "2017-06-27",
+  "occurredOn": "2017-04-14",
   "classification": {
-    "vector": "supply-chain",
+    "confidence": "confirmed",
     "impact": "destruction",
+    "vector": "supply-chain",
     "motive": "sabotage",
+    "responseStatus": "resolved",
     "causes": [
       "ICE-402"
-    ],
-    "confidence": "confirmed",
-    "actorType": "unknown",
-    "responseStatus": "resolved"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 9.1,
-    "base": 9.1,
-    "level": "critical",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 7,
-      "society": 7
-    },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 3
-      },
-      {
-        "party": "organisations",
-        "kind": "PRO",
-        "severity": 3
-      },
-      {
-        "party": "society",
-        "kind": "FUN",
-        "severity": 3
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "A",
-      "CO": "9",
-      "SP": "O"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:X/OS:3/SB:X/SS:3/H:O-FUN3+O-PRO3+S-FUN3/AS:C/AC:A/CO:9/SP:O"
+  "sectors": [
+    "manufacturing",
+    "transportation",
+    "information",
+    "finance",
+    "healthcare"
+  ],
+  "countries": [
+    "UA",
+    "US",
+    "DE",
+    "GB",
+    "FR"
+  ],
+  "tags": [
+    "wiper",
+    "sandworm",
+    "russia",
+    "ukraine",
+    "supply-chain",
+    "notpetya"
+  ],
+  "figures": {
+    "lossUsd": 10000000000,
+    "ransomDemandedUsd": 300,
+    "downtimeHours": 720
   },
-  "harm": {
-    "data": null,
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": "destroyed",
-    "disrupted": true,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "rated": "PB:U/PS:U/OB:X/OS:3/SB:X/SS:3/H:O-FUN3+O-PRO3+S-FUN3",
   "victim": {
     "name": "M.E.Doc users",
     "kind": "group",
-    "slug": null,
-    "sectors": [
-      "manufacturing",
-      "transportation",
-      "information",
-      "finance",
-      "healthcare"
-    ],
-    "naics": [
-      "31-33",
-      "48-49",
-      "51",
-      "52",
-      "62"
-    ],
-    "countries": [
-      "UA",
-      "US",
-      "DE",
-      "GB",
-      "FR"
-    ],
-    "sameEvent": [
-      "INC-2017-00592",
-      "INC-2017-00593",
-      "INC-2017-00594",
-      "INC-2017-00595",
-      "INC-2017-00596",
-      "INC-2017-00597",
-      "INC-2017-00598",
-      "INC-2017-00599",
-      "INC-2017-00600",
-      "INC-2017-00601",
-      "INC-2017-00602",
-      "INC-2017-00603",
-      "INC-2017-00604",
-      "INC-2017-00605",
-      "INC-2017-00606",
-      "INC-2017-00607",
-      "INC-2017-00608",
-      "INC-2017-00609",
-      "INC-2017-00610",
-      "INC-2017-00611",
-      "INC-2017-00612",
-      "INC-2017-00613",
-      "INC-2017-00614",
-      "INC-2017-00615",
-      "INC-2017-00616",
-      "INC-2017-00617"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 50.4501,
+      "lng": 30.5234,
+      "city": "Kyiv, Ukraine"
+    }
   },
-  "actors": [
+  "actorNames": [
+    "Sandworm",
+    "GRU Unit 74455"
+  ],
+  "parties": [
     {
-      "id": "ACT-00047",
-      "name": "GRU Unit 74455",
-      "slug": "gru-unit-74455"
+      "role": "actor",
+      "ref": "ACT-00047",
+      "name": "GRU Unit 74455"
     },
     {
-      "id": "ACT-00900",
-      "name": "Sandworm",
-      "slug": "sandworm",
-      "aliases": [
-        "Quedagh",
-        "VOODOO BEAR",
-        "TEMP.Noble",
-        "IRON VIKING",
-        "ELECTRUM",
-        "TeleBots",
-        "IRIDIUM",
-        "Blue Echidna",
-        "FROZENBARENTS",
-        "UAC-0113",
-        "Seashell Blizzard",
-        "UAC-0082",
-        "APT44",
-        "BE2",
-        "PHANTOM",
-        "BlackEnergy Lite"
-      ],
-      "externalIds": {
-        "misp": "f512de42-f76b-40d2-9923-59e7dbdfec35",
-        "mitre": "G0034",
-        "malpedia": "Sandworm"
-      }
-    }
-  ],
-  "individuals": [],
-  "malware": [],
-  "products": [
+      "role": "actor",
+      "ref": "ACT-00900",
+      "name": "Sandworm"
+    },
     {
+      "role": "exploited-product",
+      "ref": "product/microsoft-smbv1",
       "name": "Microsoft SMBv1",
-      "slug": "microsoft-smbv1"
+      "enriched": true
     }
   ],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": "origin",
-    "origins": [],
-    "downstream": [
-      "INC-2017-00617",
-      "INC-2017-00616",
-      "INC-2017-00615",
-      "INC-2017-00613",
-      "INC-2017-00614",
-      "INC-2017-00592",
-      "INC-2017-00593",
-      "INC-2017-00594",
-      "INC-2017-00595",
-      "INC-2017-00596",
-      "INC-2017-00597",
-      "INC-2017-00598",
-      "INC-2017-00599",
-      "INC-2017-00600",
-      "INC-2017-00601",
-      "INC-2017-00602",
-      "INC-2017-00603",
-      "INC-2017-00604",
-      "INC-2017-00605",
-      "INC-2017-00606",
-      "INC-2017-00607",
-      "INC-2017-00608",
-      "INC-2017-00609",
-      "INC-2017-00610",
-      "INC-2017-00611",
-      "INC-2017-00612"
-    ],
-    "downstreamTotal": 26,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": 10000000000,
-    "ransomDemandedUsd": 300,
-    "ransomPaidUsd": null,
-    "downtimeHours": 720
-  },
-  "vulnerabilities": [
-    "CVE-2017-0144"
-  ],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "cves": [
     {
-      "date": "2017-04-14",
-      "event": "Shadow Brokers release the EternalBlue SMB exploit (CVE-2017-0144) leaked from the NSA."
-    },
-    {
-      "date": "2017-06-22",
-      "event": "Sandworm operators compromise the update infrastructure of M.E.Doc, a Ukrainian accounting software used by ~80% of Ukrainian businesses for tax filing."
-    },
-    {
-      "date": "2017-06-27",
-      "event": "Malicious M.E.Doc update pushed at 10:30 EEST. Initial infections begin spreading through Ukrainian networks within minutes."
-    },
-    {
-      "date": "2017-06-27",
-      "event": "Maersk's global IT estate is encrypted in roughly 7 minutes via EternalBlue + Mimikatz lateral movement; 4,000 servers and 45,000 workstations destroyed."
-    },
-    {
-      "date": "2017-06-28",
-      "event": "Merck, FedEx-TNT, Mondelez, Saint-Gobain, Reckitt Benckiser, Beiersdorf, and Cadbury disclose impact."
-    },
-    {
-      "date": "2017-07-04",
-      "event": "Cisco Talos and ESET publish analysis showing the ransomware payment scheme was fake — no decryption was possible. Confirmed as a wiper, not ransomware."
-    },
-    {
-      "date": "2018-02-15",
-      "event": "U.S., U.K., Australia, Canada, Denmark and others jointly attribute NotPetya to the Russian military."
-    },
-    {
-      "date": "2020-10-19",
-      "event": "U.S. DOJ unseals indictment of six GRU Unit 74455 officers for NotPetya and other Sandworm operations."
+      "id": "CVE-2017-0144"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "notpetya-2017"
+  },
   "references": [
     "https://www.justice.gov/opa/pr/six-russian-gru-officers-charged-connection-worldwide-deployment-destructive-malware-and",
     "https://www.wired.com/story/notpetya-cyberattack-ukraine-russia-code-crashed-the-world/",
     "https://www.nato.int/cps/en/natohq/news_165039.htm"
   ],
-  "crosswalk": {
-    "cyberbreaches": "notpetya-2017"
-  },
-  "veris": {
-    "action": [
-      "hacking",
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "integrity"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Grudge"
+  "texts": {
+    "en": {
+      "title": "NotPetya destructive wiper",
+      "summary": "A destructive wiper disguised as ransomware, propagated via a compromised Ukrainian accounting software update. Estimated $10 billion in global damage — the most economically destructive cyberattack in history.",
+      "body": "On **27 June 2017**, the Russian GRU's **Unit 74455** (publicly known as Sandworm) released **NotPetya**, a destructive wiper disguised as ransomware that became, in dollar terms, **the most damaging cyberattack in history**. The target was Ukraine; the blast radius reached every multinational with a single Ukrainian subsidiary.\n\n## What happened\n\nSandworm operators compromised the update infrastructure of **M.E.Doc**, a Ukrainian accounting software vendor whose tax-filing tool was installed on roughly 80% of Ukrainian businesses' workstations. At **10:30 EEST on 27 June** — the eve of Ukraine's Constitution Day holiday — a malicious M.E.Doc update pushed a wiper carrying:\n\n- **EternalBlue** (CVE-2017-0144), the NSA's SMB exploit leaked by Shadow Brokers two months earlier\n- **Mimikatz**-style credential harvesting\n- A modified **Petya** ransomware shell as cover\n\nThe payload spread laterally via EternalBlue and credential reuse — and was unstoppably efficient. **Maersk's entire global IT estate was destroyed in approximately seven minutes**: 4,000 servers and 45,000 workstations went dark in a coordinated wave that propagated faster than any human could respond.\n\nThe \"ransomware\" demand was for **$300 in bitcoin**, paid to a single hardcoded wallet with no per-victim infrastructure for delivering decryption. Within days Cisco Talos and ESET confirmed that no decryption was possible — the malware's \"encryption\" was destructive corruption, not a recoverable cipher. It was a **wiper masquerading as ransomware**, a destructive operation with a smokescreen.\n\n## Impact\n\n- **A.P. Moller-Maersk**: ~$300M direct loss + multi-week shipping disruption affecting roughly 20% of global container capacity. Maersk re-built its entire IT estate from a single surviving domain controller in Ghana that happened to be offline during the wave.\n- **Merck**: ~$870M loss; pharmaceutical manufacturing disrupted for months. Litigated insurance coverage and won — the **\"act of war\" exclusion** dispute that followed established important precedent for cyber-insurance.\n- **FedEx-TNT**: ~$400M loss; TNT's European operations effectively rebuilt from scratch.\n- **Mondelez**: ~$100M loss; Cadbury production lines halted. Same insurance dispute as Merck.\n- **Saint-Gobain**: ~€220M loss; French construction-materials operations across Europe paralyzed.\n- **Reckitt Benckiser, Beiersdorf, Cadbury, Nuance Communications, WPP, Heritage Valley Health System**: each reported losses in the tens of millions.\n- **Total global damage: approximately $10 billion.**\n\n## Attribution\n\nIn **February 2018**, the U.S., U.K., Australia, Canada, Denmark, Estonia, Lithuania, Norway, Latvia and Finland jointly attributed NotPetya to the **Russian military**. On **19 October 2020**, the U.S. Department of Justice unsealed an indictment of [six named GRU Unit 74455 officers](/en/attacker/sandworm-six) — Andrienko, Detistov, Frolov, Kovalev, Ochichenko, and Pliskin — for NotPetya and a string of other Sandworm operations.\n\n## Why it matters\n\nNotPetya is the **canonical case for cyberattack collateral damage at the global scale**. The intended target was Ukraine, but Sandworm's selection of M.E.Doc as the supply-chain vector — knowing it was deeply embedded in any multinational with Ukrainian operations — guaranteed worldwide propagation. The operation also catalysed:\n\n- The **\"act of war\" cyber-insurance litigation** (Merck v. ACE et al., Mondelez v. Zurich) that reshaped exclusion clauses for nation-state attacks.\n- The 2018 U.S. **Cyber Solarium Commission** and subsequent SEC disclosure rule changes around material cyber incidents.\n- The doctrinal reclassification of **wiper-as-ransomware** as a distinct technique tracked separately by every major threat-intel program.",
+      "timeline": [
+        {
+          "date": "2017-04-14",
+          "event": "Shadow Brokers release the EternalBlue SMB exploit (CVE-2017-0144) leaked from the NSA."
+        },
+        {
+          "date": "2017-06-22",
+          "event": "Sandworm operators compromise the update infrastructure of M.E.Doc, a Ukrainian accounting software used by ~80% of Ukrainian businesses for tax filing."
+        },
+        {
+          "date": "2017-06-27",
+          "event": "Malicious M.E.Doc update pushed at 10:30 EEST. Initial infections begin spreading through Ukrainian networks within minutes."
+        },
+        {
+          "date": "2017-06-27",
+          "event": "Maersk's global IT estate is encrypted in roughly 7 minutes via EternalBlue + Mimikatz lateral movement; 4,000 servers and 45,000 workstations destroyed."
+        },
+        {
+          "date": "2017-06-28",
+          "event": "Merck, FedEx-TNT, Mondelez, Saint-Gobain, Reckitt Benckiser, Beiersdorf, and Cadbury disclose impact."
+        },
+        {
+          "date": "2017-07-04",
+          "event": "Cisco Talos and ESET publish analysis showing the ransomware payment scheme was fake — no decryption was possible. Confirmed as a wiper, not ransomware."
+        },
+        {
+          "date": "2018-02-15",
+          "event": "U.S., U.K., Australia, Canada, Denmark and others jointly attribute NotPetya to the Russian military."
+        },
+        {
+          "date": "2020-10-19",
+          "event": "U.S. DOJ unseals indictment of six GRU Unit 74455 officers for NotPetya and other Sandworm operations."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Wiper destructeur NotPetya",
+      "summary": "Un wiper destructeur déguisé en rançongiciel, propagé via une mise à jour compromise d'un logiciel comptable ukrainien. Estimé à 10 milliards de dollars de dommages dans le monde — la cyberattaque la plus dévastatrice économiquement de l'histoire.",
+      "body": "Le **27 juin 2017**, l'**Unité 74455** de la GRU russe (connue publiquement sous le nom de Sandworm) a déployé **NotPetya**, un wiper destructeur déguisé en rançongiciel qui est devenu, en termes financiers, **la cyberattaque la plus dommageable de l'histoire**. La cible était l'Ukraine ; le rayon de l'explosion a atteint chaque multinationale possédant ne serait-ce qu'une seule filiale ukrainienne.\n\n## Ce qui s'est passé\n\nLes opérateurs de Sandworm ont compromis l'infrastructure de mise à jour de **M.E.Doc**, un éditeur ukrainien de logiciel comptable dont l'outil de déclaration fiscale était installé sur environ 80 % des postes de travail des entreprises ukrainiennes. À **10h30 EEST le 27 juin** — la veille de la fête de la Constitution ukrainienne — une mise à jour malveillante de M.E.Doc a déployé un wiper embarquant :\n\n- **EternalBlue** (CVE-2017-0144), l'exploit SMB de la NSA divulgué par les Shadow Brokers deux mois plus tôt\n- Une collecte d'identifiants de type **Mimikatz**\n- Une coquille de rançongiciel **Petya** modifiée comme couverture\n\nLa charge utile s'est propagée latéralement via EternalBlue et la réutilisation d'identifiants — avec une efficacité imparable. **L'ensemble du parc informatique mondial de Maersk a été détruit en environ sept minutes** : 4 000 serveurs et 45 000 postes de travail se sont éteints dans une vague coordonnée qui s'est propagée plus vite qu'aucun humain ne pouvait réagir.\n\nLa demande de « rançon » portait sur **300 dollars en bitcoin**, à verser à un unique portefeuille codé en dur, sans aucune infrastructure par victime pour fournir un déchiffrement. En quelques jours, Cisco Talos et ESET ont confirmé qu'aucun déchiffrement n'était possible — le « chiffrement » du malware était une corruption destructrice, et non un chiffrement réversible. Il s'agissait d'un **wiper se faisant passer pour un rançongiciel**, une opération destructrice avec un écran de fumée.\n\n## Impact\n\n- **A.P. Moller-Maersk** : ~300 M$ de pertes directes + des semaines de perturbation des expéditions affectant environ 20 % de la capacité mondiale de conteneurs. Maersk a reconstruit l'intégralité de son parc informatique à partir d'un unique contrôleur de domaine survivant au Ghana, qui se trouvait hors ligne au moment de la vague.\n- **Merck** : ~870 M$ de pertes ; production pharmaceutique perturbée pendant des mois. A intenté un procès sur la couverture d'assurance et l'a gagné — le litige sur l'**exclusion « acte de guerre »** qui s'ensuivit a établi un précédent important pour la cyberassurance.\n- **FedEx-TNT** : ~400 M$ de pertes ; les opérations européennes de TNT ont effectivement été reconstruites à partir de zéro.\n- **Mondelez** : ~100 M$ de pertes ; lignes de production Cadbury à l'arrêt. Même litige d'assurance que Merck.\n- **Saint-Gobain** : ~220 M€ de pertes ; opérations françaises de matériaux de construction paralysées dans toute l'Europe.\n- **Reckitt Benckiser, Beiersdorf, Cadbury, Nuance Communications, WPP, Heritage Valley Health System** : chacun a déclaré des pertes se chiffrant en dizaines de millions.\n- **Dommages mondiaux totaux : environ 10 milliards de dollars.**\n\n## Attribution\n\nEn **février 2018**, les États-Unis, le Royaume-Uni, l'Australie, le Canada, le Danemark, l'Estonie, la Lituanie, la Norvège, la Lettonie et la Finlande ont conjointement attribué NotPetya à l'**armée russe**. Le **19 octobre 2020**, le ministère américain de la Justice a rendu public un acte d'accusation visant [six officiers nommés de la GRU Unit 74455](/fr/attacker/sandworm-six) — Andrienko, Detistov, Frolov, Kovalev, Ochichenko et Pliskin — pour NotPetya et une série d'autres opérations de Sandworm.\n\n## Pourquoi c'est important\n\nNotPetya est le **cas canonique des dommages collatéraux d'une cyberattaque à l'échelle mondiale**. La cible visée était l'Ukraine, mais le choix par Sandworm de M.E.Doc comme vecteur de chaîne d'approvisionnement — sachant qu'il était profondément implanté chez toute multinationale ayant des activités en Ukraine — garantissait une propagation mondiale. L'opération a également catalysé :\n\n- Le **contentieux de cyberassurance sur l'« acte de guerre »** (Merck c. ACE et al., Mondelez c. Zurich) qui a remodelé les clauses d'exclusion relatives aux attaques étatiques.\n- La **Cyber Solarium Commission** américaine de 2018 et les modifications ultérieures des règles de divulgation de la SEC concernant les incidents cyber significatifs.\n- La reclassification doctrinale du **wiper-en-tant-que-rançongiciel** comme une technique distincte, suivie séparément par chaque grand programme de threat intelligence.",
+      "timeline": [
+        {
+          "date": "2017-04-14",
+          "event": "Les Shadow Brokers publient l'exploit SMB EternalBlue (CVE-2017-0144) dérobé à la NSA."
+        },
+        {
+          "date": "2017-06-22",
+          "event": "Les opérateurs de Sandworm compromettent l'infrastructure de mise à jour de M.E.Doc, un logiciel comptable ukrainien utilisé par environ 80 % des entreprises ukrainiennes pour leurs déclarations fiscales."
+        },
+        {
+          "date": "2017-06-27",
+          "event": "La mise à jour malveillante de M.E.Doc est diffusée à 10h30 EEST. Les premières infections commencent à se propager dans les réseaux ukrainiens en quelques minutes."
+        },
+        {
+          "date": "2017-06-27",
+          "event": "L'ensemble du parc informatique mondial de Maersk est chiffré en environ 7 minutes via EternalBlue + déplacement latéral Mimikatz ; 4 000 serveurs et 45 000 postes de travail détruits."
+        },
+        {
+          "date": "2017-06-28",
+          "event": "Merck, FedEx-TNT, Mondelez, Saint-Gobain, Reckitt Benckiser, Beiersdorf et Cadbury révèlent les impacts subis."
+        },
+        {
+          "date": "2017-07-04",
+          "event": "Cisco Talos et ESET publient une analyse montrant que le mécanisme de paiement de la rançon était factice — aucun déchiffrement n'était possible. Confirmé comme un wiper, et non un rançongiciel."
+        },
+        {
+          "date": "2018-02-15",
+          "event": "Les États-Unis, le Royaume-Uni, l'Australie, le Canada, le Danemark et d'autres attribuent conjointement NotPetya à l'armée russe."
+        },
+        {
+          "date": "2020-10-19",
+          "event": "Le DOJ américain rend public l'acte d'accusation de six officiers de la GRU Unit 74455 pour NotPetya et d'autres opérations de Sandworm."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2017-06-27T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:25:58.912Z",
+  "updatedAt": "2026-12-02T18:45:44.435Z"
 }

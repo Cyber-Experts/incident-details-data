@@ -1,135 +1,53 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2022-00010",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2022-00010",
   "state": "published",
-  "lang": "en",
-  "title": "Vodafone Portugal network sabotage",
-  "summary": "A deliberate cyberattack on Vodafone Portugal knocked out 4G/5G mobile data, fixed voice, SMS and television for millions of customers nationwide, disrupting emergency, hospital and ATM services for days.",
-  "dates": {
-    "disclosed": "2022-02-07",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2022-02-07T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:09.922Z"
+  "source": {
+    "key": "cb:vodafone-portugal-2022",
+    "hash": "fb08b2d67c9b7a2da78f3551075b0b21348cbf67065e2c4b70deab59c14911f4"
   },
-  "claim": null,
+  "disclosedOn": "2022-02-07",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "destruction",
     "motive": "sabotage",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "unknown",
     "responseStatus": "resolved"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 6.8,
-    "base": 7.6,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 3.2,
-      "organisations": 2,
-      "society": 5.6
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "FUN",
-        "severity": 2
-      },
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 2
-      },
-      {
-        "party": "society",
-        "kind": "FUN",
-        "severity": 3
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:H/PS:2/OB:M/OS:2/SB:H/SS:3/H:P-FUN2+O-FUN2+S-FUN3/AS:R/AC:U"
-  },
-  "harm": {
-    "data": null,
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": "destroyed",
-    "disrupted": true,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00835",
-    "name": "Vodafone Portugal",
-    "slug": "vodafone-portugal",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "PT"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "PT"
+  ],
+  "tags": [
+    "sabotage",
+    "telecom",
+    "network-outage",
+    "critical-infrastructure",
+    "5g"
+  ],
+  "figures": {
     "peopleAffected": 7400000,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
     "downtimeHours": 48
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:H/PS:2/OB:M/OS:2/SB:H/SS:3/H:P-FUN2+O-FUN2+S-FUN3",
+  "victim": {
+    "name": "Vodafone Portugal",
+    "hq": {
+      "lat": 38.7223,
+      "lng": -9.1393,
+      "city": "Lisbon, Portugal"
+    }
+  },
+  "parties": [
     {
-      "date": "2022-02-07",
-      "event": "A deliberate cyberattack hits Vodafone Portugal's network late in the evening, taking 4G/5G data, fixed voice, SMS and TV services offline nationwide."
-    },
-    {
-      "date": "2022-02-08",
-      "event": "Vodafone publicly confirms the incident as 'a deliberate and malicious cyberattack intended to cause damage and disruption'; mobile voice is largely restored and data runs only on 3G."
-    },
-    {
-      "date": "2022-02-09",
-      "event": "Restoration of 4G mobile data services begins as engineers rebuild affected systems."
-    },
-    {
-      "date": "2022-02-10",
-      "event": "Most services are progressively re-established; Vodafone reports no evidence that customer data was accessed."
+      "role": "victim",
+      "ref": "ORG-00835",
+      "name": "Vodafone Portugal"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "vodafone-portugal-2022"
+  },
   "references": [
     "https://www.vodafone.pt/en/press-releases/2022/2/cyberattack-on-vodafone-portugal.html",
     "https://www.bleepingcomputer.com/news/security/vodafone-portugal-4g-and-5g-services-down-after-cyberattack/",
@@ -137,21 +55,55 @@
     "https://portswigger.net/daily-swig/cyber-attack-at-vodafone-portugal-knocks-mobile-network-services-offline",
     "https://securityaffairs.com/127799/cyber-crime/vodafone-portugal-massive-cyberattack.html"
   ],
-  "crosswalk": {
-    "cyberbreaches": "vodafone-portugal-2022"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "integrity"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Grudge"
+  "texts": {
+    "en": {
+      "title": "Vodafone Portugal network sabotage",
+      "summary": "A deliberate cyberattack on Vodafone Portugal knocked out 4G/5G mobile data, fixed voice, SMS and television for millions of customers nationwide, disrupting emergency, hospital and ATM services for days.",
+      "body": "Late on **7 February 2022**, **Vodafone Portugal** suffered a sweeping network failure that the operator quickly attributed to **\"a deliberate and malicious cyberattack intended to cause damage and disruption.\"** Rather than a data theft, this was a destructive sabotage event that severed connectivity for millions of people across Portugal and rippled into emergency and essential services.\n\n## What happened\n\nThe attack struck Vodafone's core network infrastructure on the evening of 7 February, knocking out services that depend on the data network: the **4G and 5G mobile network, fixed voice, SMS, television, and digital/voice customer-care channels**. Vodafone Portugal serves more than **four million mobile subscribers** and roughly **3.4 million fixed home and business internet customers**, so the blackout was felt nationwide almost immediately.\n\nVodafone did not publish technical detail on the intrusion vector, but the pattern — widespread system unavailability requiring days of rebuilding rather than a quick reboot — was consistent with a destructive attack against network management systems. The company emphasized that the operation appeared aimed squarely at causing **disruption**, not at extracting a ransom or exfiltrating data.\n\n## Impact\n\n- Millions of individuals, businesses and public bodies lost mobile and fixed connectivity. Reports noted knock-on effects on **ambulance services, fire departments, hospitals and ATM networks** that relied on Vodafone links.\n- Mobile **voice** was recovered across most of the country within about a day, but **mobile data was initially available only over the legacy 3G network**.\n- Restoration of **4G data** began on **9 February**, with services progressively re-established over the following days.\n- Vodafone stated it found **no evidence that customer data was accessed or compromised**.\n\n## Attribution\n\nNo threat actor publicly claimed responsibility, and Vodafone never named one. The **Lapsus$** group, which had hit Portuguese media conglomerate Impresa weeks earlier, did **not** take credit. The absence of a ransom note or leak-site listing kept the incident in the category of **anonymous network sabotage** rather than financially-motivated ransomware.\n\n## Why it matters\n\nThe Vodafone Portugal outage is a stark illustration of **telecom networks as critical national infrastructure**. A single carrier-level compromise degraded emergency response, payment systems and everyday communications for a large share of a European country — without any data being stolen. It reinforced regulatory attention on operator resilience and incident response in the EU, where the NIS framework treats telecom providers as essential entities precisely because a deliberate outage can cascade into public-safety risk far beyond the company's own customers.",
+      "timeline": [
+        {
+          "date": "2022-02-07",
+          "event": "A deliberate cyberattack hits Vodafone Portugal's network late in the evening, taking 4G/5G data, fixed voice, SMS and TV services offline nationwide."
+        },
+        {
+          "date": "2022-02-08",
+          "event": "Vodafone publicly confirms the incident as 'a deliberate and malicious cyberattack intended to cause damage and disruption'; mobile voice is largely restored and data runs only on 3G."
+        },
+        {
+          "date": "2022-02-09",
+          "event": "Restoration of 4G mobile data services begins as engineers rebuild affected systems."
+        },
+        {
+          "date": "2022-02-10",
+          "event": "Most services are progressively re-established; Vodafone reports no evidence that customer data was accessed."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Sabotage du réseau de Vodafone Portugal",
+      "summary": "Une cyberattaque délibérée contre Vodafone Portugal a paralysé les données mobiles 4G/5G, la voix fixe, les SMS et la télévision pour des millions de clients dans tout le pays, perturbant pendant plusieurs jours les services d'urgence, hospitaliers et bancaires.",
+      "body": "Tard le **7 février 2022**, **Vodafone Portugal** a subi une panne de réseau généralisée que l'opérateur a rapidement attribuée à « une cyberattaque délibérée et malveillante destinée à causer des dommages et des perturbations ». Loin d'un vol de données, il s'agissait d'un événement de sabotage destructeur qui a coupé la connectivité de millions de personnes à travers le Portugal et s'est répercuté sur les services d'urgence et essentiels.\n\n## Ce qui s'est passé\n\nL'attaque a frappé l'infrastructure du réseau cœur de Vodafone dans la soirée du 7 février, mettant hors service les services dépendant du réseau de données : le **réseau mobile 4G et 5G, la voix fixe, les SMS, la télévision et les canaux de service client numériques et vocaux**. Vodafone Portugal compte plus de **quatre millions d'abonnés mobiles** et environ **3,4 millions de clients internet fixe résidentiels et professionnels**, si bien que la coupure a été ressentie immédiatement à l'échelle nationale.\n\nVodafone n'a pas publié de détails techniques sur le vecteur d'intrusion, mais le schéma — une indisponibilité généralisée des systèmes nécessitant plusieurs jours de reconstruction plutôt qu'un simple redémarrage — était cohérent avec une attaque destructrice visant les systèmes de gestion du réseau. L'entreprise a souligné que l'opération semblait viser directement la **perturbation**, et non l'extorsion d'une rançon ou l'exfiltration de données.\n\n## Conséquences\n\n- Des millions de particuliers, d'entreprises et d'organismes publics ont perdu la connectivité mobile et fixe. Des rapports ont signalé des répercussions sur les **services d'ambulance, les pompiers, les hôpitaux et les réseaux de distributeurs automatiques** qui dépendaient des liaisons Vodafone.\n- La **voix** mobile a été rétablie dans la majeure partie du pays en environ une journée, mais les **données mobiles n'étaient initialement disponibles que sur le réseau hérité 3G**.\n- Le rétablissement des **données 4G** a commencé le **9 février**, les services étant progressivement rétablis les jours suivants.\n- Vodafone a déclaré n'avoir trouvé **aucune preuve d'accès ou de compromission des données clients**.\n\n## Attribution\n\nAucun acteur malveillant n'a revendiqué publiquement la responsabilité, et Vodafone n'en a jamais nommé. Le groupe **Lapsus$**, qui avait frappé le conglomérat médiatique portugais Impresa quelques semaines plus tôt, n'a **pas** revendiqué l'attaque. L'absence de note de rançon ou de publication sur un site de fuites a maintenu l'incident dans la catégorie du **sabotage anonyme de réseau** plutôt que du rançongiciel à motivation financière.\n\n## Pourquoi c'est important\n\nLa panne de Vodafone Portugal illustre de façon saisissante les **réseaux de télécommunications en tant qu'infrastructure nationale critique**. Une seule compromission au niveau de l'opérateur a dégradé les interventions d'urgence, les systèmes de paiement et les communications quotidiennes pour une large part d'un pays européen — sans qu'aucune donnée ne soit volée. L'épisode a renforcé l'attention réglementaire sur la résilience des opérateurs et la réponse aux incidents dans l'UE, où le cadre NIS traite les fournisseurs de télécommunications comme des entités essentielles, précisément parce qu'une panne délibérée peut se propager en risque de sécurité publique bien au-delà des propres clients de l'entreprise.",
+      "timeline": [
+        {
+          "date": "2022-02-07",
+          "event": "Une cyberattaque délibérée frappe le réseau de Vodafone Portugal en fin de soirée, mettant hors service les données 4G/5G, la voix fixe, les SMS et la télévision dans tout le pays."
+        },
+        {
+          "date": "2022-02-08",
+          "event": "Vodafone confirme publiquement l'incident comme « une cyberattaque délibérée et malveillante destinée à causer des dommages et des perturbations » ; la voix mobile est largement rétablie et les données ne fonctionnent qu'en 3G."
+        },
+        {
+          "date": "2022-02-09",
+          "event": "Le rétablissement des services de données mobiles 4G commence tandis que les ingénieurs reconstruisent les systèmes affectés."
+        },
+        {
+          "date": "2022-02-10",
+          "event": "La plupart des services sont progressivement rétablis ; Vodafone indique n'avoir aucune preuve d'accès aux données clients."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2022-02-07T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:08.447Z",
+  "updatedAt": "2026-11-30T20:59:09.922Z"
 }

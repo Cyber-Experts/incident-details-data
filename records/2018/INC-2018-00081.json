@@ -1,204 +1,163 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2018-00081",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2018-00081",
   "state": "published",
-  "lang": "en",
-  "title": "Marriott / Starwood guest data breach",
-  "summary": "Chinese state-attributed operators sat undetected on Starwood's guest reservation database from 2014, surviving Marriott's 2016 acquisition. Disclosed 2018: 500 million guest records exposed, including 5.25 million unencrypted passport numbers.",
-  "dates": {
-    "disclosed": "2018-11-30",
-    "occurred": "2014-07-01",
-    "confirmed": null,
-    "published": "2018-11-30T12:00:00.000Z",
-    "updated": "2026-11-30T20:58:57.052Z"
+  "source": {
+    "key": "cb:marriott-starwood-2018",
+    "hash": "bf43e53da4fec3bd13fb2a7f5bfed345b6731beeb92ce487a78db7fe864b3832"
   },
-  "claim": null,
+  "disclosedOn": "2018-11-30",
+  "occurredOn": "2014-07-01",
   "classification": {
-    "vector": "unknown",
+    "confidence": "confirmed",
     "impact": "data-theft",
     "motive": "espionage",
-    "causes": [],
-    "confidence": "confirmed",
-    "actorType": "state",
-    "responseStatus": "resolved"
+    "responseStatus": "resolved",
+    "actorType": "state"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 6,
-    "base": 6,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 4.9,
-      "organisations": 2.1,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      },
-      {
-        "party": "organisations",
-        "kind": "SEC",
-        "severity": 3
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U",
-      "CO": "8"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:H/PS:3/OB:L/OS:3/SB:N/SS:0/H:P-PRI3+O-SEC3/AS:C/AC:U/CO:8"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "financial",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00488",
-    "name": "Marriott International / Starwood Hotels & Resorts",
-    "slug": "marriott-international-starwood-hotels-and-resorts",
-    "sectors": [
-      "accommodation-food"
-    ],
-    "naics": [
-      "72"
-    ],
-    "countries": [
-      "US"
-    ],
-    "stateAttributions": [
-      {
-        "country": "CN",
-        "certainty": "stated"
-      }
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
+  "sectors": [
+    "accommodation-food"
+  ],
+  "countries": [
+    "US"
+  ],
+  "stateAttributions": [
     {
-      "id": "ACT-00298",
-      "name": "APT10",
-      "slug": "apt10",
-      "aliases": [
-        "STONE PANDA",
-        "Menupass Team",
-        "happyyongzi",
-        "POTASSIUM",
-        "Red Apollo",
-        "CVNX",
-        "HOGFISH",
-        "Cloud Hopper",
-        "BRONZE RIVERSIDE",
-        "ATK41",
-        "Granite Taurus",
-        "TA429",
-        "Cicada",
-        "Purple Typhoon"
-      ],
-      "externalIds": {
-        "misp": "56b37b05-72e7-4a89-ba8a-61ce45269a8c",
-        "mitre": "G0045",
-        "malpedia": "APT10"
-      }
+      "country": "CN",
+      "certainty": "stated"
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [
-    {
-      "name": "Chinese 'Big Four' PII collection campaign",
-      "slug": "chinese-big-four-pii-collection-campaign"
-    }
+  "tags": [
+    "espionage",
+    "state-sponsored",
+    "china",
+    "hospitality",
+    "marriott",
+    "starwood",
+    "passport"
   ],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "figures": {
     "recordsAffected": 500000000,
     "peopleAffected": 500000000,
-    "countBasis": "stated",
-    "lossUsd": 200000000,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "lossUsd": 200000000
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:H/PS:3/OB:L/OS:3/SB:N/SS:0/H:P-PRI3+O-SEC3",
+  "victim": {
+    "name": "Marriott International / Starwood Hotels & Resorts",
+    "hq": {
+      "lat": 39.0438,
+      "lng": -77.1185,
+      "city": "Bethesda, Maryland"
+    }
+  },
+  "actorNames": [
+    "APT10"
+  ],
+  "parties": [
     {
-      "date": "2014-07",
-      "event": "Initial intrusion into Starwood Hotels' reservation network. Operators install RAT (web shell + MimiKatz + multiple custom implants) and establish persistent access to the central guest reservation database."
+      "role": "victim",
+      "ref": "ORG-00488",
+      "name": "Marriott International / Starwood Hotels & Resorts"
     },
     {
-      "date": "2014 / 201",
-      "event": "Continuous access to Starwood guest reservations for over four years."
+      "role": "actor",
+      "ref": "ACT-00298",
+      "name": "APT10"
     },
     {
-      "date": "2016-09-23",
-      "event": "Marriott completes $13.6B acquisition of Starwood. Marriott begins planning to migrate Starwood reservations onto Marriott's own platform but does not complete the migration before the breach is detected."
-    },
-    {
-      "date": "2018-09-08",
-      "event": "Marriott's threat-detection tool (Accenture-managed) alerts on suspicious internal database query activity from the Starwood environment."
-    },
-    {
-      "date": "2018-11-30",
-      "event": "Marriott publicly discloses the breach. Initial scope: up to 500 million guest records, including 5.25 million unencrypted passport numbers and 8.6 million encrypted payment cards."
-    },
-    {
-      "date": "2018-12-11",
-      "event": "U.S. government (NSA, DHS) and security press attribute the operation to Chinese intelligence services."
-    },
-    {
-      "date": "2020-10-30",
-      "event": "UK ICO fines Marriott £18.4M (~$23.8M USD) — at the time the third-largest GDPR penalty ever issued."
-    },
-    {
-      "date": "2024-10-09",
-      "event": "Marriott agrees to $52M multi-state attorneys general settlement."
+      "role": "campaign",
+      "ref": "campaign/chinese-big-four-pii-collection-campaign",
+      "name": "Chinese 'Big Four' PII collection campaign"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "marriott-starwood-2018"
+  },
   "references": [
     "https://news.marriott.com/news/2018/11/30/marriott-announces-starwood-guest-reservation-database-security-incident",
     "https://www.washingtonpost.com/world/national-security/china-hackers-marriott-breach/2018/12/11/d3082b8e-fcb1-11e8-83c0-b06139e540e5_story.html",
     "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2020/10/ico-fines-marriott-international-inc-184million-for-failing-to-keep-customers-personal-data-secure/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "marriott-starwood-2018"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Espionage"
+  "texts": {
+    "en": {
+      "title": "Marriott / Starwood guest data breach",
+      "summary": "Chinese state-attributed operators sat undetected on Starwood's guest reservation database from 2014, surviving Marriott's 2016 acquisition. Disclosed 2018: 500 million guest records exposed, including 5.25 million unencrypted passport numbers.",
+      "body": "On **30 November 2018**, **Marriott International** disclosed that operators — assessed by the U.S. government and major industry analysts as **Chinese state actors** — had been resident on the **Starwood Hotels & Resorts** guest reservation database since **July 2014**. The intrusion had survived Marriott's **$13.6 billion acquisition of Starwood in 2016**, and continued unnoticed through the subsequent two years of Marriott ownership.\n\nThe total exfiltration: personal records on up to **500 million guests** — at the time the second-largest data breach in history, behind only Yahoo.\n\n## What happened\n\nThe attackers entered Starwood's network in **mid-2014** — over four years before public disclosure. They installed a combination of:\n\n- **Web shells** for persistent command-and-control via HTTP\n- **MimiKatz** for credential harvesting\n- **Multiple custom implants** for data staging and exfiltration\n\nOnce inside, they obtained domain administrator credentials, mapped the environment, and gained access to the **central guest reservation database** that Starwood used across its Westin, Sheraton, W, St. Regis, Le Méridien, Aloft, and other branded properties worldwide.\n\nFor the next **four-plus years**, the operators had **continuous access** to:\n\n- Names, addresses, phone numbers, email addresses of guests\n- Dates of birth\n- **Passport numbers** (~5.25 million stored unencrypted; ~20 million encrypted with keys also present in the environment)\n- Loyalty program account information (Starwood Preferred Guest)\n- Arrival and departure dates, reservation dates\n- For ~8.6 million guests: encrypted payment card data, though the encryption keys were on the same compromised systems\n\nThe exfiltration was **slow, careful, and continuous** — consistent with a state intelligence-collection operation rather than a smash-and-grab criminal one.\n\n## Marriott's acquisition and the missed migration\n\nIn **September 2016**, Marriott completed its acquisition of Starwood. As part of the integration plan, Marriott intended to **migrate Starwood reservations onto Marriott's own Marsha platform** within two years. The migration was not completed before the breach was detected — and the attackers retained access to the Starwood-side infrastructure throughout the post-acquisition period.\n\nThe strategic implication: **Marriott inherited an unknown active breach** in the acquisition. Standard pre-acquisition due diligence (financial, legal, regulatory) had not surfaced the compromise. Cybersecurity-specific due diligence has since become a standard component of M&A in regulated industries — Marriott / Starwood is one of the most-cited motivating cases.\n\nDetection finally came on **8 September 2018**, when Marriott's Accenture-managed threat-detection tool alerted on a **suspicious internal database query** against the Starwood reservation system. The subsequent forensic investigation traced the access back to **July 2014**.\n\n## Impact\n\n- **500 million guest records** exposed, including:\n  - ~327M records with significant identity-document data\n  - ~5.25M unencrypted passport numbers\n  - ~20M encrypted passport numbers (with keys recoverable)\n  - ~8.6M encrypted payment card numbers\n- **UK ICO penalty**: £18.4M (~$23.8M USD) in October 2020 — third-largest GDPR penalty at the time.\n- **U.S. multi-state AG settlement**: $52M agreed in October 2024.\n- **Class action settlement**: $26.5M in 2022.\n- **Total disclosed cost**: ~$200M+ before insurance.\n\n## Attribution\n\nThe U.S. government's public attribution — through statements by senior NSA, DHS, and FBI officials to the press in December 2018 — pointed to **Chinese intelligence services**, with the operation assessed as part of the broader **Chinese collection campaign against U.S. personal-records-rich data sources**. The same actor cluster targeted [Anthem (2015)](/en/incidents/anthem-2015), [OPM (2015)](/en/incidents/opm-2015), and [Equifax (2017)](/en/incidents/equifax-2017).\n\nThe **strategic value** of the Marriott / Starwood data is travel pattern intelligence: identifying when specific persons of interest — U.S. government officials, intelligence officers, foreign-service personnel, contractor employees with cleared access — were where, and with whom they overlapped. Cross-referenced with the OPM and Anthem datasets, the combined intelligence yields a comprehensive operational profile.\n\n## Why it matters\n\nMarriott / Starwood is the **canonical case for cyber due diligence in M&A**. It established:\n\n- That **active intrusions can survive acquisitions** and become the buyer's problem post-close. The acquired company's cybersecurity posture is an inherited liability.\n- That **passport numbers are a target-class of data** distinct from credentials or PII. Passport numbers do not expire and cannot be reissued without significant administrative cost; their compromise is effectively permanent.\n- That **four-plus years of dwell time** at a Fortune 500 company is operationally achievable for state actors. The detection mechanism that eventually surfaced the breach existed, but only at the post-acquisition phase — Starwood's pre-acquisition detection had not caught the operation in years of running.\n- That **GDPR enforcement** can produce 8-figure penalties against U.S. companies for failure to protect EU personal data, even when the underlying breach predates the regulation. The ICO penalty was issued in 2020 for an intrusion that began in 2014.",
+      "timeline": [
+        {
+          "date": "2014-07",
+          "event": "Initial intrusion into Starwood Hotels' reservation network. Operators install RAT (web shell + MimiKatz + multiple custom implants) and establish persistent access to the central guest reservation database."
+        },
+        {
+          "date": "2014 / 201",
+          "event": "Continuous access to Starwood guest reservations for over four years."
+        },
+        {
+          "date": "2016-09-23",
+          "event": "Marriott completes $13.6B acquisition of Starwood. Marriott begins planning to migrate Starwood reservations onto Marriott's own platform but does not complete the migration before the breach is detected."
+        },
+        {
+          "date": "2018-09-08",
+          "event": "Marriott's threat-detection tool (Accenture-managed) alerts on suspicious internal database query activity from the Starwood environment."
+        },
+        {
+          "date": "2018-11-30",
+          "event": "Marriott publicly discloses the breach. Initial scope: up to 500 million guest records, including 5.25 million unencrypted passport numbers and 8.6 million encrypted payment cards."
+        },
+        {
+          "date": "2018-12-11",
+          "event": "U.S. government (NSA, DHS) and security press attribute the operation to Chinese intelligence services."
+        },
+        {
+          "date": "2020-10-30",
+          "event": "UK ICO fines Marriott £18.4M (~$23.8M USD) — at the time the third-largest GDPR penalty ever issued."
+        },
+        {
+          "date": "2024-10-09",
+          "event": "Marriott agrees to $52M multi-state attorneys general settlement."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Violation de données clients Marriott / Starwood",
+      "summary": "Des opérateurs attribués à l'État chinois sont restés présents sans être détectés sur la base de données de réservation des clients de Starwood depuis 2014, survivant à l'acquisition de 2016 par Marriott. Révélation en 2018 : 500 millions d'enregistrements clients exposés, dont 5,25 millions de numéros de passeport non chiffrés.",
+      "body": "Le **30 novembre 2018**, **Marriott International** a révélé que des opérateurs — évalués par le gouvernement américain et de grands analystes du secteur comme des **acteurs étatiques chinois** — étaient présents sur la base de données de réservation des clients de **Starwood Hotels & Resorts** depuis **juillet 2014**. L'intrusion avait survécu à l'**acquisition de Starwood par Marriott pour 13,6 milliards de dollars en 2016**, et s'était poursuivie sans être détectée pendant les deux années suivantes de propriété de Marriott.\n\nL'exfiltration totale : des enregistrements personnels portant sur jusqu'à **500 millions de clients** — à l'époque la deuxième plus grande violation de données de l'histoire, derrière la seule Yahoo.\n\n## Ce qui s'est passé\n\nLes attaquants ont pénétré dans le réseau de Starwood à la **mi-2014** — plus de quatre ans avant la révélation publique. Ils ont installé une combinaison de :\n\n- **Web shells** pour un commandement et contrôle persistant via HTTP\n- **MimiKatz** pour la collecte d'identifiants\n- **Multiples implants sur mesure** pour la préparation et l'exfiltration des données\n\nUne fois à l'intérieur, ils ont obtenu des identifiants d'administrateur de domaine, cartographié l'environnement et obtenu l'accès à la **base de données centrale de réservation des clients** que Starwood utilisait pour l'ensemble de ses établissements de marque Westin, Sheraton, W, St. Regis, Le Méridien, Aloft et autres à travers le monde.\n\nPendant les **quatre années et plus** qui ont suivi, les opérateurs ont eu un **accès continu** à :\n\n- Noms, adresses, numéros de téléphone, adresses e-mail des clients\n- Dates de naissance\n- **Numéros de passeport** (~5,25 millions stockés non chiffrés ; ~20 millions chiffrés avec des clés également présentes dans l'environnement)\n- Informations de compte de programme de fidélité (Starwood Preferred Guest)\n- Dates d'arrivée et de départ, dates de réservation\n- Pour ~8,6 millions de clients : données de cartes de paiement chiffrées, bien que les clés de chiffrement se trouvaient sur les mêmes systèmes compromis\n\nL'exfiltration a été **lente, prudente et continue** — cohérente avec une opération de collecte de renseignement étatique plutôt qu'avec un coup criminel rapide.\n\n## L'acquisition de Marriott et la migration manquée\n\nEn **septembre 2016**, Marriott a finalisé son acquisition de Starwood. Dans le cadre du plan d'intégration, Marriott prévoyait de **migrer les réservations Starwood vers sa propre plateforme Marsha** sous deux ans. La migration n'a pas été achevée avant la détection de la violation — et les attaquants ont conservé leur accès à l'infrastructure côté Starwood tout au long de la période post-acquisition.\n\nL'implication stratégique : **Marriott a hérité d'une violation active inconnue** lors de l'acquisition. La diligence raisonnable standard pré-acquisition (financière, juridique, réglementaire) n'avait pas révélé la compromission. La diligence raisonnable spécifique à la cybersécurité est depuis devenue une composante standard des fusions-acquisitions dans les secteurs réglementés — Marriott / Starwood est l'un des cas motivants les plus cités.\n\nLa détection est finalement intervenue le **8 septembre 2018**, lorsque l'outil de détection des menaces de Marriott géré par Accenture a déclenché une alerte sur une **requête interne suspecte à la base de données** du système de réservation de Starwood. L'enquête forensique qui a suivi a fait remonter l'accès jusqu'à **juillet 2014**.\n\n## Impact\n\n- **500 millions d'enregistrements clients** exposés, dont :\n  - ~327 M d'enregistrements comportant des données significatives de documents d'identité\n  - ~5,25 M de numéros de passeport non chiffrés\n  - ~20 M de numéros de passeport chiffrés (avec des clés récupérables)\n  - ~8,6 M de numéros de cartes de paiement chiffrés\n- **Sanction de l'ICO britannique** : 18,4 M£ (~23,8 M$ US) en octobre 2020 — troisième plus importante sanction RGPD à l'époque.\n- **Règlement avec les procureurs généraux de plusieurs États américains** : 52 M$ convenus en octobre 2024.\n- **Règlement d'un recours collectif** : 26,5 M$ en 2022.\n- **Coût total divulgué** : plus de 200 M$ avant assurance.\n\n## Attribution\n\nL'attribution publique du gouvernement américain — par des déclarations de hauts responsables de la NSA, du DHS et du FBI à la presse en décembre 2018 — désignait les **services de renseignement chinois**, l'opération étant évaluée comme faisant partie de la plus large **campagne chinoise de collecte ciblant les sources de données américaines riches en enregistrements personnels**. Le même groupe d'acteurs a ciblé [Anthem (2015)](/fr/incidents/anthem-2015), [l'OPM (2015)](/fr/incidents/opm-2015) et [Equifax (2017)](/fr/incidents/equifax-2017).\n\nLa **valeur stratégique** des données Marriott / Starwood réside dans le renseignement sur les schémas de déplacement : identifier quand des personnes d'intérêt spécifiques — responsables du gouvernement américain, officiers de renseignement, personnel des services extérieurs, employés de sous-traitants disposant d'accès habilités — se trouvaient à tel endroit, et avec qui leurs séjours se recoupaient. Recoupées avec les jeux de données de l'OPM et d'Anthem, ces informations combinées produisent un profil opérationnel complet.\n\n## Pourquoi c'est important\n\nMarriott / Starwood est le **cas emblématique de la diligence raisonnable cyber dans les fusions-acquisitions**. Il a établi :\n\n- Que **des intrusions actives peuvent survivre aux acquisitions** et devenir le problème de l'acquéreur après la conclusion. La posture de cybersécurité de la société acquise est une responsabilité héritée.\n- Que les **numéros de passeport constituent une catégorie cible de données** distincte des identifiants ou des PII. Les numéros de passeport n'expirent pas et ne peuvent être réémis sans un coût administratif important ; leur compromission est effectivement permanente.\n- Qu'une **durée de présence de plus de quatre ans** au sein d'une entreprise du Fortune 500 est opérationnellement réalisable pour des acteurs étatiques. Le mécanisme de détection qui a finalement révélé la violation existait, mais seulement au stade post-acquisition — la détection pré-acquisition de Starwood n'avait pas surpris l'opération en plusieurs années d'activité.\n- Que **l'application du RGPD** peut produire des sanctions à huit chiffres contre des entreprises américaines pour défaut de protection des données personnelles de l'UE, même lorsque la violation sous-jacente est antérieure au règlement. La sanction de l'ICO a été prononcée en 2020 pour une intrusion ayant débuté en 2014.",
+      "timeline": [
+        {
+          "date": "2014-07",
+          "event": "Intrusion initiale dans le réseau de réservation de Starwood Hotels. Les opérateurs installent un RAT (web shell + MimiKatz + multiples implants sur mesure) et établissent un accès persistant à la base de données centrale de réservation des clients."
+        },
+        {
+          "date": "2014 / 201",
+          "event": "Accès continu aux réservations des clients de Starwood pendant plus de quatre ans."
+        },
+        {
+          "date": "2016-09-23",
+          "event": "Marriott finalise l'acquisition de Starwood pour 13,6 Md$. Marriott commence à planifier la migration des réservations Starwood vers sa propre plateforme mais ne termine pas la migration avant la détection de la violation."
+        },
+        {
+          "date": "2018-09-08",
+          "event": "L'outil de détection des menaces de Marriott (géré par Accenture) déclenche une alerte sur une activité suspecte de requêtes internes à la base de données depuis l'environnement Starwood."
+        },
+        {
+          "date": "2018-11-30",
+          "event": "Marriott révèle publiquement la violation. Portée initiale : jusqu'à 500 millions d'enregistrements clients, dont 5,25 millions de numéros de passeport non chiffrés et 8,6 millions de cartes de paiement chiffrées."
+        },
+        {
+          "date": "2018-12-11",
+          "event": "Le gouvernement américain (NSA, DHS) et la presse spécialisée en sécurité attribuent l'opération aux services de renseignement chinois."
+        },
+        {
+          "date": "2020-10-30",
+          "event": "L'ICO britannique inflige à Marriott une amende de 18,4 M£ (~23,8 M$ US) — à l'époque la troisième plus importante sanction RGPD jamais prononcée."
+        },
+        {
+          "date": "2024-10-09",
+          "event": "Marriott accepte un règlement de 52 M$ avec les procureurs généraux de plusieurs États."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2018-11-30T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:00.233Z",
+  "updatedAt": "2026-11-30T20:58:57.052Z"
 }

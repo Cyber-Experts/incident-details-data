@@ -1,173 +1,134 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2022-00088",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2022-00088",
   "state": "published",
-  "lang": "en",
-  "title": "AIIMS Delhi ransomware",
-  "summary": "Ransomware encrypted the All India Institute of Medical Sciences in New Delhi — India's most prestigious public hospital — taking patient registration and clinical records offline for two weeks during peak winter patient load.",
-  "dates": {
-    "disclosed": "2022-11-23",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2022-11-23T12:00:00.000Z",
-    "updated": "2026-11-28T01:36:38.921Z"
+  "source": {
+    "key": "cb:aiims-delhi-2022",
+    "hash": "6b4fe45e62c522a2e16a49e3c8f8d0ef41cc59772a07da6b1551e03cad830b2f"
   },
-  "claim": null,
+  "disclosedOn": "2022-11-23",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "criminal",
-    "responseStatus": "contained"
+    "responseStatus": "contained",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 5.9,
-    "base": 6.5,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 3.2,
-      "organisations": 2.1,
-      "society": 3.6
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "FUN",
-        "severity": 2
-      },
-      {
-        "party": "people",
-        "kind": "LIF",
-        "severity": 2
-      },
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 3
-      },
-      {
-        "party": "society",
-        "kind": "FUN",
-        "severity": 2
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U",
-      "CO": "7"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:H/PS:2/OB:L/OS:3/SB:H/SS:2/H:P-FUN2+P-LIF2+O-FUN3+S-FUN2/AS:R/AC:U/CO:7"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "special",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00911",
-    "name": "All India Institute of Medical Sciences (AIIMS) New Delhi",
-    "slug": "all-india-institute-of-medical-sciences-aiims-new-delhi",
-    "sectors": [
-      "healthcare"
-    ],
-    "naics": [
-      "62"
-    ],
-    "countries": [
-      "IN"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "IN"
+  ],
+  "tags": [
+    "ransomware",
+    "healthcare",
+    "india",
+    "aiims",
+    "delhi"
+  ],
+  "figures": {
     "peopleAffected": 40000000,
-    "countBasis": "stated",
     "lossUsd": 15000000,
     "ransomDemandedUsd": 24000000,
-    "ransomPaidUsd": null,
     "downtimeHours": 360
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:H/PS:2/OB:L/OS:3/SB:H/SS:2/H:P-FUN2+P-LIF2+O-FUN3+S-FUN2",
+  "victim": {
+    "name": "All India Institute of Medical Sciences (AIIMS) New Delhi",
+    "hq": {
+      "lat": 28.5672,
+      "lng": 77.21,
+      "city": "New Delhi, India"
+    }
+  },
+  "parties": [
     {
-      "date": "2022-11-23",
-      "event": "AIIMS Delhi IT staff discover that the hospital's patient registration, admission, and clinical record systems are encrypted. eOPD (electronic outpatient department), laboratory, and radiology systems are offline."
-    },
-    {
-      "date": "2022-11-23",
-      "event": "AIIMS reverts to manual paper-based patient registration. Doctors and nurses run morning rounds without access to electronic patient records."
-    },
-    {
-      "date": "2022-11-24",
-      "event": "Indian Computer Emergency Response Team (CERT-In) and the Central Bureau of Investigation engage. National Investigation Agency joins the investigation given critical-infrastructure implications."
-    },
-    {
-      "date": "2022-11-28",
-      "event": "Indian government officials publicly state the attackers demanded ~₹200 crore (~$24M USD) in cryptocurrency. AIIMS refuses to pay."
-    },
-    {
-      "date": "2022-12-06",
-      "event": "Indian Minister of State for Health Bharati Pravin Pawar tells Parliament that 'preliminary analysis' suggests the operation was conducted by 'cyber criminals from a foreign country', widely interpreted in Indian press as a reference to Chinese state-aligned actors."
-    },
-    {
-      "date": "2022-12-08",
-      "event": "Most clinical systems restored. Some research and administrative systems remain offline into 2023."
-    },
-    {
-      "date": "2023-01-15",
-      "event": "Indian Ministry of Health establishes a new cybersecurity reference architecture for central government hospitals, citing AIIMS as the motivating case."
+      "role": "victim",
+      "ref": "ORG-00911",
+      "name": "All India Institute of Medical Sciences (AIIMS) New Delhi"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "aiims-delhi-2022"
+  },
   "references": [
     "https://www.aiims.edu/index.php/en/aiims-news",
     "https://www.thehindu.com/news/national/aiims-server-down-due-to-ransomware-attack/article66185611.ece",
     "https://www.business-standard.com/article/current-affairs/aiims-cyber-attack-chinese-attempted-to-paralyse-services-claims-govt-122120800803_1.html"
   ],
-  "crosswalk": {
-    "cyberbreaches": "aiims-delhi-2022"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "AIIMS Delhi ransomware",
+      "summary": "Ransomware encrypted the All India Institute of Medical Sciences in New Delhi — India's most prestigious public hospital — taking patient registration and clinical records offline for two weeks during peak winter patient load.",
+      "body": "On **23 November 2022**, the **All India Institute of Medical Sciences (AIIMS) New Delhi** — India's most prestigious public hospital and the apex of the Indian central-government healthcare system — discovered that ransomware had encrypted its core clinical and administrative IT systems. Patient registration, lab results, radiology, and the electronic outpatient department (eOPD) all went offline simultaneously, and **AIIMS reverted to paper-based operations** for the first time in over a decade.\n\nThe disruption lasted approximately **two weeks** during AIIMS's peak winter patient load.\n\n## What happened\n\nAIIMS Delhi is a **referral hospital of last resort** for much of the Indian subcontinent. Its patient base draws from across India and neighbouring countries; on a typical day, AIIMS handles **15,000+ outpatient visits and several thousand admitted patients**, with referral procedures from smaller hospitals routed to AIIMS specialists.\n\nOn the morning of **23 November 2022**, AIIMS IT staff discovered ransomware encryption on the **eHospital** suite — the integrated platform running patient registration, admissions, clinical documentation, lab results, and radiology. Within hours:\n\n- **Patient registration** halted; new admissions were paper-based.\n- **Doctors and nurses** ran morning rounds without electronic access to patient histories.\n- **Lab and radiology** results could not be electronically routed; physical paper was hand-carried between departments.\n- **Pharmacy** continued to fill prescriptions using physical scripts.\n\nThe hospital remained open and operational, but at a degraded service level. No patient deaths were attributed publicly to the IT disruption — though AIIMS's normal operational pace slowed significantly.\n\n## Refusal to pay\n\nIndian government statements over the following days indicated:\n\n- The attackers had demanded approximately **₹200 crore (~$24 million USD)** in cryptocurrency.\n- AIIMS, as a central-government institution, **refused to pay** per standing Government of India guidance on ransomware response.\n- **CERT-In**, the **Central Bureau of Investigation**, and the **National Investigation Agency** all engaged in the response.\n\n## Attribution ambiguity\n\nThe Indian government's public attribution was deliberately ambiguous. Minister of State for Health **Bharati Pravin Pawar** told Parliament on 6 December 2022 that \"preliminary analysis\" suggested the operation was conducted by \"**cyber criminals from a foreign country**\". Indian press widely interpreted this as a reference to **Chinese state-aligned actors**, drawing on broader India-China cyber-tensions in the post-Galwan period.\n\nThe specific ransomware family used has not been publicly confirmed. The Indian government has not formally attributed to a named criminal operation or state actor; the case remains in the deliberately-vague-attribution category typical of Indian government incident disclosures.\n\n## Recovery\n\nAIIMS's recovery was gradual:\n\n- **Day 1**: paper-based operations begin.\n- **Day 7**: outpatient registration restored on parallel infrastructure.\n- **Day 14**: most clinical systems restored.\n- **Day 30+**: some administrative and research systems remain offline.\n\nThe AIIMS response set off a major **central government hospital cybersecurity programme** that has subsequently funded infrastructure upgrades across all AIIMS facilities (multiple campuses across India) and the broader **central government health-services network**.\n\n## Impact\n\n- **40+ million patient records** in AIIMS's databases at risk (records of all current and former AIIMS patients; the extent of actual exfiltration before encryption has not been publicly confirmed).\n- **Two weeks of degraded clinical operations** at India's premier public hospital.\n- **Multiple follow-on attempts** against other Indian central-government hospitals in the months following AIIMS, including **Safdarjung Hospital** (similar incident, December 2022) and several state hospitals.\n- **Direct AIIMS remediation cost**: ~$10–15M.\n\n## Why it matters\n\nAIIMS Delhi is the **canonical Indian healthcare-ransomware case** and the most-cited motivating event for India's expansion of healthcare cybersecurity policy. It established:\n\n- That **Indian central-government healthcare systems** are operationally targetable by ransomware, with significant blast radius. AIIMS's centrality in the Indian healthcare referral system meant the disruption rippled through smaller hospitals dependent on AIIMS for specialist referrals.\n- That **paper-based clinical operations are still viable** at scale in Indian government healthcare — partly because India's healthcare system has not fully digitised, partly because senior clinical staff remember paper-based procedures from earlier eras.\n- That **deliberately-vague state attribution** is a continuing Indian government practice for major incidents. The \"foreign country\" framing without explicit naming preserves diplomatic flexibility while signalling the political dimension.\n- That **healthcare sector cybersecurity funding** in India has materially expanded in response. The post-AIIMS central-government healthcare cybersecurity programme is the largest single sectoral cyber-policy initiative in Indian central government to date.",
+      "timeline": [
+        {
+          "date": "2022-11-23",
+          "event": "AIIMS Delhi IT staff discover that the hospital's patient registration, admission, and clinical record systems are encrypted. eOPD (electronic outpatient department), laboratory, and radiology systems are offline."
+        },
+        {
+          "date": "2022-11-23",
+          "event": "AIIMS reverts to manual paper-based patient registration. Doctors and nurses run morning rounds without access to electronic patient records."
+        },
+        {
+          "date": "2022-11-24",
+          "event": "Indian Computer Emergency Response Team (CERT-In) and the Central Bureau of Investigation engage. National Investigation Agency joins the investigation given critical-infrastructure implications."
+        },
+        {
+          "date": "2022-11-28",
+          "event": "Indian government officials publicly state the attackers demanded ~₹200 crore (~$24M USD) in cryptocurrency. AIIMS refuses to pay."
+        },
+        {
+          "date": "2022-12-06",
+          "event": "Indian Minister of State for Health Bharati Pravin Pawar tells Parliament that 'preliminary analysis' suggests the operation was conducted by 'cyber criminals from a foreign country', widely interpreted in Indian press as a reference to Chinese state-aligned actors."
+        },
+        {
+          "date": "2022-12-08",
+          "event": "Most clinical systems restored. Some research and administrative systems remain offline into 2023."
+        },
+        {
+          "date": "2023-01-15",
+          "event": "Indian Ministry of Health establishes a new cybersecurity reference architecture for central government hospitals, citing AIIMS as the motivating case."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Rançongiciel à l'AIIMS de Delhi",
+      "summary": "Un rançongiciel a chiffré les systèmes de l'All India Institute of Medical Sciences à New Delhi — l'hôpital public le plus prestigieux d'Inde — mettant hors ligne les dossiers d'admission des patients et les dossiers cliniques pendant deux semaines en pleine affluence hivernale.",
+      "body": "Le **23 novembre 2022**, l'**All India Institute of Medical Sciences (AIIMS) de New Delhi** — l'hôpital public le plus prestigieux d'Inde et le sommet du système de santé du gouvernement central indien — a découvert qu'un rançongiciel avait chiffré ses systèmes informatiques cliniques et administratifs centraux. L'enregistrement des patients, les résultats de laboratoire, la radiologie et le service de consultations externes électronique (eOPD) se sont tous retrouvés hors ligne simultanément, et **l'AIIMS est revenu à un fonctionnement sur papier** pour la première fois en plus d'une décennie.\n\nLa perturbation a duré environ **deux semaines** pendant le pic d'affluence hivernale des patients de l'AIIMS.\n\n## Ce qui s'est passé\n\nL'AIIMS de Delhi est un **hôpital de recours en dernier ressort** pour une grande partie du sous-continent indien. Sa patientèle provient de toute l'Inde et des pays voisins ; un jour ordinaire, l'AIIMS gère **plus de 15 000 consultations externes et plusieurs milliers de patients hospitalisés**, avec des procédures de transfert depuis des hôpitaux plus petits orientées vers les spécialistes de l'AIIMS.\n\nLe matin du **23 novembre 2022**, le personnel informatique de l'AIIMS a découvert un chiffrement par rançongiciel sur la suite **eHospital** — la plateforme intégrée gérant l'enregistrement des patients, les admissions, la documentation clinique, les résultats de laboratoire et la radiologie. En quelques heures :\n\n- **L'enregistrement des patients** s'est arrêté ; les nouvelles admissions se sont faites sur papier.\n- **Les médecins et infirmières** ont effectué les tournées matinales sans accès électronique aux antécédents des patients.\n- **Les résultats de laboratoire et de radiologie** ne pouvaient plus être acheminés électroniquement ; des documents papier ont été transportés à la main entre les services.\n- **La pharmacie** a continué à délivrer les prescriptions à l'aide d'ordonnances physiques.\n\nL'hôpital est resté ouvert et opérationnel, mais à un niveau de service dégradé. Aucun décès de patient n'a été publiquement attribué à la perturbation informatique — bien que le rythme opérationnel normal de l'AIIMS ait considérablement ralenti.\n\n## Refus de payer\n\nLes déclarations du gouvernement indien au cours des jours suivants ont indiqué :\n\n- Que les attaquants avaient exigé environ **200 crores de roupies (environ 24 millions USD)** en cryptomonnaie.\n- Que l'AIIMS, en tant qu'institution du gouvernement central, a **refusé de payer** conformément aux directives en vigueur du gouvernement indien sur la réponse aux rançongiciels.\n- Que le **CERT-In**, le **Central Bureau of Investigation** et la **National Investigation Agency** se sont tous engagés dans la réponse.\n\n## Ambiguïté de l'attribution\n\nL'attribution publique du gouvernement indien était délibérément ambiguë. La ministre déléguée à la Santé **Bharati Pravin Pawar** a déclaré au Parlement le 6 décembre 2022 qu'une « analyse préliminaire » suggérait que l'opération avait été menée par des « **cybercriminels d'un pays étranger** ». La presse indienne a largement interprété cela comme une référence à des **acteurs alignés sur l'État chinois**, s'appuyant sur les tensions cyber sino-indiennes plus larges de la période post-Galwan.\n\nLa famille de rançongiciel spécifique utilisée n'a pas été confirmée publiquement. Le gouvernement indien n'a pas formellement attribué l'opération à une opération criminelle nommée ou à un acteur étatique ; l'affaire reste dans la catégorie de l'attribution délibérément vague, typique des divulgations d'incidents du gouvernement indien.\n\n## Rétablissement\n\nLe rétablissement de l'AIIMS a été progressif :\n\n- **Jour 1** : début du fonctionnement sur papier.\n- **Jour 7** : enregistrement des consultations externes rétabli sur une infrastructure parallèle.\n- **Jour 14** : la plupart des systèmes cliniques rétablis.\n- **Jour 30 et au-delà** : certains systèmes administratifs et de recherche restent hors ligne.\n\nLa réponse de l'AIIMS a déclenché un important **programme de cybersécurité pour les hôpitaux du gouvernement central** qui a depuis financé des modernisations d'infrastructure dans tous les établissements de l'AIIMS (plusieurs campus à travers l'Inde) et dans le **réseau de services de santé du gouvernement central** plus largement.\n\n## Impact\n\n- **Plus de 40 millions de dossiers de patients** dans les bases de données de l'AIIMS en danger (dossiers de tous les patients actuels et anciens de l'AIIMS ; l'ampleur de l'exfiltration réelle avant chiffrement n'a pas été confirmée publiquement).\n- **Deux semaines d'activité clinique dégradée** dans le principal hôpital public d'Inde.\n- **Plusieurs tentatives ultérieures** contre d'autres hôpitaux du gouvernement central indien dans les mois qui ont suivi l'AIIMS, dont l'**hôpital Safdarjung** (incident similaire, décembre 2022) et plusieurs hôpitaux d'État.\n- **Coût direct de remédiation de l'AIIMS** : environ 10 à 15 M$.\n\n## Pourquoi c'est important\n\nL'AIIMS de Delhi est le **cas emblématique indien de rançongiciel dans le secteur de la santé** et l'événement déclencheur le plus cité pour l'expansion de la politique indienne de cybersécurité dans la santé. Il a établi :\n\n- Que les **systèmes de santé du gouvernement central indien** peuvent être ciblés opérationnellement par des rançongiciels, avec un rayon d'impact significatif. La centralité de l'AIIMS dans le système indien de transfert de patients a fait que la perturbation s'est répercutée sur les hôpitaux plus petits dépendant de l'AIIMS pour les orientations vers des spécialistes.\n- Que les **opérations cliniques sur papier restent viables** à grande échelle dans la santé publique indienne — en partie parce que le système de santé indien n'est pas entièrement numérisé, en partie parce que le personnel clinique senior se souvient des procédures sur papier des époques antérieures.\n- Que l'**attribution étatique délibérément vague** est une pratique continue du gouvernement indien pour les incidents majeurs. La formulation « pays étranger » sans nomination explicite préserve la flexibilité diplomatique tout en signalant la dimension politique.\n- Que le **financement de la cybersécurité du secteur de la santé** en Inde s'est matériellement accru en réponse. Le programme de cybersécurité de la santé du gouvernement central post-AIIMS est la plus importante initiative sectorielle unique de politique cyber au sein du gouvernement central indien à ce jour.",
+      "timeline": [
+        {
+          "date": "2022-11-23",
+          "event": "Le personnel informatique de l'AIIMS de Delhi découvre que les systèmes d'enregistrement, d'admission et de dossiers cliniques des patients de l'hôpital sont chiffrés. Les systèmes eOPD (service de consultations externes électronique), de laboratoire et de radiologie sont hors ligne."
+        },
+        {
+          "date": "2022-11-23",
+          "event": "L'AIIMS revient à un enregistrement manuel des patients sur papier. Les médecins et les infirmières effectuent les tournées matinales sans accès aux dossiers électroniques des patients."
+        },
+        {
+          "date": "2022-11-24",
+          "event": "L'équipe indienne de réponse aux urgences informatiques (CERT-In) et le Central Bureau of Investigation s'engagent. La National Investigation Agency rejoint l'enquête au vu des implications pour les infrastructures critiques."
+        },
+        {
+          "date": "2022-11-28",
+          "event": "Des responsables du gouvernement indien déclarent publiquement que les attaquants ont exigé environ 200 crores de roupies (environ 24 M$) en cryptomonnaie. L'AIIMS refuse de payer."
+        },
+        {
+          "date": "2022-12-06",
+          "event": "La ministre déléguée à la Santé indienne Bharati Pravin Pawar déclare au Parlement qu'une « analyse préliminaire » suggère que l'opération a été menée par des « cybercriminels d'un pays étranger », largement interprété dans la presse indienne comme une référence à des acteurs alignés sur l'État chinois."
+        },
+        {
+          "date": "2022-12-08",
+          "event": "La plupart des systèmes cliniques sont rétablis. Certains systèmes de recherche et administratifs restent hors ligne jusqu'en 2023."
+        },
+        {
+          "date": "2023-01-15",
+          "event": "Le ministère indien de la Santé établit une nouvelle architecture de référence en cybersécurité pour les hôpitaux du gouvernement central, citant l'AIIMS comme cas déclencheur."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2022-11-23T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:10.136Z",
+  "updatedAt": "2026-11-28T01:36:38.921Z"
 }

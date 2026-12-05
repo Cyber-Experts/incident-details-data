@@ -1,155 +1,91 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00644",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00644",
   "state": "published",
-  "lang": "en",
-  "title": "Estée Lauder data breach via Oracle E-Business Suite (Cl0p campaign)",
-  "summary": "Cosmetics group Estée Lauder disclosed that attackers exploiting an Oracle E-Business Suite flaw accessed its HR system in August 2025, exposing Social Security numbers, passport and bank details, health data and employment records.",
-  "dates": {
-    "disclosed": "2026-07-21",
-    "occurred": "2025-08-09",
-    "confirmed": "2026-07-17",
-    "published": "2026-07-21T12:00:00.000Z",
-    "updated": "2026-11-28T10:30:55.933Z"
+  "source": {
+    "key": "cb:estee-lauder-2026-07-21",
+    "hash": "f97f0953b32a596bffc97b34ede746f45592e347b32d7201e7cc278bc3fc5df3"
   },
-  "claim": null,
+  "eventKey": "chain:clop-oracle-e-business-suite-2026-08-13",
+  "disclosedOn": "2026-07-21",
+  "occurredOn": "2025-08-09",
+  "confirmedOn": "2026-07-17",
+  "claim": {
+    "victimResponse": "confirmed",
+    "responseOn": "2026-07-17",
+    "responseSource": "https://oag.ca.gov/privacy/databreach/list",
+    "checkedOn": "2026-11-28"
+  },
   "classification": {
-    "vector": "zero-day",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "unknown",
+    "impact": "data-theft",
+    "vector": "zero-day",
     "responseStatus": "contained"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2.6,
-    "base": 2.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 2.1,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U",
-      "SP": "C"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:3/OB:L/OS:U/SB:N/SS:0/H:P-PRI3/AS:C/AC:U/SP:C"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "special",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "retail",
+    "manufacturing"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "data-breach",
+    "oracle-ebs",
+    "cl0p",
+    "zero-day",
+    "hr-data",
+    "estee-lauder"
+  ],
+  "rated": "PB:U/PS:3/OB:L/OS:U/SB:N/SS:0/H:P-PRI3",
   "victim": {
-    "id": "ORG-03381",
     "name": "The Estée Lauder Companies Inc.",
-    "slug": "the-estee-lauder-companies-inc",
-    "sectors": [
-      "retail",
-      "manufacturing"
-    ],
-    "naics": [
-      "44-45",
-      "31-33"
-    ],
-    "countries": [
-      "US"
-    ],
-    "sameEvent": [
-      "INC-2025-01547",
-      "INC-2025-01580"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00070",
-      "name": "Clop",
-      "slug": "clop",
-      "aliases": [
-        "Cl0p"
-      ]
+    "hq": {
+      "lat": 40.7638,
+      "lng": -73.9729,
+      "city": "New York, New York"
     }
+  },
+  "actorNames": [
+    "Clop"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [
+  "parties": [
     {
+      "role": "victim",
+      "ref": "ORG-03381",
+      "name": "The Estée Lauder Companies Inc."
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00070",
+      "name": "Clop"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/oracle-e-business-suite",
       "name": "Oracle E-Business Suite",
-      "slug": "oracle-e-business-suite"
-    }
-  ],
-  "campaigns": [
+      "enriched": true
+    },
     {
-      "name": "Cl0p mass-exploitation campaign",
-      "slug": "cl0p-mass-exploitation-campaign"
+      "role": "campaign",
+      "ref": "campaign/cl0p-mass-exploitation-campaign",
+      "name": "Cl0p mass-exploitation campaign"
     }
   ],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [
-      "INC-2025-01547"
-    ],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2025-01547",
+      "createdAt": "2026-11-28T04:17:10.854Z"
+    }
+  ],
+  "cves": [
+    {
+      "id": "CVE-2025-61882"
+    }
+  ],
+  "crosswalk": {
+    "cyberbreaches": "estee-lauder-2026-07-21"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [
-    "CVE-2025-61882"
-  ],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2025-08-09",
-      "event": "An unauthorized party accesses Estée Lauder's Oracle E-Business Suite environment used for HR management."
-    },
-    {
-      "date": "2025-10-04",
-      "event": "Oracle releases fixes for CVE-2025-61882, the E-Business Suite flaw exploited by Cl0p in its mass data-theft campaign."
-    },
-    {
-      "date": "2026-06-19",
-      "event": "Estée Lauder opens an investigation into the compromise."
-    },
-    {
-      "date": "2026-07-21",
-      "event": "The company discloses the breach, including in a notification filed with California's Attorney General, and offers 24 months of identity monitoring through Kroll."
-    }
-  ],
   "references": [
     "https://www.helpnetsecurity.com/2026/07/21/estee-lauder-data-breach-oracle-ebs/",
     "https://www.gurufocus.com/news/8972264/este-lauder-el-reports-data-security-incident-affecting-customer-information",
@@ -157,20 +93,55 @@
     "https://oag.ca.gov/privacy/databreach/list",
     "https://data.wa.gov/Consumer-Protection/Data-Breach-Notifications-Affecting-Washington-Res/sb4j-ca4h"
   ],
-  "crosswalk": {
-    "cyberbreaches": "estee-lauder-2026-07-21"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Estée Lauder data breach via Oracle E-Business Suite (Cl0p campaign)",
+      "summary": "Cosmetics group Estée Lauder disclosed that attackers exploiting an Oracle E-Business Suite flaw accessed its HR system in August 2025, exposing Social Security numbers, passport and bank details, health data and employment records.",
+      "body": "On **21 July 2026**, **The Estée Lauder Companies** disclosed a data breach stemming from unauthorized access to its **Oracle E-Business Suite (EBS)** system, which the company uses for human-resources management. The intrusion dated back to **9 August 2025**, but the company only began investigating it on 19 June 2026, almost ten months later.\n\nThe disclosure tied the incident to **CVE-2025-61882**, a flaw in Oracle EBS versions 12.2.3 to 12.2.14 that let unauthenticated attackers with network access execute code remotely over HTTP. Google and Mandiant researchers had confirmed in October 2025 that the **Cl0p** extortion gang exploited multiple Oracle EBS vulnerabilities in a mass data-theft campaign beginning in August 2025, before Oracle shipped its fix on 4 October 2025.\n\n## What was exposed\n\nAccording to the notification, the compromised information included names, postal and email addresses, dates of birth, **Social Security numbers**, **passport numbers**, **bank account numbers**, health information and employment records such as performance evaluations and payroll history. The company did not publish a total count of affected individuals. Estée Lauder said it brought in outside cybersecurity experts, notified law enforcement, added safeguards to the system and offered 24 months of free identity monitoring through Kroll, with an enrollment deadline of 31 October 2026.\n\n## Why it matters\n\nThe case shows the long tail of Cl0p's mass-exploitation model: a single pre-authentication bug in a widely deployed business application yields data from many victims at once, and individual disclosures keep surfacing a year later. Because HR systems hold the richest identity data a company keeps, an ERP flaw can expose employees' financial and government identifiers even when no customer-facing system is touched.",
+      "timeline": [
+        {
+          "date": "2025-08-09",
+          "event": "An unauthorized party accesses Estée Lauder's Oracle E-Business Suite environment used for HR management."
+        },
+        {
+          "date": "2025-10-04",
+          "event": "Oracle releases fixes for CVE-2025-61882, the E-Business Suite flaw exploited by Cl0p in its mass data-theft campaign."
+        },
+        {
+          "date": "2026-06-19",
+          "event": "Estée Lauder opens an investigation into the compromise."
+        },
+        {
+          "date": "2026-07-21",
+          "event": "The company discloses the breach, including in a notification filed with California's Attorney General, and offers 24 months of identity monitoring through Kroll."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Violation de données chez Estée Lauder via Oracle E-Business Suite (campagne Cl0p)",
+      "summary": "Le groupe de cosmétiques Estée Lauder a révélé que des attaquants exploitant une faille d'Oracle E-Business Suite avaient accédé à son système RH en août 2025, exposant numéros de sécurité sociale, données de passeport et bancaires, informations de santé et dossiers d'emploi.",
+      "body": "Le **21 juillet 2026**, **The Estée Lauder Companies** a révélé une violation de données provenant d'un accès non autorisé à son système **Oracle E-Business Suite (EBS)**, que l'entreprise utilise pour la gestion des ressources humaines. L'intrusion remontait au **9 août 2025**, mais l'entreprise n'a commencé à enquêter que le 19 juin 2026, près de dix mois plus tard.\n\nLa divulgation rattache l'incident à **CVE-2025-61882**, une faille des versions 12.2.3 à 12.2.14 d'Oracle EBS permettant à des attaquants non authentifiés disposant d'un accès réseau d'exécuter du code à distance via HTTP. Les chercheurs de Google et Mandiant avaient confirmé en octobre 2025 que le gang d'extorsion **Cl0p** avait exploité plusieurs vulnérabilités d'Oracle EBS dans une campagne de vol de données à grande échelle lancée en août 2025, avant qu'Oracle ne publie son correctif le 4 octobre 2025.\n\n## Données exposées\n\nSelon la notification, les informations compromises comprenaient des noms, adresses postales et e-mail, dates de naissance, **numéros de sécurité sociale**, **numéros de passeport**, **numéros de compte bancaire**, des informations de santé et des dossiers d'emploi tels que des évaluations de performance et l'historique de paie. L'entreprise n'a pas publié le nombre total de personnes concernées. Estée Lauder indique avoir fait appel à des experts externes en cybersécurité, prévenu les forces de l'ordre, renforcé les protections du système et proposé 24 mois de surveillance d'identité gratuite via Kroll, avec une date limite d'inscription fixée au 31 octobre 2026.\n\n## Pourquoi c'est important\n\nL'affaire illustre la longue traîne du modèle d'exploitation de masse de Cl0p : une seule faille exploitable sans authentification dans une application métier très répandue livre les données de nombreuses victimes à la fois, et les divulgations individuelles continuent d'apparaître un an plus tard. Les systèmes RH détenant les données d'identité les plus riches d'une entreprise, une faille d'ERP peut exposer les identifiants financiers et officiels des salariés sans qu'aucun système orienté client ne soit touché.",
+      "timeline": [
+        {
+          "date": "2025-08-09",
+          "event": "Un tiers non autorisé accède à l'environnement Oracle E-Business Suite qu'Estée Lauder utilise pour la gestion des ressources humaines."
+        },
+        {
+          "date": "2025-10-04",
+          "event": "Oracle publie les correctifs de CVE-2025-61882, la faille d'E-Business Suite exploitée par Cl0p lors de sa campagne de vol de données massif."
+        },
+        {
+          "date": "2026-06-19",
+          "event": "Estée Lauder ouvre une enquête sur la compromission."
+        },
+        {
+          "date": "2026-07-21",
+          "event": "L'entreprise révèle la violation, notamment dans une notification déposée auprès du procureur général de Californie, et propose 24 mois de surveillance d'identité via Kroll."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-07-21T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:21.484Z",
+  "updatedAt": "2026-11-28T10:30:55.933Z"
 }

@@ -1,219 +1,127 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2020-02017",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2020-02017",
   "state": "published",
-  "lang": "en",
-  "title": "U.S. Treasury: senior officials' email accounts accessed in the SolarWinds campaign",
-  "summary": "The U.S. Treasury was among the first federal departments reported breached in the SolarWinds Orion campaign. After a Treasury and IRS briefing, Senator Ron Wyden said in December 2020 that the intruders had broken into systems of the Departmental Offices division, home to the department's senior leadership, that Microsoft had told Treasury dozens of email accounts were compromised, and that the intrusion began in July 2020. Treasury did not yet know everything the intruders did or exactly what was taken; the IRS said it had no evidence taxpayer data was affected. The United States attributed the campaign to Russia's foreign intelligence service (SVR) in April 2021.",
-  "dates": {
-    "disclosed": "2020-12-13",
-    "occurred": null,
-    "confirmed": "2020-12-21",
-    "published": "2026-12-02T18:45:46.734Z",
-    "updated": "2026-12-02T18:45:46.734Z"
+  "indexable": true,
+  "source": {
+    "key": "id:2020-12-13-us-department-of-the-treasury",
+    "hash": "89ee14cfb0642aecb6dabf5836c717bb4c93de196d96002c540ad1fbed6dfe30"
   },
-  "claim": null,
+  "eventKey": "solarwinds-2020",
+  "disclosedOn": "2020-12-13",
+  "confirmedOn": "2020-12-21",
   "classification": {
-    "vector": "supply-chain",
+    "confidence": "confirmed",
     "impact": "data-theft",
+    "vector": "supply-chain",
     "motive": "espionage",
+    "actorType": "state",
     "causes": [
       "ICE-402"
-    ],
-    "confidence": "confirmed",
-    "actorType": "state",
-    "responseStatus": "unknown"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 5.9,
-    "base": 5.9,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 0.6,
-      "society": 5.6
-    },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "PRI",
-        "severity": 1
-      },
-      {
-        "party": "society",
-        "kind": "SEC",
-        "severity": 3
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "A",
-      "SP": "C"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:N/PS:0/OB:L/OS:1/SB:H/SS:3/H:O-PRI1+S-SEC3/AS:C/AC:A/SP:C"
-  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "US"
+  ],
+  "stateAttributions": [
+    {
+      "by": "US",
+      "basis": "government-attribution",
+      "source": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2021/04/15/fact-sheet-imposing-costs-for-harmful-foreign-activities-by-the-russian-government/",
+      "country": "RU",
+      "certainty": "stated"
+    }
+  ],
   "harm": {
-    "data": "exposed",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
+    "data": "exposed"
   },
+  "rated": "PB:N/PS:0/OB:L/OS:1/SB:H/SS:3/H:O-PRI1+S-SEC3",
   "victim": {
-    "id": "ORG-48208",
-    "name": "U.S. Department of the Treasury",
-    "slug": "u-s-department-of-the-treasury",
-    "sectors": [
-      "public-administration"
-    ],
-    "naics": [
-      "92"
-    ],
-    "countries": [
-      "US"
-    ],
-    "sameEvent": [
-      "INC-2020-00112",
-      "INC-2020-02015",
-      "INC-2020-02016",
-      "INC-2020-02018",
-      "INC-2020-02019",
-      "INC-2021-03846",
-      "INC-2021-03847",
-      "INC-2021-03848",
-      "INC-2021-03849",
-      "INC-2021-03853"
-    ],
-    "stateAttributions": [
-      {
-        "by": "US",
-        "basis": "government-attribution",
-        "source": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2021/04/15/fact-sheet-imposing-costs-for-harmful-foreign-activities-by-the-russian-government/",
-        "country": "RU",
-        "certainty": "stated"
-      }
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "name": "U.S. Department of the Treasury"
   },
-  "actors": [
+  "actorNames": [
+    "APT29"
+  ],
+  "parties": [
     {
-      "id": "ACT-00087",
+      "role": "victim",
+      "ref": "ORG-48208",
+      "name": "U.S. Department of the Treasury"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00087",
       "name": "APT29",
-      "slug": "apt29",
-      "aliases": [
-        "Group 100",
-        "COZY BEAR",
-        "The Dukes",
-        "Minidionis",
-        "SeaDuke",
-        "YTTRIUM",
-        "IRON HEMLOCK",
-        "Grizzly Steppe",
-        "ATK7",
-        "Cloaked Ursa",
-        "TA421",
-        "Blue Kitsune",
-        "ITG11",
-        "BlueBravo",
-        "Nobelium",
-        "UAC-0029",
-        "Midnight Blizzard",
-        "UNC2452",
-        "DarkHalo",
-        "StellarParticle",
-        "Solar Phoenix"
-      ],
-      "externalIds": {
-        "misp": "b2056ff0-00b9-482e-b11c-c771daa5f28a",
-        "mitre": "G0016",
-        "malpedia": "APT29"
-      },
-      "attribution": {
-        "basis": "government-attribution",
-        "certainty": "stated",
-        "source": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2021/04/15/fact-sheet-imposing-costs-for-harmful-foreign-activities-by-the-russian-government/"
-      }
+      "basis": "government-attribution",
+      "source": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2021/04/15/fact-sheet-imposing-costs-for-harmful-foreign-activities-by-the-russian-government/"
+    },
+    {
+      "role": "malware",
+      "ref": "malware/sunburst",
+      "name": "SUNBURST"
     }
   ],
-  "individuals": [],
-  "malware": [
+  "links": [
     {
-      "name": "SUNBURST",
-      "slug": "sunburst",
-      "externalIds": {
-        "mitre": "S0559"
-      }
-    }
-  ],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [
-      "INC-2020-00112"
-    ],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2020-07",
-      "event": "Start of the intrusion at Treasury, according to the briefing to the Senate Finance Committee."
-    },
-    {
-      "date": "2020-12-13",
-      "event": "Treasury is reported among the agencies breached through the SolarWinds Orion update."
-    },
-    {
-      "date": "2020-12-21",
-      "event": "Senator Wyden says dozens of email accounts in the Departmental Offices were compromised."
-    },
-    {
-      "date": "2021-04-15",
-      "event": "The United States names the SVR as the author of the campaign."
+      "type": "downstream-of",
+      "to": "INC-2020-00112",
+      "source": "https://www.pbs.org/newshour/nation/u-s-agencies-hacked-in-monthslong-global-cyberspying-campaign",
+      "createdAt": "2026-12-02T18:45:46.738Z"
     }
   ],
   "references": [
     "https://www.cbsnews.com/news/treasury-email-accounts-hacked-wyden-solarwinds",
     "https://www.pbs.org/newshour/nation/u-s-agencies-hacked-in-monthslong-global-cyberspying-campaign"
   ],
-  "crosswalk": {},
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Espionage"
+  "texts": {
+    "en": {
+      "title": "U.S. Treasury: senior officials' email accounts accessed in the SolarWinds campaign",
+      "summary": "The U.S. Treasury was among the first federal departments reported breached in the SolarWinds Orion campaign. After a Treasury and IRS briefing, Senator Ron Wyden said in December 2020 that the intruders had broken into systems of the Departmental Offices division, home to the department's senior leadership, that Microsoft had told Treasury dozens of email accounts were compromised, and that the intrusion began in July 2020. Treasury did not yet know everything the intruders did or exactly what was taken; the IRS said it had no evidence taxpayer data was affected. The United States attributed the campaign to Russia's foreign intelligence service (SVR) in April 2021.",
+      "timeline": [
+        {
+          "date": "2020-07",
+          "event": "Start of the intrusion at Treasury, according to the briefing to the Senate Finance Committee."
+        },
+        {
+          "date": "2020-12-13",
+          "event": "Treasury is reported among the agencies breached through the SolarWinds Orion update."
+        },
+        {
+          "date": "2020-12-21",
+          "event": "Senator Wyden says dozens of email accounts in the Departmental Offices were compromised."
+        },
+        {
+          "date": "2021-04-15",
+          "event": "The United States names the SVR as the author of the campaign."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Trésor américain : les messageries de hauts responsables consultées lors de la campagne SolarWinds",
+      "summary": "Le département du Trésor des États-Unis a été l’un des premiers ministères fédéraux signalés comme compromis dans la campagne SolarWinds Orion. Après une réunion d’information du Trésor et de l’IRS, le sénateur Ron Wyden a indiqué en décembre 2020 que les intrus avaient pénétré des systèmes de la division des Departmental Offices, où travaillent les plus hauts responsables du ministère, que Microsoft avait signalé au Trésor la compromission de dizaines de comptes de messagerie et que l’intrusion remontait à juillet 2020. Le Trésor ignorait encore l’étendue exacte des actions des attaquants et des informations dérobées ; l’IRS a dit n’avoir aucun indice d’atteinte aux données des contribuables. Les États-Unis ont attribué la campagne au service de renseignement extérieur russe (SVR) en avril 2021.",
+      "timeline": [
+        {
+          "date": "2020-07",
+          "event": "Début de l’intrusion au Trésor, selon la réunion d’information de la commission des finances du Sénat."
+        },
+        {
+          "date": "2020-12-13",
+          "event": "Le Trésor est cité parmi les administrations compromises par la mise à jour SolarWinds Orion."
+        },
+        {
+          "date": "2020-12-21",
+          "event": "Le sénateur Wyden indique que des dizaines de comptes de messagerie des Departmental Offices ont été compromis."
+        },
+        {
+          "date": "2021-04-15",
+          "event": "Les États-Unis désignent le SVR comme auteur de la campagne."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-12-02T18:45:46.734Z",
+  "createdAt": "2026-12-02T18:45:46.734Z",
+  "updatedAt": "2026-12-02T18:45:46.734Z"
 }

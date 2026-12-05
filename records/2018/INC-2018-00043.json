@@ -1,127 +1,59 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2018-00043",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2018-00043",
   "state": "published",
-  "lang": "en",
-  "title": "Exactis data exposure",
-  "summary": "Data-marketing firm Exactis left a database of nearly 340 million detailed records on individuals and businesses exposed on a publicly accessible server with no firewall. Each record held up to 400 fields of personal profiling data, from contact details to children's ages, religion, and habits.",
-  "dates": {
-    "disclosed": "2018-06-27",
-    "occurred": "2018-06-01",
-    "confirmed": null,
-    "published": "2018-06-27T12:00:00.000Z",
-    "updated": "2026-11-30T20:58:55.402Z"
+  "source": {
+    "key": "cb:exactis-2018",
+    "hash": "9f1151a816e1ed8efc5b4f2057c45fcc53b9ad17219d9e93aa25238cdf9193a7"
   },
-  "claim": null,
+  "disclosedOn": "2018-06-27",
+  "occurredOn": "2018-06-01",
   "classification": {
-    "vector": "misconfiguration",
+    "confidence": "reported",
     "impact": "data-theft",
-    "motive": "unknown",
+    "vector": "misconfiguration",
+    "responseStatus": "resolved",
     "causes": [
       "ICE-501"
-    ],
-    "confidence": "reported",
-    "actorType": "unknown",
-    "responseStatus": "resolved"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2.3,
-    "base": 2.5,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 2,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "T"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:X/PS:1/OB:L/OS:U/SB:N/SS:0/H:P-PRI1/AS:R/AC:T"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "special",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00450",
-    "name": "Exactis LLC",
-    "slug": "exactis-llc",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "data-breach",
+    "data-broker",
+    "exposed-database",
+    "elasticsearch",
+    "misconfiguration",
+    "pii"
+  ],
+  "figures": {
     "recordsAffected": 340000000,
-    "peopleAffected": 340000000,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "peopleAffected": 340000000
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:X/PS:1/OB:L/OS:U/SB:N/SS:0/H:P-PRI1",
+  "victim": {
+    "name": "Exactis LLC",
+    "hq": {
+      "lat": 29.5844,
+      "lng": -81.2079,
+      "city": "Palm Coast, Florida"
+    }
+  },
+  "parties": [
     {
-      "date": "2018-06",
-      "event": "Security researcher Vinny Troia discovers an Exactis database openly accessible on a public server while scanning Shodan for exposed Elasticsearch instances."
-    },
-    {
-      "date": "2018-06",
-      "event": "Troia confirms the database holds close to 340 million records — roughly 230 million on consumers and 110 million on business contacts — and notifies Exactis and the FBI."
-    },
-    {
-      "date": "2018-06-27",
-      "event": "Wired publishes the first report on the exposure; Exactis secures the database and pulls it offline."
-    },
-    {
-      "date": "2018-07",
-      "event": "Class-action lawsuits are filed against Exactis over the exposure of sensitive personal data."
+      "role": "victim",
+      "ref": "ORG-00450",
+      "name": "Exactis LLC"
     }
   ],
+  "crosswalk": {
+    "hibp": "Exactis",
+    "cyberbreaches": "exactis-2018"
+  },
   "references": [
     "https://www.wired.com/story/exactis-database-leak-340-million-records/",
     "https://en.wikipedia.org/wiki/Exactis",
@@ -129,21 +61,55 @@
     "https://www.databreachtoday.com/marketing-firm-exposes-340-million-records-on-us-consumers-a-11143",
     "https://haveibeenpwned.com/PwnedWebsites#Exactis"
   ],
-  "crosswalk": {
-    "hibp": "Exactis",
-    "cyberbreaches": "exactis-2018"
-  },
-  "veris": {
-    "action": [
-      "error"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Exactis data exposure",
+      "summary": "Data-marketing firm Exactis left a database of nearly 340 million detailed records on individuals and businesses exposed on a publicly accessible server with no firewall. Each record held up to 400 fields of personal profiling data, from contact details to children's ages, religion, and habits.",
+      "body": "In **June 2018**, security researcher **Vinny Troia** discovered that **Exactis** — a little-known data-marketing and aggregation firm based in **Palm Coast, Florida** — had left a database of **nearly 340 million records** sitting on a **publicly accessible server with no firewall in front of it**. There was no hack and no attacker: the data was simply exposed to anyone who knew where to look. By record count it was one of the largest known exposures of U.S. personal data, surpassing even the Equifax breach.\n\n## What happened\n\nTroia found the database while **scanning the internet for exposed Elasticsearch instances** using the Shodan search engine. He came across an Exactis-owned database that was reachable on a public IP address with **no access controls**. Anyone could query it.\n\nThe exposure totaled around **2 terabytes** of data and roughly **340 million records** — approximately **230 million on individual consumers** and **110 million on business contacts**. Critically, this was not just names and emails. Each record reportedly contained **up to 400 separate fields** of granular profiling data.\n\n## What was exposed\n\nThe records went far beyond basic contact information. Exposed fields reportedly included:\n\n- Names, physical and email addresses, and phone numbers.\n- **Highly personal attributes**: the number of children in a household and their ages and genders, marital status, religion, ethnicity, and personal interests and habits.\n- **Financial and lifestyle signals**: estimated home value, whether the person owns stock, the type of credit cards they hold, their credit standing, and political donation history.\n\nNotably, the data did **not** appear to include Social Security numbers or credit-card numbers — but the **breadth of behavioral and household profiling** made it deeply sensitive in aggregate, the kind of dossier used for targeting and potentially for social-engineering or fraud.\n\n## Impact\n\n- An estimated **340 million records** exposed, covering a substantial share of the U.S. adult population and millions of businesses.\n- After being notified, Exactis **secured the database and took it offline**; there is no public confirmation that malicious actors copied the data before it was locked down.\n- **Class-action lawsuits** were filed against Exactis in the weeks following the disclosure.\n- The incident intensified scrutiny of the **data-broker industry** — companies that compile and sell detailed consumer profiles, often without the knowledge or consent of the people described.\n\n## Why it matters\n\nExactis crystallized a uncomfortable truth about the modern data economy: **the most damaging leaks need not involve any hacking at all**. A single **misconfigured, internet-facing database** at an obscure broker most consumers had never heard of put intimate details about hundreds of millions of people within reach of anyone scanning the internet. It became a leading example in the debate over **data-broker regulation** and consent, and a standard cautionary tale about **securing cloud and Elasticsearch deployments** — locking down public access, requiring authentication, and not exposing bulk personal data to the open internet.",
+      "timeline": [
+        {
+          "date": "2018-06",
+          "event": "Security researcher Vinny Troia discovers an Exactis database openly accessible on a public server while scanning Shodan for exposed Elasticsearch instances."
+        },
+        {
+          "date": "2018-06",
+          "event": "Troia confirms the database holds close to 340 million records — roughly 230 million on consumers and 110 million on business contacts — and notifies Exactis and the FBI."
+        },
+        {
+          "date": "2018-06-27",
+          "event": "Wired publishes the first report on the exposure; Exactis secures the database and pulls it offline."
+        },
+        {
+          "date": "2018-07",
+          "event": "Class-action lawsuits are filed against Exactis over the exposure of sensitive personal data."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Exposition de données Exactis",
+      "summary": "La société de marketing de données Exactis a laissé une base de données de près de 340 millions d'enregistrements sur des particuliers et des entreprises exposée sur un serveur accessible publiquement, sans pare-feu. Chaque enregistrement contenait jusqu'à 400 champs de données de profilage personnel, des coordonnées à l'âge des enfants, en passant par la religion et les habitudes.",
+      "body": "En **juin 2018**, le chercheur en sécurité **Vinny Troia** a découvert qu'**Exactis** — une société peu connue d'agrégation et de marketing de données basée à **Palm Coast, en Floride** — avait laissé une base de données de **près de 340 millions d'enregistrements** sur un **serveur accessible publiquement, sans aucun pare-feu en façade**. Il n'y a eu ni piratage ni attaquant : les données étaient simplement exposées à quiconque savait où regarder. En nombre d'enregistrements, ce fut l'une des plus importantes expositions connues de données personnelles américaines, dépassant même la violation d'Equifax.\n\n## Ce qui s'est passé\n\nTroia a trouvé la base de données en **scannant Internet à la recherche d'instances Elasticsearch exposées** à l'aide du moteur de recherche Shodan. Il est tombé sur une base appartenant à Exactis, accessible sur une adresse IP publique avec **aucun contrôle d'accès**. N'importe qui pouvait l'interroger.\n\nL'exposition représentait environ **2 téraoctets** de données et près de **340 millions d'enregistrements** — environ **230 millions sur des consommateurs particuliers** et **110 millions sur des contacts professionnels**. Élément crucial, il ne s'agissait pas seulement de noms et de courriels. Chaque enregistrement contiendrait **jusqu'à 400 champs distincts** de données de profilage granulaires.\n\n## Ce qui a été exposé\n\nLes enregistrements allaient bien au-delà des coordonnées de base. Les champs exposés comprenaient, selon les rapports :\n\n- Noms, adresses physiques et électroniques, et numéros de téléphone.\n- Des **attributs hautement personnels** : le nombre d'enfants dans un foyer ainsi que leur âge et leur sexe, la situation matrimoniale, la religion, l'origine ethnique, et les centres d'intérêt et habitudes personnelles.\n- Des **signaux financiers et de mode de vie** : valeur estimée du logement, détention éventuelle d'actions, type de cartes de crédit détenues, situation de crédit et historique de dons politiques.\n\nNotamment, les données ne semblaient **pas** inclure de numéros de sécurité sociale ni de numéros de carte de crédit — mais l'**ampleur du profilage comportemental et familial** les rendait profondément sensibles dans leur ensemble, le genre de dossier utilisé pour le ciblage et potentiellement pour l'ingénierie sociale ou la fraude.\n\n## Impact\n\n- Environ **340 millions d'enregistrements** exposés, couvrant une part substantielle de la population adulte américaine et des millions d'entreprises.\n- Après avoir été averti, Exactis a **sécurisé la base de données et l'a mise hors ligne** ; aucune confirmation publique n'indique que des acteurs malveillants aient copié les données avant leur verrouillage.\n- Des **recours collectifs** ont été déposés contre Exactis dans les semaines qui ont suivi la divulgation.\n- L'incident a intensifié l'examen du **secteur des courtiers en données** — ces entreprises qui compilent et vendent des profils détaillés de consommateurs, souvent à l'insu et sans le consentement des personnes concernées.\n\n## Pourquoi c'est important\n\nExactis a cristallisé une vérité dérangeante sur l'économie moderne des données : **les fuites les plus dommageables n'impliquent pas nécessairement le moindre piratage**. Une seule **base de données mal configurée et exposée à Internet** chez un courtier obscur dont la plupart des consommateurs n'avaient jamais entendu parler a mis à portée de quiconque scannait Internet des détails intimes sur des centaines de millions de personnes. C'est devenu un exemple majeur dans le débat sur la **réglementation des courtiers en données** et le consentement, ainsi qu'une mise en garde de référence sur la **sécurisation des déploiements cloud et Elasticsearch** — verrouiller l'accès public, exiger une authentification et ne pas exposer de données personnelles en masse à l'Internet ouvert.",
+      "timeline": [
+        {
+          "date": "2018-06",
+          "event": "Le chercheur en sécurité Vinny Troia découvre une base de données Exactis librement accessible sur un serveur public en scannant Shodan à la recherche d'instances Elasticsearch exposées."
+        },
+        {
+          "date": "2018-06",
+          "event": "Troia confirme que la base contient près de 340 millions d'enregistrements — environ 230 millions sur des consommateurs et 110 millions sur des contacts professionnels — et avertit Exactis ainsi que le FBI."
+        },
+        {
+          "date": "2018-06-27",
+          "event": "Wired publie le premier article sur l'exposition ; Exactis sécurise la base de données et la retire de l'accès public."
+        },
+        {
+          "date": "2018-07",
+          "event": "Des recours collectifs sont déposés contre Exactis pour l'exposition de données personnelles sensibles."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2018-06-27T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:25:59.649Z",
+  "updatedAt": "2026-11-30T20:58:55.402Z"
 }

@@ -1,168 +1,71 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2023-07106",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2023-07106",
   "state": "published",
-  "lang": "en",
-  "title": "Gen Digital: employee and contingent worker data taken through MOVEit Transfer",
-  "summary": "Gen Digital, owner of Norton, Avast and AVG, confirmed that personal information of some employees and contingent workers was taken through its MOVEit Transfer file-transfer server during the 2023 mass exploitation of the software. The data included names, company email addresses and employee ID numbers, and in some cases home addresses and dates of birth. Gen said its core IT systems, services and customer and partner data were not affected, and that it notified the relevant data protection regulators and the people concerned. Cl0p listed NortonLifeLock on its leak site.",
-  "dates": {
-    "disclosed": "2023-06-20",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2026-12-02T18:45:48.835Z",
-    "updated": "2026-12-02T18:46:18.680Z"
+  "indexable": true,
+  "source": {
+    "key": "id:2023-06-20-gen-digital",
+    "hash": "089ae27f79c1a975eb8d16327b634bd68db5553563f9eef4d1329348236906da"
   },
+  "eventKey": "moveit-2023",
+  "disclosedOn": "2023-06-20",
   "claim": {
-    "claimedOn": "2023-06-20",
-    "victimResponse": null,
-    "responseOn": null,
-    "responseSource": null,
-    "checkedOn": null,
-    "checkMethod": null
+    "claimedOn": "2023-06-20"
   },
   "classification": {
-    "vector": "zero-day",
+    "confidence": "confirmed",
     "impact": "data-theft",
+    "vector": "zero-day",
     "motive": "financial",
+    "actorType": "criminal",
     "causes": [
       "ICE-202"
-    ],
-    "confidence": "confirmed",
-    "actorType": "criminal",
-    "responseStatus": "unknown"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.2,
-    "base": 1.2,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "A",
-      "SP": "C"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:1/OB:L/OS:U/SB:U/SS:U/H:P-PRI1/AS:C/AC:A/SP:C"
-  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
   "harm": {
     "data": "stolen",
-    "sensitivity": "basic",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
+    "sensitivity": "basic"
   },
   "victim": {
-    "id": "ORG-10390",
-    "name": "Gen Digital",
-    "slug": "gen-digital",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "sameEvent": [
-      "INC-2023-00039",
-      "INC-2023-07092",
-      "INC-2023-07093",
-      "INC-2023-07094",
-      "INC-2023-07095",
-      "INC-2023-07096",
-      "INC-2023-07097",
-      "INC-2023-07098",
-      "INC-2023-07099",
-      "INC-2023-07100",
-      "INC-2023-07101",
-      "INC-2023-07102",
-      "INC-2023-07103",
-      "INC-2023-07104",
-      "INC-2023-07105",
-      "INC-2023-07107",
-      "INC-2023-07108",
-      "INC-2023-07109",
-      "INC-2023-07110",
-      "INC-2023-07111",
-      "INC-2023-07112",
-      "INC-2023-07113",
-      "INC-2023-07114",
-      "INC-2023-07115",
-      "INC-2023-07116",
-      "INC-2023-07117",
-      "INC-2023-07118"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "name": "Gen Digital"
   },
-  "actors": [
+  "actorNames": [
+    "Clop"
+  ],
+  "parties": [
     {
-      "id": "ACT-00070",
+      "role": "victim",
+      "ref": "ORG-10390",
+      "name": "Gen Digital"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00070",
       "name": "Clop",
-      "slug": "clop",
-      "aliases": [
-        "Cl0p"
-      ]
+      "enriched": true
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/moveit-transfer",
+      "name": "MOVEit Transfer"
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [
+  "links": [
     {
-      "name": "MOVEit Transfer",
-      "slug": "moveit-transfer"
+      "type": "downstream-of",
+      "to": "INC-2023-00039",
+      "source": "https://therecord.media/moveit-vulnerabilities-attacks-gen-norton-vancouver-missouri",
+      "createdAt": "2026-12-02T18:45:48.840Z"
     }
   ],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [
-      "INC-2023-00039"
-    ],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [
-    "CVE-2023-34362"
-  ],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "cves": [
     {
-      "date": "2023-06-20",
-      "event": "Gen Digital confirms that employee data was affected through MOVEit Transfer."
+      "id": "CVE-2023-34362"
     }
   ],
   "references": [
@@ -171,18 +74,29 @@
     "https://www.ransomlook.io/group/clop",
     "https://www.ransomlook.io/group/clop%20torrents"
   ],
-  "crosswalk": {},
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "Gen Digital: employee and contingent worker data taken through MOVEit Transfer",
+      "summary": "Gen Digital, owner of Norton, Avast and AVG, confirmed that personal information of some employees and contingent workers was taken through its MOVEit Transfer file-transfer server during the 2023 mass exploitation of the software. The data included names, company email addresses and employee ID numbers, and in some cases home addresses and dates of birth. Gen said its core IT systems, services and customer and partner data were not affected, and that it notified the relevant data protection regulators and the people concerned. Cl0p listed NortonLifeLock on its leak site.",
+      "timeline": [
+        {
+          "date": "2023-06-20",
+          "event": "Gen Digital confirms that employee data was affected through MOVEit Transfer."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Gen Digital : données de salariés et de prestataires dérobées via MOVEit Transfer",
+      "summary": "Gen Digital, propriétaire de Norton, Avast et AVG, a confirmé que des données personnelles de certains salariés et travailleurs externes avaient été dérobées via son serveur de transfert de fichiers MOVEit Transfer lors de l’exploitation massive du logiciel en 2023. Il s’agit de noms, d’adresses e-mail professionnelles et de numéros d’employé, et dans certains cas d’adresses personnelles et de dates de naissance. Gen a indiqué que ses systèmes informatiques centraux, ses services et les données de ses clients et partenaires n’étaient pas touchés, et qu’il avait informé les autorités de protection des données compétentes ainsi que les personnes concernées. Cl0p a inscrit NortonLifeLock sur son site de fuite.",
+      "timeline": [
+        {
+          "date": "2023-06-20",
+          "event": "Gen Digital confirme que des données de salariés ont été touchées via MOVEit Transfer."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-12-02T18:45:48.835Z",
+  "createdAt": "2026-12-02T18:45:48.836Z",
+  "updatedAt": "2026-12-02T18:46:18.680Z"
 }

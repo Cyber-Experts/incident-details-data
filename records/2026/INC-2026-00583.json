@@ -1,121 +1,54 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00583",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00583",
   "state": "published",
-  "lang": "en",
-  "title": "'Atomic Arch' supply-chain attack hijacks 400+ Arch Linux AUR packages to deploy a credential stealer and eBPF rootkit",
-  "summary": "Sonatype researchers uncovered 'Atomic Arch,' a supply-chain campaign in which attackers adopted hundreds of orphaned Arch User Repository packages and rewrote their build scripts to install a malicious npm package that drops a Linux credential stealer with optional eBPF rootkit capabilities.",
-  "dates": {
-    "disclosed": "2026-06-11",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2026-06-11T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:55.211Z"
+  "source": {
+    "key": "cb:atomic-arch-aur-supply-chain-2026-06-11",
+    "hash": "0e67c3e8f9ebf61d73d1f1c4cbdb9fd3c6f6b756a15a020bc97bd5878add3712"
   },
-  "claim": null,
+  "disclosedOn": "2026-06-11",
   "classification": {
-    "vector": "supply-chain",
-    "impact": "unknown",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "vector": "supply-chain",
     "responseStatus": "ongoing"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 0,
-    "base": 0,
-    "level": "none",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 0,
-      "society": 0
-    },
-    "harms": [],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:U/OS:U/SB:N/SS:0/AS:R/AC:U"
-  },
-  "harm": {
-    "data": null,
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "supply-chain",
+    "open-source",
+    "arch-linux",
+    "aur",
+    "npm",
+    "infostealer",
+    "ebpf",
+    "rootkit"
+  ],
+  "rated": "PB:U/PS:U/OB:U/OS:U/SB:N/SS:0",
   "victim": {
-    "id": "ORG-03319",
-    "name": "Arch User Repository",
-    "slug": "arch-user-repository",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "name": "Arch User Repository"
   },
-  "actors": [
-    {
-      "id": "ACT-00239",
-      "name": "Atomic Arch",
-      "slug": "atomic-arch"
-    }
+  "actorNames": [
+    "Atomic Arch"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "parties": [
     {
-      "date": "2026-06-11",
-      "event": "Sonatype researchers disclose the 'Atomic Arch' campaign after spotting orphaned AUR packages whose build scripts had been modified to pull a malicious npm dependency."
+      "role": "victim",
+      "ref": "ORG-03319",
+      "name": "Arch User Repository"
     },
     {
-      "date": "2026-06-11",
-      "event": "Community trackers and the Arch aur-general mailing list begin cataloguing the affected packages, with one consolidated list reaching roughly 408 entries."
-    },
-    {
-      "date": "2026-06-12",
-      "event": "A second wave is observed using Bun-based installation paths instead of npm alone; consolidated community lists climb into the thousands while AUR maintainers remove malicious commits and ban the accounts pushing them."
+      "role": "actor",
+      "ref": "ACT-00239",
+      "name": "Atomic Arch"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "atomic-arch-aur-supply-chain-2026-06-11"
+  },
   "references": [
     "https://www.sonatype.com/blog/atomic-arch-npm-campaign-adds-malicious-dependency",
     "https://thehackernews.com/2026/06/over-400-arch-linux-aur-packages.html",
@@ -124,18 +57,47 @@
     "https://www.privacyguides.org/news/2026/06/12/around-1-500-aur-packages-compromised-with-rootkit-like-malware/",
     "https://cybersecuritynews.com/arch-linux-aur-packages-compromised/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "atomic-arch-aur-supply-chain-2026-06-11"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "'Atomic Arch' supply-chain attack hijacks 400+ Arch Linux AUR packages to deploy a credential stealer and eBPF rootkit",
+      "summary": "Sonatype researchers uncovered 'Atomic Arch,' a supply-chain campaign in which attackers adopted hundreds of orphaned Arch User Repository packages and rewrote their build scripts to install a malicious npm package that drops a Linux credential stealer with optional eBPF rootkit capabilities.",
+      "body": "On **11 June 2026**, supply-chain security researchers at **Sonatype** disclosed **Atomic Arch**, a campaign that hijacked hundreds of packages in the **Arch User Repository (AUR)** — the community-maintained collection of build recipes that Arch Linux users routinely compile and install on their own machines. Rather than exploit a server-side flaw, the attackers abused the AUR's trust model: they adopted **orphaned packages** whose original maintainers had walked away, then rewrote the build scripts to pull in malware during installation.\n\n## What happened\n\nOnce an orphaned project was adopted, its `PKGBUILD` or `.install` script was edited to run `npm install atomic-lockfile` during the build. The malicious npm package, **`atomic-lockfile@1.4.2`**, carried a `preinstall` hook that executed a bundled Linux ELF binary named **`deps`** — a credential stealer that, on systems where it ran as root, could load a second-stage **eBPF** payload (a code file named `scales.bpf.c`) to gain rootkit-like stealth. To make the tampering look legitimate, the attackers spoofed git commit metadata so the changes appeared to come from a long-standing maintainer; an Arch Linux Trusted User later confirmed the impersonated account had never actually been compromised.\n\nThe stealer was built for **developer workstations and build environments**. Reported targets included browser and Electron application data, Slack, Microsoft Teams, Discord, GitHub and npm credentials, HashiCorp Vault material, Docker and Podman configuration, SSH keys, VPN material, and shell histories.\n\n## Impact\n\n- **More than 400 AUR packages** were confirmed hijacked, with one community master list reaching roughly **408 entries** and consolidated lists climbing higher as the investigation continued.\n- The malicious `atomic-lockfile` npm package had only a small footprint — on the order of **134 weekly downloads** before it was pulled from the registry.\n- Sonatype tracks the campaign as **Sonatype-2026-003775**, assigning it a **CVSS score of 8.7**; no CVE has been issued.\n- A **second wave** on 12 June switched to Bun-based installation paths, indicating the operators were actively iterating to evade detection.\n\n## Why it matters\n\nThe AUR is explicitly community-curated and carries a standing warning that users review build scripts before installing — but in practice, a package's name and history are trusted far more than whoever maintains it today. Atomic Arch turns that gap into a delivery channel: an abandoned package that suddenly sprouts new install hooks now deserves the same suspicion as one from a stranger. The choice of victims is also telling. By targeting Linux developer machines — full of SSH keys, cloud credentials, and source-control tokens — the operators positioned themselves to pivot from a single compromised workstation into the software and infrastructure those developers maintain.",
+      "timeline": [
+        {
+          "date": "2026-06-11",
+          "event": "Sonatype researchers disclose the 'Atomic Arch' campaign after spotting orphaned AUR packages whose build scripts had been modified to pull a malicious npm dependency."
+        },
+        {
+          "date": "2026-06-11",
+          "event": "Community trackers and the Arch aur-general mailing list begin cataloguing the affected packages, with one consolidated list reaching roughly 408 entries."
+        },
+        {
+          "date": "2026-06-12",
+          "event": "A second wave is observed using Bun-based installation paths instead of npm alone; consolidated community lists climb into the thousands while AUR maintainers remove malicious commits and ban the accounts pushing them."
+        }
+      ]
+    },
+    "fr": {
+      "title": "L'attaque sur la chaîne d'approvisionnement « Atomic Arch » détourne plus de 400 paquets AUR d'Arch Linux pour déployer un voleur d'identifiants et un rootkit eBPF",
+      "summary": "Les chercheurs de Sonatype ont mis au jour « Atomic Arch », une campagne sur la chaîne d'approvisionnement dans laquelle des attaquants ont adopté des centaines de paquets orphelins de l'Arch User Repository et réécrit leurs scripts de compilation pour installer un paquet npm malveillant déposant un voleur d'identifiants Linux doté de capacités optionnelles de rootkit eBPF.",
+      "body": "Le **11 juin 2026**, les chercheurs en sécurité de la chaîne d'approvisionnement de **Sonatype** ont révélé **Atomic Arch**, une campagne ayant détourné des centaines de paquets de l'**Arch User Repository (AUR)** — la collection de recettes de compilation maintenue par la communauté que les utilisateurs d'Arch Linux compilent et installent couramment sur leurs propres machines. Plutôt que d'exploiter une faille côté serveur, les attaquants ont abusé du modèle de confiance de l'AUR : ils ont adopté des **paquets orphelins** dont les mainteneurs d'origine s'étaient retirés, puis réécrit les scripts de compilation pour y glisser un logiciel malveillant lors de l'installation.\n\n## Ce qui s'est passé\n\nUne fois un projet orphelin adopté, son script `PKGBUILD` ou `.install` était modifié pour exécuter `npm install atomic-lockfile` durant la compilation. Le paquet npm malveillant, **`atomic-lockfile@1.4.2`**, comportait un hook `preinstall` exécutant un binaire ELF Linux fourni nommé **`deps`** — un voleur d'identifiants qui, sur les systèmes où il s'exécutait en tant que root, pouvait charger une charge utile de second niveau en **eBPF** (un fichier de code nommé `scales.bpf.c`) pour obtenir une furtivité de type rootkit. Pour faire passer la manipulation pour légitime, les attaquants ont falsifié les métadonnées des commits git afin que les changements paraissent provenir d'un mainteneur de longue date ; un Trusted User d'Arch Linux a confirmé par la suite que le compte usurpé n'avait jamais réellement été compromis.\n\nLe voleur visait les **postes de développeurs et les environnements de compilation**. Parmi les cibles signalées figuraient les données des navigateurs et des applications Electron, Slack, Microsoft Teams, Discord, les identifiants GitHub et npm, le matériel HashiCorp Vault, la configuration de Docker et Podman, les clés SSH, le matériel VPN et les historiques de shell.\n\n## Impact\n\n- **Plus de 400 paquets AUR** ont été confirmés détournés, une liste maîtresse communautaire atteignant environ **408 entrées** et les listes consolidées grimpant plus haut à mesure de l'enquête.\n- Le paquet npm malveillant `atomic-lockfile` n'avait qu'une faible empreinte — de l'ordre de **134 téléchargements hebdomadaires** avant son retrait du registre.\n- Sonatype suit la campagne sous la référence **Sonatype-2026-003775** et lui attribue un **score CVSS de 8,7** ; aucun CVE n'a été émis.\n- Une **seconde vague**, le 12 juin, est passée à des chemins d'installation fondés sur Bun, signe que les opérateurs itéraient activement pour échapper à la détection.\n\n## Pourquoi c'est important\n\nL'AUR est explicitement géré par la communauté et s'accompagne d'un avertissement permanent invitant les utilisateurs à examiner les scripts de compilation avant d'installer — mais en pratique, le nom et l'historique d'un paquet inspirent bien plus confiance que la personne qui le maintient aujourd'hui. Atomic Arch transforme cet angle mort en canal de diffusion : un paquet abandonné qui se met soudain à comporter de nouveaux hooks d'installation mérite désormais la même méfiance qu'un paquet venu d'un inconnu. Le choix des victimes est tout aussi révélateur. En visant les machines de développeurs Linux — pleines de clés SSH, d'identifiants cloud et de jetons de gestion de code source — les opérateurs se sont donné les moyens de rebondir d'un seul poste compromis vers les logiciels et les infrastructures que ces développeurs maintiennent.",
+      "timeline": [
+        {
+          "date": "2026-06-11",
+          "event": "Les chercheurs de Sonatype révèlent la campagne « Atomic Arch » après avoir repéré des paquets AUR orphelins dont les scripts de compilation avaient été modifiés pour tirer une dépendance npm malveillante."
+        },
+        {
+          "date": "2026-06-11",
+          "event": "Les traqueurs communautaires et la liste de diffusion Arch aur-general commencent à recenser les paquets touchés, une liste consolidée atteignant environ 408 entrées."
+        },
+        {
+          "date": "2026-06-12",
+          "event": "Une seconde vague est observée, utilisant des chemins d'installation fondés sur Bun plutôt que sur npm seul ; les listes communautaires consolidées grimpent jusqu'à plusieurs milliers tandis que les mainteneurs de l'AUR suppriment les commits malveillants et bannissent les comptes responsables."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-06-11T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:20.595Z",
+  "updatedAt": "2026-11-30T21:00:55.211Z"
 }

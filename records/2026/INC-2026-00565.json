@@ -1,136 +1,99 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00565",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00565",
   "state": "published",
-  "lang": "en",
-  "title": "Google patches actively exploited Android zero-day (CVE-2025-48595)",
-  "summary": "Google's June 2026 Android security update fixed 124 vulnerabilities, including CVE-2025-48595, an actively exploited integer-overflow flaw in the Android Framework that lets a local attacker escalate privileges without user interaction.",
-  "dates": {
-    "disclosed": "2026-06-02",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2026-06-02T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:54.442Z"
+  "source": {
+    "key": "cb:google-android-cve-2025-48595-2026-06-02",
+    "hash": "d6f883c85d864eeab07eafcf7dfd47265b98386f7f452cab3430d143a85b5938"
   },
-  "claim": null,
+  "disclosedOn": "2026-06-02",
   "classification": {
-    "vector": "zero-day",
-    "impact": "unknown",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "vector": "zero-day",
     "responseStatus": "ongoing"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": null,
-    "base": null,
-    "level": null,
-    "unscored": "no-harm-established",
-    "parties": {
-      "people": 0,
-      "organisations": 0,
-      "society": 0
-    },
-    "harms": [],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:U/OS:U/SB:U/SS:U/AS:R/AC:U"
-  },
-  "harm": {
-    "data": null,
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "zero-day",
+    "android",
+    "google",
+    "privilege-escalation",
+    "cisa-kev",
+    "mobile"
+  ],
+  "rated": "PB:U/PS:U/OB:U/OS:U/SB:U/SS:U",
   "victim": {
-    "id": "ORG-03302",
     "name": "Google Android",
-    "slug": "google-android",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [
-    {
-      "name": "Android Framework",
-      "slug": "android-framework"
+    "hq": {
+      "lat": 37.422,
+      "lng": -122.0841,
+      "city": "Mountain View, California, USA"
     }
-  ],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [
-    "CVE-2025-48595"
-  ],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "parties": [
     {
-      "date": "2026-06-02",
-      "event": "Google releases the June 2026 Android security update fixing 124 flaws and warns that CVE-2025-48595 may be under limited, targeted exploitation."
+      "role": "victim",
+      "ref": "ORG-03302",
+      "name": "Google Android"
     },
     {
-      "date": "2026-06-02",
-      "event": "CISA adds CVE-2025-48595 to its Known Exploited Vulnerabilities catalog, setting a 5 June 2026 remediation deadline for U.S. federal civilian agencies."
+      "role": "exploited-product",
+      "ref": "product/android-framework",
+      "name": "Android Framework",
+      "enriched": true
     }
   ],
+  "cves": [
+    {
+      "id": "CVE-2025-48595"
+    }
+  ],
+  "crosswalk": {
+    "cyberbreaches": "google-android-cve-2025-48595-2026-06-02"
+  },
   "references": [
     "https://www.bleepingcomputer.com/news/security/google-fixes-one-actively-exploited-android-zero-day-124-flaws/",
     "https://www.helpnetsecurity.com/2026/06/02/android-vulnerability-exploited-cve-2025-48595/",
     "https://thecyberexpress.com/cve-2025-48595-android-june-2026/",
     "https://cybersecuritynews.com/android-framework-integer-overflow-vulnerability-exploited/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "google-android-cve-2025-48595-2026-06-02"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Google patches actively exploited Android zero-day (CVE-2025-48595)",
+      "summary": "Google's June 2026 Android security update fixed 124 vulnerabilities, including CVE-2025-48595, an actively exploited integer-overflow flaw in the Android Framework that lets a local attacker escalate privileges without user interaction.",
+      "body": "On **2 June 2026**, **Google** released its June 2026 Android security update, fixing **124 vulnerabilities** — including **CVE-2025-48595**, a high-severity flaw in the **Android Framework** that the company warned \"may be under limited, targeted exploitation.\" It is the one zero-day in this month's batch known to be abused in the wild.\n\n## What happened\n\nCVE-2025-48595 is an **integer-overflow** issue (CWE-190) in the Android Framework that allows a local attacker to escalate privileges on an affected device **without any user interaction**. The bug affects devices running **Android 14, 15 and 16**. Google did not disclose who reported the flaw or how it is being exploited, and its \"limited, targeted\" phrasing typically signals attacks aimed at a narrow set of high-value individuals — journalists, dissidents, officials or executives — rather than mass consumer targeting.\n\nThe fixes ship through two security patch levels, **2026-06-01** and **2026-06-05**, with the later level incorporating all of the month's fixes. The U.S. Cybersecurity and Infrastructure Security Agency (**CISA**) added CVE-2025-48595 to its **Known Exploited Vulnerabilities** catalog on 2 June 2026, requiring federal civilian agencies to patch by 5 June 2026 under Binding Operational Directive 22-01.\n\n## Why it matters\n\nA privilege-escalation flaw that needs no user interaction is a prized building block for mobile spyware, which typically chains an initial-access exploit with an elevation bug to seize full control of a handset. Because the Android Framework component spans the broad Android 14–16 install base, the window between disclosure and patch adoption — historically slow across the fragmented Android device fleet — leaves millions of phones exposed until manufacturers ship the June update downstream.",
+      "timeline": [
+        {
+          "date": "2026-06-02",
+          "event": "Google releases the June 2026 Android security update fixing 124 flaws and warns that CVE-2025-48595 may be under limited, targeted exploitation."
+        },
+        {
+          "date": "2026-06-02",
+          "event": "CISA adds CVE-2025-48595 to its Known Exploited Vulnerabilities catalog, setting a 5 June 2026 remediation deadline for U.S. federal civilian agencies."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Google corrige une faille zero-day Android activement exploitée (CVE-2025-48595)",
+      "summary": "La mise à jour de sécurité Android de juin 2026 de Google a corrigé 124 vulnérabilités, dont CVE-2025-48595, une faille de dépassement d'entier activement exploitée dans l'Android Framework qui permet à un attaquant local d'élever ses privilèges sans interaction de l'utilisateur.",
+      "body": "Le **2 juin 2026**, **Google** a publié sa mise à jour de sécurité Android de juin 2026, corrigeant **124 vulnérabilités** — dont **CVE-2025-48595**, une faille de haute gravité dans l'**Android Framework** dont l'entreprise a averti qu'elle « pourrait faire l'objet d'une exploitation limitée et ciblée ». Il s'agit de la seule faille zero-day du lot de ce mois-ci connue pour être exploitée dans la nature.\n\n## Ce qui s'est passé\n\nCVE-2025-48595 est un problème de **dépassement d'entier** (CWE-190) dans l'Android Framework qui permet à un attaquant local d'élever ses privilèges sur un appareil affecté **sans aucune interaction de l'utilisateur**. La faille touche les appareils fonctionnant sous **Android 14, 15 et 16**. Google n'a pas révélé qui avait signalé la faille ni comment elle était exploitée, et sa formulation « limitée et ciblée » signale généralement des attaques visant un petit nombre d'individus à forte valeur — journalistes, dissidents, responsables ou dirigeants — plutôt qu'un ciblage de masse des consommateurs.\n\nLes correctifs sont livrés via deux niveaux de correctifs de sécurité, **2026-06-01** et **2026-06-05**, le niveau le plus récent intégrant l'ensemble des correctifs du mois. L'agence américaine de cybersécurité (**CISA**) a ajouté CVE-2025-48595 à son catalogue des **vulnérabilités connues exploitées** le 2 juin 2026, imposant aux agences fédérales civiles d'appliquer le correctif avant le 5 juin 2026 au titre de la directive opérationnelle contraignante 22-01.\n\n## Pourquoi c'est important\n\nUne faille d'élévation de privilèges ne nécessitant aucune interaction de l'utilisateur est un composant prisé des logiciels espions mobiles, qui enchaînent généralement un exploit d'accès initial avec une faille d'élévation pour prendre le contrôle total d'un appareil. Comme le composant Android Framework couvre l'ensemble du parc Android 14 à 16, le délai entre la divulgation et l'adoption du correctif — historiquement lent sur la flotte d'appareils Android fragmentée — laisse des millions de téléphones exposés jusqu'à ce que les constructeurs diffusent la mise à jour de juin.",
+      "timeline": [
+        {
+          "date": "2026-06-02",
+          "event": "Google publie la mise à jour de sécurité Android de juin 2026 corrigeant 124 failles et avertit que CVE-2025-48595 pourrait faire l'objet d'une exploitation limitée et ciblée."
+        },
+        {
+          "date": "2026-06-02",
+          "event": "La CISA ajoute CVE-2025-48595 à son catalogue des vulnérabilités connues exploitées, fixant une échéance de remédiation au 5 juin 2026 pour les agences fédérales civiles américaines."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-06-02T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:20.310Z",
+  "updatedAt": "2026-11-30T21:00:54.442Z"
 }

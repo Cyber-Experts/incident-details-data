@@ -1,140 +1,61 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2016-00033",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2016-00033",
   "state": "published",
-  "lang": "en",
-  "title": "Qatar National Bank data breach",
-  "summary": "A 1.4 GB archive of internal files, customer account records, and nearly one million payment card numbers stored in clear text was leaked online, including dossiers on Qatar's Al Thani royal family, Al Jazeera staff, and apparent intelligence targets.",
-  "dates": {
-    "disclosed": "2016-04-26",
-    "occurred": "2015-07-01",
-    "confirmed": null,
-    "published": "2016-04-26T12:00:00.000Z",
-    "updated": "2026-11-28T06:14:04.894Z"
+  "source": {
+    "key": "cb:qatar-national-bank-2016",
+    "hash": "ae6775351421a67652063ef947447a324645838fe7399b00e15fe307a44ef5a8"
   },
-  "claim": null,
+  "disclosedOn": "2016-04-26",
+  "occurredOn": "2015-07-01",
   "classification": {
-    "vector": "unknown",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "impact": "data-theft",
     "responseStatus": "resolved"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 3.2,
-    "base": 3.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 3.2,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 2
-      },
-      {
-        "party": "organisations",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:H/PS:2/OB:L/OS:1/SB:U/SS:U/H:P-PRI2+O-PRI1/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "financial",
-    "secrets": "internal",
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "QA"
+  ],
+  "tags": [
+    "data-breach",
+    "sql-injection",
+    "banking",
+    "payment-cards",
+    "data-leak"
+  ],
+  "figures": {
+    "recordsAffected": 100000,
+    "peopleAffected": 100000
   },
   "victim": {
-    "id": "ORG-00259",
     "name": "Qatar National Bank",
-    "slug": "qatar-national-bank",
-    "sectors": [
-      "finance"
-    ],
-    "naics": [
-      "52"
-    ],
-    "countries": [
-      "QA"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 25.3225,
+      "lng": 51.531,
+      "city": "Doha"
+    }
   },
-  "actors": [
+  "actorNames": [
+    "Bozkurtlar"
+  ],
+  "parties": [
     {
-      "id": "ACT-01292",
-      "name": "Bozkurtlar",
-      "slug": "bozkurtlar"
+      "role": "victim",
+      "ref": "ORG-00259",
+      "name": "Qatar National Bank"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01292",
+      "name": "Bozkurtlar"
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "hibp": "QatarNationalBank",
+    "cyberbreaches": "qatar-national-bank-2016"
   },
-  "impact": {
-    "recordsAffected": 100000,
-    "peopleAffected": 100000,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2015-07-01",
-      "event": "Forensic timestamps in the leaked archive suggest the underlying data was captured around mid-2015."
-    },
-    {
-      "date": "2016-04-25",
-      "event": "A group calling itself Bozkurtlar (Grey Wolves) circulates a video on Twitter claiming to have breached QNB and a second bank."
-    },
-    {
-      "date": "2016-04-26",
-      "event": "A 1.4 GB archive of 15,460 files is posted publicly to the document-sharing site Cryptome."
-    },
-    {
-      "date": "2016-04-26",
-      "event": "QNB confirms it is investigating, stating it will take action against parties responsible for any harm."
-    },
-    {
-      "date": "2016-05-01",
-      "event": "QNB downplays the damage, claiming much of the leaked data was 'constructed' from a mixture of QNB and non-QNB sources."
-    }
-  ],
   "references": [
     "https://www.bankinfosecurity.com/qatar-national-bank-suffers-massive-breach-a-9068",
     "https://www.bankinfosecurity.com/qnb-confirms-leak-downplays-damage-a-9082",
@@ -142,21 +63,63 @@
     "https://haveibeenpwned.com/Breach/QatarNationalBank",
     "https://haveibeenpwned.com/PwnedWebsites#QatarNationalBank"
   ],
-  "crosswalk": {
-    "hibp": "QatarNationalBank",
-    "cyberbreaches": "qatar-national-bank-2016"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Qatar National Bank data breach",
+      "summary": "A 1.4 GB archive of internal files, customer account records, and nearly one million payment card numbers stored in clear text was leaked online, including dossiers on Qatar's Al Thani royal family, Al Jazeera staff, and apparent intelligence targets.",
+      "body": "On **26 April 2016**, a **1.4 GB archive** containing internal documents and customer records from **Qatar National Bank (QNB)** — the largest financial institution in Qatar and one of the biggest in the Middle East — was posted publicly to the document-sharing site Cryptome. The leak exposed the banking details of hundreds of thousands of customers and, more strikingly, what appeared to be intelligence dossiers compiled on prominent individuals.\n\n## What happened\n\nThe dump comprised **15,460 files** and detailed more than **100,000 accounts**. Security researchers analysing the contents concluded the attackers had exploited a **SQL injection vulnerability** in QNB's internet-banking application, from which they pivoted toward the bank's payment switch and potentially core banking systems.\n\nCrucially, the most sensitive data — including **passwords, PINs, and nearly one million payment card numbers** with expiration dates and cardholder details — was stored in **clear text**, allowing anyone who downloaded the archive to read it directly.\n\n## What was exposed\n\n- Customer names, addresses, phone numbers, account balances, and transaction histories.\n- Nearly **1,000,000 payment card numbers** with expiry dates and security details, unencrypted.\n- Internal corporate files on QNB's retail business and banking application, including administrator-level access details.\n- Folders labelled **\"Spy\"** containing apparent intelligence dossiers, with files tagged \"MI6,\" Qatar's state security bureau (Mukhabarat), and French and Polish intelligence services.\n- Dossiers naming members of Qatar's ruling **Al Thani royal family** and staff of the broadcaster **Al Jazeera**.\n\n## Attribution\n\nA Turkish far-right group calling itself **Bozkurtlar (Grey Wolves)** claimed responsibility via a video and Twitter account, also asserting it had breached a second, unnamed bank with records dating back to 2001. The group's motivations were never conclusively established, and no arrests were publicly reported.\n\n## QNB's response\n\nQNB confirmed it was investigating \"in coordination with all concerned parties\" but moved quickly to **downplay the impact**, claiming much of the leaked material \"was constructed and contains a mixture of information from the attack as well as other non-QNB sources.\" Independent researchers disputed this, noting that leaked credentials remained functional and that the structured, internally consistent data was difficult to fabricate at scale.\n\n## Why it matters\n\nThe QNB breach is a textbook example of **basic security hygiene failures at a flagship national bank**: an exploitable web-application flaw, sensitive financial data stored without encryption, and 1.4 GB exfiltrated without detection. The presence of intelligence-style dossiers also turned a financial breach into a **national-security embarrassment**, foreshadowing the geopolitical cyber tensions that would erupt around Qatar the following year.",
+      "timeline": [
+        {
+          "date": "2015-07-01",
+          "event": "Forensic timestamps in the leaked archive suggest the underlying data was captured around mid-2015."
+        },
+        {
+          "date": "2016-04-25",
+          "event": "A group calling itself Bozkurtlar (Grey Wolves) circulates a video on Twitter claiming to have breached QNB and a second bank."
+        },
+        {
+          "date": "2016-04-26",
+          "event": "A 1.4 GB archive of 15,460 files is posted publicly to the document-sharing site Cryptome."
+        },
+        {
+          "date": "2016-04-26",
+          "event": "QNB confirms it is investigating, stating it will take action against parties responsible for any harm."
+        },
+        {
+          "date": "2016-05-01",
+          "event": "QNB downplays the damage, claiming much of the leaked data was 'constructed' from a mixture of QNB and non-QNB sources."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Fuite de données de la Qatar National Bank",
+      "summary": "Une archive de 1,4 Go contenant des fichiers internes, des dossiers de comptes clients et près d'un million de numéros de cartes de paiement stockés en clair a été diffusée en ligne, incluant des dossiers sur la famille royale Al Thani du Qatar, le personnel d'Al Jazeera et des cibles de renseignement présumées.",
+      "body": "Le **26 avril 2016**, une **archive de 1,4 Go** contenant des documents internes et des dossiers clients de la **Qatar National Bank (QNB)** — la plus grande institution financière du Qatar et l'une des plus importantes du Moyen-Orient — a été publiée sur le site de partage de documents Cryptome. La fuite a exposé les informations bancaires de centaines de milliers de clients et, de manière plus frappante, ce qui semblait être des dossiers de renseignement compilés sur des personnalités en vue.\n\n## Ce qui s'est passé\n\nL'archive comprenait **15 460 fichiers** et détaillait plus de **100 000 comptes**. Les chercheurs en sécurité analysant le contenu ont conclu que les attaquants avaient exploité une **vulnérabilité par injection SQL** dans l'application de banque en ligne de la QNB, à partir de laquelle ils ont pivoté vers le commutateur de paiement de la banque et potentiellement les systèmes bancaires centraux.\n\nÉlément crucial, les données les plus sensibles — notamment **mots de passe, codes PIN et près d'un million de numéros de cartes de paiement** avec dates d'expiration et coordonnées des titulaires — étaient stockées **en clair**, permettant à quiconque téléchargeait l'archive de les lire directement.\n\n## Ce qui a été exposé\n\n- Noms, adresses, numéros de téléphone, soldes de comptes et historiques de transactions des clients.\n- Près de **1 000 000 de numéros de cartes de paiement** avec dates d'expiration et données de sécurité, non chiffrés.\n- Fichiers d'entreprise internes sur l'activité de détail de la QNB et son application bancaire, y compris des accès de niveau administrateur.\n- Dossiers étiquetés **« Spy »** contenant des dossiers de renseignement présumés, avec des fichiers marqués « MI6 », le bureau de sécurité d'État du Qatar (Mukhabarat), ainsi que les services de renseignement français et polonais.\n- Dossiers nommant des membres de la famille royale régnante **Al Thani** du Qatar et des employés du diffuseur **Al Jazeera**.\n\n## Attribution\n\nUn groupe d'extrême droite turc se faisant appeler **Bozkurtlar (Grey Wolves)** a revendiqué la responsabilité via une vidéo et un compte Twitter, affirmant également avoir piraté une seconde banque non nommée dont les dossiers remontaient à 2001. Les motivations du groupe n'ont jamais été établies de manière concluante, et aucune arrestation n'a été rendue publique.\n\n## La réponse de la QNB\n\nLa QNB a confirmé qu'elle enquêtait « en coordination avec toutes les parties concernées » mais s'est rapidement employée à **minimiser l'impact**, affirmant qu'une grande partie des données divulguées « avait été fabriquée et contient un mélange d'informations issues de l'attaque ainsi que d'autres sources non-QNB ». Des chercheurs indépendants ont contesté cette version, notant que les identifiants divulgués restaient fonctionnels et que les données structurées et cohérentes étaient difficiles à fabriquer à grande échelle.\n\n## Pourquoi c'est important\n\nLa fuite de la QNB est un exemple typique de **défaillances d'hygiène de sécurité élémentaires dans une banque nationale de premier plan** : une faille exploitable dans une application web, des données financières sensibles stockées sans chiffrement, et 1,4 Go exfiltrés sans détection. La présence de dossiers de type renseignement a également transformé une fuite financière en **embarras pour la sécurité nationale**, préfigurant les tensions cyber géopolitiques qui éclateraient autour du Qatar l'année suivante.",
+      "timeline": [
+        {
+          "date": "2015-07-01",
+          "event": "Les horodatages présents dans l'archive divulguée suggèrent que les données sous-jacentes ont été capturées vers le milieu de l'année 2015."
+        },
+        {
+          "date": "2016-04-25",
+          "event": "Un groupe se faisant appeler Bozkurtlar (Grey Wolves) diffuse une vidéo sur Twitter affirmant avoir piraté la QNB et une seconde banque."
+        },
+        {
+          "date": "2016-04-26",
+          "event": "Une archive de 1,4 Go composée de 15 460 fichiers est publiée sur le site de partage de documents Cryptome."
+        },
+        {
+          "date": "2016-04-26",
+          "event": "La QNB confirme qu'elle enquête, déclarant qu'elle prendra des mesures contre les parties responsables de tout préjudice."
+        },
+        {
+          "date": "2016-05-01",
+          "event": "La QNB minimise les dégâts, affirmant qu'une grande partie des données divulguées a été « fabriquée » à partir d'un mélange de sources QNB et non-QNB."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2016-04-26T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:25:57.220Z",
+  "updatedAt": "2026-11-28T06:14:04.894Z"
 }

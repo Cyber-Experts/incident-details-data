@@ -1,189 +1,159 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2020-00121",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2020-00121",
   "state": "published",
-  "lang": "en",
-  "title": "Reserve Bank of New Zealand Accellion FTA breach",
-  "summary": "Attackers exploited a zero-day in the legacy Accellion File Transfer Appliance to breach New Zealand's central bank, accessing commercially and personally sensitive files; the cleanup cost the Reserve Bank around NZ$3.5 million.",
-  "dates": {
-    "disclosed": "2020-12-25",
-    "occurred": "2020-12-16",
-    "confirmed": null,
-    "published": "2020-12-25T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:04.969Z"
+  "source": {
+    "key": "cb:reserve-bank-new-zealand-2021",
+    "hash": "28d9ddc30aca6e5b3d0451c2f3354370ce6208637aed9e06161f0673d7e59add"
   },
-  "claim": null,
+  "disclosedOn": "2020-12-25",
+  "occurredOn": "2020-12-16",
   "classification": {
-    "vector": "vulnerability-exploit",
-    "impact": "unknown",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "vector": "vulnerability-exploit",
     "responseStatus": "resolved"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 0.5,
-    "base": 0.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U",
-      "CO": "6"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:L/OS:U/SB:U/SS:U/AS:R/AC:U/CO:6"
-  },
-  "harm": {
-    "data": null,
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
+  "sectors": [
+    "finance",
+    "public-administration"
+  ],
+  "countries": [
+    "NZ"
+  ],
+  "tags": [
+    "vulnerability-exploit",
+    "accellion",
+    "third-party",
+    "central-bank",
+    "data-breach"
+  ],
+  "figures": {
+    "lossUsd": 2400000
   },
   "victim": {
-    "id": "ORG-00709",
     "name": "Reserve Bank of New Zealand",
-    "slug": "reserve-bank-of-new-zealand",
-    "sectors": [
-      "finance",
-      "public-administration"
-    ],
-    "naics": [
-      "52",
-      "92"
-    ],
-    "countries": [
-      "NZ"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": -41.2784,
+      "lng": 174.7762,
+      "city": "Wellington"
+    }
   },
-  "actors": [
+  "actorNames": [
+    "FIN11",
+    "Clop"
+  ],
+  "parties": [
     {
-      "id": "ACT-00070",
+      "role": "victim",
+      "ref": "ORG-00709",
+      "name": "Reserve Bank of New Zealand"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00070",
       "name": "Clop",
-      "slug": "clop",
-      "aliases": [
-        "Cl0p"
-      ],
-      "attribution": {
-        "certainty": "suspected"
-      }
+      "certainty": "suspected"
     },
     {
-      "id": "ACT-00071",
+      "role": "actor",
+      "ref": "ACT-00071",
       "name": "FIN11",
-      "slug": "fin11",
-      "aliases": [
-        "TEMP.Warlock",
-        "UNC902",
-        "Lace Tempest",
-        "DEV-0950",
-        "TA505"
-      ],
-      "externalIds": {
-        "misp": "c01aadc6-1087-4e8e-8d5c-a27eba409fe3",
-        "malpedia": "FIN11"
-      },
-      "attribution": {
-        "certainty": "suspected"
-      }
-    }
-  ],
-  "individuals": [],
-  "malware": [],
-  "products": [
+      "certainty": "suspected"
+    },
     {
+      "role": "exploited-product",
+      "ref": "product/accellion-fta",
       "name": "Accellion FTA",
-      "slug": "accellion-fta"
+      "enriched": true
     }
   ],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": 2400000,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [
-    "CVE-2021-27101",
-    "CVE-2021-27102",
-    "CVE-2021-27103",
-    "CVE-2021-27104"
-  ],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "cves": [
     {
-      "date": "2020-12-16",
-      "event": "Security vendor FireEye warns Accellion that a vulnerability in its File Transfer Appliance (FTA) is being actively exploited; a patch is available."
+      "id": "CVE-2021-27101"
     },
     {
-      "date": "2020-12-25",
-      "event": "Attackers breach the Reserve Bank of New Zealand's Accellion FTA instance on Christmas Day."
+      "id": "CVE-2021-27102"
     },
     {
-      "date": "2021-01-06",
-      "event": "The Reserve Bank is finally notified of the malicious activity, after Accellion's alerting tool fails to deliver warnings on time."
+      "id": "CVE-2021-27103"
     },
     {
-      "date": "2021-01-11",
-      "event": "The Reserve Bank publicly discloses that a third-party file-sharing application has been illegally accessed."
-    },
-    {
-      "date": "2021-01-14",
-      "event": "Governor Adrian Orr publicly apologises and the Bank secures the system, with KPMG commissioned to conduct an independent review."
-    },
-    {
-      "date": "2021-08-31",
-      "event": "The Reserve Bank publishes its response, estimating the breach response cost at around NZ$3.5 million."
+      "id": "CVE-2021-27104"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "reserve-bank-new-zealand-2021"
+  },
   "references": [
     "https://www.rbnz.govt.nz/hub/news/2021/05/reserve-bank-taking-action-to-respond-to-data-breach-reports",
     "https://www.rbnz.govt.nz/about-us/corporate-publications/our-response-to-the-data-breach",
     "https://www.itnews.com.au/news/accellions-failure-to-warn-rbnz-of-exploited-bug-led-to-hack-565323",
     "https://www.securityweek.com/new-zealand-central-bank-says-accellion-service-heart-cyberattack/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "reserve-bank-new-zealand-2021"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Reserve Bank of New Zealand Accellion FTA breach",
+      "summary": "Attackers exploited a zero-day in the legacy Accellion File Transfer Appliance to breach New Zealand's central bank, accessing commercially and personally sensitive files; the cleanup cost the Reserve Bank around NZ$3.5 million.",
+      "body": "On **Christmas Day 2020**, attackers breached the **Reserve Bank of New Zealand (Te Pūtea Matua)** by exploiting a zero-day vulnerability in the **Accellion File Transfer Appliance (FTA)**, a legacy third-party tool the central bank used to share and store files with external partners. It became one of the most prominent victims of a global campaign against the ageing Accellion product.\n\n## What happened\n\nThe Accellion FTA was a roughly twenty-year-old file-transfer appliance that the Reserve Bank used for **secure file transfer, storage, and collaboration** — meaning a large volume of inbound and outbound information passed through it. In December 2020, attackers chained a set of zero-day vulnerabilities (**CVE-2021-27101** through **CVE-2021-27104**) to gain access to FTA instances worldwide and exfiltrate the files they held.\n\nSecurity vendor **FireEye had warned Accellion as early as 16 December 2020** that the flaw was being actively exploited, and patches existed. But, according to a post-mortem by **KPMG**, Accellion's email alerting tool **failed to send the notifications**, so the Reserve Bank was not informed until **6 January 2021** — nearly two weeks after the **25 December** intrusion.\n\n## Impact\n\n- The compromised system held **commercially and personally sensitive information** belonging to the Bank and its stakeholders.\n- The Bank could not immediately quantify exactly what had been taken, given the volume of data the FTA had handled.\n- Governor **Adrian Orr publicly apologised**, acknowledging the Bank had been let down by its supplier and by its own oversight of the legacy system.\n- The Reserve Bank estimated the **total breach-response cost at around NZ$3.5 million**, covering forensic investigation, the KPMG review, and remediation.\n\n## Attribution\n\nThe Reserve Bank was one of dozens of organisations worldwide — including government agencies, universities, and corporations — hit through the same Accellion FTA vulnerabilities. The broader campaign was widely linked by researchers to the financially motivated **FIN11** group and the **Clop** extortion operation, which used the stolen data for leak-site extortion against other victims.\n\n## Why it matters\n\nThe breach is a textbook case of **third-party and legacy-software risk**. A central bank — an institution expected to hold the highest security standards — was compromised not through its core systems but through an **end-of-life appliance from a single vendor** whose own warning mechanism failed. It pushed New Zealand's public sector to accelerate the retirement of unsupported software, tighten supplier-assurance requirements, and treat third-party file-transfer tools as critical attack surface.",
+      "timeline": [
+        {
+          "date": "2020-12-16",
+          "event": "Security vendor FireEye warns Accellion that a vulnerability in its File Transfer Appliance (FTA) is being actively exploited; a patch is available."
+        },
+        {
+          "date": "2020-12-25",
+          "event": "Attackers breach the Reserve Bank of New Zealand's Accellion FTA instance on Christmas Day."
+        },
+        {
+          "date": "2021-01-06",
+          "event": "The Reserve Bank is finally notified of the malicious activity, after Accellion's alerting tool fails to deliver warnings on time."
+        },
+        {
+          "date": "2021-01-11",
+          "event": "The Reserve Bank publicly discloses that a third-party file-sharing application has been illegally accessed."
+        },
+        {
+          "date": "2021-01-14",
+          "event": "Governor Adrian Orr publicly apologises and the Bank secures the system, with KPMG commissioned to conduct an independent review."
+        },
+        {
+          "date": "2021-08-31",
+          "event": "The Reserve Bank publishes its response, estimating the breach response cost at around NZ$3.5 million."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Violation de l'appliance Accellion FTA de la Banque de réserve de Nouvelle-Zélande",
+      "summary": "Des attaquants ont exploité une faille zero-day dans l'appliance de transfert de fichiers Accellion (FTA) vieillissante pour pénétrer la banque centrale de Nouvelle-Zélande, accédant à des fichiers commercialement et personnellement sensibles ; le nettoyage a coûté à la Banque de réserve environ 3,5 millions de dollars néo-zélandais.",
+      "body": "Le **jour de Noël 2020**, des attaquants ont pénétré la **Banque de réserve de Nouvelle-Zélande (Te Pūtea Matua)** en exploitant une vulnérabilité zero-day de l'**appliance de transfert de fichiers Accellion (FTA)**, un outil tiers vieillissant que la banque centrale utilisait pour partager et stocker des fichiers avec des partenaires externes. Elle est devenue l'une des victimes les plus médiatisées d'une campagne mondiale contre le produit Accellion obsolète.\n\n## Ce qui s'est passé\n\nL'Accellion FTA était une appliance de transfert de fichiers vieille d'une vingtaine d'années que la Banque de réserve utilisait pour le **transfert sécurisé de fichiers, le stockage et la collaboration** — ce qui signifie qu'un grand volume d'informations entrantes et sortantes y transitait. En décembre 2020, des attaquants ont enchaîné un ensemble de vulnérabilités zero-day (**CVE-2021-27101** à **CVE-2021-27104**) pour accéder aux instances FTA dans le monde entier et exfiltrer les fichiers qu'elles contenaient.\n\nLe fournisseur de sécurité **FireEye avait averti Accellion dès le 16 décembre 2020** que la faille était activement exploitée, et des correctifs existaient. Mais, selon une analyse post-mortem de **KPMG**, l'outil d'alerte par courriel d'Accellion **n'a pas envoyé les notifications**, si bien que la Banque de réserve n'a été informée que le **6 janvier 2021** — près de deux semaines après l'intrusion du **25 décembre**.\n\n## Conséquences\n\n- Le système compromis contenait des **informations commercialement et personnellement sensibles** appartenant à la Banque et à ses parties prenantes.\n- La Banque n'a pas pu quantifier immédiatement ce qui avait été dérobé, compte tenu du volume de données que la FTA avait traité.\n- Le gouverneur **Adrian Orr a présenté publiquement ses excuses**, reconnaissant que la Banque avait été trahie par son fournisseur ainsi que par sa propre supervision du système vieillissant.\n- La Banque de réserve a estimé le **coût total de la réponse à la violation à environ 3,5 millions de dollars néo-zélandais**, couvrant l'enquête forensique, l'examen de KPMG et la remédiation.\n\n## Attribution\n\nLa Banque de réserve a été l'une des dizaines d'organisations dans le monde — dont des agences gouvernementales, des universités et des entreprises — touchées par les mêmes vulnérabilités de l'Accellion FTA. La campagne plus large a été largement reliée par les chercheurs au groupe à motivation financière **FIN11** et à l'opération d'extorsion **Clop**, qui a utilisé les données dérobées pour extorquer d'autres victimes via un site de fuite.\n\n## Pourquoi c'est important\n\nCette violation est un cas d'école de **risque lié aux tiers et aux logiciels vieillissants**. Une banque centrale — institution censée respecter les normes de sécurité les plus élevées — a été compromise non pas par ses systèmes centraux mais par une **appliance en fin de vie issue d'un fournisseur unique** dont le propre mécanisme d'alerte a échoué. Cela a poussé le secteur public néo-zélandais à accélérer le retrait des logiciels non pris en charge, à renforcer les exigences d'assurance fournisseur et à considérer les outils tiers de transfert de fichiers comme une surface d'attaque critique.",
+      "timeline": [
+        {
+          "date": "2020-12-16",
+          "event": "Le fournisseur de sécurité FireEye avertit Accellion qu'une vulnérabilité de son appliance de transfert de fichiers (FTA) est activement exploitée ; un correctif est disponible."
+        },
+        {
+          "date": "2020-12-25",
+          "event": "Des attaquants pénètrent l'instance Accellion FTA de la Banque de réserve de Nouvelle-Zélande le jour de Noël."
+        },
+        {
+          "date": "2021-01-06",
+          "event": "La Banque de réserve est finalement informée de l'activité malveillante, après que l'outil d'alerte d'Accellion n'a pas livré les avertissements à temps."
+        },
+        {
+          "date": "2021-01-11",
+          "event": "La Banque de réserve révèle publiquement qu'une application tierce de partage de fichiers a fait l'objet d'un accès illégal."
+        },
+        {
+          "date": "2021-01-14",
+          "event": "Le gouverneur Adrian Orr présente publiquement ses excuses et la Banque sécurise le système, KPMG étant mandaté pour mener un examen indépendant."
+        },
+        {
+          "date": "2021-08-31",
+          "event": "La Banque de réserve publie sa réponse, estimant le coût de la réponse à la violation à environ 3,5 millions de dollars néo-zélandais."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2020-12-25T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:05.031Z",
+  "updatedAt": "2026-11-30T20:59:04.969Z"
 }

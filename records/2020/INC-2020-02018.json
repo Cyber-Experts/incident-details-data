@@ -1,208 +1,115 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2020-02018",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2020-02018",
   "state": "published",
-  "lang": "en",
-  "title": "U.S. Department of Energy: SolarWinds malware found on business networks, including at NNSA",
-  "summary": "The U.S. Department of Energy said on 18 December 2020 that it was responding to a cyber incident related to the SolarWinds compromise, that the malware had been isolated to business networks and had not affected mission-essential national security functions, including those of the National Nuclear Security Administration (NNSA), and that it had disconnected all software identified as vulnerable. Officials cited in reporting found suspicious activity in networks of the Federal Energy Regulatory Commission, Sandia and Los Alamos national laboratories, NNSA's Office of Secure Transportation and DOE's Richland Field Office. What, if anything, was taken has not been made public. The United States attributed the campaign to Russia's foreign intelligence service (SVR) in April 2021.",
-  "dates": {
-    "disclosed": "2020-12-17",
-    "occurred": null,
-    "confirmed": "2020-12-18",
-    "published": "2026-12-02T18:45:46.796Z",
-    "updated": "2026-12-02T18:45:46.797Z"
+  "indexable": true,
+  "source": {
+    "key": "id:2020-12-17-us-department-of-energy",
+    "hash": "adf57647db4a3a88ceca067f949b4ef91ff17b572fd4673440f4f3472d2e5d95"
   },
-  "claim": null,
+  "eventKey": "solarwinds-2020",
+  "disclosedOn": "2020-12-17",
+  "confirmedOn": "2020-12-18",
   "classification": {
+    "confidence": "confirmed",
     "vector": "supply-chain",
-    "impact": "unknown",
     "motive": "espionage",
+    "actorType": "state",
     "causes": [
       "ICE-402"
-    ],
-    "confidence": "confirmed",
-    "actorType": "state",
-    "responseStatus": "unknown"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 5.9,
-    "base": 5.9,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 0.6,
-      "society": 5.6
-    },
-    "harms": [
-      {
-        "party": "society",
-        "kind": "SEC",
-        "severity": 3
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "A",
-      "SP": "C"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:N/PS:0/OB:L/OS:U/SB:H/SS:3/H:S-SEC3/AS:C/AC:A/SP:C"
-  },
-  "harm": {
-    "data": null,
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "US"
+  ],
+  "stateAttributions": [
+    {
+      "by": "US",
+      "basis": "government-attribution",
+      "source": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2021/04/15/fact-sheet-imposing-costs-for-harmful-foreign-activities-by-the-russian-government/",
+      "country": "RU",
+      "certainty": "stated"
+    }
+  ],
+  "rated": "PB:N/PS:0/OB:L/OS:U/SB:H/SS:3/H:S-SEC3",
   "victim": {
-    "id": "ORG-48209",
-    "name": "U.S. Department of Energy",
-    "slug": "u-s-department-of-energy",
-    "sectors": [
-      "public-administration"
-    ],
-    "naics": [
-      "92"
-    ],
-    "countries": [
-      "US"
-    ],
-    "sameEvent": [
-      "INC-2020-00112",
-      "INC-2020-02015",
-      "INC-2020-02016",
-      "INC-2020-02017",
-      "INC-2020-02019",
-      "INC-2021-03846",
-      "INC-2021-03847",
-      "INC-2021-03848",
-      "INC-2021-03849",
-      "INC-2021-03853"
-    ],
-    "stateAttributions": [
-      {
-        "by": "US",
-        "basis": "government-attribution",
-        "source": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2021/04/15/fact-sheet-imposing-costs-for-harmful-foreign-activities-by-the-russian-government/",
-        "country": "RU",
-        "certainty": "stated"
-      }
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "name": "U.S. Department of Energy"
   },
-  "actors": [
+  "actorNames": [
+    "APT29"
+  ],
+  "parties": [
     {
-      "id": "ACT-00087",
+      "role": "victim",
+      "ref": "ORG-48209",
+      "name": "U.S. Department of Energy"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00087",
       "name": "APT29",
-      "slug": "apt29",
-      "aliases": [
-        "Group 100",
-        "COZY BEAR",
-        "The Dukes",
-        "Minidionis",
-        "SeaDuke",
-        "YTTRIUM",
-        "IRON HEMLOCK",
-        "Grizzly Steppe",
-        "ATK7",
-        "Cloaked Ursa",
-        "TA421",
-        "Blue Kitsune",
-        "ITG11",
-        "BlueBravo",
-        "Nobelium",
-        "UAC-0029",
-        "Midnight Blizzard",
-        "UNC2452",
-        "DarkHalo",
-        "StellarParticle",
-        "Solar Phoenix"
-      ],
-      "externalIds": {
-        "misp": "b2056ff0-00b9-482e-b11c-c771daa5f28a",
-        "mitre": "G0016",
-        "malpedia": "APT29"
-      },
-      "attribution": {
-        "basis": "government-attribution",
-        "certainty": "stated",
-        "source": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2021/04/15/fact-sheet-imposing-costs-for-harmful-foreign-activities-by-the-russian-government/"
-      }
-    }
-  ],
-  "individuals": [],
-  "malware": [
-    {
-      "name": "SUNBURST",
-      "slug": "sunburst",
-      "externalIds": {
-        "mitre": "S0559"
-      }
-    }
-  ],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [
-      "INC-2020-00112"
-    ],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2020-12-17",
-      "event": "Reports say DOE and NNSA networks were breached through SolarWinds Orion."
+      "basis": "government-attribution",
+      "source": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2021/04/15/fact-sheet-imposing-costs-for-harmful-foreign-activities-by-the-russian-government/"
     },
     {
-      "date": "2020-12-18",
-      "event": "DOE confirms the incident and says the malware was isolated to business networks."
-    },
+      "role": "malware",
+      "ref": "malware/sunburst",
+      "name": "SUNBURST"
+    }
+  ],
+  "links": [
     {
-      "date": "2021-04-15",
-      "event": "The United States names the SVR as the author of the campaign."
+      "type": "downstream-of",
+      "to": "INC-2020-00112",
+      "source": "https://www.energy.gov/node/4696417",
+      "createdAt": "2026-12-02T18:45:46.801Z"
     }
   ],
   "references": [
     "https://www.energy.gov/node/4696417",
     "https://securityaffairs.com/112469/hacking/nnsa-nuclear-agency-hacked.html"
   ],
-  "crosswalk": {},
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [],
-    "actor": {
-      "variety": "external",
-      "motive": "Espionage"
+  "texts": {
+    "en": {
+      "title": "U.S. Department of Energy: SolarWinds malware found on business networks, including at NNSA",
+      "summary": "The U.S. Department of Energy said on 18 December 2020 that it was responding to a cyber incident related to the SolarWinds compromise, that the malware had been isolated to business networks and had not affected mission-essential national security functions, including those of the National Nuclear Security Administration (NNSA), and that it had disconnected all software identified as vulnerable. Officials cited in reporting found suspicious activity in networks of the Federal Energy Regulatory Commission, Sandia and Los Alamos national laboratories, NNSA's Office of Secure Transportation and DOE's Richland Field Office. What, if anything, was taken has not been made public. The United States attributed the campaign to Russia's foreign intelligence service (SVR) in April 2021.",
+      "timeline": [
+        {
+          "date": "2020-12-17",
+          "event": "Reports say DOE and NNSA networks were breached through SolarWinds Orion."
+        },
+        {
+          "date": "2020-12-18",
+          "event": "DOE confirms the incident and says the malware was isolated to business networks."
+        },
+        {
+          "date": "2021-04-15",
+          "event": "The United States names the SVR as the author of the campaign."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Département de l’Énergie des États-Unis : le logiciel malveillant SolarWinds trouvé sur ses réseaux de gestion, NNSA comprise",
+      "summary": "Le département de l’Énergie des États-Unis (DOE) a indiqué le 18 décembre 2020 qu’il traitait un incident lié à la compromission de SolarWinds, que le logiciel malveillant était cantonné à ses réseaux de gestion et n’avait pas touché les fonctions essentielles de sécurité nationale, y compris celles de la National Nuclear Security Administration (NNSA), et qu’il avait déconnecté tous les logiciels jugés vulnérables. Des responsables cités par la presse ont relevé une activité suspecte sur les réseaux de la Federal Energy Regulatory Commission, des laboratoires nationaux de Sandia et de Los Alamos, de l’Office of Secure Transportation de la NNSA et du bureau de Richland. Ce qui a pu être dérobé n’a pas été rendu public. Les États-Unis ont attribué la campagne au service de renseignement extérieur russe (SVR) en avril 2021.",
+      "timeline": [
+        {
+          "date": "2020-12-17",
+          "event": "La presse rapporte que des réseaux du DOE et de la NNSA ont été compromis via SolarWinds Orion."
+        },
+        {
+          "date": "2020-12-18",
+          "event": "Le DOE confirme l’incident et indique que le logiciel malveillant est cantonné aux réseaux de gestion."
+        },
+        {
+          "date": "2021-04-15",
+          "event": "Les États-Unis désignent le SVR comme auteur de la campagne."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-12-02T18:45:46.796Z",
+  "createdAt": "2026-12-02T18:45:46.797Z",
+  "updatedAt": "2026-12-02T18:45:46.797Z"
 }

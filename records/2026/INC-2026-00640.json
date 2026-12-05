@@ -1,126 +1,60 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00640",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00640",
   "state": "published",
-  "lang": "en",
-  "title": "Coca-Cola halts US fairlife dairy production after ransomware attack",
-  "summary": "Coca-Cola disclosed in an SEC filing that a ransomware attack on its fairlife dairy subsidiary forced the temporary suspension of all US production while investigators assessed the intrusion.",
-  "dates": {
-    "disclosed": "2026-07-16",
-    "occurred": null,
-    "confirmed": "2026-10-15",
-    "published": "2026-07-16T12:00:00.000Z",
-    "updated": "2026-12-02T15:55:08.283Z"
+  "source": {
+    "key": "cb:fairlife-2026-07-16",
+    "hash": "b8e4ed0feec56e7d0c644c9aa38f6ec0c797f27615aadbba955842989654f43b"
   },
-  "claim": null,
+  "disclosedOn": "2026-07-16",
+  "confirmedOn": "2026-10-15",
+  "claim": {
+    "victimResponse": "confirmed",
+    "responseOn": "2026-10-15",
+    "responseSource": "https://www.in.gov/attorneygeneral/consumer-protection-division/id-theft-prevention/",
+    "checkedOn": "2026-11-28"
+  },
   "classification": {
-    "vector": "unknown",
+    "confidence": "confirmed",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "confirmed",
-    "actorType": "criminal",
-    "responseStatus": "ongoing"
+    "responseStatus": "ongoing",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.5,
-    "base": 1.5,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 1,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      },
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 1
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:M/PS:1/OB:L/OS:1/SB:N/SS:0/H:P-PRI1+O-FUN1/AS:C/AC:U"
+  "sectors": [
+    "manufacturing"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "ransomware",
+    "food-and-beverage",
+    "coca-cola",
+    "operational-technology",
+    "sec-8-k"
+  ],
+  "figures": {
+    "peopleAffected": 2081
   },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "rated": "PB:M/PS:1/OB:L/OS:1/SB:N/SS:0/H:P-PRI1+O-FUN1",
   "victim": {
-    "id": "ORG-03377",
     "name": "fairlife",
-    "slug": "fairlife",
-    "sectors": [
-      "manufacturing"
-    ],
-    "naics": [
-      "31-33"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 41.8853,
+      "lng": -87.6667,
+      "city": "Chicago, Illinois"
+    }
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": 2081,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "parties": [
     {
-      "date": "2026-07-16",
-      "event": "The Coca-Cola Company files a Form 8-K with the U.S. SEC disclosing that fairlife identified unauthorized access to a portion of its systems, including production-related systems, in a ransomware event."
-    },
-    {
-      "date": "2026-07-16",
-      "event": "fairlife temporarily suspends all US production; Canadian operations continue and the company says product quality and safety are unaffected."
-    },
-    {
-      "date": "2026-07-17",
-      "event": "Security reporting notes that no ransomware group has publicly claimed responsibility and that Coca-Cola has not confirmed whether data was exfiltrated or a ransom demanded."
+      "role": "victim",
+      "ref": "ORG-03377",
+      "name": "fairlife"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "fairlife-2026-07-16"
+  },
   "references": [
     "https://www.sec.gov/Archives/edgar/data/0000021344/000162828026048466/ko-20260716.htm",
     "https://www.bleepingcomputer.com/news/security/coca-cola-says-fairlife-ransomware-attack-halts-us-dairy-production/",
@@ -130,21 +64,47 @@
     "https://abc7chicago.com/post/fairlife-news-chicago-based-company-owned-coca-cola-pauses-production-ransomware-cyberattack-breaches-milk-brand-systems/19527368/",
     "https://www.in.gov/attorneygeneral/consumer-protection-division/id-theft-prevention/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "fairlife-2026-07-16"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "Coca-Cola halts US fairlife dairy production after ransomware attack",
+      "summary": "Coca-Cola disclosed in an SEC filing that a ransomware attack on its fairlife dairy subsidiary forced the temporary suspension of all US production while investigators assessed the intrusion.",
+      "body": "On **16 July 2026**, **The Coca-Cola Company** — the Atlanta beverage giant that owns the Chicago-based ultra-filtered milk brand **fairlife** — disclosed in a **Form 8-K filed with the U.S. Securities and Exchange Commission** that its fairlife subsidiary had been hit by a **ransomware attack**. According to the filing, fairlife \"identified unauthorized access by a third party to a portion of its systems, including its production-related systems, in connection with a ransomware event.\" The disruption was severe enough that **production operations at fairlife in the United States were temporarily suspended**.\n\nThe company said it **promptly activated its incident response and business continuity protocols** after detecting the issue and that its investigation into the scope and impact of the incident was **ongoing with the assistance of outside advisors and cybersecurity experts**. Coca-Cola also **notified law enforcement**. Crucially for consumers, the company stressed that **product quality and safety had not been impacted**, and it noted that **fairlife's Canadian production operations were not affected** by the incident.\n\n## A production-line hit, not just an office breach\n\nWhat set this incident apart from a routine corporate data breach was that the intrusion reached **production-related systems** — the manufacturing environment — forcing a physical halt to output rather than merely exposing back-office records. fairlife, headquartered in Chicago's **West Loop** and operating high-volume dairy plants in the United States, is a significant supplier of value-added milk products, so a suspension of US production carried real supply-chain consequences for a widely stocked consumer brand. Coca-Cola did not quantify the expected financial or volume impact in its initial disclosure.\n\n## Open questions\n\nAs of the days immediately following disclosure, several key facts remained unconfirmed. **No ransomware group had publicly claimed responsibility**, and Coca-Cola had **not stated whether any data was exfiltrated** from fairlife's environment or whether the attackers had issued a ransom demand. The company framed the event through the lens of operational disruption and its SEC materiality obligations rather than data theft, and it did not commit to a timeline for restoring US production. With the investigation continuing and the manufacturing outage unresolved at the time of reporting, the incident's status was best characterised as **ongoing**.",
+      "timeline": [
+        {
+          "date": "2026-07-16",
+          "event": "The Coca-Cola Company files a Form 8-K with the U.S. SEC disclosing that fairlife identified unauthorized access to a portion of its systems, including production-related systems, in a ransomware event."
+        },
+        {
+          "date": "2026-07-16",
+          "event": "fairlife temporarily suspends all US production; Canadian operations continue and the company says product quality and safety are unaffected."
+        },
+        {
+          "date": "2026-07-17",
+          "event": "Security reporting notes that no ransomware group has publicly claimed responsibility and that Coca-Cola has not confirmed whether data was exfiltrated or a ransom demanded."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Coca-Cola arrête la production laitière américaine de fairlife après une attaque par rançongiciel",
+      "summary": "Coca-Cola a révélé dans un dépôt auprès de la SEC qu'une attaque par rançongiciel visant sa filiale laitière fairlife avait contraint à la suspension temporaire de toute la production américaine pendant que les enquêteurs évaluaient l'intrusion.",
+      "body": "Le **16 juillet 2026**, **The Coca-Cola Company** — le géant des boissons d'Atlanta propriétaire de la marque de lait ultra-filtré **fairlife**, basée à Chicago — a révélé dans un **formulaire 8-K déposé auprès de la Securities and Exchange Commission (SEC) américaine** que sa filiale fairlife avait été frappée par une **attaque par rançongiciel**. Selon le dépôt, fairlife a « constaté un accès non autorisé par un tiers à une partie de ses systèmes, y compris ses systèmes liés à la production, dans le cadre d'un événement de rançongiciel ». La perturbation a été suffisamment grave pour que **les opérations de production de fairlife aux États-Unis soient temporairement suspendues**.\n\nL'entreprise a indiqué avoir **immédiatement activé ses protocoles de réponse aux incidents et de continuité d'activité** après avoir détecté le problème, et que son enquête sur l'ampleur et l'impact de l'incident se poursuivait **avec l'aide de conseillers externes et d'experts en cybersécurité**. Coca-Cola a également **prévenu les forces de l'ordre**. Point essentiel pour les consommateurs, l'entreprise a souligné que **la qualité et la sécurité des produits n'avaient pas été affectées**, et a précisé que **les opérations de production canadiennes de fairlife n'étaient pas touchées** par l'incident.\n\n## Une atteinte à la chaîne de production, pas seulement aux bureaux\n\nCe qui distinguait cet incident d'une simple fuite de données d'entreprise, c'est que l'intrusion a atteint les **systèmes liés à la production** — l'environnement industriel — imposant un arrêt physique de la production plutôt que la seule exposition de documents administratifs. fairlife, dont le siège se trouve dans le quartier du **West Loop** à Chicago et qui exploite des usines laitières à fort volume aux États-Unis, est un fournisseur important de produits laitiers à valeur ajoutée ; une suspension de la production américaine a donc eu de réelles conséquences sur la chaîne d'approvisionnement d'une marque grand public largement distribuée. Coca-Cola n'a pas chiffré l'impact financier ou volumétrique attendu dans sa divulgation initiale.\n\n## Questions en suspens\n\nDans les jours qui ont suivi la divulgation, plusieurs faits clés restaient à confirmer. **Aucun groupe de rançongiciel n'avait revendiqué publiquement l'attaque**, et Coca-Cola n'avait **pas précisé si des données avaient été exfiltrées** de l'environnement de fairlife ni si les attaquants avaient formulé une demande de rançon. L'entreprise a présenté l'événement sous l'angle de la perturbation opérationnelle et de ses obligations de matérialité auprès de la SEC plutôt que sous celui du vol de données, et elle ne s'est pas engagée sur un calendrier de reprise de la production américaine. L'enquête se poursuivant et l'arrêt industriel n'étant pas résolu au moment des faits, le statut de l'incident était qualifié d'**en cours**.",
+      "timeline": [
+        {
+          "date": "2026-07-16",
+          "event": "The Coca-Cola Company dépose un formulaire 8-K auprès de la SEC américaine, révélant que fairlife a constaté un accès non autorisé à une partie de ses systèmes, y compris ceux liés à la production, dans le cadre d'un rançongiciel."
+        },
+        {
+          "date": "2026-07-16",
+          "event": "fairlife suspend temporairement toute sa production américaine ; les activités canadiennes se poursuivent et l'entreprise affirme que la qualité et la sécurité des produits ne sont pas affectées."
+        },
+        {
+          "date": "2026-07-17",
+          "event": "La presse spécialisée note qu'aucun groupe de rançongiciel n'a revendiqué l'attaque et que Coca-Cola n'a pas confirmé si des données avaient été exfiltrées ou une rançon exigée."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-07-16T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:21.424Z",
+  "updatedAt": "2026-12-02T15:55:08.283Z"
 }

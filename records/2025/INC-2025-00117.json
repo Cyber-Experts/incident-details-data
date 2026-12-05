@@ -1,137 +1,73 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2025-00117",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2025-00117",
   "state": "published",
-  "lang": "en",
-  "title": "Conduent ransomware breach confirmed to have exposed data of more than 62 million people",
-  "summary": "A late-2024 SafePay ransomware intrusion at outsourcing giant Conduent has been confirmed by U.S. regulators to have exposed the data of more than 62 million people, the third-largest healthcare breach on record.",
-  "dates": {
-    "disclosed": "2025-01-13",
-    "occurred": "2024-10-21",
-    "confirmed": "2025-10-24",
-    "published": "2025-01-13T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:27.671Z"
+  "source": {
+    "key": "cb:conduent-2025-01-13",
+    "hash": "d34da70b07f18835d09321f84d3cb1a1ddc2dd0f07b9bd4ba8ecddb2a1349b11"
   },
-  "claim": null,
+  "disclosedOn": "2025-01-13",
+  "occurredOn": "2024-10-21",
+  "confirmedOn": "2025-10-24",
+  "claim": {
+    "victimResponse": "confirmed",
+    "responseOn": "2025-10-24",
+    "responseSource": "https://data.wa.gov/Consumer-Protection/Data-Breach-Notifications-Affecting-Washington-Res/sb4j-ca4h",
+    "responseNote": "breach notice filed with the Washington State Attorney General by Conduent Business Services LLC (breach dated 2025-01-13, cyberattack: ransomware); the register does not name a group",
+    "checkedOn": "2026-11-28"
+  },
   "classification": {
-    "vector": "unknown",
+    "confidence": "confirmed",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "confirmed",
-    "actorType": "criminal",
-    "responseStatus": "contained"
+    "responseStatus": "contained",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 6.2,
-    "base": 6.2,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 6,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:V/PS:3/OB:L/OS:U/SB:N/SS:0/H:P-PRI3/AS:C/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "special",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-01252",
-    "name": "Conduent Business Services",
-    "slug": "conduent-business-services",
-    "sectors": [
-      "information",
-      "healthcare"
-    ],
-    "naics": [
-      "51",
-      "62"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00202",
-      "name": "SafePay",
-      "slug": "safepay"
-    }
+  "sectors": [
+    "information",
+    "healthcare"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "ransomware",
+    "conduent",
+    "safepay",
+    "healthcare",
+    "data-breach",
+    "usa"
+  ],
+  "figures": {
     "recordsAffected": 62224658,
-    "peopleAffected": 62224658,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "peopleAffected": 62224658
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:V/PS:3/OB:L/OS:U/SB:N/SS:0/H:P-PRI3",
+  "victim": {
+    "name": "Conduent Business Services",
+    "hq": {
+      "lat": 40.7773,
+      "lng": -74.3924,
+      "city": "Florham Park, New Jersey"
+    }
+  },
+  "actorNames": [
+    "SafePay"
+  ],
+  "parties": [
     {
-      "date": "2024-10-21",
-      "event": "Intruders later linked to the SafePay ransomware group begin accessing Conduent's network."
+      "role": "victim",
+      "ref": "ORG-01252",
+      "name": "Conduent Business Services"
     },
     {
-      "date": "2025-01-13",
-      "event": "Conduent detects the intrusion and cuts off the unauthorised access after nearly three months."
-    },
-    {
-      "date": "2025-01-31",
-      "event": "SafePay adds Conduent to its data-leak site, claiming to have stolen roughly 8.5 terabytes of data."
-    },
-    {
-      "date": "2026-02-28",
-      "event": "Regulatory filings revise the number of affected individuals upward to about 25 million."
-    },
-    {
-      "date": "2026-07-07",
-      "event": "The HHS Office for Civil Rights breach portal is updated to 62,224,658 individuals, ranking the incident as the third-largest U.S. healthcare data breach on record."
+      "role": "actor",
+      "ref": "ACT-00202",
+      "name": "SafePay"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "conduent-2025-01-13"
+  },
   "references": [
     "https://www.bankinfosecurity.com/conduent-hack-victim-count-now-tops-622-million-a-31900",
     "https://www.hipaajournal.com/conduent-business-solutions-data-breach/",
@@ -140,21 +76,63 @@
     "https://oag.ca.gov/privacy/databreach/list",
     "https://data.wa.gov/Consumer-Protection/Data-Breach-Notifications-Affecting-Washington-Res/sb4j-ca4h"
   ],
-  "crosswalk": {
-    "cyberbreaches": "conduent-2025-01-13"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "Conduent ransomware breach confirmed to have exposed data of more than 62 million people",
+      "summary": "A late-2024 SafePay ransomware intrusion at outsourcing giant Conduent has been confirmed by U.S. regulators to have exposed the data of more than 62 million people, the third-largest healthcare breach on record.",
+      "body": "On **13 January 2025**, **Conduent Business Services** — the New Jersey-based business-process outsourcing giant spun off from Xerox in 2017 — discovered that intruders had spent nearly three months inside its network. According to the company's disclosures, an unauthorised party maintained access from around **21 October 2024** until the activity was detected and cut off in mid-January 2025. The full scale of the theft only became clear in **early July 2026**, when the U.S. Department of Health and Human Services' Office for Civil Rights updated its breach portal to show that **62,224,658 individuals** were affected — a figure that ranks the incident behind only the 2024 Change Healthcare breach and the 2015 Anthem breach in the history of U.S. healthcare data compromises.\n\nConduent processes transactions, payments and administrative records on behalf of government agencies, health plans and large employers, which is why a single intrusion at the outsourcer cascaded into one of the largest health-data breaches ever recorded. The exposed information reportedly includes **names, Social Security numbers, dates of birth, medical records, and health-insurance details** belonging to the customers and members of Conduent's downstream clients. The **SafePay** ransomware group claimed responsibility, adding Conduent to its data-leak site in January 2025 and asserting that it had exfiltrated roughly **8.5 terabytes** of data.\n\n## A count that kept climbing\n\nThe victim tally grew dramatically over eighteen months of investigation and notification. When the breach was first reported in the autumn of 2025, Conduent estimated that around **10.5 million** people were affected. By **February 2026** that figure had been revised to roughly **25 million**, and the final count posted to the federal breach portal in **July 2026** more than doubled it again to over **62.2 million**. The escalation reflects the difficulty of identifying every downstream individual whose data a business associate holds on behalf of numerous client organisations.\n\n## Why it matters\n\nBecause Conduent is a business associate handling protected health information for many clients, the breach is recorded under U.S. health-privacy rules even though Conduent is itself a technology and outsourcing company rather than a hospital or insurer. Conduent has offered affected individuals complimentary credit monitoring and faces multiple class-action lawsuits. The exposure of Social Security numbers, dates of birth and medical information for tens of millions of people creates a durable, long-tail risk of identity theft and medical fraud that will outlast the operational recovery from the ransomware attack itself.",
+      "timeline": [
+        {
+          "date": "2024-10-21",
+          "event": "Intruders later linked to the SafePay ransomware group begin accessing Conduent's network."
+        },
+        {
+          "date": "2025-01-13",
+          "event": "Conduent detects the intrusion and cuts off the unauthorised access after nearly three months."
+        },
+        {
+          "date": "2025-01-31",
+          "event": "SafePay adds Conduent to its data-leak site, claiming to have stolen roughly 8.5 terabytes of data."
+        },
+        {
+          "date": "2026-02-28",
+          "event": "Regulatory filings revise the number of affected individuals upward to about 25 million."
+        },
+        {
+          "date": "2026-07-07",
+          "event": "The HHS Office for Civil Rights breach portal is updated to 62,224,658 individuals, ranking the incident as the third-largest U.S. healthcare data breach on record."
+        }
+      ]
+    },
+    "fr": {
+      "title": "La cyberattaque par rançongiciel de Conduent aurait exposé les données de plus de 62 millions de personnes",
+      "summary": "Une intrusion du rançongiciel SafePay fin 2024 chez le géant de l'externalisation Conduent a, selon les régulateurs américains, exposé les données de plus de 62 millions de personnes, la troisième plus grande fuite de santé recensée.",
+      "body": "Le **13 janvier 2025**, **Conduent Business Services** — le géant américain de l'externalisation des processus métier, basé dans le New Jersey et issu d'une scission de Xerox en 2017 — a découvert que des intrus étaient restés près de trois mois à l'intérieur de son réseau. Selon les communications de l'entreprise, un tiers non autorisé a conservé un accès depuis le **21 octobre 2024** environ jusqu'à ce que l'activité soit détectée et interrompue à la mi-janvier 2025. L'ampleur réelle du vol n'est apparue qu'**début juillet 2026**, lorsque l'Office for Civil Rights du ministère américain de la Santé (HHS) a mis à jour son portail de notification pour indiquer que **62 224 658 personnes** étaient concernées — un chiffre qui place l'incident derrière les seules fuites de Change Healthcare (2024) et d'Anthem (2015) dans l'histoire des compromissions de données de santé aux États-Unis.\n\nConduent traite des transactions, des paiements et des dossiers administratifs pour le compte d'agences gouvernementales, d'organismes d'assurance santé et de grands employeurs, ce qui explique qu'une seule intrusion chez le sous-traitant se soit transformée en l'une des plus vastes fuites de données de santé jamais recensées. Les informations exposées comprendraient les **noms, numéros de sécurité sociale, dates de naissance, dossiers médicaux et détails d'assurance santé** appartenant aux clients et adhérents des donneurs d'ordre de Conduent. Le groupe de rançongiciel **SafePay** a revendiqué l'attaque, ajoutant Conduent à son site de fuite en janvier 2025 et affirmant avoir exfiltré environ **8,5 téraoctets** de données.\n\n## Un décompte qui n'a cessé d'augmenter\n\nLe nombre de victimes a fortement augmenté au fil de dix-huit mois d'enquête et de notifications. Lorsque la fuite a été signalée pour la première fois à l'automne 2025, Conduent estimait qu'environ **10,5 millions** de personnes étaient touchées. En **février 2026**, ce chiffre avait été revu à environ **25 millions**, et le décompte final publié sur le portail fédéral en **juillet 2026** l'a plus que doublé à nouveau, dépassant les **62,2 millions**. Cette escalade illustre la difficulté d'identifier chaque personne dont un sous-traitant détient les données pour le compte de nombreuses organisations clientes.\n\n## Pourquoi c'est important\n\nParce que Conduent est un sous-traitant manipulant des données de santé protégées pour le compte de multiples clients, la fuite est enregistrée au titre des règles américaines de confidentialité en santé, même si Conduent est elle-même une entreprise de technologie et d'externalisation plutôt qu'un hôpital ou un assureur. Conduent a proposé aux personnes concernées une surveillance de crédit gratuite et fait face à plusieurs recours collectifs. L'exposition des numéros de sécurité sociale, dates de naissance et informations médicales de dizaines de millions de personnes crée un risque durable de vol d'identité et de fraude médicale qui perdurera bien au-delà du rétablissement opérationnel de l'attaque par rançongiciel.",
+      "timeline": [
+        {
+          "date": "2024-10-21",
+          "event": "Des intrus, plus tard reliés au groupe de rançongiciel SafePay, commencent à accéder au réseau de Conduent."
+        },
+        {
+          "date": "2025-01-13",
+          "event": "Conduent détecte l'intrusion et met fin à l'accès non autorisé après près de trois mois."
+        },
+        {
+          "date": "2025-01-31",
+          "event": "SafePay ajoute Conduent à son site de fuite de données, affirmant avoir dérobé environ 8,5 téraoctets de données."
+        },
+        {
+          "date": "2026-02-28",
+          "event": "Des déclarations réglementaires révisent à la hausse le nombre de personnes touchées, à environ 25 millions."
+        },
+        {
+          "date": "2026-07-07",
+          "event": "Le portail de notification des fuites de l'Office for Civil Rights du HHS est mis à jour à 62 224 658 personnes, classant l'incident comme la troisième plus grande fuite de données de santé aux États-Unis."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2025-01-13T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:19.570Z",
+  "updatedAt": "2026-11-30T20:59:27.671Z"
 }

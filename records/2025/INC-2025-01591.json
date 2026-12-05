@@ -1,143 +1,69 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2025-01591",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2025-01591",
   "state": "published",
-  "lang": "en",
-  "title": "Leak at MSP du Pré Vicinal (via Weda)",
-  "summary": "MSP du Pré Vicinal, a French multidisciplinary health centre, had patient data exposed via the November 2025 cyberattack on its medical-software provider Weda, including names, postal and email addresses, phone numbers and health data.",
-  "dates": {
-    "disclosed": "2025-11-25",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2025-11-25T12:00:00.000Z",
-    "updated": "2026-11-28T10:30:49.756Z"
+  "source": {
+    "key": "cb:msp-du-pre-vicinal-2025-11-25-blf",
+    "hash": "b7daab6248b69182019ef9ce210e9d34bbb360c5e524316e07a8f02f9a26bd31"
   },
-  "claim": null,
+  "eventKey": "chain:weda-2025-11-12-blf",
+  "disclosedOn": "2025-11-25",
   "classification": {
-    "vector": "supply-chain",
+    "confidence": "reported",
     "impact": "data-theft",
-    "motive": "unknown",
+    "vector": "supply-chain",
+    "responseStatus": "ongoing",
     "causes": [
       "ICE-401"
-    ],
-    "confidence": "reported",
-    "actorType": "unknown",
-    "responseStatus": "ongoing"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2.3,
-    "base": 2.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 2.1,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "O",
-      "SP": "C"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:3/OB:L/OS:U/SB:U/SS:U/H:P-PRI3/AS:R/AC:O/SP:C"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "special",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "FR"
+  ],
   "victim": {
-    "id": "ORG-02715",
-    "name": "MSP du Pré Vicinal",
-    "slug": "msp-du-pre-vicinal",
-    "sectors": [
-      "healthcare"
-    ],
-    "naics": [
-      "62"
-    ],
-    "countries": [
-      "FR"
-    ],
-    "sameEvent": [
-      "INC-2025-01568",
-      "INC-2025-01588",
-      "INC-2025-01595"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "name": "MSP du Pré Vicinal"
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [
+  "parties": [
     {
-      "id": "ORG-02692",
+      "role": "victim",
+      "ref": "ORG-02715",
+      "name": "MSP du Pré Vicinal"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-02692",
       "name": "Weda",
-      "slug": "weda"
+      "enriched": true
     }
   ],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [
-      "INC-2025-01568"
-    ],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2025-01568",
+      "createdAt": "2026-11-28T01:46:06.734Z"
+    }
+  ],
+  "crosswalk": {
+    "cyberbreaches": "msp-du-pre-vicinal-2025-11-25-blf"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [],
   "references": [
     "https://www.lemagit.fr/actualites/366634311/Sante-lediteur-du-logiciel-medical-Weda-coupe-ses-services-par-precaution",
     "https://www.caducee.net/actualite-medicale/16693/cyberattaque-weda-23-000-soignants-concernes.html",
     "https://syndicat-smg.fr/cyberattaque-de-weda-et-fuites-de-donnees-medicales-la-mise-en-ligne-des"
   ],
-  "crosswalk": {
-    "cyberbreaches": "msp-du-pre-vicinal-2025-11-25-blf"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Leak at MSP du Pré Vicinal (via Weda)",
+      "summary": "MSP du Pré Vicinal, a French multidisciplinary health centre, had patient data exposed via the November 2025 cyberattack on its medical-software provider Weda, including names, postal and email addresses, phone numbers and health data."
+    },
+    "fr": {
+      "title": "Fuite chez MSP du Pré Vicinal (via Weda)",
+      "summary": "La MSP du Pré Vicinal, maison de santé pluridisciplinaire française, a vu des données de patients exposées via la cyberattaque de novembre 2025 contre son éditeur de logiciel médical Weda : nom, prénom, adresse postale, email, téléphone et données de santé."
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2025-11-25T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:00.802Z",
+  "updatedAt": "2026-11-28T10:30:49.756Z"
 }

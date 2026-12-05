@@ -1,120 +1,54 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00611",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00611",
   "state": "published",
-  "lang": "en",
-  "title": "Cisco Unified CM SSRF flaw exploited to drop webshells (CVE-2026-20230)",
-  "summary": "Attackers began actively exploiting a critical unauthenticated server-side request forgery flaw in Cisco Unified Communications Manager, tracked as CVE-2026-20230, using the WebDialer service to write files and drop JSP webshells on enterprise telephony servers.",
-  "dates": {
-    "disclosed": "2026-06-24",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2026-06-24T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:56.384Z"
+  "source": {
+    "key": "cb:cisco-unified-cm-cve-2026-20230-2026-06-24",
+    "hash": "e4f183a69723986b5fe1bf6e40f78742e2fb7b61e0c867883ec8b5317be403fd"
   },
-  "claim": null,
+  "disclosedOn": "2026-06-24",
   "classification": {
-    "vector": "vulnerability-exploit",
-    "impact": "unknown",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "vector": "vulnerability-exploit",
     "responseStatus": "ongoing"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.3,
-    "base": 1.4,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 1.4,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "SEC",
-        "severity": 2
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:U/OS:2/SB:U/SS:U/H:O-SEC2/AS:R/AC:U"
-  },
-  "harm": {
-    "data": null,
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "vulnerability-exploit",
+    "cisco",
+    "ssrf",
+    "webshell",
+    "unified-communications-manager"
+  ],
+  "rated": "PB:U/PS:U/OB:U/OS:2/SB:U/SS:U/H:O-SEC2",
   "victim": {
-    "id": "ORG-03347",
-    "name": "Cisco Unified Communications Manager",
-    "slug": "cisco-unified-communications-manager",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "name": "Cisco Unified Communications Manager"
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [
+  "parties": [
     {
+      "role": "victim",
+      "ref": "ORG-03347",
+      "name": "Cisco Unified Communications Manager"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/cisco-unified-communications-manager",
       "name": "Cisco Unified Communications Manager",
-      "slug": "cisco-unified-communications-manager"
+      "enriched": true
     }
   ],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [
-    "CVE-2026-20230"
-  ],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "cves": [
     {
-      "date": "2026-06-24",
-      "event": "Researchers and honeypots observe active exploitation of CVE-2026-20230, with automated Tor-routed sweeps using WebDialer SSRF requests to drop JSP webshells on Unified CM servers."
+      "id": "CVE-2026-20230"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "cisco-unified-cm-cve-2026-20230-2026-06-24"
+  },
   "references": [
     "https://www.cisco.com/c/en/us/support/docs/csa/cisco-sa-cucm-ssrf-cXPnHcW.html",
     "https://www.bleepingcomputer.com/news/security/cisco-unified-cm-sme-flaw-cve-2026-20230-now-exploited-in-attacks/",
@@ -122,18 +56,31 @@
     "https://www.helpnetsecurity.com/2026/06/24/cisco-unified-cm-flaw-exploited-to-drop-webshells-cve-2026-20230/",
     "https://securityaffairs.com/194153/uncategorized/cisco-unified-cm-flaw-cve-2026-20230-actively-exploited-in-the-wild.html"
   ],
-  "crosswalk": {
-    "cyberbreaches": "cisco-unified-cm-cve-2026-20230-2026-06-24"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Cisco Unified CM SSRF flaw exploited to drop webshells (CVE-2026-20230)",
+      "summary": "Attackers began actively exploiting a critical unauthenticated server-side request forgery flaw in Cisco Unified Communications Manager, tracked as CVE-2026-20230, using the WebDialer service to write files and drop JSP webshells on enterprise telephony servers.",
+      "body": "On **24 June 2026**, security researchers warned that attackers had begun actively exploiting **CVE-2026-20230**, a critical server-side request forgery (SSRF) vulnerability in **Cisco Unified Communications Manager** (Unified CM) and Unified CM Session Management Edition (SME). The flaw — caused by improper input validation of specific HTTP requests — lets an **unauthenticated, remote attacker** coerce the server into making crafted requests, and is being abused to write files to the underlying operating system as a stepping stone toward full compromise.\n\n## What happened\n\nThe vulnerability is reachable through Cisco's **WebDialer** service, a click-to-dial component. WebDialer is **disabled by default**, but it is routinely enabled in production enterprise telephony deployments, leaving a large installed base exposed. Cisco rated the issue **Critical** despite a CVSS v3.1 base score of **8.6**.\n\nAfter public exploit code surfaced, exploitation escalated quickly. Researchers first observed weekend reconnaissance from a single source IP sending crafted `file://` payloads to write files on affected devices, before activity shifted to **automated, Tor-routed sweeps** dropping multi-stage **JSP webshells** through the WebDialer SSRF chain. The same file-write primitive can be leveraged to plant artifacts that ultimately allow escalation to **root** on the host.\n\n## Impact\n\nUnified CM is the call-control core of many enterprise and government telephony estates, and a webshell on that server hands an attacker a persistent foothold inside the voice infrastructure and the network around it. Observers cautioned that **patching alone may not evict an intruder** who has already dropped a webshell, so exposed organisations need to hunt for implants in addition to upgrading.\n\n## Remediation\n\nCisco's fixes cover all affected **14.x** releases prior to **14SU6** and all **15.x** releases prior to **15SU5**, with an interim Cisco Options Package (COP) patch available for 15.x deployments that cannot immediately move to a full service update. Disabling WebDialer where it is not required removes the exploitation path until patches can be applied.",
+      "timeline": [
+        {
+          "date": "2026-06-24",
+          "event": "Researchers and honeypots observe active exploitation of CVE-2026-20230, with automated Tor-routed sweeps using WebDialer SSRF requests to drop JSP webshells on Unified CM servers."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Faille SSRF de Cisco Unified CM exploitée pour déposer des webshells (CVE-2026-20230)",
+      "summary": "Des attaquants ont commencé à exploiter activement une faille critique de falsification de requête côté serveur, non authentifiée, dans Cisco Unified Communications Manager, suivie sous CVE-2026-20230, en se servant du service WebDialer pour écrire des fichiers et déposer des webshells JSP sur des serveurs de téléphonie d'entreprise.",
+      "body": "Le **24 juin 2026**, des chercheurs en sécurité ont alerté sur le fait que des attaquants avaient commencé à exploiter activement **CVE-2026-20230**, une vulnérabilité critique de falsification de requête côté serveur (SSRF) dans **Cisco Unified Communications Manager** (Unified CM) et Unified CM Session Management Edition (SME). La faille — due à une validation incorrecte des entrées de certaines requêtes HTTP — permet à un **attaquant distant et non authentifié** de forcer le serveur à émettre des requêtes forgées, et elle est exploitée pour écrire des fichiers sur le système d'exploitation sous-jacent comme tremplin vers une compromission complète.\n\n## Ce qui s'est passé\n\nLa vulnérabilité est accessible via le service **WebDialer** de Cisco, un composant de numérotation en un clic. WebDialer est **désactivé par défaut**, mais il est couramment activé dans les déploiements de téléphonie d'entreprise en production, exposant ainsi une large base installée. Cisco a classé le problème comme **critique** malgré un score de base CVSS v3.1 de **8,6**.\n\nAprès la publication d'un code d'exploitation, l'exploitation a rapidement gagné en intensité. Les chercheurs ont d'abord observé une reconnaissance le week-end depuis une unique adresse IP source envoyant des charges `file://` forgées pour écrire des fichiers sur les appareils affectés, avant que l'activité ne bascule vers des **balayages automatisés acheminés via Tor** déposant des **webshells JSP** multi-étapes par la chaîne SSRF de WebDialer. La même primitive d'écriture de fichiers peut servir à implanter des artefacts permettant à terme une élévation vers **root** sur l'hôte.\n\n## Impact\n\nUnified CM constitue le cœur de contrôle des appels de nombreux parcs de téléphonie d'entreprise et gouvernementaux ; un webshell sur ce serveur offre à un attaquant un point d'ancrage persistant au sein de l'infrastructure vocale et du réseau environnant. Les observateurs ont averti que **le seul correctif peut ne pas suffire à expulser** un intrus ayant déjà déposé un webshell : les organisations exposées doivent donc rechercher activement les implants en plus de procéder à la mise à jour.\n\n## Remédiation\n\nLes correctifs de Cisco couvrent toutes les versions **14.x** antérieures à **14SU6** et toutes les versions **15.x** antérieures à **15SU5**, avec un correctif intermédiaire Cisco Options Package (COP) disponible pour les déploiements 15.x ne pouvant pas migrer immédiatement vers une mise à jour de service complète. La désactivation de WebDialer là où il n'est pas nécessaire supprime la voie d'exploitation en attendant l'application des correctifs.",
+      "timeline": [
+        {
+          "date": "2026-06-24",
+          "event": "Des chercheurs et des honeypots observent l'exploitation active de CVE-2026-20230, avec des balayages automatisés acheminés via Tor utilisant des requêtes SSRF WebDialer pour déposer des webshells JSP sur des serveurs Unified CM."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-06-24T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:20.996Z",
+  "updatedAt": "2026-11-30T21:00:56.384Z"
 }

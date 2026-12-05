@@ -1,127 +1,60 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00279",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00279",
   "state": "published",
-  "lang": "en",
-  "title": "Leak at Crunchyroll",
-  "summary": "On 24 March 2026, anime streaming service Crunchyroll confirmed a data breach traced to a compromised third-party support vendor (Telus), exposing customer support-ticket data — names, emails, IP addresses and partial payment-card details — with a hacker claiming ~8M ticket records and ~6.8M unique email addresses.",
-  "dates": {
-    "disclosed": "2026-03-24",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2026-03-24T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:44.331Z"
+  "source": {
+    "key": "cb:crunchyroll-2026-03-24-blf",
+    "hash": "7328d9153006c5bec04abbe0622ad65e76465dfa363384447d55acb4c4ca9e51"
   },
-  "claim": null,
+  "eventKey": "chain:origin-telus",
+  "disclosedOn": "2026-03-24",
   "classification": {
-    "vector": "supply-chain",
+    "confidence": "confirmed",
     "impact": "data-theft",
-    "motive": "unknown",
+    "vector": "supply-chain",
+    "responseStatus": "contained",
     "causes": [
       "ICE-401"
-    ],
-    "confidence": "confirmed",
-    "actorType": "unknown",
-    "responseStatus": "contained"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.4,
-    "base": 1.4,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 0.9,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      },
-      {
-        "party": "organisations",
-        "kind": "TRU",
-        "severity": 1
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "O",
-      "SP": "C"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:1/OB:M/OS:1/SB:N/SS:0/H:P-PRI1+O-TRU1/AS:C/AC:O/SP:C"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "basic",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "rated": "PB:U/PS:1/OB:M/OS:1/SB:N/SS:0/H:P-PRI1+O-TRU1",
   "victim": {
-    "id": "ORG-03030",
     "name": "Crunchyroll",
-    "slug": "crunchyroll",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "FR"
-    ],
-    "sameEvent": [
-      "INC-2026-00871"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 35.7021,
+      "lng": 139.6827,
+      "city": "クランチロール, 7"
+    }
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [
+  "parties": [
     {
-      "id": "ORG-03669",
+      "role": "victim",
+      "ref": "ORG-03030",
+      "name": "Crunchyroll"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-03669",
       "name": "Telus",
-      "slug": "telus"
+      "enriched": true
     }
   ],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [
-      "INC-2026-00871"
-    ],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-00871",
+      "createdAt": "2026-11-28T09:47:21.329Z"
+    }
+  ],
+  "crosswalk": {
+    "hibp": "Crunchyroll",
+    "cyberbreaches": "crunchyroll-2026-03-24-blf"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [],
   "references": [
     "https://www.tomsguide.fr/piratage-de-crunchyroll-des-cartes-bancaires-de-clients-seraient-compromises/",
     "https://techcrunch.com/2026/03/24/crunchyroll-confirms-data-breach-after-hacker-claims-unauthorized-access/",
@@ -129,21 +62,17 @@
     "https://www.classaction.org/news/crunchyroll-failed-to-prevent-march-2026-data-breach-class-action-lawsuit-alleges",
     "https://haveibeenpwned.com/PwnedWebsites#Crunchyroll"
   ],
-  "crosswalk": {
-    "hibp": "Crunchyroll",
-    "cyberbreaches": "crunchyroll-2026-03-24-blf"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Leak at Crunchyroll",
+      "summary": "On 24 March 2026, anime streaming service Crunchyroll confirmed a data breach traced to a compromised third-party support vendor (Telus), exposing customer support-ticket data — names, emails, IP addresses and partial payment-card details — with a hacker claiming ~8M ticket records and ~6.8M unique email addresses."
+    },
+    "fr": {
+      "title": "Fuite chez Crunchyroll",
+      "summary": "Le 24 mars 2026, le service de streaming d'animés Crunchyroll a confirmé une fuite de données liée à la compromission d'un prestataire de support tiers (Telus), exposant les données de tickets de support — noms, e-mails, adresses IP et données bancaires partielles — un pirate revendiquant ~8 M de tickets et ~6,8 M d'adresses e-mail uniques."
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-03-24T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:12.015Z",
+  "updatedAt": "2026-11-30T21:00:44.331Z"
 }

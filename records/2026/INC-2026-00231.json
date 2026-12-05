@@ -1,153 +1,76 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00231",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00231",
   "state": "published",
-  "lang": "en",
-  "title": "Data leak at Orléans city hall (via Vivaticket)",
-  "summary": "On 2 March 2026, Orléans city hall warned ticket buyers that its online booking provider Vivaticket was hit by a RansomHouse ransomware attack; exposed customer data may include names, emails, country, postal code and purchase history, but no banking details.",
-  "dates": {
-    "disclosed": "2026-03-02",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2026-03-02T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:42.587Z"
+  "source": {
+    "key": "cb:ville-d-orleans-2026-03-02-blf",
+    "hash": "2234036537878aadcbb9946dfec652f6bbb8e222bc7d1fa663f66967ddcc2a2b"
   },
-  "claim": null,
+  "eventKey": "chain:vivaticket",
+  "disclosedOn": "2026-03-02",
   "classification": {
-    "vector": "supply-chain",
+    "confidence": "confirmed",
     "impact": "extortion",
-    "motive": "unknown",
+    "vector": "supply-chain",
+    "responseStatus": "ongoing",
     "causes": [
       "ICE-401"
-    ],
-    "confidence": "confirmed",
-    "actorType": "unknown",
-    "responseStatus": "ongoing"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.2,
-    "base": 1.2,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      },
-      {
-        "party": "organisations",
-        "kind": "TRU",
-        "severity": 1
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "O",
-      "SP": "C"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:1/OB:L/OS:1/SB:N/SS:0/H:P-PRI1+O-TRU1/AS:C/AC:O/SP:C"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "basic",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "rated": "PB:U/PS:1/OB:L/OS:1/SB:N/SS:0/H:P-PRI1+O-TRU1",
   "victim": {
-    "id": "ORG-02979",
     "name": "Orléans city hall",
-    "slug": "orleans-city-hall",
-    "sectors": [
-      "public-administration"
-    ],
-    "naics": [
-      "92"
-    ],
-    "countries": [
-      "FR"
-    ],
-    "sameEvent": [
-      "INC-2026-00226",
-      "INC-2026-00227",
-      "INC-2026-00255",
-      "INC-2026-00269",
-      "INC-2026-00306"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 47.215,
+      "lng": -1.5563,
+      "city": "Rue d'Orléans, Commerce"
+    }
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [
+  "parties": [
     {
-      "id": "ORG-03007",
+      "role": "victim",
+      "ref": "ORG-02979",
+      "name": "Orléans city hall"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-03007",
       "name": "Vivaticket",
-      "slug": "vivaticket"
+      "enriched": true
     }
   ],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [
-      "INC-2026-00255"
-    ],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-00255",
+      "createdAt": "2026-11-28T01:46:06.871Z"
+    }
+  ],
+  "crosswalk": {
+    "cyberbreaches": "ville-d-orleans-2026-03-02-blf"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [],
   "references": [
     "https://www.usine-digitale.fr/cybersecurite/vivaticket-touche-par-une-cyberattaque-les-systemes-de-billetterie-de-3500-organisations-exposes.Q4C5WKTCUNASFH46BXOMEP6UBQ.html",
     "https://frenchbreaches.com/blog/piratage-de-vivaticket-des-millions-dutilisateurs-potentiellement-exposes",
     "https://cybernews.com/cybercrime/ransomware-attack-on-vivaticket-disrupts-louvre-and-major-european-museums/",
     "https://www.cpomagazine.com/cyber-security/ransomware-attack-on-vivaticket-disrupts-online-bookings-at-european-museums-and-monuments/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "ville-d-orleans-2026-03-02-blf"
-  },
-  "veris": {
-    "action": [
-      "hacking",
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Data leak at Orléans city hall (via Vivaticket)",
+      "summary": "On 2 March 2026, Orléans city hall warned ticket buyers that its online booking provider Vivaticket was hit by a RansomHouse ransomware attack; exposed customer data may include names, emails, country, postal code and purchase history, but no banking details."
+    },
+    "fr": {
+      "title": "Fuite chez Ville d’Orléans (via Vivaticket)",
+      "summary": "Le 2 mars 2026, la Ville d’Orléans a alerté les acheteurs de billets que son prestataire de billetterie en ligne Vivaticket avait subi une attaque par rançongiciel de RansomHouse ; les données exposées peuvent inclure nom, e-mail, pays, code postal et historique d’achats, mais pas de données bancaires."
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-03-02T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:10.760Z",
+  "updatedAt": "2026-11-30T21:00:42.587Z"
 }

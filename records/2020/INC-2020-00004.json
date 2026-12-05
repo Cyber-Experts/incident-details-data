@@ -1,185 +1,112 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2020-00004",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2020-00004",
   "state": "published",
-  "lang": "en",
-  "title": "Austrian Foreign Ministry state-sponsored cyberattack",
-  "summary": "A sophisticated, weeks-long intrusion hit Austria's Foreign Ministry over the 2020 New Year, attributed by Austrian media to the Russia-linked Turla APT. The ministry, which runs around 100 diplomatic missions, fought a prolonged espionage operation before declaring its systems cleaned.",
-  "dates": {
-    "disclosed": "2020-01-04",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2020-01-04T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:01.112Z"
+  "source": {
+    "key": "cb:austrian-foreign-ministry-2020",
+    "hash": "cabd346466ef2b28bcd7e4e2297ade1099d09944fb1ace27909709e6491ab7dc"
   },
-  "claim": null,
+  "disclosedOn": "2020-01-04",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "data-theft",
     "motive": "espionage",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "state",
-    "responseStatus": "resolved"
+    "responseStatus": "resolved",
+    "actorType": "state"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.1,
-    "base": 1.2,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:1/OB:L/OS:U/SB:U/SS:U/H:P-PRI1/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "AT"
+  ],
+  "tags": [
+    "espionage",
+    "apt",
+    "turla",
+    "state-sponsored",
+    "diplomacy"
+  ],
   "victim": {
-    "id": "ORG-00597",
     "name": "Austrian Federal Ministry for European and International Affairs",
-    "slug": "austrian-federal-ministry-for-european-and-international-affairs",
-    "sectors": [
-      "public-administration"
-    ],
-    "naics": [
-      "92"
-    ],
-    "countries": [
-      "AT"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 48.2082,
+      "lng": 16.3656,
+      "city": "Vienna, Austria"
+    }
   },
-  "actors": [
+  "actorNames": [
+    "Turla"
+  ],
+  "parties": [
     {
-      "id": "ACT-01078",
+      "role": "victim",
+      "ref": "ORG-00597",
+      "name": "Austrian Federal Ministry for European and International Affairs"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01078",
       "name": "Turla",
-      "slug": "turla",
-      "aliases": [
-        "Snake",
-        "VENOMOUS Bear",
-        "Group 88",
-        "Waterbug",
-        "WRAITH",
-        "Uroburos",
-        "Pfinet",
-        "TAG_0530",
-        "KRYPTON",
-        "Hippo Team",
-        "Pacifier APT",
-        "Popeye",
-        "SIG23",
-        "IRON HUNTER",
-        "MAKERSMARK",
-        "ATK13",
-        "ITG12",
-        "Blue Python",
-        "SUMMIT",
-        "UNC4210",
-        "Secret Blizzard",
-        "UAC-0144",
-        "UAC-0024",
-        "UAC-0003",
-        "ATG26"
-      ],
-      "externalIds": {
-        "misp": "fa80877c-f509-4daf-8b62-20aba1635f68",
-        "mitre": "G0010",
-        "malpedia": "Turla"
-      },
-      "attribution": {
-        "certainty": "suspected"
-      }
+      "certainty": "suspected"
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "austrian-foreign-ministry-2020"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2020-01-04",
-      "event": "Austria's Foreign Ministry detects a serious cyberattack against its IT systems late on a Saturday evening."
-    },
-    {
-      "date": "2020-01-05",
-      "event": "The ministry and the national crisis team activate incident response; the attack is publicly described as the work of a state actor aiming to gather information."
-    },
-    {
-      "date": "2020-01",
-      "event": "Austrian broadcaster ORF reports the intrusion bears the hallmarks of the Russia-linked Turla APT, using fileless techniques and living-off-the-land tools."
-    },
-    {
-      "date": "2020-02-14",
-      "event": "Foreign Minister Alexander Schallenberg announces the systems have been cleaned and the attack ended after weeks of intensive remediation."
-    }
-  ],
   "references": [
     "https://www.theregister.com/2020/02/14/austria_foreign_ministry_hack_turla_group_allegs/",
     "https://www.infosecurity-magazine.com/news/austria-foreign-ministry/",
     "https://securityaffairs.com/97879/intelligence/austrias-foreign-ministry-attack.html"
   ],
-  "crosswalk": {
-    "cyberbreaches": "austrian-foreign-ministry-2020"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Espionage"
+  "texts": {
+    "en": {
+      "title": "Austrian Foreign Ministry state-sponsored cyberattack",
+      "summary": "A sophisticated, weeks-long intrusion hit Austria's Foreign Ministry over the 2020 New Year, attributed by Austrian media to the Russia-linked Turla APT. The ministry, which runs around 100 diplomatic missions, fought a prolonged espionage operation before declaring its systems cleaned.",
+      "body": "Late on Saturday **4 January 2020**, Austria's **Federal Ministry for European and International Affairs (BMEIA)** — the country's Foreign Ministry — detected a **serious, targeted cyberattack** against its IT systems. The intrusion, which Austrian officials immediately suspected was the work of a state actor, kicked off weeks of intensive defensive operations inside one of the country's most sensitive networks.\n\n## What happened\n\nThe ministry, working with Austria's national cyber-crisis coordination structures, characterised the incident as a **targeted attack aimed at gathering information** rather than causing damage. Given the sensitivity of a foreign ministry — which coordinates roughly **100 diplomatic missions worldwide** and handles classified diplomatic communications — the espionage framing was significant.\n\nAustrian public broadcaster **ORF** reported, citing sources, that the operation bore the **hallmarks of the Russia-linked Turla APT group** (also known as Snake or Venomous Bear). The reporting described a **fileless, \"living-off-the-land\" intrusion** abusing legitimate Windows tooling — PowerShell, .NET commands and cmd.exe — with an initial trigger leading to a malware dropper that deployed Turla-style implants. The attackers reportedly **adapted their malware** in response to the ministry's countermeasures, prolonging the engagement.\n\n## Impact\n\n- The ministry fought the intrusion for roughly **six weeks** before declaring it resolved.\n- Officials stated there was **no damage to IT equipment**, framing the operation as **information gathering** rather than destruction.\n- The full scope of any exfiltrated diplomatic data was never publicly detailed.\n- The incident coincided with heightened tensions and underscored Austria's exposure as a hub of international diplomacy hosting numerous UN and OSCE bodies.\n\n## Attribution\n\nThe ministry stated officially that **\"it cannot yet be said beyond doubt who is behind the attack,\"** declining to formally name a perpetrator. The **Turla** attribution came from Austrian media reporting rather than government confirmation, and Russia's ambassador in Vienna demanded retractions from outlets implicating Moscow. Turla is one of the longest-running and most capable Russian-nexus espionage groups, historically linked to operations against governments and diplomatic targets across Europe.\n\n## Resolution\n\nOn **14 February 2020**, Foreign Minister **Alexander Schallenberg** announced that, after intensive work and cooperation across the agencies involved, the ministry had **cleaned its IT systems and ended the attack**.\n\n## Why it matters\n\nThe BMEIA intrusion is a clear example of **state-sponsored cyber-espionage targeting diplomacy**. Unlike ransomware, the goal was silent intelligence collection, and the defenders' challenge was a patient, adaptive adversary using stealthy fileless techniques that evade signature-based defences. It reinforced that foreign ministries are perennial high-value targets and that detection, prolonged remediation, and careful public attribution — separating media claims from confirmed evidence — are core to managing such incidents.",
+      "timeline": [
+        {
+          "date": "2020-01-04",
+          "event": "Austria's Foreign Ministry detects a serious cyberattack against its IT systems late on a Saturday evening."
+        },
+        {
+          "date": "2020-01-05",
+          "event": "The ministry and the national crisis team activate incident response; the attack is publicly described as the work of a state actor aiming to gather information."
+        },
+        {
+          "date": "2020-01",
+          "event": "Austrian broadcaster ORF reports the intrusion bears the hallmarks of the Russia-linked Turla APT, using fileless techniques and living-off-the-land tools."
+        },
+        {
+          "date": "2020-02-14",
+          "event": "Foreign Minister Alexander Schallenberg announces the systems have been cleaned and the attack ended after weeks of intensive remediation."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Cyberattaque étatique contre le ministère autrichien des Affaires étrangères",
+      "summary": "Une intrusion sophistiquée de plusieurs semaines a frappé le ministère autrichien des Affaires étrangères au Nouvel An 2020, attribuée par les médias autrichiens au groupe APT Turla lié à la Russie. Le ministère, qui gère environ 100 missions diplomatiques, a combattu une opération d'espionnage prolongée avant de déclarer ses systèmes nettoyés.",
+      "body": "Tard dans la soirée du samedi **4 janvier 2020**, le **ministère fédéral autrichien des Affaires européennes et internationales (BMEIA)** — le ministère des Affaires étrangères du pays — a détecté une **cyberattaque grave et ciblée** contre ses systèmes informatiques. L'intrusion, que les responsables autrichiens ont immédiatement soupçonnée d'être l'œuvre d'un acteur étatique, a déclenché des semaines d'opérations défensives intensives au sein de l'un des réseaux les plus sensibles du pays.\n\n## Ce qui s'est passé\n\nLe ministère, en collaboration avec les structures nationales de coordination de cybercrise de l'Autriche, a qualifié l'incident d'**attaque ciblée visant à recueillir des informations** plutôt qu'à causer des dommages. Compte tenu de la sensibilité d'un ministère des Affaires étrangères — qui coordonne environ **100 missions diplomatiques dans le monde** et traite des communications diplomatiques classifiées — la qualification d'espionnage était significative.\n\nLe radiodiffuseur public autrichien **ORF** a rapporté, citant des sources, que l'opération portait les **marques du groupe APT Turla lié à la Russie** (également connu sous les noms de Snake ou Venomous Bear). Les reportages décrivaient une **intrusion sans fichier, « vivant de la terre »**, abusant d'outils Windows légitimes — PowerShell, commandes .NET et cmd.exe — avec un déclencheur initial menant à un dropper de logiciel malveillant déployant des implants de style Turla. Les attaquants auraient **adapté leur logiciel malveillant** en réponse aux contre-mesures du ministère, prolongeant l'affrontement.\n\n## Conséquences\n\n- Le ministère a combattu l'intrusion pendant environ **six semaines** avant de la déclarer résolue.\n- Les responsables ont affirmé qu'il n'y avait **aucun dommage à l'équipement informatique**, présentant l'opération comme une **collecte de renseignements** plutôt qu'une destruction.\n- L'ampleur exacte des données diplomatiques exfiltrées n'a jamais été publiquement détaillée.\n- L'incident a coïncidé avec des tensions accrues et a souligné l'exposition de l'Autriche en tant que plaque tournante de la diplomatie internationale, hôte de nombreux organismes de l'ONU et de l'OSCE.\n\n## Attribution\n\nLe ministère a déclaré officiellement qu'« il ne peut pas encore être affirmé avec certitude qui se cache derrière l'attaque », refusant de nommer formellement un auteur. L'attribution à **Turla** provenait des reportages des médias autrichiens plutôt que d'une confirmation gouvernementale, et l'ambassadeur de Russie à Vienne a exigé des rétractations des médias impliquant Moscou. Turla est l'un des groupes d'espionnage d'origine russe les plus anciens et les plus capables, historiquement lié à des opérations contre des gouvernements et des cibles diplomatiques à travers l'Europe.\n\n## Résolution\n\nLe **14 février 2020**, le ministre des Affaires étrangères **Alexander Schallenberg** a annoncé que, après un travail intensif et une coopération entre les agences concernées, le ministère avait **nettoyé ses systèmes informatiques et mis fin à l'attaque**.\n\n## Pourquoi c'est important\n\nL'intrusion du BMEIA est un exemple clair de **cyberespionnage étatique visant la diplomatie**. Contrairement au rançongiciel, l'objectif était une collecte de renseignements silencieuse, et le défi des défenseurs était un adversaire patient et adaptatif utilisant des techniques furtives sans fichier qui échappent aux défenses fondées sur les signatures. Cela a confirmé que les ministères des Affaires étrangères sont des cibles de grande valeur permanentes et que la détection, la remédiation prolongée et une attribution publique prudente — distinguant les affirmations des médias des preuves confirmées — sont au cœur de la gestion de tels incidents.",
+      "timeline": [
+        {
+          "date": "2020-01-04",
+          "event": "Le ministère autrichien des Affaires étrangères détecte une cyberattaque grave contre ses systèmes informatiques tard un samedi soir."
+        },
+        {
+          "date": "2020-01-05",
+          "event": "Le ministère et la cellule de crise nationale activent la réponse à incident ; l'attaque est publiquement décrite comme l'œuvre d'un acteur étatique visant à recueillir des informations."
+        },
+        {
+          "date": "2020-01",
+          "event": "Le radiodiffuseur autrichien ORF rapporte que l'intrusion porte la marque du groupe APT Turla lié à la Russie, utilisant des techniques sans fichier et des outils du système."
+        },
+        {
+          "date": "2020-02-14",
+          "event": "Le ministre des Affaires étrangères Alexander Schallenberg annonce que les systèmes ont été nettoyés et que l'attaque a pris fin après des semaines de remédiation intensive."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2020-01-04T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:02.195Z",
+  "updatedAt": "2026-11-30T20:59:01.112Z"
 }

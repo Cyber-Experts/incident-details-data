@@ -1,175 +1,76 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2023-07097",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2023-07097",
   "state": "published",
-  "lang": "en",
-  "title": "Aer Lingus: data of about 5,000 employees and former staff taken through Zellis's MOVEit server",
-  "summary": "Aer Lingus said its payroll and HR provider Zellis had a cybersecurity incident, linked to the MOVEit Transfer vulnerability, that disclosed data of around 5,000 current employees and a significant but lesser number of former employees. The data comprised employee number, title, name, date of birth, first address line, email address and, in most cases, PPS or Social Security numbers; the airline said no financial, bank or phone contact details were compromised. Microsoft attributed the MOVEit attacks to Cl0p.",
-  "dates": {
-    "disclosed": "2023-06-06",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2026-12-02T18:45:48.156Z",
-    "updated": "2026-12-02T18:45:48.157Z"
+  "indexable": true,
+  "source": {
+    "key": "id:2023-06-06-aer-lingus",
+    "hash": "5d8fb19933e87cac6b7a3ae815bcba4e7581840659122cdad301b0a5a328374b"
   },
-  "claim": null,
+  "eventKey": "moveit-2023",
+  "disclosedOn": "2023-06-06",
   "classification": {
-    "vector": "supply-chain",
+    "confidence": "confirmed",
     "impact": "data-theft",
+    "vector": "supply-chain",
     "motive": "financial",
+    "actorType": "criminal",
     "causes": [
       "ICE-401"
-    ],
-    "confidence": "confirmed",
-    "actorType": "criminal",
-    "responseStatus": "unknown"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.5,
-    "base": 1.5,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 1,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "O",
-      "SP": "C"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:M/PS:1/OB:L/OS:U/SB:U/SS:U/H:P-PRI1/AS:C/AC:O/SP:C"
+  "sectors": [
+    "transportation"
+  ],
+  "countries": [
+    "IE"
+  ],
+  "figures": {
+    "peopleAffected": 5000
   },
   "harm": {
     "data": "stolen",
-    "sensitivity": "basic",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
+    "sensitivity": "basic"
   },
   "victim": {
-    "id": "ORG-48223",
-    "name": "Aer Lingus",
-    "slug": "aer-lingus",
-    "sectors": [
-      "transportation"
-    ],
-    "naics": [
-      "48-49"
-    ],
-    "countries": [
-      "IE"
-    ],
-    "sameEvent": [
-      "INC-2023-00039",
-      "INC-2023-07092",
-      "INC-2023-07093",
-      "INC-2023-07094",
-      "INC-2023-07095",
-      "INC-2023-07096",
-      "INC-2023-07098",
-      "INC-2023-07099",
-      "INC-2023-07100",
-      "INC-2023-07101",
-      "INC-2023-07102",
-      "INC-2023-07103",
-      "INC-2023-07104",
-      "INC-2023-07105",
-      "INC-2023-07106",
-      "INC-2023-07107",
-      "INC-2023-07108",
-      "INC-2023-07109",
-      "INC-2023-07110",
-      "INC-2023-07111",
-      "INC-2023-07112",
-      "INC-2023-07113",
-      "INC-2023-07114",
-      "INC-2023-07115",
-      "INC-2023-07116",
-      "INC-2023-07117",
-      "INC-2023-07118"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "name": "Aer Lingus"
   },
-  "actors": [
-    {
-      "id": "ACT-00070",
-      "name": "Clop",
-      "slug": "clop",
-      "aliases": [
-        "Cl0p"
-      ],
-      "attribution": {
-        "basis": "vendor-report",
-        "certainty": "stated"
-      }
-    }
+  "actorNames": [
+    "Clop"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [
+  "parties": [
     {
-      "name": "MOVEit Transfer",
-      "slug": "moveit-transfer"
-    }
-  ],
-  "campaigns": [],
-  "thirdParties": [
-    {
-      "id": "ORG-48219",
-      "name": "Zellis",
-      "slug": "zellis"
-    }
-  ],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [
-      "INC-2023-00039"
-    ],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": 5000,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [
-    "CVE-2023-34362"
-  ],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2023-05-31",
-      "event": "Progress Software discloses the MOVEit Transfer zero-day exploited at Zellis."
+      "role": "victim",
+      "ref": "ORG-48223",
+      "name": "Aer Lingus"
     },
     {
-      "date": "2023-06-06",
-      "event": "Aer Lingus confirms about 5,000 employees and some former staff are affected."
+      "role": "actor",
+      "ref": "ACT-00070",
+      "name": "Clop",
+      "basis": "vendor-report"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/moveit-transfer",
+      "name": "MOVEit Transfer"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-48219",
+      "name": "Zellis"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2023-00039",
+      "source": "https://www.irishtimes.com/transport/2023/06/06/aer-lingus-among-victims-of-global-cyberattack-that-has-compromised-employee-data/",
+      "createdAt": "2026-12-02T18:45:48.161Z"
+    }
+  ],
+  "cves": [
+    {
+      "id": "CVE-2023-34362"
     }
   ],
   "references": [
@@ -177,18 +78,37 @@
     "https://www.irishtimes.com/transport/2023/06/06/aer-lingus-among-victims-of-global-cyberattack-that-has-compromised-employee-data/",
     "https://securityaffairs.com/147119/data-breach/zellis-data-breach-bbc-ba.html"
   ],
-  "crosswalk": {},
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "Aer Lingus: data of about 5,000 employees and former staff taken through Zellis's MOVEit server",
+      "summary": "Aer Lingus said its payroll and HR provider Zellis had a cybersecurity incident, linked to the MOVEit Transfer vulnerability, that disclosed data of around 5,000 current employees and a significant but lesser number of former employees. The data comprised employee number, title, name, date of birth, first address line, email address and, in most cases, PPS or Social Security numbers; the airline said no financial, bank or phone contact details were compromised. Microsoft attributed the MOVEit attacks to Cl0p.",
+      "timeline": [
+        {
+          "date": "2023-05-31",
+          "event": "Progress Software discloses the MOVEit Transfer zero-day exploited at Zellis."
+        },
+        {
+          "date": "2023-06-06",
+          "event": "Aer Lingus confirms about 5,000 employees and some former staff are affected."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Aer Lingus : des données d’environ 5 000 salariés et d’anciens salariés dérobées via le serveur MOVEit de Zellis",
+      "summary": "Aer Lingus a indiqué que son prestataire de paie et de RH Zellis avait subi un incident de cybersécurité, lié à la vulnérabilité de MOVEit Transfer, ayant entraîné la divulgation de données d’environ 5 000 salariés actuels et d’un nombre important mais moindre d’anciens salariés. Les données comprenaient matricule, civilité, nom, date de naissance, première ligne d’adresse, adresse e-mail et, dans la plupart des cas, numéro PPS ou de sécurité sociale ; la compagnie a précisé qu’aucune donnée financière ou bancaire ni aucun numéro de téléphone n’avaient été compromis. Microsoft a attribué les attaques contre MOVEit à Cl0p.",
+      "timeline": [
+        {
+          "date": "2023-05-31",
+          "event": "Progress Software révèle la faille zero-day de MOVEit Transfer exploitée chez Zellis."
+        },
+        {
+          "date": "2023-06-06",
+          "event": "Aer Lingus confirme qu’environ 5 000 salariés et des anciens salariés sont touchés."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-12-02T18:45:48.156Z",
+  "createdAt": "2026-12-02T18:45:48.157Z",
+  "updatedAt": "2026-12-02T18:45:48.157Z"
 }

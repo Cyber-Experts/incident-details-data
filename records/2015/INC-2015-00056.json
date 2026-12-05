@@ -1,166 +1,144 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2015-00056",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2015-00056",
   "state": "published",
-  "lang": "en",
-  "title": "TalkTalk customer data breach",
-  "summary": "An SQL injection attack — committed primarily by four British teenagers — exposed personal data on roughly 157,000 TalkTalk customers including bank account details. Triggered a record £400,000 UK ICO fine.",
-  "dates": {
-    "disclosed": "2015-10-21",
-    "occurred": "2015-10-19",
-    "confirmed": null,
-    "published": "2015-10-21T12:00:00.000Z",
-    "updated": "2026-11-30T20:58:43.407Z"
+  "source": {
+    "key": "cb:talktalk-2015",
+    "hash": "f493449a18744edd66a77c5c514107afe704ea11027f455873140e7239f3ebf0"
   },
-  "claim": null,
+  "disclosedOn": "2015-10-21",
+  "occurredOn": "2015-10-19",
   "classification": {
-    "vector": "vulnerability-exploit",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "criminal",
-    "responseStatus": "resolved"
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit",
+    "responseStatus": "resolved",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 3.7,
-    "base": 4.1,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 3.2,
-      "organisations": 1.4,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 2
-      },
-      {
-        "party": "organisations",
-        "kind": "PRO",
-        "severity": 2
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U",
-      "CO": "7"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:H/PS:2/OB:L/OS:2/SB:N/SS:0/H:P-PRI2+O-PRO2/AS:R/AC:U/CO:7"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "financial",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00201",
-    "name": "TalkTalk Telecom Group",
-    "slug": "talktalk-telecom-group",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "GB"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "GB"
+  ],
+  "tags": [
+    "data-breach",
+    "sql-injection",
+    "telecom",
+    "uk",
+    "talktalk",
+    "convicted"
+  ],
+  "figures": {
     "recordsAffected": 156959,
     "peopleAffected": 156959,
-    "countBasis": "stated",
     "lossUsd": 90000000,
-    "ransomDemandedUsd": 100000,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "ransomDemandedUsd": 100000
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:H/PS:2/OB:L/OS:2/SB:N/SS:0/H:P-PRI2+O-PRO2",
+  "victim": {
+    "name": "TalkTalk Telecom Group",
+    "hq": {
+      "lat": 51.4934,
+      "lng": -0.0098,
+      "city": "London, England"
+    }
+  },
+  "parties": [
     {
-      "date": "2015-10-19",
-      "event": "Distributed denial-of-service traffic against TalkTalk's customer-portal infrastructure provides cover for concurrent SQL injection probing."
-    },
-    {
-      "date": "2015-10-21",
-      "event": "TalkTalk publicly discloses 'a significant and sustained cyber-attack' on its website. Initial scope is uncertain — TalkTalk initially suggests 'all four million customers' may be affected before later revising downward."
-    },
-    {
-      "date": "2015-10-23",
-      "event": "TalkTalk receives a £80,000 bitcoin ransom demand. The demand is not paid; TalkTalk reports it to law enforcement."
-    },
-    {
-      "date": "2015-10-26",
-      "event": "Metropolitan Police arrest a 15-year-old in Northern Ireland; subsequent arrests in following weeks expand to four British teenagers aged 15–20."
-    },
-    {
-      "date": "2015-11-06",
-      "event": "TalkTalk confirms revised scope: 156,959 customers had personal data accessed; 15,656 had bank account details exposed."
-    },
-    {
-      "date": "2016-10-05",
-      "event": "UK Information Commissioner fines TalkTalk £400,000 — the largest ICO penalty issued at the time. ICO finds basic SQL injection vulnerability and inadequate access controls."
-    },
-    {
-      "date": "2017-10-04",
-      "event": "Matthew Hanley (22) and Connor Allsopp (21) sentenced to 12 months and 8 months respectively. Daniel Kelley (22) was later sentenced to 4 years in 2019 for blackmail and computer misuse offences."
-    },
-    {
-      "date": "2018-05-23",
-      "event": "Aaron Sterritt, a Northern Irish teenager who was 15 at the time of the attack, sentenced to a 12-month community order."
+      "role": "victim",
+      "ref": "ORG-00201",
+      "name": "TalkTalk Telecom Group"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "talktalk-2015"
+  },
   "references": [
     "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2016/10/talktalk-gets-record-400-000-fine-for-failing-to-prevent-october-2015-attack/",
     "https://www.bbc.com/news/business-34611857",
     "https://www.theguardian.com/business/2017/oct/04/two-men-jailed-talktalk-cyber-attack"
   ],
-  "crosswalk": {
-    "cyberbreaches": "talktalk-2015"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "TalkTalk customer data breach",
+      "summary": "An SQL injection attack — committed primarily by four British teenagers — exposed personal data on roughly 157,000 TalkTalk customers including bank account details. Triggered a record £400,000 UK ICO fine.",
+      "body": "In **October 2015**, **TalkTalk** — a UK telecoms operator with approximately 4 million customers — disclosed a \"**significant and sustained cyber-attack**\" on its website. Initial public statements suggested the attack might affect all 4 million customers. Final scope was approximately **157,000 customers** with personal data exposed and **15,656 with bank account details exposed**. The attack triggered the largest UK ICO penalty issued at the time and was traced primarily to **four British teenagers**.\n\nThe case became the **canonical British telecom-breach reference** and the public-policy motivator for the UK's 2018 expansion of breach-notification rules.\n\n## What happened\n\nThe attack was technically unsophisticated. TalkTalk's customer-portal infrastructure had **basic SQL injection vulnerabilities** in a legacy web application that had been inherited as part of TalkTalk's acquisition history. The attackers, primarily UK-based teenagers, identified the vulnerability via automated scanning tools and exploited it manually over **several days**.\n\nThe intrusion was masked by a parallel **distributed denial-of-service attack** that consumed TalkTalk's security team's attention. While responding to the DDoS, TalkTalk did not initially notice the SQL injection probing in the same logs.\n\nThe exfiltrated data:\n\n- **Names, addresses, dates of birth, email addresses, phone numbers** for approximately **156,959 customers**.\n- **Bank account numbers and sort codes** for approximately **15,656 customers**.\n- **Partial credit card numbers** (truncated) for some additional records.\n\n## The teenagers\n\nThe Metropolitan Police arrested the first suspect — a **15-year-old in Northern Ireland** — within five days of TalkTalk's public disclosure. Subsequent arrests over the following weeks identified:\n\n- **Matthew Hanley** (then 20, Tamworth, Staffordshire) — convicted October 2017 of computer misuse, sentenced to 12 months.\n- **Connor Allsopp** (then 19, Tamworth, Staffordshire) — convicted October 2017, sentenced to 8 months.\n- **Aaron Sterritt** (then 15, County Antrim, Northern Ireland) — sentenced May 2018 to a 12-month community order due to youth.\n- **Daniel Kelley** (then 16, Llanelli, Wales) — separately prosecuted for blackmail and a series of additional offences; sentenced to 4 years' detention in 2019.\n\nThe case became a high-profile public reference for **young-offender cybercrime**. The teenagers had used freely-available tools — automated SQL injection scanners — and exploited a fundamental vulnerability that should have been routinely scanned and patched. The disconnect between **trivial technical capability and catastrophic business impact** became the public-policy lesson.\n\n## ICO penalty\n\nIn **October 2016**, the UK Information Commissioner's Office issued a **£400,000 fine** — the largest ICO penalty at the time. The ICO's findings:\n\n- TalkTalk had failed to implement **basic security measures** against SQL injection — an attack vector publicly known for over a decade at the time.\n- TalkTalk had **not been aware** that the vulnerable application existed on its perimeter; it was inherited from a Tiscali acquisition years earlier and had not been included in TalkTalk's standard security audits.\n- TalkTalk's **breach scope estimates** during public disclosure had been confused and contradictory — initially overstated, then significantly revised. The ICO cited this as evidence of inadequate incident-response preparedness.\n\nThe £400,000 penalty was the **statutory maximum** available to the ICO under pre-GDPR law. Under GDPR (which took effect six months later), the equivalent breach could have triggered a penalty in the **tens of millions of pounds** as a percentage of global turnover.\n\n## Impact\n\n- **156,959 customers** with personal data exposed; **15,656** with bank account details exposed.\n- **£60M** direct cost to TalkTalk including customer credit, remediation, and brand impact.\n- **Approximately 101,000 customers** left TalkTalk in the year following the breach — about 1 in 40 of TalkTalk's total customer base.\n- **CEO Dido Harding** weathered the immediate incident but eventually departed; her public communications were widely criticised at the time for confusion about scope.\n\n## Why it matters\n\nTalkTalk 2015 is the **canonical case for legacy-application risk in acquired infrastructure**. It established:\n\n- That **SQL injection** — a well-understood vulnerability with decades of mitigation guidance — remains operationally exploitable at large enterprises, particularly in legacy applications inherited through acquisitions.\n- That **automated scanning by unsophisticated attackers** is operationally sufficient against poorly-defended public-facing infrastructure. The TalkTalk teenagers were not state actors and not organised criminals.\n- That **breach-scope communications during the first 48 hours** are reputationally critical. TalkTalk's initial \"all 4 million customers\" framing — later revised to 157,000 — became a textbook negative example.\n- That **pre-GDPR enforcement capacity was inadequate**. The £400,000 maximum fine was widely cited in the UK GDPR transposition debate as evidence that the ICO needed materially more enforcement power. The 2018 GDPR-aligned UK Data Protection Act dramatically expanded ICO penalty authority — TalkTalk being a key motivating case.",
+      "timeline": [
+        {
+          "date": "2015-10-19",
+          "event": "Distributed denial-of-service traffic against TalkTalk's customer-portal infrastructure provides cover for concurrent SQL injection probing."
+        },
+        {
+          "date": "2015-10-21",
+          "event": "TalkTalk publicly discloses 'a significant and sustained cyber-attack' on its website. Initial scope is uncertain — TalkTalk initially suggests 'all four million customers' may be affected before later revising downward."
+        },
+        {
+          "date": "2015-10-23",
+          "event": "TalkTalk receives a £80,000 bitcoin ransom demand. The demand is not paid; TalkTalk reports it to law enforcement."
+        },
+        {
+          "date": "2015-10-26",
+          "event": "Metropolitan Police arrest a 15-year-old in Northern Ireland; subsequent arrests in following weeks expand to four British teenagers aged 15–20."
+        },
+        {
+          "date": "2015-11-06",
+          "event": "TalkTalk confirms revised scope: 156,959 customers had personal data accessed; 15,656 had bank account details exposed."
+        },
+        {
+          "date": "2016-10-05",
+          "event": "UK Information Commissioner fines TalkTalk £400,000 — the largest ICO penalty issued at the time. ICO finds basic SQL injection vulnerability and inadequate access controls."
+        },
+        {
+          "date": "2017-10-04",
+          "event": "Matthew Hanley (22) and Connor Allsopp (21) sentenced to 12 months and 8 months respectively. Daniel Kelley (22) was later sentenced to 4 years in 2019 for blackmail and computer misuse offences."
+        },
+        {
+          "date": "2018-05-23",
+          "event": "Aaron Sterritt, a Northern Irish teenager who was 15 at the time of the attack, sentenced to a 12-month community order."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Violation de données clients de TalkTalk",
+      "summary": "Une attaque par injection SQL — commise principalement par quatre adolescents britanniques — a exposé les données personnelles d'environ 157 000 clients de TalkTalk, y compris des coordonnées bancaires. Elle a déclenché une amende record de 400 000 £ de l'ICO britannique.",
+      "body": "En **octobre 2015**, **TalkTalk** — un opérateur télécoms britannique comptant environ 4 millions de clients — a révélé une « **cyberattaque importante et soutenue** » sur son site web. Les premières déclarations publiques suggéraient que l'attaque pourrait toucher l'ensemble des 4 millions de clients. La portée finale s'est établie à environ **157 000 clients** dont les données personnelles ont été exposées et **15 656 dont les coordonnées bancaires ont été exposées**. L'attaque a déclenché la plus lourde sanction de l'ICO britannique de l'époque et a été imputée principalement à **quatre adolescents britanniques**.\n\nL'affaire est devenue la **référence canonique britannique en matière de violation télécoms** et le moteur de politique publique à l'origine de l'extension en 2018 des règles britanniques de notification des violations.\n\n## Ce qui s'est passé\n\nL'attaque était techniquement peu sophistiquée. L'infrastructure du portail client de TalkTalk présentait des **vulnérabilités basiques d'injection SQL** dans une application web héritée acquise dans le cadre de l'historique de rachats de TalkTalk. Les attaquants, principalement des adolescents basés au Royaume-Uni, ont identifié la vulnérabilité au moyen d'outils de balayage automatisés et l'ont exploitée manuellement sur **plusieurs jours**.\n\nL'intrusion a été masquée par une **attaque par déni de service distribué** parallèle qui a accaparé l'attention de l'équipe de sécurité de TalkTalk. Tout en répondant à l'attaque DDoS, TalkTalk n'a pas initialement remarqué le sondage par injection SQL présent dans les mêmes journaux.\n\nLes données exfiltrées :\n\n- **Noms, adresses, dates de naissance, adresses e-mail, numéros de téléphone** d'environ **156 959 clients**.\n- **Numéros de compte bancaire et codes guichet** d'environ **15 656 clients**.\n- **Numéros de carte de crédit partiels** (tronqués) pour quelques enregistrements supplémentaires.\n\n## Les adolescents\n\nLa Metropolitan Police a arrêté le premier suspect — un **jeune de 15 ans en Irlande du Nord** — dans les cinq jours suivant la divulgation publique de TalkTalk. Les arrestations ultérieures au cours des semaines suivantes ont identifié :\n\n- **Matthew Hanley** (alors 20 ans, Tamworth, Staffordshire) — reconnu coupable en octobre 2017 d'utilisation abusive d'ordinateur, condamné à 12 mois.\n- **Connor Allsopp** (alors 19 ans, Tamworth, Staffordshire) — reconnu coupable en octobre 2017, condamné à 8 mois.\n- **Aaron Sterritt** (alors 15 ans, comté d'Antrim, Irlande du Nord) — condamné en mai 2018 à une mesure de travail d'intérêt général de 12 mois en raison de son jeune âge.\n- **Daniel Kelley** (alors 16 ans, Llanelli, pays de Galles) — poursuivi séparément pour chantage et une série d'infractions supplémentaires ; condamné à 4 ans de détention en 2019.\n\nL'affaire est devenue une référence publique très médiatisée en matière de **cybercriminalité de jeunes délinquants**. Les adolescents avaient utilisé des outils librement disponibles — des scanners automatisés d'injection SQL — et exploité une vulnérabilité fondamentale qui aurait dû être systématiquement détectée et corrigée. Le décalage entre une **capacité technique triviale et un impact catastrophique sur l'entreprise** est devenu la leçon de politique publique.\n\n## Sanction de l'ICO\n\nEn **octobre 2016**, le bureau du commissaire à l'information du Royaume-Uni a infligé une **amende de 400 000 £** — la plus lourde sanction de l'ICO à l'époque. Les conclusions de l'ICO :\n\n- TalkTalk n'avait pas mis en œuvre de **mesures de sécurité basiques** contre l'injection SQL — un vecteur d'attaque publiquement connu depuis plus d'une décennie à l'époque.\n- TalkTalk **ignorait** que l'application vulnérable existait sur son périmètre ; elle était héritée d'un rachat de Tiscali des années auparavant et n'avait pas été incluse dans les audits de sécurité standard de TalkTalk.\n- Les **estimations de la portée de la violation** par TalkTalk lors de la divulgation publique avaient été confuses et contradictoires — initialement surestimées, puis nettement révisées. L'ICO a cité cela comme preuve d'une préparation inadéquate à la réponse à incident.\n\nL'amende de 400 000 £ correspondait au **maximum statutaire** dont disposait l'ICO en vertu du droit antérieur au RGPD. Sous le RGPD (entré en vigueur six mois plus tard), une violation équivalente aurait pu entraîner une sanction de l'ordre de **dizaines de millions de livres** en tant que pourcentage du chiffre d'affaires mondial.\n\n## Impact\n\n- **156 959 clients** dont les données personnelles ont été exposées ; **15 656** dont les coordonnées bancaires ont été exposées.\n- **60 millions de livres** de coût direct pour TalkTalk, incluant les crédits clients, la remédiation et l'impact sur la marque.\n- **Environ 101 000 clients** ont quitté TalkTalk dans l'année suivant la violation — soit environ 1 client sur 40 de la base clientèle totale de TalkTalk.\n- **La PDG Dido Harding** a surmonté l'incident immédiat mais a fini par partir ; ses communications publiques ont été largement critiquées à l'époque pour leur confusion quant à la portée.\n\n## Pourquoi c'est important\n\nTalkTalk 2015 est le **cas canonique du risque lié aux applications héritées dans des infrastructures acquises**. Il a établi :\n\n- Que l'**injection SQL** — une vulnérabilité bien comprise et bénéficiant de décennies de recommandations d'atténuation — reste opérationnellement exploitable dans les grandes entreprises, en particulier dans les applications héritées acquises lors de rachats.\n- Que le **balayage automatisé par des attaquants peu sophistiqués** est opérationnellement suffisant face à une infrastructure exposée au public mal défendue. Les adolescents de TalkTalk n'étaient ni des acteurs étatiques ni des criminels organisés.\n- Que la **communication sur la portée de la violation au cours des 48 premières heures** est critique sur le plan réputationnel. Le cadrage initial de TalkTalk évoquant « l'ensemble des 4 millions de clients » — ensuite révisé à 157 000 — est devenu un cas d'école négatif.\n- Que la **capacité de répression antérieure au RGPD était inadéquate**. L'amende maximale de 400 000 £ a été largement citée lors du débat de transposition du RGPD au Royaume-Uni comme preuve que l'ICO avait besoin de pouvoirs de répression matériellement plus étendus. La loi britannique de 2018 sur la protection des données, alignée sur le RGPD, a considérablement élargi le pouvoir de sanction de l'ICO — TalkTalk constituant un cas déterminant.",
+      "timeline": [
+        {
+          "date": "2015-10-19",
+          "event": "Un trafic de déni de service distribué dirigé contre l'infrastructure du portail client de TalkTalk fournit une couverture à un sondage par injection SQL mené simultanément."
+        },
+        {
+          "date": "2015-10-21",
+          "event": "TalkTalk révèle publiquement « une cyberattaque importante et soutenue » sur son site web. La portée initiale est incertaine — TalkTalk suggère d'abord que « l'ensemble des quatre millions de clients » pourrait être touché avant de réviser ce chiffre à la baisse."
+        },
+        {
+          "date": "2015-10-23",
+          "event": "TalkTalk reçoit une demande de rançon de 80 000 £ en bitcoins. La demande n'est pas honorée ; TalkTalk la signale aux forces de l'ordre."
+        },
+        {
+          "date": "2015-10-26",
+          "event": "La Metropolitan Police arrête un jeune de 15 ans en Irlande du Nord ; les arrestations ultérieures, au cours des semaines suivantes, portent à quatre le nombre d'adolescents britanniques âgés de 15 à 20 ans."
+        },
+        {
+          "date": "2015-11-06",
+          "event": "TalkTalk confirme la portée révisée : 156 959 clients ont eu leurs données personnelles consultées ; 15 656 ont eu leurs coordonnées bancaires exposées."
+        },
+        {
+          "date": "2016-10-05",
+          "event": "Le commissaire à l'information britannique inflige à TalkTalk une amende de 400 000 £ — la plus lourde sanction de l'ICO à l'époque. L'ICO conclut à une vulnérabilité basique d'injection SQL et à des contrôles d'accès inadéquats."
+        },
+        {
+          "date": "2017-10-04",
+          "event": "Matthew Hanley (22 ans) et Connor Allsopp (21 ans) sont condamnés respectivement à 12 mois et 8 mois. Daniel Kelley (22 ans) sera ultérieurement condamné à 4 ans en 2019 pour chantage et infractions à la législation sur l'utilisation abusive des ordinateurs."
+        },
+        {
+          "date": "2018-05-23",
+          "event": "Aaron Sterritt, un adolescent nord-irlandais âgé de 15 ans au moment de l'attaque, est condamné à une mesure de travail d'intérêt général de 12 mois."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2015-10-21T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:25:56.375Z",
+  "updatedAt": "2026-11-30T20:58:43.407Z"
 }

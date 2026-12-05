@@ -1,150 +1,115 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2024-00101",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2024-00101",
   "state": "published",
-  "lang": "en",
-  "title": "RENIEC Peru citizen data leak",
-  "summary": "A threat actor advertised a database said to hold around 37 million records from Peru's national identity registry RENIEC, including DNI numbers, names, birth data, and addresses; RENIEC disputed that its systems were breached.",
-  "dates": {
-    "disclosed": "2024-11-01",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2024-11-01T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:20.912Z"
+  "source": {
+    "key": "cb:reniec-peru-2024",
+    "hash": "7295387cc798acd266bea6532a6ec23f7fe2be5e87c9168e178f792110c82d24"
   },
-  "claim": null,
+  "disclosedOn": "2024-11-01",
   "classification": {
-    "vector": "unknown",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "impact": "data-theft",
     "responseStatus": "ongoing"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.7,
-    "base": 1.9,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 1.4,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 2
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U",
-      "CN": "V"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:2/OB:L/OS:U/SB:U/SS:U/H:P-PRI2/AS:R/AC:U/CN:V"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "financial",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-01100",
-    "name": "RENIEC",
-    "slug": "reniec",
-    "sectors": [
-      "public-administration"
-    ],
-    "naics": [
-      "92"
-    ],
-    "countries": [
-      "PE"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "PE"
+  ],
+  "tags": [
+    "data-breach",
+    "government",
+    "national-id",
+    "biometric-data",
+    "disputed-attribution"
+  ],
+  "figures": {
     "recordsAffected": 37000000,
     "peopleAffected": 37000000,
-    "countBasis": "claimed",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "basis": "claimed"
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "victim": {
+    "name": "RENIEC",
+    "hq": {
+      "lat": -12.0612,
+      "lng": -77.0365,
+      "city": "Lima, Peru"
+    }
+  },
+  "parties": [
     {
-      "date": "2024-11-01",
-      "event": "A threat actor advertises a database said to contain around 37 million RENIEC records on a dark-web forum, posting sample data."
-    },
-    {
-      "date": "2024-11-02",
-      "event": "Researchers note the dataset includes DNI numbers, full names, birth data, DNI issue/expiry dates, addresses, civil status, and parental details."
-    },
-    {
-      "date": "2024-11-05",
-      "event": "RENIEC denies that its servers were hacked and points to possible misuse of access by the Ministry of the Interior (Mininter)."
-    },
-    {
-      "date": "2025-04-02",
-      "event": "A separate leak surfaces: 146,199 high-resolution RENIEC biometric facial photographs are posted online."
-    },
-    {
-      "date": "2025-10-01",
-      "event": "Further unauthorized access to RENIEC data is reported, reigniting debate over the registry's security and the PIDE interoperability platform."
+      "role": "victim",
+      "ref": "ORG-01100",
+      "name": "RENIEC"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "reniec-peru-2024"
+  },
   "references": [
     "https://dailydarkweb.net/reniec-allegedly-breached-37m-citizen-data-leaked/",
     "https://cyberpress.org/reniec-data-leaked/",
     "https://ground.news/article/reniec-pronounces-on-alleged-hacking-and-points-to-mininter-this-is-what-the-official-statement-says",
     "https://latin-american.news/pcm-denies-reniec-and-rules-out-that-personal-data-was-leaked-through-pide/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "reniec-peru-2024"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "RENIEC Peru citizen data leak",
+      "summary": "A threat actor advertised a database said to hold around 37 million records from Peru's national identity registry RENIEC, including DNI numbers, names, birth data, and addresses; RENIEC disputed that its systems were breached.",
+      "body": "In **late 2024 and through 2025**, **RENIEC** — Peru's **National Registry of Identification and Civil Status**, custodian of the country's foundational identity database — became the focus of a series of leaks and disputed breach claims involving the personal data of tens of millions of citizens.\n\n## What happened\n\nAround **1 November 2024**, a threat actor advertised on a dark-web forum a database said to contain roughly **37 million records** drawn from RENIEC, posting sample entries to prove authenticity. Because RENIEC underpins Peru's **DNI (Documento Nacional de Identidad)** system, the registry effectively mirrors the national population — making any leak of its data exceptionally sensitive.\n\nThe reported dataset included:\n\n- **DNI numbers and full names** (paternal surname, maternal surname, given names).\n- **Birth date and place; DNI issue and expiry dates.**\n- **Home addresses, civil status, gender, and parental details.**\n\n## A disputed breach\n\nCrucially, RENIEC **denied that its own servers were hacked**. The registry instead pointed to possible **misuse of authorized access by another government body**, specifically the **Ministry of the Interior (Mininter)**, which queries RENIEC data through Peru's state **PIDE interoperability platform**. Government bodies including the **PCM** (Presidency of the Council of Ministers) issued statements disputing that personal data had been exfiltrated through PIDE. The episode therefore became as much a story about **insider access and interoperability governance** as about an external intrusion.\n\n## Recurring exposures\n\nThe 2024 leak was not isolated. In **April 2025**, a separate dump surfaced containing **146,199 high-resolution biometric facial photographs** tied to RENIEC's DNI system — a particularly grave exposure, since **biometric identifiers cannot be reissued** the way a password or card number can. Further unauthorized-access claims emerged later in **2025**, keeping RENIEC's security under sustained public scrutiny.\n\n## Why it matters\n\nThe RENIEC incidents struck at the **root of trust for Peruvian digital identity**. Unlike a bank or telecom leak, a compromise of the national identity registry undermines the very dataset against which every other institution verifies citizens. The disputed attribution — RENIEC versus Mininter, with the PIDE platform in between — also exposed a structural weakness common to interoperable e-government systems: **once dozens of agencies can query a central registry, a breach anywhere in the chain can expose the whole population**, while making accountability difficult to assign. The case has driven calls in Peru for stronger access controls, auditing of interoperability queries, and enforcement under the country's personal-data-protection authority.",
+      "timeline": [
+        {
+          "date": "2024-11-01",
+          "event": "A threat actor advertises a database said to contain around 37 million RENIEC records on a dark-web forum, posting sample data."
+        },
+        {
+          "date": "2024-11-02",
+          "event": "Researchers note the dataset includes DNI numbers, full names, birth data, DNI issue/expiry dates, addresses, civil status, and parental details."
+        },
+        {
+          "date": "2024-11-05",
+          "event": "RENIEC denies that its servers were hacked and points to possible misuse of access by the Ministry of the Interior (Mininter)."
+        },
+        {
+          "date": "2025-04-02",
+          "event": "A separate leak surfaces: 146,199 high-resolution RENIEC biometric facial photographs are posted online."
+        },
+        {
+          "date": "2025-10-01",
+          "event": "Further unauthorized access to RENIEC data is reported, reigniting debate over the registry's security and the PIDE interoperability platform."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Fuite de données citoyennes du RENIEC au Pérou",
+      "summary": "Un acteur malveillant a mis en vente une base présentée comme contenant environ 37 millions d'enregistrements du registre national d'identité péruvien RENIEC, dont numéros DNI, noms, données de naissance et adresses ; le RENIEC a contesté toute intrusion dans ses systèmes.",
+      "body": "Fin **2024 et tout au long de 2025**, le **RENIEC** — le **Registre national d'identification et d'état civil** du Pérou, gardien de la base d'identité fondamentale du pays — s'est retrouvé au centre d'une série de fuites et de revendications d'intrusion contestées impliquant les données personnelles de dizaines de millions de citoyens.\n\n## Ce qui s'est passé\n\nVers le **1er novembre 2024**, un acteur malveillant a mis en vente sur un forum du dark web une base présentée comme contenant environ **37 millions d'enregistrements** issus du RENIEC, en publiant des échantillons pour prouver leur authenticité. Comme le RENIEC sous-tend le système du **DNI (Documento Nacional de Identidad)** péruvien, le registre reflète de fait l'ensemble de la population — rendant toute fuite de ses données exceptionnellement sensible.\n\nLe jeu de données signalé comprenait :\n\n- **Numéros DNI et noms complets** (nom paternel, nom maternel, prénoms).\n- **Date et lieu de naissance ; dates de délivrance et d'expiration du DNI.**\n- **Adresses de domicile, état civil, sexe et informations sur les parents.**\n\n## Une intrusion contestée\n\nÉlément crucial, le RENIEC a **nié que ses propres serveurs aient été piratés**. Le registre a plutôt évoqué un possible **mésusage d'accès autorisé par un autre organisme public**, en particulier le **ministère de l'Intérieur (Mininter)**, qui interroge les données du RENIEC via la plateforme d'interopérabilité étatique **PIDE**. Des entités gouvernementales, dont la **PCM** (Présidence du Conseil des ministres), ont publié des déclarations contestant toute exfiltration de données personnelles via PIDE. L'affaire est ainsi devenue autant une histoire d'**accès interne et de gouvernance de l'interopérabilité** qu'une intrusion externe.\n\n## Des expositions récurrentes\n\nLa fuite de 2024 n'était pas isolée. En **avril 2025**, une divulgation distincte a révélé **146 199 photographies faciales biométriques haute résolution** liées au système DNI du RENIEC — une exposition particulièrement grave, car les **identifiants biométriques ne peuvent être réémis** comme un mot de passe ou un numéro de carte. D'autres revendications d'accès non autorisé ont émergé plus tard en **2025**, maintenant la sécurité du RENIEC sous une surveillance publique soutenue.\n\n## Pourquoi c'est important\n\nLes incidents du RENIEC ont frappé la **racine de la confiance dans l'identité numérique péruvienne**. Contrairement à une fuite bancaire ou télécom, une compromission du registre national d'identité fragilise le jeu de données même contre lequel toutes les autres institutions vérifient les citoyens. L'attribution contestée — RENIEC contre Mininter, avec la plateforme PIDE entre les deux — a aussi mis en évidence une faiblesse structurelle commune aux systèmes d'administration électronique interopérables : **dès lors que des dizaines d'agences peuvent interroger un registre central, une brèche n'importe où dans la chaîne peut exposer toute la population**, tout en rendant la responsabilité difficile à établir. L'affaire a suscité au Pérou des appels à renforcer les contrôles d'accès, à auditer les requêtes d'interopérabilité et à appliquer la réglementation sous l'autorité nationale de protection des données personnelles.",
+      "timeline": [
+        {
+          "date": "2024-11-01",
+          "event": "Un acteur malveillant met en vente sur un forum du dark web une base présentée comme contenant environ 37 millions d'enregistrements du RENIEC, en publiant des échantillons."
+        },
+        {
+          "date": "2024-11-02",
+          "event": "Les chercheurs constatent que le jeu de données inclut numéros DNI, noms complets, données de naissance, dates de délivrance/expiration du DNI, adresses, état civil et informations sur les parents."
+        },
+        {
+          "date": "2024-11-05",
+          "event": "Le RENIEC nie que ses serveurs aient été piratés et pointe un possible mésusage d'accès par le ministère de l'Intérieur (Mininter)."
+        },
+        {
+          "date": "2025-04-02",
+          "event": "Une fuite distincte fait surface : 146 199 photographies faciales biométriques haute résolution du RENIEC sont publiées en ligne."
+        },
+        {
+          "date": "2025-10-01",
+          "event": "De nouveaux accès non autorisés aux données du RENIEC sont signalés, relançant le débat sur la sécurité du registre et la plateforme d'interopérabilité PIDE."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2024-11-01T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:14.637Z",
+  "updatedAt": "2026-11-30T20:59:20.912Z"
 }

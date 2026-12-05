@@ -1,164 +1,131 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2015-00071",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2015-00071",
   "state": "published",
-  "lang": "en",
-  "title": "VTech children's data breach",
-  "summary": "A SQL-injection attack against Hong Kong toymaker VTech's Learning Lodge service exposed the personal data of 6.4 million children and nearly 5 million parent accounts, becoming the first major breach to focus on data about minors.",
-  "dates": {
-    "disclosed": "2015-11-27",
-    "occurred": "2015-11-14",
-    "confirmed": null,
-    "published": "2015-11-27T12:00:00.000Z",
-    "updated": "2026-11-30T20:58:44.357Z"
+  "source": {
+    "key": "cb:vtech-2015",
+    "hash": "dec010cd80e246edcb87404961675fadc35affe8b2a944c487ba7cf9cd81ad7c"
   },
-  "claim": null,
+  "disclosedOn": "2015-11-27",
+  "occurredOn": "2015-11-14",
   "classification": {
-    "vector": "vulnerability-exploit",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit",
     "responseStatus": "resolved"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 4.7,
-    "base": 5.2,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 4.9,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      },
-      {
-        "party": "organisations",
-        "kind": "PRO",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U",
-      "CO": "5"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:H/PS:3/OB:L/OS:1/SB:N/SS:0/H:P-PRI3+O-PRO1/AS:R/AC:U/CO:5"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "special",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00216",
-    "name": "VTech Holdings",
-    "slug": "vtech-holdings",
-    "sectors": [
-      "information",
-      "retail"
-    ],
-    "naics": [
-      "51",
-      "44-45"
-    ],
-    "countries": [
-      "HK",
-      "US",
-      "GB",
-      "FR"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "sectors": [
+    "information",
+    "retail"
+  ],
+  "countries": [
+    "HK",
+    "US",
+    "GB",
+    "FR"
+  ],
+  "tags": [
+    "data-breach",
+    "sql-injection",
+    "children-data",
+    "coppa",
+    "iot-toys",
+    "ftc-settlement"
+  ],
+  "figures": {
     "recordsAffected": 11222718,
     "peopleAffected": 6368509,
-    "countBasis": "stated",
-    "lossUsd": 650000,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "lossUsd": 650000
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:H/PS:3/OB:L/OS:1/SB:N/SS:0/H:P-PRI3+O-PRO1",
+  "victim": {
+    "name": "VTech Holdings",
+    "hq": {
+      "lat": 22.3193,
+      "lng": 114.1694,
+      "city": "Hong Kong"
+    }
+  },
+  "parties": [
     {
-      "date": "2015-11-14",
-      "event": "An attacker exploits a SQL-injection flaw in VTech's Learning Lodge app store database and exfiltrates customer and child-profile records."
-    },
-    {
-      "date": "2015-11-24",
-      "event": "VTech discovers the unauthorized access to its Learning Lodge database."
-    },
-    {
-      "date": "2015-11-27",
-      "event": "VTech publicly confirms the breach after being contacted by a journalist who received the leaked data from the hacker."
-    },
-    {
-      "date": "2015-12-01",
-      "event": "VTech reveals the breach affected 6.4 million children's profiles and roughly 4.9 million parent accounts worldwide."
-    },
-    {
-      "date": "2015-12-15",
-      "event": "British police arrest a 21-year-old in Bracknell, England, in connection with the breach."
-    },
-    {
-      "date": "2018-01-08",
-      "event": "VTech settles with the U.S. FTC for $650,000 over COPPA and FTC Act violations — the agency's first connected-toy enforcement action."
+      "role": "victim",
+      "ref": "ORG-00216",
+      "name": "VTech Holdings"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "vtech-2015"
+  },
   "references": [
     "https://www.ftc.gov/news-events/news/press-releases/2018/01/electronic-toy-maker-vtech-settles-ftc-allegations-it-violated-childrens-privacy-law-ftc-act",
     "https://www.washingtonpost.com/news/the-switch/wp/2015/12/01/vtech-says-6-4-million-children-were-caught-up-in-its-data-breach/",
     "https://www.cnbc.com/2015/12/02/vtech-hack-data-of-64m-kids-exposed.html",
     "https://www.nbcnews.com/tech/security/vtech-hack-exposes-6-4-million-childrens-profiles-n472011"
   ],
-  "crosswalk": {
-    "cyberbreaches": "vtech-2015"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "VTech children's data breach",
+      "summary": "A SQL-injection attack against Hong Kong toymaker VTech's Learning Lodge service exposed the personal data of 6.4 million children and nearly 5 million parent accounts, becoming the first major breach to focus on data about minors.",
+      "body": "On **27 November 2015**, the Hong Kong-based educational-toy maker **VTech Holdings** confirmed that an attacker had broken into the database behind its **Learning Lodge** app store and **Kid Connect** messaging service, exposing the personal data of **6.4 million children** and nearly **5 million parent accounts**. It was, at the time, the largest known breach to specifically target data about minors.\n\n## What happened\n\nVTech sells internet-connected tablets and toys for young children. Its Learning Lodge portal let parents download apps, e-books, and games, while Kid Connect allowed children to chat with parent-approved contacts. The back-end database holding these accounts was protected by weak web-application security.\n\nAn attacker — who later spoke to *Motherboard* and provided the data to a journalist rather than selling it — used a **SQL-injection** attack to reach the Learning Lodge database. SQL injection is a decades-old, well-understood flaw; VTech had failed to sanitize user input, allowing the intruder to query the database directly. The company also transmitted data over unencrypted connections and stored passwords as unsalted **MD5 hashes**, with security questions and answers kept in plain text.\n\n## Impact\n\n- **6,368,509 children's profiles** were exposed, containing names, genders, and dates of birth. Some accounts included profile photos, chat logs, and audio recordings from Kid Connect.\n- **About 4.85 million parent accounts** were compromised, exposing names, email addresses, mailing addresses, password hashes, and security questions.\n- The most-affected countries were the **United States (≈2.9 million children)**, **France (≈1.17 million)**, and the **United Kingdom (≈727,000)**.\n- In December 2015, British police **arrested a 21-year-old** in Bracknell, England, in connection with the intrusion.\n- In January 2018, VTech settled with the **U.S. Federal Trade Commission for $650,000**, the FTC's first enforcement action involving an internet-connected toy. The agency found VTech had violated the **Children's Online Privacy Protection Act (COPPA)** by collecting children's data without adequate parental notice and consent, and the FTC Act by failing to secure it.\n\n## Why it matters\n\nThe VTech breach reframed children's data as a first-class security concern. Unlike credit-card or credential leaks, much of what was exposed — birth dates, photos, voice recordings, parent-child relationships — is **immutable and uniquely sensitive for minors**, creating long-lived risks for identity fraud and targeting.\n\nIt also exposed how lightly some consumer-IoT vendors treated security: a textbook SQL-injection flaw, unencrypted transport, and weak password hashing in a product aimed squarely at children. The FTC's COPPA settlement signaled that regulators would hold connected-toy makers to the same data-protection standards as any other custodian of sensitive personal information, and the case remains a foundational reference for **kids' privacy and IoT security** discussions.",
+      "timeline": [
+        {
+          "date": "2015-11-14",
+          "event": "An attacker exploits a SQL-injection flaw in VTech's Learning Lodge app store database and exfiltrates customer and child-profile records."
+        },
+        {
+          "date": "2015-11-24",
+          "event": "VTech discovers the unauthorized access to its Learning Lodge database."
+        },
+        {
+          "date": "2015-11-27",
+          "event": "VTech publicly confirms the breach after being contacted by a journalist who received the leaked data from the hacker."
+        },
+        {
+          "date": "2015-12-01",
+          "event": "VTech reveals the breach affected 6.4 million children's profiles and roughly 4.9 million parent accounts worldwide."
+        },
+        {
+          "date": "2015-12-15",
+          "event": "British police arrest a 21-year-old in Bracknell, England, in connection with the breach."
+        },
+        {
+          "date": "2018-01-08",
+          "event": "VTech settles with the U.S. FTC for $650,000 over COPPA and FTC Act violations — the agency's first connected-toy enforcement action."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Fuite de données VTech (enfants)",
+      "summary": "Une attaque par injection SQL contre le service Learning Lodge du fabricant de jouets hongkongais VTech a exposé les données personnelles de 6,4 millions d'enfants et près de 5 millions de comptes parents, devenant la première fuite majeure ciblant des données de mineurs.",
+      "body": "Le **27 novembre 2015**, le fabricant de jouets éducatifs hongkongais **VTech Holdings** a confirmé qu'un attaquant s'était introduit dans la base de données de sa boutique d'applications **Learning Lodge** et de son service de messagerie **Kid Connect**, exposant les données personnelles de **6,4 millions d'enfants** et près de **5 millions de comptes parents**. Il s'agissait alors de la plus grande fuite connue ciblant spécifiquement des données de mineurs.\n\n## Ce qui s'est passé\n\nVTech vend des tablettes et des jouets connectés à Internet destinés aux jeunes enfants. Son portail Learning Lodge permettait aux parents de télécharger des applications, des livres électroniques et des jeux, tandis que Kid Connect permettait aux enfants de discuter avec des contacts approuvés par leurs parents. La base de données en arrière-plan de ces comptes était protégée par une sécurité applicative web médiocre.\n\nUn attaquant — qui s'est ensuite confié à *Motherboard* et a fourni les données à un journaliste plutôt que de les vendre — a utilisé une attaque par **injection SQL** pour atteindre la base de données Learning Lodge. L'injection SQL est une faille vieille de plusieurs décennies et bien comprise ; VTech n'avait pas assaini les entrées utilisateur, permettant à l'intrus d'interroger directement la base de données. L'entreprise transmettait par ailleurs les données sur des connexions non chiffrées et stockait les mots de passe sous forme de **hachages MD5 non salés**, les questions et réponses de sécurité étant conservées en clair.\n\n## Impact\n\n- **6 368 509 profils d'enfants** ont été exposés, contenant noms, sexes et dates de naissance. Certains comptes incluaient des photos de profil, des journaux de conversation et des enregistrements audio de Kid Connect.\n- **Environ 4,85 millions de comptes parents** ont été compromis, exposant noms, adresses e-mail, adresses postales, hachages de mots de passe et questions de sécurité.\n- Les pays les plus touchés étaient les **États-Unis (≈2,9 millions d'enfants)**, la **France (≈1,17 million)** et le **Royaume-Uni (≈727 000)**.\n- En décembre 2015, la police britannique a **arrêté un homme de 21 ans** à Bracknell, en Angleterre, en lien avec l'intrusion.\n- En janvier 2018, VTech a conclu un règlement avec la **Federal Trade Commission américaine pour 650 000 dollars**, première action de la FTC concernant un jouet connecté à Internet. L'agence a estimé que VTech avait enfreint la **loi sur la protection de la vie privée des enfants en ligne (COPPA)** en collectant des données d'enfants sans information ni consentement parental adéquats, et le FTC Act en omettant de les sécuriser.\n\n## Pourquoi c'est important\n\nLa fuite VTech a redéfini les données des enfants comme une préoccupation de sécurité de premier ordre. Contrairement aux fuites de cartes bancaires ou d'identifiants, une grande partie de ce qui a été exposé — dates de naissance, photos, enregistrements vocaux, liens parent-enfant — est **immuable et particulièrement sensible pour des mineurs**, créant des risques durables d'usurpation d'identité et de ciblage.\n\nL'affaire a également révélé la légèreté avec laquelle certains fournisseurs d'objets connectés grand public traitaient la sécurité : une faille d'injection SQL d'école, un transport non chiffré et un hachage de mots de passe faible dans un produit destiné précisément aux enfants. Le règlement COPPA de la FTC a signalé que les régulateurs tiendraient les fabricants de jouets connectés aux mêmes normes de protection des données que tout autre dépositaire d'informations personnelles sensibles, et l'affaire demeure une référence fondatrice pour les débats sur la **vie privée des enfants et la sécurité de l'IoT**.",
+      "timeline": [
+        {
+          "date": "2015-11-14",
+          "event": "Un attaquant exploite une faille d'injection SQL dans la base de données de la boutique d'applications Learning Lodge de VTech et exfiltre des enregistrements de clients et de profils d'enfants."
+        },
+        {
+          "date": "2015-11-24",
+          "event": "VTech découvre l'accès non autorisé à sa base de données Learning Lodge."
+        },
+        {
+          "date": "2015-11-27",
+          "event": "VTech confirme publiquement la fuite après avoir été contacté par un journaliste ayant reçu les données dérobées de la part du pirate."
+        },
+        {
+          "date": "2015-12-01",
+          "event": "VTech révèle que la fuite a touché 6,4 millions de profils d'enfants et environ 4,9 millions de comptes parents dans le monde."
+        },
+        {
+          "date": "2015-12-15",
+          "event": "La police britannique arrête un homme de 21 ans à Bracknell, en Angleterre, en lien avec la fuite."
+        },
+        {
+          "date": "2018-01-08",
+          "event": "VTech conclut un règlement avec la FTC américaine pour 650 000 dollars au titre de violations de la loi COPPA et du FTC Act — première action de l'agence visant un jouet connecté."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2015-11-27T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:25:56.606Z",
+  "updatedAt": "2026-11-30T20:58:44.357Z"
 }

@@ -1,130 +1,66 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00635",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00635",
   "state": "published",
-  "lang": "en",
-  "title": "CISA warns of actively exploited on-premises SharePoint Server flaws (CVE-2026-56164, CVE-2026-45659, CVE-2026-32201)",
-  "summary": "CISA issued an urgent hardening alert after confirming that attackers were chaining three vulnerabilities in on-premises Microsoft SharePoint Server — including an unauthenticated missing-authentication bug the U.S. National Vulnerability Database rates critical — to reach remote code execution, steal IIS machine keys and deploy malware.",
-  "dates": {
-    "disclosed": "2026-07-14",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2026-07-14T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:57.324Z"
+  "source": {
+    "key": "cb:microsoft-sharepoint-server-2026-07-14",
+    "hash": "b66bce111ce9da442c728f97329c94838b1d9e76e46028fc48630f1c5f8cbcfe"
   },
-  "claim": null,
+  "disclosedOn": "2026-07-14",
   "classification": {
-    "vector": "vulnerability-exploit",
-    "impact": "unknown",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "vector": "vulnerability-exploit",
     "responseStatus": "ongoing"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.3,
-    "base": 1.4,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 1.4,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "SEC",
-        "severity": 2
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:U/OS:2/SB:U/SS:U/H:O-SEC2/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "vulnerability-exploit",
+    "zero-day",
+    "microsoft",
+    "sharepoint",
+    "remote-code-execution",
+    "cisa-kev"
+  ],
+  "rated": "PB:U/PS:U/OB:U/OS:2/SB:U/SS:U/H:O-SEC2",
   "victim": {
-    "id": "ORG-03371",
     "name": "Microsoft SharePoint Server",
-    "slug": "microsoft-sharepoint-server",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 47.674,
+      "lng": -122.1215,
+      "city": "Redmond, Washington"
+    }
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [
+  "parties": [
     {
+      "role": "victim",
+      "ref": "ORG-03371",
+      "name": "Microsoft SharePoint Server"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/microsoft-sharepoint-server",
       "name": "Microsoft SharePoint Server",
-      "slug": "microsoft-sharepoint-server"
+      "enriched": true
     }
   ],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [
-    "CVE-2026-32201",
-    "CVE-2026-45659",
-    "CVE-2026-56164"
-  ],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "cves": [
     {
-      "date": "2026-07-14",
-      "event": "Microsoft's July 2026 Patch Tuesday ships fixes for CVE-2026-56164, an unauthenticated SharePoint privilege-escalation flaw, as part of a record 622-CVE release."
+      "id": "CVE-2026-32201"
     },
     {
-      "date": "2026-07-14",
-      "event": "CISA adds CVE-2026-56164 to its Known Exploited Vulnerabilities catalog and publishes a hardening alert confirming active exploitation of three SharePoint flaws, setting a 17 July remediation deadline for federal civilian agencies."
+      "id": "CVE-2026-45659"
     },
     {
-      "date": "2026-07-15",
-      "event": "Security vendors and CISA warn that post-exploitation activity includes theft of IIS machine keys and deserialization abuse to gain persistence and deploy malware on compromised servers."
+      "id": "CVE-2026-56164"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "microsoft-sharepoint-server-2026-07-14"
+  },
   "references": [
     "https://www.cisa.gov/news-events/alerts/2026/07/14/cisa-urges-sharepoint-hardening-after-new-exploitations",
     "https://www.securityweek.com/cisa-urges-immediate-patching-of-exploited-sharepoint-vulnerabilities/",
@@ -134,18 +70,47 @@
     "https://www.helpnetsecurity.com/2026/07/15/microsoft-patch-tuesday-sharepoint-cve-2026-56164/",
     "https://www.csoonline.com/article/4197775/cisa-urges-immediate-sharepoint-hardening-as-exploits-mount.html"
   ],
-  "crosswalk": {
-    "cyberbreaches": "microsoft-sharepoint-server-2026-07-14"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "CISA warns of actively exploited on-premises SharePoint Server flaws (CVE-2026-56164, CVE-2026-45659, CVE-2026-32201)",
+      "summary": "CISA issued an urgent hardening alert after confirming that attackers were chaining three vulnerabilities in on-premises Microsoft SharePoint Server — including an unauthenticated missing-authentication bug the U.S. National Vulnerability Database rates critical — to reach remote code execution, steal IIS machine keys and deploy malware.",
+      "body": "On **14 July 2026**, the U.S. **Cybersecurity and Infrastructure Security Agency (CISA)** issued an urgent alert warning that attackers were **actively exploiting** three vulnerabilities in **on-premises Microsoft SharePoint Server** to break into internet-facing deployments. CISA said the flaws — **CVE-2026-56164**, **CVE-2026-45659** and **CVE-2026-32201** — were being used to gain unauthorized access to SharePoint instances running the **Subscription Edition**, **2019** and **2016** on-premises versions, and it urged administrators to patch or harden their servers immediately.\n\nThe most serious of the three, **CVE-2026-56164**, is a **missing-authentication** flaw (CWE-306) that lets a **remote, unauthenticated** attacker escalate privileges over the network with no user interaction. Microsoft scored it a modest **CVSS 5.3**, a rating that drew broad criticism from the security community; the U.S. **National Vulnerability Database independently rated it 9.8 — critical**. Microsoft shipped a fix in its **July 2026 Patch Tuesday**, a record release addressing 622 CVEs, and CISA added the bug to its **Known Exploited Vulnerabilities (KEV)** catalog the same day, giving **Federal Civilian Executive Branch agencies** until **17 July 2026** to remediate under Binding Operational Directive 26-04.\n\n## The three flaws\n\nThe other two vulnerabilities had already been flagged. **CVE-2026-45659** is a **deserialization of untrusted data** bug (CVSS 8.8) that lets an authenticated attacker execute arbitrary code on a vulnerable server; CISA added it to KEV on 1 July 2026. **CVE-2026-32201** is an **improper input validation** issue that enables spoofing over a network and was catalogued back in April 2026. Chained together, the flaws give an intruder a route from network reachability toward remote code execution on the SharePoint host.\n\n## Post-exploitation and mitigation\n\nAccording to CISA, the exploitation goes beyond a single break-in: after establishing remote code execution, threat actors have been observed **stealing Internet Information Services (IIS) machine keys** and abusing **deserialization** techniques to gain persistence and deploy malware — the same playbook that made earlier SharePoint mass-exploitation campaigns so damaging, because stolen machine keys let attackers forge trusted payloads and survive a simple reboot or patch. For organizations that cannot patch immediately, CISA recommends enabling the **Antimalware Scan Interface (AMSI) in Full Mode** on SharePoint servers so that POST request bodies are scanned before SharePoint processes them, intercepting malicious payloads in flight. With exploitation confirmed in the wild and no public attribution to a named actor at the time of disclosure, the situation remained **ongoing** and defenders were urged not to wait for a maintenance window.",
+      "timeline": [
+        {
+          "date": "2026-07-14",
+          "event": "Microsoft's July 2026 Patch Tuesday ships fixes for CVE-2026-56164, an unauthenticated SharePoint privilege-escalation flaw, as part of a record 622-CVE release."
+        },
+        {
+          "date": "2026-07-14",
+          "event": "CISA adds CVE-2026-56164 to its Known Exploited Vulnerabilities catalog and publishes a hardening alert confirming active exploitation of three SharePoint flaws, setting a 17 July remediation deadline for federal civilian agencies."
+        },
+        {
+          "date": "2026-07-15",
+          "event": "Security vendors and CISA warn that post-exploitation activity includes theft of IIS machine keys and deserialization abuse to gain persistence and deploy malware on compromised servers."
+        }
+      ]
+    },
+    "fr": {
+      "title": "La CISA alerte sur des failles activement exploitées de SharePoint Server sur site (CVE-2026-56164, CVE-2026-45659, CVE-2026-32201)",
+      "summary": "La CISA a publié une alerte urgente après avoir confirmé que des attaquants enchaînaient trois vulnérabilités de Microsoft SharePoint Server déployé sur site — dont une faille d'authentification manquante que la base nationale des vulnérabilités américaine juge critique — pour parvenir à l'exécution de code à distance, voler des clés machine IIS et déployer des logiciels malveillants.",
+      "body": "Le **14 juillet 2026**, l'agence américaine de cybersécurité **CISA** a publié une alerte urgente avertissant que des attaquants **exploitaient activement** trois vulnérabilités de **Microsoft SharePoint Server déployé sur site** pour s'introduire dans des instances exposées sur Internet. La CISA a précisé que ces failles — **CVE-2026-56164**, **CVE-2026-45659** et **CVE-2026-32201** — étaient utilisées pour obtenir un accès non autorisé aux instances SharePoint des versions sur site **Subscription Edition**, **2019** et **2016**, et a exhorté les administrateurs à corriger ou durcir leurs serveurs sans délai.\n\nLa plus grave des trois, **CVE-2026-56164**, est une faille d'**authentification manquante** (CWE-306) qui permet à un attaquant **distant et non authentifié** d'élever ses privilèges sur le réseau sans aucune interaction utilisateur. Microsoft l'a notée à un modeste **CVSS 5.3**, une évaluation largement critiquée par la communauté de la sécurité ; la **base nationale des vulnérabilités (NVD) américaine l'a de son côté notée 9.8 — critique**. Microsoft a diffusé un correctif dans son **Patch Tuesday de juillet 2026**, une livraison record couvrant 622 CVE, et la CISA a ajouté la faille à son catalogue des **vulnérabilités activement exploitées (KEV)** le jour même, laissant aux **agences fédérales civiles** jusqu'au **17 juillet 2026** pour corriger, au titre de la directive opérationnelle contraignante 26-04.\n\n## Les trois failles\n\nLes deux autres vulnérabilités avaient déjà été signalées. **CVE-2026-45659** est une faille de **désérialisation de données non fiables** (CVSS 8.8) qui permet à un attaquant authentifié d'exécuter du code arbitraire sur un serveur vulnérable ; la CISA l'a ajoutée au catalogue KEV le 1er juillet 2026. **CVE-2026-32201** est un défaut de **validation d'entrée** qui autorise une usurpation sur le réseau et a été catalogué dès avril 2026. Enchaînées, ces failles offrent à un intrus un chemin allant de l'accessibilité réseau jusqu'à l'exécution de code à distance sur l'hôte SharePoint.\n\n## Post-exploitation et mesures d'atténuation\n\nSelon la CISA, l'exploitation ne se limite pas à une simple intrusion : après avoir obtenu l'exécution de code à distance, les attaquants ont été observés en train de **voler les clés machine des services Internet (IIS)** et d'abuser des techniques de **désérialisation** pour établir la persistance et déployer des logiciels malveillants — le même mode opératoire qui avait rendu si dévastatrices les précédentes campagnes d'exploitation massive de SharePoint, car les clés machine dérobées permettent aux attaquants de forger des charges de confiance et de survivre à un simple redémarrage ou à un correctif. Pour les organisations qui ne peuvent pas corriger immédiatement, la CISA recommande d'activer l'**interface d'analyse antimalware (AMSI) en mode complet** sur les serveurs SharePoint afin que le corps des requêtes POST soit analysé avant leur traitement, interceptant les charges malveillantes en vol. L'exploitation étant confirmée et aucune attribution publique à un acteur nommé n'ayant été établie au moment de la divulgation, la situation restait **en cours** et les défenseurs étaient invités à ne pas attendre une fenêtre de maintenance.",
+      "timeline": [
+        {
+          "date": "2026-07-14",
+          "event": "Le Patch Tuesday de juillet 2026 de Microsoft corrige CVE-2026-56164, une faille d'élévation de privilèges non authentifiée de SharePoint, dans le cadre d'une diffusion record de 622 CVE."
+        },
+        {
+          "date": "2026-07-14",
+          "event": "La CISA ajoute CVE-2026-56164 à son catalogue des vulnérabilités activement exploitées et publie une alerte confirmant l'exploitation active de trois failles SharePoint, fixant au 17 juillet l'échéance de correction pour les agences fédérales civiles."
+        },
+        {
+          "date": "2026-07-15",
+          "event": "Des éditeurs de sécurité et la CISA avertissent que l'activité post-exploitation comprend le vol de clés machine IIS et l'abus de la désérialisation pour établir la persistance et déployer des logiciels malveillants sur les serveurs compromis."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-07-14T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:21.297Z",
+  "updatedAt": "2026-11-30T21:00:57.324Z"
 }

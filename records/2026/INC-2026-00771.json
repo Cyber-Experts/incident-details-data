@@ -1,142 +1,103 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00771",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00771",
   "state": "published",
-  "lang": "en",
-  "title": "OVHcloud CLI releases backdoored on GitHub to spread an infostealer",
-  "summary": "French cloud provider OVHcloud said attackers hijacked a developer's GitHub account to plant an information stealer in five releases of its open-source command-line tool.",
-  "dates": {
-    "disclosed": "2026-10-19",
-    "occurred": "2026-03-05",
-    "confirmed": null,
-    "published": "2026-10-19T12:00:00.000Z",
-    "updated": "2026-11-30T21:01:02.971Z"
+  "source": {
+    "key": "cb:ovhcloud-2026-10-19",
+    "hash": "138c98a3fdd1877d45cd0a7d1e67aea0f7c99e7f2b4f73ef52dc9281d728e4bd"
   },
-  "claim": null,
+  "disclosedOn": "2026-10-19",
+  "occurredOn": "2026-03-05",
   "classification": {
-    "vector": "supply-chain",
-    "impact": "unknown",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "vector": "supply-chain",
     "responseStatus": "contained"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.3,
-    "base": 1.4,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 1.4,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "SEC",
-        "severity": 2
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:L/OS:2/SB:N/SS:0/H:O-SEC2/AS:R/AC:U"
-  },
-  "harm": {
-    "data": null,
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "tags": [
+    "technology",
+    "supply-chain",
+    "ovhcloud",
+    "github",
+    "infostealer",
+    "open-source",
+    "france"
+  ],
+  "rated": "PB:U/PS:U/OB:L/OS:2/SB:N/SS:0/H:O-SEC2",
   "victim": {
-    "id": "ORG-03503",
     "name": "OVHcloud",
-    "slug": "ovhcloud",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "FR"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00277",
-      "name": "GlassWorm",
-      "slug": "glassworm"
+    "hq": {
+      "lat": 50.6942,
+      "lng": 3.1746,
+      "city": "Roubaix"
     }
+  },
+  "actorNames": [
+    "GlassWorm"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "parties": [
     {
-      "date": "2026-03-05",
-      "event": "Researchers later date a scripted history rewrite in the repository, suggesting the GitHub account had been compromised for months."
+      "role": "victim",
+      "ref": "ORG-03503",
+      "name": "OVHcloud"
     },
     {
-      "date": "2026-10-19",
-      "event": "A backdoored CLI release appears at 14:47 and is pulled at 16:21 after a customer reports it."
-    },
-    {
-      "date": "2026-10-20",
-      "event": "OVHcloud confirms the compromise, enables GitHub release immutability, and considers the incident resolved."
+      "role": "actor",
+      "ref": "ACT-00277",
+      "name": "GlassWorm"
     }
-  ],
-  "references": [
-    "https://www.bleepingcomputer.com/news/security/ovhcloud-cli-releases-backdoored-on-github-to-steal-developer-secrets/"
   ],
   "crosswalk": {
     "cyberbreaches": "ovhcloud-2026-10-19"
   },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "references": [
+    "https://www.bleepingcomputer.com/news/security/ovhcloud-cli-releases-backdoored-on-github-to-steal-developer-secrets/"
+  ],
+  "texts": {
+    "en": {
+      "title": "OVHcloud CLI releases backdoored on GitHub to spread an infostealer",
+      "summary": "French cloud provider OVHcloud said attackers hijacked a developer's GitHub account to plant an information stealer in five releases of its open-source command-line tool.",
+      "body": "On **19 October 2026**, **OVHcloud** — the French cloud and hosting provider — found that releases of its open-source **command-line interface (CLI)** on GitHub had been tampered with to distribute information-stealing malware. A booby-trapped build appeared at **14:47** and was pulled at **16:21** after a customer flagged it, but anyone who downloaded and ran an affected binary in that window should treat every secret on the machine as compromised.\n\nAccording to OVHcloud's chairman Octave Klaba, the compromised versions were **v0.11.0, v0.12.0, v0.13.0, v0.14.0 and v0.15.0**; version 0.10.0 and the subsequent 0.16.0 release were reported clean. The malicious binaries targeted macOS (Intel and ARM), Linux (x86_64 and ARM64) and Windows x86-64, while source builds and Docker images were not affected.\n\n## How the releases were tampered with\n\nAttackers hijacked a developer's GitHub account to reach the repository and modify existing releases. OVHcloud said GitHub's release-immutability setting had been disabled, so a sufficiently privileged account could overwrite published releases without passing the project's CI/CD checks; Klaba stressed that the CI/CD pipelines themselves were not affected and that the attacker had uploaded malware-infected packages built locally. Researchers who analysed the repository said the account appeared to have been compromised for more than half a year, pointing to a scripted history rewrite dated **5 March 2026**.\n\nThe implanted code used a hidden `preinstall.js` loader that decoded to a second stage retrieving its instructions from a Solana blockchain memo \"dead drop,\" with the aim of harvesting secrets from disk. Researchers at OpenSourceMalware linked the operation to **GlassWorm**, a campaign active since late 2025 against the VS Code marketplace, OpenVSX, GitHub and npm, noting that the associated cryptocurrency wallet is a known GlassWorm indicator.\n\n## Response\n\nOVHcloud re-enabled GitHub's release-immutability feature and said it considered the incident resolved. It urged anyone who had downloaded a compromised package to clean up the affected system and revoke all secrets that may have been exposed. The episode is a reminder that a trusted vendor's distribution channel — not only the code it ships — is part of the software supply chain, and that an account takeover can turn a routine CLI update into a credential-harvesting foothold on developers' machines.",
+      "timeline": [
+        {
+          "date": "2026-03-05",
+          "event": "Researchers later date a scripted history rewrite in the repository, suggesting the GitHub account had been compromised for months."
+        },
+        {
+          "date": "2026-10-19",
+          "event": "A backdoored CLI release appears at 14:47 and is pulled at 16:21 after a customer reports it."
+        },
+        {
+          "date": "2026-10-20",
+          "event": "OVHcloud confirms the compromise, enables GitHub release immutability, and considers the incident resolved."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Des versions du CLI d'OVHcloud piégées sur GitHub pour diffuser un infostealer",
+      "summary": "Le fournisseur français OVHcloud a indiqué que des attaquants avaient détourné le compte GitHub d'un développeur pour implanter un voleur d'informations dans cinq versions de son CLI open source.",
+      "body": "Le **19 octobre 2026**, **OVHcloud** — le fournisseur français de cloud et d'hébergement — a découvert que des versions de son **interface en ligne de commande (CLI)** open source hébergées sur GitHub avaient été altérées pour diffuser un logiciel voleur d'informations. Une version piégée est apparue à **14h47** et a été retirée à **16h21** après le signalement d'un client, mais quiconque a téléchargé et exécuté un binaire concerné pendant ce laps de temps doit considérer comme compromis tous les secrets présents sur la machine.\n\nSelon Octave Klaba, président d'OVHcloud, les versions compromises étaient **v0.11.0, v0.12.0, v0.13.0, v0.14.0 et v0.15.0** ; la version 0.10.0 et la version suivante, 0.16.0, ont été jugées saines. Les binaires malveillants visaient macOS (Intel et ARM), Linux (x86_64 et ARM64) et Windows x86-64, tandis que les compilations depuis les sources et les images Docker n'étaient pas concernées.\n\n## Comment les versions ont été altérées\n\nLes attaquants ont détourné le compte GitHub d'un développeur pour atteindre le dépôt et modifier des versions existantes. OVHcloud a indiqué que le paramètre d'immuabilité des versions de GitHub avait été désactivé, de sorte qu'un compte suffisamment privilégié pouvait écraser des versions publiées sans passer par les contrôles CI/CD du projet ; Klaba a souligné que les pipelines CI/CD eux-mêmes n'avaient pas été affectés et que l'attaquant avait téléversé des paquets infectés compilés localement. Les chercheurs ayant analysé le dépôt ont estimé que le compte semblait compromis depuis plus de six mois, en s'appuyant sur une réécriture scriptée de l'historique datée du **5 mars 2026**.\n\nLe code implanté utilisait un chargeur `preinstall.js` caché qui décodait une seconde charge récupérant ses instructions via une « boîte morte » dans un mémo de la blockchain Solana, dans le but de récupérer des secrets sur le disque. Les chercheurs d'OpenSourceMalware ont rattaché l'opération à **GlassWorm**, une campagne active depuis la fin 2025 contre la place de marché VS Code, OpenVSX, GitHub et npm, en notant que le portefeuille de cryptomonnaie associé est un indicateur connu de GlassWorm.\n\n## Réponse\n\nOVHcloud a réactivé la fonction d'immuabilité des versions de GitHub et a déclaré considérer l'incident comme résolu. L'entreprise a exhorté toute personne ayant téléchargé un paquet compromis à nettoyer le système concerné et à révoquer tous les secrets susceptibles d'avoir été exposés. L'épisode rappelle que le canal de distribution d'un fournisseur de confiance — et pas seulement le code qu'il livre — fait partie de la chaîne d'approvisionnement logicielle, et qu'une prise de contrôle de compte peut transformer une simple mise à jour de CLI en point d'ancrage de collecte d'identifiants sur les machines des développeurs.",
+      "timeline": [
+        {
+          "date": "2026-03-05",
+          "event": "Les chercheurs dateront plus tard une réécriture scriptée de l'historique du dépôt, suggérant que le compte GitHub était compromis depuis des mois."
+        },
+        {
+          "date": "2026-10-19",
+          "event": "Une version piégée du CLI apparaît à 14h47 et est retirée à 16h21 après le signalement d'un client."
+        },
+        {
+          "date": "2026-10-20",
+          "event": "OVHcloud confirme la compromission, active l'immuabilité des versions sur GitHub et considère l'incident comme résolu."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-10-19T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:25.115Z",
+  "updatedAt": "2026-11-30T21:01:02.971Z"
 }

@@ -1,160 +1,117 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2025-01507",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2025-01507",
   "state": "published",
-  "lang": "en",
-  "title": "C&M Software Pix heist (Brazil, 2025)",
-  "summary": "A junior developer at C&M Software — a Central Bank-authorized provider of Pix instant-payment connectivity — was paid roughly R$5,000 to hand over credentials. Attackers used the access to drain approximately R$800 million ($148 million) from reserve accounts at six Brazilian financial institutions in 2.5 hours.",
-  "dates": {
-    "disclosed": "2025-06-30",
-    "occurred": "2025-06-01",
-    "confirmed": null,
-    "published": "2025-06-30T12:00:00.000Z",
-    "updated": "2026-11-28T10:30:48.911Z"
+  "source": {
+    "key": "cb:cm-software-pix-2025",
+    "hash": "c4bdd0168965a73e10aa1acb4a5ffad6c8a8c828c5861225f5b2f0325860805d"
   },
-  "claim": null,
+  "disclosedOn": "2025-06-30",
+  "occurredOn": "2025-06-01",
   "classification": {
-    "vector": "social-engineering",
-    "impact": "financial-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "impact": "financial-theft",
+    "vector": "social-engineering",
     "responseStatus": "contained"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 4.4,
-    "base": 4.9,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 2,
-      "society": 3.6
-    },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "PRO",
-        "severity": 2
-      },
-      {
-        "party": "organisations",
-        "kind": "SEC",
-        "severity": 2
-      },
-      {
-        "party": "society",
-        "kind": "FUN",
-        "severity": 2
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U",
-      "CO": "8"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:M/OS:2/SB:H/SS:2/H:O-PRO2+O-SEC2+S-FUN2/AS:R/AC:U/CO:8"
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "tags": [
+    "social-engineering",
+    "insider-recruited",
+    "fintech",
+    "pix",
+    "brazil",
+    "instant-payments"
+  ],
+  "figures": {
+    "lossUsd": 148000000
   },
-  "harm": {
-    "data": null,
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "rated": "PB:U/PS:U/OB:M/OS:2/SB:H/SS:2/H:O-PRO2+O-SEC2+S-FUN2",
   "victim": {
-    "id": "ORG-02640",
     "name": "C&M Software",
-    "slug": "c-and-m-software",
-    "sectors": [
-      "finance"
-    ],
-    "naics": [
-      "52"
-    ],
-    "countries": [
-      "BR"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": -23.5505,
+      "lng": -46.6333,
+      "city": "São Paulo, Brazil"
+    }
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": 148000000,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "parties": [
     {
-      "date": "2025-06",
-      "event": "A criminal group identifies and approaches a junior developer at C&M Software in a bar; the developer agrees to sell login credentials for approximately R$5,000."
-    },
-    {
-      "date": "2025-06-30",
-      "event": "Attackers run commands inside C&M Software to enable remote access; hundreds of fraudulent Pix transactions are launched over roughly 2.5 hours, draining ~R$800 million ($148M) from reserve accounts at six financial institutions."
-    },
-    {
-      "date": "2025-07-01",
-      "event": "Brazil's Central Bank suspends C&M Software's connection to the Brazilian Payment System (SPB), halting Pix operations through its platform across all client institutions."
-    },
-    {
-      "date": "2025-07",
-      "event": "Investigators trace approximately R$160 million laundered through cryptocurrency exchanges; rapid coordination recovers a portion of the stolen funds."
-    },
-    {
-      "date": "2025-Q3",
-      "event": "Brazilian federal authorities arrest several members of the criminal group, identifying it as a domestic operation of at least five individuals with deep SPB expertise."
+      "role": "victim",
+      "ref": "ORG-02640",
+      "name": "C&M Software"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "cm-software-pix-2025"
+  },
   "references": [
     "https://blog.lacnic.net/en/the-perfect-storm-the-largest-cyberattack-on-brazils-financial-system/",
     "https://www.bankinfosecurity.com/hackers-grab-130m-using-brazils-real-time-payment-system-a-29352",
     "https://segura.security/post/cyberattack-on-brazils-payment-system-technical-analysis-timeline-risks-and-mitigation/",
     "https://www.globalgovernmentfinance.com/brazil-central-bank-financial-system-security-pix-cyberhacks/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "cm-software-pix-2025"
-  },
-  "veris": {
-    "action": [
-      "social"
-    ],
-    "attribute": [
-      "integrity"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "C&M Software Pix heist (Brazil, 2025)",
+      "summary": "A junior developer at C&M Software — a Central Bank-authorized provider of Pix instant-payment connectivity — was paid roughly R$5,000 to hand over credentials. Attackers used the access to drain approximately R$800 million ($148 million) from reserve accounts at six Brazilian financial institutions in 2.5 hours.",
+      "body": "In June 2025, **C&M Software (CMSW)** — a São Paulo–based provider authorised by Brazil's Central Bank to connect smaller banks and fintechs to the **Pix** instant-payment system — was breached in what is now the largest financial-system cyberattack in Brazilian history. Over the course of about **2.5 hours**, attackers drained nearly **R$800 million** (~$148 million USD) from reserve accounts at **six financial institutions**.\n\n## What happened\n\nThe intrusion did not begin with a zero-day. It began in a bar: members of a Brazilian criminal group **approached a junior developer at C&M Software in person** and paid him roughly **R$5,000** (~$1,000 USD) to sell his login credentials. He also agreed to run a small set of commands inside C&M's systems to enable persistent remote access for the attackers.\n\nWith that foothold, on **30 June 2025** the criminals launched hundreds of fraudulent Pix transactions targeting the **reserve accounts** that C&M-connected banks hold at the Central Bank — the highest-trust accounts in the Brazilian payment system. They moved the funds, on the order of **R$800 million**, through a fast-moving chain of receiving accounts and into cryptocurrency.\n\nBrazil's Central Bank responded by **suspending C&M Software's connection to the SPB** the next day, halting Pix through its platform for every downstream institution.\n\n## Impact\n\n- **~R$800 million ($148M)** moved from reserve accounts at six financial institutions in 2.5 hours.\n- Approximately **R$160 million** recovered through rapid coordination with cryptocurrency exchanges.\n- C&M Software's SPB connectivity suspended, breaking Pix availability for every client that depended on it.\n- Several arrests of Brazilian nationals; the operation was assessed as a domestic criminal group with at least five members who had deep, professional-grade knowledge of the Brazilian Payment System.\n\n## Why it matters\n\nThe fastest payment systems in the world — Pix, India's UPI, Europe's instant SEPA — are designed to settle in **seconds**. That same speed compresses an attacker's heist window from days to minutes. C&M Software shows the other consequence: the security of a national payment rail depends not just on the central bank's own systems, but on **every connectivity vendor in the chain**, including the one whose junior developer can be turned for R$5,000.",
+      "timeline": [
+        {
+          "date": "2025-06",
+          "event": "A criminal group identifies and approaches a junior developer at C&M Software in a bar; the developer agrees to sell login credentials for approximately R$5,000."
+        },
+        {
+          "date": "2025-06-30",
+          "event": "Attackers run commands inside C&M Software to enable remote access; hundreds of fraudulent Pix transactions are launched over roughly 2.5 hours, draining ~R$800 million ($148M) from reserve accounts at six financial institutions."
+        },
+        {
+          "date": "2025-07-01",
+          "event": "Brazil's Central Bank suspends C&M Software's connection to the Brazilian Payment System (SPB), halting Pix operations through its platform across all client institutions."
+        },
+        {
+          "date": "2025-07",
+          "event": "Investigators trace approximately R$160 million laundered through cryptocurrency exchanges; rapid coordination recovers a portion of the stolen funds."
+        },
+        {
+          "date": "2025-Q3",
+          "event": "Brazilian federal authorities arrest several members of the criminal group, identifying it as a domestic operation of at least five individuals with deep SPB expertise."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Braquage Pix chez C&M Software (Brésil, 2025)",
+      "summary": "Un développeur junior chez C&M Software — fournisseur autorisé par la Banque centrale pour la connectivité au système de paiement instantané Pix — a été payé environ 5 000 R$ pour livrer ses identifiants. Les attaquants ont utilisé cet accès pour vider environ 800 millions de R$ (148 millions de dollars) des comptes de réserve de six institutions financières brésiliennes en 2,5 heures.",
+      "body": "En juin 2025, **C&M Software (CMSW)** — un fournisseur basé à São Paulo, autorisé par la Banque centrale du Brésil à connecter les banques de moindre taille et les fintechs au système de paiement instantané **Pix** — a été compromis dans ce qui est désormais la plus grande cyberattaque contre le système financier de l'histoire brésilienne. En l'espace d'environ **2,5 heures**, les attaquants ont vidé près de **800 millions de R$** (~148 millions de dollars) des comptes de réserve de **six institutions financières**.\n\n## Ce qui s'est passé\n\nL'intrusion n'a pas commencé par une faille zero-day. Elle a commencé dans un bar : des membres d'un groupe criminel brésilien **ont approché en personne un développeur junior de C&M Software** et lui ont versé environ **5 000 R$** (~1 000 $) pour qu'il vende ses identifiants de connexion. Il a également accepté d'exécuter une petite série de commandes dans les systèmes de C&M pour permettre un accès distant persistant aux attaquants.\n\nAvec ce point d'ancrage, le **30 juin 2025**, les criminels ont lancé des centaines de transactions Pix frauduleuses visant les **comptes de réserve** que les banques connectées à C&M détiennent à la Banque centrale — les comptes les plus sensibles du système de paiement brésilien. Ils ont déplacé les fonds, de l'ordre de **800 millions de R$**, à travers une chaîne rapide de comptes récepteurs jusque dans la cryptomonnaie.\n\nLa Banque centrale du Brésil a répondu en **suspendant la connexion de C&M Software au SPB** le lendemain, interrompant Pix via sa plateforme pour toutes les institutions en aval.\n\n## Impact\n\n- **~800 millions de R$ (148 M$)** déplacés des comptes de réserve de six institutions financières en 2,5 heures.\n- Environ **160 millions de R$** récupérés grâce à une coordination rapide avec les plateformes d'échange de cryptomonnaies.\n- Connectivité SPB de C&M Software suspendue, interrompant la disponibilité de Pix pour tous les clients qui en dépendaient.\n- Plusieurs arrestations de ressortissants brésiliens ; l'opération a été évaluée comme étant celle d'un groupe criminel domestique d'au moins cinq membres disposant d'une connaissance approfondie et professionnelle du Système de paiement brésilien.\n\n## Pourquoi c'est important\n\nLes systèmes de paiement les plus rapides du monde — Pix, l'UPI indien, le SEPA instantané européen — sont conçus pour se régler en **secondes**. Cette même rapidité comprime la fenêtre de braquage d'un attaquant de jours à minutes. C&M Software illustre l'autre conséquence : la sécurité d'un rail de paiement national dépend non seulement des systèmes de la banque centrale, mais aussi de **chaque fournisseur de connectivité de la chaîne**, y compris celui dont le développeur junior peut être retourné pour 5 000 R$.",
+      "timeline": [
+        {
+          "date": "2025-06",
+          "event": "Un groupe criminel identifie et approche un développeur junior de C&M Software dans un bar ; le développeur accepte de vendre ses identifiants de connexion pour environ 5 000 R$."
+        },
+        {
+          "date": "2025-06-30",
+          "event": "Les attaquants exécutent des commandes au sein de C&M Software pour activer un accès distant ; des centaines de transactions Pix frauduleuses sont lancées en environ 2,5 heures, vidant ~800 millions de R$ (148 M$) des comptes de réserve de six institutions financières."
+        },
+        {
+          "date": "2025-07-01",
+          "event": "La Banque centrale du Brésil suspend la connexion de C&M Software au Système de paiement brésilien (SPB), interrompant les opérations Pix via sa plateforme pour toutes les institutions clientes."
+        },
+        {
+          "date": "2025-07",
+          "event": "Les enquêteurs retracent environ 160 millions de R$ blanchis via des plateformes d'échange de cryptomonnaies ; une coordination rapide permet de récupérer une partie des fonds volés."
+        },
+        {
+          "date": "2025-Q3",
+          "event": "Les autorités fédérales brésiliennes arrêtent plusieurs membres du groupe criminel, l'identifiant comme une opération domestique d'au moins cinq personnes disposant d'une expertise approfondie du SPB."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2025-06-30T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:57.947Z",
+  "updatedAt": "2026-11-28T10:30:48.911Z"
 }

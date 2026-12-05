@@ -1,159 +1,120 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2021-00073",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2021-00073",
   "state": "published",
-  "lang": "en",
-  "title": "CNT Ecuador RansomEXX attack",
-  "summary": "The RansomEXX gang hit Ecuador's state-run telecom CNT, disrupting its payment portal and call centers and claiming to have stolen more than 190 GB of corporate and customer data.",
-  "dates": {
-    "disclosed": "2021-07-16",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2021-07-16T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:07.723Z"
+  "source": {
+    "key": "cb:cnt-ecuador-2021",
+    "hash": "e41e4b1947ce5d0bf5bb2701322f653b5e85dd63927c6b007cb58568b0a952ad"
   },
-  "claim": null,
+  "disclosedOn": "2021-07-16",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "criminal",
-    "responseStatus": "resolved"
+    "responseStatus": "resolved",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.1,
-    "base": 1.2,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:1/OB:L/OS:U/SB:U/SS:U/H:P-PRI1/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "EC"
+  ],
+  "tags": [
+    "ransomware",
+    "ransomexx",
+    "telecom",
+    "data-extortion",
+    "state-owned"
+  ],
   "victim": {
-    "id": "ORG-00779",
     "name": "Corporación Nacional de Telecomunicaciones",
-    "slug": "corporacion-nacional-de-telecomunicaciones",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "EC"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": -0.1865,
+      "lng": -78.4805,
+      "city": "Quito, Ecuador"
+    }
   },
-  "actors": [
+  "actorNames": [
+    "RansomEXX"
+  ],
+  "parties": [
     {
-      "id": "ACT-00108",
-      "name": "RansomEXX",
-      "slug": "ransomexx",
-      "aliases": [
-        "Defray777"
-      ]
+      "role": "victim",
+      "ref": "ORG-00779",
+      "name": "Corporación Nacional de Telecomunicaciones"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00108",
+      "name": "RansomEXX"
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "cnt-ecuador-2021"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2021-07-16",
-      "event": "CNT EP files a complaint with the State Attorney General's Office for an 'attack on computer systems.'"
-    },
-    {
-      "date": "2021-07-16",
-      "event": "The attack disrupts CNT's payment portal and customer-support/contact-center operations."
-    },
-    {
-      "date": "2021-07-17",
-      "event": "BleepingComputer reports the attack was carried out by the RansomEXX ransomware operation."
-    },
-    {
-      "date": "2021-07-17",
-      "event": "RansomEXX's leak site warns CNT that 190 GB+ of stolen files will be published unless the company makes contact."
-    },
-    {
-      "date": "2021-07-19",
-      "event": "CNT states that core services (calls, internet, TV) continue normally and that corporate and customer data are 'duly protected.'"
-    }
-  ],
   "references": [
     "https://www.bleepingcomputer.com/news/security/ecuadors-state-run-cnt-telco-hit-by-ransomexx-ransomware/",
     "https://heimdalsecurity.com/blog/ransomexx-ransomware-impacts-ecuadors-corporacion-nacional-de-telecomunicaciones-cnt/",
     "https://www.ehackingnews.com/2021/07/ransomexx-ransomware-hits-ecuadors.html",
     "https://latesthackingnews.com/2021/07/20/ecuador-telecom-giant-cnt-suffered-cyber-attack-ransomware-suspected/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "cnt-ecuador-2021"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "CNT Ecuador RansomEXX attack",
+      "summary": "The RansomEXX gang hit Ecuador's state-run telecom CNT, disrupting its payment portal and call centers and claiming to have stolen more than 190 GB of corporate and customer data.",
+      "body": "In **mid-July 2021**, Ecuador's state-owned telecommunications carrier **Corporación Nacional de Telecomunicaciones (CNT EP)** was struck by the **RansomEXX** ransomware gang, disrupting customer-facing systems and triggering a high-profile data-extortion threat.\n\n## What happened\n\nOn **16 July 2021**, CNT filed a formal complaint with Ecuador's **State Attorney General's Office**, describing the event as an \"attack on computer systems.\" While the company avoided the word \"ransomware,\" **BleepingComputer** reported — based on a hidden link to the attackers' data-leak site — that the intrusion was the work of **RansomEXX**, a gang that had previously hit Brazil's government networks, the Texas Department of Transportation, Konica Minolta, and Tyler Technologies.\n\nThe RansomEXX leak page carried a stark warning: *\"Your time is LIMITED! We have downloaded 190GB+ of your files and we are ready to publish it.\"* The attackers posted screenshots of **contact lists, contracts, and support logs** to substantiate the claim.\n\n## Impact\n\n- CNT's **online payment portal** and **call-center / customer-support operations** were disrupted.\n- The company stated that **core services — fixed-line phone, mobile, satellite TV, and internet — continued operating normally**.\n- CNT assured customers that services would **not be suspended for non-payment** during the disruption.\n- The company publicly maintained that **corporate and customer data were \"duly protected,\"** a claim the leaked screenshots appeared to contradict.\n\n## About RansomEXX\n\nRansomEXX began life as **Defray** in 2018 and rebranded in mid-2020, adopting the **double-extortion** model: encrypting victims' systems while also exfiltrating data and threatening to publish it. The group operated both Windows and Linux encryptors and specialized in large enterprise and government targets — making a national telecom like CNT a characteristic victim.\n\n## Why it matters\n\nThe CNT attack was one of a **cluster of major ransomware incidents in Ecuador in 2021** — alongside the Banco Pichincha attack months later — that exposed the **vulnerability of the country's critical infrastructure operators**. As a state-owned carrier serving millions of subscribers, CNT's compromise raised concerns about the security of essential national communications. The episode also illustrated the now-standard tension between **a victim's public reassurances** (\"data is protected\") and **the attackers' published proof of theft**, a dynamic that has come to define double-extortion ransomware across Latin America.",
+      "timeline": [
+        {
+          "date": "2021-07-16",
+          "event": "CNT EP files a complaint with the State Attorney General's Office for an 'attack on computer systems.'"
+        },
+        {
+          "date": "2021-07-16",
+          "event": "The attack disrupts CNT's payment portal and customer-support/contact-center operations."
+        },
+        {
+          "date": "2021-07-17",
+          "event": "BleepingComputer reports the attack was carried out by the RansomEXX ransomware operation."
+        },
+        {
+          "date": "2021-07-17",
+          "event": "RansomEXX's leak site warns CNT that 190 GB+ of stolen files will be published unless the company makes contact."
+        },
+        {
+          "date": "2021-07-19",
+          "event": "CNT states that core services (calls, internet, TV) continue normally and that corporate and customer data are 'duly protected.'"
+        }
+      ]
+    },
+    "fr": {
+      "title": "Attaque RansomEXX contre CNT en Équateur",
+      "summary": "Le gang RansomEXX a frappé l'opérateur télécom public équatorien CNT, perturbant son portail de paiement et ses centres d'appels et revendiquant le vol de plus de 190 Go de données d'entreprise et de clients.",
+      "body": "À la **mi-juillet 2021**, l'opérateur de télécommunications public équatorien **Corporación Nacional de Telecomunicaciones (CNT EP)** a été frappé par le gang de rançongiciel **RansomEXX**, perturbant les systèmes destinés aux clients et déclenchant une menace de divulgation très médiatisée.\n\n## Ce qui s'est passé\n\nLe **16 juillet 2021**, CNT a déposé une plainte formelle auprès du **parquet général de l'État** équatorien, qualifiant l'événement d'« attaque contre des systèmes informatiques ». Bien que l'entreprise ait évité le mot « rançongiciel », **BleepingComputer** a rapporté — sur la base d'un lien caché vers le site de fuite des attaquants — que l'intrusion était l'œuvre de **RansomEXX**, un gang ayant déjà visé les réseaux gouvernementaux du Brésil, le Texas Department of Transportation, Konica Minolta et Tyler Technologies.\n\nLa page de fuite de RansomEXX comportait un avertissement sans détour : *« Votre temps est LIMITÉ ! Nous avons téléchargé plus de 190 Go de vos fichiers et nous sommes prêts à les publier. »* Les attaquants ont publié des captures d'écran de **listes de contacts, de contrats et de journaux de support** pour étayer leur revendication.\n\n## Conséquences\n\n- Le **portail de paiement en ligne** de CNT et les **opérations de son service client / centres d'appels** ont été perturbés.\n- L'entreprise a déclaré que **les services essentiels — téléphonie fixe, mobile, télévision par satellite et internet — continuaient de fonctionner normalement**.\n- CNT a assuré à ses clients que les services **ne seraient pas suspendus pour défaut de paiement** durant la perturbation.\n- L'entreprise a maintenu publiquement que **les données d'entreprise et des clients étaient « dûment protégées »**, affirmation que les captures d'écran divulguées semblaient contredire.\n\n## À propos de RansomEXX\n\nRansomEXX a débuté sous le nom de **Defray** en 2018 puis s'est rebaptisé mi-2020, adoptant le modèle de **double extorsion** : chiffrer les systèmes des victimes tout en exfiltrant des données et en menaçant de les publier. Le groupe exploitait des chiffreurs Windows et Linux et se spécialisait dans les grandes entreprises et cibles gouvernementales — faisant d'un opérateur télécom national comme CNT une victime caractéristique.\n\n## Pourquoi c'est important\n\nL'attaque contre CNT fait partie d'une **série d'incidents majeurs de rançongiciel en Équateur en 2021** — aux côtés de l'attaque contre Banco Pichincha quelques mois plus tard — qui ont exposé la **vulnérabilité des opérateurs d'infrastructures critiques du pays**. En tant qu'opérateur public desservant des millions d'abonnés, la compromission de CNT a soulevé des inquiétudes quant à la sécurité des communications nationales essentielles. L'épisode a aussi illustré la tension désormais classique entre **les assurances publiques de la victime** (« les données sont protégées ») et **les preuves de vol publiées par les attaquants**, dynamique qui caractérise désormais les rançongiciels à double extorsion en Amérique latine.",
+      "timeline": [
+        {
+          "date": "2021-07-16",
+          "event": "CNT EP dépose une plainte auprès du parquet général de l'État pour une « attaque contre des systèmes informatiques »."
+        },
+        {
+          "date": "2021-07-16",
+          "event": "L'attaque perturbe le portail de paiement de CNT et les opérations de son service client et de ses centres d'appels."
+        },
+        {
+          "date": "2021-07-17",
+          "event": "BleepingComputer rapporte que l'attaque a été menée par l'opération de rançongiciel RansomEXX."
+        },
+        {
+          "date": "2021-07-17",
+          "event": "Le site de fuite de RansomEXX avertit CNT que plus de 190 Go de fichiers volés seront publiés si l'entreprise ne prend pas contact."
+        },
+        {
+          "date": "2021-07-19",
+          "event": "CNT déclare que les services essentiels (appels, internet, télévision) fonctionnent normalement et que les données d'entreprise et clients sont « dûment protégées »."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2021-07-16T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:06.950Z",
+  "updatedAt": "2026-11-30T20:59:07.723Z"
 }

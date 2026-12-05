@@ -1,140 +1,56 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00675",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00675",
   "state": "published",
-  "lang": "en",
-  "title": "VMware vCenter Syslog flaw exploited at scale and by ransomware (CVE-2026-59310)",
-  "summary": "Attackers began exploiting CVE-2026-59310, a critical unauthenticated remote code execution flaw in the VMware vCenter Syslog server, days after Broadcom patched it, compromising more than 360 systems in 47 countries; CISA later flagged the bug as used in ransomware campaigns.",
-  "dates": {
-    "disclosed": "2026-08-13",
-    "occurred": "2026-07-29",
-    "confirmed": null,
-    "published": "2026-08-13T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:58.842Z"
+  "source": {
+    "key": "cb:vmware-vcenter-cve-2026-59310-2026-08-13",
+    "hash": "8bb39d71b3c01ea7afa7a85b99ad7eb2e283b384d0f1baf68bddd0e4dbeb4b1a"
   },
-  "claim": null,
+  "disclosedOn": "2026-08-13",
+  "occurredOn": "2026-07-29",
   "classification": {
-    "vector": "vulnerability-exploit",
-    "impact": "unknown",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "vector": "vulnerability-exploit",
     "responseStatus": "ongoing"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 3.2,
-    "base": 3.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 3.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "SEC",
-        "severity": 2
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:V/OS:2/SB:U/SS:U/H:O-SEC2/AS:R/AC:U"
-  },
-  "harm": {
-    "data": null,
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "vulnerability-exploit",
+    "vmware",
+    "vcenter",
+    "path-traversal",
+    "ransomware",
+    "cisa-kev"
+  ],
+  "rated": "PB:U/PS:U/OB:V/OS:2/SB:U/SS:U/H:O-SEC2",
   "victim": {
-    "id": "ORG-03411",
-    "name": "VMware vCenter Server",
-    "slug": "vmware-vcenter-server",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "name": "VMware vCenter Server"
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [
+  "parties": [
     {
+      "role": "victim",
+      "ref": "ORG-03411",
+      "name": "VMware vCenter Server"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/broadcom-vmware-vcenter",
       "name": "Broadcom VMware vCenter",
-      "slug": "broadcom-vmware-vcenter"
+      "enriched": true
     }
   ],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [
-    "CVE-2026-59310"
-  ],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "cves": [
     {
-      "date": "2026-07-29",
-      "event": "Broadcom discloses and patches CVE-2026-59310, a critical directory traversal flaw in the vCenter Syslog server rated CVSS 9.8."
-    },
-    {
-      "date": "2026-08-03",
-      "event": "Compromised vCenter systems start connecting to attacker-controlled infrastructure, five days after the patch."
-    },
-    {
-      "date": "2026-08-07",
-      "event": "Researchers at QUIRSO count 361 victim IP addresses across 47 countries."
-    },
-    {
-      "date": "2026-08-13",
-      "event": "Exploitation is publicly reported, with attackers deploying the reverse_ssh framework for persistent remote access."
-    },
-    {
-      "date": "2026-08-18",
-      "event": "CISA adds CVE-2026-59310 to its Known Exploited Vulnerabilities catalog with a 21 August deadline for federal agencies."
-    },
-    {
-      "date": "2026-09-15",
-      "event": "CISA's catalog now marks the flaw as known to be used in ransomware campaigns."
+      "id": "CVE-2026-59310"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "vmware-vcenter-cve-2026-59310-2026-08-13"
+  },
   "references": [
     "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/38017",
     "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-59310",
@@ -143,18 +59,71 @@
     "https://www.securityweek.com/critical-vmware-vcenter-vulnerability-in-attackers-crosshairs/",
     "https://www.bleepingcomputer.com/news/security/cisa-critical-vmware-vcenter-rce-flaw-now-exploited-by-ransomware-gangs/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "vmware-vcenter-cve-2026-59310-2026-08-13"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "VMware vCenter Syslog flaw exploited at scale and by ransomware (CVE-2026-59310)",
+      "summary": "Attackers began exploiting CVE-2026-59310, a critical unauthenticated remote code execution flaw in the VMware vCenter Syslog server, days after Broadcom patched it, compromising more than 360 systems in 47 countries; CISA later flagged the bug as used in ransomware campaigns.",
+      "body": "On **13 August 2026**, researchers reported that attackers were mass-exploiting **CVE-2026-59310**, a critical vulnerability in the **Syslog server of VMware vCenter**, Broadcom's central management platform for vSphere virtual infrastructure. The flaw is a **directory traversal** issue (CWE-22) rated **CVSS 9.8** that lets an **unauthenticated attacker with network access** to vCenter execute arbitrary code. Broadcom had disclosed and patched it on **29 July 2026**.\n\n## What happened\n\nAccording to incident responders at **QUIRSO**, compromised systems began contacting attacker infrastructure on **3 August**, only five days after the advisory. The campaign grew quickly: 151 new victim IP addresses appeared on 4 August, the count reached 343 the next day, and by **7 August** researchers had identified **361 victim IPs across 47 countries**, with Germany, the United States, Turkey, Iran and France accounting for more than half. The attackers installed the open-source **reverse_ssh** framework to open outbound command-and-control channels that bypass inbound firewall rules. QUIRSO attributed the activity to an advanced persistent threat actor but withheld indicators, citing coordination with law enforcement.\n\nOn **18 August**, **CISA** added the flaw to its **Known Exploited Vulnerabilities** catalog and gave U.S. federal civilian agencies until 21 August to apply mitigations. By mid-September, the agency's catalog entry flagged the vulnerability as **known to be used in ransomware campaigns**, and Shadowserver was still tracking more than 450 internet-exposed vCenter servers. Fixed releases are vCenter 9.1.0.0300, 9.0.2.0100, and 8.0 U3k or 8.0 U2f.\n\n## Why it matters\n\nvCenter controls every host and virtual machine in a vSphere environment, so a pre-authentication code execution bug gives an intruder a direct path to the hypervisor layer that ransomware operators target to encrypt entire server estates at once. The short gap between patch and mass exploitation, and the later move to ransomware use, repeat a pattern seen with earlier VMware flaws: CISA has tagged 26 VMware vulnerabilities as exploited over the past five years, nine of them by ransomware gangs.",
+      "timeline": [
+        {
+          "date": "2026-07-29",
+          "event": "Broadcom discloses and patches CVE-2026-59310, a critical directory traversal flaw in the vCenter Syslog server rated CVSS 9.8."
+        },
+        {
+          "date": "2026-08-03",
+          "event": "Compromised vCenter systems start connecting to attacker-controlled infrastructure, five days after the patch."
+        },
+        {
+          "date": "2026-08-07",
+          "event": "Researchers at QUIRSO count 361 victim IP addresses across 47 countries."
+        },
+        {
+          "date": "2026-08-13",
+          "event": "Exploitation is publicly reported, with attackers deploying the reverse_ssh framework for persistent remote access."
+        },
+        {
+          "date": "2026-08-18",
+          "event": "CISA adds CVE-2026-59310 to its Known Exploited Vulnerabilities catalog with a 21 August deadline for federal agencies."
+        },
+        {
+          "date": "2026-09-15",
+          "event": "CISA's catalog now marks the flaw as known to be used in ransomware campaigns."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Faille du serveur Syslog de VMware vCenter exploitée à grande échelle puis par des rançongiciels (CVE-2026-59310)",
+      "summary": "Des attaquants ont commencé à exploiter CVE-2026-59310, une faille critique d'exécution de code à distance sans authentification dans le serveur Syslog de VMware vCenter, quelques jours après le correctif de Broadcom, compromettant plus de 360 systèmes dans 47 pays ; la CISA a ensuite signalé son utilisation dans des campagnes de rançongiciel.",
+      "body": "Le **13 août 2026**, des chercheurs ont signalé que des attaquants exploitaient massivement **CVE-2026-59310**, une vulnérabilité critique du **serveur Syslog de VMware vCenter**, la plateforme de gestion centrale de Broadcom pour les infrastructures virtuelles vSphere. Il s'agit d'une faille de **traversée de répertoire** (CWE-22) notée **9,8 au CVSS**, qui permet à un **attaquant non authentifié disposant d'un accès réseau** à vCenter d'exécuter du code arbitraire. Broadcom l'avait divulguée et corrigée le **29 juillet 2026**.\n\n## Ce qui s'est passé\n\nSelon les intervenants en réponse à incident de **QUIRSO**, des systèmes compromis ont commencé à contacter l'infrastructure des attaquants le **3 août**, cinq jours seulement après l'avis de sécurité. La campagne s'est rapidement étendue : 151 nouvelles adresses IP victimes sont apparues le 4 août, le compteur a atteint 343 le lendemain et, au **7 août**, les chercheurs avaient identifié **361 IP victimes dans 47 pays**, l'Allemagne, les États-Unis, la Turquie, l'Iran et la France en représentant plus de la moitié. Les attaquants ont installé le framework open source **reverse_ssh** afin d'ouvrir des canaux de commande et de contrôle sortants qui contournent les règles de pare-feu entrantes. QUIRSO a attribué l'activité à un acteur de menace persistante avancée, sans publier d'indicateurs, en invoquant une coordination avec les forces de l'ordre.\n\nLe **18 août**, la **CISA** a ajouté la faille à son catalogue **Known Exploited Vulnerabilities** et donné aux agences civiles fédérales américaines jusqu'au 21 août pour appliquer les mesures d'atténuation. À la mi-septembre, la fiche du catalogue de l'agence signalait la vulnérabilité comme **utilisée dans des campagnes de rançongiciel**, et Shadowserver suivait encore plus de 450 serveurs vCenter exposés sur Internet. Les versions corrigées sont vCenter 9.1.0.0300, 9.0.2.0100, ainsi que 8.0 U3k ou 8.0 U2f.\n\n## Pourquoi c'est important\n\nvCenter pilote l'ensemble des hôtes et des machines virtuelles d'un environnement vSphere : une faille d'exécution de code avant authentification offre donc à un intrus un accès direct à la couche hyperviseur, que les opérateurs de rançongiciel ciblent pour chiffrer d'un seul coup des parcs de serveurs entiers. Le court délai entre le correctif et l'exploitation massive, puis le passage à un usage par des rançongiciels, reproduisent un schéma déjà observé avec d'anciennes failles VMware : la CISA a signalé 26 vulnérabilités VMware comme exploitées au cours des cinq dernières années, dont neuf par des gangs de rançongiciel.",
+      "timeline": [
+        {
+          "date": "2026-07-29",
+          "event": "Broadcom divulgue et corrige CVE-2026-59310, une faille critique de traversée de répertoire dans le serveur Syslog de vCenter notée 9,8 au CVSS."
+        },
+        {
+          "date": "2026-08-03",
+          "event": "Des systèmes vCenter compromis commencent à se connecter à une infrastructure contrôlée par les attaquants, cinq jours après le correctif."
+        },
+        {
+          "date": "2026-08-07",
+          "event": "Les chercheurs de QUIRSO recensent 361 adresses IP victimes réparties dans 47 pays."
+        },
+        {
+          "date": "2026-08-13",
+          "event": "L'exploitation est rendue publique : les attaquants déploient le framework reverse_ssh pour un accès distant persistant."
+        },
+        {
+          "date": "2026-08-18",
+          "event": "La CISA ajoute CVE-2026-59310 à son catalogue des vulnérabilités activement exploitées, avec une échéance au 21 août pour les agences fédérales."
+        },
+        {
+          "date": "2026-09-15",
+          "event": "Le catalogue de la CISA indique désormais que la faille est utilisée dans des campagnes de rançongiciel."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-08-13T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:22.012Z",
+  "updatedAt": "2026-11-30T21:00:58.842Z"
 }

@@ -1,152 +1,101 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00722",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00722",
   "state": "published",
-  "lang": "en",
-  "title": "ShinyHunters hijacks Clop's dark-web leak site and steals its Tor private keys",
-  "summary": "ShinyHunters defaced the Clop ransomware gang's Tor leak site via a Grav CMS path-traversal flaw and claimed to have stolen source code, server logs and the site's onion private keys.",
-  "dates": {
-    "disclosed": "2026-09-19",
-    "occurred": "2026-09-18",
-    "confirmed": null,
-    "published": "2026-09-19T12:00:00.000Z",
-    "updated": "2026-11-30T21:01:01.051Z"
+  "source": {
+    "key": "cb:clop-shinyhunters-leak-site-2026-09-19",
+    "hash": "56cc9da82e4fab06cc6da6815e77698f399621daf5dee1f615e624a857dc7144"
   },
-  "claim": null,
+  "disclosedOn": "2026-09-19",
+  "occurredOn": "2026-09-18",
   "classification": {
-    "vector": "vulnerability-exploit",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
-    "responseStatus": "unknown"
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.3,
-    "base": 1.4,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 1.4,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "SEC",
-        "severity": 2
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:L/OS:2/SB:N/SS:0/H:O-SEC2/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "credentials",
-    "secrets": "protected",
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "unknown"
+  ],
+  "countries": [
+    "RU"
+  ],
+  "tags": [
+    "cybercrime",
+    "ransomware",
+    "extortion",
+    "tor",
+    "grav-cms"
+  ],
+  "rated": "PB:U/PS:U/OB:L/OS:2/SB:N/SS:0/H:O-SEC2",
   "victim": {
-    "id": "ORG-03455",
-    "name": "Clop",
-    "slug": "clop",
-    "sectors": [
-      "unknown"
-    ],
-    "naics": [],
-    "countries": [
-      "RU"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "name": "Clop"
   },
-  "actors": [
-    {
-      "id": "ACT-00173",
-      "name": "ShinyHunters",
-      "slug": "shinyhunters",
-      "externalIds": {
-        "misp": "d4fd0a30-15d4-4dfd-bf98-beff5fe34c33",
-        "mitre": "G1057",
-        "malpedia": "ShinyHunters"
-      }
-    }
+  "actorNames": [
+    "ShinyHunters"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [
+  "parties": [
     {
-      "name": "getgrav grav",
-      "slug": "getgrav-grav"
-    }
-  ],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [
-    "CVE-2026-42608"
-  ],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2026-09-18",
-      "event": "ShinyHunters exploits a Grav CMS path-traversal flaw (CVE-2026-42608) on Clop's Tor site, uploading a taunting file to demonstrate access."
+      "role": "victim",
+      "ref": "ORG-03455",
+      "name": "Clop"
     },
     {
-      "date": "2026-09-19",
-      "event": "The compromise escalates into a full defacement and public extortion demand, with ShinyHunters claiming to hold Clop's source code, logs and onion private keys."
+      "role": "actor",
+      "ref": "ACT-00173",
+      "name": "ShinyHunters"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/getgrav-grav",
+      "name": "getgrav grav",
+      "enriched": true
     }
   ],
+  "cves": [
+    {
+      "id": "CVE-2026-42608"
+    }
+  ],
+  "crosswalk": {
+    "cyberbreaches": "clop-shinyhunters-leak-site-2026-09-19"
+  },
   "references": [
     "https://www.bleepingcomputer.com/news/security/shinyhunters-hacked-clop-leak-site-using-grav-cms-path-traversal-flaw/",
     "https://socradar.io/blog/clop-hack-shinyhunters-hijacks-data-leak-site/",
     "https://www.darkreading.com/cyberattacks-data-breaches/shinyhunters-hacked-clop-what-about-clops-victims"
   ],
-  "crosswalk": {
-    "cyberbreaches": "clop-shinyhunters-leak-site-2026-09-19"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "ShinyHunters hijacks Clop's dark-web leak site and steals its Tor private keys",
+      "summary": "ShinyHunters defaced the Clop ransomware gang's Tor leak site via a Grav CMS path-traversal flaw and claimed to have stolen source code, server logs and the site's onion private keys.",
+      "body": "On **19 September 2026**, the data-extortion group **ShinyHunters** was reported to have hijacked the dark-web leak site of **Clop** (also written Cl0p), one of the most prolific ransomware and mass-extortion operations, in a rare public feud between two cybercrime crews.\n\nThe intrusion began on **18 September**, when ShinyHunters exploited a **path-traversal vulnerability in Grav CMS** — the content-management system running Clop's Tor site — tracked as **CVE-2026-42608**. The bug had been fixed in the Grav 2.x branch earlier in 2026 but was never backported to the older 1.7 line, leaving Clop's 1.7.43 deployment exposed. After first demonstrating access by uploading a taunting text file, the group defaced the site with its own branding and ASCII mascot.\n\n## From defacement to extortion\n\nShinyHunters subsequently claimed on its own leak site to have exfiltrated **source code, Grav plugins, server logs and the private keys** for Clop's onion service — material that, if genuine, would let it impersonate or dismantle the gang's infrastructure. It issued an eight-figure extortion demand with a 72-hour deadline, inverting the pressure tactics ransomware crews normally aim at their victims.\n\n## A criminal-on-criminal breach\n\nThe episode is unusual because the victim is itself a criminal enterprise: Clop, widely attributed to a Russian-speaking group tied to the TA505 cluster, has extorted hundreds of organizations through mass-exploitation campaigns. The compromise of its leak-site keys raised questions about the fate of data Clop had stolen from its own victims, though neither group's claims could be independently verified. With the standoff unresolved, the incident's status remained **unknown**.",
+      "timeline": [
+        {
+          "date": "2026-09-18",
+          "event": "ShinyHunters exploits a Grav CMS path-traversal flaw (CVE-2026-42608) on Clop's Tor site, uploading a taunting file to demonstrate access."
+        },
+        {
+          "date": "2026-09-19",
+          "event": "The compromise escalates into a full defacement and public extortion demand, with ShinyHunters claiming to hold Clop's source code, logs and onion private keys."
+        }
+      ]
+    },
+    "fr": {
+      "title": "ShinyHunters détourne le site de fuite de Clop sur le dark web et dérobe ses clés privées Tor",
+      "summary": "ShinyHunters a défiguré le site de fuite Tor du gang de rançongiciel Clop via une faille de traversée de répertoire dans Grav CMS et affirme avoir volé le code source, des journaux serveur et les clés privées onion du site.",
+      "body": "Le **19 septembre 2026**, le groupe d'extorsion de données **ShinyHunters** aurait détourné le site de fuite du dark web de **Clop** (aussi écrit Cl0p), l'une des opérations de rançongiciel et d'extorsion de masse les plus prolifiques, dans une rare querelle publique entre deux groupes cybercriminels.\n\nL'intrusion a commencé le **18 septembre**, lorsque ShinyHunters a exploité une **faille de traversée de répertoire dans Grav CMS** — le système de gestion de contenu qui fait tourner le site Tor de Clop — référencée **CVE-2026-42608**. Le bug avait été corrigé dans la branche Grav 2.x plus tôt en 2026, mais n'avait jamais été rétroporté vers l'ancienne branche 1.7, laissant exposé le déploiement 1.7.43 de Clop. Après avoir d'abord démontré son accès en téléversant un fichier texte narquois, le groupe a défiguré le site avec sa propre marque et sa mascotte ASCII.\n\n## De la défiguration à l'extorsion\n\nShinyHunters a ensuite affirmé, sur son propre site de fuite, avoir exfiltré le **code source, des plugins Grav, des journaux serveur et les clés privées** du service onion de Clop — des éléments qui, s'ils sont authentiques, lui permettraient d'usurper ou de démanteler l'infrastructure du gang. Il a formulé une demande d'extorsion à huit chiffres assortie d'un délai de 72 heures, inversant les tactiques de pression que les groupes de rançongiciel dirigent habituellement contre leurs victimes.\n\n## Une compromission entre criminels\n\nL'épisode est inhabituel car la victime est elle-même une entreprise criminelle : Clop, largement attribué à un groupe russophone lié au cluster TA505, a extorqué des centaines d'organisations via des campagnes d'exploitation de masse. La compromission des clés de son site de fuite a soulevé des questions sur le sort des données que Clop avait volées à ses propres victimes, bien que les affirmations d'aucun des deux groupes n'aient pu être vérifiées de manière indépendante. Le bras de fer restant non résolu, le statut de l'incident demeurait **inconnu**.",
+      "timeline": [
+        {
+          "date": "2026-09-18",
+          "event": "ShinyHunters exploite une faille de traversée de répertoire dans Grav CMS (CVE-2026-42608) sur le site Tor de Clop, téléversant un fichier narquois pour démontrer son accès."
+        },
+        {
+          "date": "2026-09-19",
+          "event": "La compromission dégénère en défiguration complète et en demande d'extorsion publique, ShinyHunters affirmant détenir le code source, les journaux et les clés privées onion de Clop."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-09-19T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:23.268Z",
+  "updatedAt": "2026-11-30T21:01:01.051Z"
 }

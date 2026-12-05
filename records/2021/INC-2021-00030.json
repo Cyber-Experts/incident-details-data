@@ -1,209 +1,165 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2021-00030",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2021-00030",
   "state": "published",
-  "lang": "en",
-  "title": "Microsoft Exchange ProxyLogon (Hafnium)",
-  "summary": "China-linked group Hafnium chained four Exchange Server zero-days (ProxyLogon) to plant web shells and steal email; after Microsoft's emergency patch, mass exploitation by multiple groups compromised an estimated 60,000+ organisations worldwide.",
-  "dates": {
-    "disclosed": "2021-03-02",
-    "occurred": "2021-01-03",
-    "confirmed": null,
-    "published": "2021-03-02T12:00:00.000Z",
-    "updated": "2026-12-02T18:45:47.182Z"
+  "source": {
+    "key": "cb:microsoft-exchange-hafnium-2021",
+    "hash": "6b4225d349d557be51c37efb161d778bd3b8efbdcd4dd3339fccfb73dcbc190b"
   },
-  "claim": null,
+  "eventKey": "proxylogon-2021",
+  "disclosedOn": "2021-03-02",
+  "occurredOn": "2021-01-03",
   "classification": {
-    "vector": "zero-day",
-    "impact": "unknown",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "unknown",
+    "vector": "zero-day",
     "responseStatus": "resolved"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 7.6,
-    "base": 7.6,
-    "level": "high",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 4.5,
-      "society": 5.6
-    },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "SEC",
-        "severity": 2
-      },
-      {
-        "party": "organisations",
-        "kind": "PRI",
-        "severity": 2
-      },
-      {
-        "party": "society",
-        "kind": "SEC",
-        "severity": 3
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U",
-      "SP": "O"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:X/OS:2/SB:H/SS:3/H:O-SEC2+O-PRI2+S-SEC3/AS:C/AC:U/SP:O"
+  "sectors": [
+    "information",
+    "public-administration"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "zero-day",
+    "proxylogon",
+    "exchange-server",
+    "web-shell",
+    "china-attribution"
+  ],
+  "figures": {
+    "peopleAffected": 60000
   },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "rated": "PB:U/PS:U/OB:X/OS:2/SB:H/SS:3/H:O-SEC2+O-PRI2+S-SEC3",
   "victim": {
     "name": "Microsoft Exchange Server on-premises customers",
     "kind": "group",
-    "slug": null,
-    "sectors": [
-      "information",
-      "public-administration"
-    ],
-    "naics": [
-      "51",
-      "92"
-    ],
-    "countries": [
-      "US"
-    ],
-    "sameEvent": [
-      "INC-2021-03850",
-      "INC-2021-03851",
-      "INC-2021-03852"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00627",
-      "name": "HAFNIUM",
-      "slug": "hafnium",
-      "aliases": [
-        "ATK233",
-        "Red Dev 13",
-        "Silk Typhoon",
-        "MURKY PANDA",
-        "timmy"
-      ],
-      "externalIds": {
-        "misp": "4f05d6c1-3fc1-4567-91cd-dd4637cc38b5",
-        "mitre": "G0125",
-        "malpedia": "HAFNIUM"
-      }
+    "hq": {
+      "lat": 47.6396,
+      "lng": -122.1283,
+      "city": "Redmond, Washington"
     }
+  },
+  "actorNames": [
+    "HAFNIUM"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [
+  "parties": [
     {
+      "role": "actor",
+      "ref": "ACT-00627",
+      "name": "HAFNIUM"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/microsoft-exchange-server",
       "name": "Microsoft Exchange Server",
-      "slug": "microsoft-exchange-server"
+      "enriched": true
     }
   ],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": "origin",
-    "origins": [],
-    "downstream": [
-      "INC-2021-03852",
-      "INC-2021-03851",
-      "INC-2021-03850"
-    ],
-    "downstreamTotal": 3,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": 60000,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [
-    "CVE-2021-26855",
-    "CVE-2021-26857",
-    "CVE-2021-26858",
-    "CVE-2021-27065"
-  ],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "cves": [
     {
-      "date": "2021-01-03",
-      "event": "Researchers at DEVCORE discover the ProxyLogon SSRF chain (CVE-2021-26855) and begin coordinated disclosure to Microsoft."
+      "id": "CVE-2021-26855"
     },
     {
-      "date": "2021-01-05",
-      "event": "DEVCORE and, independently, Volexity report active exploitation of Exchange zero-days to Microsoft."
+      "id": "CVE-2021-26857"
     },
     {
-      "date": "2021-02",
-      "event": "Hafnium and other actors escalate exploitation, scanning and compromising Internet-facing Exchange servers ahead of a patch."
+      "id": "CVE-2021-26858"
     },
     {
-      "date": "2021-03-02",
-      "event": "Microsoft releases emergency out-of-band patches for the four CVEs and publicly attributes the campaign to the China-based Hafnium group."
-    },
-    {
-      "date": "2021-03-03",
-      "event": "CISA issues Emergency Directive 21-02 ordering U.S. federal agencies to patch or disconnect affected Exchange servers."
-    },
-    {
-      "date": "2021-03",
-      "event": "Mass exploitation by 10+ threat groups follows public disclosure; an estimated 60,000+ organisations worldwide are compromised, many with persistent web shells."
-    },
-    {
-      "date": "2021-03-12",
-      "event": "The DearCry ransomware family is observed exploiting the same Exchange vulnerabilities."
-    },
-    {
-      "date": "2021-04-13",
-      "event": "The U.S. DOJ announces a court-authorised FBI operation to remove malicious web shells from hundreds of compromised U.S. Exchange servers."
+      "id": "CVE-2021-27065"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "microsoft-exchange-hafnium-2021"
+  },
   "references": [
     "https://www.microsoft.com/en-us/security/blog/2021/03/02/hafnium-targeting-exchange-servers/",
     "https://www.cisa.gov/news-events/cybersecurity-advisories/aa21-062a",
     "https://msrc.microsoft.com/blog/2021/03/multiple-security-updates-released-for-exchange-server/",
     "https://unit42.paloaltonetworks.com/microsoft-exchange-server-attack-timeline/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "microsoft-exchange-hafnium-2021"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Microsoft Exchange ProxyLogon (Hafnium)",
+      "summary": "China-linked group Hafnium chained four Exchange Server zero-days (ProxyLogon) to plant web shells and steal email; after Microsoft's emergency patch, mass exploitation by multiple groups compromised an estimated 60,000+ organisations worldwide.",
+      "body": "On **2 March 2021**, Microsoft released **emergency out-of-band patches** for four previously unknown vulnerabilities in **on-premises Exchange Server** and attributed their active exploitation to a **China state-sponsored group it named Hafnium**. The vulnerability chain — collectively known as **ProxyLogon** — let an unauthenticated attacker take full control of an Internet-facing Exchange server, read every mailbox, and plant a persistent backdoor.\n\n## The vulnerabilities\n\nProxyLogon was an exploit chain across four CVEs:\n\n- **CVE-2021-26855** — a **server-side request forgery (SSRF)** flaw allowing an unauthenticated attacker to send crafted requests and **authenticate as the Exchange server**. This was the keystone.\n- **CVE-2021-26857** — an **insecure deserialization** flaw in the Unified Messaging service enabling code execution as **SYSTEM**.\n- **CVE-2021-26858** and **CVE-2021-27065** — **post-authentication arbitrary file-write** flaws that, combined with the SSRF, let attackers write a **web shell** anywhere on the server.\n\nChained together, these turned a reachable Exchange server into a fully attacker-controlled system requiring no valid credentials.\n\n## What happened\n\nHafnium operators exploited the chain to drop **ASP-based web shells** (such as the widely-tracked \"China Chopper\" variants), then used that foothold to **dump LSASS memory for credentials, export mailboxes, and compress data with 7-Zip** for exfiltration. Microsoft characterised the initial Hafnium activity as **limited and targeted**, focused on U.S. defense contractors, law firms, higher-education institutions, infectious-disease researchers, and think tanks.\n\nThe disaster came **after disclosure**. Once the patch and indicators were public, **at least ten distinct threat groups** reverse-engineered the fix and launched **indiscriminate mass scanning**, racing to compromise unpatched servers before administrators could act. Within days an estimated **60,000+ organisations worldwide** were compromised, many left with **persistent web shells** even after patching, because the patch closed the hole but did not remove backdoors already planted.\n\n## Response\n\n- **CISA** issued **Emergency Directive 21-02** on 3 March, ordering federal agencies to patch or disconnect affected servers.\n- Microsoft released a **one-click mitigation tool** and a safety scanner to help smaller organisations.\n- On **13 April 2021**, the **U.S. DOJ disclosed a court-authorised FBI operation** that proactively **removed web shells from hundreds of compromised U.S. servers** — a notable instance of law enforcement remediating private systems directly.\n- The **DearCry** ransomware family began exploiting the same flaws within days, turning espionage infrastructure into a ransomware vector.\n\n## Why it matters\n\nProxyLogon is the **defining mass-exploitation event of 2021** and a textbook study of **patch-gap dynamics**: the window between public disclosure and patch deployment became a feeding frenzy in which the very information meant to protect defenders armed dozens of attackers. It hardened industry consensus that **internet-facing mail infrastructure is a top-tier target**, accelerated migration from on-premises Exchange to managed cloud, and reinforced that **patching alone is insufficient** — once a server is breached, defenders must hunt for and evict the persistence the attacker has already established.",
+      "timeline": [
+        {
+          "date": "2021-01-03",
+          "event": "Researchers at DEVCORE discover the ProxyLogon SSRF chain (CVE-2021-26855) and begin coordinated disclosure to Microsoft."
+        },
+        {
+          "date": "2021-01-05",
+          "event": "DEVCORE and, independently, Volexity report active exploitation of Exchange zero-days to Microsoft."
+        },
+        {
+          "date": "2021-02",
+          "event": "Hafnium and other actors escalate exploitation, scanning and compromising Internet-facing Exchange servers ahead of a patch."
+        },
+        {
+          "date": "2021-03-02",
+          "event": "Microsoft releases emergency out-of-band patches for the four CVEs and publicly attributes the campaign to the China-based Hafnium group."
+        },
+        {
+          "date": "2021-03-03",
+          "event": "CISA issues Emergency Directive 21-02 ordering U.S. federal agencies to patch or disconnect affected Exchange servers."
+        },
+        {
+          "date": "2021-03",
+          "event": "Mass exploitation by 10+ threat groups follows public disclosure; an estimated 60,000+ organisations worldwide are compromised, many with persistent web shells."
+        },
+        {
+          "date": "2021-03-12",
+          "event": "The DearCry ransomware family is observed exploiting the same Exchange vulnerabilities."
+        },
+        {
+          "date": "2021-04-13",
+          "event": "The U.S. DOJ announces a court-authorised FBI operation to remove malicious web shells from hundreds of compromised U.S. Exchange servers."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Microsoft Exchange ProxyLogon (Hafnium)",
+      "summary": "Le groupe lié à la Chine Hafnium a enchaîné quatre zero-days d'Exchange Server (ProxyLogon) pour implanter des web shells et voler des e-mails ; après le correctif d'urgence de Microsoft, l'exploitation de masse par plusieurs groupes a compromis plus de 60 000 organisations dans le monde.",
+      "body": "Le **2 mars 2021**, Microsoft a publié des **correctifs d'urgence hors cycle** pour quatre vulnérabilités jusque-là inconnues dans **Exchange Server sur site** et a attribué leur exploitation active à un **groupe parrainé par l'État chinois qu'il a nommé Hafnium**. La chaîne de vulnérabilités — collectivement connue sous le nom de **ProxyLogon** — permettait à un attaquant non authentifié de prendre le contrôle total d'un serveur Exchange exposé sur Internet, de lire toutes les boîtes aux lettres et d'implanter une porte dérobée persistante.\n\n## Les vulnérabilités\n\nProxyLogon était une chaîne d'exploitation reposant sur quatre CVE :\n\n- **CVE-2021-26855** — une faille de **falsification de requête côté serveur (SSRF)** permettant à un attaquant non authentifié d'envoyer des requêtes forgées et de **s'authentifier en tant que serveur Exchange**. C'était la pierre angulaire.\n- **CVE-2021-26857** — une faille de **désérialisation non sécurisée** dans le service Unified Messaging permettant l'exécution de code en tant que **SYSTEM**.\n- **CVE-2021-26858** et **CVE-2021-27065** — des failles d'**écriture de fichier arbitraire post-authentification** qui, combinées à la SSRF, permettaient aux attaquants d'écrire un **web shell** n'importe où sur le serveur.\n\nEnchaînées, ces failles transformaient un serveur Exchange accessible en un système entièrement contrôlé par l'attaquant, sans nécessiter d'identifiants valides.\n\n## Ce qui s'est passé\n\nLes opérateurs de Hafnium ont exploité la chaîne pour déposer des **web shells basés sur ASP** (telles que les variantes largement suivies « China Chopper »), puis ont utilisé ce point d'ancrage pour **extraire la mémoire de LSASS afin de récupérer des identifiants, exporter des boîtes aux lettres et compresser les données avec 7-Zip** en vue de l'exfiltration. Microsoft a qualifié l'activité initiale de Hafnium de **limitée et ciblée**, axée sur les sous-traitants de la défense américains, les cabinets d'avocats, les établissements d'enseignement supérieur, les chercheurs sur les maladies infectieuses et les groupes de réflexion.\n\nLa catastrophe est venue **après la divulgation**. Une fois le correctif et les indicateurs publics, **au moins dix groupes de menaces distincts** ont rétro-conçu le correctif et lancé un **scan de masse indiscriminé**, se précipitant pour compromettre les serveurs non corrigés avant que les administrateurs ne puissent agir. En quelques jours, on estime que plus de **60 000 organisations dans le monde** ont été compromises, beaucoup laissées avec des **web shells persistants** même après l'application du correctif, car celui-ci fermait la brèche mais ne supprimait pas les portes dérobées déjà implantées.\n\n## Réponse\n\n- La **CISA** a émis la **directive d'urgence 21-02** le 3 mars, ordonnant aux agences fédérales de corriger ou de déconnecter les serveurs affectés.\n- Microsoft a publié un **outil d'atténuation en un clic** et un scanner de sécurité pour aider les petites organisations.\n- Le **13 avril 2021**, le **DOJ américain a révélé une opération du FBI autorisée par la justice** qui a proactivement **retiré des web shells de centaines de serveurs américains compromis** — un cas notable de remédiation directe de systèmes privés par les forces de l'ordre.\n- La famille de rançongiciels **DearCry** a commencé à exploiter les mêmes failles en quelques jours, transformant une infrastructure d'espionnage en vecteur de rançongiciel.\n\n## Pourquoi c'est important\n\nProxyLogon est l'**événement d'exploitation de masse déterminant de 2021** et une étude de cas classique de la **dynamique du délai de correction** : la fenêtre entre la divulgation publique et le déploiement du correctif est devenue une frénésie où l'information même destinée à protéger les défenseurs a armé des dizaines d'attaquants. Il a renforcé le consensus de l'industrie selon lequel **l'infrastructure de messagerie exposée sur Internet est une cible de premier ordre**, accéléré la migration d'Exchange sur site vers le cloud géré, et confirmé que **le correctif seul est insuffisant** — une fois un serveur compromis, les défenseurs doivent traquer et évincer la persistance que l'attaquant a déjà établie.",
+      "timeline": [
+        {
+          "date": "2021-01-03",
+          "event": "Les chercheurs de DEVCORE découvrent la chaîne SSRF ProxyLogon (CVE-2021-26855) et entament une divulgation coordonnée auprès de Microsoft."
+        },
+        {
+          "date": "2021-01-05",
+          "event": "DEVCORE et, indépendamment, Volexity signalent à Microsoft une exploitation active des zero-days d'Exchange."
+        },
+        {
+          "date": "2021-02",
+          "event": "Hafnium et d'autres acteurs intensifient l'exploitation, scannant et compromettant les serveurs Exchange exposés sur Internet avant la publication d'un correctif."
+        },
+        {
+          "date": "2021-03-02",
+          "event": "Microsoft publie des correctifs d'urgence hors cycle pour les quatre CVE et attribue publiquement la campagne au groupe Hafnium, basé en Chine."
+        },
+        {
+          "date": "2021-03-03",
+          "event": "La CISA émet la directive d'urgence 21-02 ordonnant aux agences fédérales américaines de corriger ou de déconnecter les serveurs Exchange affectés."
+        },
+        {
+          "date": "2021-03",
+          "event": "Une exploitation de masse par plus de 10 groupes de menaces suit la divulgation publique ; on estime que plus de 60 000 organisations dans le monde sont compromises, beaucoup avec des web shells persistants."
+        },
+        {
+          "date": "2021-03-12",
+          "event": "La famille de rançongiciels DearCry est observée en train d'exploiter les mêmes vulnérabilités d'Exchange."
+        },
+        {
+          "date": "2021-04-13",
+          "event": "Le DOJ américain annonce une opération du FBI autorisée par la justice pour retirer des web shells malveillants de centaines de serveurs Exchange américains compromis."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2021-03-02T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:05.944Z",
+  "updatedAt": "2026-12-02T18:45:47.182Z"
 }

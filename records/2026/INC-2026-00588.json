@@ -1,121 +1,47 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00588",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00588",
   "state": "published",
-  "lang": "en",
-  "title": "OptinMonster, TrustPulse and PushEngage WordPress plugins backdoored in Awesome Motive CDN supply-chain attack",
-  "summary": "Attackers stole a CDN API key from Awesome Motive and tampered with JavaScript served to the OptinMonster, TrustPulse and PushEngage WordPress plugins, silently creating rogue administrator accounts and planting backdoors on sites whose logged-in admins loaded the malicious code.",
-  "dates": {
-    "disclosed": "2026-06-13",
-    "occurred": "2026-06-12",
-    "confirmed": null,
-    "published": "2026-06-13T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:55.400Z"
+  "source": {
+    "key": "cb:awesome-motive-optinmonster-supply-chain-2026-06-13",
+    "hash": "6b7124422494fc4b36b5d1b7e85a5548fca3440bb3bb022dea2dcc36ea5aa456"
   },
-  "claim": null,
+  "disclosedOn": "2026-06-13",
+  "occurredOn": "2026-06-12",
   "classification": {
-    "vector": "supply-chain",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "impact": "data-theft",
+    "vector": "supply-chain",
     "responseStatus": "contained"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.3,
-    "base": 1.4,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 1.4,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "SEC",
-        "severity": 2
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:U/OS:2/SB:N/SS:0/H:O-SEC2/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "credentials",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "supply-chain",
+    "wordpress",
+    "cdn",
+    "backdoor",
+    "rogue-admin",
+    "optinmonster",
+    "awesome-motive"
+  ],
+  "rated": "PB:U/PS:U/OB:U/OS:2/SB:N/SS:0/H:O-SEC2",
   "victim": {
-    "id": "ORG-03324",
-    "name": "Awesome Motive",
-    "slug": "awesome-motive",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "name": "Awesome Motive"
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "parties": [
     {
-      "date": "2026-06-12",
-      "event": "Tampered scripts begin serving from Awesome Motive's CDN; malicious code is delivered to OptinMonster and TrustPulse users for a short window the same evening (around 22:17–22:42 UTC)."
-    },
-    {
-      "date": "2026-06-13",
-      "event": "Security firm Sansec discloses the malicious JavaScript found across the OptinMonster, TrustPulse and PushEngage CDN scripts."
-    },
-    {
-      "date": "2026-06-14",
-      "event": "PushEngage CDN nodes continue serving the malicious payload until around 19:02 UTC; Awesome Motive remediates the marketing site, migrates servers and rotates all credentials including the CDN API key."
+      "role": "victim",
+      "ref": "ORG-03324",
+      "name": "Awesome Motive"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "awesome-motive-optinmonster-supply-chain-2026-06-13"
+  },
   "references": [
     "https://sansec.io/research/optinmonster-supply-chain-attack",
     "https://www.bleepingcomputer.com/news/security/optinmonster-wordpress-plugin-hacked-in-cdn-supply-chain-attack/",
@@ -124,20 +50,47 @@
     "https://securityaffairs.com/193616/malware/supply-chain-attack-hits-popular-wordpress-plugins-through-awesome-motive-cdn.html",
     "https://www.infosecurity-magazine.com/news/wordpress-plugin-supply-chain/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "awesome-motive-optinmonster-supply-chain-2026-06-13"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "OptinMonster, TrustPulse and PushEngage WordPress plugins backdoored in Awesome Motive CDN supply-chain attack",
+      "summary": "Attackers stole a CDN API key from Awesome Motive and tampered with JavaScript served to the OptinMonster, TrustPulse and PushEngage WordPress plugins, silently creating rogue administrator accounts and planting backdoors on sites whose logged-in admins loaded the malicious code.",
+      "body": "On **13 June 2026**, security firm **Sansec** disclosed a supply-chain attack against **Awesome Motive**, the company behind a portfolio of widely used WordPress marketing plugins. Attackers had tampered with JavaScript files distributed through Awesome Motive's content delivery network (CDN), poisoning the scripts loaded by the **OptinMonster**, **TrustPulse** and **PushEngage** plugins — OptinMonster alone is installed on at least **1.2 million websites**.\n\n## What happened\n\nThe intruders first exploited a known vulnerability in a third-party plugin, **UpdraftPlus**, running on one of Awesome Motive's marketing website servers. From there they accessed the server, located credentials for the company's CDN account, and used the stolen **CDN API key** to modify JavaScript files served to plugin users. Because the scripts were loaded directly from the legitimate CDN, affected WordPress sites silently pulled the malicious code without any local file change.\n\nThe injected JavaScript was designed to execute inside the browser of any **logged-in WordPress administrator** who loaded an affected page. Riding that administrator's own authenticated session, the code silently created hidden administrator accounts and installed a self-hiding backdoor plugin — handing the attackers persistent, privileged access to compromised sites. Awesome Motive said the tampered scripts were served for a short period starting **12 June**: OptinMonster and TrustPulse were affected briefly that evening, while some PushEngage CDN nodes kept serving the malicious payload until around 19:02 UTC on 14 June.\n\n## Why it matters\n\nThis was a classic CDN supply-chain compromise: a single stolen API key turned trusted, centrally hosted scripts into a delivery channel for backdoors across potentially over a million sites, with no malicious file ever written to the victim servers themselves. Because the payload weaponised the session of whichever administrator happened to load it, detection and clean-up are harder than a conventional plugin update hack. Awesome Motive said it remediated the marketing site, migrated it to a new server and rotated all credentials including the CDN API key, but site owners running the affected plugins were urged to audit for unexpected administrator accounts and unknown plugins.",
+      "timeline": [
+        {
+          "date": "2026-06-12",
+          "event": "Tampered scripts begin serving from Awesome Motive's CDN; malicious code is delivered to OptinMonster and TrustPulse users for a short window the same evening (around 22:17–22:42 UTC)."
+        },
+        {
+          "date": "2026-06-13",
+          "event": "Security firm Sansec discloses the malicious JavaScript found across the OptinMonster, TrustPulse and PushEngage CDN scripts."
+        },
+        {
+          "date": "2026-06-14",
+          "event": "PushEngage CDN nodes continue serving the malicious payload until around 19:02 UTC; Awesome Motive remediates the marketing site, migrates servers and rotates all credentials including the CDN API key."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Les extensions WordPress OptinMonster, TrustPulse et PushEngage piégées par une attaque de chaîne d'approvisionnement via le CDN d'Awesome Motive",
+      "summary": "Des attaquants ont dérobé une clé d'API CDN à Awesome Motive et altéré le JavaScript servi aux extensions WordPress OptinMonster, TrustPulse et PushEngage, créant en silence des comptes administrateurs malveillants et installant des portes dérobées sur les sites dont les administrateurs connectés chargeaient le code piégé.",
+      "body": "Le **13 juin 2026**, la société de sécurité **Sansec** a révélé une attaque de chaîne d'approvisionnement visant **Awesome Motive**, l'entreprise derrière une gamme d'extensions WordPress de marketing très répandues. Les attaquants avaient altéré des fichiers JavaScript distribués via le réseau de diffusion de contenu (CDN) d'Awesome Motive, empoisonnant les scripts chargés par les extensions **OptinMonster**, **TrustPulse** et **PushEngage** — OptinMonster est à elle seule installée sur au moins **1,2 million de sites web**.\n\n## Ce qui s'est passé\n\nLes intrus ont d'abord exploité une vulnérabilité connue d'une extension tierce, **UpdraftPlus**, fonctionnant sur l'un des serveurs du site marketing d'Awesome Motive. De là, ils ont accédé au serveur, repéré les identifiants du compte CDN de l'entreprise, puis utilisé la **clé d'API CDN** dérobée pour modifier les fichiers JavaScript servis aux utilisateurs des extensions. Comme les scripts étaient chargés directement depuis le CDN légitime, les sites WordPress concernés ont récupéré le code malveillant en silence, sans aucune modification de fichier local.\n\nLe JavaScript injecté était conçu pour s'exécuter dans le navigateur de tout **administrateur WordPress connecté** qui chargeait une page affectée. En s'appuyant sur la session authentifiée de cet administrateur, le code créait en silence des comptes administrateurs cachés et installait une extension-porte dérobée capable de se dissimuler — offrant aux attaquants un accès privilégié et persistant aux sites compromis. Awesome Motive a indiqué que les scripts altérés ont été servis durant une courte période à partir du **12 juin** : OptinMonster et TrustPulse ont été touchées brièvement ce soir-là, tandis que certains nœuds CDN de PushEngage ont continué à diffuser la charge malveillante jusqu'à environ 19h02 UTC le 14 juin.\n\n## Pourquoi c'est important\n\nIl s'agit d'une compromission classique de chaîne d'approvisionnement via un CDN : une seule clé d'API dérobée a transformé des scripts de confiance, hébergés de manière centralisée, en canal de diffusion de portes dérobées sur potentiellement plus d'un million de sites, sans qu'aucun fichier malveillant ne soit jamais écrit sur les serveurs des victimes. Parce que la charge utile détournait la session de l'administrateur qui la chargeait, la détection et le nettoyage sont plus ardus qu'avec un piratage de mise à jour d'extension classique. Awesome Motive a déclaré avoir remédié au site marketing, l'avoir migré vers un nouveau serveur et renouvelé tous les identifiants, y compris la clé d'API CDN, mais les propriétaires de sites utilisant les extensions concernées ont été invités à vérifier l'absence de comptes administrateurs inattendus et d'extensions inconnues.",
+      "timeline": [
+        {
+          "date": "2026-06-12",
+          "event": "Des scripts altérés commencent à être servis depuis le CDN d'Awesome Motive ; le code malveillant est diffusé aux utilisateurs d'OptinMonster et de TrustPulse durant une courte fenêtre le soir même (vers 22h17–22h42 UTC)."
+        },
+        {
+          "date": "2026-06-13",
+          "event": "La société de sécurité Sansec révèle le JavaScript malveillant trouvé dans les scripts CDN d'OptinMonster, TrustPulse et PushEngage."
+        },
+        {
+          "date": "2026-06-14",
+          "event": "Les nœuds CDN de PushEngage continuent de servir la charge malveillante jusqu'à environ 19h02 UTC ; Awesome Motive remédie au site marketing, migre ses serveurs et renouvelle tous les identifiants, dont la clé d'API CDN."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-06-13T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:20.649Z",
+  "updatedAt": "2026-11-30T21:00:55.400Z"
 }

@@ -1,156 +1,117 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00661",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00661",
   "state": "published",
-  "lang": "en",
-  "title": "Swiss federal IT office SharePoint servers breached, about 200 accounts compromised",
-  "summary": "Switzerland's Federal Office of Information Technology, Systems and Telecommunication (FOITT/BIT) disclosed that attackers exploited Microsoft SharePoint vulnerabilities on its servers and compromised about 200 user and technical accounts.",
-  "dates": {
-    "disclosed": "2026-08-04",
-    "occurred": "2026-07-28",
-    "confirmed": null,
-    "published": "2026-08-04T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:58.309Z"
+  "source": {
+    "key": "cb:swiss-foitt-sharepoint-2026-08-04",
+    "hash": "11f731df2171646a55fbd038032a5212ebc4077c24990f9a467077b28833129f"
   },
-  "claim": null,
+  "disclosedOn": "2026-08-04",
+  "occurredOn": "2026-07-28",
   "classification": {
-    "vector": "vulnerability-exploit",
-    "impact": "unknown",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "vector": "vulnerability-exploit",
     "responseStatus": "contained"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2.3,
-    "base": 2.5,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 1.4,
-      "organisations": 1.4,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 2
-      },
-      {
-        "party": "organisations",
-        "kind": "SEC",
-        "severity": 2
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:L/PS:2/OB:L/OS:2/SB:U/SS:U/H:P-PRI2+O-SEC2/AS:R/AC:U"
-  },
-  "harm": {
-    "data": null,
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "CH"
+  ],
+  "tags": [
+    "sharepoint",
+    "government",
+    "vulnerability-exploit",
+    "credential-theft",
+    "switzerland",
+    "foitt"
+  ],
+  "rated": "PB:L/PS:2/OB:L/OS:2/SB:U/SS:U/H:P-PRI2+O-SEC2",
   "victim": {
-    "id": "ORG-03397",
     "name": "Federal Office of Information Technology, Systems and Telecommunication",
-    "slug": "federal-office-of-information-technology-systems-and-telecommunication",
-    "sectors": [
-      "public-administration"
-    ],
-    "naics": [
-      "92"
-    ],
-    "countries": [
-      "CH"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 46.948,
+      "lng": 7.4474,
+      "city": "Bern"
+    }
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [
+  "parties": [
     {
+      "role": "victim",
+      "ref": "ORG-03397",
+      "name": "Federal Office of Information Technology, Systems and Telecommunication"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/microsoft-sharepoint",
       "name": "Microsoft SharePoint",
-      "slug": "microsoft-sharepoint"
+      "enriched": true
     },
     {
+      "role": "exploited-product",
+      "ref": "product/microsoft-sharepoint-server",
       "name": "Microsoft SharePoint Server",
-      "slug": "microsoft-sharepoint-server"
+      "enriched": true
     }
   ],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [
-    "CVE-2026-50522",
-    "CVE-2026-56164"
-  ],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "cves": [
     {
-      "date": "2026-07-28",
-      "event": "FOITT security specialists detect unusual activity on the office's SharePoint servers and block internet access to the platform."
+      "id": "CVE-2026-50522"
     },
     {
-      "date": "2026-07-31",
-      "event": "Analysis reveals that login credentials for several accounts have been compromised."
-    },
-    {
-      "date": "2026-08-04",
-      "event": "FOITT publicly announces the cyberattack and the compromise of about 200 accounts."
+      "id": "CVE-2026-56164"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "swiss-foitt-sharepoint-2026-08-04"
+  },
   "references": [
     "https://databreaches.net/2026/08/04/swiss-federal-it-office-hit-by-cyberattack/",
     "https://www.bleepingcomputer.com/news/security/swiss-government-sharepoint-breach-compromised-200-accounts/",
     "https://www.helpnetsecurity.com/2026/08/07/swiss-government-microsoft-sharepoint-vulnerabilities/",
     "https://www.scworld.com/brief/swiss-federal-it-agency-foitt-compromised-about-200-accounts-due-to-sharepoint-flaws"
   ],
-  "crosswalk": {
-    "cyberbreaches": "swiss-foitt-sharepoint-2026-08-04"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Swiss federal IT office SharePoint servers breached, about 200 accounts compromised",
+      "summary": "Switzerland's Federal Office of Information Technology, Systems and Telecommunication (FOITT/BIT) disclosed that attackers exploited Microsoft SharePoint vulnerabilities on its servers and compromised about 200 user and technical accounts.",
+      "body": "On **4 August 2026**, Switzerland's **Federal Office of Information Technology, Systems and Telecommunication** (FOITT, known in German as BIT), which runs IT services for the federal administration, announced that attackers had exploited vulnerabilities in **Microsoft SharePoint** to break into SharePoint servers hosted in the government's own data centers. About **200 accounts**, including both user and technical accounts, were compromised.\n\nSecurity specialists noticed unusual activity on the servers on **28 July 2026** and blocked external internet access to SharePoint the same day. On **31 July**, their analysis showed that the login credentials of several accounts had been compromised. FOITT said it had begun installing Microsoft's security updates as soon as the flaws were disclosed in mid-July, and it reset the passwords of all affected accounts and started reinstalling the servers as a precaution.\n\n## The vulnerabilities\n\nFOITT did not say which flaw was used. Reporting pointed to two SharePoint bugs fixed in Microsoft's July 2026 Patch Tuesday: **CVE-2026-56164**, an actively exploited privilege-escalation flaw, and **CVE-2026-50522**, a critical remote code execution bug that attackers used elsewhere to steal SharePoint machine keys and keep access after patching. The intrusion was part of the broader wave of on-premises SharePoint exploitation that CISA warned about in July.\n\n## Impact\n\nThe office said no confidential information or particularly sensitive personal data is allowed on the affected SharePoint platform, which is used for collaboration and file storage, and that it had found no evidence of data theft beyond the compromised credentials. The **Federal Office for Cybersecurity** and Microsoft supported the investigation, the incident was reported to the State Secretariat for Security Policy, and technical indicators were shared with critical infrastructure operators. No group claimed the attack.\n\n## Why it matters\n\nThe case shows how quickly mass-exploited server flaws reach national governments, even when patching starts promptly: machine-key theft and stolen credentials can let intruders persist after updates are applied. Resetting credentials and rebuilding servers, not only patching, is what closes that gap.",
+      "timeline": [
+        {
+          "date": "2026-07-28",
+          "event": "FOITT security specialists detect unusual activity on the office's SharePoint servers and block internet access to the platform."
+        },
+        {
+          "date": "2026-07-31",
+          "event": "Analysis reveals that login credentials for several accounts have been compromised."
+        },
+        {
+          "date": "2026-08-04",
+          "event": "FOITT publicly announces the cyberattack and the compromise of about 200 accounts."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Serveurs SharePoint de l'office informatique fédéral suisse piratés, environ 200 comptes compromis",
+      "summary": "L'Office fédéral de l'informatique et de la télécommunication (OFIT/BIT) suisse a révélé que des attaquants avaient exploité des vulnérabilités de Microsoft SharePoint sur ses serveurs et compromis environ 200 comptes d'utilisateurs et techniques.",
+      "body": "Le **4 août 2026**, l'**Office fédéral de l'informatique et de la télécommunication** suisse (OFIT, BIT en allemand), qui fournit les services informatiques de l'administration fédérale, a annoncé que des attaquants avaient exploité des vulnérabilités de **Microsoft SharePoint** pour pénétrer dans des serveurs SharePoint hébergés dans les propres centres de données de la Confédération. Environ **200 comptes**, à la fois d'utilisateurs et techniques, ont été compromis.\n\nLes spécialistes sécurité ont remarqué une activité inhabituelle sur les serveurs le **28 juillet 2026** et ont bloqué le jour même l'accès externe à SharePoint depuis Internet. Le **31 juillet**, leur analyse a montré que les identifiants de connexion de plusieurs comptes avaient été compromis. L'OFIT indique avoir commencé à installer les correctifs de Microsoft dès la publication des failles à la mi-juillet ; il a réinitialisé les mots de passe de tous les comptes concernés et lancé par précaution la réinstallation des serveurs.\n\n## Les vulnérabilités\n\nL'OFIT n'a pas précisé quelle faille a été exploitée. Les comptes rendus évoquent deux vulnérabilités SharePoint corrigées lors du Patch Tuesday de juillet 2026 de Microsoft : **CVE-2026-56164**, une élévation de privilèges activement exploitée, et **CVE-2026-50522**, une faille critique d'exécution de code à distance utilisée ailleurs pour voler les clés machine de SharePoint et conserver l'accès après l'application des correctifs. L'intrusion s'inscrit dans la vague plus large d'exploitation de SharePoint sur site contre laquelle la CISA avait mis en garde en juillet.\n\n## Impact\n\nL'office précise qu'aucune information confidentielle ni donnée personnelle particulièrement sensible n'est autorisée sur la plateforme SharePoint touchée, utilisée pour la collaboration et le stockage de fichiers, et qu'il n'a trouvé aucun indice de vol de données au-delà des identifiants compromis. L'**Office fédéral de la cybersécurité** et Microsoft ont appuyé l'enquête, l'incident a été signalé au Secrétariat d'État à la politique de sécurité et des indicateurs techniques ont été partagés avec les exploitants d'infrastructures critiques. Aucun groupe n'a revendiqué l'attaque.\n\n## Pourquoi c'est important\n\nLe cas montre à quelle vitesse les failles de serveurs exploitées en masse atteignent les gouvernements nationaux, même lorsque la correction commence rapidement : le vol de clés machine et d'identifiants peut permettre aux intrus de se maintenir après la mise à jour. C'est la réinitialisation des identifiants et la reconstruction des serveurs, et pas seulement l'application des correctifs, qui comble cette brèche.",
+      "timeline": [
+        {
+          "date": "2026-07-28",
+          "event": "Les spécialistes sécurité de l'OFIT détectent une activité inhabituelle sur les serveurs SharePoint de l'office et bloquent l'accès Internet à la plateforme."
+        },
+        {
+          "date": "2026-07-31",
+          "event": "L'analyse révèle que les identifiants de connexion de plusieurs comptes ont été compromis."
+        },
+        {
+          "date": "2026-08-04",
+          "event": "L'OFIT annonce publiquement la cyberattaque et la compromission d'environ 200 comptes."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-08-04T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:21.828Z",
+  "updatedAt": "2026-11-30T21:00:58.309Z"
 }

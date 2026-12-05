@@ -1,168 +1,137 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00781",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00781",
   "state": "published",
-  "lang": "en",
-  "title": "Toronto Crime Stoppers halts anonymous tips after breach exposes 1.5 million submissions",
-  "summary": "Toronto Crime Stoppers suspended all anonymous tips after a breach of its vendor's platform exposed more than 1.5 million Crime Stoppers tips nationwide, including 176,859 Toronto submissions.",
-  "dates": {
-    "disclosed": "2026-10-22",
-    "occurred": "2026-03-01",
-    "confirmed": null,
-    "published": "2026-10-22T12:00:00.000Z",
-    "updated": "2026-11-30T21:01:03.347Z"
+  "source": {
+    "key": "cb:toronto-crime-stoppers-2026-10-22",
+    "hash": "292b784a4aabee62f479467e7e3a2cb5d934e475b312be827e58447af55f2a95"
   },
-  "claim": null,
+  "eventKey": "chain:origin-navigate360",
+  "disclosedOn": "2026-10-22",
+  "occurredOn": "2026-03-01",
   "classification": {
-    "vector": "supply-chain",
+    "confidence": "reported",
     "impact": "data-theft",
+    "vector": "supply-chain",
     "motive": "hacktivism",
+    "responseStatus": "ongoing",
+    "actorType": "hacktivist",
     "causes": [
       "ICE-401"
-    ],
-    "confidence": "reported",
-    "actorType": "hacktivist",
-    "responseStatus": "ongoing"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 4.8,
-    "base": 5.3,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 5,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 4
-      },
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "O",
-      "SP": "C"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:M/PS:4/OB:L/OS:1/SB:N/SS:0/H:P-PRI4+O-FUN1/AS:R/AC:O/SP:C"
+  "sectors": [
+    "unknown"
+  ],
+  "countries": [
+    "CA"
+  ],
+  "tags": [
+    "data-breach",
+    "crime-stoppers",
+    "third-party",
+    "supply-chain",
+    "hacktivism",
+    "canada",
+    "privacy"
+  ],
+  "figures": {
+    "recordsAffected": 1500000
   },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "rated": "PB:M/PS:4/OB:L/OS:1/SB:N/SS:0/H:P-PRI4+O-FUN1",
   "victim": {
-    "id": "ORG-03513",
     "name": "Toronto Crime Stoppers",
-    "slug": "toronto-crime-stoppers",
-    "sectors": [
-      "unknown"
-    ],
-    "naics": [],
-    "countries": [
-      "CA"
-    ],
-    "sameEvent": [
-      "INC-2026-00869"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00278",
-      "name": "Internet Yiff Machine",
-      "slug": "internet-yiff-machine"
+    "hq": {
+      "lat": 43.6532,
+      "lng": -79.3832,
+      "city": "Toronto"
     }
+  },
+  "actorNames": [
+    "Internet Yiff Machine"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [
+  "parties": [
     {
-      "id": "ORG-03779",
+      "role": "victim",
+      "ref": "ORG-03513",
+      "name": "Toronto Crime Stoppers"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00278",
+      "name": "Internet Yiff Machine"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-03779",
       "name": "Navigate360",
-      "slug": "navigate360"
+      "enriched": true
     }
   ],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [
-      "INC-2026-00869"
-    ],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": 1500000,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "links": [
     {
-      "date": "2026-03",
-      "event": "The hacktivist collective Internet Yiff Machine breaches P3 Global Intel; the stolen data is published through Distributed Denial of Secrets (DDoSecrets)."
-    },
-    {
-      "date": "2026-04",
-      "event": "Navigate360 tells Toronto Crime Stoppers that its data was not taken."
-    },
-    {
-      "date": "2026-06",
-      "event": "Navigate360 reverses course and tells Toronto Crime Stoppers its data was affected, without detailing what was exposed."
-    },
-    {
-      "date": "2026-10-22",
-      "event": "A CBC investigation reports that more than 1.5 million tips were exposed; Toronto Crime Stoppers publishes a timeline and pauses the program."
+      "type": "downstream-of",
+      "to": "INC-2026-00869",
+      "createdAt": "2026-11-28T09:47:20.860Z"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "toronto-crime-stoppers-2026-10-22"
+  },
   "references": [
     "https://www.cbc.ca/news/investigates/crime-stoppers-data-breach-whats-next-9.7392709",
     "https://therecord.media/toronto-crime-tips-org-freezes-ops-after-breach",
     "https://globalnews.ca/news/12113098/toronto-crime-stoppers-cyber-breach/",
     "https://www.theglobeandmail.com/canada/toronto/article-toronto-crime-stoppers-tips-data-breach/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "toronto-crime-stoppers-2026-10-22"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Ideology"
+  "texts": {
+    "en": {
+      "title": "Toronto Crime Stoppers halts anonymous tips after breach exposes 1.5 million submissions",
+      "summary": "Toronto Crime Stoppers suspended all anonymous tips after a breach of its vendor's platform exposed more than 1.5 million Crime Stoppers tips nationwide, including 176,859 Toronto submissions.",
+      "body": "On **22 October 2026**, **Toronto Crime Stoppers** — the anonymous community tip-line that lets the public report crime to police without identifying themselves — suspended its program after a breach of the third-party platform behind it was found to have exposed more than **1.5 million tips** submitted to Crime Stoppers chapters across Canada. The scope became public through an investigation by CBC, which reported that about half of the tips it reviewed contained personal information and that some dated back roughly **25 years**.\n\nThe compromised system belonged to **P3 Global Intel**, the cloud-based tip-management platform operated by **Navigate360**. According to CBC, the breach itself occurred in **March 2026**, when a hacktivist collective calling itself **Internet Yiff Machine** took the data and had it published through Distributed Denial of Secrets (DDoSecrets); the group said its aim was to show that Navigate360 and P3 Global Intel had overstated their security capabilities. For Crime Stoppers, whose entire value rests on the promise of anonymity, the exposure of tipsters' identities is especially damaging.\n\n## Toronto's share of the exposure\n\nToronto Crime Stoppers said the stolen data included **176,859** Toronto tips submitted between January 2022 and November 2025, along with **14,973 names** found within those tips. Navigate360 could not say whether the names belonged to tipsters, suspects, or both. The uncertainty is at the heart of the organisation's concern: an anonymous informant whose identity surfaces in a leaked tip could face retaliation, and the leak may deter future reporting.\n\n## A slow, contested disclosure\n\nThe organisation's own timeline points to a drawn-out and shifting notification. In **April 2026**, Navigate360 told Toronto Crime Stoppers that its data had not been taken; by **June**, the vendor reversed itself and said Toronto's data was affected, but did not specify what had been exposed. Toronto Crime Stoppers says it has since made numerous requests — through lawyers — for the text of the stolen tips, and that Navigate360 has not responded.\n\n## Response and fallout\n\nToronto Crime Stoppers directed Navigate360 to immediately stop accepting and processing tips, told Canada's national anonymous call centre to stop handling Toronto submissions, and asked the public not to submit tips by phone, online, or through its app until a safer method can be established. Other chapters, including Halton and Guelph Wellington, also paused their programs. Privacy experts quoted by CBC described it as potentially one of the most harmful data breaches Canada has seen, and Canadian and Ontario privacy commissioners noted that a legal gap leaves Crime Stoppers largely outside their oversight. The organisation says it is now searching for a way to collect tips that is genuinely anonymous.",
+      "timeline": [
+        {
+          "date": "2026-03",
+          "event": "The hacktivist collective Internet Yiff Machine breaches P3 Global Intel; the stolen data is published through Distributed Denial of Secrets (DDoSecrets)."
+        },
+        {
+          "date": "2026-04",
+          "event": "Navigate360 tells Toronto Crime Stoppers that its data was not taken."
+        },
+        {
+          "date": "2026-06",
+          "event": "Navigate360 reverses course and tells Toronto Crime Stoppers its data was affected, without detailing what was exposed."
+        },
+        {
+          "date": "2026-10-22",
+          "event": "A CBC investigation reports that more than 1.5 million tips were exposed; Toronto Crime Stoppers publishes a timeline and pauses the program."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Toronto Crime Stoppers suspend les signalements anonymes après l'exposition de 1,5 million de dénonciations",
+      "summary": "Toronto Crime Stoppers a suspendu les signalements anonymes après qu'une intrusion dans la plateforme de son prestataire a exposé plus de 1,5 million de dénonciations, dont 176 859 à Toronto.",
+      "body": "Le **22 octobre 2026**, **Toronto Crime Stoppers** — la ligne de signalement anonyme qui permet au public de dénoncer des crimes à la police sans dévoiler son identité — a suspendu son programme après qu'une intrusion dans la plateforme tierce qui le sous-tend s'est avérée avoir exposé plus de **1,5 million de dénonciations** soumises aux antennes de Crime Stoppers partout au Canada. L'ampleur de l'affaire a été rendue publique par une enquête de CBC, qui a rapporté qu'environ la moitié des dénonciations examinées contenaient des renseignements personnels et que certaines remontaient à près de **25 ans**.\n\nLe système compromis appartenait à **P3 Global Intel**, la plateforme de gestion des dénonciations hébergée dans le cloud et exploitée par **Navigate360**. Selon CBC, l'intrusion elle-même remonte à **mars 2026**, lorsqu'un collectif hacktiviste se faisant appeler **Internet Yiff Machine** a dérobé les données et les a fait publier via Distributed Denial of Secrets (DDoSecrets) ; le groupe a affirmé vouloir démontrer que Navigate360 et P3 Global Intel avaient surestimé leurs capacités de sécurité. Pour Crime Stoppers, dont toute la valeur repose sur la promesse d'anonymat, l'exposition de l'identité des informateurs est particulièrement dommageable.\n\n## La part torontoise de l'exposition\n\nToronto Crime Stoppers a indiqué que les données dérobées comprenaient **176 859** dénonciations torontoises soumises entre janvier 2022 et novembre 2025, ainsi que **14 973 noms** figurant dans ces dénonciations. Navigate360 n'a pas pu dire si ces noms correspondaient à des informateurs, à des suspects, ou aux deux. Cette incertitude est au cœur des préoccupations de l'organisme : un informateur anonyme dont l'identité apparaît dans une dénonciation divulguée pourrait faire l'objet de représailles, et la fuite risque de dissuader de futurs signalements.\n\n## Une divulgation lente et contestée\n\nLa chronologie publiée par l'organisme révèle une notification étalée dans le temps et fluctuante. En **avril 2026**, Navigate360 a affirmé à Toronto Crime Stoppers que ses données n'avaient pas été dérobées ; dès le mois de **juin**, le prestataire est revenu sur sa position et a déclaré que les données torontoises avaient été touchées, sans préciser ce qui avait été exposé. Toronto Crime Stoppers indique avoir depuis adressé, par l'intermédiaire de ses avocats, de nombreuses demandes pour obtenir le texte des dénonciations dérobées, et que Navigate360 n'y a pas répondu.\n\n## Réaction et retombées\n\nToronto Crime Stoppers a ordonné à Navigate360 de cesser immédiatement de recevoir et de traiter les dénonciations, a demandé au centre d'appels anonyme national du Canada d'arrêter de traiter les signalements torontois, et a invité le public à ne plus soumettre de dénonciations par téléphone, en ligne ou via son application tant qu'une méthode plus sûre n'aura pas été mise en place. D'autres antennes, dont celles de Halton et de Guelph Wellington, ont également suspendu leurs programmes. Des experts en protection de la vie privée cités par CBC ont qualifié l'affaire de potentiellement l'une des fuites de données les plus dommageables qu'ait connues le Canada, et les commissaires à la protection de la vie privée du Canada et de l'Ontario ont relevé qu'un vide juridique laisse Crime Stoppers largement en dehors de leur champ de surveillance. L'organisme indique chercher désormais un moyen de recueillir les dénonciations de façon véritablement anonyme.",
+      "timeline": [
+        {
+          "date": "2026-03",
+          "event": "Le collectif hacktiviste Internet Yiff Machine compromet P3 Global Intel ; les données dérobées sont publiées via Distributed Denial of Secrets (DDoSecrets)."
+        },
+        {
+          "date": "2026-04",
+          "event": "Navigate360 affirme à Toronto Crime Stoppers que ses données n'ont pas été dérobées."
+        },
+        {
+          "date": "2026-06",
+          "event": "Navigate360 revient sur sa position et indique à Toronto Crime Stoppers que ses données ont bien été touchées, sans préciser ce qui a été exposé."
+        },
+        {
+          "date": "2026-10-22",
+          "event": "Une enquête de CBC révèle que plus de 1,5 million de dénonciations ont été exposées ; Toronto Crime Stoppers publie une chronologie et suspend son programme."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-10-22T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:25.450Z",
+  "updatedAt": "2026-11-30T21:01:03.347Z"
 }

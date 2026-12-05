@@ -1,208 +1,155 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2012-00018",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2012-00018",
   "state": "published",
-  "lang": "en",
-  "title": "Saudi Aramco Shamoon wiper",
-  "summary": "Iranian-attributed Shamoon wiper destroyed data on roughly 30,000 Saudi Aramco workstations on a single day, taking the world's largest oil company's IT estate offline for two weeks. The first major Iranian retaliatory cyber operation.",
-  "dates": {
-    "disclosed": "2012-08-15",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2012-08-15T12:00:00.000Z",
-    "updated": "2026-12-02T15:55:02.930Z"
+  "source": {
+    "key": "cb:saudi-aramco-shamoon-2012",
+    "hash": "b50cb4eb673426f9dc719a85ad266902de7ecf78b225fae91d6f7c12c2d3f3f2"
   },
-  "claim": null,
+  "disclosedOn": "2012-08-15",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "destruction",
     "motive": "sabotage",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "unknown",
     "responseStatus": "contained"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.9,
-    "base": 2.1,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 2.1,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 3
-      },
-      {
-        "party": "organisations",
-        "kind": "PRO",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U",
-      "CO": "8"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:L/OS:3/SB:N/SS:0/H:O-FUN3+O-PRO1/AS:R/AC:U/CO:8"
-  },
-  "harm": {
-    "data": null,
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": "destroyed",
-    "disrupted": true,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00053",
-    "name": "Saudi Aramco",
-    "slug": "saudi-aramco",
-    "sectors": [
-      "utilities"
-    ],
-    "naics": [
-      "22"
-    ],
-    "countries": [
-      "SA"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00318",
-      "name": "APT33",
-      "slug": "apt33",
-      "aliases": [
-        "APT 33",
-        "Elfin",
-        "MAGNALLIUM",
-        "Refined Kitten",
-        "HOLMIUM",
-        "COBALT TRINITY",
-        "ATK35",
-        "Peach Sandstorm",
-        "TA451"
-      ],
-      "externalIds": {
-        "misp": "4f69ec6d-cb6b-42af-b8e2-920a2aa4be10",
-        "mitre": "G0064",
-        "malpedia": "APT33"
-      },
-      "attribution": {
-        "certainty": "suspected"
-      }
-    },
-    {
-      "id": "ACT-00916",
-      "name": "Shamoon Group",
-      "slug": "shamoon-group",
-      "aliases": [
-        "Cutting Sword of Justice"
-      ],
-      "externalIds": {
-        "misp": "092622dd-7673-487b-af2e-03529809c910",
-        "malpedia": "Shamoon Group"
-      },
-      "attribution": {
-        "basis": "self-claimed",
-        "certainty": "stated"
-      }
-    }
+  "sectors": [
+    "utilities"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
+  "countries": [
+    "SA"
+  ],
+  "tags": [
+    "wiper",
+    "shamoon",
+    "iran",
+    "saudi-aramco",
+    "energy"
+  ],
+  "figures": {
     "lossUsd": 200000000,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
     "downtimeHours": 336
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:U/PS:U/OB:L/OS:3/SB:N/SS:0/H:O-FUN3+O-PRO1",
+  "victim": {
+    "name": "Saudi Aramco",
+    "hq": {
+      "lat": 26.2911,
+      "lng": 50.0577,
+      "city": "Dhahran, Saudi Arabia"
+    }
+  },
+  "actorNames": [
+    "APT33",
+    "Shamoon Group"
+  ],
+  "parties": [
     {
-      "date": "2012-08-15",
-      "event": "On the eve of Eid al-Fitr — a day when most Saudi Aramco staff were on holiday and IT operations were minimally staffed — Shamoon detonates across approximately 30,000 Saudi Aramco workstations and 10,000 servers. The wiper overwrites the master boot record and partition table on each affected system."
+      "role": "victim",
+      "ref": "ORG-00053",
+      "name": "Saudi Aramco"
     },
     {
-      "date": "2012-08-15",
-      "event": "Saudi Aramco staff returning to work find machines displaying a partial burning U.S. flag and a message from 'Cutting Sword of Justice'. The Saudi Aramco network is taken offline as a containment measure."
+      "role": "actor",
+      "ref": "ACT-00318",
+      "name": "APT33",
+      "certainty": "suspected"
     },
     {
-      "date": "2012-08-25",
-      "event": "Saudi Aramco begins gradual IT restoration. Crude oil production from Saudi fields is unaffected because production operates on isolated ICS infrastructure; only the corporate IT side is disabled."
-    },
-    {
-      "date": "2012-08-26",
-      "event": "Saudi Aramco publicly states that IT systems are 'almost fully restored'."
-    },
-    {
-      "date": "2012-09-10",
-      "event": "Saudi Aramco confirms full restoration. Crude oil production continues uninterrupted throughout."
-    },
-    {
-      "date": "2012-10-11",
-      "event": "U.S. Defense Secretary Leon Panetta publicly attributes Shamoon to Iran in a New York speech, calling the attack 'probably the most destructive that the private sector has seen to date'."
-    },
-    {
-      "date": "2016-11-17",
-      "event": "Shamoon 2 wave begins against multiple Saudi government and private targets, including Saudi General Authority of Civil Aviation. Same wiper code lineage."
-    },
-    {
-      "date": "2018-12-12",
-      "event": "Shamoon 3 / 'Stonedrill' wave hits Italian oil company Saipem, primarily affecting its Middle East operations."
+      "role": "actor",
+      "ref": "ACT-00916",
+      "name": "Shamoon Group",
+      "basis": "self-claimed"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "saudi-aramco-shamoon-2012"
+  },
   "references": [
     "https://www.aramco.com/en/news-media/news/2012/restoration-of-it-services",
     "https://www.symantec.com/connect/blogs/shamoon-attacks",
     "https://www.reuters.com/article/cybersecurity-aramco-idUKL5N0YA2I320150514"
   ],
-  "crosswalk": {
-    "cyberbreaches": "saudi-aramco-shamoon-2012"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "integrity"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Grudge"
+  "texts": {
+    "en": {
+      "title": "Saudi Aramco Shamoon wiper",
+      "summary": "Iranian-attributed Shamoon wiper destroyed data on roughly 30,000 Saudi Aramco workstations on a single day, taking the world's largest oil company's IT estate offline for two weeks. The first major Iranian retaliatory cyber operation.",
+      "body": "On the night of **15 August 2012** — the eve of **Eid al-Fitr**, a religious holiday when most Saudi Aramco staff were away from the office and IT operations were minimally staffed — operators deployed the **Shamoon** wiper across approximately **30,000 workstations** and **10,000 servers** at **Saudi Aramco**, the world's largest oil company by reserves. The wiper destroyed the master boot record on each affected system, rendering them unbootable.\n\nIt was the **first major Iranian retaliatory cyber operation** following the Stuxnet attack on Natanz, and the most-destructive cyber operation against a private-sector target on public record at the time.\n\n## What happened\n\nShamoon's design was straightforward by modern standards but operationally devastating:\n\n1. **Lateral movement** across Saudi Aramco's corporate IT network using harvested credentials and Windows administrative protocols.\n2. **Time-delayed detonation** synchronised across all infected systems to a specific moment on the eve of Eid — chosen so that:\n   - Most staff would be unavailable to respond.\n   - Detection delay would maximise spread before manual containment.\n3. **Master Boot Record overwrite** on each affected system with a randomised set of bytes that included, on a subset of machines, an image of a **partially-burning U.S. flag** — the political framing of the attack.\n4. **Notification** to systems-administration tooling that the operation was complete; a public claim followed under the persona **\"Cutting Sword of Justice\"**.\n\nApproximately **30,000 workstations and 10,000 servers** were rendered unbootable. Saudi Aramco's response was to **physically disconnect its entire corporate network** to halt spread — leaving the world's largest oil company without functional internal IT for over a week.\n\n## What survived\n\nThe critical operational detail of Shamoon — repeatedly cited in subsequent ICS/OT-security training — is that **oil production continued unaffected**. Saudi Aramco's upstream production:\n\n- Operated on **dedicated ICS infrastructure** isolated from corporate IT.\n- Used **separate networks** (not the corporate domain) for industrial control.\n- Had **air-gapped configuration management** for the field equipment running pumps, separators, and pipeline controls.\n\nThe architectural separation that protected oil production was deliberate and pre-existing — not a result of the incident response. The lesson — that **OT and IT must be architecturally distinct** — predates Shamoon but was amplified by the attack's vivid contrast between corporate-IT devastation and production continuity.\n\n## Impact\n\n- **30,000+ workstations and 10,000+ servers** destroyed; physical replacement was the primary remediation path.\n- **Two weeks of degraded corporate IT operations** at Saudi Aramco.\n- **Crude oil production unaffected** throughout.\n- **Direct remediation cost**: ~$100M for hardware replacement and rebuild; total estimated impact ~$200M including business disruption.\n- **No data exfiltration** publicly attributed — Shamoon was pure destruction, not espionage.\n\n## Attribution\n\nIn **October 2012**, U.S. Defense Secretary **Leon Panetta** publicly named Iran as responsible for the Shamoon attack in a high-profile speech in New York, calling it \"**probably the most destructive that the private sector has seen to date**\" and framing it as part of an emerging \"cyber Pearl Harbor\" risk landscape.\n\nSubsequent industry analysis (Mandiant, Symantec, Kaspersky) tied the Shamoon code lineage to **APT33** (also known as **Elfin** and **Refined Kitten**), an Iranian-attributed cluster aligned with the **Islamic Revolutionary Guard Corps (IRGC)**. The same code family resurfaced in:\n\n- **Shamoon 2 (November 2016)** against multiple Saudi government and private targets, including the Saudi General Authority of Civil Aviation.\n- **Shamoon 3 / Stonedrill (December 2018)** against Italian oil company **Saipem**, primarily affecting its Middle East operations.\n\nThe operational continuity over six years across three Shamoon waves established the **Iranian cyber capability** as a persistent and operationally-mature threat to energy-sector targets.\n\n## Why it matters\n\nSaudi Aramco / Shamoon is the **canonical case for state-retaliatory cyber operations against critical-infrastructure private-sector targets**. It established:\n\n- That **Iran would respond to cyber operations against its nuclear programme** with cyber operations of its own. Stuxnet (2010) → Shamoon (2012) is the most-cited example of cyber-strategic action-and-reaction.\n- That **destructive wipers, not just espionage** are a category of state cyber capability. Pre-Shamoon, state cyber operations were widely understood as primarily intelligence-collection oriented; Shamoon demonstrated state willingness to cause durable damage.\n- That **OT-IT separation is a critical infrastructure protection** at the architectural level. Saudi Aramco's pre-existing separation is now the canonical model.\n- That **Iranian cyber capability** is sustained and operationally serious. Subsequent operations — Las Vegas Sands 2014, multiple Saudi targets 2016–2017, U.S. dam intrusion attempts 2013, election-interference operations 2020 — all trace operational lineage to the Iranian capability that Saudi Aramco / Shamoon publicly demonstrated.",
+      "timeline": [
+        {
+          "date": "2012-08-15",
+          "event": "On the eve of Eid al-Fitr — a day when most Saudi Aramco staff were on holiday and IT operations were minimally staffed — Shamoon detonates across approximately 30,000 Saudi Aramco workstations and 10,000 servers. The wiper overwrites the master boot record and partition table on each affected system."
+        },
+        {
+          "date": "2012-08-15",
+          "event": "Saudi Aramco staff returning to work find machines displaying a partial burning U.S. flag and a message from 'Cutting Sword of Justice'. The Saudi Aramco network is taken offline as a containment measure."
+        },
+        {
+          "date": "2012-08-25",
+          "event": "Saudi Aramco begins gradual IT restoration. Crude oil production from Saudi fields is unaffected because production operates on isolated ICS infrastructure; only the corporate IT side is disabled."
+        },
+        {
+          "date": "2012-08-26",
+          "event": "Saudi Aramco publicly states that IT systems are 'almost fully restored'."
+        },
+        {
+          "date": "2012-09-10",
+          "event": "Saudi Aramco confirms full restoration. Crude oil production continues uninterrupted throughout."
+        },
+        {
+          "date": "2012-10-11",
+          "event": "U.S. Defense Secretary Leon Panetta publicly attributes Shamoon to Iran in a New York speech, calling the attack 'probably the most destructive that the private sector has seen to date'."
+        },
+        {
+          "date": "2016-11-17",
+          "event": "Shamoon 2 wave begins against multiple Saudi government and private targets, including Saudi General Authority of Civil Aviation. Same wiper code lineage."
+        },
+        {
+          "date": "2018-12-12",
+          "event": "Shamoon 3 / 'Stonedrill' wave hits Italian oil company Saipem, primarily affecting its Middle East operations."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Wiper Shamoon contre Saudi Aramco",
+      "summary": "Le wiper Shamoon, attribué à l'Iran, a détruit les données d'environ 30 000 postes de travail de Saudi Aramco en une seule journée, mettant hors ligne pendant deux semaines le parc informatique de la plus grande compagnie pétrolière au monde. La première grande opération cyber iranienne de représailles.",
+      "body": "Dans la nuit du **15 août 2012** — la veille de l'**Aïd al-Fitr**, une fête religieuse durant laquelle la plupart du personnel de Saudi Aramco était absent du bureau et où les opérations informatiques fonctionnaient en effectif minimal — des opérateurs ont déployé le wiper **Shamoon** sur environ **30 000 postes de travail** et **10 000 serveurs** chez **Saudi Aramco**, la plus grande compagnie pétrolière au monde en termes de réserves. Le wiper a détruit le master boot record de chaque système touché, les rendant non amorçables.\n\nIl s'agissait de la **première grande opération cyber iranienne de représailles** suite à l'attaque Stuxnet contre Natanz, et de l'opération cyber la plus destructrice contre une cible du secteur privé jamais documentée publiquement à l'époque.\n\n## Ce qui s'est passé\n\nLa conception de Shamoon était simple selon les standards modernes, mais opérationnellement dévastatrice :\n\n1. **Déplacement latéral** dans le réseau informatique d'entreprise de Saudi Aramco à l'aide d'identifiants récoltés et de protocoles d'administration Windows.\n2. **Déclenchement à retardement** synchronisé sur tous les systèmes infectés à un moment précis de la veille de l'Aïd — choisi pour que :\n   - La plupart du personnel soit indisponible pour réagir.\n   - Le délai de détection maximise la propagation avant tout confinement manuel.\n3. **Écrasement du master boot record** de chaque système touché par un ensemble d'octets aléatoires comprenant, sur une partie des machines, l'image d'un **drapeau américain partiellement en flammes** — le cadrage politique de l'attaque.\n4. **Notification** aux outils d'administration système que l'opération était terminée ; une revendication publique a suivi sous la persona **« Cutting Sword of Justice »**.\n\nEnviron **30 000 postes de travail et 10 000 serveurs** ont été rendus non amorçables. La réponse de Saudi Aramco a consisté à **déconnecter physiquement l'intégralité de son réseau d'entreprise** pour stopper la propagation — laissant la plus grande compagnie pétrolière au monde sans informatique interne fonctionnelle pendant plus d'une semaine.\n\n## Ce qui a survécu\n\nLe détail opérationnel crucial de Shamoon — régulièrement cité dans les formations ultérieures en sécurité ICS/OT — est que **la production de pétrole s'est poursuivie sans être affectée**. La production amont de Saudi Aramco :\n\n- Fonctionnait sur une **infrastructure ICS dédiée**, isolée de l'informatique d'entreprise.\n- Utilisait des **réseaux séparés** (et non le domaine d'entreprise) pour le contrôle industriel.\n- Disposait d'une **gestion de configuration en réseau isolé (air-gap)** pour les équipements de terrain pilotant pompes, séparateurs et contrôles de pipeline.\n\nLa séparation architecturale qui a protégé la production de pétrole était délibérée et préexistante — et non le résultat de la réponse à l'incident. La leçon — selon laquelle **l'OT et l'IT doivent être architecturalement distincts** — précède Shamoon mais a été amplifiée par le contraste saisissant de l'attaque entre la dévastation de l'informatique d'entreprise et la continuité de la production.\n\n## Impact\n\n- **Plus de 30 000 postes de travail et 10 000 serveurs** détruits ; le remplacement physique a constitué la principale voie de remédiation.\n- **Deux semaines d'opérations informatiques d'entreprise dégradées** chez Saudi Aramco.\n- **Production de pétrole brut épargnée** tout du long.\n- **Coût direct de remédiation** : ~100 M$ pour le remplacement et la reconstruction du matériel ; impact total estimé à ~200 M$ en incluant la perturbation des activités.\n- **Aucune exfiltration de données** attribuée publiquement — Shamoon relevait de la pure destruction, et non de l'espionnage.\n\n## Attribution\n\nEn **octobre 2012**, le secrétaire américain à la Défense **Leon Panetta** a publiquement désigné l'Iran comme responsable de l'attaque Shamoon lors d'un discours très médiatisé à New York, la qualifiant de « **probablement la plus destructrice que le secteur privé ait connue à ce jour** » et la présentant comme s'inscrivant dans un paysage de risque émergent de « cyber Pearl Harbor ».\n\nLes analyses sectorielles ultérieures (Mandiant, Symantec, Kaspersky) ont rattaché la lignée de code de Shamoon à **APT33** (également connu sous les noms d'**Elfin** et de **Refined Kitten**), un groupe attribué à l'Iran et aligné sur le **Corps des Gardiens de la révolution islamique (CGRI)**. La même famille de code a refait surface dans :\n\n- **Shamoon 2 (novembre 2016)** contre de multiples cibles gouvernementales et privées saoudiennes, dont la Saudi General Authority of Civil Aviation.\n- **Shamoon 3 / Stonedrill (décembre 2018)** contre la compagnie pétrolière italienne **Saipem**, affectant principalement ses opérations au Moyen-Orient.\n\nLa continuité opérationnelle sur six ans à travers trois vagues Shamoon a établi la **capacité cyber iranienne** comme une menace persistante et opérationnellement mature pour les cibles du secteur de l'énergie.\n\n## Pourquoi c'est important\n\nSaudi Aramco / Shamoon est le **cas canonique des opérations cyber étatiques de représailles contre des cibles d'infrastructures critiques du secteur privé**. Il a établi :\n\n- Que l'**Iran répondrait aux opérations cyber contre son programme nucléaire** par ses propres opérations cyber. Stuxnet (2010) → Shamoon (2012) est l'exemple le plus cité d'action-réaction cyber-stratégique.\n- Que les **wipers destructeurs, et non le seul espionnage**, constituent une catégorie de capacité cyber étatique. Avant Shamoon, les opérations cyber étatiques étaient largement perçues comme principalement orientées vers la collecte de renseignement ; Shamoon a démontré la volonté d'un État de causer des dommages durables.\n- Que la **séparation OT-IT est une protection des infrastructures critiques** au niveau architectural. La séparation préexistante de Saudi Aramco est désormais le modèle canonique.\n- Que la **capacité cyber iranienne** est durable et opérationnellement sérieuse. Les opérations ultérieures — Las Vegas Sands en 2014, de multiples cibles saoudiennes en 2016-2017, des tentatives d'intrusion sur un barrage américain en 2013, des opérations d'ingérence électorale en 2020 — remontent toutes à la lignée opérationnelle de la capacité iranienne que Saudi Aramco / Shamoon a publiquement démontrée.",
+      "timeline": [
+        {
+          "date": "2012-08-15",
+          "event": "À la veille de l'Aïd al-Fitr — un jour où la plupart du personnel de Saudi Aramco était en congé et où les opérations informatiques fonctionnaient en effectif minimal — Shamoon se déclenche sur environ 30 000 postes de travail et 10 000 serveurs de Saudi Aramco. Le wiper écrase le master boot record et la table de partition de chaque système touché."
+        },
+        {
+          "date": "2012-08-15",
+          "event": "Le personnel de Saudi Aramco de retour au travail trouve des machines affichant un drapeau américain partiellement en flammes et un message de « Cutting Sword of Justice ». Le réseau de Saudi Aramco est mis hors ligne à titre de mesure de confinement."
+        },
+        {
+          "date": "2012-08-25",
+          "event": "Saudi Aramco entame la restauration progressive de son informatique. La production de pétrole brut des champs saoudiens est épargnée car la production fonctionne sur une infrastructure ICS isolée ; seul le volet informatique de l'entreprise est mis hors service."
+        },
+        {
+          "date": "2012-08-26",
+          "event": "Saudi Aramco déclare publiquement que les systèmes informatiques sont « presque entièrement restaurés »."
+        },
+        {
+          "date": "2012-09-10",
+          "event": "Saudi Aramco confirme la restauration complète. La production de pétrole brut s'est poursuivie sans interruption tout du long."
+        },
+        {
+          "date": "2012-10-11",
+          "event": "Le secrétaire américain à la Défense Leon Panetta attribue publiquement Shamoon à l'Iran lors d'un discours à New York, qualifiant l'attaque de « probablement la plus destructrice que le secteur privé ait connue à ce jour »."
+        },
+        {
+          "date": "2016-11-17",
+          "event": "La vague Shamoon 2 commence contre de multiples cibles gouvernementales et privées saoudiennes, dont la Saudi General Authority of Civil Aviation. Même lignée de code de wiper."
+        },
+        {
+          "date": "2018-12-12",
+          "event": "La vague Shamoon 3 / « Stonedrill » frappe la compagnie pétrolière italienne Saipem, affectant principalement ses opérations au Moyen-Orient."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2012-08-15T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:25:54.695Z",
+  "updatedAt": "2026-12-02T15:55:02.930Z"
 }

@@ -1,151 +1,70 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00353",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00353",
   "state": "published",
-  "lang": "en",
-  "title": "Leak at Alumni Université Côte d'Azur (via AlumnForce)",
-  "summary": "In April 2026, alumni data of Université Côte d'Azur was exposed as part of a breach of the AlumnForce platform, leaking names, contact details, education and detailed professional/career information for tens of thousands of graduates, within a wider 2.7-million-record leak across 49 institutions.",
-  "dates": {
-    "disclosed": "2026-04-10",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2026-04-10T12:00:00.000Z",
-    "updated": "2026-11-28T10:30:53.260Z"
+  "source": {
+    "key": "cb:alumni-universite-cote-d-azur-2026-04-10-blf",
+    "hash": "86394c49cfc2fb356f134c6de846b537f368b52e0cc14de36e9d463a96de506f"
   },
-  "claim": null,
+  "eventKey": "chain:alumnforce-2-7-millions-etudiants-exposes",
+  "disclosedOn": "2026-04-10",
   "classification": {
-    "vector": "supply-chain",
+    "confidence": "reported",
     "impact": "data-theft",
-    "motive": "unknown",
+    "vector": "supply-chain",
+    "responseStatus": "contained",
     "causes": [
       "ICE-401"
-    ],
-    "confidence": "reported",
-    "actorType": "unknown",
-    "responseStatus": "contained"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.6,
-    "base": 1.8,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 1,
-      "organisations": 0.9,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      },
-      {
-        "party": "organisations",
-        "kind": "TRU",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "O",
-      "SP": "C"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:M/PS:1/OB:M/OS:1/SB:N/SS:0/H:P-PRI1+O-TRU1/AS:R/AC:O/SP:C"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "basic",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "education"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "rated": "PB:M/PS:1/OB:M/OS:1/SB:N/SS:0/H:P-PRI1+O-TRU1",
   "victim": {
-    "id": "ORG-03096",
-    "name": "Alumni Université Côte d'Azur",
-    "slug": "alumni-universite-cote-d-azur",
-    "sectors": [
-      "education"
-    ],
-    "naics": [
-      "61"
-    ],
-    "countries": [
-      "FR"
-    ],
-    "sameEvent": [
-      "INC-2026-00335",
-      "INC-2026-00348",
-      "INC-2026-00356",
-      "INC-2026-00357",
-      "INC-2026-00360",
-      "INC-2026-00376"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "name": "Alumni Université Côte d'Azur"
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [
+  "parties": [
     {
-      "id": "ORG-03079",
+      "role": "victim",
+      "ref": "ORG-03096",
+      "name": "Alumni Université Côte d'Azur"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-03079",
       "name": "AlumnForce",
-      "slug": "alumnforce"
+      "enriched": true
     }
   ],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [
-      "INC-2026-00335"
-    ],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-00335",
+      "createdAt": "2026-11-28T01:46:07.037Z"
+    }
+  ],
+  "crosswalk": {
+    "cyberbreaches": "alumni-universite-cote-d-azur-2026-04-10-blf"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [],
   "references": [
     "https://www.cyberattaque.org/alumnforce-2-7-millions-etudiants-exposes/",
     "https://www.le-droit.fr/blog/fuite-donnees-alumnforce-avril-2026",
     "https://www.hendryadrian.com/alumnforce-data-breach-exposes-2-7-million-user-records/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "alumni-universite-cote-d-azur-2026-04-10-blf"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Leak at Alumni Université Côte d'Azur (via AlumnForce)",
+      "summary": "In April 2026, alumni data of Université Côte d'Azur was exposed as part of a breach of the AlumnForce platform, leaking names, contact details, education and detailed professional/career information for tens of thousands of graduates, within a wider 2.7-million-record leak across 49 institutions."
+    },
+    "fr": {
+      "title": "Fuite chez Alumni Université Côte d’Azur (via AlumnForce)",
+      "summary": "En avril 2026, les données des anciens de l’Université Côte d’Azur ont été exposées dans le cadre d’une fuite de la plateforme AlumnForce, divulguant noms, coordonnées, diplômes et informations professionnelles détaillées de dizaines de milliers de diplômés, au sein d’une fuite plus large de 2,7 millions de profils sur 49 établissements."
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-04-10T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:14.538Z",
+  "updatedAt": "2026-11-28T10:30:53.260Z"
 }

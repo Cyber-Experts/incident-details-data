@@ -1,163 +1,121 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2022-00096",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2022-00096",
   "state": "published",
-  "lang": "en",
-  "title": "EPM BlackCat ransomware attack",
-  "summary": "The BlackCat/ALPHV ransomware gang crippled Colombia's largest public utility, Empresas Públicas de Medellín, forcing 4,000 staff to work offline and disrupting electricity, water, and gas billing across 123 municipalities.",
-  "dates": {
-    "disclosed": "2022-12-12",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2022-12-12T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:13.256Z"
+  "source": {
+    "key": "cb:epm-2022",
+    "hash": "8ea353d63fbf5555ea75b95897fe0980f17496f6865c2f23df728b2989183fee"
   },
-  "claim": null,
+  "disclosedOn": "2022-12-12",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "criminal",
-    "responseStatus": "resolved"
+    "responseStatus": "resolved",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.1,
-    "base": 1.2,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:1/OB:L/OS:U/SB:U/SS:U/H:P-PRI1/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "utilities"
+  ],
+  "countries": [
+    "CO"
+  ],
+  "tags": [
+    "ransomware",
+    "blackcat",
+    "alphv",
+    "critical-infrastructure",
+    "utility"
+  ],
   "victim": {
-    "id": "ORG-00919",
     "name": "Empresas Públicas de Medellín",
-    "slug": "empresas-publicas-de-medellin",
-    "sectors": [
-      "utilities"
-    ],
-    "naics": [
-      "22"
-    ],
-    "countries": [
-      "CO"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 6.2518,
+      "lng": -75.5636,
+      "city": "Medellín, Antioquia"
+    }
   },
-  "actors": [
+  "actorNames": [
+    "ALPHV"
+  ],
+  "parties": [
     {
-      "id": "ACT-00158",
+      "role": "victim",
+      "ref": "ORG-00919",
+      "name": "Empresas Públicas de Medellín"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00158",
       "name": "ALPHV",
-      "slug": "alphv",
-      "aliases": [
-        "BlackCat",
-        "Noberus"
-      ],
-      "attribution": {
-        "certainty": "suspected"
-      }
+      "certainty": "suspected"
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "epm-2022"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2022-12-12",
-      "event": "EPM detects a ransomware attack that encrypts internal systems and disrupts online services."
-    },
-    {
-      "date": "2022-12-13",
-      "event": "EPM activates business continuity plans and instructs roughly 4,000 employees to work from home as IT infrastructure is taken offline."
-    },
-    {
-      "date": "2022-12-14",
-      "event": "EPM confirms publicly that it is the target of a cyberattack, while stressing that electricity, water, and gas supply continues uninterrupted."
-    },
-    {
-      "date": "2022-12-16",
-      "event": "Chilean researcher Germán Fernández identifies a sample of BlackCat's 'ExMatter' data-theft tool uploaded from Colombia, linking the attack to ALPHV."
-    },
-    {
-      "date": "2022-12-19",
-      "event": "EPM continues operating manual contingency processes for billing and customer services while restoring systems."
-    }
-  ],
   "references": [
     "https://www.bleepingcomputer.com/news/security/colombian-energy-supplier-epm-hit-by-blackcat-ransomware-attack/",
     "https://heimdalsecurity.com/blog/blackcat-ransomware-targets-colombian-energy-supplier-epm/",
     "https://www.securitynewspaper.com/2022/12/16/biggest-electricity-water-and-gas-company-in-colombia-empresas-publicas-de-medellin-epm-suffers-ransomware-attack/",
     "https://www.financecolombia.com/epm-falls-victim-to-ransomware-attack/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "epm-2022"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "EPM BlackCat ransomware attack",
+      "summary": "The BlackCat/ALPHV ransomware gang crippled Colombia's largest public utility, Empresas Públicas de Medellín, forcing 4,000 staff to work offline and disrupting electricity, water, and gas billing across 123 municipalities.",
+      "body": "On **12 December 2022**, **Empresas Públicas de Medellín (EPM)** — Colombia's largest publicly owned multi-utility — was struck by a ransomware attack widely attributed to the **BlackCat (ALPHV)** operation. The intrusion encrypted internal systems and forced one of the country's most important critical-infrastructure operators into days of manual, paper-based working.\n\n## What happened\n\nEPM provides electricity, water, natural gas, and sanitation to roughly **123 municipalities** and is one of the largest companies in Colombia, with revenues exceeding the equivalent of tens of billions of dollars. On the morning of **12 December 2022**, the company detected that internal systems had been encrypted and that online customer services had gone dark.\n\nThe following day, EPM told approximately **4,000 employees** to work from home and pulled large parts of its IT infrastructure offline to contain the spread. The company publicly characterised the event as a cyberattack while emphasising that the physical supply of utilities — generation, water treatment, and distribution — was never interrupted, because operational technology was isolated from the affected corporate network.\n\n## Attribution\n\nEPM never officially named the perpetrator. However, the Chilean security researcher **Germán Fernández** discovered a fresh sample of **ExMatter**, the bespoke data-exfiltration tool used by the **BlackCat/ALPHV** ransomware-as-a-service operation, uploaded to a malware-analysis service from Colombia in the same window. The ExMatter sample pointed to a poorly secured remote server, and researchers concluded BlackCat was behind the EPM intrusion and had stolen corporate data, consistent with the gang's double-extortion model.\n\n## Impact\n\n- Around **4,000 staff** were sent home and reverted to manual processes for billing, procurement, and customer service.\n- Customer-facing portals, payment channels, and internal email were disrupted for several days.\n- Utility supply to **123 municipalities** continued, but back-office recovery stretched over weeks.\n- EPM did not publicly confirm any ransom payment, and the precise volume of exfiltrated data was never disclosed.\n\n## Why it matters\n\nThe EPM attack was one of the most consequential strikes against **Latin American critical infrastructure** in 2022. It demonstrated both a strength and a warning: the **segmentation between IT and operational technology** prevented a billing-system compromise from cascading into a loss of power or water — yet a single ransomware event still paralysed the corporate functions of a utility serving millions. For Colombia, it foreshadowed a wave of high-profile incidents — including the Keralty health-network breach days earlier and the 2023 IFX Networks supply-chain attack — that exposed how exposed the country's institutions remained to ransomware extortion.",
+      "timeline": [
+        {
+          "date": "2022-12-12",
+          "event": "EPM detects a ransomware attack that encrypts internal systems and disrupts online services."
+        },
+        {
+          "date": "2022-12-13",
+          "event": "EPM activates business continuity plans and instructs roughly 4,000 employees to work from home as IT infrastructure is taken offline."
+        },
+        {
+          "date": "2022-12-14",
+          "event": "EPM confirms publicly that it is the target of a cyberattack, while stressing that electricity, water, and gas supply continues uninterrupted."
+        },
+        {
+          "date": "2022-12-16",
+          "event": "Chilean researcher Germán Fernández identifies a sample of BlackCat's 'ExMatter' data-theft tool uploaded from Colombia, linking the attack to ALPHV."
+        },
+        {
+          "date": "2022-12-19",
+          "event": "EPM continues operating manual contingency processes for billing and customer services while restoring systems."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel BlackCat contre EPM",
+      "summary": "Le gang de rançongiciel BlackCat/ALPHV a paralysé Empresas Públicas de Medellín, la plus grande entreprise publique de services de Colombie, forçant 4 000 employés à travailler hors ligne et perturbant la facturation de l'électricité, de l'eau et du gaz dans 123 municipalités.",
+      "body": "Le **12 décembre 2022**, **Empresas Públicas de Medellín (EPM)** — le plus grand opérateur public multiservices de Colombie — a été frappé par une attaque par rançongiciel largement attribuée à l'opération **BlackCat (ALPHV)**. L'intrusion a chiffré les systèmes internes et contraint l'un des plus importants opérateurs d'infrastructures critiques du pays à plusieurs jours de fonctionnement manuel, sur papier.\n\n## Ce qui s'est passé\n\nEPM fournit électricité, eau, gaz naturel et assainissement à environ **123 municipalités** et figure parmi les plus grandes entreprises de Colombie, avec des revenus se chiffrant en dizaines de milliards de dollars. Au matin du **12 décembre 2022**, l'entreprise a détecté que des systèmes internes avaient été chiffrés et que les services client en ligne étaient hors service.\n\nLe lendemain, EPM a demandé à environ **4 000 employés** de travailler depuis leur domicile et a mis hors ligne une grande partie de son infrastructure informatique pour contenir la propagation. L'entreprise a qualifié publiquement l'événement de cyberattaque tout en soulignant que la fourniture physique des services — production, traitement de l'eau et distribution — n'a jamais été interrompue, car la technologie opérationnelle était isolée du réseau d'entreprise touché.\n\n## Attribution\n\nEPM n'a jamais officiellement nommé l'auteur. Cependant, le chercheur en sécurité chilien **Germán Fernández** a découvert un échantillon récent d'**ExMatter**, l'outil sur mesure d'exfiltration de données utilisé par l'opération de rançongiciel-as-a-service **BlackCat/ALPHV**, téléversé depuis la Colombie vers un service d'analyse de logiciels malveillants au cours de la même période. L'échantillon d'ExMatter pointait vers un serveur distant mal sécurisé, et les chercheurs ont conclu que BlackCat était à l'origine de l'intrusion contre EPM et avait dérobé des données d'entreprise, conformément à son modèle de double extorsion.\n\n## Conséquences\n\n- Environ **4 000 employés** ont été renvoyés chez eux et sont revenus à des processus manuels pour la facturation, les achats et le service client.\n- Les portails clients, les canaux de paiement et la messagerie interne ont été perturbés pendant plusieurs jours.\n- La fourniture de services à **123 municipalités** s'est poursuivie, mais la restauration des fonctions administratives s'est étalée sur plusieurs semaines.\n- EPM n'a pas confirmé publiquement le versement d'une rançon, et le volume exact des données exfiltrées n'a jamais été divulgué.\n\n## Pourquoi c'est important\n\nL'attaque contre EPM a été l'une des frappes les plus marquantes contre les **infrastructures critiques latino-américaines** en 2022. Elle a démontré à la fois une force et un avertissement : la **segmentation entre l'informatique et la technologie opérationnelle** a empêché une compromission du système de facturation de se propager à une perte d'électricité ou d'eau — pourtant, un seul incident de rançongiciel a tout de même paralysé les fonctions administratives d'un opérateur desservant des millions de personnes. Pour la Colombie, elle a préfiguré une vague d'incidents très médiatisés — dont la violation du réseau de santé Keralty quelques jours plus tôt et l'attaque de la chaîne d'approvisionnement IFX Networks en 2023 — qui ont révélé à quel point les institutions du pays restaient exposées à l'extorsion par rançongiciel.",
+      "timeline": [
+        {
+          "date": "2022-12-12",
+          "event": "EPM détecte une attaque par rançongiciel qui chiffre les systèmes internes et perturbe les services en ligne."
+        },
+        {
+          "date": "2022-12-13",
+          "event": "EPM active ses plans de continuité d'activité et demande à environ 4 000 employés de travailler depuis leur domicile, l'infrastructure informatique étant mise hors ligne."
+        },
+        {
+          "date": "2022-12-14",
+          "event": "EPM confirme publiquement être la cible d'une cyberattaque, tout en soulignant que l'approvisionnement en électricité, eau et gaz se poursuit sans interruption."
+        },
+        {
+          "date": "2022-12-16",
+          "event": "Le chercheur chilien Germán Fernández identifie un échantillon de l'outil de vol de données « ExMatter » de BlackCat téléversé depuis la Colombie, reliant l'attaque à ALPHV."
+        },
+        {
+          "date": "2022-12-19",
+          "event": "EPM continue d'exploiter des processus manuels de secours pour la facturation et le service client tout en restaurant ses systèmes."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2022-12-12T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:10.357Z",
+  "updatedAt": "2026-11-30T20:59:13.256Z"
 }

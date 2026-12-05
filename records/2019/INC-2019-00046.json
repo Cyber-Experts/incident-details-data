@@ -1,175 +1,150 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2019-00046",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2019-00046",
   "state": "published",
-  "lang": "en",
-  "title": "Desjardins insider data breach",
-  "summary": "An insider at Desjardins — the largest financial cooperative in Canada — exfiltrated personal data on 9.7 million members and businesses over two years before being caught. The defining Canadian insider-threat case.",
-  "dates": {
-    "disclosed": "2019-06-20",
-    "occurred": "2017-01-01",
-    "confirmed": null,
-    "published": "2019-06-20T12:00:00.000Z",
-    "updated": "2026-11-28T10:30:32.635Z"
+  "source": {
+    "key": "cb:desjardins-2019",
+    "hash": "ee3d5c9d8e54ed7cebd398db944f190eca00aaf0ca0def4728cfc43d6271faa7"
   },
-  "claim": null,
+  "disclosedOn": "2019-06-20",
+  "occurredOn": "2017-01-01",
   "classification": {
-    "vector": "insider",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "insider",
-    "responseStatus": "resolved"
+    "impact": "data-theft",
+    "vector": "insider",
+    "responseStatus": "resolved",
+    "actorType": "insider"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 4.7,
-    "base": 5.2,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 4.9,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      },
-      {
-        "party": "people",
-        "kind": "PRO",
-        "severity": 2
-      },
-      {
-        "party": "organisations",
-        "kind": "PRO",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U",
-      "CO": "8"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:H/PS:3/OB:L/OS:1/SB:N/SS:0/H:P-PRI3+P-PRO2+O-PRO1/AS:R/AC:U/CO:8"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "basic",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00547",
-    "name": "Desjardins Group",
-    "slug": "desjardins-group",
-    "sectors": [
-      "finance"
-    ],
-    "naics": [
-      "52"
-    ],
-    "countries": [
-      "CA"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "CA"
+  ],
+  "tags": [
+    "insider-threat",
+    "desjardins",
+    "canada",
+    "quebec",
+    "finance"
+  ],
+  "figures": {
     "recordsAffected": 9700000,
     "peopleAffected": 9700000,
-    "countBasis": "stated",
-    "lossUsd": 100000000,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "lossUsd": 100000000
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:H/PS:3/OB:L/OS:1/SB:N/SS:0/H:P-PRI3+P-PRO2+O-PRO1",
+  "victim": {
+    "name": "Desjardins Group",
+    "hq": {
+      "lat": 46.8139,
+      "lng": -71.208,
+      "city": "Lévis, Quebec"
+    }
+  },
+  "parties": [
     {
-      "date": "2017",
-      "event": "A Desjardins marketing department employee, Sébastien Boulanger-Dorval, begins systematically copying member records onto personal storage media. The volume increases over the following two years."
-    },
-    {
-      "date": "2018 / 201",
-      "event": "Boulanger-Dorval sells extracted records to brokers connected to organised crime in Quebec, who use them for identity fraud and downstream criminal monetisation."
-    },
-    {
-      "date": "2019-06-14",
-      "event": "Quebec provincial police (Sûreté du Québec) inform Desjardins that data from Desjardins members is circulating in criminal investigations they are pursuing."
-    },
-    {
-      "date": "2019-06-20",
-      "event": "Desjardins publicly discloses the breach. Initial scope: ~2.7M individual members + 173K business members affected."
-    },
-    {
-      "date": "2019-11-01",
-      "event": "Desjardins revises disclosure: 4.2 million current and former individual members affected (not 2.7M as initially stated)."
-    },
-    {
-      "date": "2019-12-19",
-      "event": "Final disclosure: all 9.7 million Desjardins individual members and SME customers (current and former) affected — effectively the entire Desjardins customer base over a multi-year window."
-    },
-    {
-      "date": "2020-12-14",
-      "event": "Office of the Privacy Commissioner of Canada and Quebec privacy commissioner publish joint investigation report. Desjardins commits to remediation including formal lifetime identity-protection coverage for all members."
-    },
-    {
-      "date": "2023-05-08",
-      "event": "Boulanger-Dorval arrested in Quebec along with two co-conspirators."
-    },
-    {
-      "date": "2025-01",
-      "event": "Boulanger-Dorval pleads guilty to fraud, identity theft, and breach of trust. Sentencing pending."
+      "role": "victim",
+      "ref": "ORG-00547",
+      "name": "Desjardins Group"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "desjardins-2019"
+  },
   "references": [
     "https://www.desjardins.com/ressources/pdf/communique-cyberattaque-2019-en.pdf",
     "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2020/nr-c_201212/",
     "https://www.cbc.ca/news/canada/montreal/desjardins-data-breach-trial-1.6921252"
   ],
-  "crosswalk": {
-    "cyberbreaches": "desjardins-2019"
-  },
-  "veris": {
-    "action": [
-      "misuse"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "internal",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Desjardins insider data breach",
+      "summary": "An insider at Desjardins — the largest financial cooperative in Canada — exfiltrated personal data on 9.7 million members and businesses over two years before being caught. The defining Canadian insider-threat case.",
+      "body": "In **June 2019**, **Desjardins** — the largest **financial cooperative in Canada** with ~7 million member-customers in Quebec and beyond — publicly disclosed that an employee had been **systematically exfiltrating member records** for approximately two years. Initial disclosure put the scope at ~2.7 million records; over the following six months the scope expanded to **9.7 million current and former individual and SME members** — effectively **the entire Desjardins customer base**.\n\nThe case became the **defining Canadian insider-threat incident** and is now the most-cited example in the Canadian Office of the Privacy Commissioner's guidance.\n\n## What happened\n\nThe insider was **Sébastien Boulanger-Dorval**, an employee of **Desjardins's marketing department** in Lévis, Quebec. Over approximately **two years** (2017–2019), Boulanger-Dorval:\n\n- **Accessed member records** through legitimate marketing-department database privileges.\n- **Copied data onto personal storage media** without raising operational red flags.\n- **Sold records** to brokers connected to **organised crime in Quebec**, who in turn used the data for identity fraud and downstream criminal exploitation.\n\nThe data accessed and exfiltrated included:\n\n- Names, addresses, phone numbers, email addresses\n- Dates of birth\n- Social Insurance Numbers (Canadian equivalent of SSN)\n- Transaction histories and account-management details\n- For business members: corporate identity and account details\n\n## Discovery\n\nDiscovery came **externally**, not from Desjardins's own controls. In **June 2019**, the **Sûreté du Québec** (Quebec provincial police) — investigating an unrelated organised-crime case — notified Desjardins that data from Desjardins members was circulating in their investigations. The fraud-pattern was specific enough that the source had to be inside Desjardins.\n\nDesjardins's internal investigation rapidly identified Boulanger-Dorval. He was dismissed and referred for criminal prosecution. The investigation also revealed that **Desjardins's existing data-access monitoring had not detected the systematic exfiltration**, despite the volume.\n\n## Scope escalation\n\nDesjardins's public scope estimates expanded over six months:\n\n- **June 2019**: ~2.7M individual + 173K business members\n- **November 2019**: 4.2M individual members (current and former)\n- **December 2019**: **9.7M total** (all Desjardins individual and SME members ever)\n\nThe repeated expansions damaged Desjardins's credibility and are a key reason the case is now used to illustrate the importance of **conservative scope estimates** in initial breach disclosures.\n\n## Impact\n\n- **9.7 million Desjardins members and SME customers** had personal information exposed.\n- **Lifetime identity-protection coverage** committed by Desjardins to all affected members — a precedent at Canadian scale.\n- **Direct cost to Desjardins**: ~$100M+ in remediation, member protection, and class-action provisions.\n- **Class action settlement**: CAD $200M+ approved in 2022.\n- **Federal-Quebec joint privacy investigation report** published December 2020, with binding compliance orders.\n\n## Prosecution\n\nBoulanger-Dorval was **arrested in May 2023**, four years after the initial discovery, alongside two co-conspirators in the broker chain. The slow pace was attributed to the complexity of tracing how the exfiltrated data had been monetised across multiple Quebec-based fraud rings.\n\nIn **January 2025**, Boulanger-Dorval pleaded guilty to fraud, identity theft, and breach of trust. Sentencing remains pending. The case is one of the few major insider-threat breaches to result in a **successful prosecution of the named insider** — distinct from the more typical outcome where the insider exits the jurisdiction or the prosecution falters on evidence.\n\n## Why it matters\n\nDesjardins is the **canonical Canadian insider-threat case** and the most-cited example in Canadian privacy regulator guidance. It established:\n\n- That **insider exfiltration over multi-year windows** is operationally feasible at large financial institutions without conventional security controls detecting it. The marketing department's legitimate database access was sufficient cover.\n- That **external discovery via law enforcement** is a common path for insider-threat detection. Few organisations have the internal controls to detect a determined patient insider; many breaches are surfaced because the downstream criminal use of the data attracts attention.\n- That **initial disclosure scope estimates should be conservative**. Desjardins's three-stage scope expansion damaged credibility; the resulting practice guidance in Canada is now to assume larger scope and refine downward.\n- That **lifetime identity-protection coverage** is a viable remediation at large scale, given a cooperative provider relationship. The Desjardins commitment has been cited in subsequent Canadian and U.S. breach settlements as an aspiration baseline.",
+      "timeline": [
+        {
+          "date": "2017",
+          "event": "A Desjardins marketing department employee, Sébastien Boulanger-Dorval, begins systematically copying member records onto personal storage media. The volume increases over the following two years."
+        },
+        {
+          "date": "2018 / 201",
+          "event": "Boulanger-Dorval sells extracted records to brokers connected to organised crime in Quebec, who use them for identity fraud and downstream criminal monetisation."
+        },
+        {
+          "date": "2019-06-14",
+          "event": "Quebec provincial police (Sûreté du Québec) inform Desjardins that data from Desjardins members is circulating in criminal investigations they are pursuing."
+        },
+        {
+          "date": "2019-06-20",
+          "event": "Desjardins publicly discloses the breach. Initial scope: ~2.7M individual members + 173K business members affected."
+        },
+        {
+          "date": "2019-11-01",
+          "event": "Desjardins revises disclosure: 4.2 million current and former individual members affected (not 2.7M as initially stated)."
+        },
+        {
+          "date": "2019-12-19",
+          "event": "Final disclosure: all 9.7 million Desjardins individual members and SME customers (current and former) affected — effectively the entire Desjardins customer base over a multi-year window."
+        },
+        {
+          "date": "2020-12-14",
+          "event": "Office of the Privacy Commissioner of Canada and Quebec privacy commissioner publish joint investigation report. Desjardins commits to remediation including formal lifetime identity-protection coverage for all members."
+        },
+        {
+          "date": "2023-05-08",
+          "event": "Boulanger-Dorval arrested in Quebec along with two co-conspirators."
+        },
+        {
+          "date": "2025-01",
+          "event": "Boulanger-Dorval pleads guilty to fraud, identity theft, and breach of trust. Sentencing pending."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Fuite de données interne chez Desjardins",
+      "summary": "Un employé de Desjardins — la plus grande coopérative financière du Canada — a exfiltré les données personnelles de 9,7 millions de membres et d'entreprises sur deux ans avant d'être démasqué. Le cas canadien emblématique de menace interne.",
+      "body": "En **juin 2019**, **Desjardins** — la plus grande **coopérative financière du Canada**, comptant ~7 millions de membres-clients au Québec et au-delà — a divulgué publiquement qu'un employé **exfiltrait systématiquement des dossiers de membres** depuis environ deux ans. La divulgation initiale chiffrait la portée à ~2,7 millions de dossiers ; au cours des six mois suivants, la portée s'est élargie à **9,7 millions de membres particuliers et PME actuels et anciens** — soit, de fait, **l'ensemble de la clientèle de Desjardins**.\n\nL'affaire est devenue l'**incident canadien emblématique de menace interne** et constitue aujourd'hui l'exemple le plus cité dans les lignes directrices du Commissariat à la protection de la vie privée du Canada.\n\n## Ce qui s'est passé\n\nL'auteur interne était **Sébastien Boulanger-Dorval**, employé du **service marketing de Desjardins** à Lévis, au Québec. Sur une période d'environ **deux ans** (2017-2019), Boulanger-Dorval :\n\n- A **accédé aux dossiers de membres** grâce à des privilèges légitimes sur les bases de données du service marketing.\n- A **copié des données sur des supports de stockage personnels** sans déclencher d'alerte opérationnelle.\n- A **vendu des dossiers** à des courtiers liés au **crime organisé au Québec**, qui ont à leur tour utilisé les données pour de la fraude d'identité et une exploitation criminelle en aval.\n\nLes données consultées et exfiltrées comprenaient :\n\n- Noms, adresses, numéros de téléphone, adresses courriel\n- Dates de naissance\n- Numéros d'assurance sociale (équivalent canadien du SSN)\n- Historiques de transactions et détails de gestion de compte\n- Pour les membres entreprises : identité de l'entreprise et détails de compte\n\n## Découverte\n\nLa découverte est venue de l'**extérieur**, et non des propres contrôles de Desjardins. En **juin 2019**, la **Sûreté du Québec** — qui enquêtait sur une affaire de crime organisé sans lien — a avisé Desjardins que des données de membres de Desjardins circulaient dans le cadre de ses enquêtes. Le schéma de fraude était suffisamment spécifique pour que la source provienne nécessairement de l'intérieur de Desjardins.\n\nL'enquête interne de Desjardins a rapidement identifié Boulanger-Dorval. Il a été congédié et déféré à la justice criminelle. L'enquête a également révélé que **la surveillance des accès aux données alors en place chez Desjardins n'avait pas détecté l'exfiltration systématique**, malgré le volume.\n\n## Escalade de la portée\n\nLes estimations publiques de la portée par Desjardins se sont élargies sur six mois :\n\n- **Juin 2019** : ~2,7 M de membres particuliers + 173 K membres entreprises\n- **Novembre 2019** : 4,2 M de membres particuliers (actuels et anciens)\n- **Décembre 2019** : **9,7 M au total** (la totalité des membres particuliers et PME de Desjardins de tous les temps)\n\nLes élargissements répétés ont nui à la crédibilité de Desjardins et constituent une des principales raisons pour lesquelles l'affaire sert aujourd'hui à illustrer l'importance d'**estimations de portée prudentes** dans les divulgations initiales de fuites.\n\n## Impact\n\n- **9,7 millions de membres et de clients PME de Desjardins** ont vu leurs renseignements personnels exposés.\n- **Protection à vie de l'identité** garantie par Desjardins à tous les membres touchés — un précédent à l'échelle canadienne.\n- **Coût direct pour Desjardins** : ~100 M$+ en mesures correctives, protection des membres et provisions pour recours collectif.\n- **Règlement du recours collectif** : 200 M$ CA+ approuvés en 2022.\n- **Rapport d'enquête conjointe fédérale-québécoise sur la vie privée** publié en décembre 2020, assorti d'ordonnances de conformité contraignantes.\n\n## Poursuites\n\nBoulanger-Dorval a été **arrêté en mai 2023**, quatre ans après la découverte initiale, aux côtés de deux complices de la chaîne de courtage. La lenteur a été attribuée à la complexité du traçage de la monétisation des données exfiltrées à travers plusieurs réseaux de fraude basés au Québec.\n\nEn **janvier 2025**, Boulanger-Dorval a plaidé coupable de fraude, de vol d'identité et d'abus de confiance. Le prononcé de la peine demeure en attente. L'affaire est l'une des rares fuites majeures par menace interne à avoir abouti à une **poursuite fructueuse de l'auteur interne nommé** — à la différence du dénouement plus courant où l'auteur quitte la juridiction ou où la poursuite échoue faute de preuves.\n\n## Pourquoi c'est important\n\nDesjardins est le **cas canadien de référence en matière de menace interne** et l'exemple le plus cité dans les lignes directrices du régulateur canadien de la vie privée. Il a établi :\n\n- Que l'**exfiltration interne sur des fenêtres pluriannuelles** est opérationnellement réalisable au sein de grandes institutions financières sans que les contrôles de sécurité conventionnels ne la détectent. L'accès légitime du service marketing aux bases de données a constitué une couverture suffisante.\n- Que la **découverte externe par les forces de l'ordre** est une voie courante de détection des menaces internes. Peu d'organisations disposent des contrôles internes nécessaires pour détecter un auteur interne déterminé et patient ; de nombreuses fuites sont mises au jour parce que l'usage criminel en aval des données attire l'attention.\n- Que les **estimations de portée lors de la divulgation initiale devraient être prudentes**. L'élargissement en trois temps de la portée par Desjardins a nui à sa crédibilité ; la recommandation pratique qui en a résulté au Canada est désormais de présumer une portée plus large et de l'affiner à la baisse.\n- Que la **protection à vie de l'identité** est une mesure corrective viable à grande échelle, à condition d'une relation coopérative avec le prestataire. L'engagement de Desjardins a été cité dans des règlements de fuites ultérieurs au Canada et aux États-Unis comme une référence à viser.",
+      "timeline": [
+        {
+          "date": "2017",
+          "event": "Un employé du service marketing de Desjardins, Sébastien Boulanger-Dorval, commence à copier systématiquement des dossiers de membres sur des supports de stockage personnels. Le volume augmente au cours des deux années suivantes."
+        },
+        {
+          "date": "2018 / 201",
+          "event": "Boulanger-Dorval vend les dossiers extraits à des courtiers liés au crime organisé au Québec, qui les utilisent pour de la fraude d'identité et une monétisation criminelle en aval."
+        },
+        {
+          "date": "2019-06-14",
+          "event": "La Sûreté du Québec informe Desjardins que des données de membres de Desjardins circulent dans le cadre d'enquêtes criminelles qu'elle mène."
+        },
+        {
+          "date": "2019-06-20",
+          "event": "Desjardins divulgue publiquement la fuite. Portée initiale : ~2,7 M de membres particuliers + 173 K membres entreprises touchés."
+        },
+        {
+          "date": "2019-11-01",
+          "event": "Desjardins révise sa divulgation : 4,2 millions de membres particuliers actuels et anciens touchés (et non 2,7 M comme indiqué initialement)."
+        },
+        {
+          "date": "2019-12-19",
+          "event": "Divulgation finale : la totalité des 9,7 millions de membres particuliers et de clients PME de Desjardins (actuels et anciens) touchés — soit, de fait, l'ensemble de la clientèle de Desjardins sur une fenêtre pluriannuelle."
+        },
+        {
+          "date": "2020-12-14",
+          "event": "Le Commissariat à la protection de la vie privée du Canada et la Commission d'accès à l'information du Québec publient un rapport d'enquête conjoint. Desjardins s'engage à des mesures correctives, dont une protection officielle à vie de l'identité pour tous les membres."
+        },
+        {
+          "date": "2023-05-08",
+          "event": "Boulanger-Dorval est arrêté au Québec avec deux complices."
+        },
+        {
+          "date": "2025-01",
+          "event": "Boulanger-Dorval plaide coupable de fraude, de vol d'identité et d'abus de confiance. Le prononcé de la peine est en attente."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2019-06-20T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:01.087Z",
+  "updatedAt": "2026-11-28T10:30:32.635Z"
 }

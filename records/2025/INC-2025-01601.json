@@ -1,149 +1,75 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2025-01601",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2025-01601",
   "state": "published",
-  "lang": "en",
-  "title": "Leak at ASAF & AFPS (via Itelis)",
-  "summary": "Members of insurer ASAF & AFPS had personal data exposed after a breach at Itelis, the optical-care network processing their claims; names, dates of birth, social security numbers, claim records and vision-correction data from 2020-2022 were affected.",
-  "dates": {
-    "disclosed": "2025-12-05",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2025-12-05T12:00:00.000Z",
-    "updated": "2026-11-28T10:30:49.872Z"
+  "source": {
+    "key": "cb:asaf-afps-2025-12-05-blf",
+    "hash": "29d4a2da9d8262ae8921c738ebc10b6bf7b9fb2b00c0045e68821d2e84d03091"
   },
-  "claim": null,
+  "eventKey": "chain:itelis-2025-11-25-blf",
+  "disclosedOn": "2025-12-05",
   "classification": {
-    "vector": "supply-chain",
+    "confidence": "reported",
     "impact": "data-theft",
-    "motive": "unknown",
+    "vector": "supply-chain",
+    "responseStatus": "contained",
     "causes": [
       "ICE-401"
-    ],
-    "confidence": "reported",
-    "actorType": "unknown",
-    "responseStatus": "contained"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2.3,
-    "base": 2.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 2.1,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      },
-      {
-        "party": "organisations",
-        "kind": "TRU",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "O",
-      "SP": "C"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:3/OB:L/OS:1/SB:N/SS:0/H:P-PRI3+O-TRU1/AS:R/AC:O/SP:C"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "financial",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "rated": "PB:U/PS:3/OB:L/OS:1/SB:N/SS:0/H:P-PRI3+O-TRU1",
   "victim": {
-    "id": "ORG-02723",
     "name": "ASAF & AFPS",
-    "slug": "asaf-and-afps",
-    "sectors": [
-      "finance"
-    ],
-    "naics": [
-      "52"
-    ],
-    "countries": [
-      "FR"
-    ],
-    "sameEvent": [
-      "INC-2025-01582",
-      "INC-2025-01586",
-      "INC-2025-01587",
-      "INC-2025-01590"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 48.8471,
+      "lng": 2.3724,
+      "city": "Inser Asaf, Rue Traversière"
+    }
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [
+  "parties": [
     {
-      "id": "ORG-02714",
+      "role": "victim",
+      "ref": "ORG-02723",
+      "name": "ASAF & AFPS"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-02714",
       "name": "Itelis",
-      "slug": "itelis"
+      "enriched": true
     }
   ],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [
-      "INC-2025-01590"
-    ],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2025-01590",
+      "createdAt": "2026-11-28T01:46:06.727Z"
+    }
+  ],
+  "crosswalk": {
+    "cyberbreaches": "asaf-afps-2025-12-05-blf"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [],
   "references": [
     "https://www.acuite.fr/actualite/ocam/323834/la-plateforme-de-soins-itelis-victime-dune-cyberattaque-concernant-des-donnees",
     "https://next.ink/brief_article/fuite-de-donnees-personnelles-chez-itelis-axa-nom-dossier-correction-numero-secu/",
     "https://ecura.fr/2025/12/05/cyberattaque-chez-itelis-quelles-donnees-ont-reellement-fuite/cyber-securite/sauvegarde/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "asaf-afps-2025-12-05-blf"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Leak at ASAF & AFPS (via Itelis)",
+      "summary": "Members of insurer ASAF & AFPS had personal data exposed after a breach at Itelis, the optical-care network processing their claims; names, dates of birth, social security numbers, claim records and vision-correction data from 2020-2022 were affected."
+    },
+    "fr": {
+      "title": "Fuite chez ASAF & AFPS (via Itelis)",
+      "summary": "Des adhérents de l'assureur ASAF & AFPS ont vu leurs données personnelles exposées après une fuite chez Itelis, le réseau de soins optiques qui traite leurs remboursements ; nom, date de naissance, numéro de sécurité sociale, dossiers et données de correction visuelle de 2020-2022 sont concernés."
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2025-12-05T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:01.053Z",
+  "updatedAt": "2026-11-28T10:30:49.872Z"
 }

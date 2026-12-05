@@ -1,134 +1,52 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2018-00016",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2018-00016",
   "state": "published",
-  "lang": "en",
-  "title": "Bad Traffic / AdHose network injection on Egypt's telecom backbone",
-  "summary": "Citizen Lab found Sandvine PacketLogic deep-packet-inspection devices on Telecom Egypt's network covertly redirecting users en masse to affiliate ads and cryptocurrency-mining scripts, while also blocking dozens of news and human-rights sites.",
-  "dates": {
-    "disclosed": "2018-03-09",
-    "occurred": "2016-10-01",
-    "confirmed": null,
-    "published": "2018-03-09T12:00:00.000Z",
-    "updated": "2026-11-30T20:58:54.176Z"
+  "source": {
+    "key": "cb:badtraffic-adhose-egypt-2018",
+    "hash": "31ceb58a6c7a4d619f1396d6ac9e8e6a3c8fcb8a4275b9498a7026c13d09ce85"
   },
-  "claim": null,
+  "disclosedOn": "2018-03-09",
+  "occurredOn": "2016-10-01",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "data-theft",
     "motive": "espionage",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "state",
-    "responseStatus": "resolved"
+    "responseStatus": "resolved",
+    "actorType": "state"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.1,
-    "base": 1.2,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:1/OB:L/OS:U/SB:U/SS:U/H:P-PRI1/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "EG"
+  ],
+  "tags": [
+    "network-injection",
+    "deep-packet-inspection",
+    "censorship",
+    "cryptojacking",
+    "sandvine",
+    "egypt"
+  ],
   "victim": {
     "name": "Telecom Egypt internet subscribers",
     "kind": "group",
-    "slug": null,
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "EG"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 30.0444,
+      "lng": 31.2357,
+      "city": "Cairo, Egypt"
+    }
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [
+  "parties": [
     {
-      "name": "sandvine-packetlogic-network-injection",
-      "slug": "sandvine-packetlogic-network-injection"
+      "role": "campaign",
+      "ref": "campaign/sandvine-packetlogic-network-injection",
+      "name": "sandvine-packetlogic-network-injection"
     }
   ],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "badtraffic-adhose-egypt-2018"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2016-10-01",
-      "event": "Evidence suggests the AdHose injection scheme on Telecom Egypt has been operating since at least October 2016 in 'trickle' mode."
-    },
-    {
-      "date": "2017-08-01",
-      "event": "Citizen Lab's network-measurement scanning begins detecting PacketLogic injection fingerprints on Telecom Egypt's network."
-    },
-    {
-      "date": "2018-01-01",
-      "event": "A January 2018 scan captures 'spray' mode active for 32 minutes, redirecting roughly 38% of scanned Egyptian IPs to ads and Coinhive mining."
-    },
-    {
-      "date": "2018-03-09",
-      "event": "Citizen Lab publishes 'Bad Traffic,' attributing the injection and censorship to Sandvine PacketLogic devices on Telecom Egypt and Türk Telekom."
-    },
-    {
-      "date": "2018-03-12",
-      "event": "Sandvine disputes the findings; press coverage amplifies the report and the company threatens legal action over a returned demo device."
-    }
-  ],
   "references": [
     "https://citizenlab.ca/research/bad-traffic-sandvines-packetlogic-devices-deploy-government-spyware-turkey-syria/",
     "https://www.utoronto.ca/news/bad-traffic-new-citizen-lab-report-finds-sandvine-s-packetlogic-devices-used-deploy-government",
@@ -136,20 +54,63 @@
     "https://www.securityweek.com/internet-provider-redirects-users-turkey-spyware-report/",
     "https://securityaffairs.com/70083/malware/sandvine-government-spyware.html"
   ],
-  "crosswalk": {
-    "cyberbreaches": "badtraffic-adhose-egypt-2018"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Espionage"
+  "texts": {
+    "en": {
+      "title": "Bad Traffic / AdHose network injection on Egypt's telecom backbone",
+      "summary": "Citizen Lab found Sandvine PacketLogic deep-packet-inspection devices on Telecom Egypt's network covertly redirecting users en masse to affiliate ads and cryptocurrency-mining scripts, while also blocking dozens of news and human-rights sites.",
+      "body": "On **9 March 2018**, the University of Toronto's **Citizen Lab** published *Bad Traffic*, revealing that **Sandvine PacketLogic** deep-packet-inspection (DPI) middleboxes deployed on the network of **Telecom Egypt** — the country's dominant, state-linked ISP — were being used to **covertly hijack ordinary users' web traffic**. The same devices redirected Egyptians to affiliate advertising and in-browser cryptocurrency miners, and censored dozens of news and human-rights websites.\n\n## What happened\n\nCitizen Lab developed a **technical fingerprint** for network injection — including an unusual IP-ID value of 13330 and distinctive packet behavior — and matched it to a second-hand **Sandvine PacketLogic** device purchased and tested in their lab. They then located devices producing that signature on Telecom Egypt's network, at a demarcation point near Marseille, France.\n\nThe Egyptian scheme, which researchers named **AdHose**, ran in two modes. In **\"spray\" mode**, the middleboxes redirected large numbers of users to advertisements for short bursts — one January 2018 scan caught it active for **32 minutes**, affecting roughly **38% of scanned IPs across 27 Egyptian ASNs**. In **\"trickle\" mode**, it continuously injected ads into specific URLs and defunct websites, behavior traceable back to at least October 2016. The injected content pushed users toward **affiliate ad networks** and **Coinhive scripts** that forced victims' browsers to mine **Monero** cryptocurrency. The same PacketLogic device also performed **censorship** via TCP-reset packets, blocking around two dozen sites including **Human Rights Watch, Al Jazeera, Reporters Without Borders, and Mada Masr**.\n\n## Impact\n\n- DPI injection touched users across **17+ Egyptian autonomous systems** on Telecom Egypt, plausibly affecting **millions** of subscribers.\n- Affected users were silently turned into **revenue generators** (ad fraud) and **unwitting cryptocurrency miners**, with their browsers' compute resources hijacked.\n- Independent **censorship** of major international news and rights organizations restricted Egyptians' access to information.\n\n## Attribution\n\nCitizen Lab attributed the **technical means** to Sandvine PacketLogic devices on Telecom Egypt's infrastructure but did not name the specific operating party. Given that Telecom Egypt is a **majority state-owned carrier** and the parallel deployment in Turkey was used to deliver government spyware, the report framed the Egyptian activity within a pattern of **state-adjacent abuse of commercial DPI hardware**. Sandvine publicly disputed the findings and pressured Citizen Lab over a returned demonstration unit.\n\n## Why it matters\n\nBad Traffic exposed how **commercial network-management hardware** — sold for legitimate traffic shaping — can be repurposed at the ISP backbone to **inject malware, run cryptojacking, and censor**, all invisibly to end users. The Egyptian AdHose case showed a government-linked carrier monetizing its own subscribers while suppressing critical media, and it intensified scrutiny of the **dual-use DPI industry**, contributing to Sandvine later facing reputational and policy consequences for sales to authoritarian governments.",
+      "timeline": [
+        {
+          "date": "2016-10-01",
+          "event": "Evidence suggests the AdHose injection scheme on Telecom Egypt has been operating since at least October 2016 in 'trickle' mode."
+        },
+        {
+          "date": "2017-08-01",
+          "event": "Citizen Lab's network-measurement scanning begins detecting PacketLogic injection fingerprints on Telecom Egypt's network."
+        },
+        {
+          "date": "2018-01-01",
+          "event": "A January 2018 scan captures 'spray' mode active for 32 minutes, redirecting roughly 38% of scanned Egyptian IPs to ads and Coinhive mining."
+        },
+        {
+          "date": "2018-03-09",
+          "event": "Citizen Lab publishes 'Bad Traffic,' attributing the injection and censorship to Sandvine PacketLogic devices on Telecom Egypt and Türk Telekom."
+        },
+        {
+          "date": "2018-03-12",
+          "event": "Sandvine disputes the findings; press coverage amplifies the report and the company threatens legal action over a returned demo device."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Injection réseau Bad Traffic / AdHose sur le réseau télécom égyptien",
+      "summary": "Citizen Lab a découvert des équipements d'inspection profonde de paquets Sandvine PacketLogic sur le réseau de Telecom Egypt, redirigeant secrètement les utilisateurs en masse vers des publicités d'affiliation et des scripts de minage de cryptomonnaie, tout en bloquant des dizaines de sites d'information et de défense des droits humains.",
+      "body": "Le **9 mars 2018**, le **Citizen Lab** de l'Université de Toronto a publié *Bad Traffic*, révélant que des boîtiers d'inspection profonde de paquets (DPI) **Sandvine PacketLogic** déployés sur le réseau de **Telecom Egypt** — le FAI dominant du pays, lié à l'État — étaient utilisés pour **détourner secrètement le trafic web des utilisateurs ordinaires**. Ces mêmes équipements redirigeaient les Égyptiens vers de la publicité d'affiliation et des mineurs de cryptomonnaie embarqués dans le navigateur, et censuraient des dizaines de sites d'information et de défense des droits humains.\n\n## Ce qui s'est passé\n\nCitizen Lab a développé une **empreinte technique** de l'injection réseau — incluant une valeur d'IP-ID inhabituelle de 13330 et un comportement de paquets distinctif — et l'a fait correspondre à un équipement **Sandvine PacketLogic** d'occasion acheté et testé dans son laboratoire. Les chercheurs ont ensuite localisé des appareils produisant cette signature sur le réseau de Telecom Egypt, à un point de démarcation près de Marseille, en France.\n\nLe dispositif égyptien, baptisé **AdHose** par les chercheurs, fonctionnait selon deux modes. En mode **« spray »**, les boîtiers redirigeaient un grand nombre d'utilisateurs vers des publicités par brèves rafales — un balayage de janvier 2018 l'a surpris actif pendant **32 minutes**, touchant environ **38 % des IP balayées sur 27 systèmes autonomes égyptiens**. En mode **« goutte-à-goutte »**, il injectait en continu des publicités dans des URL précises et des sites défunts, un comportement traçable jusqu'à au moins octobre 2016. Le contenu injecté poussait les utilisateurs vers des **réseaux publicitaires d'affiliation** et des **scripts Coinhive** qui forçaient les navigateurs des victimes à miner la cryptomonnaie **Monero**. Le même équipement PacketLogic effectuait aussi de la **censure** via des paquets TCP-reset, bloquant une vingtaine de sites dont **Human Rights Watch, Al Jazeera, Reporters sans frontières et Mada Masr**.\n\n## Impact\n\n- L'injection DPI touchait des utilisateurs sur **plus de 17 systèmes autonomes égyptiens** de Telecom Egypt, affectant vraisemblablement des **millions** d'abonnés.\n- Les utilisateurs concernés étaient transformés à leur insu en **générateurs de revenus** (fraude publicitaire) et en **mineurs de cryptomonnaie**, les ressources de calcul de leurs navigateurs étant détournées.\n- Une **censure** indépendante des grandes organisations internationales d'information et de défense des droits a restreint l'accès des Égyptiens à l'information.\n\n## Attribution\n\nCitizen Lab a attribué les **moyens techniques** à des équipements Sandvine PacketLogic présents dans l'infrastructure de Telecom Egypt, sans toutefois nommer la partie exploitante précise. Telecom Egypt étant un **opérateur majoritairement détenu par l'État** et le déploiement parallèle en Turquie ayant servi à diffuser des logiciels espions gouvernementaux, le rapport a inscrit l'activité égyptienne dans un schéma d'**abus para-étatique de matériel DPI commercial**. Sandvine a publiquement contesté les conclusions et fait pression sur Citizen Lab au sujet d'une unité de démonstration restituée.\n\n## Pourquoi c'est important\n\nBad Traffic a révélé comment du **matériel commercial de gestion de réseau** — vendu pour une régulation légitime du trafic — peut être détourné à l'échelle de la dorsale d'un FAI pour **injecter des maliciels, faire du cryptojacking et censurer**, le tout de manière invisible pour les utilisateurs finaux. Le cas égyptien AdHose a montré un opérateur lié à l'État monétisant ses propres abonnés tout en réprimant les médias critiques, et il a intensifié l'examen de l'**industrie DPI à double usage**, contribuant à ce que Sandvine fasse plus tard face à des conséquences réputationnelles et politiques pour ses ventes à des gouvernements autoritaires.",
+      "timeline": [
+        {
+          "date": "2016-10-01",
+          "event": "Des indices suggèrent que le dispositif d'injection AdHose sur Telecom Egypt fonctionne en mode « goutte-à-goutte » depuis au moins octobre 2016."
+        },
+        {
+          "date": "2017-08-01",
+          "event": "Les campagnes de mesure réseau de Citizen Lab commencent à détecter des empreintes d'injection PacketLogic sur le réseau de Telecom Egypt."
+        },
+        {
+          "date": "2018-01-01",
+          "event": "Un balayage de janvier 2018 capture le mode « spray » actif pendant 32 minutes, redirigeant environ 38 % des IP égyptiennes balayées vers des publicités et le minage Coinhive."
+        },
+        {
+          "date": "2018-03-09",
+          "event": "Citizen Lab publie « Bad Traffic », attribuant l'injection et la censure à des équipements Sandvine PacketLogic sur Telecom Egypt et Türk Telekom."
+        },
+        {
+          "date": "2018-03-12",
+          "event": "Sandvine conteste les conclusions ; la couverture médiatique amplifie le rapport et l'entreprise menace de poursuites au sujet d'un équipement de démonstration restitué."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2018-03-09T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:25:59.367Z",
+  "updatedAt": "2026-11-30T20:58:54.176Z"
 }

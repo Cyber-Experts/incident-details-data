@@ -1,148 +1,113 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00805",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00805",
   "state": "published",
-  "lang": "en",
-  "title": "DigiCert says self-registered accounts read archived customer data, including some identity documents",
-  "summary": "Certificate authority DigiCert reported on 5 November 2026 that an internal system left internet-reachable for about 17 months let self-registered accounts read archived customer records, including some identity documents.",
-  "dates": {
-    "disclosed": "2026-11-05",
-    "occurred": "2025-02-04",
-    "confirmed": null,
-    "published": "2026-11-05T12:00:00.000Z",
-    "updated": "2026-11-30T21:01:04.227Z"
+  "source": {
+    "key": "cb:digicert-2026-11-05",
+    "hash": "dc07a52ab77fd3b129dca59bee2120a652942e09fcf560ffded5ceaf8145cc18"
   },
-  "claim": null,
+  "disclosedOn": "2026-11-05",
+  "occurredOn": "2025-02-04",
   "classification": {
-    "vector": "unknown",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "impact": "data-theft",
     "responseStatus": "resolved"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2.3,
-    "base": 2.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 2.1,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:3/OB:L/OS:U/SB:N/SS:0/H:P-PRI3/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "technology",
+    "data-breach",
+    "certificate-authority",
+    "misconfiguration",
+    "identity-documents",
+    "exposure",
+    "united-states"
+  ],
+  "rated": "PB:U/PS:3/OB:L/OS:U/SB:N/SS:0/H:P-PRI3",
   "victim": {
-    "id": "ORG-03139",
     "name": "DigiCert, Inc.",
-    "slug": "digicert-inc",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 40.4295,
+      "lng": -111.892,
+      "city": "Lehi, Utah"
+    }
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "parties": [
     {
-      "date": "2025-02-04",
-      "event": "A server migration moves an internal business system from a VPN-restricted segment to an internet-reachable zone and enables a public account-registration feature that was never intended for outside sign-ups."
-    },
-    {
-      "date": "2026-06-18",
-      "event": "DigiCert notices accounts on the system that do not belong to employees; an early review wrongly concludes they cannot reach stored data."
-    },
-    {
-      "date": "2026-07-02",
-      "event": "An authorization fix is deployed, ending the exposure, after an unauthorized account viewed archived records between 27 June and 2 July."
-    },
-    {
-      "date": "2026-10-19",
-      "event": "DigiCert confirms that customer data was in fact accessed."
-    },
-    {
-      "date": "2026-11-05",
-      "event": "DigiCert publishes an incident report on Mozilla's Bugzilla and notifies affected individuals."
+      "role": "victim",
+      "ref": "ORG-03139",
+      "name": "DigiCert, Inc."
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "digicert-2026-11-05"
+  },
   "references": [
     "https://oodaloop.com/briefs/cyber/digicert-confirms-data-breach-exposing-archived-customer-data-and-identity-documents/",
     "https://privacysavvy.com/news/privacy/digicert-customer-identity-records-exposed-17-months/",
     "https://bleepingcomputer.com/news/security/digicert-data-breach-exposes-customer-information-identity-documents"
   ],
-  "crosswalk": {
-    "cyberbreaches": "digicert-2026-11-05"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "DigiCert says self-registered accounts read archived customer data, including some identity documents",
+      "summary": "Certificate authority DigiCert reported on 5 November 2026 that an internal system left internet-reachable for about 17 months let self-registered accounts read archived customer records, including some identity documents.",
+      "body": "On **5 November 2026**, **DigiCert** — the Lehi, Utah certificate authority that issues the TLS and code-signing certificates underpinning much of the public web's trust — detailed a data exposure in an incident report filed on Mozilla's Bugzilla. The root cause was a configuration mistake rather than an exploit: during a **4 February 2025** infrastructure migration, an internal business system was moved from a VPN-restricted network segment to an internet-reachable zone, which also switched on an account-registration feature never meant for public sign-ups. The newly created accounts lacked the multi-factor authentication DigiCert requires of staff, yet they could still open archived customer records — and the system sat exposed for roughly 17 months.\n\n## What was exposed\n\nThe archived records were material customers had previously submitted to verify their identities. Most of the data an unauthorized account viewed consisted of business contact details — names, business email addresses, phone numbers and company addresses. For a **small minority of accounts**, the records also included customer-provided identity documents such as **passports, driver's licences and utility bills**, along with other documents showing names and addresses. DigiCert has not disclosed how many customers, individuals or documents were affected, saying only that a small share of its archived information was touched.\n\nDigiCert stressed what the intruder could *not* do: the unauthorized account could not modify records, approve identity checks or issue certificates. Its core certificate-authority services, the CertCentral and DigiCert ONE platforms, customer login credentials, and already-issued certificates were all unaffected.\n\n## How it unfolded\n\nDigiCert first noticed accounts that did not belong to employees on **18 June 2026**, and an early internal review mistakenly concluded those accounts could not reach stored data. A separate report arrived through the company's managed security-research program on 21 June. An unauthorized account read archived records between **27 June and 2 July 2026**, and DigiCert deployed an authorization fix on 2 July that ended the exposure. It was only on **19 October 2026** that the company confirmed customer data had actually been accessed, with the public incident report and individual notifications following in early November.\n\n## Response\n\nDigiCert disabled self-registration across all instances of the business system, moved remaining outside-facing endpoints behind private network infrastructure, reset passwords, reviewed system permissions and expanded monitoring. It said it now requires security approval for changes to network access controls. For a certificate authority — an institution whose entire value rests on trust — the episode is a pointed reminder that sensitive identity-verification archives demand the same perimeter discipline as the certificate-issuance systems themselves, and that a single misrouted migration can quietly undo it.",
+      "timeline": [
+        {
+          "date": "2025-02-04",
+          "event": "A server migration moves an internal business system from a VPN-restricted segment to an internet-reachable zone and enables a public account-registration feature that was never intended for outside sign-ups."
+        },
+        {
+          "date": "2026-06-18",
+          "event": "DigiCert notices accounts on the system that do not belong to employees; an early review wrongly concludes they cannot reach stored data."
+        },
+        {
+          "date": "2026-07-02",
+          "event": "An authorization fix is deployed, ending the exposure, after an unauthorized account viewed archived records between 27 June and 2 July."
+        },
+        {
+          "date": "2026-10-19",
+          "event": "DigiCert confirms that customer data was in fact accessed."
+        },
+        {
+          "date": "2026-11-05",
+          "event": "DigiCert publishes an incident report on Mozilla's Bugzilla and notifies affected individuals."
+        }
+      ]
+    },
+    "fr": {
+      "title": "DigiCert indique que des comptes auto-enregistrés ont lu des données clients archivées, dont certains documents d'identité",
+      "summary": "L'autorité de certification DigiCert a signalé le 5 novembre 2026 qu'un système interne exposé sur Internet pendant environ 17 mois avait permis à des comptes auto-enregistrés de lire des enregistrements clients archivés, dont des documents d'identité.",
+      "body": "Le **5 novembre 2026**, **DigiCert** — l'autorité de certification de Lehi, dans l'Utah, qui émet les certificats TLS et de signature de code sous-tendant une grande part de la confiance du web public — a détaillé une exposition de données dans un rapport d'incident déposé sur le Bugzilla de Mozilla. La cause première était une erreur de configuration plutôt qu'une exploitation : lors d'une migration d'infrastructure le **4 février 2025**, un système interne a été déplacé d'un segment réseau restreint par VPN vers une zone accessible depuis Internet, ce qui a aussi activé une fonction d'enregistrement de comptes jamais prévue pour des inscriptions publiques. Les comptes ainsi créés ne disposaient pas de l'authentification multifacteur que DigiCert impose à son personnel, mais pouvaient tout de même ouvrir des enregistrements clients archivés — et le système est resté exposé pendant environ 17 mois.\n\n## Ce qui a été exposé\n\nLes enregistrements archivés étaient des éléments que les clients avaient auparavant soumis pour vérifier leur identité. La plupart des données qu'un compte non autorisé a consultées consistaient en coordonnées professionnelles — noms, adresses e-mail professionnelles, numéros de téléphone et adresses d'entreprise. Pour une **petite minorité de comptes**, les enregistrements comprenaient aussi des documents d'identité fournis par les clients, tels que **passeports, permis de conduire et factures de services**, ainsi que d'autres documents indiquant noms et adresses. DigiCert n'a pas précisé combien de clients, de personnes ou de documents étaient concernés, indiquant seulement qu'une faible part de ses informations archivées avait été touchée.\n\nDigiCert a souligné ce que l'intrus ne pouvait *pas* faire : le compte non autorisé ne pouvait ni modifier des enregistrements, ni approuver des vérifications d'identité, ni émettre de certificats. Ses services centraux d'autorité de certification, les plateformes CertCentral et DigiCert ONE, les identifiants de connexion des clients et les certificats déjà émis n'ont pas été affectés.\n\n## Comment cela s'est déroulé\n\nDigiCert a d'abord remarqué, le **18 juin 2026**, des comptes n'appartenant pas à des employés, et une première analyse interne a conclu à tort que ces comptes ne pouvaient pas atteindre les données stockées. Un signalement distinct est parvenu le 21 juin via le programme de recherche en sécurité géré de l'entreprise. Un compte non autorisé a lu des enregistrements archivés entre le **27 juin et le 2 juillet 2026**, et DigiCert a déployé le 2 juillet un correctif d'autorisation mettant fin à l'exposition. Ce n'est que le **19 octobre 2026** que l'entreprise a confirmé que des données clients avaient effectivement été consultées, le rapport d'incident public et les notifications individuelles suivant début novembre.\n\n## Réponse\n\nDigiCert a désactivé l'auto-enregistrement sur toutes les instances du système métier, placé les points d'accès encore exposés derrière une infrastructure de réseau privé, réinitialisé des mots de passe, revu les autorisations du système et renforcé sa surveillance. L'entreprise indique exiger désormais une approbation de sécurité pour toute modification des contrôles d'accès réseau. Pour une autorité de certification — une institution dont toute la valeur repose sur la confiance — l'épisode rappelle avec force que les archives sensibles de vérification d'identité exigent la même rigueur de périmètre que les systèmes d'émission de certificats eux-mêmes, et qu'une seule migration mal orientée peut discrètement l'anéantir.",
+      "timeline": [
+        {
+          "date": "2025-02-04",
+          "event": "Une migration de serveur déplace un système interne d'un segment restreint par VPN vers une zone accessible depuis Internet et active une fonction publique d'enregistrement de comptes jamais destinée à des inscriptions externes."
+        },
+        {
+          "date": "2026-06-18",
+          "event": "DigiCert remarque sur le système des comptes n'appartenant pas à des employés ; une première analyse conclut à tort qu'ils ne peuvent pas atteindre les données stockées."
+        },
+        {
+          "date": "2026-07-02",
+          "event": "Un correctif d'autorisation est déployé, mettant fin à l'exposition, après qu'un compte non autorisé a consulté des enregistrements archivés entre le 27 juin et le 2 juillet."
+        },
+        {
+          "date": "2026-10-19",
+          "event": "DigiCert confirme que des données clients ont effectivement été consultées."
+        },
+        {
+          "date": "2026-11-05",
+          "event": "DigiCert publie un rapport d'incident sur le Bugzilla de Mozilla et notifie les personnes concernées."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-11-05T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:26.262Z",
+  "updatedAt": "2026-11-30T21:01:04.227Z"
 }

@@ -1,139 +1,72 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2025-01544",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2025-01544",
   "state": "published",
-  "lang": "en",
-  "title": "Leak at La Nef",
-  "summary": "In September 2025, French ethical cooperative bank La Nef notified shareholders that their email addresses were exposed after a cyberattack on third-party voting provider SLIB; only email addresses were affected, with no banking data, IDs or passwords compromised.",
-  "dates": {
-    "disclosed": "2025-09-25",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2025-09-25T12:00:00.000Z",
-    "updated": "2026-11-28T10:30:49.241Z"
+  "source": {
+    "key": "cb:la-nef-2025-09-25-blf",
+    "hash": "0bb0a059196f1769dd1e25046408939e416cecb5f142098dc3a6bfeafcd803a9"
   },
-  "claim": null,
+  "eventKey": "chain:origin-slib",
+  "disclosedOn": "2025-09-25",
   "classification": {
-    "vector": "supply-chain",
+    "confidence": "confirmed",
     "impact": "data-theft",
-    "motive": "unknown",
+    "vector": "supply-chain",
+    "responseStatus": "contained",
     "causes": [
       "ICE-401"
-    ],
-    "confidence": "confirmed",
-    "actorType": "unknown",
-    "responseStatus": "contained"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.9,
-    "base": 1.9,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 1.4,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 2
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "O",
-      "SP": "C"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:2/OB:L/OS:U/SB:U/SS:U/H:P-PRI2/AS:C/AC:O/SP:C"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "credentials",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "FR"
+  ],
   "victim": {
-    "id": "ORG-02671",
     "name": "La Nef",
-    "slug": "la-nef",
-    "sectors": [
-      "finance"
-    ],
-    "naics": [
-      "52"
-    ],
-    "countries": [
-      "FR"
-    ],
-    "sameEvent": [
-      "INC-2025-01679"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 49.1097,
+      "lng": 6.3021,
+      "city": "La Nef, Saint-Agnan"
+    }
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [
+  "parties": [
     {
-      "id": "ORG-03662",
+      "role": "victim",
+      "ref": "ORG-02671",
+      "name": "La Nef"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-03662",
       "name": "SLIB",
-      "slug": "slib"
+      "enriched": true
     }
   ],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [
-      "INC-2025-01679"
-    ],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [],
-  "references": [
-    "https://next.ink/201451/la-banque-cooperative-la-nef-alerte-ses-clients-au-sujet-dune-fuite-dadresses-email/"
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2025-01679",
+      "createdAt": "2026-11-28T09:47:21.015Z"
+    }
   ],
   "crosswalk": {
     "cyberbreaches": "la-nef-2025-09-25-blf"
   },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "references": [
+    "https://next.ink/201451/la-banque-cooperative-la-nef-alerte-ses-clients-au-sujet-dune-fuite-dadresses-email/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Leak at La Nef",
+      "summary": "In September 2025, French ethical cooperative bank La Nef notified shareholders that their email addresses were exposed after a cyberattack on third-party voting provider SLIB; only email addresses were affected, with no banking data, IDs or passwords compromised."
+    },
+    "fr": {
+      "title": "Fuite chez La Nef",
+      "summary": "En septembre 2025, la banque coopérative éthique française La Nef a alerté ses sociétaires sur l'exposition de leurs adresses email à la suite d'une cyberattaque visant le prestataire de vote SLIB ; seules des adresses email ont été touchées, sans données bancaires, pièces d'identité ni mots de passe."
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2025-09-25T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:59.027Z",
+  "updatedAt": "2026-11-28T10:30:49.241Z"
 }

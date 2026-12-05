@@ -1,188 +1,128 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00858",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00858",
   "state": "published",
-  "lang": "en",
-  "title": "Salesloft Drift OAuth supply-chain breach hits Cloudflare, Palo Alto Networks, Zscaler and others",
-  "summary": "A wave of security and technology firms disclosed data theft after attackers tracked as UNC6395 abused stolen OAuth tokens from Salesloft's Drift chatbot integration to export data from hundreds of connected Salesforce environments.",
-  "dates": {
-    "disclosed": "2026-09-02",
-    "occurred": "2026-08-09",
-    "confirmed": null,
-    "published": "2026-09-02T12:00:00.000Z",
-    "updated": "2026-11-30T21:01:00.053Z"
+  "source": {
+    "key": "cb:salesloft-drift-salesforce-2026-09-02:proofpoint",
+    "hash": "2d50c22a811b845d81da18face77fa68586cc70ad8af9a339d97a16921d6246f"
   },
-  "claim": null,
+  "eventKey": "cb:salesloft-drift-salesforce-2026-09-02",
+  "disclosedOn": "2026-09-02",
+  "occurredOn": "2026-08-09",
   "classification": {
-    "vector": "supply-chain",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "unknown",
+    "impact": "data-theft",
+    "vector": "supply-chain",
     "responseStatus": "contained"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.9,
-    "base": 1.9,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 1.4,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      },
-      {
-        "party": "organisations",
-        "kind": "PRI",
-        "severity": 2
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U",
-      "SP": "C"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:1/OB:L/OS:2/SB:N/SS:0/H:P-PRI1+O-PRI2/AS:C/AC:U/SP:C"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "supply-chain",
+    "oauth",
+    "salesforce",
+    "salesloft-drift",
+    "data-theft",
+    "credential-harvesting"
+  ],
+  "rated": "PB:U/PS:1/OB:L/OS:2/SB:N/SS:0/H:P-PRI1+O-PRI2",
   "victim": {
-    "id": "ORG-03818",
-    "name": "Proofpoint",
-    "slug": "proofpoint",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "sameEvent": [
-      "INC-2026-00703",
-      "INC-2026-00857",
-      "INC-2026-00859",
-      "INC-2026-00860",
-      "INC-2026-00861",
-      "INC-2026-00862",
-      "INC-2026-00870"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "name": "Proofpoint"
   },
-  "actors": [
+  "actorNames": [
+    "UNC6395",
+    "ShinyHunters"
+  ],
+  "parties": [
     {
-      "id": "ACT-00173",
-      "name": "ShinyHunters",
-      "slug": "shinyhunters",
-      "externalIds": {
-        "misp": "d4fd0a30-15d4-4dfd-bf98-beff5fe34c33",
-        "mitre": "G1057",
-        "malpedia": "ShinyHunters"
-      }
+      "role": "victim",
+      "ref": "ORG-03818",
+      "name": "Proofpoint"
     },
     {
-      "id": "ACT-00270",
-      "name": "UNC6395",
-      "slug": "unc6395",
-      "externalIds": {
-        "misp": "12503160-884d-40b8-b4cf-9a4d11a769cf",
-        "malpedia": "UNC6395"
-      }
+      "role": "actor",
+      "ref": "ACT-00173",
+      "name": "ShinyHunters"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00270",
+      "name": "UNC6395"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-03673",
+      "name": "Salesloft"
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [
+  "links": [
     {
-      "id": "ORG-03673",
-      "name": "Salesloft",
-      "slug": "salesloft"
+      "type": "downstream-of",
+      "to": "INC-2026-00870",
+      "createdAt": "2026-11-28T09:47:21.111Z"
     }
   ],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [
-      "INC-2026-00870"
-    ],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "salesloft-drift-salesforce-2026-09-02"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2026-08-09",
-      "event": "UNC6395 begins abusing stolen OAuth tokens tied to Salesloft's Drift integration to query and export data from connected Salesforce instances; the activity runs through mid-August."
-    },
-    {
-      "date": "2026-09-01",
-      "event": "Zscaler and Palo Alto Networks confirm that customer contact details and support-case data were exposed via their Salesforce instances through the Salesloft Drift compromise."
-    },
-    {
-      "date": "2026-09-02",
-      "event": "Cloudflare, SpyCloud and further firms disclose exposure of Salesforce data via the same campaign; reporting puts the number of affected organisations at more than 700."
-    },
-    {
-      "date": "2026-09-03",
-      "event": "Workiva and additional victims are named; investigators warn that stolen support-case text is being combed for embedded credentials to enable follow-on attacks."
-    }
-  ],
   "references": [
     "https://www.helpnetsecurity.com/2025/09/02/zscaler-palo-alto-networks-spycloud-among-the-affected-by-salesloft-breach/",
     "https://therecord.media/salesloft-drift-breach-cloudflare-zscaler-palo-alto-networks",
     "https://cyberscoop.com/salesloft-drift-attacks-cloudflare-palo-alto-networks-zscaler/",
     "https://www.securityweek.com/security-firms-hit-by-salesforce-salesloft-drift-breach/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "salesloft-drift-salesforce-2026-09-02"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Salesloft Drift OAuth supply-chain breach hits Cloudflare, Palo Alto Networks, Zscaler and others",
+      "summary": "A wave of security and technology firms disclosed data theft after attackers tracked as UNC6395 abused stolen OAuth tokens from Salesloft's Drift chatbot integration to export data from hundreds of connected Salesforce environments.",
+      "body": "Between roughly **9 and 17 August 2026**, an intrusion set that Google/Mandiant tracks as **UNC6395** systematically abused **stolen OAuth tokens** belonging to **Salesloft's Drift** — an AI chatbot that integrates with Salesforce — to reach into the **Salesforce environments of hundreds of organisations**. Starting on **2 September 2026**, a wave of major security and technology companies publicly confirmed that their data had been swept up, turning a single third-party integration into one of the year's largest **supply-chain** compromises.\n\nThe named victims read like a roster of the security industry itself, including **Cloudflare, Palo Alto Networks, Zscaler, SpyCloud, Tanium, Proofpoint** and, in follow-on disclosures, **Workiva** — with reporting placing the total number of affected organisations at **more than 700**. In most cases the companies stressed that the exposure was **confined to data stored in Salesforce** — principally **business contact information, support-case text, and account records** — and did not touch their core products, source code or customer-facing infrastructure.\n\n## A credential-harvesting operation\n\nInvestigators characterised the campaign as a **credential-harvesting exercise** rather than opportunistic data theft. The attackers used automated **Salesforce Object Query Language (SOQL)** queries, bulk exports and custom user-agent strings to blend in, then combed the exfiltrated **support-case text for secrets** — plaintext AWS keys, VPN credentials, Snowflake tokens and similar material that could unlock deeper follow-on intrusions. That focus made the incident dangerous well beyond the contact records themselves.\n\n## Containment across the ecosystem\n\nIn response, **Salesloft and Salesforce revoked the affected Drift tokens** and disabled the integration while the investigation proceeded, and individual victims rotated exposed secrets and notified customers. Because the intrusion was scoped to Salesforce data accessed through a now-revoked integration — and no victim reported compromise of its production systems — the campaign was broadly assessed as **contained**, even as the sheer number of downstream organisations and the credential-harvesting angle kept remediation work running for weeks. The activity was later publicly linked by extortion actors operating under the **ShinyHunters** banner.",
+      "timeline": [
+        {
+          "date": "2026-08-09",
+          "event": "UNC6395 begins abusing stolen OAuth tokens tied to Salesloft's Drift integration to query and export data from connected Salesforce instances; the activity runs through mid-August."
+        },
+        {
+          "date": "2026-09-01",
+          "event": "Zscaler and Palo Alto Networks confirm that customer contact details and support-case data were exposed via their Salesforce instances through the Salesloft Drift compromise."
+        },
+        {
+          "date": "2026-09-02",
+          "event": "Cloudflare, SpyCloud and further firms disclose exposure of Salesforce data via the same campaign; reporting puts the number of affected organisations at more than 700."
+        },
+        {
+          "date": "2026-09-03",
+          "event": "Workiva and additional victims are named; investigators warn that stolen support-case text is being combed for embedded credentials to enable follow-on attacks."
+        }
+      ]
+    },
+    "fr": {
+      "title": "La compromission de la chaîne d'approvisionnement OAuth de Salesloft Drift frappe Cloudflare, Palo Alto Networks, Zscaler et d'autres",
+      "summary": "Une vague d'entreprises de sécurité et de technologie a révélé des vols de données après que des attaquants suivis sous le nom d'UNC6395 ont détourné des jetons OAuth volés à l'intégration du chatbot Drift de Salesloft pour exporter des données de centaines d'environnements Salesforce connectés.",
+      "body": "Entre le **9 et le 17 août 2026** environ, un ensemble d'intrusions que Google/Mandiant suit sous le nom d'**UNC6395** a systématiquement détourné des **jetons OAuth volés** appartenant à **Salesloft Drift** — un chatbot d'IA intégré à Salesforce — pour accéder aux **environnements Salesforce de centaines d'organisations**. À partir du **2 septembre 2026**, une vague de grandes entreprises de sécurité et de technologie a confirmé publiquement que leurs données avaient été aspirées, transformant une seule intégration tierce en l'une des plus vastes compromissions de **chaîne d'approvisionnement** de l'année.\n\nLes victimes nommées se lisent comme un annuaire du secteur de la sécurité lui-même, notamment **Cloudflare, Palo Alto Networks, Zscaler, SpyCloud, Tanium, Proofpoint** et, dans des divulgations ultérieures, **Workiva** — les reportages estimant à **plus de 700** le nombre total d'organisations touchées. Dans la plupart des cas, les entreprises ont souligné que l'exposition se **limitait aux données stockées dans Salesforce** — principalement des **coordonnées professionnelles, du texte de tickets de support et des enregistrements de comptes** — sans toucher à leurs produits fondamentaux, à leur code source ou à leur infrastructure destinée aux clients.\n\n## Une opération de collecte d'identifiants\n\nLes enquêteurs ont décrit la campagne comme un **exercice de collecte d'identifiants** plutôt qu'un vol de données opportuniste. Les attaquants ont utilisé des requêtes automatisées **Salesforce Object Query Language (SOQL)**, des exports en masse et des chaînes d'agent utilisateur personnalisées pour se fondre dans le trafic, puis ont passé au crible le **texte des tickets de support à la recherche de secrets** — clés AWS en clair, identifiants VPN, jetons Snowflake et autres éléments susceptibles d'ouvrir des intrusions ultérieures plus profondes. Cette orientation a rendu l'incident dangereux bien au-delà des seules coordonnées.\n\n## Un confinement à l'échelle de l'écosystème\n\nEn réponse, **Salesloft et Salesforce ont révoqué les jetons Drift concernés** et désactivé l'intégration le temps de l'enquête, tandis que les victimes individuelles renouvelaient les secrets exposés et informaient leurs clients. L'intrusion étant circonscrite aux données Salesforce consultées via une intégration désormais révoquée — et aucune victime n'ayant signalé de compromission de ses systèmes de production — la campagne a été globalement évaluée comme **contenue**, même si le nombre d'organisations en aval et la dimension de collecte d'identifiants ont maintenu le travail de remédiation pendant des semaines. L'activité a ensuite été publiquement rattachée à des acteurs d'extorsion opérant sous la bannière **ShinyHunters**.",
+      "timeline": [
+        {
+          "date": "2026-08-09",
+          "event": "UNC6395 commence à détourner des jetons OAuth volés liés à l'intégration Drift de Salesloft pour interroger et exporter des données des instances Salesforce connectées ; l'activité se poursuit jusqu'à la mi-août."
+        },
+        {
+          "date": "2026-09-01",
+          "event": "Zscaler et Palo Alto Networks confirment que des coordonnées clients et des données de tickets de support ont été exposées via leurs instances Salesforce à cause de la compromission de Salesloft Drift."
+        },
+        {
+          "date": "2026-09-02",
+          "event": "Cloudflare, SpyCloud et d'autres entreprises révèlent l'exposition de données Salesforce via la même campagne ; les reportages évaluent à plus de 700 le nombre d'organisations touchées."
+        },
+        {
+          "date": "2026-09-03",
+          "event": "Workiva et d'autres victimes sont nommées ; les enquêteurs avertissent que le texte des tickets de support volés est passé au crible à la recherche d'identifiants intégrés permettant des attaques ultérieures."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-09-02T12:00:00.000Z",
+  "createdAt": "2026-11-28T07:11:44.486Z",
+  "updatedAt": "2026-11-30T21:01:00.053Z"
 }

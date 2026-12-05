@@ -1,162 +1,124 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2022-00056",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2022-00056",
   "state": "published",
-  "lang": "en",
-  "title": "Continental AG LockBit ransomware (Germany, 2022)",
-  "summary": "LockBit operators infiltrated parts of German auto-parts giant Continental AG's IT systems in August 2022. Containment was initially declared, but in November the group put 40 terabytes of stolen Continental data on its dark-web leak site, offered for sale or destruction for $50 million.",
-  "dates": {
-    "disclosed": "2022-08-01",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2022-08-01T12:00:00.000Z",
-    "updated": "2026-11-28T01:42:10.417Z"
+  "source": {
+    "key": "cb:continental-lockbit-2022",
+    "hash": "b6211850b3f3cb7fb24c83904a8cd1710b660f02f2ac98d76490e1d257d1852d"
   },
-  "claim": null,
+  "disclosedOn": "2022-08-01",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "criminal",
-    "responseStatus": "contained"
+    "responseStatus": "contained",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.1,
-    "base": 1.2,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:1/OB:L/OS:U/SB:U/SS:U/H:P-PRI1/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
+  "sectors": [
+    "manufacturing"
+  ],
+  "countries": [
+    "DE"
+  ],
+  "tags": [
+    "ransomware",
+    "lockbit",
+    "automotive",
+    "manufacturing",
+    "germany",
+    "data-theft"
+  ],
+  "figures": {
+    "ransomDemandedUsd": 50000000
   },
   "victim": {
-    "id": "ORG-00880",
     "name": "Continental AG",
-    "slug": "continental-ag",
-    "sectors": [
-      "manufacturing"
-    ],
-    "naics": [
-      "31-33"
-    ],
-    "countries": [
-      "DE"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 52.3759,
+      "lng": 9.732,
+      "city": "Hanover, Germany"
+    }
   },
-  "actors": [
+  "actorNames": [
+    "LockBit"
+  ],
+  "parties": [
     {
-      "id": "ACT-00135",
-      "name": "LockBit",
-      "slug": "lockbit",
-      "aliases": [
-        "LockBit 2.0",
-        "LockBit 3.0",
-        "LockBit Black",
-        "LockBit Green"
-      ]
+      "role": "victim",
+      "ref": "ORG-00880",
+      "name": "Continental AG"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00135",
+      "name": "LockBit"
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "continental-lockbit-2022"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": 50000000,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2022-08",
-      "event": "Attackers infiltrate parts of Continental's IT systems; Continental detects the intrusion in early August and reports having averted it."
-    },
-    {
-      "date": "2022-09",
-      "event": "LockBit operators contact Continental, claim responsibility for the August intrusion, demand a ransom, and threaten to publish the stolen data."
-    },
-    {
-      "date": "2022-11-04",
-      "event": "LockBit's countdown clock for Continental data expires at 15:45:36 UTC."
-    },
-    {
-      "date": "2022-11-07",
-      "event": "Continental publicly confirms cybercriminals stole 'a significant amount' of data, reversing the August claim of full containment."
-    },
-    {
-      "date": "2022-11",
-      "event": "LockBit lists approximately 40 TB of Continental data on its dark-web leak site, offered 'for sale or destruction' at $50 million. Germany's FBI counterpart (BKA) joins the investigation."
-    }
-  ],
   "references": [
     "https://www.bleepingcomputer.com/news/security/lockbit-ransomware-claims-attack-on-continental-automotive-giant/",
     "https://securityaffairs.co/wordpress/138062/cyber-crime/lockbit-gang-claims-continental-hack.html",
     "https://www.bankinfosecurity.com/lockbit-claims-attack-on-german-auto-parts-giant-continental-a-20418",
     "https://www.techmonitor.ai/technology/cybersecurity/continental-cyberattack-ransomware-lockbit-fbi"
   ],
-  "crosswalk": {
-    "cyberbreaches": "continental-lockbit-2022"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "Continental AG LockBit ransomware (Germany, 2022)",
+      "summary": "LockBit operators infiltrated parts of German auto-parts giant Continental AG's IT systems in August 2022. Containment was initially declared, but in November the group put 40 terabytes of stolen Continental data on its dark-web leak site, offered for sale or destruction for $50 million.",
+      "body": "In **August 2022**, the German automotive-parts giant **Continental AG** — one of the largest tier-1 suppliers in the global auto industry — was breached by **LockBit** ransomware operators. The initial response declared the intrusion contained. The November leak proved otherwise: LockBit listed approximately **40 terabytes** of stolen Continental data on its dark-web leak site, with a public price tag of **$50 million**.\n\n## What happened\n\nAttackers infiltrated parts of Continental's IT systems in early August 2022. Continental detected the activity and stated that it had \"averted\" the intrusion. Then, in **September**, LockBit operators contacted Continental, claimed responsibility for the August event, demanded a ransom, and threatened to publish the data.\n\nOn **4 November 2022**, LockBit's public countdown clock for the Continental data **expired**. Continental publicly confirmed on **7 November** that the criminals had stolen **\"a significant amount\"** of data — reversing the August containment claim. Days later, LockBit listed approximately **40 TB** of Continental data on its leak site, offering it **\"for sale or destruction\"** for **$50 million**.\n\nThe scale alone — 40 terabytes — placed this among the largest single-victim data thefts publicly disclosed by a ransomware operation at the time. Germany's BKA (Federal Criminal Police Office) and the FBI joined the investigation.\n\n## Impact\n\n- Significant amount of internal Continental data — claimed at **~40 TB** — stolen.\n- **$50 million** demand placed on the leak site.\n- Containment narrative collapsed three months after initial detection.\n- Triggered renewed attention to LockBit's industrial-target operations in Germany.\n\n## Why it matters\n\nThe Continental case is a cautionary example of **the difference between detecting attackers and removing them**: early containment claims do not necessarily reflect what attackers have already exfiltrated, and ransomware operations often delay extortion specifically to maximise leverage. The 40 TB scale of the theft also previewed what LockBit would later inflict on Boeing and ICBC.",
+      "timeline": [
+        {
+          "date": "2022-08",
+          "event": "Attackers infiltrate parts of Continental's IT systems; Continental detects the intrusion in early August and reports having averted it."
+        },
+        {
+          "date": "2022-09",
+          "event": "LockBit operators contact Continental, claim responsibility for the August intrusion, demand a ransom, and threaten to publish the stolen data."
+        },
+        {
+          "date": "2022-11-04",
+          "event": "LockBit's countdown clock for Continental data expires at 15:45:36 UTC."
+        },
+        {
+          "date": "2022-11-07",
+          "event": "Continental publicly confirms cybercriminals stole 'a significant amount' of data, reversing the August claim of full containment."
+        },
+        {
+          "date": "2022-11",
+          "event": "LockBit lists approximately 40 TB of Continental data on its dark-web leak site, offered 'for sale or destruction' at $50 million. Germany's FBI counterpart (BKA) joins the investigation."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Rançongiciel LockBit contre Continental AG (Allemagne, 2022)",
+      "summary": "Les opérateurs de LockBit ont infiltré certaines parties des systèmes informatiques du géant allemand des équipements automobiles Continental AG en août 2022. Une mise sous contrôle a d'abord été annoncée, mais en novembre, le groupe a mis 40 téraoctets de données volées de Continental sur son site de fuite du dark web, proposés à la vente ou à la destruction pour 50 millions de dollars.",
+      "body": "En **août 2022**, le géant allemand des équipements automobiles **Continental AG** — l'un des plus grands fournisseurs de rang 1 de l'industrie automobile mondiale — a été pénétré par les opérateurs du rançongiciel **LockBit**. La réponse initiale a annoncé l'intrusion sous contrôle. La fuite de novembre a démontré le contraire : LockBit a listé environ **40 téraoctets** de données volées de Continental sur son site de fuite du dark web, avec un prix affiché de **50 millions de dollars**.\n\n## Ce qui s'est passé\n\nLes attaquants ont infiltré certaines parties des systèmes informatiques de Continental début août 2022. Continental a détecté l'activité et a déclaré avoir « évité » l'intrusion. Puis, en **septembre**, les opérateurs de LockBit ont contacté Continental, revendiqué l'événement d'août, exigé une rançon et menacé de publier les données.\n\nLe **4 novembre 2022**, le compte à rebours public de LockBit pour les données de Continental **a expiré**. Continental a confirmé publiquement le **7 novembre** que les criminels avaient volé **« une quantité importante »** de données — revenant sur l'affirmation de mise sous contrôle d'août. Quelques jours plus tard, LockBit a listé environ **40 To** de données de Continental sur son site de fuite, en les proposant **« à la vente ou à la destruction »** pour **50 millions de dollars**.\n\nL'échelle à elle seule — 40 téraoctets — plaçait ce cas parmi les plus grands vols de données mono-victime publiquement révélés par une opération de rançongiciel à l'époque. La BKA allemande (police criminelle fédérale) et le FBI ont rejoint l'enquête.\n\n## Impact\n\n- Quantité importante de données internes de Continental — revendiquée à **~40 To** — volée.\n- Demande de **50 millions de dollars** affichée sur le site de fuite.\n- Récit de mise sous contrôle effondré trois mois après la détection initiale.\n- A relancé l'attention sur les opérations de LockBit ciblant l'industrie en Allemagne.\n\n## Pourquoi cela compte\n\nLe cas Continental est un exemple instructif de **la différence entre détecter les attaquants et les chasser** : les affirmations précoces de mise sous contrôle ne reflètent pas nécessairement ce que les attaquants ont déjà exfiltré, et les opérations de rançongiciel retardent souvent l'extorsion spécifiquement pour maximiser leur levier. L'ampleur de 40 To du vol a également préfiguré ce que LockBit infligerait plus tard à Boeing et à l'ICBC.",
+      "timeline": [
+        {
+          "date": "2022-08",
+          "event": "Les attaquants infiltrent certaines parties des systèmes informatiques de Continental ; Continental détecte l'intrusion début août et annonce l'avoir évitée."
+        },
+        {
+          "date": "2022-09",
+          "event": "Les opérateurs de LockBit contactent Continental, revendiquent l'intrusion d'août, exigent une rançon et menacent de publier les données volées."
+        },
+        {
+          "date": "2022-11-04",
+          "event": "Le compte à rebours de LockBit pour les données de Continental expire à 15:45:36 UTC."
+        },
+        {
+          "date": "2022-11-07",
+          "event": "Continental confirme publiquement que des cybercriminels ont volé « une quantité importante » de données, revenant sur la déclaration d'août annonçant une mise sous contrôle complète."
+        },
+        {
+          "date": "2022-11",
+          "event": "LockBit met environ 40 To de données de Continental sur son site de fuite du dark web, proposés « à la vente ou à la destruction » pour 50 millions de dollars. L'homologue allemand du FBI (BKA) rejoint l'enquête."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2022-08-01T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:09.404Z",
+  "updatedAt": "2026-11-28T01:42:10.417Z"
 }

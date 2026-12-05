@@ -1,151 +1,118 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2023-00009",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2023-00009",
   "state": "published",
-  "lang": "en",
-  "title": "iRent Taiwan customer data exposure",
-  "summary": "An unsecured, password-free cloud database belonging to Hotai Motor's iRent car-sharing service exposed roughly 4.2 terabytes of data on more than 400,000 customers, including driver's-license photos, selfies, and partial payment-card details.",
-  "dates": {
-    "disclosed": "2023-01-30",
-    "occurred": "2022-05-01",
-    "confirmed": null,
-    "published": "2023-01-30T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:13.676Z"
+  "source": {
+    "key": "cb:irent-2022",
+    "hash": "6d140383a058ae010f312f3628dbb1b817e72abc0e4d230f2022b6c3947973f6"
   },
-  "claim": null,
+  "disclosedOn": "2023-01-30",
+  "occurredOn": "2022-05-01",
   "classification": {
-    "vector": "misconfiguration",
-    "impact": "exposure",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "impact": "exposure",
+    "vector": "misconfiguration",
     "responseStatus": "resolved"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 3.2,
-    "base": 3.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 3.2,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 2
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:H/PS:2/OB:L/OS:U/SB:U/SS:U/H:P-PRI2/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "exposed",
-    "sensitivity": "financial",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
+  "sectors": [
+    "transportation",
+    "information"
+  ],
+  "countries": [
+    "TW"
+  ],
+  "tags": [
+    "misconfiguration",
+    "data-exposure",
+    "cloud-database",
+    "car-sharing",
+    "pii",
+    "no-authentication"
+  ],
+  "figures": {
+    "recordsAffected": 400000,
+    "peopleAffected": 400000
   },
   "victim": {
-    "id": "ORG-00931",
     "name": "Hotai Motor",
-    "slug": "hotai-motor",
-    "sectors": [
-      "transportation",
-      "information"
-    ],
-    "naics": [
-      "48-49",
-      "51"
-    ],
-    "countries": [
-      "TW"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 25.0641,
+      "lng": 121.5601,
+      "city": "Taipei, Taiwan"
+    }
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": 400000,
-    "peopleAffected": 400000,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "parties": [
     {
-      "date": "2022-05-01",
-      "event": "iRent's customer database is left exposed on an internet-facing, password-free Hotai-owned cloud server."
-    },
-    {
-      "date": "2023-01-30",
-      "event": "Security researcher Anurag Sen discovers the open database; TechCrunch reports the exposure after Hotai is contacted."
-    },
-    {
-      "date": "2023-02-01",
-      "event": "Taiwan's Ministry of Transportation and Communications blocks public access to the exposed database."
-    },
-    {
-      "date": "2023-02-06",
-      "event": "iRent publicly apologizes and pledges to compensate affected users with free rental hours."
-    },
-    {
-      "date": "2023-02-10",
-      "event": "Taiwan's highways division fines iRent NT$200,000 and the Taipei city government imposes its maximum NT$90,000 penalty."
+      "role": "victim",
+      "ref": "ORG-00931",
+      "name": "Hotai Motor"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "irent-2022"
+  },
   "references": [
     "https://techcrunch.com/2023/01/30/hotai-motor-exposed-irent-customer-data/",
     "https://techcrunch.com/2023/02/10/taiwan-irent-exposed-data/",
     "https://www.taipeitimes.com/News/taiwan/archives/2023/02/06/2003793818",
     "https://thediplomat.com/2023/02/mass-data-leaks-sound-alarm-about-taiwans-cybersecurity/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "irent-2022"
-  },
-  "veris": {
-    "action": [
-      "error"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "iRent Taiwan customer data exposure",
+      "summary": "An unsecured, password-free cloud database belonging to Hotai Motor's iRent car-sharing service exposed roughly 4.2 terabytes of data on more than 400,000 customers, including driver's-license photos, selfies, and partial payment-card details.",
+      "body": "In late **January 2023**, security researcher **Anurag Sen** discovered that **iRent**, the car-sharing and short-term rental platform operated by Taiwanese auto conglomerate **Hotai Motor**, had left a customer database wide open on the internet. The unsecured server had reportedly been exposed since around **May 2022**, leaking sensitive personal data on more than **400,000 customers**.\n\n## What happened\n\nThe database sat on a **Hotai-owned cloud server with no password protection**. Anyone who knew — or scanned for — its IP address could read the contents directly, with no credentials required. There was no hacking and no exploit; the data was simply **misconfigured to face the public internet**.\n\nAt the time it was secured, the database held roughly **4.2 terabytes** of information. Exposed fields included customers' **full names, mobile phone numbers, email addresses, and home addresses**, along with **photos of drivers' licenses, selfies, signatures**, rental-vehicle details, and **partially redacted payment-card numbers**. Researchers counted at least **100,000 identity documents** among the records.\n\n## Impact\n\n- More than **400,000 customers** who had registered with iRent had personal data exposed.\n- The combination of government-issued ID photos, selfies, and contact details created acute risk of **identity theft and scam targeting** — a particular concern in Taiwan given the prevalence of fraud rings.\n- **iRent publicly apologized** and offered affected users **free rental hours** as compensation.\n\n## Regulatory response\n\nTaiwanese regulators reacted, but the penalties drew criticism for their modest size. The **highways division of the Ministry of Transportation and Communications** fined iRent **NT$200,000** (about $6,600), and the **Taipei city government** imposed its statutory maximum of **NT$90,000** (about $3,000). Both fines together amounted to less than $10,000 for a breach affecting hundreds of thousands of people.\n\n## Why it matters\n\nThe iRent exposure became a flashpoint in a wave of **mass data leaks** that prompted soul-searching about **Taiwan's cybersecurity and data-protection regime**. Commentators noted that Taiwan's existing penalties were too weak to deter negligent custodianship of personal data, and the episode added momentum to calls for a **dedicated personal-data protection authority** and stiffer fines — reforms Taiwan subsequently advanced. It also reinforced a global lesson: the most damaging breaches are often not sophisticated intrusions but **basic cloud misconfigurations** that leave terabytes of sensitive records one IP address away from anyone.",
+      "timeline": [
+        {
+          "date": "2022-05-01",
+          "event": "iRent's customer database is left exposed on an internet-facing, password-free Hotai-owned cloud server."
+        },
+        {
+          "date": "2023-01-30",
+          "event": "Security researcher Anurag Sen discovers the open database; TechCrunch reports the exposure after Hotai is contacted."
+        },
+        {
+          "date": "2023-02-01",
+          "event": "Taiwan's Ministry of Transportation and Communications blocks public access to the exposed database."
+        },
+        {
+          "date": "2023-02-06",
+          "event": "iRent publicly apologizes and pledges to compensate affected users with free rental hours."
+        },
+        {
+          "date": "2023-02-10",
+          "event": "Taiwan's highways division fines iRent NT$200,000 and the Taipei city government imposes its maximum NT$90,000 penalty."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Exposition des données clients d'iRent Taïwan",
+      "summary": "Une base de données cloud non sécurisée et sans mot de passe appartenant au service d'autopartage iRent de Hotai Motor a exposé environ 4,2 téraoctets de données concernant plus de 400 000 clients, dont des photos de permis de conduire, des selfies et des numéros de carte bancaire partiels.",
+      "body": "Fin **janvier 2023**, le chercheur en sécurité **Anurag Sen** a découvert qu'**iRent**, la plateforme d'autopartage et de location de courte durée exploitée par le conglomérat automobile taïwanais **Hotai Motor**, avait laissé une base de données clients grande ouverte sur Internet. Le serveur non sécurisé était, semble-t-il, exposé depuis environ **mai 2022**, divulguant des données personnelles sensibles de plus de **400 000 clients**.\n\n## Ce qui s'est passé\n\nLa base de données se trouvait sur un **serveur cloud appartenant à Hotai, dépourvu de protection par mot de passe**. Quiconque connaissait — ou recherchait — son adresse IP pouvait lire directement le contenu, sans aucun identifiant. Il n'y a eu ni piratage ni exploit ; les données étaient simplement **mal configurées et exposées à l'Internet public**.\n\nAu moment de sa sécurisation, la base de données contenait environ **4,2 téraoctets** d'informations. Les champs exposés comprenaient les **noms complets, numéros de téléphone portable, adresses e-mail et adresses postales** des clients, ainsi que des **photos de permis de conduire, des selfies, des signatures**, des détails sur les véhicules loués et des **numéros de carte bancaire partiellement masqués**. Les chercheurs ont dénombré au moins **100 000 pièces d'identité** parmi les enregistrements.\n\n## Impact\n\n- Plus de **400 000 clients** inscrits chez iRent ont vu leurs données personnelles exposées.\n- La combinaison de photos de pièces d'identité officielles, de selfies et de coordonnées créait un risque aigu d'**usurpation d'identité et de ciblage par des escrocs** — une préoccupation particulière à Taïwan compte tenu de la prévalence des réseaux de fraude.\n- **iRent a présenté publiquement ses excuses** et offert aux utilisateurs affectés des **heures de location gratuites** à titre de compensation.\n\n## Réponse réglementaire\n\nLes régulateurs taïwanais ont réagi, mais les sanctions ont été critiquées pour leur ampleur modeste. La **division des autoroutes du ministère des Transports et des Communications** a infligé à iRent une amende de **200 000 NT$** (environ 6 600 dollars), et le **gouvernement de la ville de Taipei** a imposé son maximum légal de **90 000 NT$** (environ 3 000 dollars). Les deux amendes réunies représentaient moins de 10 000 dollars pour une violation touchant des centaines de milliers de personnes.\n\n## Pourquoi c'est important\n\nL'exposition d'iRent est devenue un point de cristallisation dans une vague de **fuites massives de données** qui a suscité une remise en question du **régime taïwanais de cybersécurité et de protection des données**. Des observateurs ont souligné que les sanctions existantes à Taïwan étaient trop faibles pour dissuader une gestion négligente des données personnelles, et l'épisode a renforcé les appels à la création d'une **autorité dédiée à la protection des données personnelles** et à des amendes plus sévères — des réformes que Taïwan a par la suite fait avancer. L'affaire a également confirmé une leçon mondiale : les violations les plus dommageables ne sont souvent pas des intrusions sophistiquées mais de **simples erreurs de configuration cloud** qui laissent des téraoctets de données sensibles à une adresse IP de n'importe qui.",
+      "timeline": [
+        {
+          "date": "2022-05-01",
+          "event": "La base de données clients d'iRent est laissée exposée sur un serveur cloud de Hotai accessible depuis Internet et sans mot de passe."
+        },
+        {
+          "date": "2023-01-30",
+          "event": "Le chercheur en sécurité Anurag Sen découvre la base de données ouverte ; TechCrunch rapporte l'exposition après avoir contacté Hotai."
+        },
+        {
+          "date": "2023-02-01",
+          "event": "Le ministère des Transports et des Communications de Taïwan bloque l'accès public à la base de données exposée."
+        },
+        {
+          "date": "2023-02-06",
+          "event": "iRent présente publiquement ses excuses et s'engage à dédommager les utilisateurs affectés par des heures de location gratuites."
+        },
+        {
+          "date": "2023-02-10",
+          "event": "La division des autoroutes de Taïwan inflige à iRent une amende de 200 000 NT$ et le gouvernement de la ville de Taipei impose son amende maximale de 90 000 NT$."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2023-01-30T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:10.537Z",
+  "updatedAt": "2026-11-30T20:59:13.676Z"
 }

@@ -1,142 +1,89 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00671",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00671",
   "state": "published",
-  "lang": "en",
-  "title": "Beacon CRM data breach",
-  "summary": "Beacon, a CRM platform used by more than a thousand UK charities, confirmed that an attacker used an AWS access key exposed in the company's public JavaScript to copy and exfiltrate its entire customer database of supporter and donor records.",
-  "dates": {
-    "disclosed": "2026-08-12",
-    "occurred": "2026-07-27",
-    "confirmed": null,
-    "published": "2026-08-12T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:58.682Z"
+  "source": {
+    "key": "cb:beacon-crm-2026-08-12",
+    "hash": "071cacf6c965bb0ba7e411be38da44f64c0559c53c26c7ac28de953481d9061f"
   },
-  "claim": null,
+  "disclosedOn": "2026-08-12",
+  "occurredOn": "2026-07-27",
   "classification": {
-    "vector": "unknown",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "unknown",
+    "impact": "data-theft",
     "responseStatus": "contained"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2.5,
-    "base": 2.5,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 2,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      },
-      {
-        "party": "organisations",
-        "kind": "TRU",
-        "severity": 1
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:1/OB:X/OS:1/SB:N/SS:0/H:P-PRI1+O-TRU1/AS:C/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "GB"
+  ],
+  "tags": [
+    "data-breach",
+    "aws",
+    "credential-exposure",
+    "charities",
+    "supply-chain",
+    "beacon-crm"
+  ],
+  "rated": "PB:U/PS:1/OB:X/OS:1/SB:N/SS:0/H:P-PRI1+O-TRU1",
   "victim": {
-    "id": "ORG-03407",
     "name": "Beacon",
-    "slug": "beacon",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "GB"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 51.5074,
+      "lng": -0.1278,
+      "city": "London, United Kingdom"
+    }
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "parties": [
     {
-      "date": "2026-07-27",
-      "event": "Earliest malicious activity recorded at 01:20 UTC; the attacker operates for roughly 1 hour 27 minutes before access is closed, exporting a data volume matching the full platform database."
-    },
-    {
-      "date": "2026-08-12",
-      "event": "Beacon's CTO publicly discloses that a threat actor made a complete copy of and exfiltrated the customer database."
+      "role": "victim",
+      "ref": "ORG-03407",
+      "name": "Beacon"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "beacon-crm-2026-08-12"
+  },
   "references": [
     "https://www.securityweek.com/over-1000-charities-hit-by-beacon-crm-data-breach/",
     "https://www.infosecurity-magazine.com/news/exposed-aws-key-data-charities/",
     "https://cybersecuritynews.com/beacon-crm-database-theft/",
     "https://www.rescana.com/post/beacon-crm-data-breach-exposes-personal-data-of-over-1-000-uk-charities-in-aws-credential-compromise"
   ],
-  "crosswalk": {
-    "cyberbreaches": "beacon-crm-2026-08-12"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Beacon CRM data breach",
+      "summary": "Beacon, a CRM platform used by more than a thousand UK charities, confirmed that an attacker used an AWS access key exposed in the company's public JavaScript to copy and exfiltrate its entire customer database of supporter and donor records.",
+      "body": "On **12 August 2026**, **Beacon** — a customer-relationship-management (CRM) platform used by more than a thousand UK charities and non-profit organisations — disclosed that an attacker had made a **complete copy of its customer database** and exfiltrated it. The intrusion stemmed from an **Amazon Web Services (AWS) access key** that had been exposed in publicly accessible JavaScript build artifacts on the company's own website.\n\n## What happened\n\nThe disclosure, issued by Beacon's chief technology officer, traced the breach to a **leaked AWS access key**. The credential had been inadvertently baked into **client-facing JavaScript** — the kind of mistake that occurs when automated build tooling embeds environment variables or secrets into code shipped to browsers, leaving them readable by anyone who inspects the site.\n\nInvestigators found the earliest malicious activity on **27 July 2026** at around **01:20 UTC**. The attacker operated for roughly **1 hour and 27 minutes** before access was closed. A sharp spike in data transfer matching the total volume of stored platform records led Beacon to conclude that the **entire database and attachment files** had been exported.\n\nThe compromised data included supporters' and donors' **names, email addresses, phone numbers, postal addresses, donation records and attachments**. Beacon said the breach did **not** include payment-card, bank-account or patient data.\n\n## Impact\n\n- Personal data of supporters and donors across **more than 1,000 UK charities** — with some reporting putting the figure at over 1,500 organisations — was exposed.\n- Affected sectors include healthcare-related and victim-support charities, raising the sensitivity of the exposed donor relationships.\n- No financial or payment data was reported compromised.\n\n## Why it matters\n\nThe Beacon breach is a compact case study in two persistent failures. First, **secret exposure in front-end code**: an AWS key shipped to browsers is effectively public, and a single over-privileged credential was enough to copy an entire multi-tenant database in under 90 minutes. Second, **shared-platform (supply-chain) concentration**: charities that never suffered their own intrusion nonetheless lost supporter data because they relied on a common CRM. For non-profits, whose donor relationships depend on trust and whose security budgets are thin, the incident is a reminder that **vendor due diligence and least-privilege credential management** are not optional extras but core donor-protection controls.",
+      "timeline": [
+        {
+          "date": "2026-07-27",
+          "event": "Earliest malicious activity recorded at 01:20 UTC; the attacker operates for roughly 1 hour 27 minutes before access is closed, exporting a data volume matching the full platform database."
+        },
+        {
+          "date": "2026-08-12",
+          "event": "Beacon's CTO publicly discloses that a threat actor made a complete copy of and exfiltrated the customer database."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Fuite de données Beacon CRM",
+      "summary": "Beacon, une plateforme CRM utilisée par plus d'un millier d'associations caritatives britanniques, a confirmé qu'un attaquant avait utilisé une clé d'accès AWS exposée dans le JavaScript public de l'entreprise pour copier et exfiltrer l'intégralité de sa base de données clients de donateurs et de sympathisants.",
+      "body": "Le **12 août 2026**, **Beacon** — une plateforme de gestion de la relation client (CRM) utilisée par plus d'un millier d'associations caritatives et d'organisations à but non lucratif britanniques — a révélé qu'un attaquant avait réalisé une **copie complète de sa base de données clients** et l'avait exfiltrée. L'intrusion découlait d'une **clé d'accès Amazon Web Services (AWS)** qui avait été exposée dans des fichiers JavaScript publiquement accessibles sur le propre site web de l'entreprise.\n\n## Ce qui s'est passé\n\nLa divulgation, émise par le directeur technique de Beacon, a fait remonter la fuite à une **clé d'accès AWS divulguée**. L'identifiant avait été involontairement intégré dans du **JavaScript côté client** — le type d'erreur qui survient lorsque des outils de compilation automatisés intègrent des variables d'environnement ou des secrets dans le code livré aux navigateurs, les rendant lisibles par quiconque inspecte le site.\n\nLes enquêteurs ont situé la première activité malveillante le **27 juillet 2026** vers **01h20 UTC**. L'attaquant a opéré pendant environ **1 heure et 27 minutes** avant que l'accès ne soit fermé. Une forte hausse du transfert de données correspondant au volume total des enregistrements stockés a conduit Beacon à conclure que l'**intégralité de la base de données et des pièces jointes** avait été exportée.\n\nLes données compromises comprenaient les **noms, adresses e-mail, numéros de téléphone, adresses postales, historiques de dons et pièces jointes** des sympathisants et donateurs. Beacon a indiqué que la fuite **ne comprenait pas** de données de carte de paiement, de compte bancaire ou de patients.\n\n## Impact\n\n- Les données personnelles de sympathisants et de donateurs de **plus de 1 000 associations caritatives britanniques** — certains rapports évoquant plus de 1 500 organisations — ont été exposées.\n- Les secteurs touchés incluent des associations liées à la santé et à l'aide aux victimes, accentuant la sensibilité des relations de dons exposées.\n- Aucune donnée financière ou de paiement n'a été signalée comme compromise.\n\n## Pourquoi c'est important\n\nLa fuite Beacon est une étude de cas concise de deux défaillances persistantes. D'abord, l'**exposition de secrets dans le code front-end** : une clé AWS livrée aux navigateurs est de fait publique, et un seul identifiant surprivilégié a suffi à copier une base de données mutualisée entière en moins de 90 minutes. Ensuite, la **concentration liée à une plateforme partagée (chaîne d'approvisionnement)** : des associations qui n'ont jamais subi leur propre intrusion ont néanmoins perdu des données de donateurs parce qu'elles s'appuyaient sur un CRM commun. Pour les organisations à but non lucratif, dont les relations avec les donateurs reposent sur la confiance et dont les budgets de sécurité sont limités, l'incident rappelle que la **vérification des fournisseurs et la gestion des identifiants au moindre privilège** ne sont pas des options accessoires mais des contrôles essentiels de protection des donateurs.",
+      "timeline": [
+        {
+          "date": "2026-07-27",
+          "event": "Première activité malveillante enregistrée à 01h20 UTC ; l'attaquant opère pendant environ 1 heure et 27 minutes avant la fermeture de l'accès, exportant un volume de données correspondant à l'intégralité de la base de la plateforme."
+        },
+        {
+          "date": "2026-08-12",
+          "event": "Le directeur technique de Beacon divulgue publiquement qu'un acteur malveillant a réalisé une copie complète et exfiltré la base de données clients."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-08-12T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:21.965Z",
+  "updatedAt": "2026-11-30T21:00:58.682Z"
 }

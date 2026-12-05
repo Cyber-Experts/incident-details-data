@@ -1,131 +1,69 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00682",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00682",
   "state": "published",
-  "lang": "en",
-  "title": "Turner Construction data breach (Payout Kings)",
-  "summary": "Turner Construction disclosed that attackers accessed its network in July 2026 and stole Social Security numbers, bank account details and passport numbers, with the Payout Kings extortion group claiming to have exfiltrated some 27 terabytes of data including sensitive project files.",
-  "dates": {
-    "disclosed": "2026-08-18",
-    "occurred": "2026-07-02",
-    "confirmed": "2026-08-18",
-    "published": "2026-08-18T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:59.121Z"
+  "source": {
+    "key": "cb:turner-construction-2026-08-18",
+    "hash": "819de7071c8680d035864a852de16257d803900335de5441bdaf4d912d6d01d2"
   },
-  "claim": null,
+  "disclosedOn": "2026-08-18",
+  "occurredOn": "2026-07-02",
+  "confirmedOn": "2026-08-18",
+  "claim": {
+    "victimResponse": "confirmed",
+    "responseOn": "2026-08-18",
+    "responseSource": "https://oag.ca.gov/privacy/databreach/list",
+    "checkedOn": "2026-11-28"
+  },
   "classification": {
-    "vector": "unknown",
+    "confidence": "confirmed",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "confirmed",
-    "actorType": "criminal",
-    "responseStatus": "contained"
+    "responseStatus": "contained",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 3.9,
-    "base": 3.9,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 3.5,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:M/PS:3/OB:L/OS:U/SB:N/SS:0/H:P-PRI3/AS:C/AC:U"
+  "sectors": [
+    "construction"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "ransomware",
+    "data-breach",
+    "extortion",
+    "construction",
+    "payout-kings"
+  ],
+  "figures": {
+    "peopleAffected": 13000
   },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "financial",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "rated": "PB:M/PS:3/OB:L/OS:U/SB:N/SS:0/H:P-PRI3",
   "victim": {
-    "id": "ORG-03417",
     "name": "Turner Construction Company",
-    "slug": "turner-construction-company",
-    "sectors": [
-      "construction"
-    ],
-    "naics": [
-      "23"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 40.7267,
+      "lng": -74.0084,
+      "city": "New York City, New York"
+    }
   },
-  "actors": [
+  "actorNames": [
+    "Payout Kings"
+  ],
+  "parties": [
     {
-      "id": "ACT-00259",
-      "name": "Payout Kings",
-      "slug": "payout-kings"
+      "role": "victim",
+      "ref": "ORG-03417",
+      "name": "Turner Construction Company"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00259",
+      "name": "Payout Kings"
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "turner-construction-2026-08-18"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": 13000,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2026-07-02",
-      "event": "Attackers begin accessing Turner Construction's network."
-    },
-    {
-      "date": "2026-07-15",
-      "event": "The intrusion window ends; the attackers have exfiltrated large volumes of data."
-    },
-    {
-      "date": "2026-08-18",
-      "event": "Turner confirms the breach in notification letters to more than 13,000 individuals and files with state attorneys general."
-    },
-    {
-      "date": "2026-08 (a",
-      "event": "The Payout Kings extortion group claims responsibility, saying it obtained roughly 27.2 TB of data."
-    }
-  ],
   "references": [
     "https://www.constructiondive.com/news/turner-construction-data-breach-ssns-bank-accounts/828454/",
     "https://www.bisnow.com/news/national/construction-development/turner-construction-data-breach-may-include-military-files-ndas",
@@ -133,21 +71,55 @@
     "https://oag.ca.gov/privacy/databreach/list",
     "https://data.wa.gov/Consumer-Protection/Data-Breach-Notifications-Affecting-Washington-Res/sb4j-ca4h"
   ],
-  "crosswalk": {
-    "cyberbreaches": "turner-construction-2026-08-18"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "Turner Construction data breach (Payout Kings)",
+      "summary": "Turner Construction disclosed that attackers accessed its network in July 2026 and stole Social Security numbers, bank account details and passport numbers, with the Payout Kings extortion group claiming to have exfiltrated some 27 terabytes of data including sensitive project files.",
+      "body": "On **18 August 2026**, **Turner Construction Company** — one of the largest general builders and construction managers in the United States — began notifying more than **13,000 individuals** that attackers had accessed its network and stolen sensitive personal data. The intrusion took place between **2 and 15 July 2026**, and the exposed information includes **Social Security numbers, bank account information and passport numbers**.\n\nThe extortion group **Payout Kings** claimed responsibility on its dark-web leak site, saying it had exfiltrated roughly **27.2 terabytes of data** from Turner. According to the group's post, the haul included engineering documents containing employees' personal data, **military project files**, legal and litigation records, correspondence, financial records, contracts and non-disclosure agreements.\n\n## What happened\n\nTurner disclosed the breach through state attorney-general filings and individual notification letters, initially reporting several thousand affected residents across states including California and Vermont, with the broader count exceeding 13,000 individuals. The company said the compromised data set contained highly sensitive identifiers — Social Security numbers, financial account details and passport numbers — and offered affected individuals identity-protection services at no cost for five years through IDShield and IDX.\n\nThe scale of the claimed theft, and the sensitivity of a builder's project archive, made the incident notable beyond the personal-data exposure. Construction firms handle drawings, contracts and correspondence for critical and sometimes classified facilities, so the reported presence of military project files and NDAs raised concerns extending past the individuals directly notified.\n\n## Impact\n\n- Personal data — **Social Security numbers, bank account details and passport numbers** — for more than **13,000 individuals** was exposed.\n- Payout Kings claims to have stolen roughly **27.2 TB** of data, reportedly including sensitive engineering, legal and military project material.\n- Affected individuals face elevated **identity-theft and financial-fraud risk**; Turner offered five years of identity protection.\n\n## Why it matters\n\nThe Turner breach shows why large **construction and engineering firms** are increasingly attractive ransomware and extortion targets: they aggregate not only employee and partner personal data but also project documentation for infrastructure, corporate and government clients. When a single intrusion sweeps up drawings, contracts and correspondence alongside Social Security and passport numbers, the damage spans both individual identity fraud and potential exposure of sensitive facility information — a combination that makes payment pressure and downstream risk unusually acute.",
+      "timeline": [
+        {
+          "date": "2026-07-02",
+          "event": "Attackers begin accessing Turner Construction's network."
+        },
+        {
+          "date": "2026-07-15",
+          "event": "The intrusion window ends; the attackers have exfiltrated large volumes of data."
+        },
+        {
+          "date": "2026-08-18",
+          "event": "Turner confirms the breach in notification letters to more than 13,000 individuals and files with state attorneys general."
+        },
+        {
+          "date": "2026-08 (a",
+          "event": "The Payout Kings extortion group claims responsibility, saying it obtained roughly 27.2 TB of data."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Fuite de données Turner Construction (Payout Kings)",
+      "summary": "Turner Construction a révélé que des attaquants avaient accédé à son réseau en juillet 2026 et dérobé des numéros de sécurité sociale, des coordonnées bancaires et des numéros de passeport, le groupe d'extorsion Payout Kings affirmant avoir exfiltré quelque 27 téraoctets de données, dont des fichiers de projets sensibles.",
+      "body": "Le **18 août 2026**, **Turner Construction Company** — l'un des plus grands constructeurs généralistes et gestionnaires de chantiers des États-Unis — a commencé à notifier plus de **13 000 personnes** que des attaquants avaient accédé à son réseau et dérobé des données personnelles sensibles. L'intrusion s'est déroulée entre le **2 et le 15 juillet 2026**, et les informations exposées comprennent des **numéros de sécurité sociale, des coordonnées bancaires et des numéros de passeport**.\n\nLe groupe d'extorsion **Payout Kings** a revendiqué l'attaque sur son site de fuite du dark web, affirmant avoir exfiltré environ **27,2 téraoctets de données** de Turner. Selon la publication du groupe, le butin comprenait des documents d'ingénierie contenant des données personnelles d'employés, des **fichiers de projets militaires**, des dossiers juridiques et contentieux, de la correspondance, des documents financiers, des contrats et des accords de confidentialité.\n\n## Ce qui s'est passé\n\nTurner a divulgué la fuite par le biais de déclarations aux procureurs généraux des États et de lettres de notification individuelles, faisant d'abord état de plusieurs milliers de résidents concernés dans des États dont la Californie et le Vermont, le décompte plus large dépassant 13 000 personnes. L'entreprise a indiqué que le jeu de données compromis contenait des identifiants très sensibles — numéros de sécurité sociale, coordonnées de comptes financiers et numéros de passeport — et a offert aux personnes concernées des services de protection de l'identité gratuits pendant cinq ans via IDShield et IDX.\n\nL'ampleur du vol revendiqué, et la sensibilité des archives de projets d'un constructeur, ont rendu l'incident notable au-delà de la seule exposition de données personnelles. Les entreprises du BTP manipulent des plans, des contrats et de la correspondance pour des installations critiques et parfois classifiées ; la présence signalée de fichiers de projets militaires et d'accords de confidentialité a donc soulevé des inquiétudes dépassant les seules personnes directement notifiées.\n\n## Impact\n\n- Des données personnelles — **numéros de sécurité sociale, coordonnées bancaires et numéros de passeport** — de plus de **13 000 personnes** ont été exposées.\n- Payout Kings affirme avoir dérobé environ **27,2 To** de données, incluant selon lui des documents d'ingénierie, juridiques et de projets militaires sensibles.\n- Les personnes concernées font face à un risque accru de **vol d'identité et de fraude financière** ; Turner a offert cinq ans de protection de l'identité.\n\n## Pourquoi c'est important\n\nLa fuite Turner montre pourquoi les grandes **entreprises de construction et d'ingénierie** sont des cibles de plus en plus prisées des rançongiciels et de l'extorsion : elles agrègent non seulement les données personnelles des employés et des partenaires, mais aussi la documentation de projets pour des clients d'infrastructures, d'entreprises et gouvernementaux. Lorsqu'une seule intrusion emporte plans, contrats et correspondance en même temps que des numéros de sécurité sociale et de passeport, les dégâts couvrent à la fois la fraude à l'identité individuelle et l'exposition potentielle d'informations sensibles sur des installations — une combinaison qui rend la pression au paiement et le risque en aval particulièrement aigus.",
+      "timeline": [
+        {
+          "date": "2026-07-02",
+          "event": "Les attaquants commencent à accéder au réseau de Turner Construction."
+        },
+        {
+          "date": "2026-07-15",
+          "event": "La fenêtre d'intrusion se termine ; les attaquants ont exfiltré de grands volumes de données."
+        },
+        {
+          "date": "2026-08-18",
+          "event": "Turner confirme la fuite dans des lettres de notification adressées à plus de 13 000 personnes et via des déclarations aux procureurs généraux des États."
+        },
+        {
+          "date": "2026-08 (a",
+          "event": "Le groupe d'extorsion Payout Kings revendique l'attaque, affirmant avoir obtenu environ 27,2 To de données."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-08-18T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:22.110Z",
+  "updatedAt": "2026-11-30T21:00:59.121Z"
 }

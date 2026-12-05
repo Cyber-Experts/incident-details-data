@@ -1,173 +1,105 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00401",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00401",
   "state": "published",
-  "lang": "en",
-  "title": "Kelp DAO loses $292 million in LayerZero bridge exploit attributed to Lazarus",
-  "summary": "Attackers stole about 116,500 rsETH (roughly $292 million) from Kelp DAO's LayerZero bridge by poisoning the RPC nodes behind a single-verifier setup; LayerZero attributed the theft to North Korea's Lazarus Group, specifically its TraderTraitor subgroup.",
-  "dates": {
-    "disclosed": "2026-04-18",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2026-04-18T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:48.600Z"
+  "source": {
+    "key": "cb:kelp-dao-2026-04-18",
+    "hash": "b0771eedbe9e80f943ae3e8183f3ae1babcaea5eca0aa4018c1301af19d77d9b"
   },
-  "claim": null,
+  "disclosedOn": "2026-04-18",
   "classification": {
-    "vector": "unknown",
-    "impact": "financial-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "impact": "financial-theft",
     "responseStatus": "contained"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 0.5,
-    "base": 0.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U",
-      "CO": "8"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:L/OS:1/SB:N/SS:0/H:O-FUN1/AS:R/AC:U/CO:8"
+  "sectors": [
+    "finance",
+    "information"
+  ],
+  "countries": [
+    "IN"
+  ],
+  "tags": [
+    "cryptocurrency",
+    "defi",
+    "bridge",
+    "layerzero",
+    "lazarus",
+    "north-korea",
+    "kelp-dao"
+  ],
+  "figures": {
+    "lossUsd": 292000000
   },
-  "harm": {
-    "data": null,
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "rated": "PB:U/PS:U/OB:L/OS:1/SB:N/SS:0/H:O-FUN1",
   "victim": {
-    "id": "ORG-03142",
-    "name": "Kelp DAO",
-    "slug": "kelp-dao",
-    "sectors": [
-      "finance",
-      "information"
-    ],
-    "naics": [
-      "52",
-      "51"
-    ],
-    "countries": [
-      "IN"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "name": "Kelp DAO"
   },
-  "actors": [
+  "actorNames": [
+    "Lazarus Group",
+    "TraderTraitor"
+  ],
+  "parties": [
     {
-      "id": "ACT-00022",
-      "name": "Lazarus Group",
-      "slug": "lazarus-group",
-      "aliases": [
-        "APT38",
-        "Hidden Cobra",
-        "Zinc",
-        "TraderTraitor",
-        "Stardust Chollima"
-      ],
-      "externalIds": {
-        "mitre": "G0082"
-      }
+      "role": "victim",
+      "ref": "ORG-03142",
+      "name": "Kelp DAO"
     },
     {
-      "id": "ACT-01073",
-      "name": "TraderTraitor",
-      "slug": "tradertraitor",
-      "aliases": [
-        "Jade Sleet",
-        "UNC4899",
-        "Pukchong"
-      ],
-      "externalIds": {
-        "misp": "825abfd9-7238-4438-a9e7-c08791f4df4e",
-        "malpedia": "TraderTraitor"
-      }
-    }
-  ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [
-    {
-      "name": "Lazarus cryptocurrency-theft programme",
-      "slug": "lazarus-cryptocurrency-theft-programme"
-    }
-  ],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": 292000000,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2026-04-18",
-      "event": "Attackers forge a cross-chain message and drain about 116,500 rsETH (around $292 million) from Kelp DAO's LayerZero bridge; Kelp pauses contracts and blocks a second attempt to take 40,000 rsETH."
+      "role": "actor",
+      "ref": "ACT-00022",
+      "name": "Lazarus Group"
     },
     {
-      "date": "2026-04-20",
-      "event": "LayerZero blames Kelp's single-verifier configuration and attributes the attack to North Korea's Lazarus Group (TraderTraitor)."
+      "role": "actor",
+      "ref": "ACT-01073",
+      "name": "TraderTraitor"
+    },
+    {
+      "role": "campaign",
+      "ref": "campaign/lazarus-cryptocurrency-theft-programme",
+      "name": "Lazarus cryptocurrency-theft programme"
     }
-  ],
-  "references": [
-    "https://www.chainalysis.com/blog/kelpdao-bridge-exploit-april-2026/",
-    "https://www.securityweek.com/290-million-kelp-dao-crypto-heist-blamed-on-north-korea/"
   ],
   "crosswalk": {
     "cyberbreaches": "kelp-dao-2026-04-18"
   },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "integrity"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "references": [
+    "https://www.chainalysis.com/blog/kelpdao-bridge-exploit-april-2026/",
+    "https://www.securityweek.com/290-million-kelp-dao-crypto-heist-blamed-on-north-korea/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Kelp DAO loses $292 million in LayerZero bridge exploit attributed to Lazarus",
+      "summary": "Attackers stole about 116,500 rsETH (roughly $292 million) from Kelp DAO's LayerZero bridge by poisoning the RPC nodes behind a single-verifier setup; LayerZero attributed the theft to North Korea's Lazarus Group, specifically its TraderTraitor subgroup.",
+      "body": "On **18 April 2026**, attackers stole about **116,500 rsETH**, worth roughly **$292 million**, from the cross-chain bridge used by **Kelp DAO**, a liquid restaking protocol whose rsETH token is used across many DeFi platforms. The bridge ran on **LayerZero** messaging infrastructure.\n\n## How the bridge was fooled\n\nThe theft did not exploit a smart contract bug. Kelp's bridge relied on a single Decentralized Verifier Network (DVN) to confirm that tokens had been burned on the source chain before releasing them on Ethereum. The attackers compromised two internal RPC nodes used by that verifier and flooded the external nodes with a **DDoS attack**, forcing the verifier to rely on the poisoned nodes. Those nodes reported a token burn that never happened, and the Ethereum contract released the rsETH.\n\nKelp paused its contracts and blacklisted the attacker's wallet, which blocked a follow-up attempt to take another **40,000 rsETH (about $95 million)** with a second forged message. The Arbitrum Security Council froze connected addresses.\n\n## Attribution and fallout\n\nLayerZero attributed the operation to **North Korea's Lazarus Group**, specifically the **TraderTraitor** subgroup, and blamed Kelp for using a 1-of-1 verifier setup despite earlier advice to use several independent verifiers. Because the stolen rsETH was deposited as collateral on lending platforms such as **Aave**, the theft triggered large withdrawals and liquidity stress across DeFi. Coming weeks after the roughly $280 million Drift Protocol theft, it confirmed North Korea's continued focus on large crypto heists.",
+      "timeline": [
+        {
+          "date": "2026-04-18",
+          "event": "Attackers forge a cross-chain message and drain about 116,500 rsETH (around $292 million) from Kelp DAO's LayerZero bridge; Kelp pauses contracts and blocks a second attempt to take 40,000 rsETH."
+        },
+        {
+          "date": "2026-04-20",
+          "event": "LayerZero blames Kelp's single-verifier configuration and attributes the attack to North Korea's Lazarus Group (TraderTraitor)."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Kelp DAO perd 292 millions de dollars dans l'exploitation de son pont LayerZero, attribuée à Lazarus",
+      "summary": "Des attaquants ont dérobé environ 116 500 rsETH (près de 292 millions de dollars) sur le pont LayerZero de Kelp DAO en empoisonnant les nœuds RPC d'une configuration à vérificateur unique ; LayerZero a attribué le vol au groupe nord-coréen Lazarus, et plus précisément à son sous-groupe TraderTraitor.",
+      "body": "Le **18 avril 2026**, des attaquants ont dérobé environ **116 500 rsETH**, soit près de **292 millions de dollars**, sur le pont inter-chaînes utilisé par **Kelp DAO**, un protocole de restaking liquide dont le jeton rsETH circule sur de nombreuses plateformes DeFi. Le pont reposait sur l'infrastructure de messagerie **LayerZero**.\n\n## Comment le pont a été trompé\n\nLe vol n'a pas exploité de faille de smart contract. Le pont de Kelp s'appuyait sur un seul réseau de vérification décentralisé (DVN) pour confirmer que des jetons avaient été brûlés sur la chaîne d'origine avant de les libérer sur Ethereum. Les attaquants ont compromis deux nœuds RPC internes utilisés par ce vérificateur et saturé les nœuds externes par une **attaque DDoS**, obligeant le vérificateur à se fier aux nœuds empoisonnés. Ceux-ci ont signalé une destruction de jetons qui n'avait jamais eu lieu, et le contrat Ethereum a libéré les rsETH.\n\nKelp a suspendu ses contrats et placé le portefeuille de l'attaquant sur liste noire, ce qui a bloqué une seconde tentative visant **40 000 rsETH supplémentaires (environ 95 millions de dollars)** au moyen d'un deuxième message falsifié. Le Security Council d'Arbitrum a gelé les adresses liées.\n\n## Attribution et conséquences\n\nLayerZero a attribué l'opération au **groupe nord-coréen Lazarus**, plus précisément au sous-groupe **TraderTraitor**, et a reproché à Kelp d'avoir utilisé une configuration à un seul vérificateur malgré des recommandations antérieures en faveur de plusieurs vérificateurs indépendants. Les rsETH volés ayant été déposés en garantie sur des plateformes de prêt comme **Aave**, le vol a provoqué d'importants retraits et des tensions de liquidité dans toute la DeFi. Survenu quelques semaines après le vol d'environ 280 millions de dollars chez Drift Protocol, il confirme l'intérêt persistant de la Corée du Nord pour les grands vols de cryptomonnaies.",
+      "timeline": [
+        {
+          "date": "2026-04-18",
+          "event": "Les attaquants forgent un message inter-chaînes et vident environ 116 500 rsETH (près de 292 millions de dollars) du pont LayerZero de Kelp DAO ; Kelp suspend ses contrats et bloque une seconde tentative visant 40 000 rsETH."
+        },
+        {
+          "date": "2026-04-20",
+          "event": "LayerZero met en cause la configuration à vérificateur unique de Kelp et attribue l'attaque au groupe nord-coréen Lazarus (TraderTraitor)."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-04-18T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:15.876Z",
+  "updatedAt": "2026-11-30T21:00:48.600Z"
 }

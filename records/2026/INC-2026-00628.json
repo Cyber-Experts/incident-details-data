@@ -1,132 +1,63 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00628",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00628",
   "state": "published",
-  "lang": "en",
-  "title": "Mount Royal University confirms ransomware attack that stole and then deleted 10 TB of student and staff data",
-  "summary": "Mount Royal University in Calgary confirmed that a ransomware group calling itself CMD Organization broke into its shared file storage, exfiltrated data belonging to current and former students and employees, and then deliberately wiped the original files to hamper recovery.",
-  "dates": {
-    "disclosed": "2026-07-07",
-    "occurred": "2026-06-17",
-    "confirmed": null,
-    "published": "2026-07-07T12:00:00.000Z",
-    "updated": "2026-11-28T10:13:39.048Z"
+  "source": {
+    "key": "cb:mount-royal-university-2026-07-07",
+    "hash": "fbe8ff02b07b3049f0dea3c452b4c5942738da5cef5e6f94cd121ffb3e3dc2c0"
   },
-  "claim": null,
+  "disclosedOn": "2026-07-07",
+  "occurredOn": "2026-06-17",
   "classification": {
-    "vector": "unknown",
+    "confidence": "confirmed",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "confirmed",
-    "actorType": "criminal",
-    "responseStatus": "ongoing"
+    "responseStatus": "ongoing",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2.6,
-    "base": 2.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 2.1,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      },
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 3
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:1/OB:L/OS:3/SB:N/SS:0/H:P-PRI1+O-FUN3/AS:C/AC:U"
+  "sectors": [
+    "education"
+  ],
+  "countries": [
+    "CA"
+  ],
+  "tags": [
+    "ransomware",
+    "cmd-organization",
+    "university",
+    "education",
+    "data-destruction",
+    "canada"
+  ],
+  "figures": {
+    "ransomDemandedUsd": 1900000
   },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "rated": "PB:U/PS:1/OB:L/OS:3/SB:N/SS:0/H:P-PRI1+O-FUN3",
   "victim": {
-    "id": "ORG-03364",
     "name": "Mount Royal University",
-    "slug": "mount-royal-university",
-    "sectors": [
-      "education"
-    ],
-    "naics": [
-      "61"
-    ],
-    "countries": [
-      "CA"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00249",
-      "name": "CMD Organization",
-      "slug": "cmd-organization"
+    "hq": {
+      "lat": 51.0113,
+      "lng": -114.133,
+      "city": "Calgary, Alberta"
     }
+  },
+  "actorNames": [
+    "CMD Organization"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": 1900000,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "parties": [
     {
-      "date": "2026-06-17",
-      "event": "Mount Royal University detects a breach of its network; attackers steal data from a shared file store and delete the original files."
+      "role": "victim",
+      "ref": "ORG-03364",
+      "name": "Mount Royal University"
     },
     {
-      "date": "2026-07-07",
-      "event": "The university publicly confirms the ransomware attack; CMD Organization claims responsibility, publishes passport scans as proof, and demands roughly 30 Bitcoin (about $1.9 million)."
-    },
-    {
-      "date": "2026-07-09",
-      "event": "Reporting notes that MRU is offering two years of credit monitoring to current and recent employees but not to students whose files were on the same compromised drive."
+      "role": "actor",
+      "ref": "ACT-00249",
+      "name": "CMD Organization"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "mount-royal-university-2026-07-07"
+  },
   "references": [
     "https://www.bleepingcomputer.com/news/security/mount-royal-university-confirms-breach-as-hackers-claim-attack/",
     "https://www.securityweek.com/mount-royal-university-confirms-data-stolen-in-ransomware-attack/",
@@ -135,21 +66,47 @@
     "https://www.cbc.ca/news/canada/calgary/mru-cyberattack-personal-data-9.7261930",
     "https://labs.beazley.security/articles/cmd-organization-new-ransomware-operator-moves-to-place-public-bidding-wars-on-ransomed-data"
   ],
-  "crosswalk": {
-    "cyberbreaches": "mount-royal-university-2026-07-07"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "Mount Royal University confirms ransomware attack that stole and then deleted 10 TB of student and staff data",
+      "summary": "Mount Royal University in Calgary confirmed that a ransomware group calling itself CMD Organization broke into its shared file storage, exfiltrated data belonging to current and former students and employees, and then deliberately wiped the original files to hamper recovery.",
+      "body": "On **7 July 2026**, **Mount Royal University** — a public undergraduate university in Calgary, Alberta with roughly 15,000 students — confirmed that a ransomware group had broken into its shared file storage, stolen data belonging to current and former students and employees, and then **deliberately deleted the original files** to disrupt recovery. The university said it first detected the intrusion on **17 June 2026** and immediately engaged internal technical teams and external cybersecurity experts to investigate and contain the incident.\n\nThe attackers targeted the university's **\"H drive\"** — a shared file store used by staff and students for personal working files — which held information for both current and former members of the community. A separate **\"J drive\"** used for departmental files was also wiped, though the university said there was no evidence that data on it had been accessed before deletion. The \"steal-then-destroy\" tactic is designed to leave victims without their own copies, increasing pressure to pay even where backups might otherwise have enabled a clean recovery.\n\n## A new auction-model extortion group\n\nResponsibility was claimed by **CMD Organization**, a comparatively new operation whose infrastructure security researchers traced back to late March 2026 and which surfaced publicly around May. The group is notable for building a **crypto bidding platform directly into its leak site**, turning stolen data into an auctionable asset rather than relying solely on a private negotiation with the victim. To back up its claim against MRU, the group published passport scans as proof and set a roughly one-week deadline to pay **around 30 Bitcoin — approximately $1.9 million** — before auctioning the stolen data to the highest bidder, a demand reported to be nearly four times the group's average. Analysts have described CMD Organization as having limited operational maturity, leaning heavily on outsourced tooling and initial-access brokers, with phishing assessed as the most probable entry point.\n\n## Response and the student-coverage gap\n\nMount Royal University said it began directly notifying the individuals whose folders were affected and is offering **two years of credit monitoring and identity-theft protection** to all current employees and to anyone employed by the institution within the past five years. That offer has drawn criticism because it does **not** extend to students, whose academic and personal files sat on the same compromised H drive. As of the confirmation the university had not said whether it intended to pay the ransom, and with the data already destroyed and an auction deadline looming, the incident remained unresolved.",
+      "timeline": [
+        {
+          "date": "2026-06-17",
+          "event": "Mount Royal University detects a breach of its network; attackers steal data from a shared file store and delete the original files."
+        },
+        {
+          "date": "2026-07-07",
+          "event": "The university publicly confirms the ransomware attack; CMD Organization claims responsibility, publishes passport scans as proof, and demands roughly 30 Bitcoin (about $1.9 million)."
+        },
+        {
+          "date": "2026-07-09",
+          "event": "Reporting notes that MRU is offering two years of credit monitoring to current and recent employees but not to students whose files were on the same compromised drive."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Mount Royal University confirme une attaque par rançongiciel ayant volé puis effacé 10 To de données d'étudiants et de personnel",
+      "summary": "L'université Mount Royal, à Calgary, a confirmé qu'un groupe de rançongiciel se faisant appeler CMD Organization s'était introduit dans son stockage de fichiers partagé, avait exfiltré des données appartenant à des étudiants et employés actuels et anciens, puis avait délibérément effacé les fichiers d'origine pour entraver toute restauration.",
+      "body": "Le **7 juillet 2026**, **Mount Royal University** — université publique de premier cycle de Calgary, en Alberta, qui compte environ 15 000 étudiants — a confirmé qu'un groupe de rançongiciel s'était introduit dans son stockage de fichiers partagé, avait dérobé des données appartenant à des étudiants et employés actuels et anciens, puis avait **délibérément effacé les fichiers d'origine** afin de perturber toute restauration. L'université indique avoir détecté l'intrusion pour la première fois le **17 juin 2026** et avoir aussitôt mobilisé ses équipes techniques internes ainsi que des experts externes en cybersécurité pour enquêter et contenir l'incident.\n\nLes attaquants ont visé le **« lecteur H »** de l'université — un stockage partagé utilisé par le personnel et les étudiants pour leurs fichiers de travail personnels — qui contenait des informations concernant des membres actuels et anciens de la communauté. Un **« lecteur J »** distinct, utilisé pour les fichiers des départements, a également été effacé, même si l'université affirme n'avoir aucune preuve que les données qu'il contenait aient été consultées avant leur suppression. La tactique du « voler puis détruire » vise à priver les victimes de leurs propres copies, accentuant la pression pour payer là même où des sauvegardes auraient pu permettre une restauration propre.\n\n## Un nouveau groupe d'extorsion au modèle d'enchères\n\nL'attaque a été revendiquée par **CMD Organization**, une opération relativement récente dont les chercheurs en sécurité font remonter l'infrastructure à la fin mars 2026 et qui est apparue publiquement vers le mois de mai. Le groupe se distingue en intégrant une **plateforme d'enchères en cryptomonnaie directement à son site de fuite**, transformant les données volées en un actif mis aux enchères plutôt que de dépendre uniquement d'une négociation privée avec la victime. Pour étayer sa revendication contre MRU, le groupe a publié des scans de passeports comme preuve et fixé un délai d'environ une semaine pour payer **près de 30 bitcoins — soit environ 1,9 million de dollars** — avant de vendre aux enchères les données volées au plus offrant, une demande qui représenterait près de quatre fois la moyenne du groupe. Les analystes décrivent CMD Organization comme un acteur à la maturité opérationnelle limitée, s'appuyant fortement sur des outils sous-traités et des courtiers en accès initial, l'hameçonnage étant jugé le vecteur d'entrée le plus probable.\n\n## Réponse et la question de la couverture des étudiants\n\nMount Royal University a indiqué avoir commencé à notifier directement les personnes dont les dossiers ont été touchés et proposer **deux ans de surveillance du crédit et de protection contre l'usurpation d'identité** à l'ensemble de ses employés actuels et à toute personne ayant travaillé pour l'établissement au cours des cinq dernières années. Cette offre a suscité des critiques car elle ne s'étend **pas** aux étudiants, dont les fichiers universitaires et personnels se trouvaient sur ce même lecteur H compromis. Au moment de la confirmation, l'université n'avait pas indiqué si elle comptait payer la rançon et, les données étant déjà détruites et l'échéance de l'enchère approchant, l'incident demeurait non résolu.",
+      "timeline": [
+        {
+          "date": "2026-06-17",
+          "event": "Mount Royal University détecte une intrusion sur son réseau ; les attaquants volent des données d'un stockage de fichiers partagé et effacent les fichiers d'origine."
+        },
+        {
+          "date": "2026-07-07",
+          "event": "L'université confirme publiquement l'attaque par rançongiciel ; CMD Organization revendique l'attaque, publie des scans de passeports comme preuve et exige environ 30 bitcoins (près de 1,9 million de dollars)."
+        },
+        {
+          "date": "2026-07-09",
+          "event": "Des articles relèvent que MRU propose deux ans de surveillance du crédit à ses employés actuels et récents, mais pas aux étudiants dont les fichiers se trouvaient sur le même lecteur compromis."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-07-07T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:21.220Z",
+  "updatedAt": "2026-11-28T10:13:39.048Z"
 }

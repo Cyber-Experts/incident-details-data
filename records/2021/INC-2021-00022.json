@@ -1,157 +1,114 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2021-00022",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2021-00022",
   "state": "published",
-  "lang": "en",
-  "title": "CD Projekt Red HelloKitty ransomware and source-code theft (2021)",
-  "summary": "HelloKitty ransomware encrypted CD Projekt Red devices and exfiltrated source code for Cyberpunk 2077, The Witcher 3, Gwent, and an unreleased version of The Witcher 3. CDPR refused to pay; the data was auctioned and reportedly sold to a private buyer.",
-  "dates": {
-    "disclosed": "2021-02-09",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2021-02-09T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:05.801Z"
+  "source": {
+    "key": "cb:cd-projekt-red-2021",
+    "hash": "160d535ed644234edce08ad1a189ac96d3ff961ec40b44f612f4b91f649d473c"
   },
-  "claim": null,
+  "disclosedOn": "2021-02-09",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "criminal",
-    "responseStatus": "contained"
+    "responseStatus": "contained",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2.3,
-    "base": 2.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 2.1,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      },
-      {
-        "party": "organisations",
-        "kind": "PRI",
-        "severity": 3
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:1/OB:L/OS:3/SB:U/SS:U/H:P-PRI1+O-PRI3/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": "protected",
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "PL"
+  ],
+  "tags": [
+    "ransomware",
+    "gaming",
+    "hellokitty",
+    "source-code-theft",
+    "ip-theft",
+    "no-pay",
+    "poland"
+  ],
   "victim": {
-    "id": "ORG-00248",
     "name": "CD Projekt RED",
-    "slug": "cd-projekt-red",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "PL"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 52.2297,
+      "lng": 21.0122,
+      "city": "Warsaw, Poland"
+    }
   },
-  "actors": [
+  "actorNames": [
+    "HelloKitty"
+  ],
+  "parties": [
     {
-      "id": "ACT-00094",
-      "name": "HelloKitty",
-      "slug": "hellokitty"
+      "role": "victim",
+      "ref": "ORG-00248",
+      "name": "CD Projekt RED"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00094",
+      "name": "HelloKitty"
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "cd-projekt-red-2021"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2021-02-09",
-      "event": "CD Projekt confirms via Twitter that an unidentified actor has gained access to its internal network, encrypted devices, and stolen data. The ransom note claims theft of source code for Cyberpunk 2077, The Witcher 3, Gwent, and an unreleased Witcher 3 build, and threatens to publish HR and financial documents."
-    },
-    {
-      "date": "2021-02-10",
-      "event": "CDPR publicly refuses to pay the ransom and confirms it will restore from backups; researchers identify the malware family as HelloKitty."
-    },
-    {
-      "date": "2021-02",
-      "event": "A threat actor named 'redengine' lists the stolen CDPR data for auction on a hacker forum."
-    },
-    {
-      "date": "2021-02",
-      "event": "The auction closes; the seller claims the data was sold to a buyer 'outside the forum' under terms requiring the seller to stop distributing it. No technical proof of the sale was published."
-    }
-  ],
   "references": [
     "https://techcrunch.com/2021/02/09/cd-projekt-red-hit-by-ransomware-attack-refuses-to-pay-ransom/",
     "https://www.bleepingcomputer.com/news/security/cd-projekts-stolen-source-code-allegedly-sold-by-ransomware-gang/",
     "https://www.emsisoft.com/en/blog/37783/hellokitty-ransomware-group-likely-responsible-for-cd-projekt-attack-heres-why/",
     "https://www.infosecinstitute.com/resources/malware-analysis/hellokitty-the-ransomware-affecting-cd-projekt-red-and-cyberpunk-2077/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "cd-projekt-red-2021"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "CD Projekt Red HelloKitty ransomware and source-code theft (2021)",
+      "summary": "HelloKitty ransomware encrypted CD Projekt Red devices and exfiltrated source code for Cyberpunk 2077, The Witcher 3, Gwent, and an unreleased version of The Witcher 3. CDPR refused to pay; the data was auctioned and reportedly sold to a private buyer.",
+      "body": "On **9 February 2021**, the Polish studio **CD Projekt Red** — developer of *Cyberpunk 2077* and *The Witcher 3* — disclosed a ransomware attack by what was later identified as the **HelloKitty** ransomware family. The note left on encrypted machines claimed the attackers had stolen **source code** for the studio's biggest games, plus HR and financial documents, and demanded a ransom for non-publication.\n\n## What happened\n\nThe attackers gained access to CDPR's internal network and encrypted some devices. The ransom note's specific claims — source for *Cyberpunk 2077*, *The Witcher 3*, *Gwent*, and an unreleased *Witcher 3* — combined with internal corporate records, made for an unusually high-stakes leak threat for a game-development studio.\n\nCDPR's public response, posted within 24 hours, became a case study in **how to refuse a ransom**: confirm the facts, decline to pay, and commit to backup restoration. Security researchers, looking at artefacts from the ransom note and encrypted file extensions, identified the malware family as **HelloKitty** (an unrelated coincidence with the well-known consumer-products brand).\n\nWithin weeks, a threat actor using the handle **redengine** listed the stolen CDPR data for auction on a hacker forum. The auction was later closed with a claim that the data had been **sold to a buyer \"outside the forum\"** under non-redistribution terms — though no technical proof of the sale was published, and security researchers remained sceptical.\n\n## Impact\n\n- Source code for four major games (released and unreleased) claimed stolen.\n- HR and financial records also claimed exfiltrated.\n- CDPR **refused to pay** the ransom.\n- Stolen data reportedly auctioned and sold to a private buyer.\n- No safety or operational disruption to CDPR's live games beyond the IT-recovery work.\n\n## Why it matters\n\nCD Projekt Red set an early high-profile example of **how to refuse a game-studio ransom without losing the company**: confirm the breach publicly within a day, name the asset categories at risk, decline to pay, and restore from backups. The case also previewed a now-common pattern — **stolen IP gets monetised via underground auctions**, regardless of whether the original victim pays.",
+      "timeline": [
+        {
+          "date": "2021-02-09",
+          "event": "CD Projekt confirms via Twitter that an unidentified actor has gained access to its internal network, encrypted devices, and stolen data. The ransom note claims theft of source code for Cyberpunk 2077, The Witcher 3, Gwent, and an unreleased Witcher 3 build, and threatens to publish HR and financial documents."
+        },
+        {
+          "date": "2021-02-10",
+          "event": "CDPR publicly refuses to pay the ransom and confirms it will restore from backups; researchers identify the malware family as HelloKitty."
+        },
+        {
+          "date": "2021-02",
+          "event": "A threat actor named 'redengine' lists the stolen CDPR data for auction on a hacker forum."
+        },
+        {
+          "date": "2021-02",
+          "event": "The auction closes; the seller claims the data was sold to a buyer 'outside the forum' under terms requiring the seller to stop distributing it. No technical proof of the sale was published."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Rançongiciel HelloKitty et vol de code source chez CD Projekt Red (2021)",
+      "summary": "Le rançongiciel HelloKitty a chiffré des appareils de CD Projekt Red et exfiltré le code source de Cyberpunk 2077, The Witcher 3, Gwent et d'une version inédite de The Witcher 3. CDPR a refusé de payer ; les données ont été vendues aux enchères et auraient été cédées à un acheteur privé.",
+      "body": "Le **9 février 2021**, le studio polonais **CD Projekt Red** — développeur de *Cyberpunk 2077* et de *The Witcher 3* — a divulgué une attaque par rançongiciel attribuée par la suite à la famille **HelloKitty**. La note laissée sur les machines chiffrées affirmait que les attaquants avaient dérobé le **code source** des plus gros jeux du studio, plus des documents RH et financiers, et exigeait une rançon en échange de la non-publication.\n\n## Ce qui s'est passé\n\nLes attaquants ont obtenu l'accès au réseau interne de CDPR et ont chiffré certains appareils. Les revendications spécifiques de la note de rançon — sources de *Cyberpunk 2077*, *The Witcher 3*, *Gwent* et d'une version inédite de *Witcher 3* — combinées à des registres internes d'entreprise, constituaient une menace de fuite à enjeu inhabituellement élevé pour un studio de développement.\n\nLa réponse publique de CDPR, publiée dans les 24 heures, est devenue une étude de cas de **comment refuser une rançon** : confirmer les faits, refuser de payer et s'engager dans la restauration depuis des sauvegardes. Les chercheurs en sécurité, en examinant les artefacts de la note de rançon et les extensions de fichiers chiffrés, ont identifié la famille de logiciels malveillants comme **HelloKitty** (coïncidence sans rapport avec la marque grand public bien connue).\n\nEn quelques semaines, un acteur malveillant utilisant le pseudonyme **redengine** a mis les données dérobées de CDPR en vente aux enchères sur un forum de pirates. L'enchère a ensuite été clôturée avec une déclaration affirmant que les données avaient été **vendues à un acheteur « en dehors du forum »** sous conditions de non-redistribution — bien qu'aucune preuve technique de la vente n'ait été publiée, et que les chercheurs en sécurité soient restés sceptiques.\n\n## Impact\n\n- Code source de quatre jeux majeurs (publiés et inédits) revendiqué comme dérobé.\n- Documents RH et financiers également revendiqués comme exfiltrés.\n- CDPR **a refusé de payer** la rançon.\n- Données dérobées vendues aux enchères et cédées à un acheteur privé.\n- Aucune perturbation sécuritaire ou opérationnelle des jeux en ligne de CDPR au-delà du travail de reprise informatique.\n\n## Pourquoi cela compte\n\nCD Projekt Red a posé l'un des premiers exemples de haut profil montrant **comment refuser une rançon de studio de jeux sans perdre l'entreprise** : confirmer publiquement la brèche en une journée, nommer les catégories d'actifs à risque, refuser de payer et restaurer depuis les sauvegardes. Le cas a aussi préfiguré un schéma désormais courant — **la propriété intellectuelle dérobée est monétisée via des enchères clandestines**, que la victime initiale paie ou non.",
+      "timeline": [
+        {
+          "date": "2021-02-09",
+          "event": "CD Projekt confirme via Twitter qu'un acteur non identifié a obtenu l'accès à son réseau interne, chiffré des appareils et dérobé des données. La note de rançon revendique le vol du code source de Cyberpunk 2077, The Witcher 3, Gwent et d'une version inédite de Witcher 3, et menace de publier des documents RH et financiers."
+        },
+        {
+          "date": "2021-02-10",
+          "event": "CDPR refuse publiquement de payer la rançon et confirme qu'il rétablira à partir de sauvegardes ; les chercheurs identifient la famille de logiciels malveillants comme HelloKitty."
+        },
+        {
+          "date": "2021-02",
+          "event": "Un acteur malveillant nommé « redengine » met les données dérobées de CDPR en vente aux enchères sur un forum de pirates."
+        },
+        {
+          "date": "2021-02",
+          "event": "L'enchère se clôture ; le vendeur affirme que les données ont été vendues à un acheteur « en dehors du forum » sous conditions exigeant qu'il cesse de les distribuer. Aucune preuve technique de la vente n'a été publiée."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2021-02-09T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:05.741Z",
+  "updatedAt": "2026-11-30T20:59:05.801Z"
 }

@@ -1,159 +1,117 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2023-00031",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2023-00031",
   "state": "published",
-  "lang": "en",
-  "title": "Bank Syariah Indonesia (BSI) ransomware attack",
-  "summary": "The LockBit ransomware gang crippled Indonesia's largest Islamic bank for days, then leaked 1.5 TB of data covering some 15 million customers and employees after a $20 million ransom went unpaid.",
-  "dates": {
-    "disclosed": "2023-05-08",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2023-05-08T12:00:00.000Z",
-    "updated": "2026-11-30T01:29:28.293Z"
+  "source": {
+    "key": "cb:bank-syariah-indonesia-2023",
+    "hash": "a67f786847cdd0b0dfb5cfe40157d0425dda4df043fa261f0b33c7096d249f7b"
   },
-  "claim": null,
+  "disclosedOn": "2023-05-08",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "criminal",
-    "responseStatus": "resolved"
+    "responseStatus": "resolved",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.1,
-    "base": 1.2,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U",
-      "CN": "V"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:1/OB:L/OS:U/SB:U/SS:U/H:P-PRI1/AS:R/AC:U/CN:V"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "ID"
+  ],
+  "tags": [
+    "ransomware",
+    "lockbit",
+    "banking",
+    "double-extortion",
+    "indonesia"
+  ],
+  "figures": {
+    "peopleAffected": 15000000,
+    "basis": "claimed",
+    "ransomDemandedUsd": 20000000
   },
   "victim": {
-    "id": "ORG-00953",
     "name": "Bank Syariah Indonesia",
-    "slug": "bank-syariah-indonesia",
-    "sectors": [
-      "finance"
-    ],
-    "naics": [
-      "52"
-    ],
-    "countries": [
-      "ID"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": -6.1944,
+      "lng": 106.8229,
+      "city": "Jakarta"
+    }
   },
-  "actors": [
+  "actorNames": [
+    "LockBit"
+  ],
+  "parties": [
     {
-      "id": "ACT-00135",
-      "name": "LockBit",
-      "slug": "lockbit",
-      "aliases": [
-        "LockBit 2.0",
-        "LockBit 3.0",
-        "LockBit Black",
-        "LockBit Green"
-      ]
+      "role": "victim",
+      "ref": "ORG-00953",
+      "name": "Bank Syariah Indonesia"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00135",
+      "name": "LockBit"
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "bank-syariah-indonesia-2023"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": 15000000,
-    "countBasis": "claimed",
-    "lossUsd": null,
-    "ransomDemandedUsd": 20000000,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2023-05-08",
-      "event": "BSI's ATM network, mobile app, and branch transaction systems go offline; the bank initially calls it routine maintenance."
-    },
-    {
-      "date": "2023-05-13",
-      "event": "LockBit claims responsibility, stating it stole 1.5 TB of data and demanding a $20 million ransom within 72 hours."
-    },
-    {
-      "date": "2023-05-15",
-      "event": "With the deadline expired and no payment made, LockBit publishes the stolen dataset on its leak site."
-    },
-    {
-      "date": "2023-05-16",
-      "event": "BSI confirms a cyberattack while asserting customer funds and data remained safe; services are largely restored."
-    }
-  ],
   "references": [
     "https://thecyberexpress.com/lockbit-bank-syariah-indonesia-cyber-attack/",
     "https://coconuts.co/jakarta/news/explained-the-ransomware-attack-on-bsi-indonesias-largest-islamic-bank/",
     "https://izoologic.com/2023/05/16/lockbit-hits-indonesian-bank-bsi-with-a-ransomware-attack/",
     "https://www.thejakartapost.com/paper/2023/05/16/data-breaches-still-haunt-indonesia.html"
   ],
-  "crosswalk": {
-    "cyberbreaches": "bank-syariah-indonesia-2023"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "Bank Syariah Indonesia (BSI) ransomware attack",
+      "summary": "The LockBit ransomware gang crippled Indonesia's largest Islamic bank for days, then leaked 1.5 TB of data covering some 15 million customers and employees after a $20 million ransom went unpaid.",
+      "body": "On **8 May 2023**, **Bank Syariah Indonesia (BSI)** — the country's largest Sharia-compliant bank, formed from the 2021 merger of three state-owned Islamic banks — suffered a multi-day outage of its ATMs, mobile banking, and branch services. The **LockBit** ransomware gang later claimed the attack and leaked **1.5 TB of stolen data** after BSI declined to pay a **US$20 million ransom**.\n\n## What happened\n\nCustomers across Indonesia found ATMs, the BSI Mobile app, and in-branch transaction systems unavailable starting 8 May. The bank initially attributed the disruption to **system maintenance**, but the outage stretched across several days, fuelling speculation of a cyberattack.\n\nOn **13 May 2023**, the **LockBit** ransomware operation posted BSI on its dark-web leak site, claiming to have exfiltrated **1.5 terabytes** of data spanning nine databases. LockBit said the trove covered roughly **15 million customers and employees**, including names, phone numbers, addresses, account and card numbers, transaction histories, and internal documents. The gang set a **72-hour deadline** and demanded **US$20 million**.\n\n## Impact\n\n- BSI's core banking services were degraded or offline for several days, affecting millions of customers during the period overlapping the Eid post-holiday season.\n- LockBit claimed **1.5 TB** of data on around **15 million** customers and staff.\n- When negotiations failed, LockBit **published the full dataset** on **15 May 2023**, moving the incident from extortion to a confirmed mass data leak.\n\n## Response\n\nBSI publicly confirmed a cyberattack on **16 May**, while maintaining that customer funds were secure and that services had been restored. Indonesia's Financial Services Authority (OJK) and the National Cyber and Crypto Agency (BSSN) engaged on the incident. The bank did not pay the ransom.\n\n## Why it matters\n\nThe BSI breach was a watershed for **financial-sector resilience** in Indonesia: a systemically important bank suffered both prolonged service disruption and a full customer-data leak, undermining trust during a sensitive religious-banking period. It foreshadowed the **2024 National Data Centre attack** by the same LockBit-derived ecosystem, reinforcing concerns about Indonesia's exposure to ransomware operators using the LockBit 3.0 toolkit and the limited recourse available to victims under the country's nascent data-protection framework.",
+      "timeline": [
+        {
+          "date": "2023-05-08",
+          "event": "BSI's ATM network, mobile app, and branch transaction systems go offline; the bank initially calls it routine maintenance."
+        },
+        {
+          "date": "2023-05-13",
+          "event": "LockBit claims responsibility, stating it stole 1.5 TB of data and demanding a $20 million ransom within 72 hours."
+        },
+        {
+          "date": "2023-05-15",
+          "event": "With the deadline expired and no payment made, LockBit publishes the stolen dataset on its leak site."
+        },
+        {
+          "date": "2023-05-16",
+          "event": "BSI confirms a cyberattack while asserting customer funds and data remained safe; services are largely restored."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Bank Syariah Indonesia (BSI)",
+      "summary": "Le gang de rançongiciel LockBit a paralysé pendant plusieurs jours la plus grande banque islamique d'Indonésie, puis a divulgué 1,5 To de données concernant quelque 15 millions de clients et d'employés après le non-paiement d'une rançon de 20 millions de dollars.",
+      "body": "Le **8 mai 2023**, **Bank Syariah Indonesia (BSI)** — la plus grande banque conforme à la charia du pays, née de la fusion en 2021 de trois banques islamiques publiques — a subi une panne de plusieurs jours de ses distributeurs, de sa banque mobile et de ses services d'agence. Le gang de rançongiciel **LockBit** a revendiqué par la suite l'attaque et divulgué **1,5 To de données volées** après que BSI a refusé de payer une rançon de **20 millions de dollars américains**.\n\n## Ce qui s'est passé\n\nPartout en Indonésie, des clients ont trouvé les distributeurs, l'application BSI Mobile et les systèmes de transaction en agence indisponibles à partir du 8 mai. La banque a d'abord attribué la perturbation à une **maintenance des systèmes**, mais la panne s'est étendue sur plusieurs jours, alimentant les soupçons d'une cyberattaque.\n\nLe **13 mai 2023**, l'opération de rançongiciel **LockBit** a publié BSI sur son site de fuite du dark web, affirmant avoir exfiltré **1,5 téraoctet** de données réparties sur neuf bases. LockBit a déclaré que le lot couvrait environ **15 millions de clients et d'employés**, incluant noms, numéros de téléphone, adresses, numéros de compte et de carte, historiques de transactions et documents internes. Le gang a fixé un **délai de 72 heures** et exigé **20 millions de dollars américains**.\n\n## Impact\n\n- Les services bancaires centraux de BSI ont été dégradés ou hors ligne pendant plusieurs jours, affectant des millions de clients durant la période chevauchant l'après-fête de l'Aïd.\n- LockBit a revendiqué **1,5 To** de données sur environ **15 millions** de clients et d'employés.\n- Les négociations ayant échoué, LockBit a **publié l'intégralité du jeu de données** le **15 mai 2023**, faisant passer l'incident de l'extorsion à une fuite massive de données confirmée.\n\n## Réponse\n\nBSI a publiquement confirmé une cyberattaque le **16 mai**, tout en soutenant que les fonds des clients étaient en sécurité et que les services avaient été rétablis. L'Autorité des services financiers indonésienne (OJK) et l'Agence nationale de cybersécurité et de cryptographie (BSSN) se sont saisies de l'incident. La banque n'a pas payé la rançon.\n\n## Pourquoi c'est important\n\nLa fuite de BSI a marqué un tournant pour la **résilience du secteur financier** en Indonésie : une banque d'importance systémique a subi à la fois une perturbation prolongée de ses services et une fuite complète des données de ses clients, ébranlant la confiance durant une période sensible de la banque religieuse. Elle a préfiguré l'**attaque du Centre national de données de 2024** par le même écosystème dérivé de LockBit, renforçant les inquiétudes quant à l'exposition de l'Indonésie aux opérateurs de rançongiciel utilisant la boîte à outils LockBit 3.0 et au recours limité dont disposent les victimes dans le cadre du dispositif naissant de protection des données du pays.",
+      "timeline": [
+        {
+          "date": "2023-05-08",
+          "event": "Le réseau de distributeurs, l'application mobile et les systèmes de transaction des agences de BSI tombent en panne ; la banque évoque d'abord une simple maintenance."
+        },
+        {
+          "date": "2023-05-13",
+          "event": "LockBit revendique l'attaque, affirmant avoir volé 1,5 To de données et exigeant une rançon de 20 millions de dollars sous 72 heures."
+        },
+        {
+          "date": "2023-05-15",
+          "event": "Le délai expiré et aucun paiement effectué, LockBit publie le jeu de données volé sur son site de fuite."
+        },
+        {
+          "date": "2023-05-16",
+          "event": "BSI confirme une cyberattaque tout en affirmant que les fonds et les données des clients sont restés en sécurité ; les services sont largement rétablis."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2023-05-08T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:10.884Z",
+  "updatedAt": "2026-11-30T01:29:28.293Z"
 }

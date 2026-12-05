@@ -1,184 +1,88 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2017-00578",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2017-00578",
   "state": "published",
-  "lang": "en",
-  "title": "Russian Ministry of Internal Affairs: WannaCry infects about 1,000 Windows computers",
-  "summary": "Russia's Ministry of Internal Affairs said on 12 May 2017 that it had recorded a virus attack on its personal computers running Windows, about 1,000 machines or less than 1% of the total, and that the virus had been localised. Infected computers were disconnected and the rest had their antivirus protection updated; the ministry said there was no information leak, and Reuters reported employees were locked out of their computers.",
-  "dates": {
-    "disclosed": "2017-05-12",
-    "occurred": "2017-05-12",
-    "confirmed": null,
-    "published": "2026-12-02T18:45:43.305Z",
-    "updated": "2026-12-02T18:45:43.305Z"
+  "indexable": true,
+  "source": {
+    "key": "id:2017-05-12-russian-ministry-of-internal-affairs",
+    "hash": "8bd1dca89135e86d112f409e887ca5c7f7e6eeaf53d8301d7bb5ed1f25d70c59"
   },
-  "claim": null,
+  "eventKey": "wannacry-2017",
+  "disclosedOn": "2017-05-12",
+  "occurredOn": "2017-05-12",
   "classification": {
-    "vector": "vulnerability-exploit",
-    "impact": "extortion",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "state",
-    "responseStatus": "unknown"
+    "impact": "extortion",
+    "vector": "vulnerability-exploit",
+    "actorType": "state"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 0.6,
-    "base": 0.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 0.6,
-      "society": 0
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "RU"
+  ],
+  "stateAttributions": [
+    {
+      "by": "US",
+      "basis": "government-attribution",
+      "source": "https://trumpwhitehouse.archives.gov/briefings-statements/press-briefing-on-the-attribution-of-the-wannacry-malware-attack-to-north-korea-121917/",
+      "country": "KP",
+      "certainty": "stated"
     },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 1
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U",
-      "SP": "C"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:N/PS:0/OB:L/OS:1/SB:N/SS:0/H:O-FUN1/AS:C/AC:U/SP:C"
-  },
+    {
+      "by": "GB",
+      "basis": "government-attribution",
+      "source": "https://www.gov.uk/government/news/foreign-office-minister-condemns-north-korean-actor-for-wannacry-attacks",
+      "country": "KP",
+      "certainty": "stated"
+    }
+  ],
+  "tags": [
+    "ransomware",
+    "wannacry",
+    "eternalblue"
+  ],
   "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
     "disrupted": true,
-    "safety": null,
-    "service": null,
-    "reach": "national",
-    "downstreamOrgs": null
+    "reach": "national"
   },
+  "rated": "PB:N/PS:0/OB:L/OS:1/SB:N/SS:0/H:O-FUN1",
   "victim": {
-    "id": "ORG-48173",
-    "name": "Ministry of Internal Affairs of Russia",
-    "slug": "ministry-of-internal-affairs-of-russia",
-    "sectors": [
-      "public-administration"
-    ],
-    "naics": [
-      "92"
-    ],
-    "countries": [
-      "RU"
-    ],
-    "sameEvent": [
-      "INC-2017-00034",
-      "INC-2017-00573",
-      "INC-2017-00574",
-      "INC-2017-00575",
-      "INC-2017-00576",
-      "INC-2017-00577",
-      "INC-2017-00579",
-      "INC-2017-00580",
-      "INC-2017-00581",
-      "INC-2017-00582",
-      "INC-2017-00583",
-      "INC-2017-00584",
-      "INC-2017-00585",
-      "INC-2017-00586",
-      "INC-2017-00587",
-      "INC-2017-00588",
-      "INC-2017-00589",
-      "INC-2017-00590",
-      "INC-2017-00591",
-      "INC-2017-00618",
-      "INC-2018-00564"
-    ],
-    "stateAttributions": [
-      {
-        "by": "US",
-        "basis": "government-attribution",
-        "source": "https://trumpwhitehouse.archives.gov/briefings-statements/press-briefing-on-the-attribution-of-the-wannacry-malware-attack-to-north-korea-121917/",
-        "country": "KP",
-        "certainty": "stated"
-      },
-      {
-        "by": "GB",
-        "basis": "government-attribution",
-        "source": "https://www.gov.uk/government/news/foreign-office-minister-condemns-north-korean-actor-for-wannacry-attacks",
-        "country": "KP",
-        "certainty": "stated"
-      }
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "name": "Ministry of Internal Affairs of Russia"
   },
-  "actors": [
+  "actorNames": [
+    "Lazarus Group"
+  ],
+  "parties": [
     {
-      "id": "ACT-00022",
+      "role": "victim",
+      "ref": "ORG-48173",
+      "name": "Ministry of Internal Affairs of Russia"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00022",
       "name": "Lazarus Group",
-      "slug": "lazarus-group",
-      "aliases": [
-        "APT38",
-        "Hidden Cobra",
-        "Zinc",
-        "TraderTraitor",
-        "Stardust Chollima"
-      ],
-      "externalIds": {
-        "mitre": "G0082"
-      },
-      "attribution": {
-        "basis": "government-attribution",
-        "certainty": "stated",
-        "source": "https://www.gov.uk/government/news/foreign-office-minister-condemns-north-korean-actor-for-wannacry-attacks"
-      }
+      "basis": "government-attribution",
+      "source": "https://www.gov.uk/government/news/foreign-office-minister-condemns-north-korean-actor-for-wannacry-attacks"
+    },
+    {
+      "role": "malware",
+      "ref": "malware/wannacry",
+      "name": "WannaCry"
     }
   ],
-  "individuals": [],
-  "malware": [
+  "links": [
     {
-      "name": "WannaCry",
-      "slug": "wannacry",
-      "externalIds": {
-        "mitre": "S0366"
-      }
+      "type": "downstream-of",
+      "to": "INC-2017-00034",
+      "source": "https://www.interfax.ru/world/562164",
+      "createdAt": "2026-12-02T18:45:43.309Z"
     }
   ],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [
-      "INC-2017-00034"
-    ],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [
-    "CVE-2017-0144"
-  ],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "cves": [
     {
-      "date": "2017-05-12",
-      "event": "The ministry reports a virus attack on about 1,000 of its Windows PCs and says it has been localised."
+      "id": "CVE-2017-0144"
     }
   ],
   "references": [
@@ -186,20 +90,29 @@
     "https://www.interfax.ru/world/562164",
     "https://www.dailysabah.com/europe/2017/05/24/ransomware-wannacry-hits-russian-postal-service-some-computers-still-down"
   ],
-  "crosswalk": {},
-  "veris": {
-    "action": [
-      "hacking",
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Russian Ministry of Internal Affairs: WannaCry infects about 1,000 Windows computers",
+      "summary": "Russia's Ministry of Internal Affairs said on 12 May 2017 that it had recorded a virus attack on its personal computers running Windows, about 1,000 machines or less than 1% of the total, and that the virus had been localised. Infected computers were disconnected and the rest had their antivirus protection updated; the ministry said there was no information leak, and Reuters reported employees were locked out of their computers.",
+      "timeline": [
+        {
+          "date": "2017-05-12",
+          "event": "The ministry reports a virus attack on about 1,000 of its Windows PCs and says it has been localised."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Ministère russe de l’Intérieur : WannaCry infecte environ 1 000 ordinateurs sous Windows",
+      "summary": "Le ministère russe de l’Intérieur a indiqué le 12 mai 2017 avoir enregistré une attaque virale contre ses ordinateurs personnels sous Windows, environ 1 000 machines, soit moins de 1 % du parc, et que le virus avait été circonscrit. Les postes infectés ont été déconnectés et la protection antivirus des autres mise à jour ; le ministère a affirmé qu’aucune information n’avait fuité, et Reuters a rapporté que des agents s’étaient retrouvés privés d’accès à leurs ordinateurs.",
+      "timeline": [
+        {
+          "date": "2017-05-12",
+          "event": "Le ministère signale une attaque virale contre environ 1 000 de ses PC sous Windows et la dit circonscrite."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-12-02T18:45:43.305Z",
+  "createdAt": "2026-12-02T18:45:43.305Z",
+  "updatedAt": "2026-12-02T18:45:43.305Z"
 }

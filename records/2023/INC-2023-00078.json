@@ -1,149 +1,61 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2023-00078",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2023-00078",
   "state": "published",
-  "lang": "en",
-  "title": "Westpole LockBit ransomware — Italian PA outage (2023)",
-  "summary": "LockBit 3.0 encrypted the data centres of Italian cloud provider Westpole, taking down PA Digitale's Urbi platform — which serves 1,300 Italian public administrations including 540 municipalities, the Quirinale presidency, ISTAT, the Bank of Italy, and the Ministry of Environment. Payroll, citizen services, and local-government workflows were degraded for weeks.",
-  "dates": {
-    "disclosed": "2023-12-08",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2023-12-08T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:16.351Z"
+  "source": {
+    "key": "cb:westpole-italy-2023",
+    "hash": "58c54ee0b82cdeeb3e4c3244e06ef119f3961b4dac9294ab40ecf9f78d123e48"
   },
-  "claim": null,
+  "eventKey": "cb:westpole-italy-2023",
+  "disclosedOn": "2023-12-08",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "criminal",
-    "responseStatus": "contained"
+    "responseStatus": "contained",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.3,
-    "base": 1.4,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 0.9,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U",
-      "SP": "O"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:1/OB:M/OS:1/SB:U/SS:U/H:P-PRI1/AS:R/AC:U/SP:O"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "public-administration",
+    "information"
+  ],
+  "countries": [
+    "IT"
+  ],
+  "tags": [
+    "ransomware",
+    "lockbit",
+    "supply-chain",
+    "government",
+    "public-administration",
+    "italy",
+    "pa-digitale"
+  ],
   "victim": {
-    "id": "ORG-03729",
     "name": "Westpole",
-    "slug": "westpole",
-    "sectors": [
-      "public-administration",
-      "information"
-    ],
-    "naics": [
-      "92",
-      "51"
-    ],
-    "countries": [
-      "IT"
-    ],
-    "sameEvent": [
-      "INC-2023-00083"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 41.9028,
+      "lng": 12.4964,
+      "city": "Rome, Italy"
+    }
   },
-  "actors": [
+  "actorNames": [
+    "LockBit"
+  ],
+  "parties": [
     {
-      "id": "ACT-00135",
-      "name": "LockBit",
-      "slug": "lockbit",
-      "aliases": [
-        "LockBit 2.0",
-        "LockBit 3.0",
-        "LockBit Black",
-        "LockBit Green"
-      ]
+      "role": "victim",
+      "ref": "ORG-03729",
+      "name": "Westpole"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00135",
+      "name": "LockBit"
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": "origin",
-    "origins": [],
-    "downstream": [
-      "INC-2023-00083"
-    ],
-    "downstreamTotal": 1,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "westpole-italy-2023"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2023-12-08",
-      "event": "LockBit 3.0 ransomware activates at 05:00 inside Westpole's data centres in Milan and Rome, encrypting infrastructure that hosts PA Digitale's Urbi platform."
-    },
-    {
-      "date": "2023-12-08",
-      "event": "PA Digitale services begin to fail across customer public administrations. Affected entities include the Quirinale presidency, ISTAT, the Ministry of Environment, the Bank of Italy, regional councils, and ~540 municipalities."
-    },
-    {
-      "date": "2023-12-13",
-      "event": "Italian press reports the outage in detail; ACN (Agenzia per la Cybersicurezza Nazionale) confirms LockBit as the responsible operation."
-    },
-    {
-      "date": "2023-12-18",
-      "event": "Press warns that municipal payrolls scheduled for the end of December are at risk; manual fallback processes initiated."
-    },
-    {
-      "date": "2023-12 — ",
-      "event": "Westpole staged recovery proceeds; Italian press reports approximately 50% of systems restored mid-month and full data recovery for more than 700 of the national and local PA entities."
-    }
-  ],
   "references": [
     "https://securityaffairs.com/156090/cyber-crime/westpole-ransomware-attack.html",
     "https://www.cybersecitalia.it/westpole-lacn-conferma-lockbit-dietro-lattacco-che-sta-bloccando-la-pa/28236/",
@@ -151,21 +63,63 @@
     "https://tg24.sky.it/cronaca/2023/12/18/pa-digitale-attacco-hacker-westpole",
     "https://www.securityinfo.it/2023/12/13/attacco-ransomware-a-westpole-offline-i-servizi-di-pa-digitale/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "westpole-italy-2023"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "Westpole LockBit ransomware — Italian PA outage (2023)",
+      "summary": "LockBit 3.0 encrypted the data centres of Italian cloud provider Westpole, taking down PA Digitale's Urbi platform — which serves 1,300 Italian public administrations including 540 municipalities, the Quirinale presidency, ISTAT, the Bank of Italy, and the Ministry of Environment. Payroll, citizen services, and local-government workflows were degraded for weeks.",
+      "body": "On **8 December 2023**, the Italian cloud and managed-services provider **Westpole** was hit by **LockBit 3.0** ransomware at 05:00. The encryption took down the data centres in **Milan and Rome** that host **PA Digitale's Urbi platform** — and through it the digital services of approximately **1,300 Italian public administrations**, including **540 municipalities**, the **Quirinale presidency**, **ISTAT**, the **Bank of Italy**, the **Ministry of Environment**, and various regional bodies.\n\n## What happened\n\nWestpole and PA Digitale together provide the digital substrate for a substantial share of Italian public administration. PA Digitale operates the **Urbi platform** — used by 1,300 PAs for routine workflows: payroll, citizen-services portals, document management, local-government accounting. When LockBit encrypted Westpole's hosting infrastructure, Urbi went with it.\n\nItaly's national cyber agency, **ACN**, confirmed LockBit as the responsible operation within days. By **18 December**, the practical concern in Italian press was straightforward: many of the affected municipalities scheduled their **end-of-month payroll** runs through PA Digitale, and payroll suddenly required manual workarounds.\n\nRecovery was staged. Westpole brought back systems progressively; by mid-month, roughly **50% of systems were restored**. Within the following weeks Westpole reported full data recovery for more than **700 national and local PA entities** linked to the platform.\n\n## Impact\n\n- **1,300 Italian public administrations** dependent on PA Digitale's Urbi platform affected.\n- **540 municipalities** impacted.\n- Major national bodies including the **Quirinale**, **ISTAT**, the **Bank of Italy**, and the **Ministry of Environment** affected.\n- End-of-month municipal payrolls placed at risk; manual fallback required.\n- Staged recovery; ~50% systems back by mid-December; full data recovery for 700+ entities reported in following weeks.\n\n## Why it matters\n\nWestpole is Italy's reference case for **shared-services supply-chain ransomware**: a single MSP outage cascading into a country-wide degradation of public services. It also demonstrated, in the European context, that **municipal payroll** depends on the same SaaS stack as routine document workflows — meaning the operational stakes go from \"inconvenient\" to \"people don't get paid\" within weeks of an outage. The case has shaped subsequent ACN guidance on critical-supplier classification and audit obligations.",
+      "timeline": [
+        {
+          "date": "2023-12-08",
+          "event": "LockBit 3.0 ransomware activates at 05:00 inside Westpole's data centres in Milan and Rome, encrypting infrastructure that hosts PA Digitale's Urbi platform."
+        },
+        {
+          "date": "2023-12-08",
+          "event": "PA Digitale services begin to fail across customer public administrations. Affected entities include the Quirinale presidency, ISTAT, the Ministry of Environment, the Bank of Italy, regional councils, and ~540 municipalities."
+        },
+        {
+          "date": "2023-12-13",
+          "event": "Italian press reports the outage in detail; ACN (Agenzia per la Cybersicurezza Nazionale) confirms LockBit as the responsible operation."
+        },
+        {
+          "date": "2023-12-18",
+          "event": "Press warns that municipal payrolls scheduled for the end of December are at risk; manual fallback processes initiated."
+        },
+        {
+          "date": "2023-12 — ",
+          "event": "Westpole staged recovery proceeds; Italian press reports approximately 50% of systems restored mid-month and full data recovery for more than 700 of the national and local PA entities."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Rançongiciel LockBit chez Westpole — panne de l'administration publique italienne (2023)",
+      "summary": "LockBit 3.0 a chiffré les centres de données du fournisseur cloud italien Westpole, mettant hors service la plateforme Urbi de PA Digitale — qui dessert 1 300 administrations publiques italiennes, dont 540 communes, la présidence du Quirinale, l'ISTAT, la Banque d'Italie et le ministère de l'Environnement. Paie, services aux citoyens et flux de travail des collectivités ont été dégradés pendant des semaines.",
+      "body": "Le **8 décembre 2023**, le fournisseur italien de services cloud et managés **Westpole** a été frappé par le rançongiciel **LockBit 3.0** à 05h00. Le chiffrement a mis hors service les centres de données de **Milan et Rome** qui hébergent la **plateforme Urbi de PA Digitale** — et, à travers elle, les services numériques d'environ **1 300 administrations publiques italiennes**, dont **540 communes**, la **présidence du Quirinale**, l'**ISTAT**, la **Banque d'Italie**, le **ministère de l'Environnement** et divers organismes régionaux.\n\n## Ce qui s'est passé\n\nWestpole et PA Digitale fournissent ensemble le socle numérique d'une part substantielle de l'administration publique italienne. PA Digitale exploite la **plateforme Urbi** — utilisée par 1 300 administrations pour les flux de travail courants : paie, portails de services aux citoyens, gestion documentaire, comptabilité des collectivités. Lorsque LockBit a chiffré l'infrastructure d'hébergement de Westpole, Urbi a sombré avec elle.\n\nL'agence nationale italienne de cybersécurité, l'**ACN**, a confirmé LockBit comme l'opération responsable en quelques jours. Le **18 décembre**, la préoccupation pratique dans la presse italienne était simple : nombre de communes touchées effectuaient leurs **paies de fin de mois** via PA Digitale, et la paie nécessitait soudainement des solutions de contournement manuelles.\n\nLa reprise s'est faite par étapes. Westpole a remis en service ses systèmes progressivement ; à la mi-décembre, environ **50 % des systèmes étaient restaurés**. Dans les semaines qui ont suivi, Westpole a déclaré la récupération complète des données pour plus de **700 entités nationales et locales de l'administration publique** liées à la plateforme.\n\n## Impact\n\n- **1 300 administrations publiques italiennes** dépendantes de la plateforme Urbi de PA Digitale affectées.\n- **540 communes** impactées.\n- Grands organismes nationaux touchés, dont le **Quirinale**, l'**ISTAT**, la **Banque d'Italie** et le **ministère de l'Environnement**.\n- Paies communales de fin de mois mises en péril ; secours manuel requis.\n- Reprise par étapes ; environ 50 % des systèmes restaurés à la mi-décembre ; récupération complète des données rapportée pour plus de 700 entités dans les semaines suivantes.\n\n## Pourquoi cela compte\n\nWestpole est le cas de référence italien pour le **rançongiciel par chaîne logistique de services partagés** : la panne d'un seul prestataire de services managés se propage en une dégradation à l'échelle nationale des services publics. Il a aussi démontré, dans le contexte européen, que la **paie communale** dépend de la même pile SaaS que les flux de travail documentaires courants — ce qui fait passer les enjeux opérationnels de « gênant » à « les gens ne sont pas payés » en quelques semaines de panne. L'affaire a façonné les recommandations ultérieures de l'ACN sur la classification des fournisseurs critiques et les obligations d'audit.",
+      "timeline": [
+        {
+          "date": "2023-12-08",
+          "event": "Le rançongiciel LockBit 3.0 s'active à 05h00 dans les centres de données Westpole de Milan et Rome, chiffrant l'infrastructure qui héberge la plateforme Urbi de PA Digitale."
+        },
+        {
+          "date": "2023-12-08",
+          "event": "Les services de PA Digitale commencent à tomber en panne dans les administrations publiques clientes. Les entités touchées comprennent la présidence du Quirinale, l'ISTAT, le ministère de l'Environnement, la Banque d'Italie, des conseils régionaux et environ 540 communes."
+        },
+        {
+          "date": "2023-12-13",
+          "event": "La presse italienne rend compte de la panne en détail ; l'ACN (Agenzia per la Cybersicurezza Nazionale) confirme LockBit comme l'opération responsable."
+        },
+        {
+          "date": "2023-12-18",
+          "event": "La presse avertit que les paies communales prévues pour la fin décembre sont menacées ; des procédures manuelles de secours sont engagées."
+        },
+        {
+          "date": "2023-12 — ",
+          "event": "La reprise progressive de Westpole se poursuit ; la presse italienne rapporte qu'environ 50 % des systèmes sont restaurés en milieu de mois et la récupération complète des données pour plus de 700 entités nationales et locales de l'administration publique."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2023-12-08T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:11.932Z",
+  "updatedAt": "2026-11-30T20:59:16.351Z"
 }

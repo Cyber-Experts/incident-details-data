@@ -1,134 +1,61 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00594",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00594",
   "state": "published",
-  "lang": "en",
-  "title": "Eastman Kodak confirms data breach claimed by ShinyHunters",
-  "summary": "Imaging and materials company Eastman Kodak confirmed that an unauthorised third party temporarily accessed a limited amount of company data, after the ShinyHunters extortion gang listed Kodak on its dark-web leak site and claimed to hold more than 2.2 million records of customer and internal corporate data.",
-  "dates": {
-    "disclosed": "2026-06-17",
-    "occurred": "2026-06-15",
-    "confirmed": null,
-    "published": "2026-06-17T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:55.700Z"
+  "source": {
+    "key": "cb:eastman-kodak-2026-06-17",
+    "hash": "8aa7bc2ba1073f417abfdc583bb7a86451bf09bfe691ca200316d5a9ef320295"
   },
-  "claim": null,
+  "disclosedOn": "2026-06-17",
+  "occurredOn": "2026-06-15",
   "classification": {
-    "vector": "unknown",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "unknown",
+    "impact": "data-theft",
     "responseStatus": "ongoing"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 0.6,
-    "base": 0.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:L/OS:1/SB:N/SS:0/H:O-PRI1/AS:C/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": "confidential",
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-03330",
-    "name": "Eastman Kodak",
-    "slug": "eastman-kodak",
-    "sectors": [
-      "manufacturing",
-      "information"
-    ],
-    "naics": [
-      "31-33",
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00173",
-      "name": "ShinyHunters",
-      "slug": "shinyhunters",
-      "externalIds": {
-        "misp": "d4fd0a30-15d4-4dfd-bf98-beff5fe34c33",
-        "mitre": "G1057",
-        "malpedia": "ShinyHunters"
-      }
-    }
+  "sectors": [
+    "manufacturing",
+    "information"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "data-breach",
+    "extortion",
+    "shinyhunters",
+    "data-leak"
+  ],
+  "figures": {
     "recordsAffected": 2200000,
-    "peopleAffected": null,
-    "countBasis": "claimed",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "basis": "claimed"
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:U/PS:U/OB:L/OS:1/SB:N/SS:0/H:O-PRI1",
+  "victim": {
+    "name": "Eastman Kodak",
+    "hq": {
+      "lat": 43.1656,
+      "lng": -77.6172,
+      "city": "Rochester, New York"
+    }
+  },
+  "actorNames": [
+    "ShinyHunters"
+  ],
+  "parties": [
     {
-      "date": "2026-06-15",
-      "event": "The ShinyHunters extortion group lists Eastman Kodak on its dark-web leak site, claiming to have stolen more than 2.2 million records of customer PII and internal corporate data."
+      "role": "victim",
+      "ref": "ORG-03330",
+      "name": "Eastman Kodak"
     },
     {
-      "date": "2026-06-17",
-      "event": "Kodak confirms that an unauthorised third party temporarily accessed a limited amount of company data, says it has engaged external cybersecurity experts and is working with law enforcement, and states there is no threat to its systems or operations."
-    },
-    {
-      "date": "2026-06-18",
-      "event": "ShinyHunters' stated deadline for Kodak to respond before threatening to publish the allegedly stolen data."
+      "role": "actor",
+      "ref": "ACT-00173",
+      "name": "ShinyHunters"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "eastman-kodak-2026-06-17"
+  },
   "references": [
     "https://www.bleepingcomputer.com/news/security/kodak-confirms-data-breach-claimed-by-shinyhunters-extortion-gang/",
     "https://www.securityweek.com/kodak-admits-data-breach-after-shinyhunters-hack-claims/",
@@ -136,20 +63,47 @@
     "https://cybernews.com/security/shinyhunters-claims-kodak-hack-2-million-records/",
     "https://www.computing.co.uk/news/2026/security/kodak-confirms-data-breach-shinyhunters"
   ],
-  "crosswalk": {
-    "cyberbreaches": "eastman-kodak-2026-06-17"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Eastman Kodak confirms data breach claimed by ShinyHunters",
+      "summary": "Imaging and materials company Eastman Kodak confirmed that an unauthorised third party temporarily accessed a limited amount of company data, after the ShinyHunters extortion gang listed Kodak on its dark-web leak site and claimed to hold more than 2.2 million records of customer and internal corporate data.",
+      "body": "On **17 June 2026**, **Eastman Kodak** — the 130-year-old Rochester, New York imaging company now focused on commercial print, advanced materials, and chemicals — confirmed a cybersecurity incident after the prolific extortion gang **ShinyHunters** listed it on the group's dark-web leak site and threatened to publish data it claimed to have stolen.\n\n## What happened\n\nShinyHunters listed Kodak around **15 June 2026**, claiming to hold **more than 2.2 million records** containing customer personally identifiable information (PII) along with internal corporate data, and set a deadline of **18 June 2026** for the company to respond before leaking the material. The 2.2-million figure is the **attacker's own claim** and has not been independently verified by Kodak or by security researchers.\n\nIn a statement, Kodak said an **unauthorised third party illegally gained temporary access to a limited amount of company data**. The company said it **promptly engaged external cybersecurity experts** to support an investigation, is **working with law enforcement**, and is confident there is **no threat to its systems or operations**. Kodak did not confirm the scope or record count asserted by the attackers.\n\n## Why it matters\n\nShinyHunters has emerged as one of the most active extortion crews of 2025–2026, running a high-volume cadence of \"name-and-shame\" listings against well-known brands and pressuring victims with public leak deadlines rather than file-encrypting ransomware. The Kodak listing fits that pattern: a recognisable corporate name, an unverified seven-figure record claim, and a short countdown designed to force a quick payment. For Kodak, the immediate exposure is reputational and — if customer PII is genuinely in the stolen set — a potential notification and regulatory burden, even though the company says its operational systems were not affected.",
+      "timeline": [
+        {
+          "date": "2026-06-15",
+          "event": "The ShinyHunters extortion group lists Eastman Kodak on its dark-web leak site, claiming to have stolen more than 2.2 million records of customer PII and internal corporate data."
+        },
+        {
+          "date": "2026-06-17",
+          "event": "Kodak confirms that an unauthorised third party temporarily accessed a limited amount of company data, says it has engaged external cybersecurity experts and is working with law enforcement, and states there is no threat to its systems or operations."
+        },
+        {
+          "date": "2026-06-18",
+          "event": "ShinyHunters' stated deadline for Kodak to respond before threatening to publish the allegedly stolen data."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Eastman Kodak confirme une fuite de données revendiquée par ShinyHunters",
+      "summary": "L'entreprise d'imagerie et de matériaux Eastman Kodak a confirmé qu'un tiers non autorisé avait temporairement accédé à une quantité limitée de données de l'entreprise, après que le groupe d'extorsion ShinyHunters a inscrit Kodak sur son site de fuite du dark web en prétendant détenir plus de 2,2 millions d'enregistrements de données clients et internes.",
+      "body": "Le **17 juin 2026**, **Eastman Kodak** — l'entreprise d'imagerie centenaire de Rochester, dans l'État de New York, aujourd'hui centrée sur l'impression commerciale, les matériaux avancés et la chimie — a confirmé un incident de cybersécurité après que le prolifique groupe d'extorsion **ShinyHunters** l'a inscrite sur son site de fuite du dark web et a menacé de publier des données qu'il prétendait avoir dérobées.\n\n## Ce qui s'est passé\n\nShinyHunters a inscrit Kodak vers le **15 juin 2026**, affirmant détenir **plus de 2,2 millions d'enregistrements** contenant des données personnelles (PII) de clients ainsi que des données internes de l'entreprise, et a fixé au **18 juin 2026** la date limite pour que la société réponde avant de divulguer le contenu. Le chiffre de 2,2 millions est la **propre affirmation des attaquants** et n'a été vérifié de manière indépendante ni par Kodak ni par les chercheurs en sécurité.\n\nDans un communiqué, Kodak a indiqué qu'un **tiers non autorisé avait illégalement obtenu un accès temporaire à une quantité limitée de données de l'entreprise**. La société a déclaré avoir **immédiatement fait appel à des experts externes en cybersécurité** pour soutenir une enquête, **coopérer avec les forces de l'ordre** et être convaincue qu'il n'existe **aucune menace pour ses systèmes ou ses opérations**. Kodak n'a pas confirmé l'ampleur ni le nombre d'enregistrements avancés par les attaquants.\n\n## Pourquoi c'est important\n\nShinyHunters s'est imposé comme l'un des groupes d'extorsion les plus actifs de 2025-2026, multipliant les inscriptions de type « name-and-shame » contre des marques connues et faisant pression sur les victimes au moyen de délais de publication publics plutôt que par chiffrement de fichiers. L'inscription de Kodak suit ce schéma : un nom d'entreprise reconnaissable, une revendication non vérifiée portant sur des millions d'enregistrements et un compte à rebours court conçu pour forcer un paiement rapide. Pour Kodak, l'exposition immédiate est réputationnelle et — si des données personnelles de clients figurent réellement dans l'ensemble dérobé — pourrait entraîner des obligations de notification et de conformité réglementaire, même si l'entreprise affirme que ses systèmes opérationnels n'ont pas été touchés.",
+      "timeline": [
+        {
+          "date": "2026-06-15",
+          "event": "Le groupe d'extorsion ShinyHunters inscrit Eastman Kodak sur son site de fuite du dark web, affirmant avoir dérobé plus de 2,2 millions d'enregistrements de données personnelles de clients et de données internes de l'entreprise."
+        },
+        {
+          "date": "2026-06-17",
+          "event": "Kodak confirme qu'un tiers non autorisé a temporairement accédé à une quantité limitée de données de l'entreprise, déclare avoir fait appel à des experts externes en cybersécurité et coopérer avec les forces de l'ordre, et affirme qu'il n'existe aucune menace pour ses systèmes ou ses opérations."
+        },
+        {
+          "date": "2026-06-18",
+          "event": "Date limite fixée par ShinyHunters pour que Kodak réponde avant de menacer de publier les données prétendument dérobées."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-06-17T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:20.749Z",
+  "updatedAt": "2026-11-30T21:00:55.700Z"
 }

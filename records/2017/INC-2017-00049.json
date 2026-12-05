@@ -1,129 +1,56 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2017-00049",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2017-00049",
   "state": "published",
-  "lang": "en",
-  "title": "Estonian ID-card ROCA crypto crisis",
-  "summary": "A flaw in Infineon's RSA key-generation library (ROCA, CVE-2017-15361) made it theoretically possible to forge digital identities for some 750,000 Estonian ID-cards, forcing a nationwide certificate suspension and emergency remote re-keying.",
-  "dates": {
-    "disclosed": "2017-09-05",
-    "occurred": "2017-02-01",
-    "confirmed": null,
-    "published": "2017-09-05T12:00:00.000Z",
-    "updated": "2026-11-30T20:58:52.646Z"
+  "source": {
+    "key": "cb:estonia-id-card-roca-2017",
+    "hash": "c789cb2569109d9fbf21e53b51783301c1abf6415c6819396e7bd4955ab2bd24"
   },
-  "claim": null,
+  "disclosedOn": "2017-09-05",
+  "occurredOn": "2017-02-01",
   "classification": {
-    "vector": "vulnerability-exploit",
-    "impact": "unknown",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "vector": "vulnerability-exploit",
     "responseStatus": "resolved"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 0.5,
-    "base": 0.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:L/OS:U/SB:U/SS:U/AS:R/AC:U"
-  },
-  "harm": {
-    "data": null,
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "EE"
+  ],
+  "tags": [
+    "vulnerability-exploit",
+    "roca",
+    "rsa",
+    "digital-identity",
+    "infineon"
+  ],
+  "figures": {
+    "peopleAffected": 760000
   },
   "victim": {
-    "id": "ORG-00002",
     "name": "Republic of Estonia",
-    "slug": "republic-of-estonia",
-    "sectors": [
-      "public-administration"
-    ],
-    "naics": [
-      "92"
-    ],
-    "countries": [
-      "EE"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 59.437,
+      "lng": 24.7536,
+      "city": "Tallinn"
+    }
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": 760000,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [
-    "CVE-2017-15361"
-  ],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "parties": [
     {
-      "date": "2017-02",
-      "event": "Researchers at Masaryk University (CRoCS) discover the ROCA flaw in Infineon's RSALib RSA key generation and notify the vendor under coordinated disclosure."
-    },
-    {
-      "date": "2017-08-30",
-      "event": "Estonia's Information System Authority (RIA) is privately informed that the chip in its ID-cards generates factorable RSA keys."
-    },
-    {
-      "date": "2017-09-05",
-      "event": "Estonia publicly announces a potential security risk affecting roughly 750,000 ID-cards issued since October 2014, while details are withheld."
-    },
-    {
-      "date": "2017-10-16",
-      "event": "The ROCA vulnerability is publicly disclosed as CVE-2017-15361 by the Masaryk University team."
-    },
-    {
-      "date": "2017-11-03",
-      "event": "Estonia blocks the certificates of about 760,000 affected ID-cards; remote software-based re-keying becomes the primary fix."
-    },
-    {
-      "date": "2018-04",
-      "event": "RIA declares the ID-card crisis resolved after hundreds of thousands of cards are renewed or replaced."
+      "role": "victim",
+      "ref": "ORG-00002",
+      "name": "Republic of Estonia"
     }
   ],
+  "cves": [
+    {
+      "id": "CVE-2017-15361"
+    }
+  ],
+  "crosswalk": {
+    "cyberbreaches": "estonia-id-card-roca-2017"
+  },
   "references": [
     "https://en.wikipedia.org/wiki/ROCA_vulnerability",
     "https://ria.ee/en/news/estonia-resolves-its-id-card-crisis",
@@ -131,18 +58,71 @@
     "https://e-estonia.com/card-security-risk/",
     "https://crocs.fi.muni.cz/public/papers/rsa_ccs17"
   ],
-  "crosswalk": {
-    "cyberbreaches": "estonia-id-card-roca-2017"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Estonian ID-card ROCA crypto crisis",
+      "summary": "A flaw in Infineon's RSA key-generation library (ROCA, CVE-2017-15361) made it theoretically possible to forge digital identities for some 750,000 Estonian ID-cards, forcing a nationwide certificate suspension and emergency remote re-keying.",
+      "body": "In autumn **2017**, **Estonia** — whose entire e-government, banking, and voting infrastructure rests on a mandatory cryptographic **ID-card** — faced a state-level crisis when researchers found that the card's chip generated **mathematically weak RSA keys**. The flaw, dubbed **ROCA** (Return of Coppersmith's Attack, **CVE-2017-15361**), threatened to let attackers forge the digital identity of any affected cardholder.\n\n## What happened\n\nThe vulnerability lived in **Infineon Technologies' RSALib** library, used in the smartcard chips that Estonia (and many TPMs, passports, and tokens worldwide) relied on. Infineon's non-standard prime-generation method produced RSA moduli with a hidden structure, allowing the **private key to be factored from the public key** using an adaptation of Coppersmith's theorem. Because every Estonian ID-card's public key is published in a national directory, an attacker needed no physical access and no PIN — only the public key and sufficient computing power.\n\nThe flaw was discovered in **February 2017** by researchers at **Masaryk University (CRoCS)** in the Czech Republic, who disclosed it confidentially to Infineon. Estonia's **Information System Authority (RIA)** was privately warned on **30 August 2017** and went public with a vague \"potential risk\" on **5 September 2017**, deliberately withholding technical details until the coordinated disclosure on **16 October 2017**.\n\n## Impact\n\n- Roughly **750,000–760,000 cards** — issued since October 2014, including **e-Residency** cards — were affected, covering well over half of Estonia's 1.3 million population.\n- The cards underpin **digital signatures, online banking, tax filing, prescriptions, and i-Voting**, so a forged-identity scenario was an existential threat to trust in the entire e-state.\n- No confirmed real-world exploitation occurred, but estimates put the cost of factoring a single 2048-bit key within reach of well-resourced attackers.\n\n## Response\n\nOn **3 November 2017**, the **Police and Border Guard Board suspended the certificates** of the affected cards. Rather than physically recall and reissue every card — as some other countries did — Estonia rolled out a **remote software update** that re-generated keys on-card using a different, secure method, letting most citizens fix their cards online. By **April 2018**, after several hundred thousand renewals, RIA declared the crisis resolved.\n\n## Why it matters\n\nThe ROCA crisis is the canonical case of a **supply-chain cryptographic failure** striking national critical infrastructure: a single vendor's library flaw cascaded into a constitutional-scale identity risk. Estonia's handling — transparent (if tightly sequenced) disclosure, plus **remote re-keying instead of mass recall** — is now studied as a model of crisis response, demonstrating that a digital state can absorb a foundational cryptographic break without collapsing public trust.",
+      "timeline": [
+        {
+          "date": "2017-02",
+          "event": "Researchers at Masaryk University (CRoCS) discover the ROCA flaw in Infineon's RSALib RSA key generation and notify the vendor under coordinated disclosure."
+        },
+        {
+          "date": "2017-08-30",
+          "event": "Estonia's Information System Authority (RIA) is privately informed that the chip in its ID-cards generates factorable RSA keys."
+        },
+        {
+          "date": "2017-09-05",
+          "event": "Estonia publicly announces a potential security risk affecting roughly 750,000 ID-cards issued since October 2014, while details are withheld."
+        },
+        {
+          "date": "2017-10-16",
+          "event": "The ROCA vulnerability is publicly disclosed as CVE-2017-15361 by the Masaryk University team."
+        },
+        {
+          "date": "2017-11-03",
+          "event": "Estonia blocks the certificates of about 760,000 affected ID-cards; remote software-based re-keying becomes the primary fix."
+        },
+        {
+          "date": "2018-04",
+          "event": "RIA declares the ID-card crisis resolved after hundreds of thousands of cards are renewed or replaced."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Crise cryptographique ROCA de la carte d'identité estonienne",
+      "summary": "Une faille dans la bibliothèque de génération de clés RSA d'Infineon (ROCA, CVE-2017-15361) a rendu théoriquement possible la falsification d'identités numériques pour quelque 750 000 cartes d'identité estoniennes, forçant une suspension nationale des certificats et un renouvellement à distance d'urgence.",
+      "body": "À l'automne **2017**, l'**Estonie** — dont toute l'infrastructure d'administration électronique, bancaire et de vote repose sur une **carte d'identité** cryptographique obligatoire — a fait face à une crise d'État lorsque des chercheurs ont découvert que la puce de la carte générait des **clés RSA mathématiquement faibles**. La faille, baptisée **ROCA** (Return of Coppersmith's Attack, **CVE-2017-15361**), menaçait de permettre à des attaquants de falsifier l'identité numérique de tout titulaire de carte concerné.\n\n## Ce qui s'est passé\n\nLa vulnérabilité résidait dans la bibliothèque **RSALib d'Infineon Technologies**, utilisée dans les puces des cartes à puce sur lesquelles l'Estonie (et de nombreux TPM, passeports et jetons dans le monde) s'appuyait. La méthode non standard de génération de nombres premiers d'Infineon produisait des modules RSA dotés d'une structure cachée, permettant de **factoriser la clé privée à partir de la clé publique** au moyen d'une adaptation du théorème de Coppersmith. Comme la clé publique de chaque carte d'identité estonienne est publiée dans un annuaire national, un attaquant n'avait besoin ni d'accès physique ni de code PIN — seulement de la clé publique et d'une puissance de calcul suffisante.\n\nLa faille a été découverte en **février 2017** par des chercheurs de l'**université Masaryk (CRoCS)** en République tchèque, qui l'ont divulguée confidentiellement à Infineon. L'**Autorité du système d'information (RIA)** d'Estonie a été avertie en privé le **30 août 2017** et a rendu publique une vague mention d'un « risque potentiel » le **5 septembre 2017**, retenant délibérément les détails techniques jusqu'à la divulgation coordonnée du **16 octobre 2017**.\n\n## Impact\n\n- Environ **750 000 à 760 000 cartes** — émises depuis octobre 2014, y compris les cartes d'**e-Résidence** — étaient concernées, couvrant bien plus de la moitié des 1,3 million d'habitants de l'Estonie.\n- Les cartes sous-tendent les **signatures numériques, la banque en ligne, la déclaration fiscale, les ordonnances et le vote électronique (i-Voting)**, de sorte qu'un scénario d'usurpation d'identité représentait une menace existentielle pour la confiance dans l'ensemble de l'État numérique.\n- Aucune exploitation réelle confirmée n'a eu lieu, mais les estimations plaçaient le coût de factorisation d'une seule clé de 2048 bits à la portée d'attaquants bien dotés en ressources.\n\n## Réponse\n\nLe **3 novembre 2017**, le **Conseil de la police et des gardes-frontières a suspendu les certificats** des cartes concernées. Plutôt que de rappeler et de réémettre physiquement chaque carte — comme l'ont fait certains autres pays — l'Estonie a déployé une **mise à jour logicielle à distance** qui régénérait les clés sur la carte selon une méthode différente et sécurisée, permettant à la plupart des citoyens de corriger leur carte en ligne. En **avril 2018**, après plusieurs centaines de milliers de renouvellements, la RIA a déclaré la crise résolue.\n\n## Pourquoi c'est important\n\nLa crise ROCA est le cas type d'une **défaillance cryptographique de la chaîne d'approvisionnement** frappant une infrastructure nationale critique : la faille de la bibliothèque d'un seul fournisseur s'est transformée en un risque d'identité à l'échelle constitutionnelle. La gestion de l'Estonie — une divulgation transparente (bien que strictement séquencée), associée à un **renouvellement des clés à distance plutôt qu'à un rappel massif** — est désormais étudiée comme un modèle de réponse de crise, démontrant qu'un État numérique peut absorber une rupture cryptographique fondamentale sans effondrer la confiance du public.",
+      "timeline": [
+        {
+          "date": "2017-02",
+          "event": "Des chercheurs de l'université Masaryk (CRoCS) découvrent la faille ROCA dans la génération de clés RSA de la bibliothèque RSALib d'Infineon et la signalent au fournisseur dans le cadre d'une divulgation coordonnée."
+        },
+        {
+          "date": "2017-08-30",
+          "event": "L'Autorité du système d'information (RIA) d'Estonie est informée en privé que la puce de ses cartes d'identité génère des clés RSA factorisables."
+        },
+        {
+          "date": "2017-09-05",
+          "event": "L'Estonie annonce publiquement un risque de sécurité potentiel affectant environ 750 000 cartes d'identité émises depuis octobre 2014, sans en divulguer les détails."
+        },
+        {
+          "date": "2017-10-16",
+          "event": "La vulnérabilité ROCA est divulguée publiquement sous le nom de CVE-2017-15361 par l'équipe de l'université Masaryk."
+        },
+        {
+          "date": "2017-11-03",
+          "event": "L'Estonie bloque les certificats d'environ 760 000 cartes d'identité affectées ; le renouvellement logiciel à distance des clés devient le correctif principal."
+        },
+        {
+          "date": "2018-04",
+          "event": "La RIA déclare la crise des cartes d'identité résolue après le renouvellement ou le remplacement de centaines de milliers de cartes."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2017-09-05T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:25:58.973Z",
+  "updatedAt": "2026-11-30T20:58:52.646Z"
 }

@@ -1,182 +1,131 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2024-00087",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2024-00087",
   "state": "published",
-  "lang": "en",
-  "title": "Internet Archive data breach (2024)",
-  "summary": "In September 2024, the Internet Archive's authentication database — 31 million records with emails, screen names, and bcrypt password hashes — was stolen, followed by a website defacement and a wave of DDoS attacks.",
-  "dates": {
-    "disclosed": "2024-09-28",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2024-09-28T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:20.349Z"
+  "source": {
+    "key": "cb:internet-archive-2024-hibp",
+    "hash": "117809c57ac075e6079b1a5f98b0e79227f1d3d0126e15d3899c60acbbefe18b"
   },
-  "claim": null,
+  "disclosedOn": "2024-09-28",
   "classification": {
-    "vector": "unknown",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "unknown",
+    "impact": "data-theft",
     "responseStatus": "resolved"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 4.7,
-    "base": 4.7,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 3.8,
-      "organisations": 1.4,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 2
-      },
-      {
-        "party": "organisations",
-        "kind": "SEC",
-        "severity": 2
-      },
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 1
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:V/PS:2/OB:L/OS:2/SB:N/SS:0/H:P-PRI2+O-SEC2+O-FUN1/AS:C/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "credentials",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-01086",
-    "name": "Internet Archive",
-    "slug": "internet-archive",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00385",
-      "name": "Blackmeta",
-      "slug": "blackmeta",
-      "aliases": [
-        "SN Blackmeta",
-        "SN_BlackMeta"
-      ],
-      "externalIds": {
-        "misp": "969753d8-3cc9-43a2-9b8d-753d2bb385b4",
-        "malpedia": "Blackmeta"
-      },
-      "attribution": {
-        "basis": "self-claimed",
-        "certainty": "stated"
-      }
-    }
+  "sectors": [
+    "information"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "data-breach",
+    "hibp",
+    "ddos",
+    "defacement",
+    "exposed-credentials"
+  ],
+  "figures": {
     "recordsAffected": 31081179,
-    "peopleAffected": 31081179,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "peopleAffected": 31081179
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:V/PS:2/OB:L/OS:2/SB:N/SS:0/H:P-PRI2+O-SEC2+O-FUN1",
+  "victim": {
+    "name": "Internet Archive",
+    "hq": {
+      "lat": 37.7749,
+      "lng": -122.4194,
+      "city": "San Francisco, United States"
+    }
+  },
+  "actorNames": [
+    "Blackmeta"
+  ],
+  "parties": [
     {
-      "date": "2024-09-28",
-      "event": "The most recent timestamp in the stolen 'ia_users.sql' authentication database; the data is believed to have been exfiltrated around this date."
+      "role": "victim",
+      "ref": "ORG-01086",
+      "name": "Internet Archive"
     },
     {
-      "date": "2024-09-30",
-      "event": "A copy of the 6.4 GB database is sent to Have I Been Pwned creator Troy Hunt for verification."
-    },
-    {
-      "date": "2024-10-08",
-      "event": "archive.org is hit by a distributed denial-of-service (DDoS) attack; the SN_BlackMeta hacktivist group claims responsibility."
-    },
-    {
-      "date": "2024-10-09",
-      "event": "Visitors see a JavaScript pop-up announcing the breach ('See 31 million of you on HIBP!'); the data is loaded into HIBP."
-    },
-    {
-      "date": "2024-10-09",
-      "event": "Brewster Kahle confirms the breach, the defacement via a compromised JS library, and ongoing DDoS attacks."
-    },
-    {
-      "date": "2024-10",
-      "event": "The Internet Archive takes services offline to harden systems, rotate credentials, and restore from backups."
+      "role": "actor",
+      "ref": "ACT-00385",
+      "name": "Blackmeta",
+      "basis": "self-claimed"
     }
   ],
+  "crosswalk": {
+    "hibp": "InternetArchive",
+    "cyberbreaches": "internet-archive-2024-hibp"
+  },
   "references": [
     "https://haveibeenpwned.com/PwnedWebsites#InternetArchive",
     "https://www.bleepingcomputer.com/news/security/internet-archive-hacked-data-breach-impacts-31-million-users/",
     "https://www.helpnetsecurity.com/2024/10/10/internet-archive-data-breach/",
     "https://www.malwarebytes.com/blog/news/2024/10/internet-archive-suffers-data-breach-and-ddos"
   ],
-  "crosswalk": {
-    "hibp": "InternetArchive",
-    "cyberbreaches": "internet-archive-2024-hibp"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Internet Archive data breach (2024)",
+      "summary": "In September 2024, the Internet Archive's authentication database — 31 million records with emails, screen names, and bcrypt password hashes — was stolen, followed by a website defacement and a wave of DDoS attacks.",
+      "timeline": [
+        {
+          "date": "2024-09-28",
+          "event": "The most recent timestamp in the stolen 'ia_users.sql' authentication database; the data is believed to have been exfiltrated around this date."
+        },
+        {
+          "date": "2024-09-30",
+          "event": "A copy of the 6.4 GB database is sent to Have I Been Pwned creator Troy Hunt for verification."
+        },
+        {
+          "date": "2024-10-08",
+          "event": "archive.org is hit by a distributed denial-of-service (DDoS) attack; the SN_BlackMeta hacktivist group claims responsibility."
+        },
+        {
+          "date": "2024-10-09",
+          "event": "Visitors see a JavaScript pop-up announcing the breach ('See 31 million of you on HIBP!'); the data is loaded into HIBP."
+        },
+        {
+          "date": "2024-10-09",
+          "event": "Brewster Kahle confirms the breach, the defacement via a compromised JS library, and ongoing DDoS attacks."
+        },
+        {
+          "date": "2024-10",
+          "event": "The Internet Archive takes services offline to harden systems, rotate credentials, and restore from backups."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Fuite de données Internet Archive (2024)",
+      "summary": "En septembre 2024, la base de données d'authentification d'Internet Archive — 31 millions d'enregistrements comprenant e-mails, pseudonymes et empreintes de mots de passe bcrypt — a été dérobée, suivie d'une défiguration du site et d'une vague d'attaques DDoS.",
+      "timeline": [
+        {
+          "date": "2024-09-28",
+          "event": "Horodatage le plus récent de la base d'authentification dérobée « ia_users.sql » ; les données auraient été exfiltrées aux alentours de cette date."
+        },
+        {
+          "date": "2024-09-30",
+          "event": "Une copie de la base de 6,4 Go est transmise à Troy Hunt, créateur de Have I Been Pwned, pour vérification."
+        },
+        {
+          "date": "2024-10-08",
+          "event": "archive.org est frappé par une attaque par déni de service distribué (DDoS) ; le groupe hacktiviste SN_BlackMeta revendique l'attaque."
+        },
+        {
+          "date": "2024-10-09",
+          "event": "Les visiteurs découvrent une fenêtre pop-up JavaScript annonçant la fuite (« See 31 million of you on HIBP! ») ; les données sont chargées dans HIBP."
+        },
+        {
+          "date": "2024-10-09",
+          "event": "Brewster Kahle confirme la fuite, la défiguration via une bibliothèque JS compromise et les attaques DDoS en cours."
+        },
+        {
+          "date": "2024-10",
+          "event": "Internet Archive met ses services hors ligne pour renforcer ses systèmes, renouveler les identifiants et restaurer à partir de sauvegardes."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2024-09-28T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:14.334Z",
+  "updatedAt": "2026-11-30T20:59:20.349Z"
 }

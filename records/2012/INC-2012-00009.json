@@ -1,138 +1,55 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2012-00009",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2012-00009",
   "state": "published",
-  "lang": "en",
-  "title": "LinkedIn password breach",
-  "summary": "A 2012 intrusion into LinkedIn exposed user passwords stored as unsalted SHA-1 hashes. Initially reported as 6.5 million credentials, the full scope of 117 million accounts only emerged in 2016 when the data surfaced for sale on the dark web.",
-  "dates": {
-    "disclosed": "2012-06-05",
-    "occurred": "2012-05-01",
-    "confirmed": null,
-    "published": "2012-06-05T12:00:00.000Z",
-    "updated": "2026-11-30T20:58:36.339Z"
+  "source": {
+    "key": "cb:linkedin-2012",
+    "hash": "864b4d481a711945a7287e784b9ac488331b50f0464cc165a18ae219f14d9389"
   },
-  "claim": null,
+  "disclosedOn": "2012-06-05",
+  "occurredOn": "2012-05-01",
   "classification": {
-    "vector": "unknown",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "unknown",
+    "impact": "data-theft",
     "responseStatus": "resolved"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 4.8,
-    "base": 4.8,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 4.5,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 2
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U",
-      "CO": "6"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:X/PS:2/OB:L/OS:U/SB:N/SS:0/H:P-PRI2/AS:C/AC:U/CO:6"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "credentials",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00044",
-    "name": "LinkedIn",
-    "slug": "linkedin",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "data-breach",
+    "password-breach",
+    "unsalted-sha1",
+    "credential-leak",
+    "dark-web"
+  ],
+  "figures": {
     "recordsAffected": 117000000,
     "peopleAffected": 117000000,
-    "countBasis": "stated",
-    "lossUsd": 1250000,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "lossUsd": 1250000
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:X/PS:2/OB:L/OS:U/SB:N/SS:0/H:P-PRI2",
+  "victim": {
+    "name": "LinkedIn",
+    "hq": {
+      "lat": 37.423,
+      "lng": -122.07,
+      "city": "Sunnyvale, California"
+    }
+  },
+  "parties": [
     {
-      "date": "2012-05",
-      "event": "Attacker compromises a LinkedIn employee's computer, plants malware, and uses stolen credentials to access LinkedIn's internal user database."
-    },
-    {
-      "date": "2012-06-05",
-      "event": "Roughly 6.5 million unsalted SHA-1 password hashes appear on a Russian hacking forum; LinkedIn confirms the breach and resets affected passwords."
-    },
-    {
-      "date": "2012-06-06",
-      "event": "Security researchers crack the bulk of the published hashes within days due to the absence of salting."
-    },
-    {
-      "date": "2016-05-17",
-      "event": "A seller offers 117 million LinkedIn email-and-password pairs from the 2012 breach for sale on a dark-web marketplace."
-    },
-    {
-      "date": "2016-05-18",
-      "event": "LinkedIn confirms the larger scope and invalidates passwords for all accounts not reset since 2012."
-    },
-    {
-      "date": "2016-10-05",
-      "event": "Yevgeniy Nikulin is arrested in Prague at the request of U.S. authorities."
-    },
-    {
-      "date": "2020-07-10",
-      "event": "A U.S. jury convicts Nikulin of the LinkedIn, Dropbox, and Formspring hacks; he is later sentenced to 88 months in prison."
+      "role": "victim",
+      "ref": "ORG-00044",
+      "name": "LinkedIn"
     }
   ],
+  "crosswalk": {
+    "hibp": "LinkedIn",
+    "cyberbreaches": "linkedin-2012"
+  },
   "references": [
     "https://krebsonsecurity.com/2016/05/as-scope-of-2012-breach-expands-linkedin-to-again-reset-passwords-for-some-users/",
     "https://money.cnn.com/2016/05/19/technology/linkedin-hack/",
@@ -140,21 +57,79 @@
     "https://cyberscoop.com/nikulin-sentence-russian-cybercrime-linkedin-hacker/",
     "https://haveibeenpwned.com/PwnedWebsites#LinkedIn"
   ],
-  "crosswalk": {
-    "hibp": "LinkedIn",
-    "cyberbreaches": "linkedin-2012"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "LinkedIn password breach",
+      "summary": "A 2012 intrusion into LinkedIn exposed user passwords stored as unsalted SHA-1 hashes. Initially reported as 6.5 million credentials, the full scope of 117 million accounts only emerged in 2016 when the data surfaced for sale on the dark web.",
+      "body": "On **5 June 2012**, roughly **6.5 million LinkedIn password hashes** appeared on a Russian hacking forum, prompting the professional network to reset affected accounts. What looked at the time like a contained incident proved, four years later, to be one of the largest credential breaches of the era: the full haul covered **117 million accounts**, dormant until it surfaced for sale on the dark web in 2016.\n\n## What happened\n\nIn May 2012, the Russian national **Yevgeniy Nikulin** compromised the computer of a LinkedIn employee and installed malware that captured the employee's credentials. Using that privileged access, he reached LinkedIn's internal user database and exfiltrated email addresses and password hashes.\n\nLinkedIn had stored passwords as **unsalted SHA-1 hashes**. SHA-1 is a fast hashing algorithm, and without a per-user salt, identical passwords produce identical hashes — making large-scale cracking with precomputed tables and dictionaries trivial. After the 6.5 million hashes were published, researchers cracked the vast majority within days.\n\n## How the full scope emerged\n\nIn **May 2016**, a seller using the handle \"Peace\" advertised **117 million LinkedIn email-and-password combinations** — the rest of the 2012 haul — for about 5 bitcoin (~$2,200 at the time) on a dark-web marketplace. LinkedIn confirmed the data was authentic and invalidated passwords for every account that had not changed its credentials since 2012. The same actor was simultaneously selling data from the **MySpace** and **Tumblr** breaches, all part of a wave of \"mega-breach\" dumps that reached the public market in 2016.\n\n## Impact\n\n- **117 million accounts** had email addresses and crackable password hashes exposed.\n- Because so many users reused passwords, the credentials fueled years of **credential-stuffing** attacks against other services; several high-profile account takeovers (including Mark Zuckerberg's social-media accounts) were traced to reused LinkedIn passwords.\n- Nikulin was **arrested in Prague in October 2016**, extradited to the United States, and in **July 2020 convicted** of the LinkedIn, Dropbox, and Formspring intrusions. He was sentenced to **88 months** in prison.\n\n## Why it matters\n\nLinkedIn is the textbook case for two enduring lessons. First, **password storage matters**: unsalted SHA-1 turned a database theft into a near-complete credential compromise. Modern practice mandates slow, salted algorithms such as bcrypt, scrypt, or Argon2 precisely to make this kind of mass cracking infeasible.\n\nSecond, the **true scope of a breach can lie dormant for years**. The gap between the 6.5 million figure reported in 2012 and the 117 million confirmed in 2016 showed that initial disclosures often understate the damage, and that stolen credentials retain value long after the original intrusion. The episode helped accelerate industry adoption of **multi-factor authentication** and breach-monitoring services like Have I Been Pwned, which ingested the LinkedIn data as one of its defining datasets.",
+      "timeline": [
+        {
+          "date": "2012-05",
+          "event": "Attacker compromises a LinkedIn employee's computer, plants malware, and uses stolen credentials to access LinkedIn's internal user database."
+        },
+        {
+          "date": "2012-06-05",
+          "event": "Roughly 6.5 million unsalted SHA-1 password hashes appear on a Russian hacking forum; LinkedIn confirms the breach and resets affected passwords."
+        },
+        {
+          "date": "2012-06-06",
+          "event": "Security researchers crack the bulk of the published hashes within days due to the absence of salting."
+        },
+        {
+          "date": "2016-05-17",
+          "event": "A seller offers 117 million LinkedIn email-and-password pairs from the 2012 breach for sale on a dark-web marketplace."
+        },
+        {
+          "date": "2016-05-18",
+          "event": "LinkedIn confirms the larger scope and invalidates passwords for all accounts not reset since 2012."
+        },
+        {
+          "date": "2016-10-05",
+          "event": "Yevgeniy Nikulin is arrested in Prague at the request of U.S. authorities."
+        },
+        {
+          "date": "2020-07-10",
+          "event": "A U.S. jury convicts Nikulin of the LinkedIn, Dropbox, and Formspring hacks; he is later sentenced to 88 months in prison."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Fuite de mots de passe LinkedIn",
+      "summary": "Une intrusion de 2012 chez LinkedIn a exposé des mots de passe utilisateurs stockés sous forme de hachages SHA-1 non salés. D'abord annoncée à 6,5 millions d'identifiants, l'ampleur réelle de 117 millions de comptes n'est apparue qu'en 2016, lorsque les données ont été mises en vente sur le dark web.",
+      "body": "Le **5 juin 2012**, environ **6,5 millions de hachages de mots de passe LinkedIn** sont apparus sur un forum de piratage russe, conduisant le réseau professionnel à réinitialiser les comptes concernés. Ce qui ressemblait alors à un incident circonscrit s'est révélé, quatre ans plus tard, l'une des plus grandes fuites d'identifiants de l'époque : le butin complet couvrait **117 millions de comptes**, restés en sommeil jusqu'à leur mise en vente sur le dark web en 2016.\n\n## Ce qui s'est passé\n\nEn mai 2012, le ressortissant russe **Yevgeniy Nikulin** a compromis l'ordinateur d'un employé de LinkedIn et installé un logiciel malveillant qui a capturé ses identifiants. Profitant de cet accès privilégié, il a atteint la base de données interne des utilisateurs de LinkedIn et exfiltré adresses e-mail et hachages de mots de passe.\n\nLinkedIn stockait les mots de passe sous forme de **hachages SHA-1 non salés**. SHA-1 est un algorithme de hachage rapide, et sans sel propre à chaque utilisateur, des mots de passe identiques produisent des hachages identiques — rendant triviale leur cassure à grande échelle au moyen de tables précalculées et de dictionnaires. Après la publication des 6,5 millions de hachages, les chercheurs en ont cassé la grande majorité en quelques jours.\n\n## Comment l'ampleur réelle est apparue\n\nEn **mai 2016**, un vendeur sous le pseudonyme « Peace » a proposé **117 millions de combinaisons e-mail/mot de passe LinkedIn** — le reste du butin de 2012 — pour environ 5 bitcoins (~2 200 dollars à l'époque) sur une place de marché du dark web. LinkedIn a confirmé l'authenticité des données et invalidé les mots de passe de chaque compte n'ayant pas changé ses identifiants depuis 2012. Le même acteur vendait simultanément les données des fuites **MySpace** et **Tumblr**, dans une vague de « méga-fuites » qui ont atteint le marché public en 2016.\n\n## Impact\n\n- **117 millions de comptes** ont vu leurs adresses e-mail et des hachages de mots de passe cassables exposés.\n- Parce que tant d'utilisateurs réutilisaient leurs mots de passe, ces identifiants ont alimenté des années d'attaques par **bourrage d'identifiants** contre d'autres services ; plusieurs prises de contrôle de comptes très médiatisées (dont les comptes de réseaux sociaux de Mark Zuckerberg) ont été reliées à des mots de passe LinkedIn réutilisés.\n- Nikulin a été **arrêté à Prague en octobre 2016**, extradé vers les États-Unis, puis **reconnu coupable en juillet 2020** des intrusions chez LinkedIn, Dropbox et Formspring. Il a été condamné à **88 mois** de prison.\n\n## Pourquoi c'est important\n\nLinkedIn est le cas d'école de deux leçons durables. D'abord, **le stockage des mots de passe compte** : un SHA-1 non salé a transformé un vol de base de données en une compromission quasi totale des identifiants. Les bonnes pratiques modernes imposent des algorithmes lents et salés comme bcrypt, scrypt ou Argon2 précisément pour rendre ce type de cassure de masse irréalisable.\n\nEnsuite, **l'ampleur réelle d'une fuite peut rester en sommeil pendant des années**. L'écart entre le chiffre de 6,5 millions annoncé en 2012 et les 117 millions confirmés en 2016 a montré que les divulgations initiales sous-estiment souvent les dégâts, et que des identifiants dérobés conservent leur valeur longtemps après l'intrusion d'origine. L'épisode a contribué à accélérer l'adoption par l'industrie de l'**authentification multifacteur** et de services de surveillance de fuites comme Have I Been Pwned, qui a intégré les données LinkedIn comme l'un de ses jeux de données fondateurs.",
+      "timeline": [
+        {
+          "date": "2012-05",
+          "event": "L'attaquant compromet l'ordinateur d'un employé de LinkedIn, y installe un logiciel malveillant et utilise les identifiants dérobés pour accéder à la base de données interne des utilisateurs de LinkedIn."
+        },
+        {
+          "date": "2012-06-05",
+          "event": "Environ 6,5 millions de hachages de mots de passe SHA-1 non salés apparaissent sur un forum de piratage russe ; LinkedIn confirme la fuite et réinitialise les mots de passe concernés."
+        },
+        {
+          "date": "2012-06-06",
+          "event": "Les chercheurs en sécurité cassent l'essentiel des hachages publiés en quelques jours, faute de salage."
+        },
+        {
+          "date": "2016-05-17",
+          "event": "Un vendeur propose 117 millions de couples e-mail/mot de passe LinkedIn issus de la fuite de 2012 sur une place de marché du dark web."
+        },
+        {
+          "date": "2016-05-18",
+          "event": "LinkedIn confirme cette ampleur plus vaste et invalide les mots de passe de tous les comptes non réinitialisés depuis 2012."
+        },
+        {
+          "date": "2016-10-05",
+          "event": "Yevgeniy Nikulin est arrêté à Prague à la demande des autorités américaines."
+        },
+        {
+          "date": "2020-07-10",
+          "event": "Un jury américain reconnaît Nikulin coupable des piratages de LinkedIn, Dropbox et Formspring ; il sera condamné à 88 mois de prison."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2012-06-05T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:25:54.558Z",
+  "updatedAt": "2026-11-30T20:58:36.339Z"
 }

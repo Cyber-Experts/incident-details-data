@@ -1,185 +1,148 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2023-00012",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2023-00012",
   "state": "published",
-  "lang": "en",
-  "title": "Indigo Books LockBit ransomware",
-  "summary": "LockBit affiliates encrypted Canada's largest bookseller, taking the website and in-store payment systems offline for weeks. Indigo publicly refused the ransom; LockBit published employee personal data.",
-  "dates": {
-    "disclosed": "2023-02-08",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2023-02-08T12:00:00.000Z",
-    "updated": "2026-11-28T09:35:25.753Z"
+  "source": {
+    "key": "cb:indigo-books-2023",
+    "hash": "a9c126434944f82bf9b3ee5ff47b3e1951715737f3dbcf372ab421c632579aba"
   },
-  "claim": null,
+  "disclosedOn": "2023-02-08",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "criminal",
-    "responseStatus": "contained"
+    "responseStatus": "contained",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 3.5,
-    "base": 3.9,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 2.3,
-      "organisations": 2.1,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 2
-      },
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 3
-      },
-      {
-        "party": "organisations",
-        "kind": "PRO",
-        "severity": 2
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U",
-      "CO": "7"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:M/PS:2/OB:L/OS:3/SB:N/SS:0/H:P-PRI2+O-FUN3+O-PRO2/AS:R/AC:U/CO:7"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "basic",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00934",
-    "name": "Indigo Books & Music Inc.",
-    "slug": "indigo-books-and-music-inc",
-    "sectors": [
-      "retail"
-    ],
-    "naics": [
-      "44-45"
-    ],
-    "countries": [
-      "CA"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00135",
-      "name": "LockBit",
-      "slug": "lockbit",
-      "aliases": [
-        "LockBit 2.0",
-        "LockBit 3.0",
-        "LockBit Black",
-        "LockBit Green"
-      ]
-    }
+  "sectors": [
+    "retail"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [
-    {
-      "name": "LockBit ransomware-as-a-service franchise",
-      "slug": "lockbit-ransomware-as-a-service-franchise"
-    }
+  "countries": [
+    "CA"
   ],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "tags": [
+    "ransomware",
+    "lockbit",
+    "indigo",
+    "canada",
+    "retail"
+  ],
+  "figures": {
     "recordsAffected": 5000,
     "peopleAffected": 5000,
-    "countBasis": "stated",
     "lossUsd": 40000000,
     "ransomDemandedUsd": 5000000,
-    "ransomPaidUsd": null,
     "downtimeHours": 720
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:M/PS:2/OB:L/OS:3/SB:N/SS:0/H:P-PRI2+O-FUN3+O-PRO2",
+  "victim": {
+    "name": "Indigo Books & Music Inc.",
+    "hq": {
+      "lat": 43.6444,
+      "lng": -79.4023,
+      "city": "Toronto, Ontario"
+    }
+  },
+  "actorNames": [
+    "LockBit"
+  ],
+  "parties": [
     {
-      "date": "2023-02-08",
-      "event": "Indigo Books & Music discovers ransomware encryption affecting payment-processing infrastructure and the corporate website. Stores cannot accept debit cards; the website goes offline."
+      "role": "victim",
+      "ref": "ORG-00934",
+      "name": "Indigo Books & Music Inc."
     },
     {
-      "date": "2023-02-09",
-      "event": "Indigo publicly acknowledges a 'cybersecurity incident' affecting payment systems and the website."
+      "role": "actor",
+      "ref": "ACT-00135",
+      "name": "LockBit"
     },
     {
-      "date": "2023-02-14",
-      "event": "Indigo gradually restores in-store debit/credit acceptance; the e-commerce website remains offline."
-    },
-    {
-      "date": "2023-02-23",
-      "event": "LockBit lists Indigo on its leak site. Demands US$5M ransom. Indigo's website is still offline."
-    },
-    {
-      "date": "2023-03-02",
-      "event": "Indigo CEO Heather Reisman publicly states the company will not pay, citing concerns that the funds would be paid into the LockBit operation."
-    },
-    {
-      "date": "2023-03-03",
-      "event": "Indigo's e-commerce website returns online, more than three weeks after the initial incident."
-    },
-    {
-      "date": "2023-03-15",
-      "event": "LockBit publishes the exfiltrated data — including current and former Indigo employee personal information. Customer data is reported as not in the breach scope."
+      "role": "campaign",
+      "ref": "campaign/lockbit-ransomware-as-a-service-franchise",
+      "name": "LockBit ransomware-as-a-service franchise"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "indigo-books-2023"
+  },
   "references": [
     "https://www.indigo.ca/en-ca/about-us/cybersecurity-incident/",
     "https://www.cbc.ca/news/business/indigo-cyberattack-1.6741103",
     "https://www.theglobeandmail.com/business/article-indigo-cyberattack-employee-data/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "indigo-books-2023"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "Indigo Books LockBit ransomware",
+      "summary": "LockBit affiliates encrypted Canada's largest bookseller, taking the website and in-store payment systems offline for weeks. Indigo publicly refused the ransom; LockBit published employee personal data.",
+      "body": "On **8 February 2023**, **Indigo Books & Music** — Canada's largest book retailer with ~200 stores — was hit by **LockBit** ransomware. The company's e-commerce website went offline and in-store payment processing was disrupted across the chain. The incident became a high-profile Canadian retail breach during a year in which Indigo was already navigating significant operational pressures.\n\n## What happened\n\nLockBit operators deployed ransomware against Indigo's payment-processing and e-commerce infrastructure on **8 February 2023**. The blast radius was confined to:\n\n- **In-store payment systems**: debit and credit card processing offline. Stores reverted to cash-only for the first 24–48 hours.\n- **Indigo's e-commerce website** (indigo.ca and chapters.indigo.ca): completely offline, with customers unable to browse, order, or check order status.\n- **Internal corporate systems**: email and HR systems also affected, with employees working around the disruption.\n\nThe attack vector has not been publicly detailed. Indigo's communications described the incident as a \"**cybersecurity incident**\" before the LockBit attribution became public via the operation's leak site posting.\n\n## Restoration and refusal\n\nIndigo's restoration timeline was:\n\n- **48 hours**: in-store debit and credit acceptance restored at most locations.\n- **3 weeks**: e-commerce website restored on **3 March 2023**.\n- **6 weeks**: full internal IT systems restored.\n\nOn **23 February 2023**, LockBit publicly listed Indigo on its leak site and demanded **$5 million in bitcoin**. On **2 March**, Indigo CEO **Heather Reisman** publicly stated:\n\n> \"We have made the difficult decision not to make a ransom payment. While we recognise that this may result in the public release of stolen information, we will not contribute to the funding of criminal organisations such as LockBit.\"\n\nThe refusal was significant in Canadian context — Canada had only recently seen Indigo's neighbour Sobeys-affiliated **Empire Co.** hit by ransomware (November 2022) and **Investors Group / IG Wealth Management** (December 2022). The Indigo refusal aligned Canada's posture with the Australian (Medibank, Latitude) and U.K. (Royal Mail) public-refusal model.\n\n## LockBit's response\n\nOn **15 March 2023**, LockBit published the exfiltrated data on its leak site. Per Indigo's subsequent disclosures and external review:\n\n- **Current and former Indigo employee personal information** was in the dataset — including names, dates of birth, addresses, social insurance numbers, and direct deposit banking information.\n- **Customer payment card data was not in scope**, per Indigo's investigation.\n- **Approximately 5,000 employees** (current and former) were affected.\n\nIndigo provided **two years of credit monitoring** to affected employees and notified the Office of the Privacy Commissioner of Canada per federal breach-notification requirements.\n\n## Impact\n\n- **3 weeks of e-commerce downtime** during a low-but-not-trivial retail period (post-holiday, pre-spring).\n- **~5,000 employees** with personal information exposed.\n- **Direct cost** to Indigo: ~$40M including remediation, business interruption, and employee support.\n- **No customer payment data exposed**, per Indigo's investigation.\n\n## Why it matters\n\nIndigo is a **canonical Canadian retail-ransomware case** that aligns with the broader Western-democratic posture on public ransom refusal. It established:\n\n- That **Canadian large retailers** are operationally targetable by major ransomware operations and that the e-commerce blast radius can be significant even when card data is not exposed.\n- That **public refusal to pay** by a CEO is reputationally beneficial in the Canadian context. The Reisman statement was widely cited approvingly in Canadian press and helped establish a public-refusal default for subsequent Canadian incidents.\n- That **employee personal information** is now a routine target of double-extortion ransomware — even when the operation does not capture customer data, the **employee dataset** (SIN/SSN, direct deposit info) is functionally valuable to the attackers and damaging to the victim organisation.\n- That **LockBit's affiliate program** was actively running through 2023 with no apparent slowdown despite the [Khoroshev unmasking that followed in May 2024](/en/attacker/dmitry-khoroshev). Indigo was an early-2023 reference point for the operational pressure that ultimately motivated Operation Cronos.",
+      "timeline": [
+        {
+          "date": "2023-02-08",
+          "event": "Indigo Books & Music discovers ransomware encryption affecting payment-processing infrastructure and the corporate website. Stores cannot accept debit cards; the website goes offline."
+        },
+        {
+          "date": "2023-02-09",
+          "event": "Indigo publicly acknowledges a 'cybersecurity incident' affecting payment systems and the website."
+        },
+        {
+          "date": "2023-02-14",
+          "event": "Indigo gradually restores in-store debit/credit acceptance; the e-commerce website remains offline."
+        },
+        {
+          "date": "2023-02-23",
+          "event": "LockBit lists Indigo on its leak site. Demands US$5M ransom. Indigo's website is still offline."
+        },
+        {
+          "date": "2023-03-02",
+          "event": "Indigo CEO Heather Reisman publicly states the company will not pay, citing concerns that the funds would be paid into the LockBit operation."
+        },
+        {
+          "date": "2023-03-03",
+          "event": "Indigo's e-commerce website returns online, more than three weeks after the initial incident."
+        },
+        {
+          "date": "2023-03-15",
+          "event": "LockBit publishes the exfiltrated data — including current and former Indigo employee personal information. Customer data is reported as not in the breach scope."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Rançongiciel LockBit contre Indigo Books",
+      "summary": "Des affiliés de LockBit ont chiffré le plus grand libraire du Canada, mettant le site web et les systèmes de paiement en magasin hors ligne pendant des semaines. Indigo a publiquement refusé la rançon ; LockBit a publié les données personnelles d'employés.",
+      "body": "Le **8 février 2023**, **Indigo Books & Music** — le plus grand détaillant de livres du Canada, comptant ~200 magasins — a été frappé par le rançongiciel **LockBit**. Le site web de commerce électronique de l'entreprise est passé hors ligne et le traitement des paiements en magasin a été perturbé dans toute la chaîne. L'incident est devenu une fuite très médiatisée du commerce de détail canadien au cours d'une année où Indigo composait déjà avec d'importantes pressions opérationnelles.\n\n## Ce qui s'est passé\n\nLes opérateurs de LockBit ont déployé un rançongiciel contre l'infrastructure de traitement des paiements et de commerce électronique d'Indigo le **8 février 2023**. Le rayon d'impact se limitait à :\n\n- **Systèmes de paiement en magasin** : traitement des cartes de débit et de crédit hors ligne. Les magasins sont revenus au paiement comptant uniquement pendant les 24 à 48 premières heures.\n- **Le site web de commerce électronique d'Indigo** (indigo.ca et chapters.indigo.ca) : complètement hors ligne, les clients ne pouvant ni naviguer, ni commander, ni vérifier l'état de leur commande.\n- **Systèmes internes de l'entreprise** : la messagerie et les systèmes RH ont également été touchés, les employés contournant la perturbation.\n\nLe vecteur d'attaque n'a pas été détaillé publiquement. Les communications d'Indigo ont qualifié l'incident d'« **incident de cybersécurité** » avant que l'attribution à LockBit ne devienne publique via la publication sur le site de fuites de l'opération.\n\n## Restauration et refus\n\nLa chronologie de restauration d'Indigo était la suivante :\n\n- **48 heures** : acceptation du débit et du crédit en magasin rétablie dans la plupart des établissements.\n- **3 semaines** : site web de commerce électronique rétabli le **3 mars 2023**.\n- **6 semaines** : systèmes informatiques internes entièrement rétablis.\n\nLe **23 février 2023**, LockBit a publiquement inscrit Indigo sur son site de fuites et exigé **5 millions de dollars en bitcoin**. Le **2 mars**, la PDG d'Indigo, **Heather Reisman**, a déclaré publiquement :\n\n> « Nous avons pris la difficile décision de ne pas verser de rançon. Bien que nous reconnaissions que cela puisse entraîner la divulgation publique d'informations volées, nous ne contribuerons pas au financement d'organisations criminelles telles que LockBit. »\n\nLe refus était significatif dans le contexte canadien — le Canada n'avait que récemment vu **Empire Co.**, affiliée à Sobeys et voisine d'Indigo, frappée par un rançongiciel (novembre 2022) et le **Groupe Investors / IG Gestion de patrimoine** (décembre 2022). Le refus d'Indigo a aligné la posture du Canada sur le modèle de refus public adopté par l'Australie (Medibank, Latitude) et le Royaume-Uni (Royal Mail).\n\n## La réponse de LockBit\n\nLe **15 mars 2023**, LockBit a publié les données exfiltrées sur son site de fuites. Selon les divulgations ultérieures d'Indigo et un examen externe :\n\n- **Les renseignements personnels d'employés actuels et anciens d'Indigo** figuraient dans le jeu de données — y compris noms, dates de naissance, adresses, numéros d'assurance sociale et informations bancaires de dépôt direct.\n- **Les données de cartes de paiement des clients n'étaient pas concernées**, selon l'enquête d'Indigo.\n- **Environ 5 000 employés** (actuels et anciens) ont été touchés.\n\nIndigo a fourni **deux ans de surveillance du crédit** aux employés touchés et a avisé le Commissariat à la protection de la vie privée du Canada conformément aux exigences fédérales de notification des atteintes.\n\n## Impact\n\n- **3 semaines d'indisponibilité du commerce électronique** durant une période de vente au détail faible mais non négligeable (après les fêtes, avant le printemps).\n- **~5 000 employés** dont les renseignements personnels ont été exposés.\n- **Coût direct** pour Indigo : ~40 M$ incluant remédiation, interruption d'activité et soutien aux employés.\n- **Aucune donnée de paiement client exposée**, selon l'enquête d'Indigo.\n\n## Pourquoi c'est important\n\nIndigo est un **cas canadien de référence de rançongiciel dans le commerce de détail** qui s'aligne sur la posture plus large des démocraties occidentales en matière de refus public de rançon. Il a établi :\n\n- Que les **grands détaillants canadiens** sont des cibles opérationnellement atteignables par les grandes opérations de rançongiciel et que le rayon d'impact sur le commerce électronique peut être important même lorsque les données de cartes ne sont pas exposées.\n- Que le **refus public de payer** par une PDG est bénéfique sur le plan réputationnel dans le contexte canadien. La déclaration de Reisman a été largement citée avec approbation dans la presse canadienne et a contribué à établir un refus public par défaut pour les incidents canadiens ultérieurs.\n- Que les **renseignements personnels des employés** sont désormais une cible courante des rançongiciels à double extorsion — même lorsque l'opération ne capture pas de données clients, le **jeu de données des employés** (NAS/SSN, informations de dépôt direct) est fonctionnellement précieux pour les attaquants et dommageable pour l'organisation victime.\n- Que le **programme d'affiliation de LockBit** fonctionnait activement tout au long de 2023 sans ralentissement apparent, malgré le [démasquage de Khoroshev qui a suivi en mai 2024](/fr/attacker/dmitry-khoroshev). Indigo a constitué un point de référence du début 2023 pour la pression opérationnelle qui a finalement motivé l'opération Cronos.",
+      "timeline": [
+        {
+          "date": "2023-02-08",
+          "event": "Indigo Books & Music découvre un chiffrement par rançongiciel affectant l'infrastructure de traitement des paiements et le site web de l'entreprise. Les magasins ne peuvent plus accepter les cartes de débit ; le site web passe hors ligne."
+        },
+        {
+          "date": "2023-02-09",
+          "event": "Indigo reconnaît publiquement un « incident de cybersécurité » affectant les systèmes de paiement et le site web."
+        },
+        {
+          "date": "2023-02-14",
+          "event": "Indigo rétablit progressivement l'acceptation du débit/crédit en magasin ; le site web de commerce électronique demeure hors ligne."
+        },
+        {
+          "date": "2023-02-23",
+          "event": "LockBit inscrit Indigo sur son site de fuites. Exige une rançon de 5 M$ US. Le site web d'Indigo est toujours hors ligne."
+        },
+        {
+          "date": "2023-03-02",
+          "event": "La PDG d'Indigo, Heather Reisman, déclare publiquement que l'entreprise ne paiera pas, invoquant la crainte que les fonds ne soient versés à l'opération LockBit."
+        },
+        {
+          "date": "2023-03-03",
+          "event": "Le site web de commerce électronique d'Indigo revient en ligne, plus de trois semaines après l'incident initial."
+        },
+        {
+          "date": "2023-03-15",
+          "event": "LockBit publie les données exfiltrées — y compris les renseignements personnels d'employés actuels et anciens d'Indigo. Les données clients sont rapportées comme ne faisant pas partie de la portée de la fuite."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2023-02-08T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:10.570Z",
+  "updatedAt": "2026-11-28T09:35:25.753Z"
 }

@@ -1,145 +1,74 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2025-01585",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2025-01585",
   "state": "published",
-  "lang": "en",
-  "title": "Leak at Saint-Aubin d'Aubigné town hall (via RDV360)",
-  "summary": "Saint-Aubin d'Aubigné town hall disclosed on 24 November 2025 that residents' contact details were exposed through its appointment-booking provider RDV360, one of ~1,300 French municipalities hit in a third-party breach of ID/passport booking data.",
-  "dates": {
-    "disclosed": "2025-11-24",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2025-11-24T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:31.636Z"
+  "source": {
+    "key": "cb:mairie-de-saint-aubin-d-aubigne-2025-11-24-blf",
+    "hash": "03392518c4820c3f8f3a5141d9c1011a32cb9abf24875c0c84945d6adf1c8ac8"
   },
-  "claim": null,
+  "eventKey": "chain:origin-rdv360",
+  "disclosedOn": "2025-11-24",
   "classification": {
-    "vector": "supply-chain",
+    "confidence": "confirmed",
     "impact": "data-theft",
-    "motive": "unknown",
+    "vector": "supply-chain",
+    "responseStatus": "contained",
     "causes": [
       "ICE-401"
-    ],
-    "confidence": "confirmed",
-    "actorType": "unknown",
-    "responseStatus": "contained"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2.6,
-    "base": 2.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 2.1,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "O",
-      "SP": "C"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:3/OB:L/OS:U/SB:U/SS:U/H:P-PRI3/AS:C/AC:O/SP:C"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "financial",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "FR"
+  ],
   "victim": {
-    "id": "ORG-02710",
     "name": "Saint-Aubin d'Aubigné town hall",
-    "slug": "saint-aubin-d-aubigne-town-hall",
-    "sectors": [
-      "public-administration"
-    ],
-    "naics": [
-      "92"
-    ],
-    "countries": [
-      "FR"
-    ],
-    "sameEvent": [
-      "INC-2025-01572",
-      "INC-2025-01577",
-      "INC-2025-01583",
-      "INC-2025-01584",
-      "INC-2025-01678"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 48.2628,
+      "lng": -1.6058,
+      "city": "Mairie de Saint-Aubin-d'Aubigné, Place de la Mairie"
+    }
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [
+  "parties": [
     {
-      "id": "ORG-03663",
+      "role": "victim",
+      "ref": "ORG-02710",
+      "name": "Saint-Aubin d'Aubigné town hall"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-03663",
       "name": "RDV360",
-      "slug": "rdv360"
+      "enriched": true
     }
   ],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [
-      "INC-2025-01678"
-    ],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2025-01678",
+      "createdAt": "2026-11-28T09:47:20.916Z"
+    }
+  ],
+  "crosswalk": {
+    "cyberbreaches": "mairie-de-saint-aubin-d-aubigne-2025-11-24-blf"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [],
   "references": [
     "https://www.lagazettedescommunes.com/1013192/cybersecurite-cyberattaque-plateformes-de-reservation-ces-collectivites-victimes-de-la-defaillance-de-leurs-fournisseurs/",
     "https://next.ink/211076/des-fuites-de-donnees-non-sensibles-dans-1-300-mairies-les-intermediaires-cibles/",
     "https://www.banquedesterritoires.fr/fuite-de-donnees-dans-1300-communes-les-prestataires-en-cause"
   ],
-  "crosswalk": {
-    "cyberbreaches": "mairie-de-saint-aubin-d-aubigne-2025-11-24-blf"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Leak at Saint-Aubin d'Aubigné town hall (via RDV360)",
+      "summary": "Saint-Aubin d'Aubigné town hall disclosed on 24 November 2025 that residents' contact details were exposed through its appointment-booking provider RDV360, one of ~1,300 French municipalities hit in a third-party breach of ID/passport booking data."
+    },
+    "fr": {
+      "title": "Fuite chez Mairie de Saint-Aubin d’Aubigné (via RDV360)",
+      "summary": "La mairie de Saint-Aubin d'Aubigné a annoncé le 24 novembre 2025 que les coordonnées de ses administrés avaient été exposées via son prestataire de prise de rendez-vous RDV360, l'une des ~1 300 communes françaises touchées par une fuite chez ce tiers."
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2025-11-24T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:00.528Z",
+  "updatedAt": "2026-11-30T21:00:31.636Z"
 }

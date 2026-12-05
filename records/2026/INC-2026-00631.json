@@ -1,151 +1,119 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00631",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00631",
   "state": "published",
-  "lang": "en",
-  "title": "Progress orders ShareFile customers to shut down Storage Zone Controllers over a 'credible external security threat'",
-  "summary": "Progress Software told ShareFile customers to manually power off their self-hosted Storage Zone Controllers after identifying a credible external security threat to the file-sharing product, echoing the critical pre-authentication flaws recently disclosed in the same component.",
-  "dates": {
-    "disclosed": "2026-07-10",
-    "occurred": "2026-02-18",
-    "confirmed": null,
-    "published": "2026-07-10T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:57.154Z"
+  "source": {
+    "key": "cb:progress-sharefile-2026-07-10",
+    "hash": "a80243f960f364e1810d9450921c7439d59204ccbb360fa96ea94f7a5c3c8921"
   },
-  "claim": null,
+  "disclosedOn": "2026-07-10",
+  "occurredOn": "2026-02-18",
   "classification": {
-    "vector": "vulnerability-exploit",
-    "impact": "unknown",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "vector": "vulnerability-exploit",
     "responseStatus": "ongoing"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 0.5,
-    "base": 0.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:U/OS:1/SB:N/SS:0/H:O-FUN1/AS:R/AC:U"
-  },
-  "harm": {
-    "data": null,
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": true,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "progress-software",
+    "sharefile",
+    "vulnerability",
+    "file-transfer",
+    "storage-zone-controller",
+    "usa"
+  ],
+  "rated": "PB:U/PS:U/OB:U/OS:1/SB:N/SS:0/H:O-FUN1",
   "victim": {
-    "id": "ORG-03367",
     "name": "Progress ShareFile",
-    "slug": "progress-sharefile",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 42.5048,
+      "lng": -71.2032,
+      "city": "Burlington, Massachusetts"
+    }
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [
+  "parties": [
     {
+      "role": "victim",
+      "ref": "ORG-03367",
+      "name": "Progress ShareFile"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/progress-sharefile-storage-zones-controller",
       "name": "Progress ShareFile Storage Zones Controller",
-      "slug": "progress-sharefile-storage-zones-controller"
+      "enriched": true
     }
   ],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [
-    "CVE-2026-2699",
-    "CVE-2026-2701"
-  ],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "cves": [
     {
-      "date": "2026-02-18",
-      "event": "Progress confirms CVE-2026-2699, a critical authentication-bypass flaw (CVSS 9.8) in the ShareFile Storage Zones Controller, alongside the CVE-2026-2701 remote-code-execution issue."
+      "id": "CVE-2026-2699"
     },
     {
-      "date": "2026-04-02",
-      "event": "watchTowr Labs publishes a full pre-authentication remote-code-execution exploit chain and proof-of-concept for the two flaws."
-    },
-    {
-      "date": "2026-07-10",
-      "event": "A customer posts to Reddit's r/sysadmin an emailed Progress directive instructing ShareFile customers to manually shut down the Windows servers hosting their Storage Zone Controllers over a 'credible external security threat'."
-    },
-    {
-      "date": "2026-07-12",
-      "event": "Progress lists Storage Zone Controller customers as 'not operational' on its status page and describes the incident as under investigation."
+      "id": "CVE-2026-2701"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "progress-sharefile-2026-07-10"
+  },
   "references": [
     "https://thehackernews.com/2026/07/urgent-progress-tells-sharefile.html",
     "https://www.bleepingcomputer.com/news/security/progress-urges-sharefile-customers-to-shut-down-servers-over-credible-threat/",
     "https://www.scworld.com/brief/progress-software-warns-sharefile-users-of-external-security-threat",
     "https://watchtowr.com/resources/progress-sharefile-storage-zone-controller-pre-auth-rce-cve-2026-2699-cve-2026-2701/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "progress-sharefile-2026-07-10"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Progress orders ShareFile customers to shut down Storage Zone Controllers over a 'credible external security threat'",
+      "summary": "Progress Software told ShareFile customers to manually power off their self-hosted Storage Zone Controllers after identifying a credible external security threat to the file-sharing product, echoing the critical pre-authentication flaws recently disclosed in the same component.",
+      "body": "On **10 July 2026**, **Progress Software** — the Burlington, Massachusetts vendor behind the ShareFile managed file-transfer platform — took the unusual step of telling customers to **manually power off the servers hosting their Storage Zone Controllers** after identifying what it called a \"credible external security threat.\" The directive became public when a customer posted the emailed instruction to Reddit's r/sysadmin community, and it was quickly corroborated by Progress's own status page, which soon listed Storage Zone Controller customers as \"not operational\" while the company investigated.\n\nThe warning applies specifically to the **Storage Zones Controller**, the self-hosted Windows component that lets organisations keep files on their own infrastructure while still using ShareFile's cloud to share and manage them; standard cloud-only ShareFile accounts are not affected. Progress stressed that disabling access through the ShareFile cloud alone was insufficient — customers were told they \"must manually shut down the server hosting your Storage Zone Controllers,\" framing the shutdown as \"a critical additional step to ensure the safety of your data.\" As of the initial disclosures the company said it had **no indication of unauthorised access** to any ShareFile account or data, and it did not name the threat, disclose whether a zero-day was involved, or attribute the activity to any actor.\n\n## A component with a fresh history of critical flaws\n\nThe emergency directive lands only months after two critical pre-authentication vulnerabilities were disclosed in the very same component. In February 2026 Progress confirmed **CVE-2026-2699**, an authentication-bypass flaw carrying a maximum-severity **CVSS 9.8**, paired with **CVE-2026-2701**, a remote-code-execution issue rated 9.1. Chained together, the bugs let an unauthenticated attacker reach restricted configuration pages and upload a malicious ASPX webshell for full remote code execution. On **2 April 2026**, watchTowr Labs published a working proof-of-concept exploit chain, and internet scans at the time counted anywhere from several hundred exposed instances to nearly 30,000 visible Storage Zones Controllers worldwide, with the United States and Germany the most heavily represented.\n\n## Why it matters\n\nShareFile sits in the same category of internet-facing managed file-transfer software — alongside MOVEit, GoAnywhere and Accellion — that has repeatedly been mass-exploited to steal data at scale, and the Storage Zones Controller lineage carries its own precedent: in 2023, while the product still belonged to Citrix, attackers actively exploited an unauthenticated flaw (CVE-2023-24489) in the same controller. Progress's decision to instruct customers to pull the servers entirely, rather than simply apply a patch, signals a threat serious enough that no fix was yet available to rely on. Until Progress publishes further detail, administrators running self-hosted Storage Zone Controllers face an unwelcome choice between prolonged downtime and exposure to a threat the vendor has judged credible but has not yet described.",
+      "timeline": [
+        {
+          "date": "2026-02-18",
+          "event": "Progress confirms CVE-2026-2699, a critical authentication-bypass flaw (CVSS 9.8) in the ShareFile Storage Zones Controller, alongside the CVE-2026-2701 remote-code-execution issue."
+        },
+        {
+          "date": "2026-04-02",
+          "event": "watchTowr Labs publishes a full pre-authentication remote-code-execution exploit chain and proof-of-concept for the two flaws."
+        },
+        {
+          "date": "2026-07-10",
+          "event": "A customer posts to Reddit's r/sysadmin an emailed Progress directive instructing ShareFile customers to manually shut down the Windows servers hosting their Storage Zone Controllers over a 'credible external security threat'."
+        },
+        {
+          "date": "2026-07-12",
+          "event": "Progress lists Storage Zone Controller customers as 'not operational' on its status page and describes the incident as under investigation."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Progress ordonne aux clients de ShareFile d'éteindre leurs Storage Zone Controllers face à une « menace de sécurité externe crédible »",
+      "summary": "Progress Software a demandé aux clients de ShareFile d'éteindre manuellement leurs Storage Zone Controllers auto-hébergés après avoir identifié une menace de sécurité externe crédible visant le produit de partage de fichiers, faisant écho aux failles critiques de préauthentification récemment divulguées dans ce même composant.",
+      "body": "Le **10 juillet 2026**, **Progress Software** — l'éditeur basé à Burlington, dans le Massachusetts, à l'origine de la plateforme de transfert de fichiers managé ShareFile — a pris la mesure inhabituelle de demander à ses clients d'**éteindre manuellement les serveurs hébergeant leurs Storage Zone Controllers** après avoir identifié ce qu'il a qualifié de « menace de sécurité externe crédible ». La consigne est devenue publique lorsqu'un client a publié le courriel reçu sur la communauté r/sysadmin de Reddit, avant d'être corroborée par la propre page d'état de Progress, qui a rapidement présenté les clients Storage Zone Controller comme « non opérationnels » pendant que l'entreprise enquêtait.\n\nL'avertissement concerne spécifiquement le **Storage Zones Controller**, le composant Windows auto-hébergé qui permet aux organisations de conserver leurs fichiers sur leur propre infrastructure tout en utilisant le cloud de ShareFile pour les partager et les gérer ; les comptes ShareFile purement cloud ne sont pas touchés. Progress a insisté sur le fait que désactiver l'accès via le cloud ShareFile ne suffisait pas — les clients ont été priés de « procéder manuellement à l'arrêt du serveur hébergeant vos Storage Zone Controllers », l'entreprise présentant cet arrêt comme « une étape supplémentaire essentielle pour garantir la sécurité de vos données ». Au moment des premières communications, l'entreprise affirmait n'avoir **aucun indice d'accès non autorisé** à un compte ou à des données ShareFile, et elle n'a ni nommé la menace, ni précisé si une faille zero-day était en cause, ni attribué l'activité à un quelconque acteur.\n\n## Un composant au passé récent de failles critiques\n\nCette directive d'urgence survient quelques mois seulement après la divulgation de deux vulnérabilités critiques de préauthentification dans ce même composant. En février 2026, Progress avait confirmé la **CVE-2026-2699**, une faille de contournement d'authentification atteignant le score maximal de **CVSS 9.8**, associée à la **CVE-2026-2701**, une faille d'exécution de code à distance notée 9.1. Enchaînées, ces failles permettaient à un attaquant non authentifié d'atteindre des pages de configuration protégées et d'y téléverser un webshell ASPX malveillant afin d'obtenir une exécution de code à distance complète. Le **2 avril 2026**, watchTowr Labs a publié une preuve de concept fonctionnelle, et les analyses d'Internet menées à l'époque recensaient de plusieurs centaines à près de 30 000 Storage Zones Controllers exposés dans le monde, les États-Unis et l'Allemagne étant les plus représentés.\n\n## Pourquoi c'est important\n\nShareFile appartient à la même catégorie de logiciels de transfert de fichiers managé exposés sur Internet — aux côtés de MOVEit, GoAnywhere et Accellion — qui ont été exploités en masse à plusieurs reprises pour dérober des données à grande échelle, et la lignée du Storage Zones Controller a son propre précédent : en 2023, alors que le produit appartenait encore à Citrix, des attaquants ont activement exploité une faille non authentifiée (CVE-2023-24489) dans ce même contrôleur. La décision de Progress d'inviter ses clients à débrancher entièrement les serveurs, plutôt que de simplement appliquer un correctif, témoigne d'une menace jugée assez sérieuse pour qu'aucun correctif fiable ne soit encore disponible. Tant que Progress n'aura pas publié davantage de détails, les administrateurs exploitant des Storage Zone Controllers auto-hébergés font face à un choix ingrat entre une interruption prolongée et l'exposition à une menace que l'éditeur juge crédible mais qu'il n'a pas encore décrite.",
+      "timeline": [
+        {
+          "date": "2026-02-18",
+          "event": "Progress confirme la CVE-2026-2699, une faille critique de contournement d'authentification (CVSS 9.8) dans le ShareFile Storage Zones Controller, aux côtés de la CVE-2026-2701 permettant l'exécution de code à distance."
+        },
+        {
+          "date": "2026-04-02",
+          "event": "watchTowr Labs publie une chaîne d'exploitation complète en exécution de code à distance non authentifiée ainsi qu'une preuve de concept pour les deux failles."
+        },
+        {
+          "date": "2026-07-10",
+          "event": "Un client publie sur le subreddit r/sysadmin un courriel de Progress demandant aux clients de ShareFile d'éteindre manuellement les serveurs Windows hébergeant leurs Storage Zone Controllers en raison d'une « menace de sécurité externe crédible »."
+        },
+        {
+          "date": "2026-07-12",
+          "event": "Progress indique sur sa page d'état que les clients Storage Zone Controller sont « non opérationnels » et décrit l'incident comme faisant l'objet d'une enquête."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-07-10T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:21.255Z",
+  "updatedAt": "2026-11-30T21:00:57.154Z"
 }

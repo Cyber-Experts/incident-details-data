@@ -1,140 +1,95 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00708",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00708",
   "state": "published",
-  "lang": "en",
-  "title": "Weverse payment API data leak (422,584 accounts)",
-  "summary": "HYBE's fan platform Weverse disclosed that a vulnerability in an externally exposed payment API leaked purchase, payment and refund records tied to 422,584 accounts, after South Korea's KISA alerted the company to the flaw.",
-  "dates": {
-    "disclosed": "2026-09-06",
-    "occurred": "2026-09-03",
-    "confirmed": null,
-    "published": "2026-09-06T12:00:00.000Z",
-    "updated": "2026-11-30T21:01:00.441Z"
+  "source": {
+    "key": "cb:weverse-2026-09-06",
+    "hash": "a2b49b6c1f4ab6cc54e8e1e14e9f8c9a01b4add8af6f809f491eb9e780397b69"
   },
-  "claim": null,
+  "disclosedOn": "2026-09-06",
+  "occurredOn": "2026-09-03",
   "classification": {
-    "vector": "unknown",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "unknown",
+    "impact": "data-theft",
     "responseStatus": "contained"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.9,
-    "base": 1.9,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 1.4,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:H/PS:1/OB:L/OS:U/SB:N/SS:0/H:P-PRI1/AS:C/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-03441",
-    "name": "Weverse Company",
-    "slug": "weverse-company",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "KR"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "tags": [
+    "data-leak",
+    "api",
+    "k-pop",
+    "south-korea",
+    "weverse",
+    "hybe"
+  ],
+  "figures": {
     "recordsAffected": 422584,
-    "peopleAffected": 422584,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "peopleAffected": 422584
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:H/PS:1/OB:L/OS:U/SB:N/SS:0/H:P-PRI1",
+  "victim": {
+    "name": "Weverse Company"
+  },
+  "parties": [
     {
-      "date": "2026-09-03",
-      "event": "The Korea Internet & Security Agency (KISA) notifies Weverse of a vulnerability reported by an external party."
-    },
-    {
-      "date": "2026-09-04",
-      "event": "Weverse files a breach report with KISA."
-    },
-    {
-      "date": "2026-09-06",
-      "event": "Weverse Company president Zooil Yang publicly discloses the incident and apologizes to users."
+      "role": "victim",
+      "ref": "ORG-03441",
+      "name": "Weverse Company"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "weverse-2026-09-06"
+  },
   "references": [
     "https://www.musicbusinessworldwide.com/hybes-weverse-confirms-data-leak-affecting-422584-accounts-including-payment-and-refund-details/",
     "https://www.soompi.com/article/1868468wpp/weverse-notifies-users-of-data-leak",
     "https://www.digitalmusicnews.com/2026/09/08/weverse-data-breach-2026/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "weverse-2026-09-06"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Weverse payment API data leak (422,584 accounts)",
+      "summary": "HYBE's fan platform Weverse disclosed that a vulnerability in an externally exposed payment API leaked purchase, payment and refund records tied to 422,584 accounts, after South Korea's KISA alerted the company to the flaw.",
+      "body": "On **6 September 2026**, **Weverse Company**, the HYBE subsidiary that runs the Weverse fan community and shopping platform used by K-pop fans worldwide, disclosed a data leak affecting **422,584 accounts**. Company president **Zooil Yang** issued a formal apology to users.\n\nThe problem came to light on **3 September**, when the **Korea Internet & Security Agency (KISA)** informed Weverse of a security vulnerability in the service that had been reported by an outside party. Weverse filed a breach report with KISA the next day and investigated with external security experts. The flaw sat in payment-related APIs that exposed internal user identifiers and transaction details.\n\n## What was exposed\n\nThe leaked fields were internal user identification numbers, purchase type, payment method and payment gateway name, currency, purchase and cancellation amounts, purchase dates and times, purchase status and refund dates. Weverse said names, contact details and card numbers were not part of the exposed data. The company tightened API access controls, removed internal identifiers from its payment APIs, notified affected customers individually and pledged to review all of its externally exposed APIs.\n\n## Context\n\nIt was the second data incident at Weverse in 2026, after an employee leaked personal information in January. It also followed a year of large South Korean consumer-platform breaches, including the compromise of 39.54 million accounts at streaming service Tving in June, which has kept regulators focused on the security of APIs behind popular apps.",
+      "timeline": [
+        {
+          "date": "2026-09-03",
+          "event": "The Korea Internet & Security Agency (KISA) notifies Weverse of a vulnerability reported by an external party."
+        },
+        {
+          "date": "2026-09-04",
+          "event": "Weverse files a breach report with KISA."
+        },
+        {
+          "date": "2026-09-06",
+          "event": "Weverse Company president Zooil Yang publicly discloses the incident and apologizes to users."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Fuite de données via l'API de paiement de Weverse (422 584 comptes)",
+      "summary": "La plateforme de fans de HYBE, Weverse, a révélé qu'une vulnérabilité d'une API de paiement exposée sur Internet avait divulgué des données d'achats, de paiements et de remboursements liées à 422 584 comptes, après une alerte de l'agence sud-coréenne KISA.",
+      "body": "Le **6 septembre 2026**, **Weverse Company**, filiale de HYBE qui exploite la communauté de fans et la plateforme d'achat Weverse utilisées par les fans de K-pop du monde entier, a révélé une fuite de données touchant **422 584 comptes**. Le président de l'entreprise, **Zooil Yang**, a présenté des excuses officielles aux utilisateurs.\n\nLe problème est apparu le **3 septembre**, lorsque la **Korea Internet & Security Agency (KISA)** a informé Weverse d'une vulnérabilité du service signalée par un tiers. Weverse a déposé une déclaration de violation auprès de la KISA le lendemain et a enquêté avec des experts en sécurité externes. La faille se trouvait dans des API liées aux paiements qui exposaient des identifiants internes d'utilisateurs et des détails de transactions.\n\n## Données exposées\n\nLes champs divulgués comprenaient les numéros d'identification internes des utilisateurs, le type d'achat, le moyen de paiement et le nom de la passerelle de paiement, la devise, les montants d'achat et d'annulation, les dates et heures d'achat, le statut des achats et les dates de remboursement. Weverse a précisé que les noms, coordonnées et numéros de carte ne figuraient pas parmi les données exposées. L'entreprise a renforcé le contrôle d'accès à ses API, retiré les identifiants internes de ses API de paiement, notifié individuellement les clients concernés et s'est engagée à examiner l'ensemble de ses API exposées à l'extérieur.\n\n## Contexte\n\nIl s'agit du deuxième incident de données chez Weverse en 2026, après la divulgation d'informations personnelles par un employé en janvier. Il fait aussi suite à une année marquée par d'importantes violations de plateformes grand public en Corée du Sud, dont la compromission de 39,54 millions de comptes du service de streaming Tving en juin, ce qui maintient l'attention des régulateurs sur la sécurité des API qui sous-tendent les applications populaires.",
+      "timeline": [
+        {
+          "date": "2026-09-03",
+          "event": "La Korea Internet & Security Agency (KISA) informe Weverse d'une vulnérabilité signalée par un tiers."
+        },
+        {
+          "date": "2026-09-04",
+          "event": "Weverse dépose une déclaration de violation auprès de la KISA."
+        },
+        {
+          "date": "2026-09-06",
+          "event": "Le président de Weverse Company, Zooil Yang, révèle publiquement l'incident et présente ses excuses aux utilisateurs."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-09-06T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:22.825Z",
+  "updatedAt": "2026-11-30T21:01:00.441Z"
 }

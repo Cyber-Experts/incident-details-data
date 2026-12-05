@@ -1,138 +1,99 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00769",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00769",
   "state": "published",
-  "lang": "en",
-  "title": "ConnectWise shuts down Cloud Backup after attackers hijack its Microsoft 365 app identity",
-  "summary": "ConnectWise disabled its Cloud Backup service after a compromised credential let attackers authenticate as the application itself and sign in to at least 173 customer Microsoft 365 tenants.",
-  "dates": {
-    "disclosed": "2026-10-17",
-    "occurred": "2026-10-14",
-    "confirmed": null,
-    "published": "2026-10-17T12:00:00.000Z",
-    "updated": "2026-11-30T21:01:02.878Z"
+  "source": {
+    "key": "cb:connectwise-cloud-backup-2026-10-17",
+    "hash": "6fc5216e66209acf7dd7dd01940624b48ee97413e4f5f5738b5a62b8ac8810bf"
   },
-  "claim": null,
+  "disclosedOn": "2026-10-17",
+  "occurredOn": "2026-10-14",
   "classification": {
-    "vector": "supply-chain",
-    "impact": "unknown",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "vector": "supply-chain",
     "responseStatus": "ongoing"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.4,
-    "base": 1.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 1.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:V/OS:1/SB:N/SS:0/H:O-FUN1/AS:R/AC:U"
-  },
-  "harm": {
-    "data": null,
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": true,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "technology",
+    "supply-chain",
+    "msp",
+    "connectwise",
+    "skykick",
+    "microsoft-365",
+    "cloud-backup",
+    "oauth-application",
+    "united-states"
+  ],
+  "rated": "PB:U/PS:U/OB:V/OS:1/SB:N/SS:0/H:O-FUN1",
   "victim": {
-    "id": "ORG-03501",
     "name": "ConnectWise",
-    "slug": "connectwise",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 27.9506,
+      "lng": -82.4572,
+      "city": "Tampa"
+    }
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "parties": [
     {
-      "date": "2026-10-14",
-      "event": "A compromised Cloud Backup credential begins pulling Microsoft Graph tokens from customer tenants, according to incident responder Huntress."
-    },
-    {
-      "date": "2026-10-15",
-      "event": "Microsoft confirms unauthorized authentication attempts from a single IP address tied to the activity."
-    },
-    {
-      "date": "2026-10-17",
-      "event": "ConnectWise disables seven application identities, revokes certificates, invalidates shared Cloud Backup credentials, and shuts off Cloud Backup access for partners and customers."
+      "role": "victim",
+      "ref": "ORG-03501",
+      "name": "ConnectWise"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "connectwise-cloud-backup-2026-10-17"
+  },
   "references": [
     "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-365-tenants-via-connectwise-supply-chain-attack/",
     "https://thehackernews.com/2026/10/hackers-use-compromised-connectwise.html",
     "https://www.huntress.com/blog/vendor-credential-enables-unauthorized-access"
   ],
-  "crosswalk": {
-    "cyberbreaches": "connectwise-cloud-backup-2026-10-17"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "ConnectWise shuts down Cloud Backup after attackers hijack its Microsoft 365 app identity",
+      "summary": "ConnectWise disabled its Cloud Backup service after a compromised credential let attackers authenticate as the application itself and sign in to at least 173 customer Microsoft 365 tenants.",
+      "body": "On **17 October 2026**, **ConnectWise** — the Tampa, Florida software vendor whose tools are widely used by managed service providers (MSPs) — shut off customer access to its **Cloud Backup** service (formerly SkyKick Cloud Backup) after confirming that attackers had hijacked the application's identity inside Microsoft 365 and used it to sign in to customer tenants. Because the intruder authenticated **as the application itself**, rather than as a user, multi-factor authentication and Conditional Access policies did not apply, and the activity bypassed the usual login protections.\n\nIncident responder **Huntress**, which first raised the alarm, reported that a compromised Microsoft 365 API credential tied to the Cloud Backup application was used to request Microsoft Graph tokens against customer environments beginning on or around **14 October**, with sign-ins observed from a hosting-provider IP address that **Microsoft** confirmed on 15 October. As of 17 October, at least **173 Microsoft 365 partner and customer tenants** had confirmed unauthorized sign-ins — up from 162 the day before — and Huntress warned that the stolen credential works against every tenant where the app had been granted consent, so the true exposure could be larger.\n\n## Containment\n\nConnectWise said it **disabled seven application identities**, revoked the certificates used for the affected application connections, invalidated shared Cloud Backup credentials, and then took Cloud Backup offline for partners and customers while it investigated. A related Cloud Management for Microsoft Teams application was also flagged in the response. The company said it had **no evidence that partner backup archives had been accessed** and that the existing backup data was not affected, but it could not rule out other unauthorized activity inside live tenants.\n\n## A supply-chain exposure\n\nThe incident is a textbook third-party supply-chain exposure: a single trusted integration, consented into hundreds of downstream Microsoft 365 tenants, became a skeleton key once its credential was compromised. As of ConnectWise's disclosure, no threat actor had been publicly identified and the company had not explained how the credential was stolen. Huntress advised administrators to check the Microsoft Entra admin center for the Cloud Backup application (ID `506e08f9-6e9a-4da4-942b-a099a03644ae`) or \"SkyKick\" under enterprise applications, and to review sign-in logs for anomalous app-only authentication.",
+      "timeline": [
+        {
+          "date": "2026-10-14",
+          "event": "A compromised Cloud Backup credential begins pulling Microsoft Graph tokens from customer tenants, according to incident responder Huntress."
+        },
+        {
+          "date": "2026-10-15",
+          "event": "Microsoft confirms unauthorized authentication attempts from a single IP address tied to the activity."
+        },
+        {
+          "date": "2026-10-17",
+          "event": "ConnectWise disables seven application identities, revokes certificates, invalidates shared Cloud Backup credentials, and shuts off Cloud Backup access for partners and customers."
+        }
+      ]
+    },
+    "fr": {
+      "title": "ConnectWise coupe son service Cloud Backup après le détournement de l'identité de son application Microsoft 365",
+      "summary": "ConnectWise a désactivé son service Cloud Backup après qu'un identifiant compromis a permis à des attaquants de s'authentifier en tant que l'application elle-même et de se connecter à au moins 173 locataires Microsoft 365 clients.",
+      "body": "Le **17 octobre 2026**, **ConnectWise** — l'éditeur de logiciels de Tampa, en Floride, dont les outils sont largement utilisés par les prestataires de services managés (MSP) — a coupé l'accès client à son service **Cloud Backup** (anciennement SkyKick Cloud Backup) après avoir confirmé que des attaquants avaient détourné l'identité de l'application au sein de Microsoft 365 et s'en étaient servis pour se connecter à des locataires clients. Comme l'intrus s'authentifiait **en tant que l'application elle-même**, et non en tant qu'utilisateur, l'authentification multifacteur et les politiques d'accès conditionnel ne s'appliquaient pas, et l'activité contournait les protections de connexion habituelles.\n\nL'intervenant en réponse à incident **Huntress**, qui a donné l'alerte le premier, a indiqué qu'un identifiant d'API Microsoft 365 compromis, lié à l'application Cloud Backup, avait été utilisé pour demander des jetons Microsoft Graph dans les environnements clients à partir du **14 octobre** environ, avec des connexions observées depuis une adresse IP d'hébergeur que **Microsoft** a confirmée le 15 octobre. Au 17 octobre, au moins **173 locataires Microsoft 365 partenaires et clients** présentaient des connexions non autorisées confirmées — contre 162 la veille — et Huntress a averti que l'identifiant dérobé fonctionne contre tout locataire ayant consenti à l'application, de sorte que l'exposition réelle pourrait être plus vaste.\n\n## Confinement\n\nConnectWise a déclaré avoir **désactivé sept identités d'application**, révoqué les certificats utilisés pour les connexions de l'application concernée, invalidé les identifiants Cloud Backup partagés, puis mis Cloud Backup hors ligne pour les partenaires et les clients le temps de l'enquête. Une application connexe, Cloud Management for Microsoft Teams, a également été signalée dans le cadre de la réponse. L'entreprise a indiqué n'avoir **aucune preuve d'un accès aux archives de sauvegarde des partenaires** et que les données de sauvegarde existantes n'étaient pas affectées, sans pouvoir toutefois exclure d'autres activités non autorisées au sein des locataires actifs.\n\n## Une exposition de la chaîne d'approvisionnement\n\nL'incident est un cas d'école d'exposition liée à la chaîne d'approvisionnement d'un tiers : une seule intégration de confiance, autorisée dans des centaines de locataires Microsoft 365 en aval, est devenue un passe-partout dès lors que son identifiant a été compromis. Au moment de la divulgation par ConnectWise, aucun acteur malveillant n'avait été publiquement identifié et l'entreprise n'avait pas expliqué comment l'identifiant avait été dérobé. Huntress a conseillé aux administrateurs de rechercher, dans le centre d'administration Microsoft Entra, l'application Cloud Backup (ID `506e08f9-6e9a-4da4-942b-a099a03644ae`) ou « SkyKick » parmi les applications d'entreprise, et d'examiner les journaux de connexion à la recherche d'authentifications anormales de type application seule.",
+      "timeline": [
+        {
+          "date": "2026-10-14",
+          "event": "Un identifiant Cloud Backup compromis commence à récupérer des jetons Microsoft Graph depuis des locataires clients, selon l'intervenant en réponse à incident Huntress."
+        },
+        {
+          "date": "2026-10-15",
+          "event": "Microsoft confirme des tentatives d'authentification non autorisées depuis une seule adresse IP liée à l'activité."
+        },
+        {
+          "date": "2026-10-17",
+          "event": "ConnectWise désactive sept identités d'application, révoque des certificats, invalide les identifiants Cloud Backup partagés et coupe l'accès à Cloud Backup pour les partenaires et les clients."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-10-17T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:25.051Z",
+  "updatedAt": "2026-11-30T21:01:02.878Z"
 }

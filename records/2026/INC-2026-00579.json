@@ -1,129 +1,63 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00579",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00579",
   "state": "published",
-  "lang": "en",
-  "title": "Max-severity Ivanti Sentry flaw exploited for root code execution (CVE-2026-10520)",
-  "summary": "Ivanti patched a maximum-severity unauthenticated command-injection flaw in its Sentry mobile gateway that gives attackers root-level remote code execution, and within days real-world exploitation followed a public proof-of-concept, prompting CISA to add it to its Known Exploited Vulnerabilities catalog.",
-  "dates": {
-    "disclosed": "2026-06-10",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2026-06-10T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:55.052Z"
+  "source": {
+    "key": "cb:ivanti-sentry-cve-2026-10520-2026-06-10",
+    "hash": "313abd8a17cab4a7a671840a06b118e92ca99cc772e01ea3257f42fea1368baa"
   },
-  "claim": null,
+  "disclosedOn": "2026-06-10",
   "classification": {
-    "vector": "vulnerability-exploit",
-    "impact": "unknown",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "vector": "vulnerability-exploit",
     "responseStatus": "ongoing"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.3,
-    "base": 1.4,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 1.4,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "SEC",
-        "severity": 2
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:U/OS:2/SB:U/SS:U/H:O-SEC2/AS:R/AC:U"
-  },
-  "harm": {
-    "data": null,
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "vulnerability-exploit",
+    "command-injection",
+    "ivanti",
+    "sentry",
+    "cisa-kev",
+    "remote-code-execution"
+  ],
+  "rated": "PB:U/PS:U/OB:U/OS:2/SB:U/SS:U/H:O-SEC2",
   "victim": {
-    "id": "ORG-03314",
     "name": "Ivanti Sentry",
-    "slug": "ivanti-sentry",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 40.5622,
+      "lng": -111.9297,
+      "city": "South Jordan, Utah, USA"
+    }
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [
+  "parties": [
     {
+      "role": "victim",
+      "ref": "ORG-03314",
+      "name": "Ivanti Sentry"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/ivanti-sentry",
       "name": "Ivanti Sentry",
-      "slug": "ivanti-sentry"
+      "enriched": true
     }
   ],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [
-    "CVE-2026-10520",
-    "CVE-2026-10523"
-  ],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "cves": [
     {
-      "date": "2026-06-10",
-      "event": "Ivanti publishes advisories for CVE-2026-10520 (CVSS 10.0) and CVE-2026-10523 (CVSS 9.9) and releases fixed Sentry builds; it states it is not aware of active exploitation at disclosure."
+      "id": "CVE-2026-10520"
     },
     {
-      "date": "2026-06-11",
-      "event": "CISA adds CVE-2026-10520 to its Known Exploited Vulnerabilities catalog and orders federal agencies to patch by 14 June; Shadowserver reports backdoored gateways after public exploit code appears."
-    },
-    {
-      "date": "2026-06-14",
-      "event": "Deadline for U.S. federal civilian agencies to patch or mitigate under Binding Operational Directive 26-04."
+      "id": "CVE-2026-10523"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "ivanti-sentry-cve-2026-10520-2026-06-10"
+  },
   "references": [
     "https://www.bleepingcomputer.com/news/security/new-max-severity-ivanti-sentry-flaw-allows-code-execution-as-root/",
     "https://www.helpnetsecurity.com/2026/06/10/ivanti-sentry-cve-2026-10520-cve-2026-10523/",
@@ -132,18 +66,47 @@
     "https://securityaffairs.com/193557/security/u-s-cisa-adds-ivanti-sentry-flaw-to-its-known-exploited-vulnerabilities-catalog-and-urges-patching-by-june-14.html",
     "https://www.bleepingcomputer.com/news/security/cisa-gives-feds-3-days-to-patch-ivanti-flaw-exploited-in-attacks/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "ivanti-sentry-cve-2026-10520-2026-06-10"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Max-severity Ivanti Sentry flaw exploited for root code execution (CVE-2026-10520)",
+      "summary": "Ivanti patched a maximum-severity unauthenticated command-injection flaw in its Sentry mobile gateway that gives attackers root-level remote code execution, and within days real-world exploitation followed a public proof-of-concept, prompting CISA to add it to its Known Exploited Vulnerabilities catalog.",
+      "body": "On **10 June 2026**, **Ivanti** — the Utah-based enterprise IT and security vendor — disclosed and patched a pair of critical vulnerabilities in **Ivanti Sentry**, the gateway appliance (formerly MobileIron Sentry) that brokers access between mobile devices and corporate back-end systems. The headline flaw, **CVE-2026-10520**, carries the maximum **CVSS score of 10.0**: an unauthenticated, remote attacker can execute arbitrary operating-system commands as **root**.\n\n## What happened\n\nCVE-2026-10520 is an OS command-injection bug in the `ConfigServiceController` class of the Sentry web application. Researchers traced it to the unauthenticated endpoint `/mics/api/v2/sentry/mics-config/handleMessage`, which parses an attacker-supplied `message` parameter as an internal configuration command and ultimately runs it as root. A companion flaw, **CVE-2026-10523** (CVSS 9.9), is an authentication bypass that lets an attacker create arbitrary administrative accounts on the appliance. Both affect Sentry 10.5.1, 10.6.1, 10.7.0 and earlier, and are fixed in **10.5.2, 10.6.2 and 10.7.1**.\n\nIvanti said it was not aware of active exploitation at the time of disclosure, but real-world attacks followed quickly once public exploit code circulated. The **Shadowserver Foundation** reported a surge in exploitation attempts and backdoored gateways exposed on the internet, and on **11 June** **CISA** added CVE-2026-10520 to its Known Exploited Vulnerabilities catalog, ordering federal civilian agencies to patch within three days — by **14 June 2026** — under Binding Operational Directive 26-04.\n\n## Why it matters\n\nSentry sits at the network edge, terminating connections from managed mobile devices, so an unauthenticated path to root on the appliance hands an attacker a beachhead with deep visibility into an organisation's mobility and identity infrastructure. Ivanti's edge products have been a recurring target, and this episode follows the now-familiar pattern in which a patched-but-trivially-exploitable bug is weaponised within hours of a public proof-of-concept — leaving defenders who delay measured not in weeks but in days.",
+      "timeline": [
+        {
+          "date": "2026-06-10",
+          "event": "Ivanti publishes advisories for CVE-2026-10520 (CVSS 10.0) and CVE-2026-10523 (CVSS 9.9) and releases fixed Sentry builds; it states it is not aware of active exploitation at disclosure."
+        },
+        {
+          "date": "2026-06-11",
+          "event": "CISA adds CVE-2026-10520 to its Known Exploited Vulnerabilities catalog and orders federal agencies to patch by 14 June; Shadowserver reports backdoored gateways after public exploit code appears."
+        },
+        {
+          "date": "2026-06-14",
+          "event": "Deadline for U.S. federal civilian agencies to patch or mitigate under Binding Operational Directive 26-04."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Faille de gravité maximale dans Ivanti Sentry exploitée pour exécuter du code en root (CVE-2026-10520)",
+      "summary": "Ivanti a corrigé une faille d'injection de commandes sans authentification de gravité maximale dans sa passerelle mobile Sentry, permettant aux attaquants une exécution de code à distance avec les privilèges root ; quelques jours plus tard, l'exploitation réelle a suivi la publication d'une preuve de concept, conduisant la CISA à l'ajouter à son catalogue des vulnérabilités activement exploitées.",
+      "body": "Le **10 juin 2026**, **Ivanti** — l'éditeur américain (Utah) de solutions informatiques et de sécurité d'entreprise — a divulgué et corrigé une paire de vulnérabilités critiques dans **Ivanti Sentry**, la passerelle (anciennement MobileIron Sentry) qui assure l'accès entre les appareils mobiles et les systèmes internes de l'entreprise. La faille principale, **CVE-2026-10520**, atteint le **score CVSS maximal de 10,0** : un attaquant distant et non authentifié peut exécuter des commandes système arbitraires en tant que **root**.\n\n## Ce qui s'est passé\n\nCVE-2026-10520 est une faille d'injection de commandes système dans la classe `ConfigServiceController` de l'application web de Sentry. Les chercheurs l'ont reliée au point d'accès non authentifié `/mics/api/v2/sentry/mics-config/handleMessage`, qui interprète un paramètre `message` fourni par l'attaquant comme une commande de configuration interne et finit par l'exécuter en root. Une faille associée, **CVE-2026-10523** (CVSS 9,9), est un contournement d'authentification permettant à un attaquant de créer des comptes administrateurs arbitraires sur l'appliance. Toutes deux affectent Sentry 10.5.1, 10.6.1, 10.7.0 et versions antérieures, et sont corrigées dans les versions **10.5.2, 10.6.2 et 10.7.1**.\n\nIvanti a indiqué ne pas avoir connaissance d'exploitation active au moment de la divulgation, mais des attaques réelles ont rapidement suivi la circulation d'un code d'exploitation public. La **Shadowserver Foundation** a signalé une montée des tentatives d'exploitation et des passerelles compromises exposées sur Internet, et le **11 juin**, la **CISA** a ajouté CVE-2026-10520 à son catalogue des vulnérabilités activement exploitées, ordonnant aux agences civiles fédérales de corriger sous trois jours — avant le **14 juin 2026** — au titre de la directive opérationnelle contraignante 26-04.\n\n## Pourquoi c'est important\n\nSentry se trouve en bordure de réseau, où elle termine les connexions des appareils mobiles gérés ; un accès non authentifié à root sur l'appliance offre donc à un attaquant une tête de pont dotée d'une visibilité profonde sur l'infrastructure de mobilité et d'identité d'une organisation. Les produits de périphérie d'Ivanti sont une cible récurrente, et cet épisode reproduit le schéma désormais familier où un bogue corrigé mais trivialement exploitable est militarisé quelques heures après la publication d'une preuve de concept — réduisant à des jours, et non plus des semaines, le délai laissé aux défenseurs qui tardent.",
+      "timeline": [
+        {
+          "date": "2026-06-10",
+          "event": "Ivanti publie des avis pour CVE-2026-10520 (CVSS 10.0) et CVE-2026-10523 (CVSS 9.9) et diffuse des versions corrigées de Sentry ; l'éditeur indique ne pas avoir connaissance d'exploitation active au moment de la divulgation."
+        },
+        {
+          "date": "2026-06-11",
+          "event": "La CISA ajoute CVE-2026-10520 à son catalogue des vulnérabilités activement exploitées et ordonne aux agences fédérales de corriger avant le 14 juin ; Shadowserver signale des passerelles compromises après l'apparition de code d'exploitation public."
+        },
+        {
+          "date": "2026-06-14",
+          "event": "Date limite pour les agences civiles fédérales américaines pour appliquer le correctif ou les mesures d'atténuation, au titre de la directive opérationnelle contraignante 26-04."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-06-10T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:20.533Z",
+  "updatedAt": "2026-11-30T21:00:55.052Z"
 }

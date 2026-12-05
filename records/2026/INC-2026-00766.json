@@ -1,139 +1,94 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00766",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00766",
   "state": "published",
-  "lang": "en",
-  "title": "Nikkei discloses breach of development system exposing 1.83 million records",
-  "summary": "Japanese media group Nikkei said attackers used stolen credentials to reach a cloud-based development system, exposing about 1.83 million personal records in the company's third disclosed incident in a month.",
-  "dates": {
-    "disclosed": "2026-10-16",
-    "occurred": "2026-10-07",
-    "confirmed": null,
-    "published": "2026-10-16T12:00:00.000Z",
-    "updated": "2026-11-30T21:01:02.732Z"
+  "source": {
+    "key": "cb:nikkei-2026-10-16",
+    "hash": "e6d333b2cb3fde08e984c7a1cebf6fd10a7fb052bb9802acddfa31f71e547cea"
   },
-  "claim": null,
+  "disclosedOn": "2026-10-16",
+  "occurredOn": "2026-10-07",
   "classification": {
-    "vector": "credential-abuse",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "impact": "data-theft",
+    "vector": "credential-abuse",
     "responseStatus": "contained"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.7,
-    "base": 1.9,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 1.4,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:H/PS:1/OB:L/OS:U/SB:N/SS:0/H:P-PRI1/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "credentials",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-03498",
-    "name": "Nikkei",
-    "slug": "nikkei",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "JP"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": 1830000,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2026-10-07",
-      "event": "Attackers use stolen credentials to access a cloud-based development system in the early morning."
-    },
-    {
-      "date": "2026-10-11",
-      "event": "Nikkei notifies Japan's Personal Information Protection Commission."
-    },
-    {
-      "date": "2026-10-16",
-      "event": "Nikkei publicly discloses the breach, estimating about 1.83 million affected records."
-    }
+  "sectors": [
+    "information"
   ],
-  "references": [
-    "https://www.bleepingcomputer.com/news/security/nikkei-discloses-third-data-breach-in-a-month-18m-records-exposed/",
-    "https://www.nippon.com/en/news/yjj2026101600745/"
+  "countries": [
+    "JP"
+  ],
+  "tags": [
+    "media",
+    "data-breach",
+    "nikkei",
+    "stolen-credentials",
+    "cloud",
+    "japan"
+  ],
+  "figures": {
+    "recordsAffected": 1830000
+  },
+  "rated": "PB:H/PS:1/OB:L/OS:U/SB:N/SS:0/H:P-PRI1",
+  "victim": {
+    "name": "Nikkei"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-03498",
+      "name": "Nikkei"
+    }
   ],
   "crosswalk": {
     "cyberbreaches": "nikkei-2026-10-16"
   },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "references": [
+    "https://www.bleepingcomputer.com/news/security/nikkei-discloses-third-data-breach-in-a-month-18m-records-exposed/",
+    "https://www.nippon.com/en/news/yjj2026101600745/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Nikkei discloses breach of development system exposing 1.83 million records",
+      "summary": "Japanese media group Nikkei said attackers used stolen credentials to reach a cloud-based development system, exposing about 1.83 million personal records in the company's third disclosed incident in a month.",
+      "body": "On **16 October 2026**, **Nikkei** — the Tokyo-based media group that publishes the *Nihon Keizai Shimbun* and owns the *Financial Times* — disclosed a data breach affecting roughly **1.83 million** personal records, its third publicly acknowledged security incident in about a month. The company said an unauthorised party had used stolen authentication credentials to access a cloud-based system used for development, with the intrusion dated to the early morning of **7 October 2026**. The method by which the credentials were obtained has not been determined.\n\nOf the exposed records, Nikkei estimated that about **150,000** contained at least one identifying field — a combination of names, email addresses, physical addresses, phone numbers, and dates of birth — with email addresses appearing in roughly **120,000**. The remaining **1.68 million** records held data that could not identify a person on its own. The company said no credit card information was involved and that, as of 16 October, it had found no evidence the data had been misused or published online.\n\n## Response\n\nNikkei said it revoked the compromised credentials, notified Japan's Personal Information Protection Commission on 11 October, and launched an investigation into the scope and cause of the incident. It found no signs of data tampering or service outages and said it would contact affected individuals directly. Because the affected services and registration periods have not been published, users cannot yet determine from their own history whether they are among those exposed.\n\n## A difficult month\n\nThe breach followed two earlier incidents the company disclosed in quick succession. In late July, attackers compromised an employee's Google Workspace account and accessed information belonging to employees and business partners; in September, threat actors hijacked a staff member's Microsoft 365 account and used it to send spear-phishing emails internally. Taken together, the three disclosures underscore how repeated credential compromise — rather than any single software flaw — has become the recurring entry point into the organisation.",
+      "timeline": [
+        {
+          "date": "2026-10-07",
+          "event": "Attackers use stolen credentials to access a cloud-based development system in the early morning."
+        },
+        {
+          "date": "2026-10-11",
+          "event": "Nikkei notifies Japan's Personal Information Protection Commission."
+        },
+        {
+          "date": "2026-10-16",
+          "event": "Nikkei publicly discloses the breach, estimating about 1.83 million affected records."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Nikkei révèle une intrusion dans un système de développement exposant 1,83 million d'enregistrements",
+      "summary": "Le groupe de médias japonais Nikkei a indiqué que des attaquants avaient utilisé des identifiants dérobés pour atteindre un système de développement dans le cloud, exposant environ 1,83 million d'enregistrements lors de son troisième incident divulgué en un mois.",
+      "body": "Le **16 octobre 2026**, **Nikkei** — le groupe de médias basé à Tokyo qui publie le *Nihon Keizai Shimbun* et détient le *Financial Times* — a révélé une fuite de données touchant environ **1,83 million** d'enregistrements personnels, son troisième incident de sécurité reconnu publiquement en un mois environ. L'entreprise a indiqué qu'un tiers non autorisé avait utilisé des identifiants d'authentification dérobés pour accéder à un système hébergé dans le cloud et dédié au développement, l'intrusion étant datée du petit matin du **7 octobre 2026**. La méthode par laquelle les identifiants ont été obtenus n'a pas été déterminée.\n\nParmi les enregistrements exposés, Nikkei a estimé qu'environ **150 000** contenaient au moins un champ identifiant — une combinaison de noms, d'adresses e-mail, d'adresses postales, de numéros de téléphone et de dates de naissance —, les adresses e-mail figurant dans quelque **120 000** d'entre eux. Les **1,68 million** d'enregistrements restants comportaient des données ne permettant pas à elles seules d'identifier une personne. L'entreprise a précisé qu'aucune information de carte bancaire n'était concernée et qu'au 16 octobre, elle n'avait trouvé aucune preuve d'une utilisation abusive ou d'une publication en ligne des données.\n\n## Réponse\n\nNikkei a indiqué avoir révoqué les identifiants compromis, notifié la Commission japonaise de protection des informations personnelles le 11 octobre et ouvert une enquête sur l'étendue et la cause de l'incident. L'entreprise n'a relevé aucun signe d'altération des données ni d'interruption de service et a annoncé qu'elle contacterait directement les personnes concernées. Les services affectés et les périodes d'inscription n'ayant pas été publiés, les utilisateurs ne peuvent pas encore déterminer, à partir de leur seul historique, s'ils figurent parmi les personnes exposées.\n\n## Un mois difficile\n\nCette fuite fait suite à deux incidents antérieurs que l'entreprise a divulgués coup sur coup. Fin juillet, des attaquants avaient compromis le compte Google Workspace d'un employé et accédé à des informations appartenant à des salariés et à des partenaires commerciaux ; en septembre, des acteurs malveillants avaient détourné le compte Microsoft 365 d'un collaborateur pour envoyer en interne des e-mails de harponnage. Prises ensemble, ces trois divulgations soulignent à quel point la compromission répétée d'identifiants — plutôt qu'une faille logicielle isolée — est devenue le point d'entrée récurrent dans l'organisation.",
+      "timeline": [
+        {
+          "date": "2026-10-07",
+          "event": "Des attaquants utilisent des identifiants dérobés pour accéder à un système de développement dans le cloud au petit matin."
+        },
+        {
+          "date": "2026-10-11",
+          "event": "Nikkei notifie la Commission japonaise de protection des informations personnelles."
+        },
+        {
+          "date": "2026-10-16",
+          "event": "Nikkei divulgue publiquement l'intrusion, estimant à environ 1,83 million le nombre d'enregistrements concernés."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-10-16T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:24.927Z",
+  "updatedAt": "2026-11-30T21:01:02.732Z"
 }

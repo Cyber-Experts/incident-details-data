@@ -1,231 +1,99 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2017-00601",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2017-00601",
   "state": "published",
-  "lang": "en",
-  "title": "A.P. Møller-Maersk: NotPetya takes down the shipping group's IT network worldwide",
-  "summary": "Maersk said on 27 June 2017 that its IT network was down across multiple sites and business units; the attack mainly hit Maersk Line, APM Terminals and Damco. Bookings from existing customers resumed two days later and operations returned to normal over the following week, but volumes were affected for a couple of weeks in July. Maersk first put the cost at USD 200–300 million and, in its 2017 annual report, at USD 250–300 million; it said no data was lost to third parties.",
-  "dates": {
-    "disclosed": "2017-06-27",
-    "occurred": "2017-06-27",
-    "confirmed": null,
-    "published": "2026-12-02T18:45:45.134Z",
-    "updated": "2026-12-02T18:45:45.134Z"
+  "indexable": true,
+  "source": {
+    "key": "id:2017-06-27-maersk",
+    "hash": "45fe645462534771715abacd9a74ef8d76107aa6ac9f26897c16e507cc0a6b77"
   },
-  "claim": null,
+  "eventKey": "notpetya-2017",
+  "disclosedOn": "2017-06-27",
+  "occurredOn": "2017-06-27",
   "classification": {
-    "vector": "supply-chain",
+    "confidence": "confirmed",
     "impact": "disruption",
+    "vector": "supply-chain",
     "motive": "sabotage",
+    "actorType": "state",
     "causes": [
       "ICE-402"
-    ],
-    "confidence": "confirmed",
-    "actorType": "state",
-    "responseStatus": "unknown"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 5.7,
-    "base": 5.7,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 2.1,
-      "society": 4.5
+  "sectors": [
+    "transportation"
+  ],
+  "countries": [
+    "DK"
+  ],
+  "stateAttributions": [
+    {
+      "by": "GB",
+      "basis": "government-attribution",
+      "source": "https://www.gov.uk/government/news/uk-exposes-series-of-russian-cyber-attacks-against-olympic-and-paralympic-games",
+      "country": "RU",
+      "certainty": "stated"
     },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 3
-      },
-      {
-        "party": "organisations",
-        "kind": "PRO",
-        "severity": 1
-      },
-      {
-        "party": "society",
-        "kind": "FUN",
-        "severity": 2
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "A",
-      "CO": "8",
-      "SP": "C"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:N/PS:0/OB:L/OS:3/SB:X/SS:2/H:O-FUN3+O-PRO1+S-FUN2/AS:C/AC:A/CO:8/SP:C"
+    {
+      "by": "US",
+      "basis": "government-attribution",
+      "source": "https://www.theregister.com/2018/02/15/uk_names_russian_military_as_source_of_notpetya/",
+      "country": "RU",
+      "certainty": "stated"
+    }
+  ],
+  "tags": [
+    "wiper",
+    "notpetya"
+  ],
+  "figures": {
+    "lossUsd": 250000000
   },
   "harm": {
-    "data": null,
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
     "disrupted": true,
-    "safety": null,
     "service": "degraded",
-    "reach": "global",
-    "downstreamOrgs": null
+    "reach": "global"
   },
+  "rated": "PB:N/PS:0/OB:L/OS:3/SB:X/SS:2/H:O-FUN3+O-PRO1+S-FUN2",
   "victim": {
-    "id": "ORG-48184",
     "name": "A.P. Møller - Mærsk",
-    "slug": "a-p-m-ller-m-rsk",
-    "sectors": [
-      "transportation"
-    ],
-    "naics": [
-      "48-49"
-    ],
-    "countries": [
-      "DK"
-    ],
-    "sameEvent": [
-      "INC-2017-00041",
-      "INC-2017-00592",
-      "INC-2017-00593",
-      "INC-2017-00594",
-      "INC-2017-00595",
-      "INC-2017-00596",
-      "INC-2017-00597",
-      "INC-2017-00598",
-      "INC-2017-00599",
-      "INC-2017-00600",
-      "INC-2017-00602",
-      "INC-2017-00603",
-      "INC-2017-00604",
-      "INC-2017-00605",
-      "INC-2017-00606",
-      "INC-2017-00607",
-      "INC-2017-00608",
-      "INC-2017-00609",
-      "INC-2017-00610",
-      "INC-2017-00611",
-      "INC-2017-00612",
-      "INC-2017-00613",
-      "INC-2017-00614",
-      "INC-2017-00615",
-      "INC-2017-00616",
-      "INC-2017-00617"
-    ],
-    "stateAttributions": [
-      {
-        "by": "GB",
-        "basis": "government-attribution",
-        "source": "https://www.gov.uk/government/news/uk-exposes-series-of-russian-cyber-attacks-against-olympic-and-paralympic-games",
-        "country": "RU",
-        "certainty": "stated"
-      },
-      {
-        "by": "US",
-        "basis": "government-attribution",
-        "source": "https://www.theregister.com/2018/02/15/uk_names_russian_military_as_source_of_notpetya/",
-        "country": "RU",
-        "certainty": "stated"
-      }
-    ],
-    "annualRevenueUsd": 30945000000,
-    "employees": null
+    "annualRevenueUsd": 30945000000
   },
-  "actors": [
+  "actorNames": [
+    "Sandworm",
+    "GRU Unit 74455"
+  ],
+  "parties": [
     {
-      "id": "ACT-00047",
+      "role": "victim",
+      "ref": "ORG-48184",
+      "name": "A.P. Møller - Mærsk"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00047",
       "name": "GRU Unit 74455",
-      "slug": "gru-unit-74455",
-      "attribution": {
-        "basis": "government-attribution",
-        "certainty": "stated",
-        "source": "https://www.gov.uk/government/news/uk-exposes-series-of-russian-cyber-attacks-against-olympic-and-paralympic-games"
-      }
+      "basis": "government-attribution",
+      "source": "https://www.gov.uk/government/news/uk-exposes-series-of-russian-cyber-attacks-against-olympic-and-paralympic-games"
     },
     {
-      "id": "ACT-00900",
+      "role": "actor",
+      "ref": "ACT-00900",
       "name": "Sandworm",
-      "slug": "sandworm",
-      "aliases": [
-        "Quedagh",
-        "VOODOO BEAR",
-        "TEMP.Noble",
-        "IRON VIKING",
-        "ELECTRUM",
-        "TeleBots",
-        "IRIDIUM",
-        "Blue Echidna",
-        "FROZENBARENTS",
-        "UAC-0113",
-        "Seashell Blizzard",
-        "UAC-0082",
-        "APT44",
-        "BE2",
-        "PHANTOM",
-        "BlackEnergy Lite"
-      ],
-      "externalIds": {
-        "misp": "f512de42-f76b-40d2-9923-59e7dbdfec35",
-        "mitre": "G0034",
-        "malpedia": "Sandworm"
-      },
-      "attribution": {
-        "basis": "government-attribution",
-        "certainty": "stated",
-        "source": "https://www.gov.uk/government/news/uk-exposes-series-of-russian-cyber-attacks-against-olympic-and-paralympic-games"
-      }
-    }
-  ],
-  "individuals": [],
-  "malware": [
-    {
-      "name": "NotPetya",
-      "slug": "notpetya",
-      "externalIds": {
-        "mitre": "S0368"
-      }
-    }
-  ],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [
-      "INC-2017-00041"
-    ],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": 250000000,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2017-06-27",
-      "event": "Maersk's IT network goes down across multiple sites and business units."
+      "basis": "government-attribution",
+      "source": "https://www.gov.uk/government/news/uk-exposes-series-of-russian-cyber-attacks-against-olympic-and-paralympic-games"
     },
     {
-      "date": "2017-06-29",
-      "event": "Bookings from existing customers resume."
-    },
+      "role": "malware",
+      "ref": "malware/notpetya",
+      "name": "NotPetya"
+    }
+  ],
+  "links": [
     {
-      "date": "2017-08-16",
-      "event": "Maersk puts the cost of the attack at USD 200–300 million in its second-quarter report."
+      "type": "downstream-of",
+      "to": "INC-2017-00041",
+      "source": "https://www.cnbc.com/amp/2017/08/16/maersk-says-notpetya-cyberattack-could-cost-300-million.html",
+      "createdAt": "2026-12-02T18:45:45.138Z"
     }
   ],
   "references": [
@@ -234,18 +102,45 @@
     "https://www.supplychaindive.com/news/Maersk-Petya-recovery-cyber-attack-Q2-profit/449477/",
     "https://www.euronews.com/2017/06/27/global-cyber-attack-whos-been-hit"
   ],
-  "crosswalk": {},
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "availability"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Grudge"
+  "texts": {
+    "en": {
+      "title": "A.P. Møller-Maersk: NotPetya takes down the shipping group's IT network worldwide",
+      "summary": "Maersk said on 27 June 2017 that its IT network was down across multiple sites and business units; the attack mainly hit Maersk Line, APM Terminals and Damco. Bookings from existing customers resumed two days later and operations returned to normal over the following week, but volumes were affected for a couple of weeks in July. Maersk first put the cost at USD 200–300 million and, in its 2017 annual report, at USD 250–300 million; it said no data was lost to third parties.",
+      "timeline": [
+        {
+          "date": "2017-06-27",
+          "event": "Maersk's IT network goes down across multiple sites and business units."
+        },
+        {
+          "date": "2017-06-29",
+          "event": "Bookings from existing customers resume."
+        },
+        {
+          "date": "2017-08-16",
+          "event": "Maersk puts the cost of the attack at USD 200–300 million in its second-quarter report."
+        }
+      ]
+    },
+    "fr": {
+      "title": "A.P. Møller-Maersk : NotPetya met à terre le réseau informatique mondial de l’armateur",
+      "summary": "Maersk a indiqué le 27 juin 2017 que son réseau informatique était hors service sur de nombreux sites et dans plusieurs de ses activités ; l’attaque a surtout touché Maersk Line, APM Terminals et Damco. Les réservations des clients existants ont repris deux jours plus tard et l’activité est revenue à la normale la semaine suivante, mais les volumes ont été affectés pendant deux semaines en juillet. Maersk a d’abord estimé le coût entre 200 et 300 millions de dollars, puis entre 250 et 300 millions dans son rapport annuel 2017 ; le groupe a précisé qu’aucune donnée n’avait été perdue au profit de tiers.",
+      "timeline": [
+        {
+          "date": "2017-06-27",
+          "event": "Le réseau informatique de Maersk tombe sur de nombreux sites et dans plusieurs activités."
+        },
+        {
+          "date": "2017-06-29",
+          "event": "Les réservations des clients existants reprennent."
+        },
+        {
+          "date": "2017-08-16",
+          "event": "Maersk chiffre le coût de l’attaque entre 200 et 300 millions de dollars dans son rapport du deuxième trimestre."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-12-02T18:45:45.134Z",
+  "createdAt": "2026-12-02T18:45:45.134Z",
+  "updatedAt": "2026-12-02T18:45:45.134Z"
 }

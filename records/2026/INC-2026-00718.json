@@ -1,141 +1,93 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00718",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00718",
   "state": "published",
-  "lang": "en",
-  "title": "Cisco patches actively exploited zero-day in Secure Email Gateway allowing root access via a crafted email",
-  "summary": "Cisco confirmed active exploitation of CVE-2026-76461, a pre-authentication SQL injection in Secure Email Gateway that lets a crafted email execute commands as root, prompting a CISA remediation order.",
-  "dates": {
-    "disclosed": "2026-09-15",
-    "occurred": "2026-09-14",
-    "confirmed": null,
-    "published": "2026-09-15T12:00:00.000Z",
-    "updated": "2026-11-30T21:01:00.888Z"
+  "source": {
+    "key": "cb:cisco-secure-email-gateway-2026-09-15",
+    "hash": "62482333996f95dd0b9ff92ce5e9cc2f3cd2541c982684a002fa090f187e3d95"
   },
-  "claim": null,
+  "disclosedOn": "2026-09-15",
+  "occurredOn": "2026-09-14",
   "classification": {
-    "vector": "zero-day",
-    "impact": "unknown",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "unknown",
+    "vector": "zero-day",
     "responseStatus": "ongoing"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.4,
-    "base": 1.4,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 1.4,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "SEC",
-        "severity": 2
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:U/OS:2/SB:U/SS:U/H:O-SEC2/AS:C/AC:U"
-  },
-  "harm": {
-    "data": null,
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "zero-day",
+    "sql-injection",
+    "cisco",
+    "email-security",
+    "cisa-kev"
+  ],
+  "rated": "PB:U/PS:U/OB:U/OS:2/SB:U/SS:U/H:O-SEC2",
   "victim": {
-    "id": "ORG-03451",
-    "name": "Cisco Secure Email Gateway",
-    "slug": "cisco-secure-email-gateway",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "name": "Cisco Secure Email Gateway"
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [
+  "parties": [
     {
-      "name": "Cisco Secure Email Gateway",
-      "slug": "cisco-secure-email-gateway"
-    }
-  ],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [
-    "CVE-2026-76461"
-  ],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2026-09-14",
-      "event": "Cisco's product security team discloses CVE-2026-76461 after observing exploitation in the wild, and CISA adds the flaw to its Known Exploited Vulnerabilities catalog."
+      "role": "victim",
+      "ref": "ORG-03451",
+      "name": "Cisco Secure Email Gateway"
     },
     {
-      "date": "2026-09-17",
-      "event": "CISA's remediation deadline for U.S. federal civilian agencies; Cisco also discloses a separate authentication-bypass flaw in its Identity Services Engine."
+      "role": "exploited-product",
+      "ref": "product/cisco-secure-email-gateway",
+      "name": "Cisco Secure Email Gateway",
+      "enriched": true
     }
   ],
+  "cves": [
+    {
+      "id": "CVE-2026-76461"
+    }
+  ],
+  "crosswalk": {
+    "cyberbreaches": "cisco-secure-email-gateway-2026-09-15"
+  },
   "references": [
     "https://www.helpnetsecurity.com/2026/09/15/cve-2026-76461-cisco-email-gateway-zero-day-exploited/",
     "https://www.rapid7.com/blog/post/etr-cve-2026-76461-critical-cisco-secure-email-gateway-vulnerability-exploited-in-the-wild/",
     "https://socradar.io/blog/cve-2026-76461-cisco-email-gateway-flaw/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "cisco-secure-email-gateway-2026-09-15"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Cisco patches actively exploited zero-day in Secure Email Gateway allowing root access via a crafted email",
+      "summary": "Cisco confirmed active exploitation of CVE-2026-76461, a pre-authentication SQL injection in Secure Email Gateway that lets a crafted email execute commands as root, prompting a CISA remediation order.",
+      "body": "On **15 September 2026**, **Cisco** confirmed that attackers were actively exploiting a critical zero-day vulnerability in its **Secure Email Gateway** appliances, tracked as **CVE-2026-76461**, after its product security team observed exploitation in the wild.\n\nThe flaw is a **pre-authentication SQL injection** in the email-parsing logic of Cisco's AsyncOS software, rated 9.8 on the CVSS scale. Because affected gateways process externally delivered mail as part of normal operation, an unauthenticated attacker can trigger it simply by **sending a crafted email** containing malicious SQL statements — no user interaction or valid credentials required. Successful exploitation lets the attacker execute arbitrary SQL and, ultimately, run commands with **root privileges** on the underlying operating system. Cisco said affected releases include AsyncOS 15.5, 16.0 and 16.5, with fixes shipped in version 16.5.0-780.\n\n## Federal patch order\n\nThe U.S. Cybersecurity and Infrastructure Security Agency added CVE-2026-76461 to its Known Exploited Vulnerabilities catalog and directed federal civilian agencies to remediate the flaw by **17 September**, an unusually short window that reflected the severity of a pre-auth, root-level bug on an internet-facing security appliance. Two days after the email-gateway alert, Cisco disclosed a separate authentication-bypass flaw in its Identity Services Engine, compounding a difficult week for the vendor.\n\n## Assessment\n\nNo public attribution named a specific threat actor behind the email-gateway exploitation, though security researchers noted that email security appliances have become a favored target for espionage-focused groups seeking a durable foothold in enterprise networks. With exploitation continuing against unpatched systems, the incident's status was recorded as **ongoing**.",
+      "timeline": [
+        {
+          "date": "2026-09-14",
+          "event": "Cisco's product security team discloses CVE-2026-76461 after observing exploitation in the wild, and CISA adds the flaw to its Known Exploited Vulnerabilities catalog."
+        },
+        {
+          "date": "2026-09-17",
+          "event": "CISA's remediation deadline for U.S. federal civilian agencies; Cisco also discloses a separate authentication-bypass flaw in its Identity Services Engine."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Cisco corrige une faille zero-day activement exploitée dans Secure Email Gateway permettant un accès root via un courriel piégé",
+      "summary": "Cisco a confirmé l'exploitation active de CVE-2026-76461, une injection SQL pré-authentification dans Secure Email Gateway permettant à un courriel piégé d'exécuter des commandes en tant que root, incitant la CISA à ordonner un correctif.",
+      "body": "Le **15 septembre 2026**, **Cisco** a confirmé que des attaquants exploitaient activement une faille zero-day critique dans ses équipements **Secure Email Gateway**, référencée **CVE-2026-76461**, après que son équipe de sécurité produit a observé une exploitation dans la nature.\n\nLa faille est une **injection SQL pré-authentification** dans la logique d'analyse des courriels du logiciel AsyncOS de Cisco, notée 9,8 sur l'échelle CVSS. Comme les passerelles concernées traitent le courrier entrant dans le cadre de leur fonctionnement normal, un attaquant non authentifié peut la déclencher simplement en **envoyant un courriel piégé** contenant des instructions SQL malveillantes — sans interaction de l'utilisateur ni identifiants valides. Une exploitation réussie permet à l'attaquant d'exécuter des requêtes SQL arbitraires et, à terme, de lancer des commandes avec les **privilèges root** sur le système d'exploitation sous-jacent. Cisco a indiqué que les versions concernées incluent AsyncOS 15.5, 16.0 et 16.5, les correctifs étant livrés dans la version 16.5.0-780.\n\n## Un ordre fédéral de correction\n\nLa Cybersecurity and Infrastructure Security Agency américaine a ajouté CVE-2026-76461 à son catalogue des vulnérabilités activement exploitées et a ordonné aux agences civiles fédérales de corriger la faille au plus tard le **17 septembre**, un délai exceptionnellement court reflétant la gravité d'une faille pré-authentification, de niveau root, sur un équipement de sécurité exposé à Internet. Deux jours après l'alerte sur la passerelle de messagerie, Cisco a divulgué une faille distincte de contournement d'authentification dans son Identity Services Engine, aggravant une semaine difficile pour le fournisseur.\n\n## Analyse\n\nAucune attribution publique n'a désigné d'acteur malveillant précis derrière l'exploitation de la passerelle de messagerie, bien que des chercheurs en sécurité aient noté que les équipements de sécurité de messagerie sont devenus une cible privilégiée pour les groupes d'espionnage cherchant à s'implanter durablement dans les réseaux d'entreprise. L'exploitation se poursuivant contre les systèmes non corrigés, le statut de l'incident a été enregistré comme **en cours**.",
+      "timeline": [
+        {
+          "date": "2026-09-14",
+          "event": "L'équipe de sécurité produit de Cisco divulgue CVE-2026-76461 après avoir observé une exploitation active, et la CISA ajoute la faille à son catalogue des vulnérabilités activement exploitées."
+        },
+        {
+          "date": "2026-09-17",
+          "event": "Date limite de correction fixée par la CISA aux agences civiles fédérales américaines ; Cisco divulgue également une faille distincte de contournement d'authentification dans son Identity Services Engine."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-09-15T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:23.223Z",
+  "updatedAt": "2026-11-30T21:01:00.888Z"
 }

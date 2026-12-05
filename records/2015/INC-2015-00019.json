@@ -1,208 +1,151 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2015-00019",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2015-00019",
   "state": "published",
-  "lang": "en",
-  "title": "German Bundestag intrusion (APT28)",
-  "summary": "Russian GRU Unit 26165 (APT28 / Fancy Bear) compromised the Bundestag's parliamentary network, exfiltrating ~16 GB of data including emails from Chancellor Merkel's parliamentary office. Forced a full Bundestag IT estate rebuild.",
-  "dates": {
-    "disclosed": "2015-05-08",
-    "occurred": "2015-04-30",
-    "confirmed": null,
-    "published": "2015-05-08T12:00:00.000Z",
-    "updated": "2026-11-30T20:58:41.778Z"
+  "source": {
+    "key": "cb:bundestag-2015",
+    "hash": "e332053159540909f950a49e9e9c434fa626c13c6cb9484a22b78351a751b63c"
   },
-  "claim": null,
+  "disclosedOn": "2015-05-08",
+  "occurredOn": "2015-04-30",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "data-theft",
     "motive": "espionage",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "state",
-    "responseStatus": "resolved"
+    "responseStatus": "resolved",
+    "actorType": "state"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.4,
-    "base": 1.5,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 1,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U",
-      "CO": "7"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:M/PS:1/OB:L/OS:U/SB:U/SS:U/H:P-PRI1/AS:R/AC:U/CO:7"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "DE"
+  ],
+  "tags": [
+    "espionage",
+    "state-sponsored",
+    "russia",
+    "gru",
+    "apt28",
+    "bundestag",
+    "germany",
+    "indicted"
+  ],
+  "figures": {
+    "peopleAffected": 5500,
+    "lossUsd": 22000000
   },
   "victim": {
-    "id": "ORG-00164",
     "name": "Deutscher Bundestag",
-    "slug": "deutscher-bundestag",
-    "sectors": [
-      "public-administration"
-    ],
-    "naics": [
-      "92"
-    ],
-    "countries": [
-      "DE"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 52.5186,
+      "lng": 13.3762,
+      "city": "Berlin, Germany"
+    }
   },
-  "actors": [
+  "actorNames": [
+    "APT28"
+  ],
+  "parties": [
     {
-      "id": "ACT-00024",
-      "name": "APT28",
-      "slug": "apt28",
-      "aliases": [
-        "Pawn Storm",
-        "FANCY BEAR",
-        "Sednit",
-        "SNAKEMACKEREL",
-        "Tsar Team",
-        "TG-4127",
-        "STRONTIUM",
-        "Swallowtail",
-        "IRON TWILIGHT",
-        "Group 74",
-        "SIG40",
-        "Grizzly Steppe",
-        "ATK5",
-        "Fighting Ursa",
-        "ITG05",
-        "Blue Athena",
-        "TA422",
-        "T-APT-12",
-        "APT-C-20",
-        "UAC-0028",
-        "UAC-0001",
-        "FROZENLAKE",
-        "Sofacy",
-        "Forest Blizzard",
-        "BlueDelta",
-        "GruesomeLarch",
-        "APT 28",
-        "TsarTeam",
-        "Group-4127",
-        "Grey-Cloud",
-        "ATG2",
-        "Z-Lom Team",
-        "CrisisFour",
-        "HELLFIRE"
-      ],
-      "externalIds": {
-        "misp": "5b4ee3ea-eee3-4c8e-8323-85ae32658754",
-        "mitre": "G0007",
-        "malpedia": "APT28"
-      }
+      "role": "victim",
+      "ref": "ORG-00164",
+      "name": "Deutscher Bundestag"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00024",
+      "name": "APT28"
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "bundestag-2015"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": 5500,
-    "countBasis": "stated",
-    "lossUsd": 22000000,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2015-04-30",
-      "event": "APT28 operators send spearphishing emails to Bundestag staff with malicious attachments referencing UN sanctions topics. At least one staff member opens the attachment, dropping a Sofacy implant."
-    },
-    {
-      "date": "2015-05-05",
-      "event": "Operators establish persistence, escalate to domain administrator on the Bundestag's parliamentary network."
-    },
-    {
-      "date": "2015-05-08",
-      "event": "Bundestag IT staff detect anomalous traffic. Initial investigation under-estimates scope."
-    },
-    {
-      "date": "2015-05-12",
-      "event": "Cyber Defence Centre (German BfV) and BSI engage. The full scope of the compromise becomes apparent: ~14 servers compromised, ~16 GB of email and data exfiltrated."
-    },
-    {
-      "date": "2015-06-11",
-      "event": "Bundestag publicly confirms the cyberattack. The leaked emails include correspondence from Chancellor Angela Merkel's parliamentary office, opposition leaders, and committee staff."
-    },
-    {
-      "date": "2015-08",
-      "event": "Bundestag's entire parliamentary IT estate is taken offline and rebuilt from scratch. The remediation costs approximately €17 million."
-    },
-    {
-      "date": "2020-05-05",
-      "event": "Germany's Federal Criminal Police Office (BKA) issues an arrest warrant for Russian national Dmitri Sergeyevich Badin, an officer of GRU Unit 26165, for the Bundestag intrusion."
-    },
-    {
-      "date": "2020-10-22",
-      "event": "EU Council adopts cyber sanctions on Badin and two other GRU officers (Aleksey Sergeyvich Morenets, Yevgeniy Mikhaylovich Serebriakov) for the Bundestag operation and other APT28 activities."
-    }
-  ],
   "references": [
     "https://www.bundestag.de/dokumente/textarchiv/2015/kw20_pa_innen_cyber_angriff-374176",
     "https://www.bka.de/SharedDocs/Pressemitteilungen/DE/Presse2020/Presse2020_Kurzmeldungen/200505_HaftbefehleAPT28.html",
     "https://www.zeit.de/digital/datenschutz/2015-06/bundestag-hack-trojaner-it"
   ],
-  "crosswalk": {
-    "cyberbreaches": "bundestag-2015"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Espionage"
+  "texts": {
+    "en": {
+      "title": "German Bundestag intrusion (APT28)",
+      "summary": "Russian GRU Unit 26165 (APT28 / Fancy Bear) compromised the Bundestag's parliamentary network, exfiltrating ~16 GB of data including emails from Chancellor Merkel's parliamentary office. Forced a full Bundestag IT estate rebuild.",
+      "body": "In **May 2015**, the **German Bundestag** — the federal parliament of Germany — discovered that operators from **APT28 / Fancy Bear** had compromised its parliamentary network. By the time German cyber-defence services responded, the operators had **harvested approximately 16 GB of email and document data** including correspondence from **Chancellor Angela Merkel's parliamentary office**, opposition leaders, and parliamentary committee staff.\n\nThe operation forced a **complete rebuild of the Bundestag's IT estate** at a cost of ~€17 million. It is the most-cited European state cyberespionage incident of the 2010s and a defining moment in Germany's cyber-defence posture.\n\n## What happened\n\nAPT28 operators — assessed by German, U.S., and U.K. intelligence services as **Russian GRU Unit 26165** (distinct from the [Sandworm Unit 74455](/en/attacker/sandworm-six) that ran NotPetya and Olympic destructor operations) — launched a spearphishing campaign against Bundestag staff in late April 2015. The lures referenced **UN sanctions topics** of contemporary interest, with malicious Word document attachments containing **Sofacy / X-Agent** payloads.\n\nAt least one Bundestag staff member opened the attachment, dropping a Sofacy implant on their workstation. From there the operators:\n\n- **Harvested domain credentials** using standard Mimikatz-style tooling adapted to the GRU APT28 toolkit.\n- **Escalated to domain administrator** on the Bundestag's parliamentary network within days.\n- **Established persistent access** across approximately 14 servers including email and document infrastructure.\n- **Exfiltrated approximately 16 GB of data** over several weeks, with primary focus on the email archives of senior parliamentarians and committee staff.\n\nThe data included:\n\n- Email correspondence from **Chancellor Angela Merkel's parliamentary office** (distinct from her Chancellor's office IT, but containing significant intersecting material).\n- Communications from **opposition leaders** including SPD and Linke caucus correspondence.\n- **Parliamentary committee documents** including foreign policy and intelligence-oversight materials.\n- Working notes and draft positions from **5,500+ parliamentarians and staff**.\n\n## Detection and rebuild\n\nBundestag IT staff detected anomalous traffic on **8 May 2015** but underestimated the scope. By **12 May**, Germany's **Federal Office for Information Security (BSI)** and **Federal Office for the Protection of the Constitution (BfV)** had engaged and recognised the full extent of the compromise.\n\nThe German response decision was unusual in scope: rather than attempt to evict the operators while maintaining operational continuity, the Bundestag elected to **rebuild the entire parliamentary IT estate from scratch**. Over the summer of 2015:\n\n- **All workstations** rotated through forensic imaging and rebuild.\n- **All servers** replaced or fully wiped and reinstalled.\n- **Network architecture** redesigned with segmentation and stricter access controls.\n- **Credentials** rotated comprehensively.\n\nThe cost: approximately **€17 million**. The rebuild was completed by autumn 2015, with the parliamentary network returning to full service in October.\n\n## Attribution and indictment\n\nIn **May 2020** — five years after the operation — Germany's **Federal Criminal Police Office (BKA)** issued an arrest warrant for **Dmitri Sergeyevich Badin**, a Russian national identified as an officer of **GRU Unit 26165**. The warrant was the first ever issued by German authorities for a state cyberespionage operation.\n\nIn **October 2020**, the **EU Council** adopted cyber sanctions on Badin and two additional GRU officers (Aleksey Morenets, Yevgeniy Serebriakov) under the EU cyber sanctions regime. The same Russian officers had been previously named in the **2018 U.S. Mueller indictment** for the **DNC hack** and in **Dutch intelligence's 2018 disclosure** of an attempted GRU intrusion against the **Organisation for the Prohibition of Chemical Weapons (OPCW)** in The Hague.\n\nThe GRU Unit 26165 attribution is operationally significant: it places the Bundestag operation within the same APT28 / Fancy Bear cluster responsible for:\n\n- **DNC and DCCC intrusions** (2016, U.S.)\n- **TV5Monde attack** (2015, France, masquerading as Islamic State)\n- **OPCW spearphishing attempt** (2018, Netherlands)\n- **Anti-Doping Agency leaks** (2016, WADA)\n\n## Impact\n\n- **~16 GB of email and document data** exfiltrated, including senior parliamentarian correspondence.\n- **€17 million remediation cost** for full IT estate rebuild.\n- **No public dump of the exfiltrated data** — distinguishing the Bundestag operation from the DNC operation that followed, where leaked data was selectively published via WikiLeaks during the 2016 U.S. campaign.\n- **Subsequent German cybersecurity investment** dramatically expanded; the BSI's budget and authority expanded materially in the 2016–2018 federal cybersecurity reform.\n\n## Why it matters\n\nThe Bundestag operation is the **canonical European state cyberespionage case** and the most-cited example of **GRU operations against EU democratic institutions**. It established:\n\n- That **EU parliamentary networks** were attractive targets for Russian state cyberespionage. Bundestag was followed by similar operations against the **French legislative election** (2017), **Italian Senate** (suspected, undisclosed), and **OSCE staff** networks.\n- That **full network rebuild** is a viable remediation strategy for major state-cyberespionage compromises, given political and budgetary support. The Bundestag rebuild precedent has been cited in subsequent decisions at the Norwegian Storting (2020) and elsewhere.\n- That **EU coordinated cyber sanctions** are a credible policy tool. The 2020 EU designations of Badin and colleagues were the first EU cyber sanctions ever issued and established the template for subsequent EU action.\n- That **German federal cybersecurity capability** has expanded substantially since 2015. The Bundestag operation is the most-cited motivating event in the establishment of the **BSI's federal cybersecurity coordination role** and the subsequent **Federal Office for Information Security expansion**.",
+      "timeline": [
+        {
+          "date": "2015-04-30",
+          "event": "APT28 operators send spearphishing emails to Bundestag staff with malicious attachments referencing UN sanctions topics. At least one staff member opens the attachment, dropping a Sofacy implant."
+        },
+        {
+          "date": "2015-05-05",
+          "event": "Operators establish persistence, escalate to domain administrator on the Bundestag's parliamentary network."
+        },
+        {
+          "date": "2015-05-08",
+          "event": "Bundestag IT staff detect anomalous traffic. Initial investigation under-estimates scope."
+        },
+        {
+          "date": "2015-05-12",
+          "event": "Cyber Defence Centre (German BfV) and BSI engage. The full scope of the compromise becomes apparent: ~14 servers compromised, ~16 GB of email and data exfiltrated."
+        },
+        {
+          "date": "2015-06-11",
+          "event": "Bundestag publicly confirms the cyberattack. The leaked emails include correspondence from Chancellor Angela Merkel's parliamentary office, opposition leaders, and committee staff."
+        },
+        {
+          "date": "2015-08",
+          "event": "Bundestag's entire parliamentary IT estate is taken offline and rebuilt from scratch. The remediation costs approximately €17 million."
+        },
+        {
+          "date": "2020-05-05",
+          "event": "Germany's Federal Criminal Police Office (BKA) issues an arrest warrant for Russian national Dmitri Sergeyevich Badin, an officer of GRU Unit 26165, for the Bundestag intrusion."
+        },
+        {
+          "date": "2020-10-22",
+          "event": "EU Council adopts cyber sanctions on Badin and two other GRU officers (Aleksey Sergeyvich Morenets, Yevgeniy Mikhaylovich Serebriakov) for the Bundestag operation and other APT28 activities."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Intrusion dans le Bundestag allemand (APT28)",
+      "summary": "L'unité 26165 du GRU russe (APT28 / Fancy Bear) a compromis le réseau parlementaire du Bundestag, exfiltrant ~16 Go de données dont des courriels du bureau parlementaire de la chancelière Merkel. A contraint à une reconstruction complète du parc informatique du Bundestag.",
+      "body": "En **mai 2015**, le **Bundestag allemand** — le parlement fédéral de l'Allemagne — a découvert que des opérateurs d'**APT28 / Fancy Bear** avaient compromis son réseau parlementaire. Au moment où les services de cyberdéfense allemands ont réagi, les opérateurs avaient **récupéré environ 16 Go de courriels et de données documentaires**, dont la correspondance du **bureau parlementaire de la chancelière Angela Merkel**, de dirigeants de l'opposition et du personnel des commissions parlementaires.\n\nL'opération a contraint à une **reconstruction complète du parc informatique du Bundestag** pour un coût d'environ 17 millions d'euros. C'est l'incident de cyberespionnage étatique européen le plus cité des années 2010 et un moment décisif dans la posture de cyberdéfense de l'Allemagne.\n\n## Ce qui s'est passé\n\nLes opérateurs d'APT28 — évalués par les services de renseignement allemands, américains et britanniques comme étant l'**unité 26165 du GRU russe** (distincte de l'[unité Sandworm 74455](/fr/attacker/sandworm-six) qui a mené NotPetya et les opérations destructrices contre les Jeux olympiques) — ont lancé une campagne de spearphishing contre le personnel du Bundestag fin avril 2015. Les leurres faisaient référence à des **sujets de sanctions de l'ONU** d'intérêt contemporain, avec des pièces jointes Word malveillantes contenant des charges utiles **Sofacy / X-Agent**.\n\nAu moins un membre du personnel du Bundestag a ouvert la pièce jointe, déployant un implant Sofacy sur son poste de travail. À partir de là, les opérateurs ont :\n\n- **Récupéré les identifiants de domaine** à l'aide d'outils standard de type Mimikatz adaptés à la boîte à outils d'APT28 du GRU.\n- **Obtenu les privilèges d'administrateur de domaine** sur le réseau parlementaire du Bundestag en quelques jours.\n- **Établi un accès persistant** sur environ 14 serveurs, dont l'infrastructure de messagerie et documentaire.\n- **Exfiltré environ 16 Go de données** sur plusieurs semaines, en se concentrant principalement sur les archives de courriels des parlementaires de premier plan et du personnel des commissions.\n\nLes données comprenaient :\n\n- La correspondance par courriel du **bureau parlementaire de la chancelière Angela Merkel** (distincte de l'informatique de sa chancellerie, mais contenant un volume important de documents recoupant celle-ci).\n- Les communications de **dirigeants de l'opposition**, dont la correspondance des groupes parlementaires SPD et Linke.\n- Des **documents de commissions parlementaires**, dont des documents de politique étrangère et de contrôle du renseignement.\n- Des notes de travail et des positions provisoires de **plus de 5 500 parlementaires et membres du personnel**.\n\n## Détection et reconstruction\n\nLe personnel informatique du Bundestag a détecté un trafic anormal le **8 mai 2015** mais en a sous-estimé l'ampleur. Au **12 mai**, l'**Office fédéral de la sécurité des technologies de l'information (BSI)** et l'**Office fédéral de protection de la Constitution (BfV)** allemands étaient intervenus et avaient reconnu l'ampleur totale de la compromission.\n\nLa décision de réponse allemande était inhabituelle par son ampleur : plutôt que de tenter d'évincer les opérateurs tout en maintenant la continuité opérationnelle, le Bundestag a choisi de **reconstruire à neuf l'ensemble du parc informatique parlementaire**. Au cours de l'été 2015 :\n\n- **Tous les postes de travail** ont fait l'objet d'une imagerie forensique et d'une reconstruction.\n- **Tous les serveurs** ont été remplacés ou entièrement effacés et réinstallés.\n- L'**architecture réseau** a été repensée avec segmentation et contrôles d'accès plus stricts.\n- Les **identifiants** ont été renouvelés de manière exhaustive.\n\nLe coût : environ **17 millions d'euros**. La reconstruction a été achevée à l'automne 2015, le réseau parlementaire revenant en pleine activité en octobre.\n\n## Attribution et mise en accusation\n\nEn **mai 2020** — cinq ans après l'opération — l'**Office fédéral de police criminelle (BKA)** allemand a émis un mandat d'arrêt contre **Dmitri Sergeyevich Badin**, un ressortissant russe identifié comme officier de l'**unité 26165 du GRU**. Ce mandat était le tout premier émis par les autorités allemandes pour une opération de cyberespionnage étatique.\n\nEn **octobre 2020**, le **Conseil de l'UE** a adopté des sanctions cyber à l'encontre de Badin et de deux autres officiers du GRU (Aleksey Morenets, Yevgeniy Serebriakov) au titre du régime de sanctions cyber de l'UE. Ces mêmes officiers russes avaient été précédemment nommés dans l'**acte d'accusation Mueller américain de 2018** pour le **piratage du DNC** et dans la **divulgation de 2018 du renseignement néerlandais** d'une tentative d'intrusion du GRU contre l'**Organisation pour l'interdiction des armes chimiques (OIAC)** à La Haye.\n\nL'attribution à l'unité 26165 du GRU est significative sur le plan opérationnel : elle place l'opération contre le Bundestag au sein du même groupe APT28 / Fancy Bear responsable de :\n\n- **Intrusions dans le DNC et le DCCC** (2016, États-Unis)\n- **Attaque contre TV5Monde** (2015, France, se faisant passer pour l'État islamique)\n- **Tentative de spearphishing contre l'OIAC** (2018, Pays-Bas)\n- **Fuites de l'Agence antidopage** (2016, AMA)\n\n## Impact\n\n- **~16 Go de courriels et de données documentaires** exfiltrés, dont la correspondance de parlementaires de premier plan.\n- **17 millions d'euros de coûts de remédiation** pour la reconstruction complète du parc informatique.\n- **Aucune divulgation publique des données exfiltrées** — ce qui distingue l'opération contre le Bundestag de l'opération contre le DNC qui a suivi, où les données divulguées ont été publiées de manière sélective via WikiLeaks pendant la campagne américaine de 2016.\n- L'**investissement ultérieur de l'Allemagne en cybersécurité** s'est considérablement étendu ; le budget et l'autorité du BSI se sont sensiblement accrus dans la réforme fédérale de cybersécurité de 2016-2018.\n\n## Pourquoi c'est important\n\nL'opération contre le Bundestag est le **cas canonique de cyberespionnage étatique européen** et l'exemple le plus cité d'**opérations du GRU contre des institutions démocratiques de l'UE**. Elle a établi :\n\n- Que les **réseaux parlementaires de l'UE** étaient des cibles attrayantes pour le cyberespionnage étatique russe. Le Bundestag a été suivi d'opérations similaires contre l'**élection législative française** (2017), le **Sénat italien** (soupçonné, non divulgué) et les réseaux du **personnel de l'OSCE**.\n- Que la **reconstruction complète du réseau** est une stratégie de remédiation viable pour les compromissions majeures de cyberespionnage étatique, à condition de disposer d'un soutien politique et budgétaire. Le précédent de la reconstruction du Bundestag a été cité dans des décisions ultérieures au Storting norvégien (2020) et ailleurs.\n- Que les **sanctions cyber coordonnées de l'UE** constituent un outil de politique crédible. Les désignations de l'UE de 2020 visant Badin et ses collègues étaient les toutes premières sanctions cyber jamais émises par l'UE et ont établi le modèle pour les actions ultérieures de l'UE.\n- Que la **capacité fédérale allemande de cybersécurité** s'est considérablement développée depuis 2015. L'opération contre le Bundestag est l'événement déclencheur le plus cité dans l'établissement du **rôle de coordination de cybersécurité fédérale du BSI** et de l'**expansion ultérieure de l'Office fédéral de la sécurité des technologies de l'information**.",
+      "timeline": [
+        {
+          "date": "2015-04-30",
+          "event": "Les opérateurs d'APT28 envoient des courriels de spearphishing au personnel du Bundestag avec des pièces jointes malveillantes faisant référence à des sujets de sanctions de l'ONU. Au moins un membre du personnel ouvre la pièce jointe, déployant un implant Sofacy."
+        },
+        {
+          "date": "2015-05-05",
+          "event": "Les opérateurs établissent une persistance et obtiennent les privilèges d'administrateur de domaine sur le réseau parlementaire du Bundestag."
+        },
+        {
+          "date": "2015-05-08",
+          "event": "Le personnel informatique du Bundestag détecte un trafic anormal. L'enquête initiale sous-estime l'ampleur."
+        },
+        {
+          "date": "2015-05-12",
+          "event": "Le centre de cyberdéfense (BfV allemand) et le BSI interviennent. L'ampleur totale de la compromission devient manifeste : ~14 serveurs compromis, ~16 Go de courriels et de données exfiltrés."
+        },
+        {
+          "date": "2015-06-11",
+          "event": "Le Bundestag confirme publiquement la cyberattaque. Les courriels divulgués comprennent la correspondance du bureau parlementaire de la chancelière Angela Merkel, des dirigeants de l'opposition et du personnel des commissions."
+        },
+        {
+          "date": "2015-08",
+          "event": "L'ensemble du parc informatique parlementaire du Bundestag est mis hors ligne et reconstruit à neuf. La remédiation coûte environ 17 millions d'euros."
+        },
+        {
+          "date": "2020-05-05",
+          "event": "L'Office fédéral de police criminelle allemand (BKA) émet un mandat d'arrêt contre le ressortissant russe Dmitri Sergeyevich Badin, officier de l'unité 26165 du GRU, pour l'intrusion dans le Bundestag."
+        },
+        {
+          "date": "2020-10-22",
+          "event": "Le Conseil de l'UE adopte des sanctions cyber à l'encontre de Badin et de deux autres officiers du GRU (Aleksey Sergeyvich Morenets, Yevgeniy Mikhaylovich Serebriakov) pour l'opération contre le Bundestag et d'autres activités d'APT28."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2015-05-08T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:25:56.073Z",
+  "updatedAt": "2026-11-30T20:58:41.778Z"
 }

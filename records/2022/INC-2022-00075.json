@@ -1,163 +1,126 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2022-00075",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2022-00075",
   "state": "published",
-  "lang": "en",
-  "title": "Optus customer data breach",
-  "summary": "An unauthenticated API endpoint exposed personal data of 9.8 million current and former Optus customers — names, dates of birth, passport and driver's licence numbers — to a single anonymous attacker.",
-  "dates": {
-    "disclosed": "2022-09-22",
-    "occurred": "2022-09-15",
-    "confirmed": null,
-    "published": "2022-09-22T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:12.467Z"
+  "source": {
+    "key": "cb:optus-data-breach-2022",
+    "hash": "c81b29821915ec6d04691007479463d1fcf1272d3c93aa29572f1bc6f1b95729"
   },
-  "claim": null,
+  "disclosedOn": "2022-09-22",
+  "occurredOn": "2022-09-15",
   "classification": {
-    "vector": "vulnerability-exploit",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "unknown",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit",
     "responseStatus": "contained"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 5.6,
-    "base": 5.6,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 4.9,
-      "organisations": 1.4,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      },
-      {
-        "party": "organisations",
-        "kind": "PRO",
-        "severity": 1
-      },
-      {
-        "party": "organisations",
-        "kind": "TRU",
-        "severity": 2
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U",
-      "CO": "8"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:H/PS:3/OB:L/OS:2/SB:N/SS:0/H:P-PRI3+O-PRO1+O-TRU2/AS:C/AC:U/CO:8"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "financial",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00899",
-    "name": "Optus",
-    "slug": "optus",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "AU"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "AU"
+  ],
+  "tags": [
+    "data-breach",
+    "api-security",
+    "telecom",
+    "australia",
+    "optus"
+  ],
+  "figures": {
     "recordsAffected": 9800000,
     "peopleAffected": 9800000,
-    "countBasis": "stated",
     "lossUsd": 140000000,
-    "ransomDemandedUsd": 1000000,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "ransomDemandedUsd": 1000000
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:H/PS:3/OB:L/OS:2/SB:N/SS:0/H:P-PRI3+O-PRO1+O-TRU2",
+  "victim": {
+    "name": "Optus",
+    "hq": {
+      "lat": -33.7935,
+      "lng": 151.1389,
+      "city": "Macquarie Park, Sydney"
+    }
+  },
+  "parties": [
     {
-      "date": "2022-09-15",
-      "event": "An attacker discovers an unauthenticated REST API endpoint exposing customer records keyed by incrementing identifiers."
-    },
-    {
-      "date": "2022-09-19",
-      "event": "Optus detects unusual outbound traffic and begins investigating."
-    },
-    {
-      "date": "2022-09-22",
-      "event": "Optus publicly discloses the breach, initially affecting up to 9.8 million customers."
-    },
-    {
-      "date": "2022-09-26",
-      "event": "The attacker posts a sample of 10,000 records on a criminal forum and demands a $1 million ransom — then retracts the demand and apologizes."
-    },
-    {
-      "date": "2023-04-21",
-      "event": "Australia's information commissioner files civil penalty proceedings against Optus."
-    },
-    {
-      "date": "2024-11-19",
-      "event": "The Australian Communications and Media Authority publishes its investigation report; total cost to Optus exceeds AUD $140M."
+      "role": "victim",
+      "ref": "ORG-00899",
+      "name": "Optus"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "optus-data-breach-2022"
+  },
   "references": [
     "https://www.optus.com.au/about/media-centre/media-releases/2022/09/optus-notifies-customers-of-cyberattack",
     "https://www.oaic.gov.au/about-us/our-regulatory-approach/civil-penalty-proceedings/optus-data-breach",
     "https://www.theguardian.com/business/2022/sep/22/optus-data-breach-cyber-attack-personal-information-stolen"
   ],
-  "crosswalk": {
-    "cyberbreaches": "optus-data-breach-2022"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Optus customer data breach",
+      "summary": "An unauthenticated API endpoint exposed personal data of 9.8 million current and former Optus customers — names, dates of birth, passport and driver's licence numbers — to a single anonymous attacker.",
+      "body": "On **22 September 2022**, Australian telecom **Optus** disclosed that an attacker had downloaded personal records of up to **9.8 million current and former customers** — roughly **40% of Australia's population** — via an internet-facing **unauthenticated REST API**.\n\n## What happened\n\nA customer-information endpoint at `api.www.optus.com.au` was reachable from the public internet without any authentication and accepted **sequential numeric customer identifiers**. The attacker enumerated identifiers and pulled records containing names, dates of birth, addresses, email addresses, phone numbers, and — for a subset — **passport numbers, driver's licence numbers, and Medicare numbers**.\n\nThe attacker initially demanded a **$1 million ransom**, posted a sample of 10,000 records as proof, then **publicly retracted the demand and apologized**, citing concern about the scale of harm. The data was never confirmed to be sold or further redistributed, but the records were never recovered.\n\n## Impact\n\n- **9.8 million customers** had personal information stolen, including ~150,000 passport numbers and millions of driver's licence and Medicare numbers.\n- Triggered emergency reissuance of identity documents across Australian states.\n- Direct cost to Optus exceeded **AUD $140 million** (≈$95M USD) for customer remediation, document reissuance, and class actions.\n- Catalyzed Australia's overhaul of **privacy law penalties** (maximum fines raised from AUD $2.2M to the greater of AUD $50M, 30% of turnover, or three times the benefit obtained).\n- Led to civil penalty proceedings by the **Office of the Australian Information Commissioner** that remain open as of 2025.\n\n## Why it matters\n\nOptus is a copybook example of **API security as a tier-one risk**: an internet-exposed customer endpoint without authentication, predictable numeric IDs, and no rate limiting. The breach also reshaped Australian privacy enforcement and is now standard reading in regulatory and board-level discussions of **identity-document exposure** as a category distinct from credentials.",
+      "timeline": [
+        {
+          "date": "2022-09-15",
+          "event": "An attacker discovers an unauthenticated REST API endpoint exposing customer records keyed by incrementing identifiers."
+        },
+        {
+          "date": "2022-09-19",
+          "event": "Optus detects unusual outbound traffic and begins investigating."
+        },
+        {
+          "date": "2022-09-22",
+          "event": "Optus publicly discloses the breach, initially affecting up to 9.8 million customers."
+        },
+        {
+          "date": "2022-09-26",
+          "event": "The attacker posts a sample of 10,000 records on a criminal forum and demands a $1 million ransom — then retracts the demand and apologizes."
+        },
+        {
+          "date": "2023-04-21",
+          "event": "Australia's information commissioner files civil penalty proceedings against Optus."
+        },
+        {
+          "date": "2024-11-19",
+          "event": "The Australian Communications and Media Authority publishes its investigation report; total cost to Optus exceeds AUD $140M."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Fuite de données Optus",
+      "summary": "Une API non authentifiée a exposé les données personnelles de 9,8 millions de clients actuels et anciens d’Optus — noms, dates de naissance, passeports, permis de conduire — à un attaquant anonyme.",
+      "body": "Le **22 septembre 2022**, l’opérateur télécom australien **Optus** a annoncé qu’un attaquant avait téléchargé les dossiers personnels de jusqu’à **9,8 millions de clients actuels et anciens** — environ **40 % de la population australienne** — via une **API REST non authentifiée** exposée sur Internet.\n\n## Ce qui s’est passé\n\nUn endpoint d’information client à `api.www.optus.com.au` était accessible depuis l’Internet public sans aucune authentification et acceptait des **identifiants clients numériques séquentiels**. L’attaquant a énuméré les identifiants et récupéré des dossiers contenant noms, dates de naissance, adresses, e-mails, numéros de téléphone — et pour une partie : **numéros de passeport, de permis de conduire et Medicare**.\n\nL’attaquant a d’abord demandé une **rançon de 1 million de dollars**, publié un échantillon de 10 000 dossiers comme preuve, puis **retiré publiquement sa demande en s’excusant**, invoquant l’ampleur du préjudice. Les données n’ont jamais été confirmées comme vendues ou rediffusées, mais elles n’ont jamais été récupérées.\n\n## Conséquences\n\n- **9,8 millions de clients** ont vu leurs informations personnelles volées, dont environ 150 000 numéros de passeport et des millions de permis et numéros Medicare.\n- Réémission d’urgence de documents d’identité à travers les États australiens.\n- Coût direct pour Optus supérieur à **140 millions AUD** (≈ 95 M$) en remédiation client, réémission de documents et actions de groupe.\n- A catalysé la refonte des **sanctions de la loi sur la vie privée** australienne (amende maximale relevée de 2,2 M AUD au plus élevé de : 50 M AUD, 30 % du chiffre d’affaires, ou trois fois le bénéfice obtenu).\n- Poursuites civiles de **l’Office of the Australian Information Commissioner** toujours ouvertes en 2025.\n\n## Pourquoi c’est important\n\nOptus est un cas d’école de **la sécurité des API comme risque de premier rang** : un endpoint client exposé sans authentification, IDs numériques prévisibles, aucun rate limiting. La fuite a aussi remodelé l’application du droit de la vie privée en Australie et est désormais lecture standard dans les discussions régulatoires et au niveau des conseils d’administration sur **l’exposition des documents d’identité** comme catégorie distincte des identifiants.",
+      "timeline": [
+        {
+          "date": "2022-09-15",
+          "event": "Un attaquant découvre une API REST non authentifiée exposant des dossiers clients indexés par identifiants incrémentaux."
+        },
+        {
+          "date": "2022-09-19",
+          "event": "Optus détecte un trafic sortant anormal et commence à enquêter."
+        },
+        {
+          "date": "2022-09-22",
+          "event": "Optus divulgue publiquement la fuite, touchant initialement jusqu’à 9,8 millions de clients."
+        },
+        {
+          "date": "2022-09-26",
+          "event": "L’attaquant publie un échantillon de 10 000 dossiers sur un forum criminel et demande une rançon de 1 M$ — puis retire la demande et s’excuse."
+        },
+        {
+          "date": "2023-04-21",
+          "event": "L’Office of the Australian Information Commissioner engage des poursuites civiles contre Optus."
+        },
+        {
+          "date": "2024-11-19",
+          "event": "L’Australian Communications and Media Authority publie son rapport d’enquête ; le coût total pour Optus dépasse 140 M AUD."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2022-09-22T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:09.936Z",
+  "updatedAt": "2026-11-30T20:59:12.467Z"
 }

@@ -1,151 +1,108 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00676",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00676",
   "state": "published",
-  "lang": "en",
-  "title": "DGFiP taxpayer data breach (August 2026)",
-  "summary": "France's tax authority confirmed that attackers using stolen or impersonated credentials accessed its systems during June and July 2026 and stole personal and tax data belonging to about 678,000 individuals and businesses.",
-  "dates": {
-    "disclosed": "2026-08-14",
-    "occurred": "2026-08-12",
-    "confirmed": null,
-    "published": "2026-08-14T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:58.868Z"
+  "source": {
+    "key": "cb:direction-generale-des-finances-publiques-2026-08-14",
+    "hash": "5d408f7d15ef7e799aff6625748350a432e8ed6d67c0ff28397e4542e587c03a"
   },
-  "claim": null,
+  "disclosedOn": "2026-08-14",
+  "occurredOn": "2026-08-12",
   "classification": {
-    "vector": "unknown",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "impact": "data-theft",
     "responseStatus": "contained"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 6.5,
-    "base": 7.2,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 4.9,
-      "organisations": 4.5,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      },
-      {
-        "party": "organisations",
-        "kind": "PRI",
-        "severity": 2
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:H/PS:3/OB:X/OS:2/SB:N/SS:0/H:P-PRI3+O-PRI2/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "credentials",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-02925",
-    "name": "Direction Générale des Finances Publiques",
-    "slug": "direction-generale-des-finances-publiques",
-    "sectors": [
-      "public-administration"
-    ],
-    "naics": [
-      "92"
-    ],
-    "countries": [
-      "FR"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-01321",
-      "name": "ZeroBytes",
-      "slug": "zerobytes"
-    }
+  "sectors": [
+    "public-administration"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "countries": [
+    "FR"
+  ],
+  "tags": [
+    "data-breach",
+    "government",
+    "france",
+    "tax",
+    "credential-theft",
+    "dgfip"
+  ],
+  "figures": {
     "recordsAffected": 678000,
-    "peopleAffected": 678000,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "peopleAffected": 678000
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:H/PS:3/OB:X/OS:2/SB:N/SS:0/H:P-PRI3+O-PRI2",
+  "victim": {
+    "name": "Direction Générale des Finances Publiques",
+    "hq": {
+      "lat": 48.8409,
+      "lng": 2.3766,
+      "city": "Paris (Bercy), France"
+    }
+  },
+  "actorNames": [
+    "ZeroBytes"
+  ],
+  "parties": [
     {
-      "date": "2026-06 / ",
-      "event": "Unauthorised access occurs using stolen or impersonated credentials belonging to a DGFiP employee and an authorised third party."
+      "role": "victim",
+      "ref": "ORG-02925",
+      "name": "Direction Générale des Finances Publiques"
     },
     {
-      "date": "2026-08-12",
-      "event": "A threat actor using the handle 'ZeroBytes' claims the attack and lists a stolen database for sale on the PwnForums hacking forum."
-    },
-    {
-      "date": "2026-08-14",
-      "event": "DGFiP confirms the breach in a press release, putting the number of affected individuals and businesses at about 678,000."
+      "role": "actor",
+      "ref": "ACT-01321",
+      "name": "ZeroBytes"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "direction-generale-des-finances-publiques-2026-08-14"
+  },
   "references": [
     "https://www.securityweek.com/680000-impacted-by-french-tax-authority-data-breach/",
     "https://www.bleepingcomputer.com/news/security/french-tax-authority-data-breach-affects-678-000-individuals/",
     "https://www.theregister.com/security/2026/08/14/french-tax-authority-admits-data-heist-after-crook-touts-2m-records/5287885"
   ],
-  "crosswalk": {
-    "cyberbreaches": "direction-generale-des-finances-publiques-2026-08-14"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "DGFiP taxpayer data breach (August 2026)",
+      "summary": "France's tax authority confirmed that attackers using stolen or impersonated credentials accessed its systems during June and July 2026 and stole personal and tax data belonging to about 678,000 individuals and businesses.",
+      "body": "On **14 August 2026**, France's tax authority — the **Direction Générale des Finances Publiques (DGFiP)** — confirmed that attackers had breached its information systems and stolen data belonging to roughly **678,000 taxpayers**. The authority disclosed the incident after a threat actor advertised a stolen database for sale on a hacking forum.\n\n## What happened\n\nAccording to DGFiP, the intrusion relied on **stolen or impersonated credentials** belonging to a DGFiP employee and an authorised third party. The unauthorised access took place during **June and July 2026**. The breach came to light after a threat actor using the handle **\"ZeroBytes\"** claimed the attack and, on **12 August**, listed the stolen database for sale on the **PwnForums** forum, touting a far larger record count than DGFiP ultimately confirmed. The authority issued a press release confirming the breach on **14 August**.\n\nThe stolen data covered approximately **390,000 individuals and 285,000 businesses** and included **names, dates of birth, addresses and land-registry information**, along with tax details such as **reference tax income, family-quotient information and withholding-tax rates**.\n\nCrucially, DGFiP stressed that taxpayers' online **\"Finances publiques\" accounts were not compromised**, and that personal and business **usernames and passwords were not exposed** in the incident.\n\n## Impact\n\n- Personal and tax data for about **678,000 individuals and businesses** was stolen.\n- Exposed fields — identity, address, land-registry and income data — create meaningful **fraud and identity-theft risk**, and a strong basis for **tax-themed phishing** against French taxpayers.\n- Online tax accounts and credentials were reported unaffected, limiting the risk of direct account takeover.\n\n## Why it matters\n\nThe DGFiP breach is a reminder that **credential compromise of trusted insiders and third parties** — not a headline software exploit — is often enough to reach a government's most sensitive citizen data. It is also the second significant incident to strike France's tax administration in 2026, following an earlier breach of the FICOBA bank-account registry, underscoring the persistent targeting of national tax systems. For a public body holding identity, property and income records on essentially the entire adult population, even a breach limited to descriptive data hands criminals precisely the details needed to make **impersonation and tax-fraud lures** convincing.",
+      "timeline": [
+        {
+          "date": "2026-06 / ",
+          "event": "Unauthorised access occurs using stolen or impersonated credentials belonging to a DGFiP employee and an authorised third party."
+        },
+        {
+          "date": "2026-08-12",
+          "event": "A threat actor using the handle 'ZeroBytes' claims the attack and lists a stolen database for sale on the PwnForums hacking forum."
+        },
+        {
+          "date": "2026-08-14",
+          "event": "DGFiP confirms the breach in a press release, putting the number of affected individuals and businesses at about 678,000."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Fuite de données des contribuables de la DGFiP (août 2026)",
+      "summary": "L'administration fiscale française a confirmé que des attaquants utilisant des identifiants volés ou usurpés avaient accédé à ses systèmes en juin et juillet 2026 et dérobé des données personnelles et fiscales d'environ 678 000 particuliers et entreprises.",
+      "body": "Le **14 août 2026**, l'administration fiscale française — la **Direction Générale des Finances Publiques (DGFiP)** — a confirmé que des attaquants avaient pénétré ses systèmes d'information et dérobé des données appartenant à environ **678 000 contribuables**. L'administration a divulgué l'incident après qu'un acteur malveillant a mis en vente une base de données volée sur un forum de piratage.\n\n## Ce qui s'est passé\n\nSelon la DGFiP, l'intrusion reposait sur des **identifiants volés ou usurpés** appartenant à un agent de la DGFiP et à un tiers autorisé. L'accès non autorisé a eu lieu au cours des mois de **juin et juillet 2026**. La fuite a été mise au jour après qu'un acteur malveillant utilisant le pseudonyme **« ZeroBytes »** a revendiqué l'attaque et, le **12 août**, mis en vente la base de données volée sur le forum **PwnForums**, en annonçant un nombre d'enregistrements bien supérieur à celui finalement confirmé par la DGFiP. L'administration a publié un communiqué confirmant la fuite le **14 août**.\n\nLes données dérobées concernaient environ **390 000 particuliers et 285 000 entreprises** et comprenaient les **noms, dates de naissance, adresses et informations cadastrales**, ainsi que des données fiscales telles que le **revenu fiscal de référence, les informations de quotient familial et les taux de prélèvement à la source**.\n\nDe façon cruciale, la DGFiP a souligné que les comptes en ligne **« Finances publiques » des contribuables n'ont pas été compromis**, et que les **identifiants et mots de passe** des particuliers et des entreprises n'ont pas été exposés lors de l'incident.\n\n## Impact\n\n- Des données personnelles et fiscales d'environ **678 000 particuliers et entreprises** ont été volées.\n- Les champs exposés — identité, adresse, données cadastrales et de revenus — créent un **risque significatif de fraude et d'usurpation d'identité**, ainsi qu'une base solide pour des **campagnes de hameçonnage à thème fiscal** visant les contribuables français.\n- Les comptes fiscaux en ligne et les identifiants ont été signalés comme non affectés, limitant le risque de prise de contrôle directe des comptes.\n\n## Pourquoi c'est important\n\nLa fuite de la DGFiP rappelle que la **compromission d'identifiants d'initiés et de tiers de confiance** — et non un spectaculaire exploit logiciel — suffit souvent à atteindre les données citoyennes les plus sensibles d'un État. C'est aussi le deuxième incident majeur à toucher l'administration fiscale française en 2026, après une précédente fuite du registre des comptes bancaires FICOBA, ce qui souligne le ciblage persistant des systèmes fiscaux nationaux. Pour un organisme public détenant des données d'identité, de patrimoine et de revenus sur la quasi-totalité de la population adulte, même une fuite limitée à des données descriptives fournit aux criminels précisément les éléments nécessaires pour rendre convaincants leurs **leurres d'usurpation et de fraude fiscale**.",
+      "timeline": [
+        {
+          "date": "2026-06 / ",
+          "event": "L'accès non autorisé se produit à l'aide d'identifiants volés ou usurpés appartenant à un agent de la DGFiP et à un tiers autorisé."
+        },
+        {
+          "date": "2026-08-12",
+          "event": "Un acteur malveillant utilisant le pseudonyme « ZeroBytes » revendique l'attaque et met en vente une base de données volée sur le forum de piratage PwnForums."
+        },
+        {
+          "date": "2026-08-14",
+          "event": "La DGFiP confirme la fuite dans un communiqué, évaluant à environ 678 000 le nombre de particuliers et d'entreprises concernés."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-08-14T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:22.032Z",
+  "updatedAt": "2026-11-30T21:00:58.868Z"
 }

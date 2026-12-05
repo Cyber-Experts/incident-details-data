@@ -1,182 +1,73 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2023-07103",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2023-07103",
   "state": "published",
-  "lang": "en",
-  "title": "Shell: personal data of former BG Group employees taken through MOVEit and published by Cl0p",
-  "summary": "Shell said a cyber security incident had affected MOVEit Transfer, a third-party tool used by a small number of its employees and customers, with no evidence of impact on its core IT systems, and that it was not communicating with the attackers. It later said some personal information of BG Group employees had been accessed without authorisation; in September 2023 it said the affected people had worked with BG Group in Australia, that the data dated from 2013 and that they faced a risk of identity theft and phishing. Cl0p listed Shell on its leak site and published files it said it had taken. Shell did not say how many people were affected.",
-  "dates": {
-    "disclosed": "2023-06-15",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2026-12-02T18:45:48.591Z",
-    "updated": "2026-12-02T18:45:48.592Z"
+  "indexable": true,
+  "source": {
+    "key": "id:2023-06-15-shell",
+    "hash": "e5c97cc8041c462a3e759f601cca7b050f50f4387e0dabba6318c7a9997b6eae"
   },
+  "eventKey": "moveit-2023",
+  "disclosedOn": "2023-06-15",
   "claim": {
-    "claimedOn": "2023-06-15",
-    "victimResponse": null,
-    "responseOn": null,
-    "responseSource": null,
-    "checkedOn": null,
-    "checkMethod": null
+    "claimedOn": "2023-06-15"
   },
   "classification": {
-    "vector": "zero-day",
+    "confidence": "confirmed",
     "impact": "data-theft",
+    "vector": "zero-day",
     "motive": "financial",
+    "actorType": "criminal",
     "causes": [
       "ICE-202"
-    ],
-    "confidence": "confirmed",
-    "actorType": "criminal",
-    "responseStatus": "unknown"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.9,
-    "base": 1.9,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 1.4,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 2
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "A",
-      "SP": "C"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:2/OB:L/OS:U/SB:U/SS:U/H:P-PRI2/AS:C/AC:A/SP:C"
-  },
+  "sectors": [
+    "mining"
+  ],
+  "countries": [
+    "GB",
+    "AU"
+  ],
   "harm": {
     "data": "published",
-    "sensitivity": "basic",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
+    "sensitivity": "basic"
   },
   "victim": {
-    "id": "ORG-48230",
-    "name": "Shell",
-    "slug": "shell",
-    "sectors": [
-      "mining"
-    ],
-    "naics": [
-      "21"
-    ],
-    "countries": [
-      "GB",
-      "AU"
-    ],
-    "sameEvent": [
-      "INC-2023-00039",
-      "INC-2023-07092",
-      "INC-2023-07093",
-      "INC-2023-07094",
-      "INC-2023-07095",
-      "INC-2023-07096",
-      "INC-2023-07097",
-      "INC-2023-07098",
-      "INC-2023-07099",
-      "INC-2023-07100",
-      "INC-2023-07101",
-      "INC-2023-07102",
-      "INC-2023-07104",
-      "INC-2023-07105",
-      "INC-2023-07106",
-      "INC-2023-07107",
-      "INC-2023-07108",
-      "INC-2023-07109",
-      "INC-2023-07110",
-      "INC-2023-07111",
-      "INC-2023-07112",
-      "INC-2023-07113",
-      "INC-2023-07114",
-      "INC-2023-07115",
-      "INC-2023-07116",
-      "INC-2023-07117",
-      "INC-2023-07118"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "name": "Shell"
   },
-  "actors": [
+  "actorNames": [
+    "Clop"
+  ],
+  "parties": [
     {
-      "id": "ACT-00070",
+      "role": "victim",
+      "ref": "ORG-48230",
+      "name": "Shell"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00070",
       "name": "Clop",
-      "slug": "clop",
-      "aliases": [
-        "Cl0p"
-      ],
-      "attribution": {
-        "basis": "self-claimed",
-        "certainty": "stated",
-        "source": "https://www.securityweek.com/shell-confirms-moveit-related-breach-after-ransomware-group-leaks-data/"
-      }
-    }
-  ],
-  "individuals": [],
-  "malware": [],
-  "products": [
-    {
-      "name": "MOVEit Transfer",
-      "slug": "moveit-transfer"
-    }
-  ],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [
-      "INC-2023-00039"
-    ],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [
-    "CVE-2023-34362"
-  ],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2023-06-15",
-      "event": "Shell confirms a MOVEit Transfer incident."
+      "basis": "self-claimed",
+      "source": "https://www.securityweek.com/shell-confirms-moveit-related-breach-after-ransomware-group-leaks-data/"
     },
     {
-      "date": "2023-07-05",
-      "event": "Shell says personal information of BG Group employees was accessed; Cl0p publishes files."
-    },
+      "role": "exploited-product",
+      "ref": "product/moveit-transfer",
+      "name": "MOVEit Transfer"
+    }
+  ],
+  "links": [
     {
-      "date": "2023-09-15",
-      "event": "Shell says the affected people worked with BG Group in Australia and the data dates from 2013."
+      "type": "downstream-of",
+      "to": "INC-2023-00039",
+      "source": "https://therecord.media/shell-impacted-in-clop-ransomware-attack",
+      "createdAt": "2026-12-02T18:45:48.595Z"
+    }
+  ],
+  "cves": [
+    {
+      "id": "CVE-2023-34362"
     }
   ],
   "references": [
@@ -185,18 +76,45 @@
     "https://www.bitdefender.com/en-au/blog/hotforsecurity/shell-tells-employees-hackers-got-their-data-from-moveit-attack",
     "https://www.insurancejournal.com/news/international/2023/09/15/740470.htm"
   ],
-  "crosswalk": {},
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "Shell: personal data of former BG Group employees taken through MOVEit and published by Cl0p",
+      "summary": "Shell said a cyber security incident had affected MOVEit Transfer, a third-party tool used by a small number of its employees and customers, with no evidence of impact on its core IT systems, and that it was not communicating with the attackers. It later said some personal information of BG Group employees had been accessed without authorisation; in September 2023 it said the affected people had worked with BG Group in Australia, that the data dated from 2013 and that they faced a risk of identity theft and phishing. Cl0p listed Shell on its leak site and published files it said it had taken. Shell did not say how many people were affected.",
+      "timeline": [
+        {
+          "date": "2023-06-15",
+          "event": "Shell confirms a MOVEit Transfer incident."
+        },
+        {
+          "date": "2023-07-05",
+          "event": "Shell says personal information of BG Group employees was accessed; Cl0p publishes files."
+        },
+        {
+          "date": "2023-09-15",
+          "event": "Shell says the affected people worked with BG Group in Australia and the data dates from 2013."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Shell : données personnelles d'anciens employés de BG Group dérobées via MOVEit et publiées par Cl0p",
+      "summary": "Shell a indiqué qu'un incident de cybersécurité avait touché MOVEit Transfer, un outil tiers utilisé par un petit nombre de ses employés et clients, sans signe d'atteinte à ses systèmes informatiques principaux, et qu'il ne communiquait pas avec les attaquants. Le groupe a ensuite précisé que des informations personnelles d'employés de BG Group avaient été consultées sans autorisation ; en septembre 2023, il a indiqué que les personnes concernées avaient travaillé pour BG Group en Australie, que les données dataient de 2013 et qu'elles s'exposaient à un risque d'usurpation d'identité et d'hameçonnage. Cl0p a inscrit Shell sur son site de fuite et publié des fichiers qu'il affirmait avoir dérobés. Shell n'a pas précisé le nombre de personnes touchées.",
+      "timeline": [
+        {
+          "date": "2023-06-15",
+          "event": "Shell confirme un incident lié à MOVEit Transfer."
+        },
+        {
+          "date": "2023-07-05",
+          "event": "Shell indique que des informations personnelles d'employés de BG Group ont été consultées ; Cl0p publie des fichiers."
+        },
+        {
+          "date": "2023-09-15",
+          "event": "Shell précise que les personnes concernées ont travaillé pour BG Group en Australie et que les données datent de 2013."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-12-02T18:45:48.591Z",
+  "createdAt": "2026-12-02T18:45:48.592Z",
+  "updatedAt": "2026-12-02T18:45:48.592Z"
 }

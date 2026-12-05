@@ -1,169 +1,113 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00670",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00670",
   "state": "published",
-  "lang": "en",
-  "title": "Pennsylvania Office of Attorney General ransomware attack",
-  "summary": "A ransomware attack knocked the Pennsylvania Office of Attorney General's website, email and phone systems offline for weeks, disrupting court cases; the Inc extortion group later claimed responsibility and the office confirmed a data breach without paying a ransom.",
-  "dates": {
-    "disclosed": "2026-08-11",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2026-08-11T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:58.636Z"
+  "source": {
+    "key": "cb:pennsylvania-attorney-general-2026-08-11",
+    "hash": "4aa1cc4171802b6e8b3b1befb1678895721a93348d5830003434cd8da8d2be17"
   },
-  "claim": null,
+  "disclosedOn": "2026-08-11",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "criminal",
-    "responseStatus": "ongoing"
+    "responseStatus": "ongoing",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 4.1,
-    "base": 4.6,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 2.1,
-      "society": 2.7
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      },
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 3
-      },
-      {
-        "party": "society",
-        "kind": "FUN",
-        "severity": 2
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:1/OB:L/OS:3/SB:M/SS:2/H:P-PRI1+O-FUN3+S-FUN2/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "ransomware",
+    "government",
+    "inc-ransom",
+    "extortion",
+    "pennsylvania"
+  ],
+  "rated": "PB:U/PS:1/OB:L/OS:3/SB:M/SS:2/H:P-PRI1+O-FUN3+S-FUN2",
   "victim": {
-    "id": "ORG-03406",
     "name": "Pennsylvania Office of Attorney General",
-    "slug": "pennsylvania-office-of-attorney-general",
-    "sectors": [
-      "public-administration"
-    ],
-    "naics": [
-      "92"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 40.2649,
+      "lng": -76.883,
+      "city": "Harrisburg, Pennsylvania"
+    }
   },
-  "actors": [
+  "actorNames": [
+    "INC Ransom"
+  ],
+  "parties": [
     {
-      "id": "ACT-00195",
-      "name": "INC Ransom",
-      "slug": "incransom",
-      "aliases": [
-        "Incransom",
-        "GOLD IONIC"
-      ],
-      "externalIds": {
-        "mitre": "G1032"
-      }
+      "role": "victim",
+      "ref": "ORG-03406",
+      "name": "Pennsylvania Office of Attorney General"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00195",
+      "name": "INC Ransom"
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "pennsylvania-attorney-general-2026-08-11"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2026-08-11",
-      "event": "The Pennsylvania Office of Attorney General discloses via social media that its entire network is down, including its website, email and main phone line."
-    },
-    {
-      "date": "2026-08-14",
-      "event": "Website access is partially restored."
-    },
-    {
-      "date": "2026-08-18",
-      "event": "Attorney General Dave Sunday announces that employees are gradually regaining access to email; phone lines remain down."
-    },
-    {
-      "date": "2026-08-29",
-      "event": "Sunday confirms file-encrypting ransomware was used and that no ransom was paid; the Inc extortion group posts sample documents on its leak site claiming responsibility."
-    }
-  ],
   "references": [
     "https://www.securityweek.com/pennsylvania-attorney-general-confirms-ransomware-behind-weeks-long-outage/",
     "https://www.securityweek.com/pennsylvania-attorney-general-confirms-data-breach-after-ransomware-attack/",
     "https://therecord.media/pennsylvania-attorney-general-office-ransomware-attack-recovery",
     "https://www.infosecurity-magazine.com/news/ransomware-pennsylvania-ag/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "pennsylvania-attorney-general-2026-08-11"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "Pennsylvania Office of Attorney General ransomware attack",
+      "summary": "A ransomware attack knocked the Pennsylvania Office of Attorney General's website, email and phone systems offline for weeks, disrupting court cases; the Inc extortion group later claimed responsibility and the office confirmed a data breach without paying a ransom.",
+      "body": "On **11 August 2026**, the **Pennsylvania Office of Attorney General (OAG)** disclosed that its **entire network was down** — including its website, email and main phone line — in what would prove to be a **ransomware attack** causing a weeks-long outage across offices statewide. The disruption delayed court cases and cut off routine public contact with the Commonwealth's top law-enforcement agency.\n\n## What happened\n\nThe OAG first announced the outage via social media on **11 August**, initially describing a network-wide disruption without confirming a cause. Recovery was slow: **website access was partially restored around 14 August**, and on **18 August** Attorney General **Dave Sunday** said staff were gradually regaining access to email, with phone lines still down.\n\nOn **29 August**, Sunday confirmed that the incident involved the deployment of **file-encrypting ransomware**, and that the office had **not paid a ransom**. He declined to name the group, citing the ongoing investigation. The **Inc** extortion group — known for targeting healthcare, education and government entities — claimed responsibility by posting sample documents it said were stolen from the OAG on its data-leak site. Cybersecurity firm Comparitech reported that Inc claimed to have stolen roughly **5.7 terabytes** of data from the agency.\n\n## Impact\n\n- A **weeks-long outage** of the OAG's website, email and phone systems, disrupting operations across Commonwealth offices and delaying court proceedings.\n- The office confirmed a **data breach** following the ransomware deployment; the full scope of stolen data was still being assessed.\n- The OAG **refused to pay** the ransom and worked to rebuild systems from backups.\n\n## Why it matters\n\nThe attack shows how a **ransomware intrusion at a single government agency** can degrade the machinery of justice itself — delaying cases and severing the public's ability to reach prosecutors. The OAG's decision **not to pay** aligns with law-enforcement guidance but came at the cost of a prolonged, visible recovery, illustrating the operational price of resilience. The involvement of **Inc**, an established double-extortion operation, reflects the continued targeting of **state and local government** entities that hold sensitive investigative and personal data yet often run on constrained security budgets.",
+      "timeline": [
+        {
+          "date": "2026-08-11",
+          "event": "The Pennsylvania Office of Attorney General discloses via social media that its entire network is down, including its website, email and main phone line."
+        },
+        {
+          "date": "2026-08-14",
+          "event": "Website access is partially restored."
+        },
+        {
+          "date": "2026-08-18",
+          "event": "Attorney General Dave Sunday announces that employees are gradually regaining access to email; phone lines remain down."
+        },
+        {
+          "date": "2026-08-29",
+          "event": "Sunday confirms file-encrypting ransomware was used and that no ransom was paid; the Inc extortion group posts sample documents on its leak site claiming responsibility."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre le bureau du procureur général de Pennsylvanie",
+      "summary": "Une attaque par rançongiciel a mis hors ligne pendant plusieurs semaines le site web, la messagerie et les systèmes téléphoniques du bureau du procureur général de Pennsylvanie, perturbant des affaires judiciaires ; le groupe d'extorsion Inc a ensuite revendiqué l'attaque et le bureau a confirmé une fuite de données sans payer de rançon.",
+      "body": "Le **11 août 2026**, le **bureau du procureur général de Pennsylvanie (OAG)** a révélé que l'**ensemble de son réseau était hors service** — y compris son site web, sa messagerie et sa ligne téléphonique principale — dans ce qui se révélera être une **attaque par rançongiciel** provoquant une panne de plusieurs semaines dans les bureaux de tout l'État. La perturbation a retardé des affaires judiciaires et coupé le contact courant du public avec la principale agence de maintien de l'ordre du Commonwealth.\n\n## Ce qui s'est passé\n\nL'OAG a d'abord annoncé la panne sur les réseaux sociaux le **11 août**, décrivant initialement une perturbation à l'échelle du réseau sans en confirmer la cause. La reprise a été lente : l'**accès au site web a été partiellement rétabli vers le 14 août**, et le **18 août**, le procureur général **Dave Sunday** a indiqué que le personnel retrouvait progressivement l'accès à la messagerie, les lignes téléphoniques restant coupées.\n\nLe **29 août**, Sunday a confirmé que l'incident impliquait le déploiement d'un **rançongiciel chiffrant les fichiers** et que le bureau n'avait **pas payé de rançon**. Il a refusé de nommer le groupe, invoquant l'enquête en cours. Le groupe d'extorsion **Inc** — connu pour cibler les entités de la santé, de l'éducation et du secteur public — a revendiqué l'attaque en publiant sur son site de fuite des documents-échantillons qu'il affirme avoir volés à l'OAG. La société de cybersécurité Comparitech a rapporté qu'Inc affirmait avoir dérobé environ **5,7 téraoctets** de données à l'agence.\n\n## Impact\n\n- Une **panne de plusieurs semaines** du site web, de la messagerie et des systèmes téléphoniques de l'OAG, perturbant les opérations dans les bureaux du Commonwealth et retardant des procédures judiciaires.\n- Le bureau a confirmé une **fuite de données** à la suite du déploiement du rançongiciel ; l'ampleur totale des données volées était encore en cours d'évaluation.\n- L'OAG a **refusé de payer** la rançon et a travaillé à reconstruire ses systèmes à partir de sauvegardes.\n\n## Pourquoi c'est important\n\nL'attaque montre comment une **intrusion par rançongiciel dans une seule agence gouvernementale** peut dégrader la machine judiciaire elle-même — retardant les affaires et coupant la capacité du public à joindre les procureurs. La décision de l'OAG de **ne pas payer** est conforme aux recommandations des forces de l'ordre, mais au prix d'une reprise prolongée et visible, illustrant le coût opérationnel de la résilience. L'implication d'**Inc**, une opération de double extorsion établie, reflète le ciblage continu des entités **gouvernementales locales et étatiques** qui détiennent des données d'enquête et personnelles sensibles tout en fonctionnant souvent avec des budgets de sécurité limités.",
+      "timeline": [
+        {
+          "date": "2026-08-11",
+          "event": "Le bureau du procureur général de Pennsylvanie annonce sur les réseaux sociaux que l'ensemble de son réseau est hors service, y compris son site web, sa messagerie et sa ligne téléphonique principale."
+        },
+        {
+          "date": "2026-08-14",
+          "event": "L'accès au site web est partiellement rétabli."
+        },
+        {
+          "date": "2026-08-18",
+          "event": "Le procureur général Dave Sunday annonce que les employés retrouvent progressivement l'accès à leur messagerie ; les lignes téléphoniques restent hors service."
+        },
+        {
+          "date": "2026-08-29",
+          "event": "Sunday confirme qu'un rançongiciel chiffrant les fichiers a été utilisé et qu'aucune rançon n'a été payée ; le groupe d'extorsion Inc publie des documents-échantillons sur son site de fuite pour revendiquer l'attaque."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-08-11T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:21.954Z",
+  "updatedAt": "2026-11-30T21:00:58.636Z"
 }

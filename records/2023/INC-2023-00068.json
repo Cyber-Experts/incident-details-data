@@ -1,146 +1,71 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2023-00068",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2023-00068",
   "state": "published",
-  "lang": "en",
-  "title": "Boeing LockBit ransomware via Citrix Bleed (2023)",
-  "summary": "LockBit operators exploited the Citrix Bleed vulnerability (CVE-2023-4966) to enter Boeing's parts and distribution business. Boeing did not pay; LockBit leaked roughly 45 GB of data, including Citrix logs, email backups, supplier lists, and 2020 pricing data.",
-  "dates": {
-    "disclosed": "2023-10-27",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2023-10-27T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:16.009Z"
+  "source": {
+    "key": "cb:boeing-lockbit-2023",
+    "hash": "219e4526da0ee07e21717ac5b7b2f24d239022bd461bce4687f6cb7c6e19cba8"
   },
-  "claim": null,
+  "disclosedOn": "2023-10-27",
   "classification": {
-    "vector": "vulnerability-exploit",
-    "impact": "extortion",
-    "motive": "financial",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "criminal",
-    "responseStatus": "contained"
+    "impact": "extortion",
+    "vector": "vulnerability-exploit",
+    "motive": "financial",
+    "responseStatus": "contained",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.1,
-    "base": 1.2,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:1/OB:L/OS:U/SB:U/SS:U/H:P-PRI1/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "manufacturing",
+    "public-administration"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "ransomware",
+    "lockbit",
+    "citrix-bleed",
+    "aerospace",
+    "supply-chain",
+    "no-pay"
+  ],
   "victim": {
-    "id": "ORG-00989",
     "name": "Boeing — Parts and Distribution business",
-    "slug": "boeing-parts-and-distribution-business",
-    "sectors": [
-      "manufacturing",
-      "public-administration"
-    ],
-    "naics": [
-      "31-33",
-      "92"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00135",
-      "name": "LockBit",
-      "slug": "lockbit",
-      "aliases": [
-        "LockBit 2.0",
-        "LockBit 3.0",
-        "LockBit Black",
-        "LockBit Green"
-      ]
+    "hq": {
+      "lat": 38.8966,
+      "lng": -77.0263,
+      "city": "Arlington, Virginia"
     }
+  },
+  "actorNames": [
+    "LockBit"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [
+  "parties": [
     {
+      "role": "victim",
+      "ref": "ORG-00989",
+      "name": "Boeing — Parts and Distribution business"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00135",
+      "name": "LockBit"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/citrix-netscaler-adc-and-netscaler-gateway",
       "name": "Citrix NetScaler ADC and NetScaler Gateway",
-      "slug": "citrix-netscaler-adc-and-netscaler-gateway"
+      "enriched": true
     }
   ],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [
-    "CVE-2023-4966"
-  ],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "cves": [
     {
-      "date": "2023-10-27",
-      "event": "LockBit claims it has stolen 'a tremendous amount' of sensitive data from Boeing and demands a ransom by 2 November 2023."
-    },
-    {
-      "date": "2023-11-02",
-      "event": "Boeing confirms it is responding to a cyber incident impacting its parts and distribution business. LockBit's ransom deadline passes; Boeing declines to pay."
-    },
-    {
-      "date": "2023-11-10",
-      "event": "LockBit releases all data it claims to hold from Boeing — approximately 43–45 GB — to its dark-web leak site. Contents include Citrix logs, email backups, audit and security-control documents dated as recently as 22 October 2023."
-    },
-    {
-      "date": "2023-11",
-      "event": "Researchers analysing leaked material conclude LockBit likely exploited CVE-2023-4966 ('Citrix Bleed') as the initial access vector."
+      "id": "CVE-2023-4966"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "boeing-lockbit-2023"
+  },
   "references": [
     "https://www.cybersecuritydive.com/news/boeing-files-leaked-claim/699579/",
     "https://www.theregister.com/2023/11/10/lockbit_leaks_boeing_files/",
@@ -148,22 +73,55 @@
     "https://therecord.media/boeing-investigating-leaked-lockbit-data",
     "https://securityaffairs.com/154115/cyber-crime/lockbit-ransomware-leaked-boeing-data.html"
   ],
-  "crosswalk": {
-    "cyberbreaches": "boeing-lockbit-2023"
-  },
-  "veris": {
-    "action": [
-      "hacking",
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "Boeing LockBit ransomware via Citrix Bleed (2023)",
+      "summary": "LockBit operators exploited the Citrix Bleed vulnerability (CVE-2023-4966) to enter Boeing's parts and distribution business. Boeing did not pay; LockBit leaked roughly 45 GB of data, including Citrix logs, email backups, supplier lists, and 2020 pricing data.",
+      "body": "In late October 2023, the **LockBit** ransomware operation announced it had stolen \"a tremendous amount\" of data from **Boeing** and would publish it unless the aerospace giant paid by 2 November. Boeing confirmed an incident affecting its **parts and distribution business** on 2 November and **declined to pay**. On 10 November, LockBit released approximately **45 GB** of Boeing data publicly. Analysis of the leak indicated the attackers had exploited the **Citrix Bleed** vulnerability (**CVE-2023-4966**) for initial access.\n\n## What happened\n\nBoeing's parts and distribution business is the global infrastructure that handles spare-part orders, technical-supplier coordination, and the routine commercial flow of aerospace components. On **27 October 2023**, LockBit posted a public claim threatening release of stolen Boeing data unless a ransom was paid by **2 November**. Boeing confirmed it was responding to a cyber incident the same day the deadline passed and **declined to negotiate**.\n\nOn **10 November**, LockBit released all the data it claimed to have — approximately **43–45 GB**. The contents included:\n\n- **Citrix logs** dated as recently as 22 October 2023.\n- **Email backups**, provisioning service data.\n- **Audits and security-control documents**.\n- Boeing **training materials**.\n- Lists of Boeing's **technical suppliers and distributors** across Europe and North America (names, locations, phone numbers).\n- Boeing **financial details** including sales, rebates, **cost of poor quality** (COPQ) reports, and pricing data for 2020.\n\nResearchers cross-referencing the leaked material against published vulnerability data concluded that LockBit likely exploited **CVE-2023-4966 (Citrix Bleed)** to gain initial access — the same flaw used in the contemporaneous ICBC attack.\n\n## Impact\n\n- ~**45 GB** of Boeing data released publicly.\n- Supplier and distributor contact data, internal pricing, and audit documents exposed.\n- Boeing **refused to pay** — one of the highest-profile no-pay decisions in U.S. ransomware.\n- Citrix Bleed (CVE-2023-4966) confirmed as the initial-access vector.\n\n## Why it matters\n\nThe Boeing case combines two firsts on a public scale: **Citrix Bleed at industrial scale** (also seen at ICBC) and a major U.S. defence-adjacent contractor publicly **refusing to pay** LockBit. The leak's content composition — supplier lists, pricing data, COPQ reports — also shows how thoroughly modern ransomware extortion harvests **commercial intelligence** from a target before the encryption stage.",
+      "timeline": [
+        {
+          "date": "2023-10-27",
+          "event": "LockBit claims it has stolen 'a tremendous amount' of sensitive data from Boeing and demands a ransom by 2 November 2023."
+        },
+        {
+          "date": "2023-11-02",
+          "event": "Boeing confirms it is responding to a cyber incident impacting its parts and distribution business. LockBit's ransom deadline passes; Boeing declines to pay."
+        },
+        {
+          "date": "2023-11-10",
+          "event": "LockBit releases all data it claims to hold from Boeing — approximately 43–45 GB — to its dark-web leak site. Contents include Citrix logs, email backups, audit and security-control documents dated as recently as 22 October 2023."
+        },
+        {
+          "date": "2023-11",
+          "event": "Researchers analysing leaked material conclude LockBit likely exploited CVE-2023-4966 ('Citrix Bleed') as the initial access vector."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Rançongiciel LockBit contre Boeing via Citrix Bleed (2023)",
+      "summary": "Les opérateurs de LockBit ont exploité la vulnérabilité Citrix Bleed (CVE-2023-4966) pour pénétrer dans l'activité de pièces détachées et de distribution de Boeing. Boeing n'a pas payé ; LockBit a divulgué environ 45 Go de données, dont des journaux Citrix, des sauvegardes de courriels, des listes de fournisseurs et des données tarifaires de 2020.",
+      "body": "Fin octobre 2023, l'opération de rançongiciel **LockBit** a annoncé avoir volé « une quantité énorme » de données à **Boeing** et qu'elle les publierait sauf paiement par le géant de l'aérospatial avant le 2 novembre. Boeing a confirmé un incident affectant son **activité de pièces détachées et de distribution** le 2 novembre et **a refusé de payer**. Le 10 novembre, LockBit a publié environ **45 Go** de données de Boeing au grand public. L'analyse de la fuite a indiqué que les attaquants avaient exploité la vulnérabilité **Citrix Bleed** (**CVE-2023-4966**) pour leur accès initial.\n\n## Ce qui s'est passé\n\nL'activité de pièces détachées et de distribution de Boeing est l'infrastructure mondiale qui gère les commandes de pièces de rechange, la coordination avec les fournisseurs techniques et le flux commercial courant des composants aérospatiaux. Le **27 octobre 2023**, LockBit a publié une revendication menaçant de publier les données volées de Boeing sauf paiement d'une rançon avant le **2 novembre**. Boeing a confirmé répondre à un incident cyber le jour même de l'expiration du délai et **a refusé de négocier**.\n\nLe **10 novembre**, LockBit a publié l'intégralité des données qu'il prétendait détenir — environ **43 à 45 Go**. Le contenu comprenait :\n\n- Des **journaux Citrix** datés du 22 octobre 2023 au plus tard.\n- Des **sauvegardes de courriels**, des données de service de provisionnement.\n- Des **audits et documents de contrôle de sécurité**.\n- Des **supports de formation** de Boeing.\n- Des listes de **fournisseurs techniques et distributeurs** de Boeing en Europe et en Amérique du Nord (noms, lieux, numéros de téléphone).\n- Des **détails financiers** de Boeing, dont des ventes, des remises, des rapports de **coût de non-qualité** (COPQ) et des données tarifaires pour 2020.\n\nLes chercheurs croisant les données divulguées avec les vulnérabilités publiées ont conclu que LockBit avait probablement exploité **CVE-2023-4966 (Citrix Bleed)** pour obtenir l'accès initial — la même faille utilisée dans l'attaque contemporaine de l'ICBC.\n\n## Impact\n\n- ~**45 Go** de données de Boeing publiées au grand public.\n- Contacts de fournisseurs et distributeurs, tarification interne et documents d'audit exposés.\n- Boeing **a refusé de payer** — l'une des décisions de non-paiement les plus médiatisées dans les rançongiciels américains.\n- Citrix Bleed (CVE-2023-4966) confirmée comme vecteur d'accès initial.\n\n## Pourquoi cela compte\n\nLe cas Boeing combine deux premières à grande échelle publique : **Citrix Bleed à l'échelle industrielle** (également observé à l'ICBC) et un grand prestataire américain lié à la défense **refusant publiquement de payer** LockBit. La composition du contenu de la fuite — listes de fournisseurs, données tarifaires, rapports COPQ — montre également avec quelle minutie l'extorsion par rançongiciel moderne moissonne le **renseignement commercial** d'une cible avant la phase de chiffrement.",
+      "timeline": [
+        {
+          "date": "2023-10-27",
+          "event": "LockBit affirme avoir volé « une quantité énorme » de données sensibles à Boeing et exige une rançon avant le 2 novembre 2023."
+        },
+        {
+          "date": "2023-11-02",
+          "event": "Boeing confirme qu'il répond à un incident cyber affectant son activité de pièces détachées et de distribution. Le délai de rançon de LockBit expire ; Boeing refuse de payer."
+        },
+        {
+          "date": "2023-11-10",
+          "event": "LockBit publie l'intégralité des données qu'il prétend détenir de Boeing — environ 43 à 45 Go — sur son site de fuite du dark web. Le contenu comprend des journaux Citrix, des sauvegardes de courriels, des documents d'audit et de contrôle de sécurité datés du 22 octobre 2023 au plus tard."
+        },
+        {
+          "date": "2023-11",
+          "event": "Les chercheurs analysant le matériel divulgué concluent que LockBit a probablement exploité la CVE-2023-4966 (« Citrix Bleed ») comme vecteur d'accès initial."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2023-10-27T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:11.793Z",
+  "updatedAt": "2026-11-30T20:59:16.009Z"
 }

@@ -1,171 +1,125 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2021-00102",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2021-00102",
   "state": "published",
-  "lang": "en",
-  "title": "Hillel Yaffe Medical Center ransomware attack",
-  "summary": "DeepBlueMagic ransomware paralysed Israel's Hillel Yaffe Medical Center, locking every hospital computer system. As a government-owned hospital barred from paying ransom, it ran on paper and alternative systems for weeks, taking roughly two months to fully recover.",
-  "dates": {
-    "disclosed": "2021-10-13",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2021-10-13T12:00:00.000Z",
-    "updated": "2026-11-28T06:14:14.861Z"
+  "source": {
+    "key": "cb:hillel-yaffe-2021",
+    "hash": "b6db4a69f842a09161443a3cb86b543271637bfd6418b0e654c748742aaf8645"
   },
-  "claim": null,
+  "disclosedOn": "2021-10-13",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "criminal",
-    "responseStatus": "resolved"
+    "responseStatus": "resolved",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 4,
-    "base": 4.4,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 1.4,
-      "organisations": 2.1,
-      "society": 1.8
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "LIF",
-        "severity": 2
-      },
-      {
-        "party": "people",
-        "kind": "FUN",
-        "severity": 2
-      },
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 3
-      },
-      {
-        "party": "society",
-        "kind": "FUN",
-        "severity": 2
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:2/OB:L/OS:3/SB:L/SS:2/H:P-LIF2+P-FUN2+O-FUN3+S-FUN2/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "special",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00806",
-    "name": "Hillel Yaffe Medical Center",
-    "slug": "hillel-yaffe-medical-center",
-    "sectors": [
-      "healthcare"
-    ],
-    "naics": [
-      "62"
-    ],
-    "countries": [
-      "IL"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-01304",
-      "name": "DeepBlueMagic",
-      "slug": "deepbluemagic"
-    }
+  "sectors": [
+    "healthcare"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
+  "countries": [
+    "IL"
+  ],
+  "tags": [
+    "ransomware",
+    "deepbluemagic",
+    "healthcare",
+    "bitlocker-abuse",
+    "hospital",
+    "critical-infrastructure"
+  ],
+  "figures": {
     "downtimeHours": 1344
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:U/PS:2/OB:L/OS:3/SB:L/SS:2/H:P-LIF2+P-FUN2+O-FUN3+S-FUN2",
+  "victim": {
+    "name": "Hillel Yaffe Medical Center",
+    "hq": {
+      "lat": 32.4358,
+      "lng": 34.9189,
+      "city": "Hadera"
+    }
+  },
+  "actorNames": [
+    "DeepBlueMagic"
+  ],
+  "parties": [
     {
-      "date": "2021-10-13",
-      "event": "DeepBlueMagic ransomware encrypts Hillel Yaffe Medical Center's systems, locking staff out of every digital system across the hospital."
+      "role": "victim",
+      "ref": "ORG-00806",
+      "name": "Hillel Yaffe Medical Center"
     },
     {
-      "date": "2021-10-13",
-      "event": "The hospital switches to manual, paper-based operations and reroutes some patients; non-urgent elective procedures are postponed."
-    },
-    {
-      "date": "2021-10-17",
-      "event": "Israeli media report Hillel Yaffe 'paralysed'; authorities warn of a broader wave of attempted attacks on Israeli healthcare entities."
-    },
-    {
-      "date": "2021-10-20",
-      "event": "Health Ministry cyber officials assess the attackers as likely China-based with a purely financial motive; as a government hospital, Hillel Yaffe is barred from paying."
-    },
-    {
-      "date": "2021-12-08",
-      "event": "After staged restoration of lab, radiology and electronic medical record systems, the hospital reaches full recovery roughly eight weeks after the attack."
+      "role": "actor",
+      "ref": "ACT-01304",
+      "name": "DeepBlueMagic"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "hillel-yaffe-2021"
+  },
   "references": [
     "https://www.govinfosecurity.com/ransomware-attack-on-israeli-medical-center-raises-alarm-a-17740",
     "https://www.varonis.com/blog/deepbluemagic-ransomware",
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC10904636/",
     "https://www.jpost.com/breaking-news/cyberattack-attempts-towards-israeli-hospitals-thwarted-682221"
   ],
-  "crosswalk": {
-    "cyberbreaches": "hillel-yaffe-2021"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "Hillel Yaffe Medical Center ransomware attack",
+      "summary": "DeepBlueMagic ransomware paralysed Israel's Hillel Yaffe Medical Center, locking every hospital computer system. As a government-owned hospital barred from paying ransom, it ran on paper and alternative systems for weeks, taking roughly two months to fully recover.",
+      "body": "On **13 October 2021**, the **Hillel Yaffe Medical Center** in **Hadera**, Israel, was hit by **DeepBlueMagic** ransomware that **locked every computer system in the hospital**. The attack — one of the most damaging on Israeli healthcare to date — forced a 1,000-bed general hospital to fall back on paper for weeks and took roughly **two months** to fully resolve.\n\n## What happened\n\nDeepBlueMagic, a strain first seen in the wild in **August 2021**, is notable for abusing **legitimate encryption tooling**: it leverages a third-party disk-encryption product and **Microsoft BitLocker** to lock drives, which helps it evade conventional anti-malware detection. The attackers are believed to have gained entry by exploiting a vulnerability in a **Pulse Connect Secure VPN** appliance.\n\nOnce triggered, the ransomware encrypted systems across **all levels of the hospital**, leaving staff unable to log in to clinical or administrative applications. The hospital reverted to **manual, paper-based workflows**, postponed **non-urgent elective procedures**, and rerouted some incoming patients to neighbouring facilities.\n\n## Impact\n\n- A peer-reviewed clinical study of the incident found measurable operational disruption: average hospital occupancy fell from about **83% to 64%**, and surgical and emergency activity dropped sharply in the first days before gradually recovering.\n- Time-critical services — heart catheterisations, births and core outpatient care — were largely sustained, a testament to staff improvisation under degraded conditions.\n- Recovery was **staged over roughly eight weeks**: laboratory systems came back first, followed by radiology, then the **electronic medical record**, with full restoration including email by around week eight.\n\n## Attribution and the ransom question\n\nIsraeli Health Ministry cyber officials assessed the attackers as likely **China-based** with a **purely financial** motive — distinct from the Iran-linked, ideologically driven campaigns hitting Israel around the same period. Crucially, as a **government-owned hospital**, Hillel Yaffe was **legally prohibited from paying** the ransom, forcing it to rebuild rather than buy back access.\n\n## Why it matters\n\nThe Hillel Yaffe attack is a defining example of **ransomware as a patient-safety issue**. It showed that even when no data is publicly leaked, the **denial of access** to clinical systems can degrade care across an entire hospital for weeks. The incident — and the parallel wave of attempted attacks on other Israeli hospitals that same week — pushed Israel's health system to accelerate **network segmentation, offline backups and VPN patching**, and it remains one of the most rigorously documented studies of a hospital cyberattack's real clinical impact.",
+      "timeline": [
+        {
+          "date": "2021-10-13",
+          "event": "DeepBlueMagic ransomware encrypts Hillel Yaffe Medical Center's systems, locking staff out of every digital system across the hospital."
+        },
+        {
+          "date": "2021-10-13",
+          "event": "The hospital switches to manual, paper-based operations and reroutes some patients; non-urgent elective procedures are postponed."
+        },
+        {
+          "date": "2021-10-17",
+          "event": "Israeli media report Hillel Yaffe 'paralysed'; authorities warn of a broader wave of attempted attacks on Israeli healthcare entities."
+        },
+        {
+          "date": "2021-10-20",
+          "event": "Health Ministry cyber officials assess the attackers as likely China-based with a purely financial motive; as a government hospital, Hillel Yaffe is barred from paying."
+        },
+        {
+          "date": "2021-12-08",
+          "event": "After staged restoration of lab, radiology and electronic medical record systems, the hospital reaches full recovery roughly eight weeks after the attack."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel du centre médical Hillel Yaffe",
+      "summary": "Le rançongiciel DeepBlueMagic a paralysé le centre médical israélien Hillel Yaffe, verrouillant l'ensemble des systèmes informatiques de l'hôpital. Hôpital public interdit de payer une rançon, il a fonctionné sur papier et systèmes de secours pendant des semaines, mettant environ deux mois à se rétablir totalement.",
+      "body": "Le **13 octobre 2021**, le **centre médical Hillel Yaffe** à **Hadera**, en Israël, a été frappé par le rançongiciel **DeepBlueMagic** qui a **verrouillé l'ensemble des systèmes informatiques de l'hôpital**. L'attaque — l'une des plus dommageables jamais subies par le secteur de la santé israélien — a contraint un hôpital général de 1 000 lits à revenir au papier pendant des semaines et a mis environ **deux mois** à être totalement résolue.\n\n## Ce qui s'est passé\n\nDeepBlueMagic, une souche observée pour la première fois en milieu naturel en **août 2021**, se distingue par son détournement d'**outils de chiffrement légitimes** : il s'appuie sur un produit tiers de chiffrement de disque et sur **Microsoft BitLocker** pour verrouiller les lecteurs, ce qui l'aide à échapper à la détection antivirus classique. Les attaquants seraient entrés en exploitant une vulnérabilité d'un équipement **VPN Pulse Connect Secure**.\n\nUne fois déclenché, le rançongiciel a chiffré les systèmes à **tous les niveaux de l'hôpital**, empêchant le personnel de se connecter aux applications cliniques et administratives. L'hôpital est revenu à des **flux de travail manuels sur papier**, a reporté les **interventions non urgentes** et réorienté certains patients entrants vers des établissements voisins.\n\n## Conséquences\n\n- Une étude clinique évaluée par les pairs portant sur l'incident a constaté une perturbation opérationnelle mesurable : le taux d'occupation moyen de l'hôpital est passé d'environ **83 % à 64 %**, et l'activité chirurgicale et d'urgence a fortement chuté les premiers jours avant de se rétablir progressivement.\n- Les services à délai critique — cathétérismes cardiaques, accouchements et soins ambulatoires essentiels — ont été largement maintenus, témoignant de l'improvisation du personnel en conditions dégradées.\n- Le rétablissement s'est effectué **par étapes sur environ huit semaines** : les systèmes de laboratoire sont revenus en premier, suivis de la radiologie, puis du **dossier médical électronique**, la restauration complète incluant la messagerie étant atteinte vers la huitième semaine.\n\n## Attribution et la question de la rançon\n\nLes responsables cyber du ministère israélien de la Santé ont évalué les attaquants comme probablement **basés en Chine** et **purement motivés par l'argent** — distincts des campagnes idéologiques liées à l'Iran qui frappaient Israël à la même période. Élément crucial, en tant qu'**hôpital public**, Hillel Yaffe était **légalement interdit de payer** la rançon, l'obligeant à reconstruire plutôt qu'à racheter l'accès.\n\n## Pourquoi c'est important\n\nL'attaque de Hillel Yaffe est un exemple emblématique du **rançongiciel comme enjeu de sécurité des patients**. Elle a montré que, même sans fuite publique de données, le **déni d'accès** aux systèmes cliniques peut dégrader les soins dans tout un hôpital pendant des semaines. L'incident — et la vague parallèle de tentatives d'attaques contre d'autres hôpitaux israéliens la même semaine — a poussé le système de santé israélien à accélérer la **segmentation réseau, les sauvegardes hors ligne et le correctif des VPN**, et il demeure l'une des études les mieux documentées de l'impact clinique réel d'une cyberattaque hospitalière.",
+      "timeline": [
+        {
+          "date": "2021-10-13",
+          "event": "Le rançongiciel DeepBlueMagic chiffre les systèmes du centre médical Hillel Yaffe, verrouillant le personnel hors de tous les systèmes numériques de l'hôpital."
+        },
+        {
+          "date": "2021-10-13",
+          "event": "L'hôpital bascule en mode manuel sur papier et réoriente certains patients ; les interventions non urgentes sont reportées."
+        },
+        {
+          "date": "2021-10-17",
+          "event": "Les médias israéliens rapportent un Hillel Yaffe « paralysé » ; les autorités alertent sur une vague plus large de tentatives d'attaques contre les entités de santé israéliennes."
+        },
+        {
+          "date": "2021-10-20",
+          "event": "Les responsables cyber du ministère de la Santé évaluent les attaquants comme probablement basés en Chine et purement motivés par l'argent ; en tant qu'hôpital public, Hillel Yaffe est interdit de payer."
+        },
+        {
+          "date": "2021-12-08",
+          "event": "Après une restauration par étapes des systèmes de laboratoire, de radiologie et du dossier médical électronique, l'hôpital atteint un rétablissement complet environ huit semaines après l'attaque."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2021-10-13T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:07.852Z",
+  "updatedAt": "2026-11-28T06:14:14.861Z"
 }

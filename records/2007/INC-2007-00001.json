@@ -1,164 +1,75 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2007-00001",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2007-00001",
   "state": "published",
-  "lang": "en",
-  "title": "TJX Companies (T.J. Maxx) card breach",
-  "summary": "Attackers led by Albert Gonzalez sniffed weakly-encrypted in-store Wi-Fi at a Marshalls outlet and pivoted to TJX's central systems, exfiltrating an estimated 94 million payment-card records over an 18-month intrusion — the largest U.S. retail data breach of its era.",
-  "dates": {
-    "disclosed": "2007-01-17",
-    "occurred": "2005-07-01",
-    "confirmed": null,
-    "published": "2007-01-17T12:00:00.000Z",
-    "updated": "2026-11-28T06:13:59.547Z"
+  "source": {
+    "key": "cb:tjx-2007",
+    "hash": "1d00f9c15ced81a39e091568dd27e2100466345f4382cd7792eaccc15623bbbe"
   },
-  "claim": null,
+  "disclosedOn": "2007-01-17",
+  "occurredOn": "2005-07-01",
   "classification": {
-    "vector": "unknown",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "criminal",
-    "responseStatus": "resolved"
+    "impact": "data-theft",
+    "responseStatus": "resolved",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 3.8,
-    "base": 4.2,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 3.8,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 2
-      },
-      {
-        "party": "organisations",
-        "kind": "PRO",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U",
-      "CO": "8"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:V/PS:2/OB:L/OS:1/SB:N/SS:0/H:P-PRI2+O-PRO1/AS:R/AC:U/CO:8"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00001",
-    "name": "The TJX Companies, Inc.",
-    "slug": "the-tjx-companies-inc",
-    "sectors": [
-      "retail"
-    ],
-    "naics": [
-      "44-45"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-01284",
-      "name": "ShadowCrew",
-      "slug": "shadowcrew"
-    }
+  "sectors": [
+    "retail"
   ],
-  "individuals": [
-    {
-      "id": "ACT-01285",
-      "name": "Albert Gonzalez",
-      "slug": "albert-gonzalez"
-    }
+  "countries": [
+    "US"
   ],
-  "malware": [],
-  "products": [],
-  "campaigns": [
-    {
-      "name": "Operation Get Rich or Die Tryin'",
-      "slug": "operation-get-rich-or-die-tryin"
-    }
+  "tags": [
+    "data-breach",
+    "payment-cards",
+    "retail",
+    "albert-gonzalez",
+    "wardriving",
+    "wep",
+    "pci-dss"
   ],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "figures": {
     "recordsAffected": 94000000,
     "peopleAffected": 94000000,
-    "countBasis": "stated",
-    "lossUsd": 256000000,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "lossUsd": 256000000
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:V/PS:2/OB:L/OS:1/SB:N/SS:0/H:P-PRI2+O-PRO1",
+  "victim": {
+    "name": "The TJX Companies, Inc.",
+    "hq": {
+      "lat": 42.2793,
+      "lng": -71.4162,
+      "city": "Framingham, Massachusetts"
+    }
+  },
+  "actorNames": [
+    "ShadowCrew"
+  ],
+  "parties": [
     {
-      "date": "2005-07",
-      "event": "Attackers begin intercepting cardholder data over a poorly-secured wireless LAN at a Marshalls store in Minnesota, exploiting weak WEP encryption."
+      "role": "victim",
+      "ref": "ORG-00001",
+      "name": "The TJX Companies, Inc."
     },
     {
-      "date": "2005-2006",
-      "event": "The crew pivots from the store network into TJX's central processing systems in Framingham, installing sniffer software that captures card data in transit."
+      "role": "actor",
+      "ref": "ACT-01284",
+      "name": "ShadowCrew"
     },
     {
-      "date": "2006-12",
-      "event": "TJX detects suspicious software on its systems and begins a forensic investigation with outside experts and law enforcement."
+      "role": "individual",
+      "ref": "ACT-01285",
+      "name": "Albert Gonzalez"
     },
     {
-      "date": "2007-01-17",
-      "event": "TJX publicly discloses the intrusion in an SEC filing and press release, initially without a confirmed record count."
-    },
-    {
-      "date": "2007-10-24",
-      "event": "Court filings and TJX disclosures reveal the breach may exceed 94 million card records, far larger than first estimated."
-    },
-    {
-      "date": "2008-08-05",
-      "event": "The U.S. Department of Justice indicts Albert Gonzalez and co-conspirators for the TJX intrusion and related retail breaches."
-    },
-    {
-      "date": "2009-06",
-      "event": "TJX settles with 41 state attorneys general for $9.75 million; total breach-related costs are reported above $256 million."
-    },
-    {
-      "date": "2010-03-25",
-      "event": "Albert Gonzalez is sentenced to 20 years in federal prison."
+      "role": "campaign",
+      "ref": "campaign/operation-get-rich-or-die-tryin",
+      "name": "Operation Get Rich or Die Tryin'"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "tjx-2007"
+  },
   "references": [
     "https://www.sec.gov/Archives/edgar/data/0000109198/000115752307001830/a5338727ex991.txt",
     "https://www.nbcnews.com/id/wbna21454847",
@@ -166,20 +77,87 @@
     "https://www.justice.gov/archives/opa/pr/alleged-international-hacker-indicted-massive-attack-us-retail-and-banking-networks",
     "https://www.informationweek.com/cyber-resilience/t-j-maxx-probe-reveals-data-breach-worse-than-originally-thought"
   ],
-  "crosswalk": {
-    "cyberbreaches": "tjx-2007"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "TJX Companies (T.J. Maxx) card breach",
+      "summary": "Attackers led by Albert Gonzalez sniffed weakly-encrypted in-store Wi-Fi at a Marshalls outlet and pivoted to TJX's central systems, exfiltrating an estimated 94 million payment-card records over an 18-month intrusion — the largest U.S. retail data breach of its era.",
+      "body": "On **17 January 2007**, the off-price retailer **The TJX Companies** — parent of T.J. Maxx, Marshalls, HomeGoods, and the European TK Maxx chain — disclosed that intruders had been inside its systems and stolen payment-card data. As the investigation deepened, the scale became historic: an estimated **94 million payment-card records** compromised over an intrusion that ran roughly **18 months** before detection, making it the largest U.S. retail data breach known at the time.\n\n## What happened\n\nThe intrusion began not at corporate headquarters but in a store parking lot. In **July 2005**, attackers used **wardriving** — scanning for wireless networks from outside the building — to reach a weakly-protected in-store Wi-Fi network at a **Marshalls outlet in Minnesota**. The network relied on the obsolete **WEP** encryption standard, which the crew defeated.\n\nFrom that beachhead the attackers moved laterally into TJX's central systems in **Framingham, Massachusetts**, where they installed **packet-sniffer software** that captured cardholder data as it flowed across the network — much of it stored or transmitted with inadequate encryption. The intruders also harvested data from transactions reaching back years that TJX had retained longer than card-industry rules permitted.\n\n## How it was run\n\nThe operation was led by **Albert Gonzalez**, a former U.S. Secret Service informant who simultaneously ran one of the most prolific card-theft rings of the decade. The same crew was later tied to breaches at Heartland Payment Systems, Hannaford, and other retailers. Stolen card numbers were encoded onto blank plastic and used to buy gift cards and merchandise, or sold through carding forums.\n\n## Impact\n\n- An estimated **94 million payment-card records** were exposed — names, card numbers, and in some cases driver's-license data tied to merchandise returns.\n- TJX's reported total cost exceeded **$256 million**, covering remediation, legal settlements, and customer compensation.\n- TJX settled with **41 state attorneys general for $9.75 million** and resolved consumer class actions valued at over **$200 million**.\n- **Albert Gonzalez** was indicted in 2008 and sentenced in 2010 to **20 years** in federal prison.\n\n## Why it matters\n\nThe TJX breach was a turning point for the **Payment Card Industry Data Security Standard (PCI DSS)**. It exposed how weak wireless encryption, excessive data retention, and unencrypted internal traffic could combine into a catastrophic exposure — and it pushed retailers and acquirers to treat PCI compliance as a board-level obligation rather than a checkbox. For years afterward, TJX served as the canonical example of how a single soft perimeter, a store Wi-Fi access point, could open the door to a nationwide chain's entire payment infrastructure.",
+      "timeline": [
+        {
+          "date": "2005-07",
+          "event": "Attackers begin intercepting cardholder data over a poorly-secured wireless LAN at a Marshalls store in Minnesota, exploiting weak WEP encryption."
+        },
+        {
+          "date": "2005-2006",
+          "event": "The crew pivots from the store network into TJX's central processing systems in Framingham, installing sniffer software that captures card data in transit."
+        },
+        {
+          "date": "2006-12",
+          "event": "TJX detects suspicious software on its systems and begins a forensic investigation with outside experts and law enforcement."
+        },
+        {
+          "date": "2007-01-17",
+          "event": "TJX publicly discloses the intrusion in an SEC filing and press release, initially without a confirmed record count."
+        },
+        {
+          "date": "2007-10-24",
+          "event": "Court filings and TJX disclosures reveal the breach may exceed 94 million card records, far larger than first estimated."
+        },
+        {
+          "date": "2008-08-05",
+          "event": "The U.S. Department of Justice indicts Albert Gonzalez and co-conspirators for the TJX intrusion and related retail breaches."
+        },
+        {
+          "date": "2009-06",
+          "event": "TJX settles with 41 state attorneys general for $9.75 million; total breach-related costs are reported above $256 million."
+        },
+        {
+          "date": "2010-03-25",
+          "event": "Albert Gonzalez is sentenced to 20 years in federal prison."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Compromission de cartes chez TJX Companies (T.J. Maxx)",
+      "summary": "Des attaquants menés par Albert Gonzalez ont intercepté le Wi-Fi en magasin, faiblement chiffré, d'un point de vente Marshalls, puis ont rebondi vers les systèmes centraux de TJX, exfiltrant environ 94 millions d'enregistrements de cartes de paiement sur une intrusion de 18 mois — la plus grande violation de données du commerce de détail américain de son époque.",
+      "body": "Le **17 janvier 2007**, le distributeur de déstockage **The TJX Companies** — maison mère de T.J. Maxx, Marshalls, HomeGoods et de la chaîne européenne TK Maxx — a révélé que des intrus s'étaient introduits dans ses systèmes et avaient dérobé des données de cartes de paiement. À mesure que l'enquête progressait, l'ampleur est devenue historique : environ **94 millions d'enregistrements de cartes de paiement** compromis sur une intrusion ayant duré près de **18 mois** avant sa détection, ce qui en faisait la plus grande violation de données du commerce de détail américain connue à l'époque.\n\n## Ce qui s'est passé\n\nL'intrusion n'a pas commencé au siège social mais sur un parking de magasin. En **juillet 2005**, les attaquants ont eu recours au **wardriving** — la recherche de réseaux sans fil depuis l'extérieur du bâtiment — pour atteindre un réseau Wi-Fi en magasin faiblement protégé d'un **point de vente Marshalls du Minnesota**. Le réseau reposait sur la norme de chiffrement obsolète **WEP**, que le groupe a su contourner.\n\nDepuis cette tête de pont, les attaquants se sont déplacés latéralement vers les systèmes centraux de TJX à **Framingham, Massachusetts**, où ils ont installé un **logiciel renifleur de paquets** qui capturait les données de cartes circulant sur le réseau — pour une grande part stockées ou transmises avec un chiffrement insuffisant. Les intrus ont également collecté des données de transactions remontant à plusieurs années, que TJX avait conservées plus longtemps que ne le permettaient les règles du secteur des cartes.\n\n## Comment l'opération a été menée\n\nL'opération était dirigée par **Albert Gonzalez**, ancien informateur du Secret Service américain qui dirigeait simultanément l'un des réseaux de vol de cartes les plus prolifiques de la décennie. Le même groupe a ensuite été relié aux violations de Heartland Payment Systems, Hannaford et d'autres distributeurs. Les numéros de cartes volés étaient encodés sur du plastique vierge et utilisés pour acheter des cartes-cadeaux et de la marchandise, ou vendus sur des forums de carding.\n\n## Impact\n\n- Environ **94 millions d'enregistrements de cartes de paiement** ont été exposés — noms, numéros de cartes et, dans certains cas, données de permis de conduire liées aux retours de marchandise.\n- Le coût total rapporté par TJX a dépassé **256 millions de dollars**, couvrant la remédiation, les règlements judiciaires et l'indemnisation des clients.\n- TJX a conclu un accord avec **41 procureurs généraux d'État pour 9,75 millions de dollars** et a réglé des recours collectifs de consommateurs d'une valeur de plus de **200 millions de dollars**.\n- **Albert Gonzalez** a été inculpé en 2008 et condamné en 2010 à **20 ans** de prison fédérale.\n\n## Pourquoi c'est important\n\nLa violation de TJX a marqué un tournant pour la norme **PCI DSS (Payment Card Industry Data Security Standard)**. Elle a mis en évidence comment un chiffrement sans fil faible, une conservation excessive des données et un trafic interne non chiffré pouvaient se combiner en une exposition catastrophique — et elle a poussé distributeurs et acquéreurs à traiter la conformité PCI comme une obligation au niveau du conseil d'administration plutôt qu'une simple case à cocher. Pendant des années, TJX a servi d'exemple canonique de la manière dont un seul périmètre fragile, un point d'accès Wi-Fi en magasin, peut ouvrir la porte à toute l'infrastructure de paiement d'une chaîne nationale.",
+      "timeline": [
+        {
+          "date": "2005-07",
+          "event": "Les attaquants commencent à intercepter des données de cartes sur un réseau local sans fil mal sécurisé d'un magasin Marshalls du Minnesota, exploitant le chiffrement WEP affaibli."
+        },
+        {
+          "date": "2005-2006",
+          "event": "Le groupe rebondit du réseau du magasin vers les systèmes centraux de traitement de TJX à Framingham, installant un logiciel renifleur qui capture les données de cartes en transit."
+        },
+        {
+          "date": "2006-12",
+          "event": "TJX détecte un logiciel suspect sur ses systèmes et lance une enquête forensique avec des experts externes et les forces de l'ordre."
+        },
+        {
+          "date": "2007-01-17",
+          "event": "TJX divulgue publiquement l'intrusion dans un dépôt auprès de la SEC et un communiqué de presse, initialement sans nombre confirmé d'enregistrements."
+        },
+        {
+          "date": "2007-10-24",
+          "event": "Des documents judiciaires et des divulgations de TJX révèlent que la violation pourrait dépasser 94 millions d'enregistrements de cartes, bien plus que les premières estimations."
+        },
+        {
+          "date": "2008-08-05",
+          "event": "Le ministère américain de la Justice inculpe Albert Gonzalez et ses complices pour l'intrusion chez TJX et des violations connexes du commerce de détail."
+        },
+        {
+          "date": "2009-06",
+          "event": "TJX conclut un accord avec 41 procureurs généraux d'État pour 9,75 millions de dollars ; le coût total lié à la violation est rapporté à plus de 256 millions de dollars."
+        },
+        {
+          "date": "2010-03-25",
+          "event": "Albert Gonzalez est condamné à 20 ans de prison fédérale."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2007-01-17T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:25:54.007Z",
+  "updatedAt": "2026-11-28T06:13:59.547Z"
 }

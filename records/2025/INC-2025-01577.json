@@ -1,145 +1,74 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2025-01577",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2025-01577",
   "state": "published",
-  "lang": "en",
-  "title": "Leak at Alfortville town hall (via RDV360)",
-  "summary": "On 19 Nov 2025, Alfortville town hall notified residents that their contact details were exposed in a breach of its appointment-booking provider RDV360, part of a supply-chain attack hitting ~1,300 French municipalities and ~14M records.",
-  "dates": {
-    "disclosed": "2025-11-19",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2025-11-19T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:31.335Z"
+  "source": {
+    "key": "cb:mairie-d-alfortville-2025-11-19-blf",
+    "hash": "a867272f2e6b447a82d293533f21f0d0a9c457ad62fcfb815fd32fe9f9ae2d28"
   },
-  "claim": null,
+  "eventKey": "chain:origin-rdv360",
+  "disclosedOn": "2025-11-19",
   "classification": {
-    "vector": "supply-chain",
+    "confidence": "confirmed",
     "impact": "data-theft",
-    "motive": "unknown",
+    "vector": "supply-chain",
+    "responseStatus": "contained",
     "causes": [
       "ICE-401"
-    ],
-    "confidence": "confirmed",
-    "actorType": "unknown",
-    "responseStatus": "contained"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.2,
-    "base": 1.2,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "O",
-      "SP": "C"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:1/OB:L/OS:U/SB:U/SS:U/H:P-PRI1/AS:C/AC:O/SP:C"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "basic",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "FR"
+  ],
   "victim": {
-    "id": "ORG-02701",
     "name": "Alfortville town hall",
-    "slug": "alfortville-town-hall",
-    "sectors": [
-      "public-administration"
-    ],
-    "naics": [
-      "92"
-    ],
-    "countries": [
-      "FR"
-    ],
-    "sameEvent": [
-      "INC-2025-01572",
-      "INC-2025-01583",
-      "INC-2025-01584",
-      "INC-2025-01585",
-      "INC-2025-01678"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 48.8054,
+      "lng": 2.4202,
+      "city": "Mairie d'Alfortville, 1"
+    }
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [
+  "parties": [
     {
-      "id": "ORG-03663",
+      "role": "victim",
+      "ref": "ORG-02701",
+      "name": "Alfortville town hall"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-03663",
       "name": "RDV360",
-      "slug": "rdv360"
+      "enriched": true
     }
   ],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [
-      "INC-2025-01678"
-    ],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2025-01678",
+      "createdAt": "2026-11-28T09:47:20.913Z"
+    }
+  ],
+  "crosswalk": {
+    "cyberbreaches": "mairie-d-alfortville-2025-11-19-blf"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [],
   "references": [
     "https://www.lagazettedescommunes.com/1013192/cybersecurite-cyberattaque-plateformes-de-reservation-ces-collectivites-victimes-de-la-defaillance-de-leurs-fournisseurs/",
     "https://next.ink/211076/des-fuites-de-donnees-non-sensibles-dans-1-300-mairies-les-intermediaires-cibles/",
     "https://www.banquedesterritoires.fr/fuite-de-donnees-dans-1300-communes-les-prestataires-en-cause"
   ],
-  "crosswalk": {
-    "cyberbreaches": "mairie-d-alfortville-2025-11-19-blf"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Leak at Alfortville town hall (via RDV360)",
+      "summary": "On 19 Nov 2025, Alfortville town hall notified residents that their contact details were exposed in a breach of its appointment-booking provider RDV360, part of a supply-chain attack hitting ~1,300 French municipalities and ~14M records."
+    },
+    "fr": {
+      "title": "Fuite chez Mairie d’Alfortville (via RDV360)",
+      "summary": "Le 19 nov. 2025, la mairie d’Alfortville a averti ses administrés que leurs coordonnées avaient été exposées dans une fuite de son prestataire de rendez-vous RDV360, attaque de la chaîne d’approvisionnement touchant ~1 300 communes et ~14 M de données."
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2025-11-19T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:00.288Z",
+  "updatedAt": "2026-11-30T21:00:31.335Z"
 }

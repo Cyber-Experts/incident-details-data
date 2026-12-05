@@ -1,166 +1,133 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2018-00055",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2018-00055",
   "state": "published",
-  "lang": "en",
-  "title": "TSMC WannaCry production-line shutdown",
-  "summary": "A WannaCry ransomware variant spread through unpatched Windows 7 fabrication tools at TSMC, the world's largest contract chipmaker, halting production at plants in Hsinchu, Taichung, and Tainan and causing an estimated $170 million in losses.",
-  "dates": {
-    "disclosed": "2018-08-03",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2018-08-03T12:00:00.000Z",
-    "updated": "2026-11-30T20:58:55.867Z"
+  "source": {
+    "key": "cb:tsmc-2018",
+    "hash": "daa07ecdda6f23ccbae803c57ef695c9a6439775f5f0aa9d81e14a5dc345b869"
   },
-  "claim": null,
+  "disclosedOn": "2018-08-03",
   "classification": {
-    "vector": "vulnerability-exploit",
+    "confidence": "confirmed",
     "impact": "extortion",
+    "vector": "vulnerability-exploit",
     "motive": "financial",
+    "responseStatus": "resolved",
+    "actorType": "criminal",
     "causes": [
       "ICE-201"
-    ],
-    "confidence": "confirmed",
-    "actorType": "criminal",
-    "responseStatus": "resolved"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.4,
-    "base": 1.4,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 1.4,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 2
-      },
-      {
-        "party": "organisations",
-        "kind": "PRO",
-        "severity": 1
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "O",
-      "CO": "8"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:L/OS:2/SB:N/SS:0/H:O-FUN2+O-PRO1/AS:C/AC:O/CO:8"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00462",
-    "name": "Taiwan Semiconductor Manufacturing Company",
-    "slug": "taiwan-semiconductor-manufacturing-company",
-    "sectors": [
-      "manufacturing"
-    ],
-    "naics": [
-      "31-33"
-    ],
-    "countries": [
-      "TW"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [
-    {
-      "name": "Microsoft SMBv1",
-      "slug": "microsoft-smbv1"
-    }
+  "sectors": [
+    "manufacturing"
   ],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
+  "countries": [
+    "TW"
+  ],
+  "tags": [
+    "ransomware",
+    "wannacry",
+    "eternalblue",
+    "semiconductor",
+    "operational-technology",
+    "supply-chain"
+  ],
+  "figures": {
     "lossUsd": 170000000,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
     "downtimeHours": 48
   },
-  "vulnerabilities": [
-    "CVE-2017-0144"
-  ],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:U/PS:U/OB:L/OS:2/SB:N/SS:0/H:O-FUN2+O-PRO1",
+  "victim": {
+    "name": "Taiwan Semiconductor Manufacturing Company",
+    "hq": {
+      "lat": 24.7741,
+      "lng": 121.0184,
+      "city": "Hsinchu, Taiwan"
+    }
+  },
+  "parties": [
     {
-      "date": "2018-08-03",
-      "event": "A TSMC supplier connects an infected new fabrication tool to the network without scanning it, introducing a WannaCry variant."
+      "role": "victim",
+      "ref": "ORG-00462",
+      "name": "Taiwan Semiconductor Manufacturing Company"
     },
     {
-      "date": "2018-08-03",
-      "event": "The worm spreads via the EternalBlue SMB exploit across thousands of unpatched Windows 7 machines running the tool-automation interface, crashing and rebooting systems endlessly."
-    },
-    {
-      "date": "2018-08-04",
-      "event": "TSMC takes emergency steps as fabs in Hsinchu, Taichung, and Tainan shut down through the weekend."
-    },
-    {
-      "date": "2018-08-05",
-      "event": "TSMC restores about 80% of affected tools and confirms a WannaCry variant, not a targeted attack, was responsible."
-    },
-    {
-      "date": "2018-08-06",
-      "event": "TSMC announces full recovery and estimates a roughly 3% hit to Q3 revenue, about $170 million in losses."
+      "role": "exploited-product",
+      "ref": "product/microsoft-smbv1",
+      "name": "Microsoft SMBv1",
+      "enriched": true
     }
   ],
+  "cves": [
+    {
+      "id": "CVE-2017-0144"
+    }
+  ],
+  "crosswalk": {
+    "cyberbreaches": "tsmc-2018"
+  },
   "references": [
     "https://www.securityweek.com/chip-giant-tsmc-says-wannacry-behind-production-halt/",
     "https://thehackernews.com/2018/08/tsmc-wannacry-ransomware-attack.html",
     "https://sst.semiconductor-digest.com/2018/08/tsmc-wannacry-infection-forces-shutdowns-financial-losses/",
     "https://www.bloomberg.com/news/articles/2018-08-04/tsmc-takes-emergency-steps-as-operations-hit-by-computer-virus"
   ],
-  "crosswalk": {
-    "cyberbreaches": "tsmc-2018"
-  },
-  "veris": {
-    "action": [
-      "hacking",
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "TSMC WannaCry production-line shutdown",
+      "summary": "A WannaCry ransomware variant spread through unpatched Windows 7 fabrication tools at TSMC, the world's largest contract chipmaker, halting production at plants in Hsinchu, Taichung, and Tainan and causing an estimated $170 million in losses.",
+      "body": "On **3 August 2018**, the **Taiwan Semiconductor Manufacturing Company (TSMC)** — the world's largest contract chip manufacturer and a critical supplier to Apple, AMD, and Nvidia — suffered an unprecedented disruption when a **WannaCry ransomware variant** swept through its production network, halting fabrication lines for two days and costing an estimated **$170 million**.\n\n## What happened\n\nThe infection began not with a targeted intrusion but with a **supply-chain hygiene failure**. A supplier connected a **new fabrication tool to TSMC's network without scanning it first**. The machine carried a variant of **WannaCry**, the worm that had caused global havoc in May 2017.\n\nWannaCry propagates using **EternalBlue (CVE-2017-0144)**, an exploit of a flaw in Microsoft's SMBv1 protocol leaked from the NSA. Although Microsoft had patched the vulnerability more than a year earlier, TSMC's fabs ran thousands of **unpatched Windows 7 machines** hosting the tool-automation interface that controls manufacturing equipment. The worm spread rapidly across these systems, causing them to **crash and reboot in an endless loop** rather than encrypting files for ransom.\n\nWithin hours, more than **10,000 machines** were affected, forcing TSMC to shut down plants in **Hsinchu, Taichung, and Tainan** — some of which were producing system-on-chip components for upcoming Apple iPhones.\n\n## Impact\n\n- Production halted for roughly **two days** across multiple fabs.\n- TSMC estimated the incident would shave about **3% off third-quarter revenue**, with total losses around **$170 million** (about NT$5.2 billion).\n- By 5 August, around **80% of affected tools** were restored; full recovery followed shortly after.\n- No customer data was stolen and no ransom was paid — the damage was purely operational.\n\n## Why it matters\n\nTSMC was a wake-up call for **operational-technology (OT) security in manufacturing**. The episode showed how a single unscanned tool and a population of **legacy, unpatched Windows machines** could idle one of the most advanced factories on earth. Industrial environments often run obsolete operating systems because requalifying production equipment is slow and expensive — but TSMC proved that this technical debt carries a nine-figure price tag.\n\nThe incident accelerated adoption of **stricter equipment on-boarding, network segmentation, and patch governance** across the semiconductor industry, and stands as the canonical example of a **commodity worm causing strategic damage** to critical supply-chain infrastructure rather than through any deliberate sabotage.",
+      "timeline": [
+        {
+          "date": "2018-08-03",
+          "event": "A TSMC supplier connects an infected new fabrication tool to the network without scanning it, introducing a WannaCry variant."
+        },
+        {
+          "date": "2018-08-03",
+          "event": "The worm spreads via the EternalBlue SMB exploit across thousands of unpatched Windows 7 machines running the tool-automation interface, crashing and rebooting systems endlessly."
+        },
+        {
+          "date": "2018-08-04",
+          "event": "TSMC takes emergency steps as fabs in Hsinchu, Taichung, and Tainan shut down through the weekend."
+        },
+        {
+          "date": "2018-08-05",
+          "event": "TSMC restores about 80% of affected tools and confirms a WannaCry variant, not a targeted attack, was responsible."
+        },
+        {
+          "date": "2018-08-06",
+          "event": "TSMC announces full recovery and estimates a roughly 3% hit to Q3 revenue, about $170 million in losses."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Arrêt des chaînes de production de TSMC par WannaCry",
+      "summary": "Une variante du rançongiciel WannaCry s'est propagée à travers les équipements de fabrication Windows 7 non corrigés de TSMC, le plus grand fondeur de puces au monde, paralysant la production des usines de Hsinchu, Taichung et Tainan et causant environ 170 millions de dollars de pertes.",
+      "body": "Le **3 août 2018**, la **Taiwan Semiconductor Manufacturing Company (TSMC)** — le plus grand fondeur de puces sous contrat au monde et un fournisseur essentiel d'Apple, AMD et Nvidia — a subi une perturbation sans précédent lorsqu'une **variante du rançongiciel WannaCry** a balayé son réseau de production, paralysant les chaînes de fabrication pendant deux jours et coûtant environ **170 millions de dollars**.\n\n## Ce qui s'est passé\n\nL'infection n'a pas commencé par une intrusion ciblée mais par une **défaillance d'hygiène de la chaîne d'approvisionnement**. Un fournisseur a connecté un **nouvel équipement de fabrication au réseau de TSMC sans l'analyser au préalable**. La machine était porteuse d'une variante de **WannaCry**, le ver qui avait semé le chaos mondial en mai 2017.\n\nWannaCry se propage à l'aide d'**EternalBlue (CVE-2017-0144)**, un exploit d'une faille du protocole SMBv1 de Microsoft divulgué par la NSA. Bien que Microsoft ait corrigé la vulnérabilité plus d'un an auparavant, les usines de TSMC faisaient tourner des milliers de **machines Windows 7 non corrigées** hébergeant l'interface d'automatisation qui contrôle les équipements de fabrication. Le ver s'est propagé rapidement à travers ces systèmes, provoquant **plantages et redémarrages en boucle** plutôt que de chiffrer des fichiers contre rançon.\n\nEn quelques heures, plus de **10 000 machines** ont été affectées, contraignant TSMC à fermer ses usines de **Hsinchu, Taichung et Tainan** — dont certaines produisaient des composants système sur puce pour les futurs iPhone d'Apple.\n\n## Impact\n\n- La production a été interrompue pendant environ **deux jours** dans plusieurs usines.\n- TSMC a estimé que l'incident amputerait d'environ **3 % le chiffre d'affaires du troisième trimestre**, pour des pertes totales d'environ **170 millions de dollars** (environ 5,2 milliards NT$).\n- Au 5 août, environ **80 % des équipements affectés** étaient rétablis ; le rétablissement complet a suivi peu après.\n- Aucune donnée client n'a été dérobée et aucune rançon n'a été payée — les dommages furent purement opérationnels.\n\n## Pourquoi c'est important\n\nTSMC a été un signal d'alarme pour la **sécurité des technologies opérationnelles (OT) dans l'industrie**. L'épisode a montré comment un seul outil non analysé et un parc de **machines Windows héritées et non corrigées** pouvaient mettre à l'arrêt l'une des usines les plus avancées de la planète. Les environnements industriels font souvent tourner des systèmes d'exploitation obsolètes parce que la requalification des équipements de production est lente et coûteuse — mais TSMC a prouvé que cette dette technique a un coût à neuf chiffres.\n\nL'incident a accéléré l'adoption de **procédures d'intégration d'équipements plus strictes, de segmentation réseau et de gouvernance des correctifs** dans toute l'industrie des semi-conducteurs, et constitue l'exemple canonique d'un **ver générique causant des dommages stratégiques** à une infrastructure critique de la chaîne d'approvisionnement, sans aucun sabotage délibéré.",
+      "timeline": [
+        {
+          "date": "2018-08-03",
+          "event": "Un fournisseur de TSMC connecte au réseau un nouvel équipement de fabrication infecté sans l'analyser, introduisant une variante de WannaCry."
+        },
+        {
+          "date": "2018-08-03",
+          "event": "Le ver se propage via l'exploit SMB EternalBlue sur des milliers de machines Windows 7 non corrigées exécutant l'interface d'automatisation des outils, provoquant des plantages et des redémarrages en boucle."
+        },
+        {
+          "date": "2018-08-04",
+          "event": "TSMC prend des mesures d'urgence tandis que les usines de Hsinchu, Taichung et Tainan ferment pendant le week-end."
+        },
+        {
+          "date": "2018-08-05",
+          "event": "TSMC rétablit environ 80 % des équipements affectés et confirme qu'une variante de WannaCry, et non une attaque ciblée, en est responsable."
+        },
+        {
+          "date": "2018-08-06",
+          "event": "TSMC annonce un rétablissement complet et estime l'impact à environ 3 % du chiffre d'affaires du troisième trimestre, soit environ 170 millions de dollars de pertes."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2018-08-03T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:25:59.772Z",
+  "updatedAt": "2026-11-30T20:58:55.867Z"
 }

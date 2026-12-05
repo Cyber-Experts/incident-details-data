@@ -1,173 +1,73 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2023-07109",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2023-07109",
   "state": "published",
-  "lang": "en",
-  "title": "Siemens Energy: among the victims of the MOVEit data theft",
-  "summary": "Siemens Energy confirmed it was among the targets of the MOVEit Transfer data theft campaign after Cl0p listed it on its leak site on 27 June 2023. The company said it acted immediately when it learned of the incident and that, based on its analysis, no critical data had been compromised and its operations were not affected. It did not say what data was taken.",
-  "dates": {
-    "disclosed": "2023-06-27",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2026-12-02T18:45:49.030Z",
-    "updated": "2026-12-02T18:46:18.510Z"
+  "indexable": true,
+  "source": {
+    "key": "id:2023-06-27-siemens-energy",
+    "hash": "22672d8ee57afb90759859ad9d63ef606c77f46ce20a35e43b1c4ac8d466d0b0"
   },
+  "eventKey": "moveit-2023",
+  "disclosedOn": "2023-06-27",
   "claim": {
-    "claimedOn": "2023-06-27",
-    "victimResponse": null,
-    "responseOn": null,
-    "responseSource": null,
-    "checkedOn": null,
-    "checkMethod": null
+    "claimedOn": "2023-06-27"
   },
   "classification": {
-    "vector": "zero-day",
+    "confidence": "confirmed",
     "impact": "data-theft",
+    "vector": "zero-day",
     "motive": "financial",
+    "actorType": "criminal",
     "causes": [
       "ICE-202"
-    ],
-    "confidence": "confirmed",
-    "actorType": "criminal",
-    "responseStatus": "unknown"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.2,
-    "base": 1.2,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "A",
-      "SP": "C"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:1/OB:L/OS:U/SB:U/SS:U/H:P-PRI1/AS:C/AC:A/SP:C"
-  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "countries": [
+    "DE"
+  ],
   "harm": {
     "data": "exposed",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": false,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
+    "disrupted": false
   },
   "victim": {
-    "id": "ORG-48234",
-    "name": "Siemens Energy",
-    "slug": "siemens-energy",
-    "sectors": [
-      "manufacturing"
-    ],
-    "naics": [
-      "31-33"
-    ],
-    "countries": [
-      "DE"
-    ],
-    "sameEvent": [
-      "INC-2023-00039",
-      "INC-2023-07092",
-      "INC-2023-07093",
-      "INC-2023-07094",
-      "INC-2023-07095",
-      "INC-2023-07096",
-      "INC-2023-07097",
-      "INC-2023-07098",
-      "INC-2023-07099",
-      "INC-2023-07100",
-      "INC-2023-07101",
-      "INC-2023-07102",
-      "INC-2023-07103",
-      "INC-2023-07104",
-      "INC-2023-07105",
-      "INC-2023-07106",
-      "INC-2023-07107",
-      "INC-2023-07108",
-      "INC-2023-07110",
-      "INC-2023-07111",
-      "INC-2023-07112",
-      "INC-2023-07113",
-      "INC-2023-07114",
-      "INC-2023-07115",
-      "INC-2023-07116",
-      "INC-2023-07117",
-      "INC-2023-07118"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "name": "Siemens Energy"
   },
-  "actors": [
+  "actorNames": [
+    "Clop"
+  ],
+  "parties": [
     {
-      "id": "ACT-00070",
+      "role": "victim",
+      "ref": "ORG-48234",
+      "name": "Siemens Energy"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00070",
       "name": "Clop",
-      "slug": "clop",
-      "aliases": [
-        "Cl0p"
-      ],
-      "attribution": {
-        "basis": "self-claimed",
-        "certainty": "stated",
-        "source": "https://www.bleepingcomputer.com/news/security/siemens-energy-confirms-data-breach-after-moveit-data-theft-attack/"
-      }
+      "enriched": true,
+      "basis": "self-claimed",
+      "source": "https://www.bleepingcomputer.com/news/security/siemens-energy-confirms-data-breach-after-moveit-data-theft-attack/"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/moveit-transfer",
+      "name": "MOVEit Transfer"
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [
+  "links": [
     {
-      "name": "MOVEit Transfer",
-      "slug": "moveit-transfer"
+      "type": "downstream-of",
+      "to": "INC-2023-00039",
+      "source": "https://www.bleepingcomputer.com/news/security/siemens-energy-confirms-data-breach-after-moveit-data-theft-attack/",
+      "createdAt": "2026-12-02T18:45:49.034Z"
     }
   ],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [
-      "INC-2023-00039"
-    ],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [
-    "CVE-2023-34362"
-  ],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "cves": [
     {
-      "date": "2023-06-27",
-      "event": "Cl0p lists Siemens Energy on its leak site; the company confirms it was among the targets."
+      "id": "CVE-2023-34362"
     }
   ],
   "references": [
@@ -177,18 +77,29 @@
     "https://www.ransomlook.io/group/clop",
     "https://www.ransomlook.io/group/clop%20torrents"
   ],
-  "crosswalk": {},
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "Siemens Energy: among the victims of the MOVEit data theft",
+      "summary": "Siemens Energy confirmed it was among the targets of the MOVEit Transfer data theft campaign after Cl0p listed it on its leak site on 27 June 2023. The company said it acted immediately when it learned of the incident and that, based on its analysis, no critical data had been compromised and its operations were not affected. It did not say what data was taken.",
+      "timeline": [
+        {
+          "date": "2023-06-27",
+          "event": "Cl0p lists Siemens Energy on its leak site; the company confirms it was among the targets."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Siemens Energy : parmi les victimes du vol de données MOVEit",
+      "summary": "Siemens Energy a confirmé figurer parmi les cibles de la campagne de vol de données visant MOVEit Transfer, après son inscription par Cl0p sur son site de fuite le 27 juin 2023. L'entreprise a indiqué avoir agi immédiatement en apprenant l'incident et que, selon son analyse, aucune donnée critique n'avait été compromise et ses activités n'avaient pas été perturbées. Elle n'a pas précisé quelles données avaient été dérobées.",
+      "timeline": [
+        {
+          "date": "2023-06-27",
+          "event": "Cl0p inscrit Siemens Energy sur son site de fuite ; l'entreprise confirme figurer parmi les cibles."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-12-02T18:45:49.030Z",
+  "createdAt": "2026-12-02T18:45:49.031Z",
+  "updatedAt": "2026-12-02T18:46:18.510Z"
 }

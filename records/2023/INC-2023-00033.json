@@ -1,155 +1,58 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2023-00033",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2023-00033",
   "state": "published",
-  "lang": "en",
-  "title": "Microsoft Storm-0558 signing-key theft and US government email access (2023)",
-  "summary": "China-based Storm-0558 forged authentication tokens using a stolen Microsoft consumer signing key and read email at approximately 25 organisations — including the US State Department, the Department of Commerce, and the U.S. Ambassador to China. The 'cascade of errors' that enabled it became a defining case for cloud-provider key custody.",
-  "dates": {
-    "disclosed": "2023-05-15",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2023-05-15T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:14.514Z"
+  "source": {
+    "key": "cb:microsoft-storm-0558-2023",
+    "hash": "8a4aa82d6c94fe3f6a2ebc3b0f7f22b72659b78c4aae2ec0ae30ba01936fe5d0"
   },
-  "claim": null,
+  "disclosedOn": "2023-05-15",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "data-theft",
     "motive": "espionage",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "state",
-    "responseStatus": "contained"
+    "responseStatus": "contained",
+    "actorType": "state"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2.3,
-    "base": 2.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 2.1,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      },
-      {
-        "party": "organisations",
-        "kind": "PRI",
-        "severity": 3
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:1/OB:L/OS:3/SB:U/SS:U/H:P-PRI1+O-PRI3/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": "protected",
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "information",
+    "public-administration"
+  ],
+  "countries": [
+    "US",
+    "CN"
+  ],
+  "tags": [
+    "espionage",
+    "state-sponsored",
+    "china",
+    "signing-key",
+    "token-forgery",
+    "outlook",
+    "azure",
+    "cloud"
+  ],
   "victim": {
     "name": "Microsoft customers",
     "kind": "group",
-    "slug": null,
-    "sectors": [
-      "information",
-      "public-administration"
-    ],
-    "naics": [
-      "51",
-      "92"
-    ],
-    "countries": [
-      "US",
-      "CN"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 47.6396,
+      "lng": -122.1283,
+      "city": "Redmond, Washington"
+    }
   },
-  "actors": [
+  "actorNames": [
+    "Storm-0558"
+  ],
+  "parties": [
     {
-      "id": "ACT-00152",
-      "name": "Storm-0558",
-      "slug": "storm-0558",
-      "externalIds": {
-        "misp": "5b30bcb8-4923-45cc-bc89-29651ca5d54e",
-        "malpedia": "Storm-0558"
-      }
+      "role": "actor",
+      "ref": "ACT-00152",
+      "name": "Storm-0558"
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "microsoft-storm-0558-2023"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "~2021-04",
-      "event": "A Microsoft consumer Account (MSA) signing key is captured in a crash dump produced by a signing-system process. The crash dump, against policy, contains the key. The dump is transferred from a hardened production environment into Microsoft's corporate debugging environment, and is not detected at that boundary."
-    },
-    {
-      "date": "~2022",
-      "event": "Storm-0558 compromises a Microsoft engineer's corporate account. With access to the debugging environment, the actor most likely acquires the leaked MSA signing key. Log retention prevents direct confirmation."
-    },
-    {
-      "date": "2023-05-15",
-      "event": "Storm-0558 begins forging authentication tokens by exploiting a flaw in Azure AD token-validation logic that lets a consumer (MSA) key sign tokens accepted for enterprise (Exchange Online) accounts. The actor reads Outlook Web Access mail at approximately 25 organisations, including the US State Department and Department of Commerce."
-    },
-    {
-      "date": "2023-06-16",
-      "event": "Microsoft is notified by the US State Department of anomalous email-access patterns, identifies the malicious campaign, and begins containment."
-    },
-    {
-      "date": "2023-07-14",
-      "event": "Microsoft publishes its initial analysis of Storm-0558 techniques."
-    },
-    {
-      "date": "2023-09-06",
-      "event": "Microsoft publishes the major technical investigation: the cascade of errors that allowed a single consumer signing key to forge tokens accepted at enterprise scale."
-    },
-    {
-      "date": "2024-04",
-      "event": "U.S. Cyber Safety Review Board publishes a sharply critical report describing the chain as 'a cascade of avoidable errors' inside Microsoft's own engineering and incident-response processes."
-    }
-  ],
   "references": [
     "https://www.microsoft.com/en-us/security/blog/2023/07/14/analysis-of-storm-0558-techniques-for-unauthorized-email-access/",
     "https://www.microsoft.com/en-us/msrc/blog/2023/09/results-of-major-technical-investigations-for-storm-0558-key-acquisition",
@@ -157,20 +60,79 @@
     "https://www.helpnetsecurity.com/2024/04/03/microsoft-storm-0558-key/",
     "https://www.computerweekly.com/news/366551272/Microsoft-finds-Storm-0558-exploited-crash-dump-to-steal-signing-key"
   ],
-  "crosswalk": {
-    "cyberbreaches": "microsoft-storm-0558-2023"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Espionage"
+  "texts": {
+    "en": {
+      "title": "Microsoft Storm-0558 signing-key theft and US government email access (2023)",
+      "summary": "China-based Storm-0558 forged authentication tokens using a stolen Microsoft consumer signing key and read email at approximately 25 organisations — including the US State Department, the Department of Commerce, and the U.S. Ambassador to China. The 'cascade of errors' that enabled it became a defining case for cloud-provider key custody.",
+      "body": "Between **May and June 2023**, the China-based threat actor tracked by Microsoft as **Storm-0558** used a **stolen Microsoft consumer signing key** to **forge authentication tokens** and read Outlook Web Access email at approximately **25 organisations**, including the **U.S. State Department**, the **Department of Commerce**, and the U.S. Ambassador to China. The incident — and the long, embarrassing chain of internal control failures that enabled it — became one of the defining cloud-security cases of the decade.\n\n## What happened\n\nStorm-0558 obtained a **Microsoft Account (MSA) signing key** — the kind used to sign tokens for *consumer* Outlook accounts. They then exploited a flaw in Azure Active Directory's token-validation logic that allowed a consumer key to sign tokens that **enterprise (Exchange Online) accounts would accept**. Combined, those two facts let the attacker mint authentication tokens for any enterprise email account they targeted.\n\nMicrosoft's September 2023 disclosure described how the consumer key had ended up in attacker hands: a **crash dump** from a signing-system process inadvertently contained the key, the dump moved into Microsoft's **corporate debugging environment** in violation of policy, the boundary check did not detect it, and Storm-0558 — after compromising a Microsoft engineer's corporate account — was able to reach the debugging environment and most likely exfiltrate the key. Microsoft could not produce direct evidence of the exfiltration step because **log retention had expired**.\n\nThe U.S. State Department reported anomalies to Microsoft on **16 June 2023**, kicking off containment. By July, Microsoft had published initial analysis; by September, the technical post-incident review. In **April 2024**, the U.S. Cyber Safety Review Board (CSRB) issued a sharply critical report calling the incident a **\"cascade of avoidable errors\"** — a striking phrase from a government review body.\n\n## Impact\n\n- Outlook Web Access mail at approximately **25 organisations** read by Storm-0558.\n- Confirmed targets included the **U.S. State Department**, the **U.S. Department of Commerce**, and the **U.S. Ambassador to China**.\n- A consumer signing key forged tokens valid for enterprise accounts due to a token-validation flaw.\n- Log retention prevented direct confirmation of how the key was exfiltrated.\n- U.S. CSRB published one of the most critical post-incident reports ever issued of a major cloud provider.\n\n## Why it matters\n\nStorm-0558 reset expectations about **cloud-provider key custody**: a single misplaced consumer-tier signing key, combined with a token-validation bug, enabled state-level espionage at the **U.S. State Department**. Microsoft's \"cascade of errors\" framing — and the CSRB's blistering review — became reference points for how the industry now thinks about **engineering-process security** at hyperscaler scale.",
+      "timeline": [
+        {
+          "date": "~2021-04",
+          "event": "A Microsoft consumer Account (MSA) signing key is captured in a crash dump produced by a signing-system process. The crash dump, against policy, contains the key. The dump is transferred from a hardened production environment into Microsoft's corporate debugging environment, and is not detected at that boundary."
+        },
+        {
+          "date": "~2022",
+          "event": "Storm-0558 compromises a Microsoft engineer's corporate account. With access to the debugging environment, the actor most likely acquires the leaked MSA signing key. Log retention prevents direct confirmation."
+        },
+        {
+          "date": "2023-05-15",
+          "event": "Storm-0558 begins forging authentication tokens by exploiting a flaw in Azure AD token-validation logic that lets a consumer (MSA) key sign tokens accepted for enterprise (Exchange Online) accounts. The actor reads Outlook Web Access mail at approximately 25 organisations, including the US State Department and Department of Commerce."
+        },
+        {
+          "date": "2023-06-16",
+          "event": "Microsoft is notified by the US State Department of anomalous email-access patterns, identifies the malicious campaign, and begins containment."
+        },
+        {
+          "date": "2023-07-14",
+          "event": "Microsoft publishes its initial analysis of Storm-0558 techniques."
+        },
+        {
+          "date": "2023-09-06",
+          "event": "Microsoft publishes the major technical investigation: the cascade of errors that allowed a single consumer signing key to forge tokens accepted at enterprise scale."
+        },
+        {
+          "date": "2024-04",
+          "event": "U.S. Cyber Safety Review Board publishes a sharply critical report describing the chain as 'a cascade of avoidable errors' inside Microsoft's own engineering and incident-response processes."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Vol de clé de signature Microsoft par Storm-0558 et accès aux courriels du gouvernement américain (2023)",
+      "summary": "Storm-0558, basé en Chine, a falsifié des jetons d'authentification à l'aide d'une clé de signature grand public Microsoft volée et a lu les courriels d'environ 25 organisations — dont le Département d'État américain, le Département du Commerce et l'ambassadeur des États-Unis en Chine. La « cascade d'erreurs » qui l'a rendu possible est devenue un cas emblématique de la garde des clés par les fournisseurs cloud.",
+      "body": "Entre **mai et juin 2023**, l'acteur de menace basé en Chine que Microsoft suit sous le nom de **Storm-0558** a utilisé une **clé de signature Microsoft grand public volée** pour **falsifier des jetons d'authentification** et lire les courriels d'Outlook Web Access dans environ **25 organisations**, dont le **Département d'État américain**, le **Département du Commerce** et l'ambassadeur des États-Unis en Chine. L'incident — et la longue et embarrassante chaîne de défaillances de contrôle internes qui l'a rendu possible — est devenu l'un des cas de sécurité cloud emblématiques de la décennie.\n\n## Ce qui s'est passé\n\nStorm-0558 a obtenu une **clé de signature de compte Microsoft (MSA)** — du type utilisé pour signer des jetons pour les comptes Outlook *grand public*. L'acteur a ensuite exploité une faille dans la logique de validation de jetons d'Azure Active Directory qui permettait à une clé grand public de signer des jetons que **les comptes d'entreprise (Exchange Online) accepteraient**. Combinées, ces deux réalités ont permis à l'attaquant de générer des jetons d'authentification pour tout compte de messagerie d'entreprise visé.\n\nLa divulgation de Microsoft en septembre 2023 a décrit comment la clé grand public s'était retrouvée entre les mains des attaquants : un **dump de plantage** d'un processus de système de signature contenait par inadvertance la clé, le dump a transité vers l'**environnement de débogage d'entreprise** de Microsoft en violation des règles, le contrôle de frontière ne l'a pas détecté, et Storm-0558 — après avoir compromis le compte d'entreprise d'un ingénieur Microsoft — a pu atteindre l'environnement de débogage et très probablement exfiltrer la clé. Microsoft n'a pas pu produire de preuve directe de l'étape d'exfiltration parce que **la rétention des journaux avait expiré**.\n\nLe Département d'État américain a signalé des anomalies à Microsoft le **16 juin 2023**, déclenchant la mise sous contrôle. En juillet, Microsoft avait publié une analyse initiale ; en septembre, la revue post-incident technique. En **avril 2024**, le Cyber Safety Review Board (CSRB) américain a publié un rapport vivement critique qualifiant l'incident de **« cascade d'erreurs évitables »** — une formule saisissante de la part d'un organe gouvernemental d'examen.\n\n## Impact\n\n- Courriels Outlook Web Access d'environ **25 organisations** lus par Storm-0558.\n- Cibles confirmées : **Département d'État américain**, **Département du Commerce américain** et **ambassadeur des États-Unis en Chine**.\n- Une clé de signature grand public a falsifié des jetons valables pour des comptes d'entreprise du fait d'une faille de validation de jetons.\n- La rétention des journaux a empêché la confirmation directe de la manière dont la clé a été exfiltrée.\n- Le CSRB américain a publié l'un des rapports post-incident les plus critiques jamais émis à l'égard d'un grand fournisseur cloud.\n\n## Pourquoi cela compte\n\nStorm-0558 a réinitialisé les attentes en matière de **garde des clés par les fournisseurs cloud** : une seule clé de signature de niveau grand public mal placée, combinée à un bug de validation de jetons, a permis un espionnage de niveau étatique au **Département d'État américain**. La formule de Microsoft, « cascade d'erreurs » — et la revue cinglante du CSRB — sont devenues des points de référence pour la manière dont l'industrie conçoit désormais la **sécurité des processus d'ingénierie** à l'échelle des hyperscalers.",
+      "timeline": [
+        {
+          "date": "~2021-04",
+          "event": "Une clé de signature de compte Microsoft grand public (MSA) est capturée dans un dump de plantage produit par un processus de système de signature. Le dump, en violation des règles, contient la clé. Le dump est transféré d'un environnement de production durci vers l'environnement de débogage d'entreprise de Microsoft et n'est pas détecté à cette frontière."
+        },
+        {
+          "date": "~2022",
+          "event": "Storm-0558 compromet le compte d'entreprise d'un ingénieur Microsoft. Avec l'accès à l'environnement de débogage, l'acteur acquiert très probablement la clé de signature MSA divulguée. La rétention des journaux empêche une confirmation directe."
+        },
+        {
+          "date": "2023-05-15",
+          "event": "Storm-0558 commence à falsifier des jetons d'authentification en exploitant une faille de la logique de validation de jetons d'Azure AD qui permet à une clé grand public (MSA) de signer des jetons acceptés pour les comptes d'entreprise (Exchange Online). L'acteur lit les courriels d'Outlook Web Access dans environ 25 organisations, dont le Département d'État américain et le Département du Commerce."
+        },
+        {
+          "date": "2023-06-16",
+          "event": "Microsoft est avertie par le Département d'État américain de schémas anormaux d'accès aux courriels, identifie la campagne malveillante et entame la mise sous contrôle."
+        },
+        {
+          "date": "2023-07-14",
+          "event": "Microsoft publie son analyse initiale des techniques de Storm-0558."
+        },
+        {
+          "date": "2023-09-06",
+          "event": "Microsoft publie la grande enquête technique : la cascade d'erreurs qui a permis à une seule clé de signature grand public de falsifier des jetons acceptés à l'échelle entreprise."
+        },
+        {
+          "date": "2024-04",
+          "event": "Le Cyber Safety Review Board des États-Unis publie un rapport vivement critique qualifiant la chaîne de « cascade d'erreurs évitables » au sein même des processus d'ingénierie et de réponse à incident de Microsoft."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2023-05-15T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:10.947Z",
+  "updatedAt": "2026-11-30T20:59:14.514Z"
 }

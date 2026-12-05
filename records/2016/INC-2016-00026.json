@@ -1,149 +1,68 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2016-00026",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2016-00026",
   "state": "published",
-  "lang": "en",
-  "title": "COMELEC 'Comeleak' voter database breach",
-  "summary": "Hackers defaced the Philippine Commission on Elections website and leaked its entire voter registration database — records on roughly 55 million voters, including 15.8 million fingerprints and 1.3 million overseas passport numbers — in one of the largest government breaches ever.",
-  "dates": {
-    "disclosed": "2016-03-27",
-    "occurred": "2016-03-22",
-    "confirmed": null,
-    "published": "2016-03-27T12:00:00.000Z",
-    "updated": "2026-11-30T20:58:46.211Z"
+  "source": {
+    "key": "cb:comelec-2016",
+    "hash": "d29747fa470d39e7489d65f0aeefb56db62f1b171ce9795edafb05b0fbe4b3f1"
   },
-  "claim": null,
+  "disclosedOn": "2016-03-27",
+  "occurredOn": "2016-03-22",
   "classification": {
-    "vector": "unknown",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "impact": "data-theft",
     "responseStatus": "resolved"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 5.6,
-    "base": 6.2,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 6,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      },
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:V/PS:3/OB:L/OS:1/SB:N/SS:0/H:P-PRI3+O-FUN1/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "special",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00252",
-    "name": "Commission on Elections",
-    "slug": "commission-on-elections",
-    "sectors": [
-      "public-administration"
-    ],
-    "naics": [
-      "92"
-    ],
-    "countries": [
-      "PH"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00032",
-      "name": "Anonymous Philippines",
-      "slug": "anonymous-philippines"
-    },
-    {
-      "id": "ACT-00033",
-      "name": "LulzSec Pilipinas",
-      "slug": "lulzsec-pilipinas"
-    }
+  "sectors": [
+    "public-administration"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "countries": [
+    "PH"
+  ],
+  "tags": [
+    "data-breach",
+    "government",
+    "elections",
+    "voter-data",
+    "philippines"
+  ],
+  "figures": {
     "recordsAffected": 55000000,
-    "peopleAffected": 55000000,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "peopleAffected": 55000000
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:V/PS:3/OB:L/OS:1/SB:N/SS:0/H:P-PRI3+O-FUN1",
+  "victim": {
+    "name": "Commission on Elections",
+    "hq": {
+      "lat": 14.5935,
+      "lng": 120.981,
+      "city": "Manila"
+    }
+  },
+  "actorNames": [
+    "Anonymous Philippines",
+    "LulzSec Pilipinas"
+  ],
+  "parties": [
     {
-      "date": "2016-03-22",
-      "event": "Joenel de Asis (LulzSec Pilipinas) downloads the COMELEC voter database, five days before the public defacement."
+      "role": "victim",
+      "ref": "ORG-00252",
+      "name": "Commission on Elections"
     },
     {
-      "date": "2016-03-27",
-      "event": "Anonymous Philippines defaces the COMELEC website; hours later LulzSec Pilipinas posts the entire database online."
+      "role": "actor",
+      "ref": "ACT-00032",
+      "name": "Anonymous Philippines"
     },
     {
-      "date": "2016-03-28",
-      "event": "COMELEC restores its website and downplays the severity, claiming no sensitive data was compromised."
-    },
-    {
-      "date": "2016-04-20",
-      "event": "Paul Biteng is arrested by the NBI for defacing the website."
-    },
-    {
-      "date": "2016-04-28",
-      "event": "Joenel de Asis is arrested; he admits downloading and leaking the database."
-    },
-    {
-      "date": "2016-12-28",
-      "event": "The National Privacy Commission finds COMELEC violated the Data Privacy Act and recommends criminal prosecution of Chairman Andres Bautista."
+      "role": "actor",
+      "ref": "ACT-00033",
+      "name": "LulzSec Pilipinas"
     }
   ],
+  "crosswalk": {
+    "hibp": "COMELEC",
+    "cyberbreaches": "comelec-2016"
+  },
   "references": [
     "https://en.wikipedia.org/wiki/Commission_on_Elections_data_breach",
     "https://www.theregister.com/2016/04/07/philippine_voter_data_breach/",
@@ -152,21 +71,71 @@
     "https://fma.ph/national-privacy-commission-to-issue-findings-on-comelec-breach/",
     "https://haveibeenpwned.com/PwnedWebsites#COMELEC"
   ],
-  "crosswalk": {
-    "hibp": "COMELEC",
-    "cyberbreaches": "comelec-2016"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "COMELEC 'Comeleak' voter database breach",
+      "summary": "Hackers defaced the Philippine Commission on Elections website and leaked its entire voter registration database — records on roughly 55 million voters, including 15.8 million fingerprints and 1.3 million overseas passport numbers — in one of the largest government breaches ever.",
+      "body": "On **27 March 2016**, hackers defaced the website of the Philippine **Commission on Elections (COMELEC)** and, within hours, posted its **entire voter registration database** online. The exposure of personal data on roughly **55 million registered voters** — six weeks before a national election — became known as **\"Comeleak\"** and ranks among the largest government data breaches in history.\n\n## What happened\n\nTwo groups were involved. **Anonymous Philippines** defaced the COMELEC homepage, leaving a message demanding tighter security for the vote-counting machines to be used in the **9 May 2016** general election. Hours later, a second group, **LulzSec Pilipinas**, published the full database — about **340 gigabytes** of data — on a public mirror.\n\nInvestigators later established that LulzSec member **Joenel de Asis** had downloaded the database on **22 March**, five days before the defacement, exploiting weak security on COMELEC's web infrastructure.\n\n## Data exposed\n\nThe leaked records contained:\n\n- Full names, dates of birth, and home and email addresses\n- Parents' full names\n- **15.8 million fingerprint records**\n- **Passport numbers and expiry dates of 1.3 million overseas (OFW) voters**\n\nThe biometric and passport data made the leak far more damaging than a typical voter-roll exposure, creating long-term identity-theft and fraud risk for tens of millions of Filipinos.\n\n## Arrests and prosecution\n\nThe National Bureau of Investigation moved quickly. **Paul Biteng**, a 20-year-old IT graduate linked to Anonymous Philippines, was arrested on **20 April 2016** and admitted to the defacement while denying involvement in the leak. **Joenel de Asis**, a 23-year-old leader of LulzSec Pilipinas, was arrested on **28 April** and admitted downloading and leaking the database.\n\n## Regulatory fallout\n\nIn a landmark ruling on **28 December 2016**, the **National Privacy Commission (NPC)** found that COMELEC had violated the **Data Privacy Act of 2012** through inadequate safeguards, and recommended the **criminal prosecution of COMELEC Chairman Andres Bautista** for negligence. It was the NPC's first major enforcement action and set a precedent that agency heads could be held personally accountable for data-protection failures.\n\n## Why it matters\n\nComeleak is the Philippines' defining government breach: a near-total exposure of the national electorate's personal and biometric data on the eve of a presidential election. It catalysed enforcement of the Data Privacy Act, established personal accountability for public officials, and remains a global cautionary tale about the concentration of sensitive identity and biometric data in election systems.",
+      "timeline": [
+        {
+          "date": "2016-03-22",
+          "event": "Joenel de Asis (LulzSec Pilipinas) downloads the COMELEC voter database, five days before the public defacement."
+        },
+        {
+          "date": "2016-03-27",
+          "event": "Anonymous Philippines defaces the COMELEC website; hours later LulzSec Pilipinas posts the entire database online."
+        },
+        {
+          "date": "2016-03-28",
+          "event": "COMELEC restores its website and downplays the severity, claiming no sensitive data was compromised."
+        },
+        {
+          "date": "2016-04-20",
+          "event": "Paul Biteng is arrested by the NBI for defacing the website."
+        },
+        {
+          "date": "2016-04-28",
+          "event": "Joenel de Asis is arrested; he admits downloading and leaking the database."
+        },
+        {
+          "date": "2016-12-28",
+          "event": "The National Privacy Commission finds COMELEC violated the Data Privacy Act and recommends criminal prosecution of Chairman Andres Bautista."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Fuite de la base de données électorale de la COMELEC (« Comeleak »)",
+      "summary": "Des pirates ont défiguré le site web de la Commission électorale des Philippines et divulgué l'intégralité de sa base de données d'inscription des électeurs — des dossiers sur environ 55 millions d'électeurs, dont 15,8 millions d'empreintes digitales et 1,3 million de numéros de passeport d'expatriés — dans l'une des plus grandes fuites gouvernementales jamais survenues.",
+      "body": "Le **27 mars 2016**, des pirates ont défiguré le site web de la **Commission électorale des Philippines (COMELEC)** et, en quelques heures, ont publié en ligne l'**intégralité de sa base de données d'inscription des électeurs**. L'exposition des données personnelles d'environ **55 millions d'électeurs inscrits** — six semaines avant une élection nationale — est devenue connue sous le nom de **« Comeleak »** et figure parmi les plus grandes fuites de données gouvernementales de l'histoire.\n\n## Ce qui s'est passé\n\nDeux groupes étaient impliqués. **Anonymous Philippines** a défiguré la page d'accueil de la COMELEC, y laissant un message exigeant une sécurité renforcée pour les machines de comptage des votes destinées à l'élection générale du **9 mai 2016**. Quelques heures plus tard, un second groupe, **LulzSec Pilipinas**, a publié l'intégralité de la base de données — environ **340 gigaoctets** — sur un miroir public.\n\nLes enquêteurs ont établi par la suite que le membre de LulzSec **Joenel de Asis** avait téléchargé la base de données le **22 mars**, cinq jours avant la défiguration, en exploitant la faible sécurité de l'infrastructure web de la COMELEC.\n\n## Données exposées\n\nLes dossiers divulgués contenaient :\n\n- Noms complets, dates de naissance, adresses postales et électroniques\n- Noms complets des parents\n- **15,8 millions d'empreintes digitales**\n- **Numéros de passeport et dates d'expiration de 1,3 million d'électeurs expatriés (OFW)**\n\nLes données biométriques et de passeport ont rendu la fuite bien plus dommageable qu'une exposition classique de listes électorales, créant un risque durable de vol d'identité et de fraude pour des dizaines de millions de Philippins.\n\n## Arrestations et poursuites\n\nLe Bureau national d'investigation a agi rapidement. **Paul Biteng**, un diplômé en informatique de 20 ans lié à Anonymous Philippines, a été arrêté le **20 avril 2016** et a admis la défiguration tout en niant son implication dans la fuite. **Joenel de Asis**, un dirigeant de 23 ans de LulzSec Pilipinas, a été arrêté le **28 avril** et a admis avoir téléchargé et divulgué la base de données.\n\n## Conséquences réglementaires\n\nDans une décision marquante du **28 décembre 2016**, la **Commission nationale de la protection des données (NPC)** a conclu que la COMELEC avait enfreint la **loi sur la protection des données de 2012** par des garanties inadéquates, et a recommandé des **poursuites pénales contre le président de la COMELEC, Andres Bautista**, pour négligence. Il s'agissait de la première action coercitive majeure de la NPC, établissant un précédent selon lequel les dirigeants d'agences pouvaient être tenus personnellement responsables des manquements à la protection des données.\n\n## Pourquoi c'est important\n\nComeleak est la fuite gouvernementale emblématique des Philippines : une exposition quasi totale des données personnelles et biométriques de l'électorat national à la veille d'une élection présidentielle. Elle a catalysé l'application de la loi sur la protection des données, établi la responsabilité personnelle des agents publics et demeure un avertissement mondial sur la concentration de données d'identité et biométriques sensibles dans les systèmes électoraux.",
+      "timeline": [
+        {
+          "date": "2016-03-22",
+          "event": "Joenel de Asis (LulzSec Pilipinas) télécharge la base de données électorale de la COMELEC, cinq jours avant la défiguration publique."
+        },
+        {
+          "date": "2016-03-27",
+          "event": "Anonymous Philippines défigure le site web de la COMELEC ; quelques heures plus tard, LulzSec Pilipinas publie l'intégralité de la base de données en ligne."
+        },
+        {
+          "date": "2016-03-28",
+          "event": "La COMELEC rétablit son site web et minimise la gravité, affirmant qu'aucune donnée sensible n'a été compromise."
+        },
+        {
+          "date": "2016-04-20",
+          "event": "Paul Biteng est arrêté par le NBI pour avoir défiguré le site web."
+        },
+        {
+          "date": "2016-04-28",
+          "event": "Joenel de Asis est arrêté ; il admet avoir téléchargé et divulgué la base de données."
+        },
+        {
+          "date": "2016-12-28",
+          "event": "La Commission nationale de la protection des données conclut que la COMELEC a enfreint la loi sur la protection des données et recommande des poursuites pénales contre le président Andres Bautista."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2016-03-27T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:25:57.122Z",
+  "updatedAt": "2026-11-30T20:58:46.211Z"
 }

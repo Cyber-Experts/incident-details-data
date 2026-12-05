@@ -1,173 +1,135 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2023-00069",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2023-00069",
   "state": "published",
-  "lang": "en",
-  "title": "British Library Rhysida ransomware (2023)",
-  "summary": "Rhysida ransomware operators destroyed servers, demanded ~£600,000, and leaked 600 GB of internal data when the British Library refused to pay. The main catalogue did not return online — read-only — until January 2024. Recovery is consuming 40% of the Library's financial reserves.",
-  "dates": {
-    "disclosed": "2023-10-28",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2023-10-28T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:16.058Z"
+  "source": {
+    "key": "cb:british-library-2023",
+    "hash": "08ae5e942640d0c71ae565b6ca76ff7a10d3cd3dfa507af9360112bb027e31b8"
   },
-  "claim": null,
+  "disclosedOn": "2023-10-28",
   "classification": {
-    "vector": "unknown",
+    "confidence": "confirmed",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "confirmed",
-    "actorType": "criminal",
-    "responseStatus": "contained"
+    "responseStatus": "contained",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 3.8,
-    "base": 3.8,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 2.1,
-      "organisations": 2.1,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      },
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 3
-      },
-      {
-        "party": "organisations",
-        "kind": "PRO",
-        "severity": 3
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U",
-      "CO": "6"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:3/OB:L/OS:3/SB:N/SS:0/H:P-PRI3+O-FUN3+O-PRO3/AS:C/AC:U/CO:6"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": "internal",
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00990",
-    "name": "British Library",
-    "slug": "british-library",
-    "sectors": [
-      "public-administration",
-      "education"
-    ],
-    "naics": [
-      "92",
-      "61"
-    ],
-    "countries": [
-      "GB"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00163",
-      "name": "Rhysida",
-      "slug": "rhysida"
-    }
+  "sectors": [
+    "public-administration",
+    "education"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
+  "countries": [
+    "GB"
+  ],
+  "tags": [
+    "ransomware",
+    "library",
+    "culture",
+    "rhysida",
+    "no-mfa",
+    "third-party"
+  ],
+  "figures": {
     "lossUsd": 8500000,
-    "ransomDemandedUsd": 750000,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "ransomDemandedUsd": 750000
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:U/PS:3/OB:L/OS:3/SB:N/SS:0/H:P-PRI3+O-FUN3+O-PRO3",
+  "victim": {
+    "name": "British Library",
+    "hq": {
+      "lat": 51.5298,
+      "lng": -0.1276,
+      "city": "London, United Kingdom"
+    }
+  },
+  "actorNames": [
+    "Rhysida"
+  ],
+  "parties": [
     {
-      "date": "2023-10-28",
-      "event": "Rhysida ransomware operators detonate against British Library systems, encrypting servers and exfiltrating data. The Library's online catalogues go offline."
+      "role": "victim",
+      "ref": "ORG-00990",
+      "name": "British Library"
     },
     {
-      "date": "2023-11",
-      "event": "Rhysida demands 20 BTC (~£596,000 at the time) and threatens to publish stolen data."
-    },
-    {
-      "date": "2023-11-20",
-      "event": "The Library refuses to pay; Rhysida publishes approximately 600 GB of internal data, including HR records and operational documents."
-    },
-    {
-      "date": "2023-12",
-      "event": "The Library transitions from crisis response to a formal 'Rebuild & Renew' programme — an 18-month strategic modernisation effort."
-    },
-    {
-      "date": "2024-01-15",
-      "event": "Main catalogue returns online in read-only format. Most other services remain unavailable for months."
-    },
-    {
-      "date": "2024",
-      "event": "Recovery costs estimated at £6–7M, roughly 40% of the British Library's financial reserves."
+      "role": "actor",
+      "ref": "ACT-00163",
+      "name": "Rhysida"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "british-library-2023"
+  },
   "references": [
     "https://en.wikipedia.org/wiki/British_Library_cyberattack",
     "https://www.computerweekly.com/news/366566355/British-Library-catalogues-back-online-after-ransomware-attack",
     "https://www.computerweekly.com/news/366573453/British-Library-opens-up-over-ransomware-attack-to-help-others",
     "https://www.theregister.com/2024/03/11/british_library_slaps_the_cloud/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "british-library-2023"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "British Library Rhysida ransomware (2023)",
+      "summary": "Rhysida ransomware operators destroyed servers, demanded ~£600,000, and leaked 600 GB of internal data when the British Library refused to pay. The main catalogue did not return online — read-only — until January 2024. Recovery is consuming 40% of the Library's financial reserves.",
+      "body": "In late October 2023, the **British Library** — the UK's national library, custodian of the legal-deposit copy of every book published in Britain — was knocked offline by **Rhysida ransomware**. It became one of the most painfully prolonged cyber recoveries in UK public-sector history, and the Library's openness about what went wrong has since shaped how other heritage institutions plan for ransomware.\n\n## What happened\n\nRhysida is a Ransomware-as-a-Service operation that first appeared in May 2023. Its affiliates targeted critical infrastructure — schools, hospitals, ministries — and the British Library fit the pattern.\n\nThe Library's own post-incident review concluded that the initial access most likely came via **phishing, spear-phishing or brute-force** facilitated by a **compromise of third-party contractor credentials**, abetted by a **lack of multi-factor authentication on those third-party accounts**. Inside, Rhysida's affiliates **destroyed servers** to inhibit recovery and forensic analysis — a destructive flourish unusual at the time but increasingly common since.\n\nRhysida demanded **20 BTC** (~£596,000) and listed the British Library on its leak site. The Library refused to pay; in **November 2023** Rhysida published approximately **600 GB** of stolen material online, including HR records and internal operational documents.\n\nThe technical recovery exposed a deeper problem: **decades of accumulated legacy IT** that made simple migration to the cloud impossible without redesign. The Library's main catalogue did not return until **15 January 2024**, and even then only in read-only form. Recovery is consuming roughly **40% of the Library's financial reserves** (~£6–7 million).\n\n## Impact\n\n- Online catalogue and most digital services offline for months.\n- **~600 GB** of internal data leaked publicly.\n- Recovery cost estimated at **£6–7 million** (~40% of financial reserves).\n- Triggered an 18-month strategic modernisation programme (\"Rebuild & Renew\").\n\n## Why it matters\n\nThe British Library did three rare things after the attack: it **refused to pay**, it **published a detailed post-incident review**, and it shared the lessons widely so other institutions could learn. The case is now a fixed reference point for what ransomware can do to cash-constrained, legacy-IT-bound public institutions — and for the **specific exposure of third-party contractor accounts without MFA**.",
+      "timeline": [
+        {
+          "date": "2023-10-28",
+          "event": "Rhysida ransomware operators detonate against British Library systems, encrypting servers and exfiltrating data. The Library's online catalogues go offline."
+        },
+        {
+          "date": "2023-11",
+          "event": "Rhysida demands 20 BTC (~£596,000 at the time) and threatens to publish stolen data."
+        },
+        {
+          "date": "2023-11-20",
+          "event": "The Library refuses to pay; Rhysida publishes approximately 600 GB of internal data, including HR records and operational documents."
+        },
+        {
+          "date": "2023-12",
+          "event": "The Library transitions from crisis response to a formal 'Rebuild & Renew' programme — an 18-month strategic modernisation effort."
+        },
+        {
+          "date": "2024-01-15",
+          "event": "Main catalogue returns online in read-only format. Most other services remain unavailable for months."
+        },
+        {
+          "date": "2024",
+          "event": "Recovery costs estimated at £6–7M, roughly 40% of the British Library's financial reserves."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Rançongiciel Rhysida contre la British Library (2023)",
+      "summary": "Les opérateurs du rançongiciel Rhysida ont détruit des serveurs, exigé environ 600 000 £ et divulgué 600 Go de données internes lorsque la British Library a refusé de payer. Le catalogue principal n'est revenu en ligne — en lecture seule — qu'en janvier 2024. La reprise absorbe 40 % des réserves financières de la bibliothèque.",
+      "body": "Fin octobre 2023, la **British Library** — la bibliothèque nationale du Royaume-Uni, gardienne du dépôt légal de chaque livre publié en Grande-Bretagne — a été mise hors ligne par le rançongiciel **Rhysida**. Cela est devenu l'une des reprises cyber les plus douloureusement prolongées de l'histoire du secteur public britannique, et l'ouverture de la bibliothèque sur les causes de l'incident a depuis façonné la manière dont d'autres institutions patrimoniales se préparent aux rançongiciels.\n\n## Ce qui s'est passé\n\nRhysida est une opération Ransomware-as-a-Service apparue pour la première fois en mai 2023. Ses affiliés ciblaient des infrastructures critiques — écoles, hôpitaux, ministères — et la British Library correspondait au schéma.\n\nLa revue post-incident de la bibliothèque elle-même a conclu que l'accès initial provenait très probablement d'un **hameçonnage, harponnage ou force brute** facilité par une **compromission d'identifiants d'un contractant tiers**, aggravée par l'**absence d'authentification multifacteur sur ces comptes tiers**. Une fois à l'intérieur, les affiliés de Rhysida ont **détruit des serveurs** pour entraver la reprise et l'analyse forensique — une signature destructive inhabituelle à l'époque mais de plus en plus courante depuis.\n\nRhysida a exigé **20 BTC** (~596 000 £) et a listé la British Library sur son site de fuite. La bibliothèque a refusé de payer ; en **novembre 2023**, Rhysida a publié en ligne environ **600 Go** de matériel volé, dont des dossiers RH et des documents opérationnels internes.\n\nLa reprise technique a exposé un problème plus profond : **des décennies d'informatique patrimoniale accumulée** qui rendaient impossible une simple migration vers le cloud sans refonte. Le catalogue principal de la bibliothèque n'est revenu que le **15 janvier 2024**, et encore uniquement en lecture seule. La reprise absorbe environ **40 % des réserves financières** de la bibliothèque (~6 à 7 millions de livres sterling).\n\n## Impact\n\n- Catalogue en ligne et la plupart des services numériques hors ligne pendant des mois.\n- **~600 Go** de données internes divulguées publiquement.\n- Coût de reprise estimé entre **6 et 7 M£** (~40 % des réserves financières).\n- Déclenchement d'un programme de modernisation stratégique sur 18 mois (« Rebuild & Renew »).\n\n## Pourquoi cela compte\n\nLa British Library a fait trois choses rares après l'attaque : elle a **refusé de payer**, elle a **publié une revue post-incident détaillée** et elle a largement partagé les leçons afin que d'autres institutions puissent en tirer parti. Le cas est désormais un point de référence pour ce que le rançongiciel peut faire à des institutions publiques limitées en trésorerie et dépendantes d'informatiques patrimoniales — et pour l'**exposition spécifique des comptes de contractants tiers sans MFA**.",
+      "timeline": [
+        {
+          "date": "2023-10-28",
+          "event": "Les opérateurs du rançongiciel Rhysida déclenchent leur charge contre les systèmes de la British Library, chiffrant des serveurs et exfiltrant des données. Les catalogues en ligne de la bibliothèque tombent hors ligne."
+        },
+        {
+          "date": "2023-11",
+          "event": "Rhysida exige 20 BTC (~596 000 £ à l'époque) et menace de publier les données dérobées."
+        },
+        {
+          "date": "2023-11-20",
+          "event": "La bibliothèque refuse de payer ; Rhysida publie environ 600 Go de données internes, incluant des dossiers RH et des documents opérationnels."
+        },
+        {
+          "date": "2023-12",
+          "event": "La bibliothèque passe de la gestion de crise à un programme formel « Rebuild & Renew » — un effort de modernisation stratégique sur 18 mois."
+        },
+        {
+          "date": "2024-01-15",
+          "event": "Le catalogue principal revient en ligne en lecture seule. La plupart des autres services demeurent indisponibles pendant des mois."
+        },
+        {
+          "date": "2024",
+          "event": "Coûts de reprise estimés entre 6 et 7 M£, soit environ 40 % des réserves financières de la British Library."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2023-10-28T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:11.806Z",
+  "updatedAt": "2026-11-30T20:59:16.058Z"
 }

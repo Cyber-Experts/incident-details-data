@@ -1,157 +1,69 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2024-00049",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2024-00049",
   "state": "published",
-  "lang": "en",
-  "title": "KADOKAWA / Niconico BlackSuit ransomware (2024)",
-  "summary": "Phishing access let BlackSuit (Russian-linked) encrypt KADOKAWA's infrastructure and the Niconico video-sharing platform, taking services offline for two months. KADOKAWA paid ~$2.9M in cryptocurrency — and BlackSuit leaked the stolen 1.5 TB anyway.",
-  "dates": {
-    "disclosed": "2024-06-08",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2024-06-08T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:18.518Z"
+  "source": {
+    "key": "cb:kadokawa-niconico-2024",
+    "hash": "27c3aa58a232a85bd65af6a88a68cbc86b10877be4791e5855c067251126e392"
   },
-  "claim": null,
+  "disclosedOn": "2024-06-08",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "criminal",
-    "responseStatus": "resolved"
+    "responseStatus": "resolved",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2.9,
-    "base": 3.2,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 1.4,
-      "organisations": 2.1,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      },
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 3
-      },
-      {
-        "party": "organisations",
-        "kind": "PRO",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U",
-      "CO": "6",
-      "RN": "P"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:H/PS:1/OB:L/OS:3/SB:N/SS:0/H:P-PRI1+O-FUN3+O-PRO1/AS:R/AC:U/CO:6/RN:P"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-01051",
-    "name": "KADOKAWA Corporation",
-    "slug": "kadokawa-corporation",
-    "sectors": [
-      "information",
-      "education"
-    ],
-    "naics": [
-      "51",
-      "61"
-    ],
-    "countries": [
-      "JP"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00175",
-      "name": "BlackSuit",
-      "slug": "blacksuit"
-    }
+  "sectors": [
+    "information",
+    "education"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "countries": [
+    "JP"
+  ],
+  "tags": [
+    "ransomware",
+    "media",
+    "publishing",
+    "blacksuit",
+    "anime",
+    "phishing",
+    "japan"
+  ],
+  "figures": {
     "recordsAffected": 254241,
     "peopleAffected": 254241,
-    "countBasis": "stated",
     "lossUsd": 2900000,
     "ransomDemandedUsd": 2900000,
     "ransomPaidUsd": 2900000,
     "downtimeHours": 1392
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:H/PS:1/OB:L/OS:3/SB:N/SS:0/H:P-PRI1+O-FUN3+O-PRO1",
+  "victim": {
+    "name": "KADOKAWA Corporation",
+    "hq": {
+      "lat": 35.7062,
+      "lng": 139.7036,
+      "city": "Chiyoda, Tokyo, Japan"
+    }
+  },
+  "actorNames": [
+    "BlackSuit"
+  ],
+  "parties": [
     {
-      "date": "2024-06-08",
-      "event": "Around 03:30 JST, Niconico and KADOKAWA Group services suffer a connectivity failure. The cause is a BlackSuit ransomware attack."
+      "role": "victim",
+      "ref": "ORG-01051",
+      "name": "KADOKAWA Corporation"
     },
     {
-      "date": "2024-06-14",
-      "event": "KADOKAWA publicly confirms a ransomware attack; attackers are observed restarting servers remotely so KADOKAWA physically disconnects power and network cables."
-    },
-    {
-      "date": "2024-07-01",
-      "event": "BlackSuit's threatened deadline to leak 1.5 TB of stolen data passes."
-    },
-    {
-      "date": "2024-08-05",
-      "event": "Full services restored after roughly two months of downtime."
-    },
-    {
-      "date": "2024-08-06",
-      "event": "Internal investigation identifies a phishing attack as the probable initial-access vector."
-    },
-    {
-      "date": "2024-12-12",
-      "event": "BlackSuit emails KADOKAWA executives confirming receipt of approximately $2.9M in cryptocurrency — and proceeds to leak the 1.5 TB of stolen data anyway."
-    },
-    {
-      "date": "2024-12",
-      "event": "Confirmed personal data leak affects 254,241 individuals, including 186,269 students of the Kadokawa Dwango Educational Institute."
+      "role": "actor",
+      "ref": "ACT-00175",
+      "name": "BlackSuit"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "kadokawa-niconico-2024"
+  },
   "references": [
     "https://en.wikipedia.org/wiki/2024_cyberattack_on_Kadokawa_and_Niconico",
     "https://therecord.media/kadokawa-japan-reported-ransomware-payment",
@@ -159,21 +71,79 @@
     "https://cyberinsider.com/kadokawa-paid-3-million-ransom-blacksuit-ransomware-still-leaked-stolen-data/",
     "https://group.kadokawa.co.jp/global/information/media-download/1345/840603bf0659e8ce/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "kadokawa-niconico-2024"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "KADOKAWA / Niconico BlackSuit ransomware (2024)",
+      "summary": "Phishing access let BlackSuit (Russian-linked) encrypt KADOKAWA's infrastructure and the Niconico video-sharing platform, taking services offline for two months. KADOKAWA paid ~$2.9M in cryptocurrency — and BlackSuit leaked the stolen 1.5 TB anyway.",
+      "body": "On the morning of **8 June 2024**, the Japanese media and publishing giant **KADOKAWA** — owner of the **Niconico** video platform, dozens of anime and game studios, and the Kadokawa Dwango Educational Institute — suffered a ransomware attack by the Russian-linked **BlackSuit** group. Niconico went dark, KADOKAWA's corporate infrastructure was paralysed, and the outage stretched for two months.\n\n## What happened\n\nThe intrusion was traced back to a **phishing attack**. Once inside, BlackSuit operators encrypted both KADOKAWA's corporate IT and the infrastructure supporting Niconico's video platform. When KADOKAWA tried to shut down compromised servers remotely, the attackers — still active in the network — restarted them. KADOKAWA's incident-response team resorted to **physically disconnecting power and network cables** in the data centre.\n\nBlackSuit demanded a ransom and threatened to leak **1.5 TB** of stolen data if not paid by **1 July 2024**. KADOKAWA negotiated, and in December the company paid approximately **$2.9 million** in cryptocurrency. BlackSuit **leaked the data anyway** — a public reminder that paying ransomware groups buys neither silence nor honour.\n\nKADOKAWA's stock dropped over **20% by early July 2024**. Niconico did not fully come back online until **5 August 2024**, nearly two months after the attack.\n\n## Impact\n\n- Niconico and KADOKAWA group services offline for nearly **2 months**.\n- KADOKAWA stock down **>20%** in the weeks after disclosure.\n- **254,241 individuals** had personal data leaked, including **186,269** Kadokawa Dwango Educational Institute students.\n- **~$2.9 million** ransom paid; data leaked anyway.\n- Triggered widespread reviews of phishing-resilience and BCP for Japanese media infrastructure.\n\n## Why it matters\n\nKADOKAWA's experience is one of the cleanest case studies of why **paying a ransomware group does not buy data confidentiality**. The crew took the payment and dumped the data. The lesson — operationally, legally, and in public communications — has shaped how Japanese boards now approach ransomware decisions.",
+      "timeline": [
+        {
+          "date": "2024-06-08",
+          "event": "Around 03:30 JST, Niconico and KADOKAWA Group services suffer a connectivity failure. The cause is a BlackSuit ransomware attack."
+        },
+        {
+          "date": "2024-06-14",
+          "event": "KADOKAWA publicly confirms a ransomware attack; attackers are observed restarting servers remotely so KADOKAWA physically disconnects power and network cables."
+        },
+        {
+          "date": "2024-07-01",
+          "event": "BlackSuit's threatened deadline to leak 1.5 TB of stolen data passes."
+        },
+        {
+          "date": "2024-08-05",
+          "event": "Full services restored after roughly two months of downtime."
+        },
+        {
+          "date": "2024-08-06",
+          "event": "Internal investigation identifies a phishing attack as the probable initial-access vector."
+        },
+        {
+          "date": "2024-12-12",
+          "event": "BlackSuit emails KADOKAWA executives confirming receipt of approximately $2.9M in cryptocurrency — and proceeds to leak the 1.5 TB of stolen data anyway."
+        },
+        {
+          "date": "2024-12",
+          "event": "Confirmed personal data leak affects 254,241 individuals, including 186,269 students of the Kadokawa Dwango Educational Institute."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Rançongiciel BlackSuit contre KADOKAWA / Niconico (2024)",
+      "summary": "Un accès obtenu par hameçonnage a permis à BlackSuit (lié à la Russie) de chiffrer l'infrastructure de KADOKAWA et la plateforme de partage vidéo Niconico, mettant les services hors ligne pendant deux mois. KADOKAWA a versé environ 2,9 M$ en cryptomonnaies — et BlackSuit a tout de même divulgué les 1,5 To dérobés.",
+      "body": "Au matin du **8 juin 2024**, le géant japonais des médias et de l'édition **KADOKAWA** — propriétaire de la plateforme vidéo **Niconico**, de dizaines de studios d'anime et de jeu, et de l'institut éducatif Kadokawa Dwango — a subi une attaque par rançongiciel du groupe **BlackSuit**, lié à la Russie. Niconico s'est éteint, l'infrastructure d'entreprise de KADOKAWA a été paralysée, et la panne s'est étendue sur deux mois.\n\n## Ce qui s'est passé\n\nL'intrusion a été retracée jusqu'à une **attaque par hameçonnage**. Une fois à l'intérieur, les opérateurs de BlackSuit ont chiffré à la fois l'informatique d'entreprise de KADOKAWA et l'infrastructure soutenant la plateforme vidéo Niconico. Lorsque KADOKAWA a tenté d'arrêter les serveurs compromis à distance, les attaquants — toujours actifs dans le réseau — les ont redémarrés. L'équipe de réponse à incident de KADOKAWA a dû recourir à un **débranchement physique des câbles d'alimentation et de réseau** dans le centre de données.\n\nBlackSuit a exigé une rançon et a menacé de divulguer **1,5 To** de données dérobées en l'absence de paiement avant le **1er juillet 2024**. KADOKAWA a négocié, et en décembre l'entreprise a versé environ **2,9 millions de dollars** en cryptomonnaies. BlackSuit **a tout de même divulgué les données** — un rappel public que payer un groupe de rançongiciels n'achète ni le silence ni l'honneur.\n\nL'action KADOKAWA a chuté de plus de **20 % début juillet 2024**. Niconico n'est revenu pleinement en ligne que le **5 août 2024**, près de deux mois après l'attaque.\n\n## Impact\n\n- Niconico et les services du groupe KADOKAWA hors ligne pendant près de **2 mois**.\n- Action KADOKAWA en baisse de **plus de 20 %** dans les semaines suivant la divulgation.\n- **254 241 personnes** ont vu leurs données personnelles divulguées, dont **186 269** étudiants de l'institut éducatif Kadokawa Dwango.\n- Environ **2,9 millions de dollars** de rançon payés ; données divulguées malgré tout.\n- Déclenchement de revues généralisées de la résilience à l'hameçonnage et de la continuité d'activité pour les infrastructures médias japonaises.\n\n## Pourquoi cela compte\n\nL'expérience de KADOKAWA est l'une des études de cas les plus nettes pour démontrer que **payer un groupe de rançongiciels n'achète pas la confidentialité des données**. Le groupe a pris le paiement et a diffusé les données. La leçon — sur les plans opérationnel, juridique et de communication publique — a façonné la manière dont les conseils d'administration japonais abordent désormais les décisions face aux rançongiciels.",
+      "timeline": [
+        {
+          "date": "2024-06-08",
+          "event": "Vers 03h30 JST, Niconico et les services du groupe KADOKAWA subissent une défaillance de connectivité. La cause est une attaque par rançongiciel BlackSuit."
+        },
+        {
+          "date": "2024-06-14",
+          "event": "KADOKAWA confirme publiquement une attaque par rançongiciel ; les attaquants sont observés en train de redémarrer des serveurs à distance, ce qui pousse KADOKAWA à débrancher physiquement l'alimentation et les câbles réseau."
+        },
+        {
+          "date": "2024-07-01",
+          "event": "Échéance fixée par BlackSuit pour la divulgation des 1,5 To de données dérobées."
+        },
+        {
+          "date": "2024-08-05",
+          "event": "Services entièrement rétablis après environ deux mois d'indisponibilité."
+        },
+        {
+          "date": "2024-08-06",
+          "event": "L'enquête interne identifie une attaque par hameçonnage comme vecteur probable d'accès initial."
+        },
+        {
+          "date": "2024-12-12",
+          "event": "BlackSuit écrit aux dirigeants de KADOKAWA pour confirmer la réception d'environ 2,9 M$ en cryptomonnaies — puis divulgue malgré tout les 1,5 To de données dérobées."
+        },
+        {
+          "date": "2024-12",
+          "event": "Fuite de données personnelles confirmée touchant 254 241 personnes, dont 186 269 étudiants de l'institut éducatif Kadokawa Dwango."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2024-06-08T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:13.065Z",
+  "updatedAt": "2026-11-30T20:59:18.518Z"
 }

@@ -1,176 +1,138 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00652",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00652",
   "state": "published",
-  "lang": "en",
-  "title": "Cl0p exploits PTC Windchill and FlexPLM flaw in data-theft campaign",
-  "summary": "Researchers reported that Cl0p was exploiting CVE-2026-12569 in internet-exposed PTC Windchill and FlexPLM product lifecycle management servers to steal engineering data, sending extortion emails to victims from 20 July 2026.",
-  "dates": {
-    "disclosed": "2026-07-24",
-    "occurred": "2026-06-17",
-    "confirmed": null,
-    "published": "2026-07-24T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:57.937Z"
+  "source": {
+    "key": "cb:ptc-windchill-cl0p-2026-07-24",
+    "hash": "599a4c460bb6df08fd2256e9a230a91fca6f09eaf7c9a411984b78564dbea972"
   },
-  "claim": null,
+  "disclosedOn": "2026-07-24",
+  "occurredOn": "2026-06-17",
   "classification": {
-    "vector": "vulnerability-exploit",
-    "impact": "unknown",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "vector": "vulnerability-exploit",
     "responseStatus": "ongoing"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.3,
-    "base": 1.4,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 1.4,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "SEC",
-        "severity": 2
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:U/OS:2/SB:U/SS:U/H:O-SEC2/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": "protected",
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "manufacturing",
+    "information",
+    "retail"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "cl0p",
+    "windchill",
+    "flexplm",
+    "plm",
+    "extortion",
+    "data-theft"
+  ],
+  "rated": "PB:U/PS:U/OB:U/OS:2/SB:U/SS:U/H:O-SEC2",
   "victim": {
     "name": "PTC Windchill and FlexPLM customers",
-    "kind": "group",
-    "slug": null,
-    "sectors": [
-      "manufacturing",
-      "information",
-      "retail"
-    ],
-    "naics": [
-      "31-33",
-      "51",
-      "44-45"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "kind": "group"
   },
-  "actors": [
-    {
-      "id": "ACT-00070",
-      "name": "Clop",
-      "slug": "clop",
-      "aliases": [
-        "Cl0p"
-      ]
-    }
+  "actorNames": [
+    "Clop"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [
+  "parties": [
     {
+      "role": "actor",
+      "ref": "ACT-00070",
+      "name": "Clop"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/ptc-windchill-and-flexplm",
       "name": "PTC Windchill and FlexPLM",
-      "slug": "ptc-windchill-and-flexplm"
-    }
-  ],
-  "campaigns": [
+      "enriched": true
+    },
     {
-      "name": "Cl0p mass-exploitation campaign",
-      "slug": "cl0p-mass-exploitation-campaign"
+      "role": "campaign",
+      "ref": "campaign/cl0p-mass-exploitation-campaign",
+      "name": "Cl0p mass-exploitation campaign"
     }
   ],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "cves": [
+    {
+      "id": "CVE-2026-12569"
+    }
+  ],
+  "crosswalk": {
+    "cyberbreaches": "ptc-windchill-cl0p-2026-07-24"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [
-    "CVE-2026-12569"
-  ],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2026-06 (e",
-      "event": "Cl0p is suspected of beginning to exploit CVE-2026-12569 as a zero-day."
-    },
-    {
-      "date": "2026-06-17",
-      "event": "PTC publishes an advisory for CVE-2026-12569 in Windchill and FlexPLM."
-    },
-    {
-      "date": "2026-06-25",
-      "event": "CISA adds CVE-2026-12569 to its Known Exploited Vulnerabilities catalog."
-    },
-    {
-      "date": "2026-07-20",
-      "event": "Cl0p starts sending extortion emails titled 'Windchill PDMLink module serious data leak' to hundreds of recipients."
-    },
-    {
-      "date": "2026-07-24",
-      "event": "Ransom-ISAC research attributing the campaign to Cl0p is publicly reported."
-    },
-    {
-      "date": "2026-08-12",
-      "event": "Cl0p begins naming victims on its leak site; more than 40 organizations are listed by mid-August."
-    }
-  ],
   "references": [
     "https://www.techzine.eu/news/security/143159/clop-exploits-vulnerability-in-ptc-windchill-and-flexplm/",
     "https://thehackernews.com/2026/07/cl0p-affiliates-target-internet-exposed.html",
     "https://www.securityweek.com/cl0p-ransomware-group-names-over-40-victims-of-ptc-windchill-campaign/",
     "https://www.dutchnews.nl/2026/08/shell-and-philips-hit-by-russian-ransomware-attack/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "ptc-windchill-cl0p-2026-07-24"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Cl0p exploits PTC Windchill and FlexPLM flaw in data-theft campaign",
+      "summary": "Researchers reported that Cl0p was exploiting CVE-2026-12569 in internet-exposed PTC Windchill and FlexPLM product lifecycle management servers to steal engineering data, sending extortion emails to victims from 20 July 2026.",
+      "body": "On **24 July 2026**, research by **Ransom-ISAC** became public showing that the **Cl0p** extortion group was exploiting internet-facing installations of **PTC Windchill** and **FlexPLM**, product lifecycle management (PLM) platforms that store engineering designs, bills of materials and supplier data for manufacturers and retailers. Since **20 July**, Cl0p had been sending extortion emails with the subject \"Windchill PDMLink module serious data leak\" to hundreds of recipients.\n\nThe attackers chain a **pre-authentication information leak** in a FlexPLM WSDL endpoint with **CVE-2026-12569**, a critical deserialization flaw in the Windchill login servlet that allows unauthenticated remote code execution. Researchers suspect Cl0p used the bug as a **zero-day** from early June, before PTC's advisory on 17 June; CISA added it to its Known Exploited Vulnerabilities catalog on 25 June.\n\n## How the attacks work\n\nAfter gaining access, the intruders deploy hex-named JSP web shells under `/Windchill/login/`, enumerate the file system and stage intellectual property such as product designs and supplier information for exfiltration, then follow up with double-extortion demands. ReliaQuest later reported a custom Java class loader that let the attackers run arbitrary code inside the application process. Manufacturing, automotive, aerospace and retail organizations were identified as the most exposed.\n\n## Why it matters\n\nThe campaign repeats Cl0p's signature model seen with MOVEit, GoAnywhere and Oracle E-Business Suite: find a flaw in a niche enterprise platform that holds high-value data, exploit it at scale, then extort victims in bulk. From 12 August the group began naming victims, and by mid-August it had listed more than 40 organizations, including Shell, Philips, Fiserv and Zebra Technologies, with stolen data ranging from 1 GB to several terabytes per victim. GE was initially listed and later removed. Cl0p claimed about 89 GB from Shell, including technical drawings, facility images, test report scans and project plans, and about 13.5 GB from Philips, mostly diagrams and blueprints. Philips said it had identified and contained an attempted compromise of a specific enterprise server with no customer impact, while Shell, Fiserv and GE said they were aware of the claims and investigating; none confirmed a significant data breach. These victims are sometimes wrongly attributed to Cl0p's [Oracle E-Business Suite extortion wave](/en/incidents/clop-oracle-e-business-suite-2026-08-13), a separate 2025 campaign.",
+      "timeline": [
+        {
+          "date": "2026-06 (e",
+          "event": "Cl0p is suspected of beginning to exploit CVE-2026-12569 as a zero-day."
+        },
+        {
+          "date": "2026-06-17",
+          "event": "PTC publishes an advisory for CVE-2026-12569 in Windchill and FlexPLM."
+        },
+        {
+          "date": "2026-06-25",
+          "event": "CISA adds CVE-2026-12569 to its Known Exploited Vulnerabilities catalog."
+        },
+        {
+          "date": "2026-07-20",
+          "event": "Cl0p starts sending extortion emails titled 'Windchill PDMLink module serious data leak' to hundreds of recipients."
+        },
+        {
+          "date": "2026-07-24",
+          "event": "Ransom-ISAC research attributing the campaign to Cl0p is publicly reported."
+        },
+        {
+          "date": "2026-08-12",
+          "event": "Cl0p begins naming victims on its leak site; more than 40 organizations are listed by mid-August."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Cl0p exploite une faille de PTC Windchill et FlexPLM dans une campagne de vol de données",
+      "summary": "Des chercheurs ont signalé que Cl0p exploitait CVE-2026-12569 sur des serveurs PTC Windchill et FlexPLM exposés sur Internet pour voler des données d'ingénierie, en envoyant des e-mails d'extorsion aux victimes à partir du 20 juillet 2026.",
+      "body": "Le **24 juillet 2026**, des travaux de **Ransom-ISAC** rendus publics ont montré que le groupe d'extorsion **Cl0p** exploitait des installations exposées sur Internet de **PTC Windchill** et **FlexPLM**, des plateformes de gestion du cycle de vie des produits (PLM) qui stockent les conceptions techniques, nomenclatures et données fournisseurs des industriels et des distributeurs. Depuis le **20 juillet**, Cl0p envoyait à des centaines de destinataires des e-mails d'extorsion intitulés « Windchill PDMLink module serious data leak ».\n\nLes attaquants enchaînent une **fuite d'informations avant authentification** dans un point de terminaison WSDL de FlexPLM avec **CVE-2026-12569**, une faille critique de désérialisation dans le servlet de connexion de Windchill permettant l'exécution de code à distance sans authentification. Les chercheurs soupçonnent Cl0p d'avoir utilisé la faille comme **zero-day** dès début juin, avant l'avis de PTC du 17 juin ; la CISA l'a ajoutée à son catalogue Known Exploited Vulnerabilities le 25 juin.\n\n## Mode opératoire\n\nUne fois l'accès obtenu, les intrus déploient des web shells JSP aux noms hexadécimaux sous `/Windchill/login/`, explorent le système de fichiers et préparent l'exfiltration de propriété intellectuelle comme les conceptions de produits et les informations fournisseurs, avant de lancer des demandes de double extorsion. ReliaQuest a ensuite signalé un chargeur de classes Java personnalisé permettant aux attaquants d'exécuter du code arbitraire au sein du processus applicatif. Les secteurs de l'industrie, de l'automobile, de l'aéronautique et de la distribution ont été identifiés comme les plus exposés.\n\n## Pourquoi c'est important\n\nLa campagne reproduit le modèle caractéristique de Cl0p observé avec MOVEit, GoAnywhere et Oracle E-Business Suite : trouver une faille dans une plateforme d'entreprise de niche détenant des données de grande valeur, l'exploiter à grande échelle, puis extorquer les victimes en masse. À partir du 12 août, le groupe a commencé à nommer ses victimes et, à la mi-août, il en avait listé plus de 40, dont Shell, Philips, Fiserv et Zebra Technologies, avec des volumes de données volées allant de 1 Go à plusieurs téraoctets par victime. GE a d'abord figuré sur la liste avant d'en être retiré. Cl0p a affirmé avoir dérobé environ 89 Go à Shell, dont des plans techniques, des images d'installations, des scans de rapports d'essais et des plans de projet, et environ 13,5 Go à Philips, principalement des schémas et des plans. Philips a indiqué avoir identifié et contenu une tentative de compromission d'un serveur d'entreprise spécifique, sans impact pour ses clients, tandis que Shell, Fiserv et GE ont déclaré avoir connaissance des revendications et enquêter ; aucune n'a confirmé de violation de données significative. Ces victimes sont parfois attribuées à tort à [la vague d'extorsion Cl0p contre Oracle E-Business Suite](/fr/incidents/clop-oracle-e-business-suite-2026-08-13), une campagne distincte de 2025.",
+      "timeline": [
+        {
+          "date": "2026-06 (e",
+          "event": "Cl0p est soupçonné de commencer à exploiter CVE-2026-12569 en tant que zero-day."
+        },
+        {
+          "date": "2026-06-17",
+          "event": "PTC publie un avis de sécurité pour CVE-2026-12569 dans Windchill et FlexPLM."
+        },
+        {
+          "date": "2026-06-25",
+          "event": "La CISA ajoute CVE-2026-12569 à son catalogue Known Exploited Vulnerabilities."
+        },
+        {
+          "date": "2026-07-20",
+          "event": "Cl0p commence à envoyer des e-mails d'extorsion intitulés « Windchill PDMLink module serious data leak » à des centaines de destinataires."
+        },
+        {
+          "date": "2026-07-24",
+          "event": "Les travaux de Ransom-ISAC attribuant la campagne à Cl0p sont rendus publics."
+        },
+        {
+          "date": "2026-08-12",
+          "event": "Cl0p commence à nommer ses victimes sur son site de fuite ; plus de 40 organisations y figurent à la mi-août."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-07-24T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:21.639Z",
+  "updatedAt": "2026-11-30T21:00:57.937Z"
 }

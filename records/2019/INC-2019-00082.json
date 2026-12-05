@@ -1,155 +1,119 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2019-00082",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2019-00082",
   "state": "published",
-  "lang": "en",
-  "title": "Pemex DoppelPaymer ransomware (Mexico, 2019)",
-  "summary": "DoppelPaymer ransomware paralysed corporate IT systems at Mexican state oil company Pemex, freezing payments and communications for weeks. Attackers demanded 565 BTC (~$5M). Pemex refused to pay; total recovery cost reached approximately $71 million.",
-  "dates": {
-    "disclosed": "2019-11-10",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2019-11-10T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:00.437Z"
+  "source": {
+    "key": "cb:pemex-2019",
+    "hash": "9e311e11bdf7327e4aa95d5a48641e8a7435ef1a2dc3635d71e4a0d3a8104540"
   },
-  "claim": null,
+  "disclosedOn": "2019-11-10",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "criminal",
-    "responseStatus": "contained"
+    "responseStatus": "contained",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.1,
-    "base": 1.2,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U",
-      "CO": "7"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:1/OB:L/OS:U/SB:U/SS:U/H:P-PRI1/AS:R/AC:U/CO:7"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
+  "sectors": [
+    "utilities",
+    "public-administration"
+  ],
+  "countries": [
+    "MX"
+  ],
+  "tags": [
+    "ransomware",
+    "doppelpaymer",
+    "energy",
+    "oil-gas",
+    "state-owned",
+    "mexico",
+    "no-pay"
+  ],
+  "figures": {
+    "lossUsd": 71000000,
+    "ransomDemandedUsd": 5000000
   },
   "victim": {
-    "id": "ORG-00580",
     "name": "Petróleos Mexicanos",
-    "slug": "petroleos-mexicanos",
-    "sectors": [
-      "utilities",
-      "public-administration"
-    ],
-    "naics": [
-      "22",
-      "92"
-    ],
-    "countries": [
-      "MX"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 19.4326,
+      "lng": -99.1332,
+      "city": "Mexico City, Mexico"
+    }
   },
-  "actors": [
+  "actorNames": [
+    "DoppelPaymer"
+  ],
+  "parties": [
     {
-      "id": "ACT-00068",
-      "name": "DoppelPaymer",
-      "slug": "doppelpaymer"
+      "role": "victim",
+      "ref": "ORG-00580",
+      "name": "Petróleos Mexicanos"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00068",
+      "name": "DoppelPaymer"
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "pemex-2019"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": 71000000,
-    "ransomDemandedUsd": 5000000,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2019-11-10",
-      "event": "Pemex detects ransomware activity across corporate systems. Computers are taken offline nationwide; payment processing freezes."
-    },
-    {
-      "date": "2019-11-12",
-      "event": "A ransom note pointing to a darknet site demands 565 BTC (~$4.9M); 48-hour deadline. The note is consistent with the DoppelPaymer ransomware family (initially mislabelled internally as Ryuk)."
-    },
-    {
-      "date": "2019-11-13",
-      "event": "Pemex publicly states it will not pay the ransom."
-    },
-    {
-      "date": "2019-11 — ",
-      "event": "Communications and administrative systems remain degraded for weeks; oil production continues — operational-technology systems are not implicated. Cleanup costs reach approximately $71 million."
-    }
-  ],
   "references": [
     "https://www.industryweek.com/technology-and-iiot/article/22028585/a-hacker-wants-about-5-million-in-ransom-from-pemex-by-end-of-november",
     "https://www.insurancejournal.com/news/international/2019/11/13/548252.htm",
     "https://www.bankinfosecurity.com/ransomware-mexican-oil-firm-reportedly-refuses-to-pay-up-a-13404",
     "https://www.controleng.com/throwback-attack-hackers-demand-5-million-from-mexican-oil-and-gas-giant-in-pemex-cyberattack/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "pemex-2019"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "Pemex DoppelPaymer ransomware (Mexico, 2019)",
+      "summary": "DoppelPaymer ransomware paralysed corporate IT systems at Mexican state oil company Pemex, freezing payments and communications for weeks. Attackers demanded 565 BTC (~$5M). Pemex refused to pay; total recovery cost reached approximately $71 million.",
+      "body": "In November 2019, the Mexican state oil company **Petróleos Mexicanos (Pemex)** was hit by **DoppelPaymer** ransomware, which paralysed corporate IT systems for weeks. The attackers demanded **565 BTC** (~$5 million). Pemex refused to pay; total recovery costs reached approximately **$71 million**.\n\n## What happened\n\nThe attack was detected on **10 November 2019**. Pemex took computers offline across Mexico, halting payment processing and freezing key administrative communications. Internal emails initially mislabelled the malware as **Ryuk**; a public ransom note pointing to a darknet site clarified the family as **DoppelPaymer**, which was at the time a relatively new but already prolific ransomware operation.\n\nDoppelPaymer's demand was **565 BTC** (about **$4.9 million** at then-current prices), with a 48-hour deadline. On **13 November** Pemex publicly stated it **would not pay**.\n\nOil production itself continued during the incident — Pemex's industrial **operational-technology** (OT) systems were architecturally separate and were not implicated. The blast radius was confined to **corporate IT**: email, payment processing, document management. Even so, the company reported cleanup costs of approximately **$71 million**, with only a small fraction covered by insurance.\n\n## Impact\n\n- Corporate IT paralysed for weeks; payment processing froze.\n- Operational-technology systems unaffected — oil production continued.\n- **No ransom paid** (~$5M demand declined).\n- Approximately **$71 million** in cleanup costs.\n- Among the highest-profile no-pay decisions in critical-infrastructure ransomware history at the time.\n\n## Why it matters\n\nPemex is a foundational reference case for **DoppelPaymer**'s shift from criminal-only operations toward high-value state-owned targets. It is also a strong early example of how **IT/OT segmentation** can keep ransomware out of safety-critical industrial control while still doing tens of millions of dollars of corporate damage.",
+      "timeline": [
+        {
+          "date": "2019-11-10",
+          "event": "Pemex detects ransomware activity across corporate systems. Computers are taken offline nationwide; payment processing freezes."
+        },
+        {
+          "date": "2019-11-12",
+          "event": "A ransom note pointing to a darknet site demands 565 BTC (~$4.9M); 48-hour deadline. The note is consistent with the DoppelPaymer ransomware family (initially mislabelled internally as Ryuk)."
+        },
+        {
+          "date": "2019-11-13",
+          "event": "Pemex publicly states it will not pay the ransom."
+        },
+        {
+          "date": "2019-11 — ",
+          "event": "Communications and administrative systems remain degraded for weeks; oil production continues — operational-technology systems are not implicated. Cleanup costs reach approximately $71 million."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Rançongiciel DoppelPaymer chez Pemex (Mexique, 2019)",
+      "summary": "Le rançongiciel DoppelPaymer a paralysé les systèmes informatiques d'entreprise de la compagnie pétrolière publique mexicaine Pemex, gelant pendant des semaines paiements et communications. Les attaquants exigeaient 565 BTC (~5 M$). Pemex a refusé de payer ; le coût total de remédiation a atteint environ 71 millions de dollars.",
+      "body": "En novembre 2019, la compagnie pétrolière publique mexicaine **Petróleos Mexicanos (Pemex)** a été frappée par le rançongiciel **DoppelPaymer**, qui a paralysé ses systèmes informatiques d'entreprise pendant des semaines. Les attaquants exigeaient **565 BTC** (~5 millions de dollars). Pemex a refusé de payer ; les coûts totaux de remédiation ont atteint environ **71 millions de dollars**.\n\n## Ce qui s'est passé\n\nL'attaque a été détectée le **10 novembre 2019**. Pemex a mis ses ordinateurs hors ligne dans tout le Mexique, interrompant le traitement des paiements et gelant les communications administratives clés. Des courriels internes ont initialement étiqueté à tort le logiciel malveillant comme **Ryuk** ; une demande de rançon publique renvoyant à un site sur le darknet a clarifié la famille comme étant **DoppelPaymer**, qui était à l'époque une opération de rançongiciel relativement nouvelle mais déjà prolifique.\n\nLa demande de DoppelPaymer s'élevait à **565 BTC** (environ **4,9 millions de dollars** aux cours de l'époque), avec un ultimatum de 48 heures. Le **13 novembre**, Pemex a publiquement déclaré qu'elle **ne paierait pas**.\n\nLa production pétrolière proprement dite s'est poursuivie pendant l'incident — les systèmes industriels de **technologie opérationnelle** (OT) de Pemex étaient architecturalement séparés et n'ont pas été touchés. Le périmètre de l'impact s'est limité à l'**informatique d'entreprise** : courriel, traitement des paiements, gestion documentaire. Malgré cela, l'entreprise a déclaré des coûts de nettoyage d'environ **71 millions de dollars**, dont une faible partie seulement couverte par l'assurance.\n\n## Impact\n\n- Informatique d'entreprise paralysée pendant des semaines ; traitement des paiements gelé.\n- Systèmes de technologie opérationnelle non affectés — la production pétrolière s'est poursuivie.\n- **Aucune rançon payée** (refus de la demande d'environ 5 M$).\n- Environ **71 millions de dollars** en coûts de nettoyage.\n- L'une des décisions de non-paiement les plus médiatisées dans l'histoire des rançongiciels visant des infrastructures critiques à l'époque.\n\n## Pourquoi cela compte\n\nPemex constitue une référence fondatrice pour la transition de **DoppelPaymer** d'opérations purement criminelles vers des cibles publiques à forte valeur. C'est aussi un exemple précoce et probant de la manière dont la **segmentation IT/OT** peut maintenir un rançongiciel à l'écart du contrôle industriel critique pour la sécurité, tout en infligeant des dizaines de millions de dollars de dégâts à l'informatique d'entreprise.",
+      "timeline": [
+        {
+          "date": "2019-11-10",
+          "event": "Pemex détecte une activité de rançongiciel sur ses systèmes d'entreprise. Les ordinateurs sont mis hors ligne dans tout le pays ; le traitement des paiements est gelé."
+        },
+        {
+          "date": "2019-11-12",
+          "event": "Une demande de rançon renvoyant à un site sur le darknet exige 565 BTC (~4,9 M$) ; ultimatum de 48 heures. La note est cohérente avec la famille du rançongiciel DoppelPaymer (initialement étiquetée à tort en interne comme Ryuk)."
+        },
+        {
+          "date": "2019-11-13",
+          "event": "Pemex déclare publiquement qu'elle ne paiera pas la rançon."
+        },
+        {
+          "date": "2019-11 — ",
+          "event": "Les systèmes de communication et d'administration restent dégradés pendant des semaines ; la production pétrolière se poursuit — les systèmes de technologie opérationnelle ne sont pas affectés. Les coûts de nettoyage atteignent environ 71 millions de dollars."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2019-11-10T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:01.808Z",
+  "updatedAt": "2026-11-30T20:59:00.437Z"
 }

@@ -1,150 +1,79 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2023-00050",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2023-00050",
   "state": "published",
-  "lang": "en",
-  "title": "UK Electoral Commission data breach",
-  "summary": "Chinese state-linked hackers exploited unpatched Microsoft Exchange ProxyShell flaws to dwell undetected in the UK Electoral Commission's systems for over a year, accessing electoral-register data on roughly 40 million voters.",
-  "dates": {
-    "disclosed": "2023-08-08",
-    "occurred": "2021-08-01",
-    "confirmed": null,
-    "published": "2023-08-08T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:15.249Z"
+  "source": {
+    "key": "cb:uk-electoral-commission-2021",
+    "hash": "da97b5514e815aac18c9f37a41ffd5f817472bb4c4d3162293307d581fed34ad"
   },
-  "claim": null,
+  "disclosedOn": "2023-08-08",
+  "occurredOn": "2021-08-01",
   "classification": {
-    "vector": "vulnerability-exploit",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "state",
-    "responseStatus": "resolved"
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit",
+    "responseStatus": "resolved",
+    "actorType": "state"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2,
-    "base": 2.2,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 1.7,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:V/PS:1/OB:L/OS:U/SB:U/SS:U/H:P-PRI1/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "GB"
+  ],
+  "stateAttributions": [
+    {
+      "by": "GB",
+      "basis": "government-attribution",
+      "country": "CN",
+      "certainty": "stated"
+    }
+  ],
+  "tags": [
+    "vulnerability-exploit",
+    "proxyshell",
+    "microsoft-exchange",
+    "china-attribution",
+    "election-security"
+  ],
+  "figures": {
+    "recordsAffected": 40000000,
+    "peopleAffected": 40000000
   },
   "victim": {
-    "id": "ORG-00972",
     "name": "UK Electoral Commission",
-    "slug": "uk-electoral-commission",
-    "sectors": [
-      "public-administration"
-    ],
-    "naics": [
-      "92"
-    ],
-    "countries": [
-      "GB"
-    ],
-    "stateAttributions": [
-      {
-        "by": "GB",
-        "basis": "government-attribution",
-        "country": "CN",
-        "certainty": "stated"
-      }
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 51.4942,
+      "lng": -0.1325,
+      "city": "London, England"
+    }
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [
+  "parties": [
     {
+      "role": "victim",
+      "ref": "ORG-00972",
+      "name": "UK Electoral Commission"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/microsoft-exchange-server",
       "name": "Microsoft Exchange Server",
-      "slug": "microsoft-exchange-server"
+      "enriched": true
     }
   ],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": 40000000,
-    "peopleAffected": 40000000,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [
-    "CVE-2021-31207",
-    "CVE-2021-34473",
-    "CVE-2021-34523"
-  ],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "cves": [
     {
-      "date": "2021-08",
-      "event": "Hostile actors gain access to the Electoral Commission's network by exploiting the unpatched ProxyShell Microsoft Exchange vulnerability chain."
+      "id": "CVE-2021-31207"
     },
     {
-      "date": "2021-08 / ",
-      "event": "Attackers dwell undetected for over a year, with access to reference copies of the electoral registers and the Commission's email and control systems."
+      "id": "CVE-2021-34473"
     },
     {
-      "date": "2022-10",
-      "event": "The Commission detects suspicious activity on its network and begins working to remove the intruders and harden its systems."
-    },
-    {
-      "date": "2023-08-08",
-      "event": "The Electoral Commission publicly discloses the breach, nearly two years after initial access and ten months after detection."
-    },
-    {
-      "date": "2023-12",
-      "event": "The ICO issues a formal reprimand, finding the Commission failed to patch known vulnerabilities and had weak password practices."
-    },
-    {
-      "date": "2024-03-25",
-      "event": "The UK government attributes the attack to Chinese state-affiliated actors and sanctions a front company and individuals."
+      "id": "CVE-2021-34523"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "uk-electoral-commission-2021"
+  },
   "references": [
     "https://www.electoralcommission.org.uk/media-centre/electoral-commission-subject-cyber-attack",
     "https://ico.org.uk/media2/migrated/4030454/the-electoral-commission-reprimand.pdf",
@@ -152,20 +81,71 @@
     "https://techcrunch.com/2023/08/09/parsing-uk-electoral-commission-cyberattack/",
     "https://www.electoralcommission.org.uk/media-centre/electoral-commission-response-cyber-attack-attribution-0"
   ],
-  "crosswalk": {
-    "cyberbreaches": "uk-electoral-commission-2021"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "UK Electoral Commission data breach",
+      "summary": "Chinese state-linked hackers exploited unpatched Microsoft Exchange ProxyShell flaws to dwell undetected in the UK Electoral Commission's systems for over a year, accessing electoral-register data on roughly 40 million voters.",
+      "body": "On **8 August 2023**, the **UK Electoral Commission** disclosed that hostile actors had been inside its systems since **August 2021**, in one of the largest known breaches affecting British citizens — touching the personal details of roughly **40 million voters**.\n\n## What happened\n\nThe intruders gained entry by exploiting the **ProxyShell** vulnerability chain in the Commission's on-premise **Microsoft Exchange Server** — three flaws (**CVE-2021-34473, CVE-2021-34523, CVE-2021-31207**) for which Microsoft had shipped patches in spring 2021. The Commission failed to apply them. Using the flaws, the attackers impersonated a user account and planted **web shells**, giving them persistent control.\n\nCrucially, the attackers then **dwelt undetected for more than a year**. Suspicious activity was only spotted in **October 2022**, and the breach was not made public until **August 2023** — a timeline the Commission attributed to the need to remove the actors and assess the damage first.\n\n## What was accessed\n\n- Reference copies of the **electoral registers** held by the Commission, containing the names and home addresses of everyone registered to vote in the UK between **2014 and 2022** — an estimated **40 million people**, including those registered anonymously (held separately) being excluded.\n- The Commission's **email system** and internal control systems were also accessible to the intruders.\n\nThe Commission assessed that the data, much of which is partly public, posed limited direct risk and that **electoral processes were not affected**, since the registers are static copies the attackers could read but not alter.\n\n## Regulatory and security findings\n\nIn **December 2023**, the **ICO** issued a formal reprimand, finding the Commission had failed to patch known vulnerabilities and operated with **weak password hygiene** — many accounts still used passwords identical or similar to those originally issued by the service desk, leaving them open to guessing.\n\n## Attribution\n\nOn **25 March 2024**, the UK government attributed the intrusion to **Chinese state-affiliated actors**, naming **APT31** and the Ministry of State Security front company **Wuhan Xiaoruizhi Science and Technology**, and imposing sanctions alongside the United States.\n\n## Why it matters\n\nThe breach combined a **basic patching failure** with a year-long undetected dwell time inside a body central to British democracy. It crystallised concern about **state-sponsored targeting of electoral infrastructure** and pushed UK public bodies toward stricter vulnerability-management and disclosure expectations.",
+      "timeline": [
+        {
+          "date": "2021-08",
+          "event": "Hostile actors gain access to the Electoral Commission's network by exploiting the unpatched ProxyShell Microsoft Exchange vulnerability chain."
+        },
+        {
+          "date": "2021-08 / ",
+          "event": "Attackers dwell undetected for over a year, with access to reference copies of the electoral registers and the Commission's email and control systems."
+        },
+        {
+          "date": "2022-10",
+          "event": "The Commission detects suspicious activity on its network and begins working to remove the intruders and harden its systems."
+        },
+        {
+          "date": "2023-08-08",
+          "event": "The Electoral Commission publicly discloses the breach, nearly two years after initial access and ten months after detection."
+        },
+        {
+          "date": "2023-12",
+          "event": "The ICO issues a formal reprimand, finding the Commission failed to patch known vulnerabilities and had weak password practices."
+        },
+        {
+          "date": "2024-03-25",
+          "event": "The UK government attributes the attack to Chinese state-affiliated actors and sanctions a front company and individuals."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Violation de données de la Commission électorale britannique",
+      "summary": "Des pirates liés à l'État chinois ont exploité des failles ProxyShell non corrigées de Microsoft Exchange pour rester indétectés plus d'un an dans les systèmes de la Commission électorale britannique, accédant aux données du registre électoral d'environ 40 millions d'électeurs.",
+      "body": "Le **8 août 2023**, la **Commission électorale britannique** a révélé que des acteurs hostiles se trouvaient dans ses systèmes depuis **août 2021**, dans l'une des plus importantes violations connues touchant des citoyens britanniques — concernant les données personnelles d'environ **40 millions d'électeurs**.\n\n## Ce qui s'est passé\n\nLes intrus ont pénétré en exploitant la chaîne de vulnérabilités **ProxyShell** du serveur **Microsoft Exchange** sur site de la Commission — trois failles (**CVE-2021-34473, CVE-2021-34523, CVE-2021-31207**) pour lesquelles Microsoft avait publié des correctifs au printemps 2021. La Commission ne les a pas appliqués. À l'aide de ces failles, les attaquants ont usurpé un compte utilisateur et installé des **web shells**, leur conférant un contrôle persistant.\n\nSurtout, les attaquants sont ensuite **restés indétectés pendant plus d'un an**. Une activité suspecte n'a été repérée qu'en **octobre 2022**, et la violation n'a été rendue publique qu'en **août 2023** — un calendrier que la Commission a attribué à la nécessité de chasser d'abord les acteurs et d'évaluer les dégâts.\n\n## Ce qui a été consulté\n\n- Les copies de référence des **registres électoraux** détenues par la Commission, contenant les noms et adresses de toute personne inscrite pour voter au Royaume-Uni entre **2014 et 2022** — soit environ **40 millions de personnes**, à l'exclusion des personnes inscrites anonymement (conservées séparément).\n- Le **système de messagerie** de la Commission et ses systèmes de contrôle internes étaient également accessibles aux intrus.\n\nLa Commission a estimé que ces données, en grande partie partiellement publiques, présentaient un risque direct limité et que les **processus électoraux n'avaient pas été affectés**, les registres étant des copies statiques que les attaquants pouvaient lire mais non altérer.\n\n## Conclusions réglementaires et de sécurité\n\nEn **décembre 2023**, l'**ICO** a émis un blâme formel, constatant que la Commission n'avait pas corrigé des vulnérabilités connues et opérait avec une **mauvaise hygiène de mots de passe** — de nombreux comptes utilisaient encore des mots de passe identiques ou similaires à ceux délivrés à l'origine par le support, les exposant au devinement.\n\n## Attribution\n\nLe **25 mars 2024**, le gouvernement britannique a attribué l'intrusion à des **acteurs affiliés à l'État chinois**, nommant **APT31** et la société-écran du ministère de la Sécurité de l'État **Wuhan Xiaoruizhi Science and Technology**, et imposant des sanctions aux côtés des États-Unis.\n\n## Pourquoi c'est important\n\nLa violation a combiné un **échec de correctif élémentaire** avec une présence indétectée d'un an au sein d'un organisme central de la démocratie britannique. Elle a cristallisé les inquiétudes sur le **ciblage par des États de l'infrastructure électorale** et poussé les organismes publics britanniques vers des exigences plus strictes de gestion des vulnérabilités et de divulgation.",
+      "timeline": [
+        {
+          "date": "2021-08",
+          "event": "Des acteurs hostiles accèdent au réseau de la Commission électorale en exploitant la chaîne de vulnérabilités ProxyShell non corrigée de Microsoft Exchange."
+        },
+        {
+          "date": "2021-08 / ",
+          "event": "Les attaquants restent indétectés plus d'un an, avec accès aux copies de référence des registres électoraux et aux systèmes de messagerie et de contrôle de la Commission."
+        },
+        {
+          "date": "2022-10",
+          "event": "La Commission détecte une activité suspecte sur son réseau et entreprend de chasser les intrus et de durcir ses systèmes."
+        },
+        {
+          "date": "2023-08-08",
+          "event": "La Commission électorale révèle publiquement la violation, près de deux ans après l'accès initial et dix mois après la détection."
+        },
+        {
+          "date": "2023-12",
+          "event": "L'ICO émet un blâme formel, constatant que la Commission n'avait pas corrigé des vulnérabilités connues et présentait de mauvaises pratiques de mots de passe."
+        },
+        {
+          "date": "2024-03-25",
+          "event": "Le gouvernement britannique attribue l'attaque à des acteurs affiliés à l'État chinois et sanctionne une société-écran et des individus."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2023-08-08T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:11.444Z",
+  "updatedAt": "2026-11-30T20:59:15.249Z"
 }

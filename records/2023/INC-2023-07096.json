@@ -1,180 +1,75 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2023-07096",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2023-07096",
   "state": "published",
-  "lang": "en",
-  "title": "Zellis: payroll provider's MOVEit Transfer server exploited, data of eight UK and Irish clients taken",
-  "summary": "UK payroll and HR provider Zellis said its MOVEit Transfer server, which it used for bespoke processes with a small number of customers, was exploited through the zero-day vulnerability disclosed by Progress Software on 31 May 2023, and that eight of its customers suffered data exfiltration. Zellis disconnected the server, said its own software and the rest of its IT estate were unaffected, and notified the UK ICO, the Irish DPC and the national cyber security centres of both countries. Clients whose staff data was taken include British Airways, the BBC, Boots, Aer Lingus and DHL; Microsoft attributed the MOVEit attacks to the Cl0p extortion group.",
-  "dates": {
-    "disclosed": "2023-06-05",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2026-12-02T18:45:48.037Z",
-    "updated": "2026-12-02T18:45:48.037Z"
+  "indexable": true,
+  "source": {
+    "key": "id:2023-06-05-zellis",
+    "hash": "98e8a8348e112631d536081ec161f4f392ff028930884b763e30668f2635c3db"
   },
-  "claim": null,
+  "eventKey": "moveit-2023",
+  "disclosedOn": "2023-06-05",
   "classification": {
-    "vector": "zero-day",
+    "confidence": "confirmed",
     "impact": "data-theft",
+    "vector": "zero-day",
     "motive": "financial",
+    "actorType": "criminal",
     "causes": [
       "ICE-202"
-    ],
-    "confidence": "confirmed",
-    "actorType": "criminal",
-    "responseStatus": "unknown"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2.1,
-    "base": 2.1,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 1.4,
-      "organisations": 0.9,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 2
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "A",
-      "SP": "O"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:2/OB:M/OS:1/SB:U/SS:U/H:P-PRI2/AS:C/AC:A/SP:O"
-  },
+  "sectors": [
+    "professional-services"
+  ],
+  "countries": [
+    "GB",
+    "IE"
+  ],
   "harm": {
     "data": "stolen",
     "sensitivity": "financial",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
     "downstreamOrgs": 8
   },
   "victim": {
-    "id": "ORG-48219",
-    "name": "Zellis",
-    "slug": "zellis",
-    "sectors": [
-      "professional-services"
-    ],
-    "naics": [
-      "54"
-    ],
-    "countries": [
-      "GB",
-      "IE"
-    ],
-    "sameEvent": [
-      "INC-2023-00039",
-      "INC-2023-07092",
-      "INC-2023-07093",
-      "INC-2023-07094",
-      "INC-2023-07095",
-      "INC-2023-07097",
-      "INC-2023-07098",
-      "INC-2023-07099",
-      "INC-2023-07100",
-      "INC-2023-07101",
-      "INC-2023-07102",
-      "INC-2023-07103",
-      "INC-2023-07104",
-      "INC-2023-07105",
-      "INC-2023-07106",
-      "INC-2023-07107",
-      "INC-2023-07108",
-      "INC-2023-07109",
-      "INC-2023-07110",
-      "INC-2023-07111",
-      "INC-2023-07112",
-      "INC-2023-07113",
-      "INC-2023-07114",
-      "INC-2023-07115",
-      "INC-2023-07116",
-      "INC-2023-07117",
-      "INC-2023-07118"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "name": "Zellis"
   },
-  "actors": [
+  "actorNames": [
+    "Clop"
+  ],
+  "parties": [
     {
-      "id": "ACT-00070",
+      "role": "victim",
+      "ref": "ORG-48219",
+      "name": "Zellis"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00070",
       "name": "Clop",
-      "slug": "clop",
-      "aliases": [
-        "Cl0p"
-      ],
-      "attribution": {
-        "basis": "vendor-report",
-        "certainty": "stated"
-      }
-    }
-  ],
-  "individuals": [],
-  "malware": [],
-  "products": [
-    {
-      "name": "MOVEit Transfer",
-      "slug": "moveit-transfer"
-    }
-  ],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [
-      "INC-2023-00039"
-    ],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": [
-      {
-        "id": "ORG-48222",
-        "name": "DHL",
-        "slug": "dhl"
-      }
-    ]
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [
-    "CVE-2023-34362"
-  ],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2023-05-31",
-      "event": "Progress Software discloses the MOVEit Transfer zero-day; Zellis disconnects its MOVEit server."
+      "basis": "vendor-report"
     },
     {
-      "date": "2023-06-05",
-      "event": "Zellis confirms a small number of its customers were affected; clients begin notifying staff."
+      "role": "exploited-product",
+      "ref": "product/moveit-transfer",
+      "name": "MOVEit Transfer"
     },
     {
-      "date": "2023-09-14",
-      "event": "Zellis updates its statement: eight customers suffered data exfiltration."
+      "role": "affected",
+      "ref": "ORG-48222",
+      "name": "DHL"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2023-00039",
+      "source": "https://www.zellis.com/resources/press-and-media/statement-on-moveit-transfer-data-breach/",
+      "createdAt": "2026-12-02T18:45:48.041Z"
+    }
+  ],
+  "cves": [
+    {
+      "id": "CVE-2023-34362"
     }
   ],
   "references": [
@@ -183,18 +78,45 @@
     "https://securityaffairs.com/147119/data-breach/zellis-data-breach-bbc-ba.html",
     "https://www.leighday.co.uk/news/news/2023-news/hacking-announcements-by-dhl-transport-for-london-ofcom-and-ernst-young-likely-to-lead-to-substantial-claims-for-compensation"
   ],
-  "crosswalk": {},
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "Zellis: payroll provider's MOVEit Transfer server exploited, data of eight UK and Irish clients taken",
+      "summary": "UK payroll and HR provider Zellis said its MOVEit Transfer server, which it used for bespoke processes with a small number of customers, was exploited through the zero-day vulnerability disclosed by Progress Software on 31 May 2023, and that eight of its customers suffered data exfiltration. Zellis disconnected the server, said its own software and the rest of its IT estate were unaffected, and notified the UK ICO, the Irish DPC and the national cyber security centres of both countries. Clients whose staff data was taken include British Airways, the BBC, Boots, Aer Lingus and DHL; Microsoft attributed the MOVEit attacks to the Cl0p extortion group.",
+      "timeline": [
+        {
+          "date": "2023-05-31",
+          "event": "Progress Software discloses the MOVEit Transfer zero-day; Zellis disconnects its MOVEit server."
+        },
+        {
+          "date": "2023-06-05",
+          "event": "Zellis confirms a small number of its customers were affected; clients begin notifying staff."
+        },
+        {
+          "date": "2023-09-14",
+          "event": "Zellis updates its statement: eight customers suffered data exfiltration."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Zellis : le serveur MOVEit Transfer du prestataire de paie exploité, des données de huit clients britanniques et irlandais dérobées",
+      "summary": "Le prestataire britannique de paie et de RH Zellis a indiqué que son serveur MOVEit Transfer, utilisé pour des traitements sur mesure auprès d’un petit nombre de clients, avait été exploité via la vulnérabilité zero-day révélée par Progress Software le 31 mai 2023, et que huit de ses clients avaient subi une exfiltration de données. Zellis a déconnecté le serveur, affirmé que ses propres logiciels et le reste de son système d’information n’étaient pas touchés, et prévenu l’ICO britannique, la DPC irlandaise ainsi que les centres nationaux de cybersécurité des deux pays. Parmi les clients dont des données de salariés ont été dérobées figurent British Airways, la BBC, Boots, Aer Lingus et DHL ; Microsoft a attribué les attaques contre MOVEit au groupe d’extorsion Cl0p.",
+      "timeline": [
+        {
+          "date": "2023-05-31",
+          "event": "Progress Software révèle la faille zero-day de MOVEit Transfer ; Zellis déconnecte son serveur MOVEit."
+        },
+        {
+          "date": "2023-06-05",
+          "event": "Zellis confirme qu’un petit nombre de ses clients sont touchés ; les clients commencent à prévenir leurs salariés."
+        },
+        {
+          "date": "2023-09-14",
+          "event": "Zellis met à jour sa déclaration : huit clients ont subi une exfiltration de données."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-12-02T18:45:48.037Z",
+  "createdAt": "2026-12-02T18:45:48.037Z",
+  "updatedAt": "2026-12-02T18:45:48.037Z"
 }

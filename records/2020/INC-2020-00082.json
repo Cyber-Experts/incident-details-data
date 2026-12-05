@@ -1,165 +1,125 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2020-00082",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2020-00082",
   "state": "published",
-  "lang": "en",
-  "title": "BancoEstado REvil ransomware attack",
-  "summary": "REvil (Sodinokibi) ransomware encrypted roughly 14,000 workstations at BancoEstado, one of Chile's largest banks, forcing it to close all branches nationwide for a day while ATMs, online banking, and customer funds were kept unaffected by network segmentation.",
-  "dates": {
-    "disclosed": "2020-09-05",
-    "occurred": "2020-09-04",
-    "confirmed": null,
-    "published": "2020-09-05T12:00:00.000Z",
-    "updated": "2026-11-30T00:47:15.465Z"
+  "source": {
+    "key": "cb:bancoestado-2020",
+    "hash": "0c16b8b0152d98bdfb508d9942dc0b1853e4140344f8e96cbf6dcc6f1f1c838f"
   },
-  "claim": null,
+  "disclosedOn": "2020-09-05",
+  "occurredOn": "2020-09-04",
   "classification": {
-    "vector": "phishing",
-    "impact": "extortion",
-    "motive": "financial",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "criminal",
-    "responseStatus": "resolved"
+    "impact": "extortion",
+    "vector": "phishing",
+    "motive": "financial",
+    "responseStatus": "resolved",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.7,
-    "base": 1.9,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 1.4,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      },
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 2
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:1/OB:L/OS:2/SB:U/SS:U/H:P-PRI1+O-FUN2/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00672",
-    "name": "BancoEstado",
-    "slug": "bancoestado",
-    "sectors": [
-      "finance"
-    ],
-    "naics": [
-      "52"
-    ],
-    "countries": [
-      "CL"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00072",
-      "name": "REvil",
-      "slug": "revil",
-      "aliases": [
-        "Sodinokibi"
-      ]
-    }
+  "sectors": [
+    "finance"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
+  "countries": [
+    "CL"
+  ],
+  "tags": [
+    "ransomware",
+    "revil",
+    "sodinokibi",
+    "banking",
+    "phishing"
+  ],
+  "figures": {
     "downtimeHours": 24
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "victim": {
+    "name": "BancoEstado",
+    "hq": {
+      "lat": -33.4419,
+      "lng": -70.6535,
+      "city": "Santiago"
+    }
+  },
+  "actorNames": [
+    "REvil"
+  ],
+  "parties": [
     {
-      "date": "2020-09-04",
-      "event": "An employee opens a malicious Microsoft Office document, giving REvil affiliates an initial foothold and backdoor on the bank's network."
+      "role": "victim",
+      "ref": "ORG-00672",
+      "name": "BancoEstado"
     },
     {
-      "date": "2020-09-05",
-      "event": "Over the weekend the ransomware spreads, encrypting roughly 14,000 internal workstations and servers."
-    },
-    {
-      "date": "2020-09-07",
-      "event": "BancoEstado closes all of its branches nationwide for the day to contain and investigate the attack."
-    },
-    {
-      "date": "2020-09-08",
-      "event": "The bank reopens branches; ATMs, website, mobile app, and customer funds remain unaffected thanks to network segmentation."
-    },
-    {
-      "date": "2020-09-09",
-      "event": "Chile's government CSIRT confirms REvil/Sodinokibi and issues a national alert to other public and financial institutions."
+      "role": "actor",
+      "ref": "ACT-00072",
+      "name": "REvil"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "bancoestado-2020"
+  },
   "references": [
     "https://securityaffairs.com/108014/cyber-crime/bancoestado-ransomware.html",
     "https://blog.elhacker.net/2020/09/banco-de-estado-chile-victima-de-ransomware-Revil-Sodinokibi.html",
     "https://www.manageengine.com/log-management/ransomware-attacks/bancoestado-shuts-down-after-ransomware-attack.html",
     "https://www.cybersecurity-help.cz/blog/1571.html"
   ],
-  "crosswalk": {
-    "cyberbreaches": "bancoestado-2020"
-  },
-  "veris": {
-    "action": [
-      "social",
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "BancoEstado REvil ransomware attack",
+      "summary": "REvil (Sodinokibi) ransomware encrypted roughly 14,000 workstations at BancoEstado, one of Chile's largest banks, forcing it to close all branches nationwide for a day while ATMs, online banking, and customer funds were kept unaffected by network segmentation.",
+      "body": "In **September 2020**, **BancoEstado**, the state-owned bank that is one of Chile's three largest financial institutions, was forced to **close every branch in the country** after **REvil (Sodinokibi)** ransomware encrypted much of its internal network.\n\n## What happened\n\nThe intrusion began on the weekend of **4-5 September 2020** when a bank employee opened a **malicious Microsoft Office document**, reportedly delivered through a phishing lure, which installed a backdoor. REvil affiliates used that foothold to move laterally and deploy the **Sodinokibi** ransomware payload across the bank's internal systems.\n\nBy the time the malware was detected, it had encrypted roughly **14,000 workstations and servers**, according to Chile's government Computer Security Incident Response Team (**CSIRT**). On **Monday 7 September**, BancoEstado took the dramatic step of **closing all of its branches nationwide** for the day while it assessed the damage and rebuilt systems.\n\n## Containment through segmentation\n\nCrucially, the attack was largely confined to the bank's **internal corporate network**. Thanks to **network segmentation**, the customer-facing infrastructure — the **public website, internet banking portal, mobile applications, and ATM network** — remained operational and was unaffected. Investigators confirmed that **customer funds were never at risk** and that no client money was lost.\n\nBranches reopened the following day, **8 September**, though some continued operating with reduced services as systems were progressively restored.\n\n## Impact\n\n- Approximately **14,000 internal machines** were encrypted.\n- **All BancoEstado branches in Chile closed for one day** (roughly 24 hours of branch downtime).\n- Customer-facing channels (ATMs, online and mobile banking) stayed online; **no customer funds were lost**.\n- Chile's CSIRT issued a **national cybersecurity alert** to other banks and public bodies warning of REvil activity.\n\n## Why it matters\n\nThe BancoEstado incident became Chile's most prominent ransomware event and a regional case study in **the value of network segmentation**. While the operational disruption — shuttering an entire national branch network — was severe, the separation between corporate IT and core banking systems prevented a far worse outcome in which payments or customer balances could have been compromised. **REvil/Sodinokibi** was at the time one of the most aggressive ransomware-as-a-service operations in the world, and the attack pushed Chilean regulators and the financial sector to accelerate investment in segmentation, endpoint detection, and phishing resilience. It remains the canonical example cited in Chilean cybersecurity policy of how architecture, more than perimeter defense alone, determines the blast radius of a ransomware intrusion.",
+      "timeline": [
+        {
+          "date": "2020-09-04",
+          "event": "An employee opens a malicious Microsoft Office document, giving REvil affiliates an initial foothold and backdoor on the bank's network."
+        },
+        {
+          "date": "2020-09-05",
+          "event": "Over the weekend the ransomware spreads, encrypting roughly 14,000 internal workstations and servers."
+        },
+        {
+          "date": "2020-09-07",
+          "event": "BancoEstado closes all of its branches nationwide for the day to contain and investigate the attack."
+        },
+        {
+          "date": "2020-09-08",
+          "event": "The bank reopens branches; ATMs, website, mobile app, and customer funds remain unaffected thanks to network segmentation."
+        },
+        {
+          "date": "2020-09-09",
+          "event": "Chile's government CSIRT confirms REvil/Sodinokibi and issues a national alert to other public and financial institutions."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel REvil contre BancoEstado",
+      "summary": "Le rançongiciel REvil (Sodinokibi) a chiffré environ 14 000 postes de travail de BancoEstado, l'une des plus grandes banques du Chili, la contraignant à fermer toutes ses agences du pays pendant une journée, tandis que les distributeurs, la banque en ligne et les fonds des clients restaient préservés grâce à la segmentation du réseau.",
+      "body": "En **septembre 2020**, **BancoEstado**, banque publique qui figure parmi les trois plus grandes institutions financières du Chili, a été contrainte de **fermer toutes ses agences du pays** après que le rançongiciel **REvil (Sodinokibi)** eut chiffré une grande partie de son réseau interne.\n\n## Ce qui s'est passé\n\nL'intrusion a débuté au cours du week-end des **4 et 5 septembre 2020**, lorsqu'un employé de la banque a ouvert un **document Microsoft Office malveillant**, vraisemblablement diffusé par un leurre d'hameçonnage, qui a installé une porte dérobée. Les affiliés de REvil ont utilisé ce point d'entrée pour se déplacer latéralement et déployer la charge utile du rançongiciel **Sodinokibi** sur les systèmes internes de la banque.\n\nAu moment de sa détection, le logiciel malveillant avait chiffré environ **14 000 postes de travail et serveurs**, selon l'équipe gouvernementale de réponse aux incidents de sécurité informatique du Chili (**CSIRT**). Le **lundi 7 septembre**, BancoEstado a pris la mesure spectaculaire de **fermer toutes ses agences du pays** pour la journée, le temps d'évaluer les dégâts et de reconstruire les systèmes.\n\n## Un confinement par segmentation\n\nFait crucial, l'attaque est restée largement confinée au **réseau d'entreprise interne** de la banque. Grâce à la **segmentation du réseau**, l'infrastructure tournée vers les clients — le **site web public, le portail de banque en ligne, les applications mobiles et le réseau de distributeurs** — est restée opérationnelle et indemne. Les enquêteurs ont confirmé que les **fonds des clients n'ont jamais été menacés** et qu'aucun argent de la clientèle n'a été perdu.\n\nLes agences ont rouvert le lendemain, **8 septembre**, certaines fonctionnant toutefois avec des services réduits tandis que les systèmes étaient progressivement restaurés.\n\n## Conséquences\n\n- Environ **14 000 machines internes** ont été chiffrées.\n- **Toutes les agences de BancoEstado au Chili ont fermé pendant une journée** (environ 24 heures d'interruption des agences).\n- Les canaux destinés aux clients (distributeurs, banque en ligne et mobile) sont restés en service ; **aucun fonds de client n'a été perdu**.\n- Le CSIRT chilien a émis une **alerte nationale de cybersécurité** aux autres banques et organismes publics, avertissant de l'activité de REvil.\n\n## Pourquoi c'est important\n\nL'incident BancoEstado est devenu l'événement de rançongiciel le plus marquant du Chili et une étude de cas régionale sur **la valeur de la segmentation du réseau**. Si la perturbation opérationnelle — la fermeture de tout un réseau national d'agences — fut grave, la séparation entre l'informatique de gestion et les systèmes bancaires centraux a évité un dénouement bien pire, dans lequel les paiements ou les soldes des clients auraient pu être compromis. **REvil/Sodinokibi** était alors l'une des opérations de rançongiciel-as-a-service les plus agressives au monde, et l'attaque a poussé les régulateurs chiliens et le secteur financier à accélérer les investissements dans la segmentation, la détection sur les terminaux et la résilience à l'hameçonnage. Elle demeure l'exemple canonique cité dans la politique de cybersécurité chilienne pour montrer que l'architecture, plus que la seule défense périmétrique, détermine le rayon d'impact d'une intrusion par rançongiciel.",
+      "timeline": [
+        {
+          "date": "2020-09-04",
+          "event": "Un employé ouvre un document Microsoft Office malveillant, offrant aux affiliés de REvil un point d'entrée initial et une porte dérobée sur le réseau de la banque."
+        },
+        {
+          "date": "2020-09-05",
+          "event": "Au cours du week-end, le rançongiciel se propage et chiffre environ 14 000 postes de travail et serveurs internes."
+        },
+        {
+          "date": "2020-09-07",
+          "event": "BancoEstado ferme toutes ses agences du pays pour la journée afin de contenir l'attaque et d'enquêter."
+        },
+        {
+          "date": "2020-09-08",
+          "event": "La banque rouvre ses agences ; distributeurs, site web, application mobile et fonds des clients restent intacts grâce à la segmentation du réseau."
+        },
+        {
+          "date": "2020-09-09",
+          "event": "Le CSIRT gouvernemental chilien confirme REvil/Sodinokibi et émet une alerte nationale aux autres institutions publiques et financières."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2020-09-05T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:03.818Z",
+  "updatedAt": "2026-11-30T00:47:15.465Z"
 }

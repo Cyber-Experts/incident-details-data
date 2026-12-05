@@ -1,149 +1,117 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2022-00016",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2022-00016",
   "state": "published",
-  "lang": "en",
-  "title": "Yandex.Eda customer data leak",
-  "summary": "Yandex's food-delivery service Yandex.Eda leaked the names, phone numbers, addresses, intercom codes and order details of more than 58,000 customers, which were later mapped onto an interactive public website. Russian regulator Roskomnadzor opened a case and a Moscow court fined the company 60,000 rubles.",
-  "dates": {
-    "disclosed": "2022-03-01",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2022-03-01T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:10.176Z"
+  "source": {
+    "key": "cb:yandex-eda-2022",
+    "hash": "ddacc4dfddb08fd5c176c71f567590b47d3915b106d2db6b0040a091cee3a8da"
   },
-  "claim": null,
+  "disclosedOn": "2022-03-01",
   "classification": {
-    "vector": "insider",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "insider",
-    "responseStatus": "resolved"
+    "impact": "data-theft",
+    "vector": "insider",
+    "responseStatus": "resolved",
+    "actorType": "insider"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.4,
-    "base": 1.5,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 1,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:M/PS:1/OB:L/OS:U/SB:U/SS:U/H:P-PRI1/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "basic",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00841",
-    "name": "Yandex.Eda",
-    "slug": "yandex-eda",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "RU"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "RU"
+  ],
+  "tags": [
+    "insider-threat",
+    "data-leak",
+    "food-delivery",
+    "roskomnadzor",
+    "russia"
+  ],
+  "figures": {
     "recordsAffected": 58000,
     "peopleAffected": 58000,
-    "countBasis": "stated",
-    "lossUsd": 700,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "lossUsd": 700
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "victim": {
+    "name": "Yandex.Eda",
+    "hq": {
+      "lat": 55.7339,
+      "lng": 37.5887,
+      "city": "Moscow, Russia"
+    }
+  },
+  "parties": [
     {
-      "date": "2022-03-01",
-      "event": "Yandex.Eda announces a data leak, attributing it to the 'dishonest actions of one employee' who published customer phone numbers and order details."
-    },
-    {
-      "date": "2022-03-22",
-      "event": "An interactive online map appears plotting the names, phone numbers and addresses of more than 58,000 customers; Roskomnadzor restricts access and opens a case."
-    },
-    {
-      "date": "2022-03",
-      "event": "Dozens of customers, joined by hundreds more applicants, file a class-action lawsuit seeking 100,000 rubles each in moral damages."
-    },
-    {
-      "date": "2022-04-21",
-      "event": "A Moscow court fines Yandex.Eda 60,000 rubles for leaking the personal data of the 58,000 customers."
-    },
-    {
-      "date": "2022-08",
-      "event": "A separate ruling fines Yandex.Eda a further 60,000 rubles over the leak of courier data containing some 700,000 records."
+      "role": "victim",
+      "ref": "ORG-00841",
+      "name": "Yandex.Eda"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "yandex-eda-2022"
+  },
   "references": [
     "https://www.reuters.com/technology/russian-tech-giant-yandex-lambasted-over-data-leak-regulator-launches-case-2022-03-22/",
     "https://en.wikipedia.org/wiki/Yandex_Eda",
     "https://www.business-humanrights.org/en/latest-news/russia-court-fines-yandexfood-for-leaking-thousands-of-couriers-data-co-for-leaking-personal-data-of-58000-customers/",
     "https://interfax.com/newsroom/top-stories/81218/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "yandex-eda-2022"
-  },
-  "veris": {
-    "action": [
-      "misuse"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "internal",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Yandex.Eda customer data leak",
+      "summary": "Yandex's food-delivery service Yandex.Eda leaked the names, phone numbers, addresses, intercom codes and order details of more than 58,000 customers, which were later mapped onto an interactive public website. Russian regulator Roskomnadzor opened a case and a Moscow court fined the company 60,000 rubles.",
+      "body": "On **1 March 2022**, **Yandex.Eda** — the food-delivery arm of Russian internet giant Yandex — announced that it had suffered a data leak, blaming the **\"dishonest actions of one employee.\"** Weeks later the leaked information was published on an **interactive map** that let anyone look up the home addresses and phone numbers of customers, turning a back-office leak into a very public privacy crisis.\n\n## What happened\n\nAccording to Yandex, an employee with access to customer records **exfiltrated order data** and the information ended up online. On **22 March 2022**, a third-party website surfaced that **plotted the leaked records onto a map of Russia**, exposing the personal details of more than **58,000 customers** in a searchable, geographic form.\n\nThe exposed fields reportedly included customers' **full names, phone numbers, delivery addresses, intercom (entry-code) details, order amounts and order history**. Because Yandex.Eda serves a large urban clientele — including, reportedly, individuals linked to security and government bodies — the addressable, map-based exposure drew unusual scrutiny.\n\n## Impact\n\n- More than **58,000 customers** had their identity and location data exposed.\n- The data's presentation as a **searchable map** dramatically amplified the harm versus a raw database dump.\n- A separate, related leak of **courier data** — around **700,000 records** containing names, emails, phone numbers and hashed passwords — surfaced in the same period.\n\n## Response\n\nRussia's communications regulator **Roskomnadzor** restricted access to the map and **opened an administrative case** against Yandex.Eda for violating personal-data law. On **21 April 2022**, a **Moscow court fined the company 60,000 rubles** (roughly $700 at the time) over the customer leak; a further **60,000-ruble fine** followed in August over the courier-data leak. Dozens of affected users launched a **class-action lawsuit** seeking moral damages of 100,000 rubles each.\n\n## Why it matters\n\nThe Yandex.Eda leak became a touchstone in the debate over **the trivially small penalties** Russian law then attached to large personal-data breaches: a 60,000-ruble fine for exposing tens of thousands of people was widely cited as evidence that fines needed to scale with harm. The case — an insider exfiltration weaponised into a public mapping tool — helped drive subsequent Russian legislative proposals for **turnover-based fines** for personal-data leaks, mirroring the GDPR-style escalation seen elsewhere.",
+      "timeline": [
+        {
+          "date": "2022-03-01",
+          "event": "Yandex.Eda announces a data leak, attributing it to the 'dishonest actions of one employee' who published customer phone numbers and order details."
+        },
+        {
+          "date": "2022-03-22",
+          "event": "An interactive online map appears plotting the names, phone numbers and addresses of more than 58,000 customers; Roskomnadzor restricts access and opens a case."
+        },
+        {
+          "date": "2022-03",
+          "event": "Dozens of customers, joined by hundreds more applicants, file a class-action lawsuit seeking 100,000 rubles each in moral damages."
+        },
+        {
+          "date": "2022-04-21",
+          "event": "A Moscow court fines Yandex.Eda 60,000 rubles for leaking the personal data of the 58,000 customers."
+        },
+        {
+          "date": "2022-08",
+          "event": "A separate ruling fines Yandex.Eda a further 60,000 rubles over the leak of courier data containing some 700,000 records."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Fuite de données clients de Yandex.Eda",
+      "summary": "Le service de livraison de repas de Yandex, Yandex.Eda, a divulgué les noms, numéros de téléphone, adresses, codes d'interphone et détails de commande de plus de 58 000 clients, ensuite reportés sur un site web public interactif. Le régulateur russe Roskomnadzor a ouvert une procédure et un tribunal de Moscou a infligé à l'entreprise une amende de 60 000 roubles.",
+      "body": "Le **1er mars 2022**, **Yandex.Eda** — la branche de livraison de repas du géant russe de l'internet Yandex — a annoncé avoir subi une fuite de données, l'imputant aux **« actions malhonnêtes d'un employé »**. Quelques semaines plus tard, les informations divulguées ont été publiées sur une **carte interactive** permettant à quiconque de rechercher les adresses et numéros de téléphone des clients, transformant une fuite interne en une crise de confidentialité très publique.\n\n## Ce qui s'est passé\n\nSelon Yandex, un employé disposant d'un accès aux dossiers clients a **exfiltré des données de commande** et ces informations se sont retrouvées en ligne. Le **22 mars 2022**, un site tiers est apparu, **reportant les enregistrements divulgués sur une carte de la Russie**, exposant les données personnelles de plus de **58 000 clients** sous une forme géographique et consultable.\n\nLes champs exposés comprenaient les **noms complets, numéros de téléphone, adresses de livraison, codes d'interphone, montants de commande et historique de commandes** des clients. Yandex.Eda servant une large clientèle urbaine — incluant, selon les rapports, des personnes liées à des organes de sécurité et gouvernementaux — l'exposition cartographiée et adressable a suscité un examen inhabituel.\n\n## Impact\n\n- Plus de **58 000 clients** ont vu leurs données d'identité et de localisation exposées.\n- La présentation des données sous forme de **carte consultable** a considérablement amplifié le préjudice par rapport à un simple dump de base de données.\n- Une fuite distincte et connexe de **données de coursiers** — environ **700 000 enregistrements** contenant noms, e-mails, numéros de téléphone et mots de passe hachés — est apparue durant la même période.\n\n## Réponse\n\nLe régulateur russe des communications **Roskomnadzor** a restreint l'accès à la carte et **ouvert une procédure administrative** contre Yandex.Eda pour violation de la loi sur les données personnelles. Le **21 avril 2022**, un **tribunal de Moscou a infligé à l'entreprise une amende de 60 000 roubles** (environ 700 $ à l'époque) pour la fuite concernant les clients ; une **amende supplémentaire de 60 000 roubles** a suivi en août pour la fuite des données de coursiers. Des dizaines d'utilisateurs concernés ont lancé un **recours collectif** réclamant des dommages moraux de 100 000 roubles chacun.\n\n## Pourquoi c'est important\n\nLa fuite de Yandex.Eda est devenue une référence dans le débat sur **les sanctions dérisoires** que le droit russe attachait alors aux grandes violations de données personnelles : une amende de 60 000 roubles pour l'exposition de dizaines de milliers de personnes a été largement citée comme preuve que les amendes devaient être proportionnées au préjudice. L'affaire — une exfiltration par un initié transformée en outil de cartographie public — a contribué à alimenter les propositions législatives russes ultérieures d'**amendes assises sur le chiffre d'affaires** pour les fuites de données personnelles, à l'image de l'escalade de type RGPD observée ailleurs.",
+      "timeline": [
+        {
+          "date": "2022-03-01",
+          "event": "Yandex.Eda annonce une fuite de données, l'attribuant aux « actions malhonnêtes d'un employé » qui a publié des numéros de téléphone de clients et des détails de commande."
+        },
+        {
+          "date": "2022-03-22",
+          "event": "Une carte interactive en ligne apparaît, situant les noms, numéros de téléphone et adresses de plus de 58 000 clients ; Roskomnadzor en restreint l'accès et ouvre une procédure."
+        },
+        {
+          "date": "2022-03",
+          "event": "Des dizaines de clients, rejoints par des centaines d'autres requérants, déposent un recours collectif réclamant 100 000 roubles chacun en dommages moraux."
+        },
+        {
+          "date": "2022-04-21",
+          "event": "Un tribunal de Moscou inflige à Yandex.Eda une amende de 60 000 roubles pour la fuite des données personnelles des 58 000 clients."
+        },
+        {
+          "date": "2022-08",
+          "event": "Une décision distincte inflige à Yandex.Eda 60 000 roubles supplémentaires pour la fuite de données de coursiers comportant quelque 700 000 enregistrements."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2022-03-01T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:08.546Z",
+  "updatedAt": "2026-11-30T20:59:10.176Z"
 }

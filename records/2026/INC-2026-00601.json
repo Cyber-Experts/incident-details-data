@@ -1,138 +1,59 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00601",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00601",
   "state": "published",
-  "lang": "en",
-  "title": "Klue supply-chain breach exposes customers' Salesforce data",
-  "summary": "A dormant API credential let attackers compromise competitive-intelligence platform Klue and harvest OAuth tokens for customers' connected apps, exfiltrating Salesforce records from firms including Huntress and Recorded Future in a supply-chain attack later tied to the Icarus extortion group.",
-  "dates": {
-    "disclosed": "2026-06-19",
-    "occurred": "2026-06-12",
-    "confirmed": null,
-    "published": "2026-06-19T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:55.964Z"
+  "source": {
+    "key": "cb:klue-2026-06-19",
+    "hash": "e16757140f149148f09cdb7ea56a61e46af440945bcd47694638a113536dba22"
   },
-  "claim": null,
+  "disclosedOn": "2026-06-19",
+  "occurredOn": "2026-06-12",
   "classification": {
-    "vector": "supply-chain",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "impact": "data-theft",
+    "vector": "supply-chain",
     "responseStatus": "contained"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2.3,
-    "base": 2.5,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 2,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      },
-      {
-        "party": "organisations",
-        "kind": "PRI",
-        "severity": 2
-      },
-      {
-        "party": "organisations",
-        "kind": "SEC",
-        "severity": 2
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:1/OB:M/OS:2/SB:N/SS:0/H:P-PRI1+O-PRI2+O-SEC2/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "CA",
+    "US"
+  ],
+  "tags": [
+    "supply-chain",
+    "oauth",
+    "salesforce",
+    "third-party-risk",
+    "icarus"
+  ],
+  "rated": "PB:U/PS:1/OB:M/OS:2/SB:N/SS:0/H:P-PRI1+O-PRI2+O-SEC2",
   "victim": {
-    "id": "ORG-03337",
     "name": "Klue",
-    "slug": "klue",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "CA",
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00244",
-      "name": "Icarus",
-      "slug": "icarus"
+    "hq": {
+      "lat": 49.2837,
+      "lng": -123.1207,
+      "city": "Vancouver, British Columbia"
     }
+  },
+  "actorNames": [
+    "Icarus"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "parties": [
     {
-      "date": "2026-06-12",
-      "event": "Unauthorised activity in Klue's backend infrastructure is detected and contained the same morning; Klue begins notifying customers, deactivates OAuth tokens and disables its third-party integrations."
+      "role": "victim",
+      "ref": "ORG-03337",
+      "name": "Klue"
     },
     {
-      "date": "2026-06-17",
-      "event": "Salesforce disables the Klue 'Battlecards' connected app after detecting unusual activity that may have exposed a subset of customer data through the integration."
-    },
-    {
-      "date": "2026-06-19",
-      "event": "Huntress and Recorded Future publicly disclose that their Salesforce data was exfiltrated via the Klue compromise; Huntress attributes the attack with high confidence to the Icarus extortion group."
+      "role": "actor",
+      "ref": "ACT-00244",
+      "name": "Icarus"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "klue-2026-06-19"
+  },
   "references": [
     "https://www.huntress.com/blog/klue-breach-investigation",
     "https://www.recordedfuture.com/blog/klue-security-incident",
@@ -140,20 +61,47 @@
     "https://thehackernews.com/2026/06/salesforce-disables-klue-app.html",
     "https://www.govinfosecurity.com/attackers-steal-salesforce-data-from-klue-battlecards-users-a-32011"
   ],
-  "crosswalk": {
-    "cyberbreaches": "klue-2026-06-19"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Klue supply-chain breach exposes customers' Salesforce data",
+      "summary": "A dormant API credential let attackers compromise competitive-intelligence platform Klue and harvest OAuth tokens for customers' connected apps, exfiltrating Salesforce records from firms including Huntress and Recorded Future in a supply-chain attack later tied to the Icarus extortion group.",
+      "body": "On **19 June 2026**, cybersecurity firms **Huntress** and **Recorded Future** disclosed that their Salesforce data had been stolen through a supply-chain compromise of **Klue** — the Vancouver-based competitive-intelligence and win-loss platform whose app integrates with customers' CRMs. The breach is a textbook example of how a single trusted SaaS vendor can become a conduit into the data of many downstream organisations.\n\n## What happened\n\nAccording to Klue's customer notifications and the affected firms' disclosures, attackers first gained access to **Klue's backend infrastructure** using a **long-dormant API credential** that had originally been created for an abandoned third-party integration prototype. From that foothold they pushed a code update designed to **harvest OAuth tokens** for customers' connected applications. Those tokens were then used to reach into customers' downstream systems — most prominently their **Salesforce** instances — and exfiltrate data.\n\nKlue detected and contained the unauthorised activity on the morning of **12 June 2026**, and moved to **deactivate OAuth tokens for all customers** while disabling its integrations with Salesforce, HubSpot, SharePoint, Zoom, Gong, Chorus, Clari, Google Drive and Slack. On **17 June 2026**, Salesforce independently disabled the Klue \"Battlecards\" connected app, warning that unusual activity may have resulted in unauthorised access to a subset of customer data via the app's connection to Salesforce.\n\n## Impact\n\nThe downstream victims were customers who had connected Klue to their CRMs. **Recorded Future** said it was not specifically targeted but was an **incidental victim** of the compromised Salesforce-to-Klue integration, and that the impact appeared limited to business data fields stored in its Salesforce database — such as **client contact names and email addresses**, with certain business contract information potentially also included. **Huntress** likewise confirmed that some of its Salesforce data was exfiltrated. The total number of Klue customers affected was not disclosed.\n\n## Attribution\n\n**Huntress** reported receiving an attempted **extortion communication** from a threat actor calling itself **\"Mr Brean,\"** who pointed to a Session Messenger identifier associated with **Icarus**, an extortion group that emerged in **April 2026**. On the strength of those matching data points, Huntress stated it had **high confidence** that the Icarus actor was responsible for the Klue compromise.\n\n## Why it matters\n\nThe Klue incident underscores a recurring theme in modern breaches: **the security of an organisation is bounded by the security of the SaaS apps it grants access to**. A forgotten credential for a deprecated integration was enough to turn a vendor into a launch pad, and OAuth tokens — designed for convenience — became the keys that unlocked customers' CRM data. It also reflects the continued targeting of **Salesforce-connected third-party apps** as a high-value path to corporate data, reinforcing why organisations should inventory connected apps, scope OAuth grants tightly, and retire dormant credentials.",
+      "timeline": [
+        {
+          "date": "2026-06-12",
+          "event": "Unauthorised activity in Klue's backend infrastructure is detected and contained the same morning; Klue begins notifying customers, deactivates OAuth tokens and disables its third-party integrations."
+        },
+        {
+          "date": "2026-06-17",
+          "event": "Salesforce disables the Klue 'Battlecards' connected app after detecting unusual activity that may have exposed a subset of customer data through the integration."
+        },
+        {
+          "date": "2026-06-19",
+          "event": "Huntress and Recorded Future publicly disclose that their Salesforce data was exfiltrated via the Klue compromise; Huntress attributes the attack with high confidence to the Icarus extortion group."
+        }
+      ]
+    },
+    "fr": {
+      "title": "La compromission de la chaîne d'approvisionnement de Klue expose les données Salesforce de ses clients",
+      "summary": "Un identifiant d'API dormant a permis à des attaquants de compromettre la plateforme d'intelligence concurrentielle Klue et de récolter les jetons OAuth des applications connectées de ses clients, exfiltrant des enregistrements Salesforce d'entreprises comme Huntress et Recorded Future lors d'une attaque de la chaîne d'approvisionnement ensuite attribuée au groupe d'extorsion Icarus.",
+      "body": "Le **19 juin 2026**, les sociétés de cybersécurité **Huntress** et **Recorded Future** ont révélé que leurs données Salesforce avaient été volées à la suite d'une compromission de la chaîne d'approvisionnement visant **Klue** — la plateforme d'intelligence concurrentielle et d'analyse win-loss basée à Vancouver, dont l'application s'intègre aux CRM de ses clients. Cette fuite illustre parfaitement la manière dont un seul fournisseur SaaS de confiance peut devenir un canal vers les données de nombreuses organisations en aval.\n\n## Ce qui s'est passé\n\nD'après les notifications adressées par Klue à ses clients et les communications des entreprises touchées, les attaquants ont d'abord accédé à l'**infrastructure dorsale de Klue** à l'aide d'un **identifiant d'API resté dormant**, créé à l'origine pour un prototype d'intégration tierce abandonné. À partir de ce point d'appui, ils ont déployé une mise à jour de code conçue pour **récolter les jetons OAuth** des applications connectées des clients. Ces jetons ont ensuite servi à atteindre les systèmes en aval des clients — en premier lieu leurs instances **Salesforce** — et à en exfiltrer des données.\n\nKlue a détecté et contenu l'activité non autorisée le matin du **12 juin 2026**, puis a procédé à la **désactivation des jetons OAuth de tous ses clients** tout en coupant ses intégrations avec Salesforce, HubSpot, SharePoint, Zoom, Gong, Chorus, Clari, Google Drive et Slack. Le **17 juin 2026**, Salesforce a de son côté désactivé l'application connectée « Battlecards » de Klue, avertissant qu'une activité inhabituelle avait pu entraîner un accès non autorisé à un sous-ensemble de données clients via la connexion de l'application à Salesforce.\n\n## Impact\n\nLes victimes en aval étaient les clients ayant connecté Klue à leur CRM. **Recorded Future** a indiqué ne pas avoir été spécifiquement ciblée mais avoir été une **victime incidente** de l'intégration compromise entre Salesforce et Klue, et que l'impact semblait limité à des champs de données commerciales stockés dans sa base Salesforce — tels que des **noms de contacts clients et adresses e-mail**, certaines informations contractuelles ayant aussi pu être concernées. **Huntress** a de même confirmé qu'une partie de ses données Salesforce avait été exfiltrée. Le nombre total de clients de Klue touchés n'a pas été divulgué.\n\n## Attribution\n\n**Huntress** a indiqué avoir reçu une tentative de **communication d'extorsion** émanant d'un acteur se faisant appeler **« Mr Brean »**, qui renvoyait à un identifiant Session Messenger associé à **Icarus**, un groupe d'extorsion apparu en **avril 2026**. Sur la base de ces concordances, Huntress a déclaré disposer d'un **haut niveau de confiance** quant à la responsabilité de l'acteur Icarus dans la compromission de Klue.\n\n## Pourquoi c'est important\n\nL'incident Klue met en lumière un thème récurrent des fuites modernes : **la sécurité d'une organisation est bornée par celle des applications SaaS auxquelles elle accorde un accès**. Un identifiant oublié, lié à une intégration obsolète, a suffi à transformer un fournisseur en rampe de lancement, et les jetons OAuth — pensés pour la commodité — sont devenus les clés ouvrant les données CRM des clients. Il témoigne aussi du ciblage continu des **applications tierces connectées à Salesforce** comme voie de grande valeur vers les données d'entreprise, rappelant pourquoi les organisations doivent inventorier leurs applications connectées, restreindre étroitement les autorisations OAuth et retirer les identifiants dormants.",
+      "timeline": [
+        {
+          "date": "2026-06-12",
+          "event": "Une activité non autorisée dans l'infrastructure dorsale de Klue est détectée et contenue le matin même ; Klue commence à notifier ses clients, désactive les jetons OAuth et coupe ses intégrations tierces."
+        },
+        {
+          "date": "2026-06-17",
+          "event": "Salesforce désactive l'application connectée « Battlecards » de Klue après avoir détecté une activité inhabituelle ayant pu exposer un sous-ensemble de données clients via l'intégration."
+        },
+        {
+          "date": "2026-06-19",
+          "event": "Huntress et Recorded Future révèlent publiquement que leurs données Salesforce ont été exfiltrées via la compromission de Klue ; Huntress attribue l'attaque avec un haut niveau de confiance au groupe d'extorsion Icarus."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-06-19T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:20.863Z",
+  "updatedAt": "2026-11-30T21:00:55.964Z"
 }

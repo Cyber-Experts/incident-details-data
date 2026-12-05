@@ -1,137 +1,89 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00604",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00604",
   "state": "published",
-  "lang": "en",
-  "title": "London Hydro data breach exposes customer account information",
-  "summary": "Attackers used a customer account to exploit a system vulnerability at Canadian utility London Hydro, potentially accessing the names, contact details and account information of other customers.",
-  "dates": {
-    "disclosed": "2026-06-20",
-    "occurred": "2026-06-18",
-    "confirmed": null,
-    "published": "2026-06-20T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:56.099Z"
+  "source": {
+    "key": "cb:london-hydro-2026-06-20",
+    "hash": "fbe05292e378967fd5bef3595bf4902b116c90a9721f1b0c7919241c13c642b6"
   },
-  "claim": null,
+  "disclosedOn": "2026-06-20",
+  "occurredOn": "2026-06-18",
   "classification": {
-    "vector": "vulnerability-exploit",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit",
     "responseStatus": "contained"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.1,
-    "base": 1.2,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:1/OB:L/OS:U/SB:N/SS:0/H:P-PRI1/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "basic",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "utilities"
+  ],
+  "countries": [
+    "CA"
+  ],
+  "tags": [
+    "data-breach",
+    "london-hydro",
+    "energy",
+    "utility",
+    "canada"
+  ],
+  "rated": "PB:U/PS:1/OB:L/OS:U/SB:N/SS:0/H:P-PRI1",
   "victim": {
-    "id": "ORG-03340",
     "name": "London Hydro",
-    "slug": "london-hydro",
-    "sectors": [
-      "utilities"
-    ],
-    "naics": [
-      "22"
-    ],
-    "countries": [
-      "CA"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 42.9849,
+      "lng": -81.2453,
+      "city": "London, Ontario"
+    }
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "parties": [
     {
-      "date": "2026-06-18",
-      "event": "London Hydro detects suspicious activity on a customer account and launches an investigation."
-    },
-    {
-      "date": "2026-06-20",
-      "event": "The utility publicly discloses the data breach and begins notifying potentially affected customers."
+      "role": "victim",
+      "ref": "ORG-03340",
+      "name": "London Hydro"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "london-hydro-2026-06-20"
+  },
   "references": [
     "https://www.securityweek.com/canadian-electricity-provider-london-hydro-discloses-data-breach/",
     "https://www.cbc.ca/news/canada/london/london-hydro-investigating-data-breach-affecting-some-customer-accounts-9.7243545",
     "https://www.theregister.com/security/2026/06/22/canadian-utility-fesses-up-to-data-breach-but-key-details-remain-off-grid/5259309",
     "https://www.londonhydro.com/data"
   ],
-  "crosswalk": {
-    "cyberbreaches": "london-hydro-2026-06-20"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "London Hydro data breach exposes customer account information",
+      "summary": "Attackers used a customer account to exploit a system vulnerability at Canadian utility London Hydro, potentially accessing the names, contact details and account information of other customers.",
+      "body": "On **20 June 2026**, **London Hydro** — the electricity distribution utility serving roughly **170,000** residential, institutional, commercial and industrial customers in **London, Ontario** — disclosed a data breach that may have exposed personal and account information belonging to some of its customers. The company said it had first noticed **suspicious activity on a customer account on 18 June 2026** and immediately began investigating.\n\nAccording to the utility, the compromised account was used to **exploit a vulnerability in its systems**, which in turn allowed access to certain information about other customers. London Hydro said it is proactively reaching out to impacted customers and is working with local law enforcement, though it has not disclosed how many people were affected.\n\n## What was exposed\n\nThe information that may have been accessed includes customer **contact details** — names, addresses, email addresses and phone numbers — as well as **account data** such as account and billing numbers, service addresses, pricing plans, contract start dates, and meter numbers and types.\n\nLondon Hydro stressed that the incident **did not involve** dates of birth, government-issued identification numbers, payment card details, banking information or other sensitive financial data.\n\n## Why it matters\n\nThe breach highlights how a single compromised customer-facing account, combined with an unpatched application flaw, can be leveraged to reach data belonging to a much wider population of users. For a critical-infrastructure operator such as an electricity distributor, even a breach limited to billing and contact information carries elevated stakes: the exposed details are exactly the kind of data that fuels convincing follow-on **phishing and social-engineering** campaigns against utility customers. Several outlets noted that key facts — including the number of customers affected and whether data was exfiltrated — remained unclear in the days after disclosure.",
+      "timeline": [
+        {
+          "date": "2026-06-18",
+          "event": "London Hydro detects suspicious activity on a customer account and launches an investigation."
+        },
+        {
+          "date": "2026-06-20",
+          "event": "The utility publicly discloses the data breach and begins notifying potentially affected customers."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Fuite de données chez London Hydro : les informations de comptes clients exposées",
+      "summary": "Des attaquants ont utilisé un compte client pour exploiter une vulnérabilité des systèmes du distributeur canadien London Hydro, accédant potentiellement aux noms, coordonnées et informations de compte d'autres clients.",
+      "body": "Le **20 juin 2026**, **London Hydro** — le distributeur d'électricité qui dessert environ **170 000** clients résidentiels, institutionnels, commerciaux et industriels à **London, en Ontario** — a divulgué une fuite de données susceptible d'avoir exposé des informations personnelles et de compte appartenant à certains de ses clients. L'entreprise a indiqué avoir d'abord remarqué une **activité suspecte sur un compte client le 18 juin 2026** et avoir immédiatement lancé une enquête.\n\nSelon le distributeur, le compte compromis a servi à **exploiter une vulnérabilité de ses systèmes**, ce qui a permis d'accéder à certaines informations concernant d'autres clients. London Hydro a déclaré contacter de manière proactive les clients touchés et collaborer avec les forces de l'ordre locales, sans toutefois préciser le nombre de personnes concernées.\n\n## Données exposées\n\nLes informations potentiellement consultées comprennent les **coordonnées** des clients — noms, adresses, adresses e-mail et numéros de téléphone — ainsi que des **données de compte** telles que les numéros de compte et de facturation, les adresses de service, les plans tarifaires, les dates de début de contrat, et les numéros et types de compteurs.\n\nLondon Hydro a souligné que l'incident **n'a pas concerné** les dates de naissance, les numéros d'identification délivrés par le gouvernement, les données de cartes de paiement, les informations bancaires ni d'autres données financières sensibles.\n\n## Pourquoi c'est important\n\nCette fuite illustre comment un seul compte client compromis, associé à une faille applicative non corrigée, peut être exploité pour atteindre les données d'une population d'utilisateurs bien plus large. Pour un opérateur d'infrastructure critique tel qu'un distributeur d'électricité, même une violation limitée aux informations de facturation et de contact comporte des enjeux accrus : les détails exposés sont précisément le type de données qui alimente des campagnes convaincantes d'**hameçonnage et d'ingénierie sociale** ciblant les clients des services publics. Plusieurs médias ont noté que des faits essentiels — dont le nombre de clients touchés et l'existence ou non d'une exfiltration de données — restaient flous dans les jours qui ont suivi la divulgation.",
+      "timeline": [
+        {
+          "date": "2026-06-18",
+          "event": "London Hydro détecte une activité suspecte sur un compte client et lance une enquête."
+        },
+        {
+          "date": "2026-06-20",
+          "event": "Le distributeur divulgue publiquement la fuite de données et commence à notifier les clients potentiellement touchés."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-06-20T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:20.901Z",
+  "updatedAt": "2026-11-30T21:00:56.099Z"
 }

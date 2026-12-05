@@ -1,172 +1,116 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00592",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00592",
   "state": "published",
-  "lang": "en",
-  "title": "UNC6508 PRC-nexus medical & defense research espionage campaign",
-  "summary": "Google's Threat Intelligence Group disclosed that PRC-nexus actor UNC6508 spent more than a year inside U.S. and Canadian medical, academic and military-health research environments, compromising legacy REDCap servers, deploying custom INFINITERED malware and abusing Google Workspace email compliance rules to silently exfiltrate research and defense data.",
-  "dates": {
-    "disclosed": "2026-06-15",
-    "occurred": "2023-09-01",
-    "confirmed": null,
-    "published": "2026-06-15T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:55.599Z"
+  "source": {
+    "key": "cb:unc6508-medical-research-espionage-2026-06-15",
+    "hash": "138666f857c025e5577be4864b3ea0bb961130fd6c1685e12f1c80a0ae50361c"
   },
-  "claim": null,
+  "disclosedOn": "2026-06-15",
+  "occurredOn": "2023-09-01",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "data-theft",
     "motive": "espionage",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "state",
-    "responseStatus": "contained"
+    "responseStatus": "contained",
+    "actorType": "state"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 6.4,
-    "base": 7.1,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 2.1,
-      "society": 6.3
-    },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "PRI",
-        "severity": 3
-      },
-      {
-        "party": "organisations",
-        "kind": "SEC",
-        "severity": 2
-      },
-      {
-        "party": "society",
-        "kind": "SEC",
-        "severity": 3
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:U/OS:3/SB:V/SS:3/H:O-PRI3+O-SEC2+S-SEC3/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "special",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "healthcare",
+    "education",
+    "public-administration"
+  ],
+  "countries": [
+    "US",
+    "CA"
+  ],
+  "stateAttributions": [
+    {
+      "country": "CN",
+      "certainty": "stated"
+    }
+  ],
+  "tags": [
+    "espionage",
+    "state-sponsored",
+    "china",
+    "redcap",
+    "infinitered",
+    "medical-research",
+    "supply-chain"
+  ],
+  "rated": "PB:U/PS:U/OB:U/OS:3/SB:V/SS:3/H:O-PRI3+O-SEC2+S-SEC3",
   "victim": {
     "name": "U.S. and Canadian medical, academic and military-health research institutions",
-    "kind": "group",
-    "slug": null,
-    "sectors": [
-      "healthcare",
-      "education",
-      "public-administration"
-    ],
-    "naics": [
-      "62",
-      "61",
-      "92"
-    ],
-    "countries": [
-      "US",
-      "CA"
-    ],
-    "stateAttributions": [
-      {
-        "country": "CN",
-        "certainty": "stated"
-      }
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "kind": "group"
   },
-  "actors": [
+  "actorNames": [
+    "UNC6508"
+  ],
+  "parties": [
     {
-      "id": "ACT-01320",
-      "name": "UNC6508",
-      "slug": "unc6508"
+      "role": "actor",
+      "ref": "ACT-01320",
+      "name": "UNC6508"
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "unc6508-medical-research-espionage-2026-06-15"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2023-09",
-      "event": "Earliest known UNC6508 compromise observed by Google's Threat Intelligence Group (GTIG): the actor exploits externally-facing, vulnerable legacy REDCap research servers and plants a 'help.php' web shell for persistence."
-    },
-    {
-      "date": "2023-12 (a",
-      "event": "Roughly three months after initial access, UNC6508 deploys the custom modular INFINITERED malware — a dropper with upgrade-interception, a credential harvester, and a C2 backdoor — to capture REDCap logins while surviving software updates."
-    },
-    {
-      "date": "2025-11",
-      "event": "GTIG observes the credential-harvesting activity continuing consistently through November 2025; harvested credentials are later used to reach internal networks and Google Workspace administrator accounts."
-    },
-    {
-      "date": "2026-06-15",
-      "event": "GTIG publishes its report attributing the multiyear campaign to PRC-nexus cluster UNC6508 and detailing the abuse of Workspace email content-compliance rules for covert exfiltration."
-    }
-  ],
   "references": [
     "https://cloud.google.com/blog/topics/threat-intelligence/prc-targets-us-medical-research",
     "https://www.darkreading.com/threat-intelligence/china-nexus-actor-us-researchers-undetected",
     "https://www.csoonline.com/article/4185582/china-linked-hackers-target-us-canada-research-using-legacy-redcap-exploits.html",
     "https://www.cybersecuritydive.com/news/china-nexus-multiyear-hacking-us-canadian-medical-research/822912/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "unc6508-medical-research-espionage-2026-06-15"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Espionage"
+  "texts": {
+    "en": {
+      "title": "UNC6508 PRC-nexus medical & defense research espionage campaign",
+      "summary": "Google's Threat Intelligence Group disclosed that PRC-nexus actor UNC6508 spent more than a year inside U.S. and Canadian medical, academic and military-health research environments, compromising legacy REDCap servers, deploying custom INFINITERED malware and abusing Google Workspace email compliance rules to silently exfiltrate research and defense data.",
+      "body": "On **15 June 2026**, **Google's Threat Intelligence Group (GTIG)** — Google's threat-research arm — disclosed a multiyear cyber-espionage campaign by **UNC6508**, a threat cluster it attributes with high confidence to **People's Republic of China (PRC)** state intelligence interests. The campaign quietly burrowed into a **diverse set of U.S. and Canadian medical, academic and military-health research organisations** — clinical providers, premier academic medical centres, North American military health institutions, professional advocacy groups and health regulatory bodies — and remained undetected for more than a year.\n\nGTIG dated the earliest known compromise to **September 2023**, with malicious activity continuing consistently through **November 2025**. The campaign's strategic focus spanned **national-security and defense research** (Indo-Pacific command operations, uncrewed-vehicle systems, AI and offensive-cyber programmes) as well as **medical research** (clinical drug trials, molecular discovery, and work on the Chikungunya pathogen linked to a 2025 outbreak in China's Guangdong province).\n\n## How the intrusion worked\n\nUNC6508 consistently targeted **REDCap** servers — a web-based platform widely used by universities and hospitals to build and manage research databases and surveys in compliance with medical-research regulations. The actor exploited **vulnerable legacy versions** of REDCap to gain a foothold, then planted a **`help.php` web shell** for persistence and file upload.\n\nRoughly **three months** after initial access — a deliberately patient, low-noise approach — UNC6508 deployed a custom modular implant GTIG named **INFINITERED**. Its three components handled (1) dropping and **intercepting REDCap software upgrades** so the malware persisted across updates, (2) **harvesting credentials**, encrypting them with the environment's own routine and hiding them inside a local REDCap sessions database table, and (3) a **backdoor with command-and-control** supporting arbitrary shell commands, SQL queries, and file upload/download.\n\n## Living-off-the-cloud exfiltration\n\nThe campaign's most notable tradecraft came after more than twelve months of patience: UNC6508 used harvested credentials to reach a **Google Workspace administrator account** and then abused a **legitimate email security feature — content-compliance rules — for covert data exfiltration**. The actor created a compliance rule (misspelled \"Patroit\") that used regular expressions to match keywords and email-address patterns, then **silently BCC-forwarded matching messages** to an attacker-controlled Gmail address. Google disabled the account upon discovery.\n\nTo stay hidden, UNC6508 routed its operations through **obfuscation networks** — a mix of compromised routers (including a compromised ASUS router), residential proxies and VPS infrastructure — relying exclusively on **U.S.-based egress IPs** for outbound connections.\n\n## Why it matters\n\nThe campaign is a textbook case of **patient, state-sponsored collection against the research base** rather than a smash-and-grab data theft. It underscores three recurring lessons: that **internet-exposed legacy research software** like unpatched REDCap remains an attractive initial-access vector; that **abusing legitimate cloud-native features** (Workspace compliance rules, upgrade mechanisms) lets attackers blend into normal administration and evade detection for years; and that **medical and academic research environments**, often under-resourced for security but rich in defense-adjacent intellectual property, are squarely in the sights of nation-state actors. GTIG urged affected sectors to enforce 2-Step Verification on admin accounts, patch and remove legacy REDCap versions, and audit Workspace compliance rules for unauthorised modifications.",
+      "timeline": [
+        {
+          "date": "2023-09",
+          "event": "Earliest known UNC6508 compromise observed by Google's Threat Intelligence Group (GTIG): the actor exploits externally-facing, vulnerable legacy REDCap research servers and plants a 'help.php' web shell for persistence."
+        },
+        {
+          "date": "2023-12 (a",
+          "event": "Roughly three months after initial access, UNC6508 deploys the custom modular INFINITERED malware — a dropper with upgrade-interception, a credential harvester, and a C2 backdoor — to capture REDCap logins while surviving software updates."
+        },
+        {
+          "date": "2025-11",
+          "event": "GTIG observes the credential-harvesting activity continuing consistently through November 2025; harvested credentials are later used to reach internal networks and Google Workspace administrator accounts."
+        },
+        {
+          "date": "2026-06-15",
+          "event": "GTIG publishes its report attributing the multiyear campaign to PRC-nexus cluster UNC6508 and detailing the abuse of Workspace email content-compliance rules for covert exfiltration."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Campagne d'espionnage UNC6508 visant la recherche médicale et de défense (lié à la RPC)",
+      "summary": "Le Threat Intelligence Group de Google a révélé que l'acteur lié à la RPC UNC6508 a passé plus d'un an au sein d'environnements de recherche médicale, universitaire et de santé militaire aux États-Unis et au Canada, compromettant d'anciens serveurs REDCap, déployant le maliciel sur mesure INFINITERED et détournant les règles de conformité de la messagerie Google Workspace pour exfiltrer discrètement des données de recherche et de défense.",
+      "body": "Le **15 juin 2026**, le **Threat Intelligence Group de Google (GTIG)** — la branche de recherche sur les menaces de Google — a révélé une campagne de cyberespionnage pluriannuelle menée par **UNC6508**, un cluster de menace qu'il attribue avec un haut degré de confiance aux intérêts du renseignement d'État de la **République populaire de Chine (RPC)**. La campagne s'est discrètement infiltrée dans un **ensemble varié d'organisations de recherche médicale, universitaire et de santé militaire aux États-Unis et au Canada** — prestataires cliniques, grands centres médicaux universitaires, institutions de santé militaire nord-américaines, groupes de défense professionnels et organismes de réglementation de la santé — et est restée indétectée pendant plus d'un an.\n\nLe GTIG situe la première compromission connue en **septembre 2023**, l'activité malveillante se poursuivant de manière constante jusqu'en **novembre 2025**. L'orientation stratégique de la campagne couvrait à la fois la **recherche de défense et de sécurité nationale** (opérations du commandement Indo-Pacifique, systèmes de véhicules sans pilote, IA et programmes de cyberoffensive) et la **recherche médicale** (essais cliniques de médicaments, découverte moléculaire et travaux sur le pathogène Chikungunya lié à une épidémie de 2025 dans la province chinoise du Guangdong).\n\n## Déroulement de l'intrusion\n\nUNC6508 a systématiquement ciblé les serveurs **REDCap** — une plateforme web largement utilisée par les universités et les hôpitaux pour créer et gérer des bases de données et des enquêtes de recherche, en conformité avec les réglementations de la recherche médicale. L'acteur a exploité des **versions héritées vulnérables** de REDCap pour prendre pied, puis a installé un **web shell `help.php`** pour assurer la persistance et le téléversement de fichiers.\n\nEnviron **trois mois** après l'accès initial — une approche délibérément patiente et discrète — UNC6508 a déployé un implant modulaire sur mesure baptisé **INFINITERED** par le GTIG. Ses trois composants assuraient (1) le dépôt et l'**interception des mises à jour logicielles de REDCap** afin que le maliciel persiste lors des mises à jour, (2) la **collecte d'identifiants**, chiffrés avec la routine propre à l'environnement et dissimulés dans une table locale de la base de sessions REDCap, et (3) une **porte dérobée avec commande et contrôle** prenant en charge des commandes shell arbitraires, des requêtes SQL et le téléversement/téléchargement de fichiers.\n\n## Une exfiltration « living-off-the-cloud »\n\nLa technique la plus remarquable de la campagne est intervenue après plus de douze mois de patience : UNC6508 a utilisé les identifiants dérobés pour atteindre un **compte administrateur Google Workspace**, puis a détourné une **fonctionnalité de sécurité légitime de la messagerie — les règles de conformité de contenu — à des fins d'exfiltration discrète de données**. L'acteur a créé une règle de conformité (mal orthographiée « Patroit ») utilisant des expressions régulières pour repérer des mots-clés et des modèles d'adresses e-mail, puis **transférait silencieusement en copie cachée (BCC)** les messages correspondants vers une adresse Gmail contrôlée par l'attaquant. Google a désactivé le compte dès sa découverte.\n\nPour rester indétecté, UNC6508 acheminait ses opérations via des **réseaux d'obfuscation** — un mélange de routeurs compromis (dont un routeur ASUS compromis), de proxys résidentiels et d'infrastructures VPS — en s'appuyant exclusivement sur des **adresses IP de sortie basées aux États-Unis** pour les connexions sortantes.\n\n## Pourquoi c'est important\n\nCette campagne est un cas d'école de **collecte patiente, parrainée par un État, ciblant la base de recherche** plutôt que d'un vol de données rapide. Elle souligne trois leçons récurrentes : que les **logiciels de recherche hérités exposés sur Internet**, comme REDCap non corrigé, demeurent un vecteur d'accès initial attrayant ; que le **détournement de fonctionnalités cloud légitimes** (règles de conformité Workspace, mécanismes de mise à jour) permet aux attaquants de se fondre dans l'administration normale et d'échapper à la détection pendant des années ; et que les **environnements de recherche médicale et universitaire**, souvent sous-dotés en sécurité mais riches en propriété intellectuelle proche de la défense, sont clairement dans le viseur des acteurs étatiques. Le GTIG a exhorté les secteurs touchés à imposer la validation en deux étapes sur les comptes administrateurs, à corriger et supprimer les anciennes versions de REDCap, et à auditer les règles de conformité Workspace à la recherche de modifications non autorisées.",
+      "timeline": [
+        {
+          "date": "2023-09",
+          "event": "Première compromission connue d'UNC6508 observée par le Threat Intelligence Group de Google (GTIG) : l'acteur exploite d'anciens serveurs de recherche REDCap vulnérables exposés sur Internet et installe un web shell « help.php » pour assurer sa persistance."
+        },
+        {
+          "date": "2023-12 (a",
+          "event": "Environ trois mois après l'accès initial, UNC6508 déploie le maliciel modulaire sur mesure INFINITERED — un dropper interceptant les mises à jour, un voleur d'identifiants et une porte dérobée C2 — pour capturer les identifiants REDCap tout en survivant aux mises à jour logicielles."
+        },
+        {
+          "date": "2025-11",
+          "event": "Le GTIG observe que la collecte d'identifiants se poursuit de manière constante jusqu'en novembre 2025 ; les identifiants dérobés sont ensuite utilisés pour atteindre les réseaux internes et des comptes administrateurs Google Workspace."
+        },
+        {
+          "date": "2026-06-15",
+          "event": "Le GTIG publie son rapport attribuant cette campagne pluriannuelle au cluster UNC6508 lié à la RPC et détaillant le détournement des règles de conformité de contenu de la messagerie Workspace à des fins d'exfiltration discrète."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-06-15T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:20.716Z",
+  "updatedAt": "2026-11-30T21:00:55.599Z"
 }

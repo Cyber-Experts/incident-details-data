@@ -1,166 +1,132 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2021-00126",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2021-00126",
   "state": "published",
-  "lang": "en",
-  "title": "Newfoundland and Labrador health-system cyberattack",
-  "summary": "A Hive ransomware attack on Newfoundland and Labrador's health-care network crippled IT systems across the province, forcing the cancellation of thousands of appointments and procedures in what officials called the worst cyberattack in Canadian history.",
-  "dates": {
-    "disclosed": "2021-10-30",
-    "occurred": "2021-10-15",
-    "confirmed": null,
-    "published": "2021-10-30T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:09.123Z"
+  "source": {
+    "key": "cb:newfoundland-labrador-health-2021:eastern-health",
+    "hash": "5cee1a92463d8e24062d0b76f9e86ab0c858eb881db99c4cba6fa924bcba779e"
   },
-  "claim": null,
+  "eventKey": "cb:newfoundland-labrador-health-2021",
+  "disclosedOn": "2021-10-30",
+  "occurredOn": "2021-10-15",
   "classification": {
-    "vector": "credential-abuse",
-    "impact": "extortion",
-    "motive": "financial",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "criminal",
-    "responseStatus": "resolved"
+    "impact": "extortion",
+    "vector": "credential-abuse",
+    "motive": "financial",
+    "responseStatus": "resolved",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2.3,
-    "base": 2.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 2.1,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:3/OB:L/OS:U/SB:U/SS:U/H:P-PRI3/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "special",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "healthcare",
+    "public-administration"
+  ],
+  "countries": [
+    "CA"
+  ],
+  "tags": [
+    "ransomware",
+    "healthcare",
+    "hive",
+    "critical-infrastructure",
+    "canada"
+  ],
   "victim": {
-    "id": "ORG-03803",
     "name": "Eastern Health",
-    "slug": "eastern-health",
-    "sectors": [
-      "healthcare",
-      "public-administration"
-    ],
-    "naics": [
-      "62",
-      "92"
-    ],
-    "countries": [
-      "CA"
-    ],
-    "sameEvent": [
-      "INC-2021-00110"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 47.5615,
+      "lng": -52.7126,
+      "city": "St. John's, Newfoundland and Labrador"
+    }
   },
-  "actors": [
+  "actorNames": [
+    "Hive"
+  ],
+  "parties": [
     {
-      "id": "ACT-00129",
-      "name": "Hive",
-      "slug": "hive"
+      "role": "victim",
+      "ref": "ORG-03803",
+      "name": "Eastern Health"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00129",
+      "name": "Hive"
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "newfoundland-labrador-health-2021"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2021-10-15",
-      "event": "Attackers gain access to the health network via VPN using stolen credentials, then escalate to administrative access."
-    },
-    {
-      "date": "2021-10-30",
-      "event": "The Hive group deploys ransomware, encrypting numerous systems and triggering a province-wide IT outage."
-    },
-    {
-      "date": "2021-11-01",
-      "event": "Eastern Health and other authorities cancel thousands of appointments, including imaging, chemotherapy, and surgeries; staff revert to pen and paper."
-    },
-    {
-      "date": "2021-11-10",
-      "event": "The province confirms personal and health information of patients and employees was accessed."
-    },
-    {
-      "date": "2023-02-27",
-      "event": "Newfoundland and Labrador officially attributes the attack to the Hive ransomware group."
-    },
-    {
-      "date": "2023-01-26",
-      "event": "An international law-enforcement operation announces the takedown of Hive's infrastructure."
-    }
-  ],
   "references": [
     "https://www.cbc.ca/news/canada/newfoundland-labrador/nl-cyberattack-hive-ransomware-group-1.6778579",
     "https://www.gov.nl.ca/hcs/files/OVERVIEW-NL-Health-Cyber-Incident-March-2023.pdf",
     "https://atlantic.ctvnews.ca/ransomware-group-behind-2021-cyberattack-on-newfoundland-and-labrador-health-network-1.6312805",
     "https://www.easternhealth.ca/it-systems-outage/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "newfoundland-labrador-health-2021"
-  },
-  "veris": {
-    "action": [
-      "hacking",
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "Newfoundland and Labrador health-system cyberattack",
+      "summary": "A Hive ransomware attack on Newfoundland and Labrador's health-care network crippled IT systems across the province, forcing the cancellation of thousands of appointments and procedures in what officials called the worst cyberattack in Canadian history.",
+      "body": "Beginning **30 October 2021**, a **Hive ransomware** attack brought the health-care system of **Newfoundland and Labrador** to a standstill, in an incident the province's officials described as **the worst cyberattack in Canadian history**. The assault crippled IT systems across multiple regional health authorities and forced clinicians back to paper records for weeks.\n\n## What happened\n\nThe intrusion began on **15 October 2021**, when attackers logged into the **Newfoundland and Labrador Centre for Health Information** network through a **VPN using stolen credentials**. Over the following two weeks they escalated to **administrative access** and moved laterally into connected systems. On **30 October**, the operators deployed **Hive ransomware**, encrypting numerous servers and triggering a sweeping outage.\n\nThe hardest hit was **Eastern Health**, the province's largest health authority, serving the St. John's metropolitan area. Diagnostic imaging, lab systems, email, and scheduling all went dark. Health workers reverted to **pen and paper** to track patient care, and the province was forced to **cancel thousands of appointments and procedures**, including diagnostic imaging, chemotherapy sessions, and surgeries.\n\n## Impact\n\n- A **province-wide health IT outage** lasting weeks, with degraded systems persisting far longer.\n- **Thousands of cancelled appointments**, including cancer care and surgical procedures.\n- The province confirmed that **personal and health information** of both patients and employees was accessed, including in some cases data going back decades for current and former staff.\n- Clinicians across multiple regional authorities reverted to manual, paper-based processes.\n\n## Attribution and aftermath\n\nFor more than a year the province declined to name the perpetrators or confirm whether a ransom had been demanded or paid. In **February 2023**, Newfoundland and Labrador officially attributed the attack to the **Hive ransomware group**, a prolific ransomware-as-a-service operation. By then, an **international law-enforcement coalition** led by the U.S. Department of Justice and Europol had **dismantled Hive's infrastructure** in January 2023, seizing its servers and decryption keys.\n\n## Why it matters\n\nThe Newfoundland and Labrador attack is a landmark example of **ransomware as a threat to public health and safety**, not merely data privacy. It exposed how a single set of stolen VPN credentials could cascade into a **province-scale healthcare crisis**, delaying urgent care for cancer and other patients. The incident reshaped Canadian discussions about **critical-infrastructure cyber resilience**, network segmentation, multi-factor authentication for remote access, and the duty of governments to disclose breaches promptly — a duty the province was widely criticized for not meeting quickly enough.",
+      "timeline": [
+        {
+          "date": "2021-10-15",
+          "event": "Attackers gain access to the health network via VPN using stolen credentials, then escalate to administrative access."
+        },
+        {
+          "date": "2021-10-30",
+          "event": "The Hive group deploys ransomware, encrypting numerous systems and triggering a province-wide IT outage."
+        },
+        {
+          "date": "2021-11-01",
+          "event": "Eastern Health and other authorities cancel thousands of appointments, including imaging, chemotherapy, and surgeries; staff revert to pen and paper."
+        },
+        {
+          "date": "2021-11-10",
+          "event": "The province confirms personal and health information of patients and employees was accessed."
+        },
+        {
+          "date": "2023-02-27",
+          "event": "Newfoundland and Labrador officially attributes the attack to the Hive ransomware group."
+        },
+        {
+          "date": "2023-01-26",
+          "event": "An international law-enforcement operation announces the takedown of Hive's infrastructure."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Cyberattaque du système de santé de Terre-Neuve-et-Labrador",
+      "summary": "Une attaque par rançongiciel Hive contre le réseau de soins de santé de Terre-Neuve-et-Labrador a paralysé les systèmes informatiques à l'échelle de la province, forçant l'annulation de milliers de rendez-vous et d'interventions dans ce que les responsables ont qualifié de pire cyberattaque de l'histoire du Canada.",
+      "body": "À compter du **30 octobre 2021**, une attaque par le rançongiciel **Hive** a paralysé le système de soins de santé de **Terre-Neuve-et-Labrador**, dans un incident que les responsables de la province ont décrit comme **la pire cyberattaque de l'histoire du Canada**. L'assaut a paralysé les systèmes informatiques de plusieurs autorités régionales de santé et a forcé les cliniciens à revenir aux dossiers papier pendant des semaines.\n\n## Ce qui s'est passé\n\nL'intrusion a débuté le **15 octobre 2021**, lorsque des attaquants se sont connectés au réseau du **Newfoundland and Labrador Centre for Health Information** via le **VPN à l'aide d'identifiants volés**. Au cours des deux semaines suivantes, ils ont obtenu un **accès administrateur** et se sont déplacés latéralement vers des systèmes connectés. Le **30 octobre**, les opérateurs ont déployé le **rançongiciel Hive**, chiffrant de nombreux serveurs et déclenchant une panne généralisée.\n\nL'autorité la plus durement touchée fut **Eastern Health**, la plus grande autorité de santé de la province, desservant la région métropolitaine de St. John's. L'imagerie diagnostique, les systèmes de laboratoire, la messagerie et la planification ont tous été mis hors service. Les travailleurs de la santé sont revenus au **papier et au crayon** pour suivre les soins aux patients, et la province a été contrainte d'**annuler des milliers de rendez-vous et d'interventions**, dont des examens d'imagerie diagnostique, des séances de chimiothérapie et des chirurgies.\n\n## Impact\n\n- Une **panne informatique de santé à l'échelle de la province** durant des semaines, avec des systèmes dégradés persistant bien plus longtemps.\n- **Des milliers de rendez-vous annulés**, dont des soins contre le cancer et des interventions chirurgicales.\n- La province a confirmé que des **renseignements personnels et de santé** de patients et d'employés avaient été consultés, dans certains cas des données remontant à des décennies pour le personnel actuel et ancien.\n- Les cliniciens de plusieurs autorités régionales sont revenus à des processus manuels sur papier.\n\n## Attribution et conséquences\n\nPendant plus d'un an, la province a refusé de nommer les auteurs ou de confirmer si une rançon avait été demandée ou payée. En **février 2023**, Terre-Neuve-et-Labrador a officiellement attribué l'attaque au **groupe de rançongiciel Hive**, une prolifique opération de rançongiciel-en-tant-que-service. À ce moment-là, une **coalition internationale d'application de la loi** menée par le département de la Justice des États-Unis et Europol avait **démantelé l'infrastructure de Hive** en janvier 2023, saisissant ses serveurs et ses clés de déchiffrement.\n\n## Pourquoi c'est important\n\nL'attaque de Terre-Neuve-et-Labrador est un exemple marquant du **rançongiciel en tant que menace pour la santé et la sécurité publiques**, et pas seulement pour la confidentialité des données. Elle a révélé comment un seul jeu d'identifiants VPN volés pouvait dégénérer en une **crise sanitaire à l'échelle d'une province**, retardant les soins urgents pour des patients atteints de cancer et d'autres maladies. L'incident a transformé les débats canadiens sur la **résilience cybernétique des infrastructures critiques**, la segmentation des réseaux, l'authentification multifacteur pour l'accès à distance et le devoir des gouvernements de divulguer rapidement les violations — un devoir que la province a été largement critiquée pour ne pas avoir rempli assez vite.",
+      "timeline": [
+        {
+          "date": "2021-10-15",
+          "event": "Les attaquants accèdent au réseau de santé via le VPN à l'aide d'identifiants volés, puis obtiennent un accès administrateur."
+        },
+        {
+          "date": "2021-10-30",
+          "event": "Le groupe Hive déploie le rançongiciel, chiffrant de nombreux systèmes et déclenchant une panne informatique à l'échelle de la province."
+        },
+        {
+          "date": "2021-11-01",
+          "event": "Eastern Health et d'autres autorités annulent des milliers de rendez-vous, dont des examens d'imagerie, des séances de chimiothérapie et des chirurgies ; le personnel revient au papier et au crayon."
+        },
+        {
+          "date": "2021-11-10",
+          "event": "La province confirme que des renseignements personnels et de santé de patients et d'employés ont été consultés."
+        },
+        {
+          "date": "2023-02-27",
+          "event": "Terre-Neuve-et-Labrador attribue officiellement l'attaque au groupe de rançongiciel Hive."
+        },
+        {
+          "date": "2023-01-26",
+          "event": "Une opération internationale d'application de la loi annonce le démantèlement de l'infrastructure de Hive."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2021-10-30T12:00:00.000Z",
+  "createdAt": "2026-11-28T07:11:29.107Z",
+  "updatedAt": "2026-11-30T20:59:09.123Z"
 }

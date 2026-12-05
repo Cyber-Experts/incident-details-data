@@ -1,186 +1,167 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2021-00084",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2021-00084",
   "state": "published",
-  "lang": "en",
-  "title": "T-Mobile US data breach (Binns)",
-  "summary": "A 21-year-old American living in Turkey, John Binns, claimed to have hacked T-Mobile via an exposed GGSN router and exfiltrated personal data on 76.6 million current, former, and prospective customers.",
-  "dates": {
-    "disclosed": "2021-08-15",
-    "occurred": "2021-07-19",
-    "confirmed": null,
-    "published": "2021-08-15T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:08.092Z"
+  "source": {
+    "key": "cb:tmobile-2021",
+    "hash": "d33a6a794dd62a65a70cb627ff90fa5d55e7d3d13801c1536950c2bcc413e357"
   },
-  "claim": null,
+  "disclosedOn": "2021-08-15",
+  "occurredOn": "2021-07-19",
   "classification": {
-    "vector": "unknown",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "lone-individual",
-    "responseStatus": "resolved"
+    "impact": "data-theft",
+    "responseStatus": "resolved",
+    "actorType": "lone-individual"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2.3,
-    "base": 2.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 2.1,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      },
-      {
-        "party": "organisations",
-        "kind": "PRO",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U",
-      "CN": "V",
-      "CO": "8"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:3/OB:L/OS:1/SB:N/SS:0/H:P-PRI3+O-PRO1/AS:R/AC:U/CN:V/CO:8"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "basic",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00789",
-    "name": "T-Mobile US",
-    "slug": "t-mobile-us",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00173",
-      "name": "ShinyHunters",
-      "slug": "shinyhunters",
-      "externalIds": {
-        "misp": "d4fd0a30-15d4-4dfd-bf98-beff5fe34c33",
-        "mitre": "G1057",
-        "malpedia": "ShinyHunters"
-      }
-    }
+  "sectors": [
+    "information"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "data-breach",
+    "telecom",
+    "t-mobile",
+    "shinyhunters",
+    "ggsn"
+  ],
+  "figures": {
     "recordsAffected": 76600000,
     "peopleAffected": 76600000,
-    "countBasis": "claimed",
+    "basis": "claimed",
     "lossUsd": 500000000,
-    "ransomDemandedUsd": 270000,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "ransomDemandedUsd": 270000
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:U/PS:3/OB:L/OS:1/SB:N/SS:0/H:P-PRI3+O-PRO1",
+  "victim": {
+    "name": "T-Mobile US",
+    "hq": {
+      "lat": 47.6131,
+      "lng": -122.1972,
+      "city": "Bellevue, Washington"
+    }
+  },
+  "actorNames": [
+    "ShinyHunters"
+  ],
+  "parties": [
     {
-      "date": "2021-07-19",
-      "event": "John Binns identifies an exposed GGSN (Gateway GPRS Support Node) router on T-Mobile's infrastructure, accessible from the public internet without authentication."
+      "role": "victim",
+      "ref": "ORG-00789",
+      "name": "T-Mobile US"
     },
     {
-      "date": "2021-07-19",
-      "event": "Binns pivots from the GGSN into T-Mobile's internal Oracle databases and exfiltrates customer records over approximately 27 days."
-    },
-    {
-      "date": "2021-08-13",
-      "event": "Listings appear on a criminal forum offering 30 million T-Mobile customer records (incl. SSNs, drivers' licenses, IMEIs) for 6 BTC (~$270K)."
-    },
-    {
-      "date": "2021-08-15",
-      "event": "T-Mobile publicly confirms the breach. Initial scope: 47.8M records."
-    },
-    {
-      "date": "2021-08-26",
-      "event": "Binns gives an interview to The Wall Street Journal identifying himself by name and location (Turkey), describing T-Mobile's security as 'awful'."
-    },
-    {
-      "date": "2021-08-27",
-      "event": "T-Mobile revises disclosure: 54.6M total affected. Investigation continues."
-    },
-    {
-      "date": "2021-09-13",
-      "event": "T-Mobile expands again: 76.6M current, former, and prospective customers affected."
-    },
-    {
-      "date": "2022-07-22",
-      "event": "$350M class action settlement preliminarily approved."
-    },
-    {
-      "date": "2023-04-19",
-      "event": "T-Mobile US discloses a second, separate breach affecting 37M postpaid customers via API abuse (Jan 2023)."
-    },
-    {
-      "date": "2024-09-30",
-      "event": "FCC fines T-Mobile $15.75M and orders $15.75M in cybersecurity investment, citing this and subsequent T-Mobile incidents."
+      "role": "actor",
+      "ref": "ACT-00173",
+      "name": "ShinyHunters"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "tmobile-2021"
+  },
   "references": [
     "https://www.t-mobile.com/news/network/cyberattack-against-tmobile-and-our-customers",
     "https://www.wsj.com/articles/t-mobile-hacker-who-stole-data-on-50-million-customers-the-carriers-security-is-awful-11629985105",
     "https://www.fcc.gov/document/fcc-settles-investigations-major-data-breach-tmobile"
   ],
-  "crosswalk": {
-    "cyberbreaches": "tmobile-2021"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "T-Mobile US data breach (Binns)",
+      "summary": "A 21-year-old American living in Turkey, John Binns, claimed to have hacked T-Mobile via an exposed GGSN router and exfiltrated personal data on 76.6 million current, former, and prospective customers.",
+      "body": "In **August 2021**, **John Binns** — a 21-year-old American citizen living in Turkey — claimed authorship of one of the larger U.S. telecom-sector data breaches. The intrusion exposed personal information on **76.6 million current, former, and prospective T-Mobile customers**, and Binns described his motive publicly to the press as **retaliation for treatment by U.S. and German government agencies**.\n\nIt became the canonical case for **GGSN exposure and the lone-actor lever** against large telecom infrastructure.\n\n## What happened\n\nThe entry vector was unusual: T-Mobile had an **unauthenticated GGSN router** (Gateway GPRS Support Node — the network element handling internet routing for mobile devices) accessible from the public internet. The router's management interface had no authentication requirement at all.\n\nBinns, in his Wall Street Journal interview, described scanning T-Mobile's IP space for accessible services. He found the GGSN around **19 July 2021**, used it as a pivot into T-Mobile's internal network, and over the next **27 days** queried internal Oracle databases for customer records.\n\nThe exfiltrated data included:\n\n- **For current and former postpaid customers (~7.8 million)**: names, dates of birth, Social Security numbers, driver's license / ID numbers.\n- **For prepaid customers (~850,000)**: names, phone numbers, account PINs.\n- **For \"prospective customers\" (~40 million)**: people who had submitted credit-check applications but never become T-Mobile subscribers — names, DOB, SSN, driver's license numbers all retained from credit checks years earlier.\n- **For all (~76.6 million total)**: device IMEIs/IMSIs.\n\nA criminal listing for **30 million of the records appeared on the Raid Forums marketplace** on 13 August, priced at **6 BTC (~$270,000)**. The listing surfaced before T-Mobile had detected the intrusion internally; T-Mobile confirmed the breach publicly two days later.\n\n## Self-disclosure\n\nBinns gave a remarkable interview to the **Wall Street Journal** on **26 August 2021**, eleven days after T-Mobile's disclosure. He:\n\n- Identified himself by name.\n- Stated his current location: **Izmir, Turkey**.\n- Described T-Mobile's security as \"**awful**\".\n- Cited treatment by U.S. and German agencies — claiming he had been previously detained, allegedly tortured, and forcibly hospitalised — as motivation.\n- Said he had received approximately **$270,000 from intermediaries** for partial data resale via the ShinyHunters group.\n\nBinns is a U.S. citizen and has not been arrested. He remains in Turkey; the U.S. has not, to public knowledge, requested extradition. The legal status of pursuing him is complicated by his citizenship and the **lack of a clear treaty path** between the U.S. and Turkey for cybercrime.\n\n## Impact\n\n- **76.6 million customers** had personal information exposed, including ~7.8M current/former postpaid with full PII, ~40M credit-check applicants with SSNs and DLs.\n- **$350M class action settlement** preliminarily approved in 2022.\n- **$31.5M FCC consent decree** (Sept 2024) split between civil penalty and mandatory cybersecurity investment — and citing this incident together with three subsequent T-Mobile breaches (2022 API abuse, 2023 API abuse, 2023 personal data) in a single enforcement action.\n- **Direct remediation, investigation, and customer notification**: ~$200M+.\n- **Brand and subscriber-churn impact**: hard to estimate but contributed to a measurable T-Mobile customer-satisfaction decline through 2022.\n\n## Pattern of T-Mobile incidents\n\nThe 2021 breach was the largest in a continuing sequence:\n\n- **2018** — 2 million customer breach.\n- **2019** — prepaid customer breach.\n- **2020** — employee email account breach.\n- **2021 (this incident)** — 76.6M.\n- **January 2023** — 37M postpaid customer API breach.\n- **April 2023** — additional disclosed PII breach.\n\nThe FCC's 2024 consent decree treated the cumulative pattern, not the 2021 incident alone, as the violation.\n\n## Why it matters\n\nT-Mobile 2021 is the **canonical case for telecom-infrastructure misconfiguration at scale**. It established:\n\n- That **gateway-class routers** (GGSN, packet gateways, GTPv2 elements) are reachable from the public internet at large telecoms and are valuable pivots into broader internal infrastructure. The configuration error was a missed authentication requirement on a single device; the blast radius was 76 million customer records.\n- That **\"prospective customer\" retention of full PII** for credit-check applicants is a major hidden liability. T-Mobile had retained SSNs and DL numbers for ~40 million people who had never become subscribers — a population that had effectively no expectation of T-Mobile retaining their data.\n- That **lone-actor breaches at telecom scale are operationally feasible** when the perimeter is misconfigured. Binns required no team and no insider; he found one open door and walked through it.\n- That **the FCC has become a meaningful telecom cybersecurity regulator**, with the 2024 consent decree marking a significant escalation from prior FCC enforcement posture.",
+      "timeline": [
+        {
+          "date": "2021-07-19",
+          "event": "John Binns identifies an exposed GGSN (Gateway GPRS Support Node) router on T-Mobile's infrastructure, accessible from the public internet without authentication."
+        },
+        {
+          "date": "2021-07-19",
+          "event": "Binns pivots from the GGSN into T-Mobile's internal Oracle databases and exfiltrates customer records over approximately 27 days."
+        },
+        {
+          "date": "2021-08-13",
+          "event": "Listings appear on a criminal forum offering 30 million T-Mobile customer records (incl. SSNs, drivers' licenses, IMEIs) for 6 BTC (~$270K)."
+        },
+        {
+          "date": "2021-08-15",
+          "event": "T-Mobile publicly confirms the breach. Initial scope: 47.8M records."
+        },
+        {
+          "date": "2021-08-26",
+          "event": "Binns gives an interview to The Wall Street Journal identifying himself by name and location (Turkey), describing T-Mobile's security as 'awful'."
+        },
+        {
+          "date": "2021-08-27",
+          "event": "T-Mobile revises disclosure: 54.6M total affected. Investigation continues."
+        },
+        {
+          "date": "2021-09-13",
+          "event": "T-Mobile expands again: 76.6M current, former, and prospective customers affected."
+        },
+        {
+          "date": "2022-07-22",
+          "event": "$350M class action settlement preliminarily approved."
+        },
+        {
+          "date": "2023-04-19",
+          "event": "T-Mobile US discloses a second, separate breach affecting 37M postpaid customers via API abuse (Jan 2023)."
+        },
+        {
+          "date": "2024-09-30",
+          "event": "FCC fines T-Mobile $15.75M and orders $15.75M in cybersecurity investment, citing this and subsequent T-Mobile incidents."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Violation de données de T-Mobile US (Binns)",
+      "summary": "John Binns, un Américain de 21 ans vivant en Turquie, a affirmé avoir piraté T-Mobile via un routeur GGSN exposé et exfiltré les données personnelles de 76,6 millions de clients actuels, anciens et potentiels.",
+      "body": "En **août 2021**, **John Binns** — un citoyen américain de 21 ans vivant en Turquie — a revendiqué la paternité de l'une des plus importantes violations de données du secteur télécoms américain. L'intrusion a exposé les informations personnelles de **76,6 millions de clients actuels, anciens et potentiels de T-Mobile**, et Binns a publiquement décrit à la presse sa motivation comme des **représailles au traitement infligé par des agences gouvernementales américaines et allemandes**.\n\nL'affaire est devenue le cas canonique de l'**exposition d'un GGSN et du levier d'un acteur isolé** contre une grande infrastructure télécoms.\n\n## Ce qui s'est passé\n\nLe vecteur d'entrée était inhabituel : T-Mobile disposait d'un **routeur GGSN non authentifié** (Gateway GPRS Support Node — l'élément réseau gérant le routage Internet des appareils mobiles) accessible depuis l'Internet public. L'interface de gestion du routeur n'imposait absolument aucune authentification.\n\nBinns, dans son entretien au Wall Street Journal, a décrit avoir balayé l'espace d'adressage IP de T-Mobile à la recherche de services accessibles. Il a trouvé le GGSN vers le **19 juillet 2021**, l'a utilisé comme point de pivot vers le réseau interne de T-Mobile et, au cours des **27 jours suivants**, a interrogé les bases de données Oracle internes à la recherche d'enregistrements clients.\n\nLes données exfiltrées comprenaient :\n\n- **Pour les clients postpayés actuels et anciens (~7,8 millions)** : noms, dates de naissance, numéros de sécurité sociale, numéros de permis de conduire / pièce d'identité.\n- **Pour les clients prépayés (~850 000)** : noms, numéros de téléphone, codes PIN de compte.\n- **Pour les « clients potentiels » (~40 millions)** : des personnes ayant soumis des demandes d'évaluation de solvabilité sans jamais devenir abonnées de T-Mobile — noms, dates de naissance, numéros de sécurité sociale et de permis de conduire, tous conservés depuis des évaluations de solvabilité réalisées des années auparavant.\n- **Pour l'ensemble (~76,6 millions au total)** : les IMEI/IMSI des appareils.\n\nUne annonce criminelle portant sur **30 millions des enregistrements est apparue sur la place de marché Raid Forums** le 13 août, au prix de **6 BTC (~270 000 $)**. L'annonce a fait surface avant que T-Mobile n'ait détecté l'intrusion en interne ; T-Mobile a confirmé publiquement la violation deux jours plus tard.\n\n## Auto-révélation\n\nBinns a accordé un entretien remarquable au **Wall Street Journal** le **26 août 2021**, onze jours après la divulgation de T-Mobile. Il a :\n\n- Décliné son identité par son nom.\n- Indiqué son lieu de résidence actuel : **Izmir, Turquie**.\n- Qualifié la sécurité de T-Mobile de « **lamentable** ».\n- Cité le traitement infligé par des agences américaines et allemandes — affirmant avoir été précédemment détenu, prétendument torturé et hospitalisé de force — comme motivation.\n- Déclaré avoir reçu environ **270 000 $ d'intermédiaires** pour la revente partielle de données via le groupe ShinyHunters.\n\nBinns est un citoyen américain et n'a pas été arrêté. Il demeure en Turquie ; à la connaissance du public, les États-Unis n'ont pas demandé son extradition. Le statut juridique des poursuites à son encontre est compliqué par sa citoyenneté et par l'**absence de voie conventionnelle claire** entre les États-Unis et la Turquie en matière de cybercriminalité.\n\n## Impact\n\n- **76,6 millions de clients** ont eu leurs informations personnelles exposées, dont ~7,8 millions de clients postpayés actuels/anciens avec des données personnelles complètes, ~40 millions de demandeurs d'évaluation de solvabilité avec numéros de sécurité sociale et de permis de conduire.\n- **Règlement de recours collectif de 350 millions de dollars** approuvé à titre préliminaire en 2022.\n- **Décret de consentement de la FCC de 31,5 millions de dollars** (sept. 2024) réparti entre sanction civile et investissement obligatoire en cybersécurité — citant cet incident conjointement avec trois violations T-Mobile ultérieures (abus d'API de 2022, abus d'API de 2023, données personnelles de 2023) dans une seule action répressive.\n- **Remédiation, enquête et notification des clients directes** : ~200 millions de dollars et plus.\n- **Impact sur la marque et l'attrition d'abonnés** : difficile à estimer, mais a contribué à un recul mesurable de la satisfaction client de T-Mobile tout au long de 2022.\n\n## Schéma récurrent d'incidents chez T-Mobile\n\nLa violation de 2021 fut la plus importante d'une séquence continue :\n\n- **2018** — violation touchant 2 millions de clients.\n- **2019** — violation touchant les clients prépayés.\n- **2020** — violation de comptes de messagerie d'employés.\n- **2021 (cet incident)** — 76,6 millions.\n- **Janvier 2023** — violation par API touchant 37 millions de clients postpayés.\n- **Avril 2023** — violation supplémentaire de données personnelles divulguée.\n\nLe décret de consentement de la FCC de 2024 a traité le schéma cumulatif, et non le seul incident de 2021, comme la violation.\n\n## Pourquoi c'est important\n\nT-Mobile 2021 est le **cas canonique de la mauvaise configuration d'infrastructure télécoms à grande échelle**. Il a établi :\n\n- Que les **routeurs de classe passerelle** (GGSN, passerelles de paquets, éléments GTPv2) sont accessibles depuis l'Internet public chez les grands opérateurs télécoms et constituent des points de pivot précieux vers une infrastructure interne plus large. L'erreur de configuration était une exigence d'authentification omise sur un seul appareil ; le rayon d'impact fut de 76 millions d'enregistrements clients.\n- Que la **conservation de données personnelles complètes pour les « clients potentiels »** ayant soumis une demande d'évaluation de solvabilité représente une responsabilité cachée majeure. T-Mobile avait conservé les numéros de sécurité sociale et de permis de conduire de ~40 millions de personnes n'étant jamais devenues abonnées — une population n'ayant effectivement aucune raison de s'attendre à ce que T-Mobile conserve ses données.\n- Que les **violations par acteur isolé à l'échelle des télécoms sont opérationnellement réalisables** lorsque le périmètre est mal configuré. Binns n'a eu besoin d'aucune équipe ni d'aucun complice interne ; il a trouvé une porte ouverte et l'a franchie.\n- Que la **FCC est devenue un régulateur significatif de la cybersécurité télécoms**, le décret de consentement de 2024 marquant une escalade notable par rapport à la posture répressive antérieure de la FCC.",
+      "timeline": [
+        {
+          "date": "2021-07-19",
+          "event": "John Binns identifie un routeur GGSN (Gateway GPRS Support Node) exposé sur l'infrastructure de T-Mobile, accessible depuis l'Internet public sans authentification."
+        },
+        {
+          "date": "2021-07-19",
+          "event": "Binns pivote du GGSN vers les bases de données Oracle internes de T-Mobile et exfiltre des enregistrements clients sur environ 27 jours."
+        },
+        {
+          "date": "2021-08-13",
+          "event": "Des annonces apparaissent sur un forum criminel proposant 30 millions d'enregistrements clients de T-Mobile (incluant numéros de sécurité sociale, permis de conduire, IMEI) pour 6 BTC (~270 000 $)."
+        },
+        {
+          "date": "2021-08-15",
+          "event": "T-Mobile confirme publiquement la violation. Portée initiale : 47,8 millions d'enregistrements."
+        },
+        {
+          "date": "2021-08-26",
+          "event": "Binns accorde un entretien au Wall Street Journal s'identifiant par son nom et son lieu de résidence (Turquie), qualifiant la sécurité de T-Mobile de « lamentable »."
+        },
+        {
+          "date": "2021-08-27",
+          "event": "T-Mobile révise sa divulgation : 54,6 millions de personnes touchées au total. L'enquête se poursuit."
+        },
+        {
+          "date": "2021-09-13",
+          "event": "T-Mobile étend de nouveau : 76,6 millions de clients actuels, anciens et potentiels touchés."
+        },
+        {
+          "date": "2022-07-22",
+          "event": "Un règlement de recours collectif de 350 millions de dollars est approuvé à titre préliminaire."
+        },
+        {
+          "date": "2023-04-19",
+          "event": "T-Mobile US révèle une seconde violation distincte affectant 37 millions de clients postpayés via un abus d'API (janvier 2023)."
+        },
+        {
+          "date": "2024-09-30",
+          "event": "La FCC inflige à T-Mobile une amende de 15,75 millions de dollars et ordonne un investissement de 15,75 millions de dollars en cybersécurité, citant cet incident ainsi que des incidents T-Mobile ultérieurs."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2021-08-15T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:07.255Z",
+  "updatedAt": "2026-11-30T20:59:08.092Z"
 }

@@ -1,144 +1,62 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2014-00043",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2014-00043",
   "state": "published",
-  "lang": "en",
-  "title": "Home Depot POS breach",
-  "summary": "Attackers used a vendor's stolen credentials and custom point-of-sale malware to harvest about 56 million payment cards and 53 million email addresses from Home Depot's U.S. and Canadian self-checkout systems over five months — the largest retail card breach of its time.",
-  "dates": {
-    "disclosed": "2014-09-08",
-    "occurred": "2014-04-01",
-    "confirmed": "2014-09-09",
-    "published": "2014-09-08T12:00:00.000Z",
-    "updated": "2026-11-28T02:59:02.298Z"
+  "source": {
+    "key": "cb:home-depot-2014",
+    "hash": "7493326a0cb10faa3e5ce40d67c5418b4ee1832401ba370c817efaf726a9581d"
   },
-  "claim": null,
+  "disclosedOn": "2014-09-08",
+  "occurredOn": "2014-04-01",
+  "confirmedOn": "2014-09-09",
+  "claim": {
+    "victimResponse": "confirmed",
+    "responseOn": "2014-09-09",
+    "responseSource": "https://oag.ca.gov/privacy/databreach/list",
+    "checkedOn": "2026-11-28"
+  },
   "classification": {
-    "vector": "malware",
-    "impact": "unknown",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "unknown",
+    "vector": "malware",
     "responseStatus": "resolved"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 4.2,
-    "base": 4.2,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 3.8,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 2
-      },
-      {
-        "party": "organisations",
-        "kind": "PRO",
-        "severity": 1
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U",
-      "CO": "8"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:V/PS:2/OB:L/OS:1/SB:N/SS:0/H:P-PRI2+O-PRO1/AS:C/AC:U/CO:8"
-  },
-  "harm": {
-    "data": "exposed",
-    "sensitivity": "financial",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00132",
-    "name": "The Home Depot",
-    "slug": "the-home-depot",
-    "sectors": [
-      "retail"
-    ],
-    "naics": [
-      "44-45"
-    ],
-    "countries": [
-      "US",
-      "CA"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "US",
+    "CA"
+  ],
+  "tags": [
+    "malware",
+    "point-of-sale",
+    "blackpos",
+    "payment-cards",
+    "retail-breach"
+  ],
+  "figures": {
     "recordsAffected": 56000000,
     "peopleAffected": 56000000,
-    "countBasis": "stated",
-    "lossUsd": 179000000,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "lossUsd": 179000000
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:V/PS:2/OB:L/OS:1/SB:N/SS:0/H:P-PRI2+O-PRO1",
+  "victim": {
+    "name": "The Home Depot",
+    "hq": {
+      "lat": 33.8595,
+      "lng": -84.4544,
+      "city": "Atlanta, Georgia"
+    }
+  },
+  "parties": [
     {
-      "date": "2014-04",
-      "event": "Attackers use credentials stolen from a third-party vendor to enter Home Depot's network and deploy custom point-of-sale malware on self-checkout systems."
-    },
-    {
-      "date": "2014-04 / ",
-      "event": "Over roughly five months the malware scrapes payment-card data from terminals across U.S. and Canadian stores."
-    },
-    {
-      "date": "2014-09-02",
-      "event": "Security journalist Brian Krebs reports a likely breach after banks trace fraudulent charges to cards used at Home Depot."
-    },
-    {
-      "date": "2014-09-08",
-      "event": "Home Depot publicly confirms it is investigating a potential breach of its payment systems."
-    },
-    {
-      "date": "2014-09-18",
-      "event": "Home Depot confirms about 56 million payment cards were compromised and says the malware has been removed and enhanced encryption deployed."
-    },
-    {
-      "date": "2014-11",
-      "event": "Home Depot discloses that around 53 million customer email addresses were also stolen."
-    },
-    {
-      "date": "2020-11-24",
-      "event": "Home Depot agrees to a $17.5 million settlement with 46 states and the District of Columbia over the breach."
+      "role": "victim",
+      "ref": "ORG-00132",
+      "name": "The Home Depot"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "home-depot-2014"
+  },
   "references": [
     "https://krebsonsecurity.com/2014/09/home-depot-56m-cards-impacted-malware-contained/",
     "https://www.securityweek.com/home-depot-says-56-million-payment-cards-compromised-data-breach/",
@@ -146,18 +64,79 @@
     "https://www.texasattorneygeneral.gov/news/releases/ag-paxton-announces-175-million-settlement-home-depot-regarding-data-breach",
     "https://oag.ca.gov/privacy/databreach/list"
   ],
-  "crosswalk": {
-    "cyberbreaches": "home-depot-2014"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Home Depot POS breach",
+      "summary": "Attackers used a vendor's stolen credentials and custom point-of-sale malware to harvest about 56 million payment cards and 53 million email addresses from Home Depot's U.S. and Canadian self-checkout systems over five months — the largest retail card breach of its time.",
+      "body": "On **8 September 2014**, **The Home Depot** confirmed it was investigating a breach of its payment systems. By **18 September** the home-improvement retailer disclosed that about **56 million payment cards** had been compromised across its U.S. and Canadian stores — the **largest retail card breach of its time**, surpassing the 2013 Target intrusion and the 2005 TJX breach.\n\n## What happened\n\nThe attackers gained their initial foothold using **login credentials stolen from a third-party vendor**. From that beachhead they moved into Home Depot's corporate network and ultimately onto the **self-checkout point-of-sale (POS) systems**, which were less directly supervised than staffed registers.\n\nOn those terminals the intruders installed **custom point-of-sale malware** — widely reported as a variant of the **BlackPOS / FrameworkPOS** family — designed to scrape unencrypted payment-card data from device memory at the moment a card was swiped. The malware operated from approximately **April through September 2014**, roughly five months, before it was detected.\n\n## What was exposed\n\n- About **56 million unique payment cards** (track data harvested at the POS).\n- Around **53 million customer email addresses**, disclosed later in 2014.\n\nBecause the malware captured card data in memory before encryption, even cards processed through ostensibly secure terminals were exposed.\n\n## Impact\n\nThe breach cost Home Depot an estimated **$179 million** in settlements and related expenses, including:\n\n- A **$134.5 million** settlement with payment-card networks and issuing banks for fraud and card-reissuance costs, plus additional payments to credit unions.\n- A consumer class-action settlement and identity-protection services.\n- A **$17.5 million multistate settlement** in November 2020 with 46 U.S. states and the District of Columbia.\n\nIn response, Home Depot accelerated deployment of **point-to-point encryption** (using Voltage Security) across U.S. stores and adopted EMV chip-card terminals.\n\n## Why it matters\n\nHome Depot, coming less than a year after the **Target breach**, hammered home two lessons for retail security. First, **third-party vendor access is a primary attack path** — the same vector that compromised Target — and must be tightly segmented and monitored. Second, **POS systems that handle card data in unencrypted memory are inherently exposed**; the incident accelerated the U.S. retail industry's shift to **point-to-point encryption and EMV chip cards**, which scramble card data end-to-end and render scraped magnetic-stripe data far less useful to fraudsters.",
+      "timeline": [
+        {
+          "date": "2014-04",
+          "event": "Attackers use credentials stolen from a third-party vendor to enter Home Depot's network and deploy custom point-of-sale malware on self-checkout systems."
+        },
+        {
+          "date": "2014-04 / ",
+          "event": "Over roughly five months the malware scrapes payment-card data from terminals across U.S. and Canadian stores."
+        },
+        {
+          "date": "2014-09-02",
+          "event": "Security journalist Brian Krebs reports a likely breach after banks trace fraudulent charges to cards used at Home Depot."
+        },
+        {
+          "date": "2014-09-08",
+          "event": "Home Depot publicly confirms it is investigating a potential breach of its payment systems."
+        },
+        {
+          "date": "2014-09-18",
+          "event": "Home Depot confirms about 56 million payment cards were compromised and says the malware has been removed and enhanced encryption deployed."
+        },
+        {
+          "date": "2014-11",
+          "event": "Home Depot discloses that around 53 million customer email addresses were also stolen."
+        },
+        {
+          "date": "2020-11-24",
+          "event": "Home Depot agrees to a $17.5 million settlement with 46 states and the District of Columbia over the breach."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Compromission des points de vente Home Depot",
+      "summary": "Les attaquants ont utilisé les identifiants volés d'un prestataire et un logiciel malveillant sur mesure pour points de vente afin de collecter environ 56 millions de cartes de paiement et 53 millions d'adresses e-mail sur les caisses automatiques américaines et canadiennes de Home Depot pendant cinq mois — la plus grande compromission de cartes du secteur de la distribution de son époque.",
+      "body": "Le **8 septembre 2014**, **The Home Depot** a confirmé enquêter sur une compromission de ses systèmes de paiement. Le **18 septembre**, le distributeur de bricolage a révélé qu'environ **56 millions de cartes de paiement** avaient été compromises dans ses magasins américains et canadiens — la **plus grande compromission de cartes du secteur de la distribution de son époque**, dépassant l'intrusion de Target en 2013 et celle de TJX en 2005.\n\n## Ce qui s'est passé\n\nLes attaquants ont pris pied initialement à l'aide d'**identifiants de connexion volés à un prestataire tiers**. Depuis cette tête de pont, ils se sont introduits dans le réseau d'entreprise de Home Depot, puis ont atteint les **systèmes de points de vente des caisses automatiques**, moins directement surveillées que les caisses tenues par du personnel.\n\nSur ces terminaux, les intrus ont installé un **logiciel malveillant sur mesure pour points de vente** — largement décrit comme une variante de la famille **BlackPOS / FrameworkPOS** — conçu pour extraire les données de cartes de paiement non chiffrées de la mémoire de l'appareil au moment où la carte était lue. Le logiciel a opéré d'environ **avril à septembre 2014**, soit près de cinq mois, avant d'être détecté.\n\n## Ce qui a été exposé\n\n- Environ **56 millions de cartes de paiement uniques** (données de piste collectées au point de vente).\n- Environ **53 millions d'adresses e-mail de clients**, révélées plus tard en 2014.\n\nComme le logiciel malveillant capturait les données de carte en mémoire avant leur chiffrement, même les cartes traitées par des terminaux censés être sécurisés ont été exposées.\n\n## Impact\n\nLa compromission a coûté à Home Depot environ **179 millions de dollars** en règlements et frais connexes, dont :\n\n- Un règlement de **134,5 millions de dollars** avec les réseaux de cartes de paiement et les banques émettrices au titre des fraudes et des coûts de réémission des cartes, ainsi que des versements supplémentaires aux coopératives de crédit.\n- Un règlement d'action collective de consommateurs et des services de protection contre l'usurpation d'identité.\n- Un **règlement multi-États de 17,5 millions de dollars** en novembre 2020 avec 46 États américains et le district de Columbia.\n\nEn réponse, Home Depot a accéléré le déploiement du **chiffrement de point à point** (avec Voltage Security) dans ses magasins américains et a adopté des terminaux à carte à puce EMV.\n\n## Pourquoi c'est important\n\nHome Depot, survenant moins d'un an après la **compromission de Target**, a martelé deux leçons pour la sécurité du commerce de détail. Premièrement, **l'accès des prestataires tiers est une voie d'attaque majeure** — le même vecteur que celui ayant compromis Target — et doit être strictement segmenté et surveillé. Deuxièmement, **les systèmes de points de vente qui traitent les données de carte en mémoire non chiffrée sont intrinsèquement exposés** ; l'incident a accéléré la transition du secteur américain de la distribution vers le **chiffrement de point à point et les cartes à puce EMV**, qui chiffrent les données de carte de bout en bout et rendent les données de piste magnétique collectées bien moins exploitables par les fraudeurs.",
+      "timeline": [
+        {
+          "date": "2014-04",
+          "event": "Les attaquants utilisent des identifiants volés à un prestataire tiers pour entrer dans le réseau de Home Depot et déployer un logiciel malveillant sur mesure sur les caisses automatiques."
+        },
+        {
+          "date": "2014-04 / ",
+          "event": "Pendant environ cinq mois, le logiciel malveillant collecte les données de cartes de paiement sur les terminaux des magasins américains et canadiens."
+        },
+        {
+          "date": "2014-09-02",
+          "event": "Le journaliste spécialisé Brian Krebs signale une probable compromission après que des banques ont relié des fraudes à des cartes utilisées chez Home Depot."
+        },
+        {
+          "date": "2014-09-08",
+          "event": "Home Depot confirme publiquement enquêter sur une possible compromission de ses systèmes de paiement."
+        },
+        {
+          "date": "2014-09-18",
+          "event": "Home Depot confirme qu'environ 56 millions de cartes de paiement ont été compromises et indique que le logiciel malveillant a été supprimé et un chiffrement renforcé déployé."
+        },
+        {
+          "date": "2014-11",
+          "event": "Home Depot révèle qu'environ 53 millions d'adresses e-mail de clients ont également été dérobées."
+        },
+        {
+          "date": "2020-11-24",
+          "event": "Home Depot accepte un règlement de 17,5 millions de dollars avec 46 États et le district de Columbia au sujet de la compromission."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2014-09-08T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:25:55.638Z",
+  "updatedAt": "2026-11-28T02:59:02.298Z"
 }

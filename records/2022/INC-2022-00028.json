@@ -1,207 +1,175 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2022-00028",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2022-00028",
   "state": "published",
-  "lang": "en",
-  "title": "Conti ransomware attack on the Government of Costa Rica",
-  "summary": "Conti encrypted 27 Costa Rican government institutions including the Ministry of Finance, paralyzing tax collection and customs for months. President Chaves declared a national emergency — the first cyber-incident state of emergency in history.",
-  "dates": {
-    "disclosed": "2022-04-17",
-    "occurred": "2022-04-11",
-    "confirmed": null,
-    "published": "2022-04-17T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:10.686Z"
+  "source": {
+    "key": "cb:conti-costa-rica-2022",
+    "hash": "73dcc165875adaf990288e4d054717bb5e93ca21dac6338e70c7916741a1de9e"
   },
-  "claim": null,
+  "disclosedOn": "2022-04-17",
+  "occurredOn": "2022-04-11",
   "classification": {
-    "vector": "unknown",
+    "confidence": "confirmed",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "confirmed",
-    "actorType": "criminal",
-    "responseStatus": "contained"
+    "responseStatus": "contained",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 8.8,
-    "base": 8.8,
-    "level": "high",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 4.2,
-      "society": 8
-    },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 3
-      },
-      {
-        "party": "society",
-        "kind": "FUN",
-        "severity": 4
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U",
-      "CO": "8"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:H/OS:3/SB:H/SS:4/H:O-FUN3+S-FUN4/AS:C/AC:U/CO:8"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00853",
-    "name": "Government of Costa Rica",
-    "slug": "government-of-costa-rica",
-    "sectors": [
-      "public-administration"
-    ],
-    "naics": [
-      "92"
-    ],
-    "countries": [
-      "CR"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00100",
-      "name": "Conti",
-      "slug": "conti"
-    },
-    {
-      "id": "ACT-00101",
-      "name": "WIZARD SPIDER",
-      "slug": "wizard-spider",
-      "aliases": [
-        "TEMP.MixMaster",
-        "GOLD BLACKBURN",
-        "FIN12",
-        "Periwinkle Tempest",
-        "DEV-0193",
-        "Storm-0193",
-        "Trickbot LLC",
-        "UNC2053",
-        "Pistachio Tempest",
-        "DEV-0237",
-        "Storm-0230"
-      ],
-      "externalIds": {
-        "misp": "bdf4fe4f-af8a-495f-a719-cf175cecda1f",
-        "mitre": "G0102",
-        "malpedia": "WIZARD SPIDER"
-      }
-    }
+  "sectors": [
+    "public-administration"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [
-    {
-      "name": "Atlassian Confluence Server/Data Center",
-      "slug": "atlassian-confluence-server-data-center"
-    }
+  "countries": [
+    "CR"
   ],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
+  "tags": [
+    "ransomware",
+    "conti",
+    "costa-rica",
+    "government",
+    "national-emergency"
+  ],
+  "figures": {
     "lossUsd": 130000000,
     "ransomDemandedUsd": 20000000,
-    "ransomPaidUsd": null,
     "downtimeHours": 4320
   },
-  "vulnerabilities": [
-    "CVE-2022-26134"
+  "rated": "PB:U/PS:U/OB:H/OS:3/SB:H/SS:4/H:O-FUN3+S-FUN4",
+  "victim": {
+    "name": "Government of Costa Rica",
+    "hq": {
+      "lat": 9.9281,
+      "lng": -84.0907,
+      "city": "San José, Costa Rica"
+    }
+  },
+  "actorNames": [
+    "Conti",
+    "WIZARD SPIDER"
   ],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "parties": [
     {
-      "date": "2022-04-11",
-      "event": "Conti operators establish initial access in the Costa Rican Ministry of Finance network via stolen VPN credentials. The credentials had no MFA."
+      "role": "victim",
+      "ref": "ORG-00853",
+      "name": "Government of Costa Rica"
     },
     {
-      "date": "2022-04-17",
-      "event": "Conti detonates ransomware across Ministry of Finance systems. Tax collection, customs processing, treasury operations halted."
+      "role": "actor",
+      "ref": "ACT-00100",
+      "name": "Conti"
     },
     {
-      "date": "2022-04-18",
-      "event": "Conti publishes the Ministry of Finance on its leak site. Initial ransom demand: $10M."
+      "role": "actor",
+      "ref": "ACT-00101",
+      "name": "WIZARD SPIDER"
     },
     {
-      "date": "2022-04 / ",
-      "event": "Attack spreads to 26 additional Costa Rican government institutions including Social Security (CCSS), Ministry of Science, the Costa Rican Institute of Meteorology, and multiple ministries."
-    },
-    {
-      "date": "2022-05-08",
-      "event": "Newly inaugurated President Rodrigo Chaves declares a national emergency in response to the cyberattack — the first cyber-incident state of emergency by any government in history."
-    },
-    {
-      "date": "2022-05-11",
-      "event": "Conti raises ransom demand to $20M and threatens to overthrow the government via further attacks."
-    },
-    {
-      "date": "2022-05-19",
-      "event": "Conti formally announces its shutdown, with infrastructure going offline. The Costa Rica attack is widely understood as a final reputational play before brand retirement, possibly in response to the Conti Leaks (February 2022) that had identified personnel."
-    },
-    {
-      "date": "2022-05-31",
-      "event": "A second wave of attacks against the Costa Rican Social Security Fund (CCSS) is carried out — this time by Hive ransomware (a Conti spinoff)."
-    },
-    {
-      "date": "2022-09-30",
-      "event": "Costa Rica gradually restores most affected systems over several months. Tax collection backlog clears by Q4 2022; some lower-priority systems remain offline into 2023."
+      "role": "exploited-product",
+      "ref": "product/atlassian-confluence-server-data-center",
+      "name": "Atlassian Confluence Server/Data Center",
+      "enriched": true
     }
   ],
+  "cves": [
+    {
+      "id": "CVE-2022-26134"
+    }
+  ],
+  "crosswalk": {
+    "cyberbreaches": "conti-costa-rica-2022"
+  },
   "references": [
     "https://www.presidencia.go.cr/comunicados/2022/05/declaratoria-de-emergencia-nacional-por-ataque-cibernetico/",
     "https://www.bleepingcomputer.com/news/security/conti-ransomware-shuts-down-operation-rebrands-into-smaller-units/",
     "https://home.treasury.gov/news/press-releases/jy0840"
   ],
-  "crosswalk": {
-    "cyberbreaches": "conti-costa-rica-2022"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "Conti ransomware attack on the Government of Costa Rica",
+      "summary": "Conti encrypted 27 Costa Rican government institutions including the Ministry of Finance, paralyzing tax collection and customs for months. President Chaves declared a national emergency — the first cyber-incident state of emergency in history.",
+      "body": "On **17 April 2022**, the **Conti** ransomware operation deployed its encryptor across the Costa Rican **Ministry of Finance**, paralysing tax collection and customs processing for the country. Over the following weeks, the attack spread to **27 government institutions in total**. On **8 May 2022**, newly inaugurated President **Rodrigo Chaves** declared a **national emergency** — the first such state of emergency in any country in response to a cyber incident.\n\nThe Costa Rica attack is widely interpreted as **Conti's reputational closing play** before its operational retirement. It is also the most-cited reference case for **ransomware-as-state-coercion** outside of the explicitly nation-state operations.\n\n## What happened\n\nThe intrusion began with **stolen VPN credentials** for the Costa Rican Ministry of Finance. The credentials lacked multi-factor authentication. Conti operators:\n\n- Entered via the VPN on or around **11 April 2022**.\n- Spent six days establishing persistence, harvesting credentials, and mapping the Ministry's environment.\n- On **17 April**, detonated ransomware across critical Ministry systems.\n\nTax collection, customs processing, and treasury operations halted simultaneously. Costa Rica's customs at the country's largest port — through which the bulk of its exports flow — could not process paperwork, halting export shipments.\n\nOver the following month, Conti pivoted from the Ministry of Finance to **26 additional government institutions**, including:\n\n- **CCSS (Caja Costarricense de Seguro Social)** — the national social security and healthcare system\n- **Ministry of Science, Innovation, Technology and Telecommunications**\n- **Costa Rican Institute of Meteorology** (national weather service)\n- **Ministry of Labour and Social Security**\n- **Multiple municipal governments**\n\n## The national emergency\n\nOn **8 May 2022**, President Chaves — just one day into his term — declared a national emergency citing the cyberattack. The declaration:\n\n- Provided legal authority for emergency response procurement.\n- Authorised the use of military-procurement contracts for technology and incident-response services.\n- Was the **first state of emergency in any country in response to a cyber incident**.\n\nThe declaration was also a political message: Costa Rica positioned itself as a victim of state-aligned cybercrime requiring international solidarity.\n\n## The \"overthrow\" rhetoric\n\nConti's communications escalated unusually in the days after the emergency declaration. On **11 May**, the operation publicly:\n\n- Raised the ransom demand to **$20 million**.\n- Threatened **further attacks against Costa Rican infrastructure**.\n- Suggested in posts to its leak site that the operation could \"**overthrow**\" the Costa Rican government via continued attacks.\n\nThe rhetoric was unprecedented for a ransomware operation — overtly political rather than transactional. The Costa Rican government's response was to **publicly refuse to pay** and engage international cyber-assistance from the U.S., Spain, and Israel.\n\n## Why Conti retired\n\nOn **19 May 2022**, just over a month after the initial Ministry of Finance attack, Conti **formally announced its shutdown**. The operation's infrastructure went offline; the leak site stopped publishing new victims.\n\nThe closing-curtain interpretation is widely accepted in the threat-intel community:\n\n- The **Conti Leaks of February 2022** had exposed 170,000 internal Jabber messages, source code, and operational documents, with [Vitaly Kovalev (\"Stern\")](/en/attacker/vitaly-kovalev) identified as the CEO-equivalent.\n- The **Conti brand was reputationally compromised** to the point where most affiliates were already migrating to other operations.\n- The **Costa Rica attack** functioned as a final, high-visibility operation — possibly to satisfy outstanding affiliate revenue commitments, possibly as a parting reputational statement, possibly to provide cover for the dispersion of Conti personnel into successor operations (**Black Basta**, **BlackCat/ALPHV**, **Hive**, **Royal**).\n\nThe successor operations — particularly **Black Basta** — are widely understood to be **operationally continuous with Conti**, sharing engineering and management lineage even as the brand changed.\n\n## Impact\n\n- **27 Costa Rican government institutions** affected.\n- **Tax collection and customs disrupted** for weeks; full operational recovery took approximately six months.\n- **Estimated direct cost** to Costa Rica: ~$130M including remediation, lost revenue, and emergency procurement.\n- **CCSS subsequently attacked again** by Hive (a Conti spinoff) on **31 May 2022**, demonstrating the operational continuity of personnel even after the Conti brand retirement.\n\n## Why it matters\n\nConti / Costa Rica is the **canonical case for ransomware-as-state-coercion** against a national government. It established:\n\n- That **smaller-state government infrastructure** is operationally targetable by criminal ransomware operations, with the political consequences proportionally larger than for larger states.\n- That a **national state of emergency** is a viable legal-political response to a major cyber incident — providing procurement authority and political messaging in a single instrument.\n- That **rhetorical escalation** (\"overthrow\") from a ransomware operation crosses an implicit line that the broader criminal community considered problematic. The Conti retirement immediately following Costa Rica is widely understood as partly a reaction to the political heat the rhetoric attracted.\n- That **brand retirement does not mean operational retirement**. The same personnel, tooling, and tactics reappeared under new brands within weeks. The framework of analyzing \"ransomware operations\" rather than \"ransomware brands\" became the threat-intel community's response to Conti / successor continuity.",
+      "timeline": [
+        {
+          "date": "2022-04-11",
+          "event": "Conti operators establish initial access in the Costa Rican Ministry of Finance network via stolen VPN credentials. The credentials had no MFA."
+        },
+        {
+          "date": "2022-04-17",
+          "event": "Conti detonates ransomware across Ministry of Finance systems. Tax collection, customs processing, treasury operations halted."
+        },
+        {
+          "date": "2022-04-18",
+          "event": "Conti publishes the Ministry of Finance on its leak site. Initial ransom demand: $10M."
+        },
+        {
+          "date": "2022-04 / ",
+          "event": "Attack spreads to 26 additional Costa Rican government institutions including Social Security (CCSS), Ministry of Science, the Costa Rican Institute of Meteorology, and multiple ministries."
+        },
+        {
+          "date": "2022-05-08",
+          "event": "Newly inaugurated President Rodrigo Chaves declares a national emergency in response to the cyberattack — the first cyber-incident state of emergency by any government in history."
+        },
+        {
+          "date": "2022-05-11",
+          "event": "Conti raises ransom demand to $20M and threatens to overthrow the government via further attacks."
+        },
+        {
+          "date": "2022-05-19",
+          "event": "Conti formally announces its shutdown, with infrastructure going offline. The Costa Rica attack is widely understood as a final reputational play before brand retirement, possibly in response to the Conti Leaks (February 2022) that had identified personnel."
+        },
+        {
+          "date": "2022-05-31",
+          "event": "A second wave of attacks against the Costa Rican Social Security Fund (CCSS) is carried out — this time by Hive ransomware (a Conti spinoff)."
+        },
+        {
+          "date": "2022-09-30",
+          "event": "Costa Rica gradually restores most affected systems over several months. Tax collection backlog clears by Q4 2022; some lower-priority systems remain offline into 2023."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel Conti contre le gouvernement du Costa Rica",
+      "summary": "Conti a chiffré 27 institutions gouvernementales costaricaines, dont le ministère des Finances, paralysant la collecte des impôts et les douanes pendant des mois. Le président Chaves a déclaré l'état d'urgence national — le premier état d'urgence de l'histoire dû à un cyberincident.",
+      "body": "Le **17 avril 2022**, l'opération de rançongiciel **Conti** a déployé son outil de chiffrement à travers le **ministère des Finances** costaricain, paralysant la collecte des impôts et le traitement des douanes du pays. Au cours des semaines suivantes, l'attaque s'est étendue à **27 institutions gouvernementales au total**. Le **8 mai 2022**, le président fraîchement investi **Rodrigo Chaves** a déclaré l'**état d'urgence national** — le premier état d'urgence de ce type dans un pays en réponse à un cyberincident.\n\nL'attaque contre le Costa Rica est largement interprétée comme le **coup de clôture réputationnel de Conti** avant son retrait opérationnel. C'est aussi le cas de référence le plus cité de **rançongiciel comme coercition étatique** en dehors des opérations explicitement étatiques.\n\n## Ce qui s'est passé\n\nL'intrusion a commencé par des **identifiants VPN volés** pour le ministère des Finances costaricain. Les identifiants ne disposaient pas d'authentification multifacteur. Les opérateurs de Conti ont :\n\n- Pénétré via le VPN aux alentours du **11 avril 2022**.\n- Passé six jours à établir une persistance, à récupérer des identifiants et à cartographier l'environnement du ministère.\n- Le **17 avril**, déclenché le rançongiciel à travers les systèmes critiques du ministère.\n\nLa collecte des impôts, le traitement des douanes et les opérations du Trésor se sont arrêtés simultanément. Les douanes du Costa Rica au plus grand port du pays — par lequel transite l'essentiel de ses exportations — ne pouvaient plus traiter les formalités, bloquant les expéditions à l'export.\n\nAu cours du mois suivant, Conti est passé du ministère des Finances à **26 institutions gouvernementales supplémentaires**, dont :\n\n- **La CCSS (Caja Costarricense de Seguro Social)** — le système national de sécurité sociale et de santé\n- **Le ministère des Sciences, de l'Innovation, de la Technologie et des Télécommunications**\n- **L'Institut météorologique du Costa Rica** (service météorologique national)\n- **Le ministère du Travail et de la Sécurité sociale**\n- **Plusieurs gouvernements municipaux**\n\n## L'état d'urgence national\n\nLe **8 mai 2022**, le président Chaves — un seul jour après son entrée en fonction — a déclaré l'état d'urgence national en invoquant la cyberattaque. La déclaration :\n\n- A conféré une autorité légale pour les marchés de réponse d'urgence.\n- A autorisé le recours à des contrats de marchés militaires pour des services de technologie et de réponse à incident.\n- A été le **premier état d'urgence dans un pays en réponse à un cyberincident**.\n\nLa déclaration était aussi un message politique : le Costa Rica s'est positionné comme la victime d'une cybercriminalité alignée sur un État, nécessitant une solidarité internationale.\n\n## La rhétorique du « renversement »\n\nLes communications de Conti ont connu une escalade inhabituelle dans les jours qui ont suivi la déclaration d'état d'urgence. Le **11 mai**, l'opération a publiquement :\n\n- Porté la demande de rançon à **20 millions de dollars**.\n- Menacé de **nouvelles attaques contre l'infrastructure costaricaine**.\n- Suggéré dans des publications sur son site de fuite que l'opération pourrait « **renverser** » le gouvernement costaricain par des attaques continues.\n\nLa rhétorique était sans précédent pour une opération de rançongiciel — ouvertement politique plutôt que transactionnelle. La réponse du gouvernement costaricain a consisté à **refuser publiquement de payer** et à solliciter une cyber-assistance internationale des États-Unis, de l'Espagne et d'Israël.\n\n## Pourquoi Conti s'est retiré\n\nLe **19 mai 2022**, un peu plus d'un mois après l'attaque initiale contre le ministère des Finances, Conti a **annoncé formellement sa fermeture**. L'infrastructure de l'opération est passée hors ligne ; le site de fuite a cessé de publier de nouvelles victimes.\n\nL'interprétation du baisser de rideau est largement admise dans la communauté du renseignement sur les menaces :\n\n- Les **Conti Leaks de février 2022** avaient exposé 170 000 messages Jabber internes, du code source et des documents opérationnels, avec [Vitaly Kovalev (« Stern »)](/fr/attacker/vitaly-kovalev) identifié comme l'équivalent du PDG.\n- La **marque Conti était compromise sur le plan réputationnel** au point que la plupart des affiliés migraient déjà vers d'autres opérations.\n- L'**attaque contre le Costa Rica** a fonctionné comme une opération finale très visible — possiblement pour satisfaire des engagements de revenus encore dus à des affiliés, possiblement comme déclaration réputationnelle d'adieu, possiblement pour couvrir la dispersion du personnel de Conti dans des opérations successeurs (**Black Basta**, **BlackCat/ALPHV**, **Hive**, **Royal**).\n\nLes opérations successeurs — en particulier **Black Basta** — sont largement comprises comme étant **opérationnellement continues avec Conti**, partageant la lignée d'ingénierie et de gestion même après le changement de marque.\n\n## Impact\n\n- **27 institutions gouvernementales costaricaines** affectées.\n- **Collecte des impôts et douanes perturbées** pendant des semaines ; le rétablissement opérationnel complet a pris environ six mois.\n- **Coût direct estimé** pour le Costa Rica : ~130 M$ incluant la remédiation, les pertes de recettes et les marchés d'urgence.\n- **La CCSS a été de nouveau attaquée** par Hive (un dérivé de Conti) le **31 mai 2022**, démontrant la continuité opérationnelle du personnel même après le retrait de la marque Conti.\n\n## Pourquoi c'est important\n\nConti / Costa Rica est le **cas canonique du rançongiciel comme coercition étatique** contre un gouvernement national. Il a établi :\n\n- Que l'**infrastructure gouvernementale d'un petit État** est opérationnellement ciblable par des opérations criminelles de rançongiciel, avec des conséquences politiques proportionnellement plus importantes que pour les États plus grands.\n- Qu'un **état d'urgence national** est une réponse juridico-politique viable à un cyberincident majeur — conférant à la fois autorité de marchés publics et message politique dans un seul instrument.\n- Que l'**escalade rhétorique** (« renversement ») d'une opération de rançongiciel franchit une ligne implicite que la communauté criminelle plus large a jugée problématique. Le retrait de Conti immédiatement après le Costa Rica est largement compris comme étant en partie une réaction à la pression politique attirée par cette rhétorique.\n- Que le **retrait d'une marque ne signifie pas le retrait opérationnel**. Le même personnel, les mêmes outils et les mêmes tactiques sont réapparus sous de nouvelles marques en quelques semaines. Le cadre consistant à analyser les « opérations de rançongiciel » plutôt que les « marques de rançongiciel » est devenu la réponse de la communauté du renseignement sur les menaces à la continuité Conti / successeurs.",
+      "timeline": [
+        {
+          "date": "2022-04-11",
+          "event": "Les opérateurs de Conti établissent un accès initial dans le réseau du ministère des Finances costaricain via des identifiants VPN volés. Les identifiants ne disposaient d'aucune authentification multifacteur."
+        },
+        {
+          "date": "2022-04-17",
+          "event": "Conti déclenche le rançongiciel à travers les systèmes du ministère des Finances. La collecte des impôts, le traitement des douanes et les opérations du Trésor sont à l'arrêt."
+        },
+        {
+          "date": "2022-04-18",
+          "event": "Conti publie le ministère des Finances sur son site de fuite. Demande de rançon initiale : 10 M$."
+        },
+        {
+          "date": "2022-04 / ",
+          "event": "L'attaque s'étend à 26 institutions gouvernementales costaricaines supplémentaires, dont la Sécurité sociale (CCSS), le ministère des Sciences, l'Institut météorologique du Costa Rica et plusieurs ministères."
+        },
+        {
+          "date": "2022-05-08",
+          "event": "Le président fraîchement investi Rodrigo Chaves déclare l'état d'urgence national en réponse à la cyberattaque — le premier état d'urgence dû à un cyberincident décrété par un gouvernement dans l'histoire."
+        },
+        {
+          "date": "2022-05-11",
+          "event": "Conti porte la demande de rançon à 20 M$ et menace de renverser le gouvernement par de nouvelles attaques."
+        },
+        {
+          "date": "2022-05-19",
+          "event": "Conti annonce formellement sa fermeture, son infrastructure passant hors ligne. L'attaque contre le Costa Rica est largement comprise comme un dernier coup réputationnel avant le retrait de la marque, possiblement en réaction aux Conti Leaks (février 2022) qui avaient identifié des membres du personnel."
+        },
+        {
+          "date": "2022-05-31",
+          "event": "Une deuxième vague d'attaques contre la Caisse de Sécurité sociale costaricaine (CCSS) est menée — cette fois par le rançongiciel Hive (un dérivé de Conti)."
+        },
+        {
+          "date": "2022-09-30",
+          "event": "Le Costa Rica rétablit progressivement la plupart des systèmes affectés sur plusieurs mois. Le retard de la collecte des impôts est résorbé au T4 2022 ; certains systèmes de moindre priorité restent hors ligne jusqu'en 2023."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2022-04-17T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:08.706Z",
+  "updatedAt": "2026-11-30T20:59:10.686Z"
 }

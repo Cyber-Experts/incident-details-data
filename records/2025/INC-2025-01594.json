@@ -1,144 +1,77 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2025-01594",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2025-01594",
   "state": "published",
-  "lang": "en",
-  "title": "Leak at La Rochelle (via Synbird)",
-  "summary": "Personal data of 394 La Rochelle residents who booked civil-status appointments was exposed after an attacker exploited a flaw in Synbird, the town hall's third-party appointment-scheduling provider, which serves roughly 1,300 French communes.",
-  "dates": {
-    "disclosed": "2025-11-27",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2025-11-27T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:31.930Z"
+  "source": {
+    "key": "cb:la-rochelle-2025-11-27-blf",
+    "hash": "f244a456cbcc4c3a1e131bd823357e0c366168692d9e6c8f9b89ef1023f6f785"
   },
-  "claim": null,
+  "eventKey": "chain:synbird-2025-11-18-blf",
+  "disclosedOn": "2025-11-27",
   "classification": {
-    "vector": "supply-chain",
+    "confidence": "reported",
     "impact": "data-theft",
-    "motive": "unknown",
+    "vector": "supply-chain",
+    "responseStatus": "contained",
     "causes": [
       "ICE-401"
-    ],
-    "confidence": "reported",
-    "actorType": "unknown",
-    "responseStatus": "contained"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.1,
-    "base": 1.2,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "O",
-      "SP": "C"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:L/PS:1/OB:L/OS:U/SB:U/SS:U/H:P-PRI1/AS:R/AC:O/SP:C"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "basic",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "figures": {
+    "recordsAffected": 394
   },
   "victim": {
-    "id": "ORG-02717",
     "name": "La Rochelle",
-    "slug": "la-rochelle",
-    "sectors": [
-      "public-administration"
-    ],
-    "naics": [
-      "92"
-    ],
-    "countries": [
-      "FR"
-    ],
-    "sameEvent": [
-      "INC-2025-01576"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 46.1597,
+      "lng": -1.1516,
+      "city": "La Rochelle, Charente-Maritime"
+    }
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [
+  "parties": [
     {
-      "id": "ORG-02700",
+      "role": "victim",
+      "ref": "ORG-02717",
+      "name": "La Rochelle"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-02700",
       "name": "Synbird",
-      "slug": "synbird",
-      "externalIds": {
-        "wikidata": "Q126710550"
-      }
+      "enriched": true
     }
   ],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [
-      "INC-2025-01576"
-    ],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2025-01576",
+      "createdAt": "2026-11-28T01:46:06.762Z"
+    }
+  ],
+  "crosswalk": {
+    "cyberbreaches": "la-rochelle-2025-11-27-blf"
   },
-  "impact": {
-    "recordsAffected": 394,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [],
   "references": [
     "https://www.sudouest.fr/charente-maritime/la-rochelle/fuite-de-donnees-chez-synbird-la-rochelle-touchee-comme-1-300-communes-de-france-26875312.php",
     "https://inf-info.fr/la-rochelle-la-mairie-porte-plainte-apres-une-fuite-de-donnees-concernant-plusieurs-centaines-dusagers/",
     "https://www.banquedesterritoires.fr/fuite-de-donnees-dans-1300-communes-les-prestataires-en-cause"
   ],
-  "crosswalk": {
-    "cyberbreaches": "la-rochelle-2025-11-27-blf"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Leak at La Rochelle (via Synbird)",
+      "summary": "Personal data of 394 La Rochelle residents who booked civil-status appointments was exposed after an attacker exploited a flaw in Synbird, the town hall's third-party appointment-scheduling provider, which serves roughly 1,300 French communes."
+    },
+    "fr": {
+      "title": "Fuite chez La Rochelle (via Synbird)",
+      "summary": "Les données personnelles de 394 Rochelais ayant pris un rendez-vous d'état civil ont été exposées après l'exploitation d'une faille chez Synbird, le prestataire de prise de rendez-vous de la mairie, qui dessert environ 1 300 communes françaises."
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2025-11-27T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:00.853Z",
+  "updatedAt": "2026-11-30T21:00:31.930Z"
 }

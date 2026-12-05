@@ -1,171 +1,75 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2023-07114",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2023-07114",
   "state": "published",
-  "lang": "en",
-  "title": "ING Deutschland: account-switching customers' names and account numbers taken at service provider Majorel",
-  "summary": "ING said it was aware of a cyberattack on a service provider, Majorel, whose MOVEit Transfer system handled account-switching requests; the data seen by the attackers included customers' names and account numbers. ING first put the number of affected customers in the low four digits, then in September 2023 said it had risen to the low five digits (at least 10,000). ING said its own IT systems were never affected.",
-  "dates": {
-    "disclosed": "2023-07-11",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2026-12-02T18:45:49.730Z",
-    "updated": "2026-12-02T18:45:49.731Z"
+  "indexable": true,
+  "source": {
+    "key": "id:2023-07-11-ing-deutschland",
+    "hash": "7dee195a4c89d3b79fa324fc6af3d8549538060c87bdc6a133b81286f871cf28"
   },
-  "claim": null,
+  "eventKey": "moveit-2023",
+  "disclosedOn": "2023-07-11",
   "classification": {
-    "vector": "supply-chain",
+    "confidence": "confirmed",
     "impact": "data-theft",
+    "vector": "supply-chain",
     "motive": "financial",
+    "actorType": "criminal",
     "causes": [
       "ICE-401"
-    ],
-    "confidence": "confirmed",
-    "actorType": "criminal",
-    "responseStatus": "unknown"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2.7,
-    "base": 2.7,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 2.3,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 2
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "O",
-      "SP": "C"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:M/PS:2/OB:L/OS:U/SB:U/SS:U/H:P-PRI2/AS:C/AC:O/SP:C"
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "DE"
+  ],
+  "figures": {
+    "peopleAffected": 10000
   },
   "harm": {
     "data": "stolen",
-    "sensitivity": "financial",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
+    "sensitivity": "financial"
   },
   "victim": {
-    "id": "ORG-48240",
-    "name": "ING Deutschland",
-    "slug": "ing-deutschland",
-    "sectors": [
-      "finance"
-    ],
-    "naics": [
-      "52"
-    ],
-    "countries": [
-      "DE"
-    ],
-    "sameEvent": [
-      "INC-2023-00039",
-      "INC-2023-07092",
-      "INC-2023-07093",
-      "INC-2023-07094",
-      "INC-2023-07095",
-      "INC-2023-07096",
-      "INC-2023-07097",
-      "INC-2023-07098",
-      "INC-2023-07099",
-      "INC-2023-07100",
-      "INC-2023-07101",
-      "INC-2023-07102",
-      "INC-2023-07103",
-      "INC-2023-07104",
-      "INC-2023-07105",
-      "INC-2023-07106",
-      "INC-2023-07107",
-      "INC-2023-07108",
-      "INC-2023-07109",
-      "INC-2023-07110",
-      "INC-2023-07111",
-      "INC-2023-07112",
-      "INC-2023-07113",
-      "INC-2023-07115",
-      "INC-2023-07116",
-      "INC-2023-07117",
-      "INC-2023-07118"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "name": "ING Deutschland"
   },
-  "actors": [
-    {
-      "id": "ACT-00070",
-      "name": "Clop",
-      "slug": "clop",
-      "aliases": [
-        "Cl0p"
-      ]
-    }
+  "actorNames": [
+    "Clop"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [
+  "parties": [
     {
-      "name": "MOVEit Transfer",
-      "slug": "moveit-transfer"
-    }
-  ],
-  "campaigns": [],
-  "thirdParties": [
-    {
-      "id": "ORG-48235",
-      "name": "Majorel",
-      "slug": "majorel"
-    }
-  ],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [
-      "INC-2023-00039"
-    ],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": 10000,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [
-    "CVE-2023-34362"
-  ],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2023-07-11",
-      "event": "ING confirms that account-switching customers are affected by the attack on its service provider."
+      "role": "victim",
+      "ref": "ORG-48240",
+      "name": "ING Deutschland"
     },
     {
-      "date": "2023-09-28",
-      "event": "ING says the number of affected customers has risen to the low five digits."
+      "role": "actor",
+      "ref": "ACT-00070",
+      "name": "Clop"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/moveit-transfer",
+      "name": "MOVEit Transfer"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-48235",
+      "name": "Majorel"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2023-00039",
+      "source": "https://www.insurancejournal.com/news/international/2023/07/12/729816.htm",
+      "createdAt": "2026-12-02T18:45:49.734Z"
+    }
+  ],
+  "cves": [
+    {
+      "id": "CVE-2023-34362"
     }
   ],
   "references": [
@@ -173,18 +77,37 @@
     "https://www.insurancejournal.com/news/international/2023/07/12/729816.htm",
     "https://www.giga.de/news/gefahr-fuer-mehr-kunden-als-gedacht-deutsche-bank-und-ing-betroffen/"
   ],
-  "crosswalk": {},
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "ING Deutschland: account-switching customers' names and account numbers taken at service provider Majorel",
+      "summary": "ING said it was aware of a cyberattack on a service provider, Majorel, whose MOVEit Transfer system handled account-switching requests; the data seen by the attackers included customers' names and account numbers. ING first put the number of affected customers in the low four digits, then in September 2023 said it had risen to the low five digits (at least 10,000). ING said its own IT systems were never affected.",
+      "timeline": [
+        {
+          "date": "2023-07-11",
+          "event": "ING confirms that account-switching customers are affected by the attack on its service provider."
+        },
+        {
+          "date": "2023-09-28",
+          "event": "ING says the number of affected customers has risen to the low five digits."
+        }
+      ]
+    },
+    "fr": {
+      "title": "ING Deutschland : noms et numéros de compte de clients du service de changement de compte dérobés chez le prestataire Majorel",
+      "summary": "ING a indiqué avoir connaissance d’une cyberattaque contre un prestataire, Majorel, dont le système MOVEit Transfer traitait les demandes de changement de compte ; les données vues par les attaquants comprenaient les noms et numéros de compte de clients. ING a d’abord évoqué un nombre de clients touchés de l’ordre de quelques milliers, puis en septembre 2023 de quelques dizaines de milliers (au moins 10 000). La banque a affirmé que ses propres systèmes informatiques n’avaient jamais été touchés.",
+      "timeline": [
+        {
+          "date": "2023-07-11",
+          "event": "ING confirme que des clients du service de changement de compte sont touchés par l’attaque contre son prestataire."
+        },
+        {
+          "date": "2023-09-28",
+          "event": "ING annonce que le nombre de clients touchés atteint quelques dizaines de milliers."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-12-02T18:45:49.730Z",
+  "createdAt": "2026-12-02T18:45:49.731Z",
+  "updatedAt": "2026-12-02T18:45:49.731Z"
 }

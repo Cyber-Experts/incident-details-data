@@ -1,155 +1,72 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2012-00023",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2012-00023",
   "state": "published",
-  "lang": "en",
-  "title": "Gauss banking-espionage malware against Lebanese banks",
-  "summary": "Gauss, a nation-state cyber-surveillance toolkit related to Flame and Stuxnet, infected over 2,500 systems — most heavily in Lebanon — and was the first publicly known state-sponsored malware engineered to steal online-banking credentials from specific Lebanese banks.",
-  "dates": {
-    "disclosed": "2012-08-09",
-    "occurred": "2011-09-01",
-    "confirmed": null,
-    "published": "2012-08-09T12:00:00.000Z",
-    "updated": "2026-11-28T07:11:24.452Z"
+  "source": {
+    "key": "cb:gauss-lebanese-banks-2012:blombank",
+    "hash": "3fddb9748cafbc967047f885ffce8e861f621a0c045be21b56cf683bf061c13d"
   },
-  "claim": null,
+  "eventKey": "cb:gauss-lebanese-banks-2012",
+  "eventFigures": {
+    "peopleAffected": 2500
+  },
+  "disclosedOn": "2012-08-09",
+  "occurredOn": "2011-09-01",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "data-theft",
     "motive": "espionage",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "state",
-    "responseStatus": "resolved"
+    "responseStatus": "resolved",
+    "actorType": "state"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.7,
-    "base": 1.9,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 1.4,
-      "organisations": 0.6,
-      "society": 0
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "LB"
+  ],
+  "stateAttributions": [
+    {
+      "basis": "press-report",
+      "country": "US",
+      "certainty": "stated"
     },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 2
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:2/OB:L/OS:U/SB:U/SS:U/H:P-PRI2/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "credentials",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+    {
+      "basis": "press-report",
+      "country": "IL",
+      "certainty": "stated"
+    }
+  ],
+  "tags": [
+    "espionage",
+    "banking-trojan",
+    "nation-state",
+    "flame",
+    "stuxnet",
+    "lebanon"
+  ],
   "victim": {
-    "id": "ORG-03788",
     "name": "BlomBank",
-    "slug": "blombank",
-    "sectors": [
-      "finance"
-    ],
-    "naics": [
-      "52"
-    ],
-    "countries": [
-      "LB"
-    ],
-    "sameEvent": [
-      "INC-2012-00016",
-      "INC-2012-00024",
-      "INC-2012-00025",
-      "INC-2012-00026"
-    ],
-    "eventFigures": {
-      "peopleAffected": 2500
-    },
-    "stateAttributions": [
-      {
-        "basis": "press-report",
-        "country": "US",
-        "certainty": "stated"
-      },
-      {
-        "basis": "press-report",
-        "country": "IL",
-        "certainty": "stated"
-      }
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 33.8886,
+      "lng": 35.4955,
+      "city": "Beirut, Lebanon"
+    }
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [
+  "parties": [
     {
-      "name": "flame-stuxnet-equation-toolchain",
-      "slug": "flame-stuxnet-equation-toolchain"
+      "role": "victim",
+      "ref": "ORG-03788",
+      "name": "BlomBank"
+    },
+    {
+      "role": "campaign",
+      "ref": "campaign/flame-stuxnet-equation-toolchain",
+      "name": "flame-stuxnet-equation-toolchain"
     }
   ],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "gauss-lebanese-banks-2012"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2011-09-01",
-      "event": "Gauss is believed to have been developed and deployed, built by the same platform that produced the Flame espionage malware."
-    },
-    {
-      "date": "2012-05-01",
-      "event": "Kaspersky Lab encounters Gauss while investigating Flame at the request of the ITU; first samples are flagged in its telemetry."
-    },
-    {
-      "date": "2012-07-01",
-      "event": "Analysis confirms Gauss contains hard-coded modules to intercept credentials for specific Lebanese banks and for Citibank and PayPal."
-    },
-    {
-      "date": "2012-08-09",
-      "event": "Kaspersky publicly discloses Gauss, describing it as the first known nation-state-sponsored banking Trojan, with most infections in Lebanon."
-    },
-    {
-      "date": "2012-08-14",
-      "event": "Kaspersky publishes 'Gauss: Abnormal Distribution' and crowdsources help to crack the encrypted 'Godel' USB payload, which is never decrypted."
-    }
-  ],
   "references": [
     "https://securelist.com/gauss-nation-state-cyber-surveillance-meets-banking-trojan-54/33854/",
     "https://securelist.com/gauss-abnormal-distribution/36620/",
@@ -157,20 +74,63 @@
     "https://media.kasperskycontenthub.com/wp-content/uploads/sites/43/2018/03/20134940/kaspersky-lab-gauss.pdf",
     "https://www.itnews.com.au/news/gauss-trojan-targets-lebanese-banks-311501"
   ],
-  "crosswalk": {
-    "cyberbreaches": "gauss-lebanese-banks-2012"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Espionage"
+  "texts": {
+    "en": {
+      "title": "Gauss banking-espionage malware against Lebanese banks",
+      "summary": "Gauss, a nation-state cyber-surveillance toolkit related to Flame and Stuxnet, infected over 2,500 systems — most heavily in Lebanon — and was the first publicly known state-sponsored malware engineered to steal online-banking credentials from specific Lebanese banks.",
+      "body": "On **9 August 2012**, **Kaspersky Lab** disclosed **Gauss**, a modular cyber-espionage toolkit it had uncovered while investigating the Flame malware for the International Telecommunication Union. Gauss stood out for one reason above all: it was the **first publicly known nation-state-sponsored banking Trojan**, and its credential-stealing modules were tuned specifically to **online-banking platforms used by Lebanese banks**.\n\n## What happened\n\nKaspersky assessed that Gauss was produced by the **same development platform as Flame**, which itself was closely related to **Stuxnet** and **Duqu** — a toolchain widely attributed by researchers and later reporting to a U.S.–Israeli intelligence effort. Gauss was modular, with components named after mathematicians and scientists (Gauss, Lagrange, Gödel, Tailler, Kurt), and spread via USB drives and other vectors while collecting extensive system, network, and browser data.\n\nIts defining feature was a set of **hard-coded routines to intercept credentials** for specific financial institutions: **Bank of Beirut, Byblos Bank, Fransabank, BlomBank, and Credit Libanais**, alongside **Citibank** and **PayPal**. This made Gauss unique among state malware of the era, which had focused on industrial sabotage (Stuxnet) or pure espionage (Flame). The toolkit also installed a custom font, **Palida Narrow**, whose presence on a system became a simple detection signature.\n\n## Impact\n\n- More than **2,500 infected systems** were recorded in Kaspersky's telemetry, with over **1,600 in Lebanon** — far more than in Israel and the Palestinian territories, the next-most-affected.\n- Targeted Lebanese banks and their customers faced theft of **online-banking credentials, cookies, browser passwords, and account configurations**.\n- Gauss carried an **encrypted USB payload** (\"Gödel\") whose decryption key was derived from properties of a specific target system. Despite a public crowdsourcing effort, the payload was **never cracked**, leaving its ultimate purpose unknown.\n\n## Attribution\n\nKaspersky stopped short of naming a sponsor but stated plainly that Gauss came from the **same \"factory\"** that built Flame, implying a well-resourced nation-state. Subsequent reporting consistently placed Gauss within the **U.S.–Israeli \"Olympic Games\"/Equation lineage** of operations that produced Stuxnet, Flame, and Duqu. No government has acknowledged responsibility.\n\n## Why it matters\n\nGauss collapsed the boundary between **intelligence collection and financial-system surveillance**. By engineering a state-grade espionage platform to monitor money flows through named Lebanese banks — institutions long associated with regional financial intermediation — it showed how cyber-operations could be aimed at **tracking transactions and funding networks** rather than merely stealing secrets or causing damage. It remains the canonical example of a nation-state weaponizing banking-Trojan techniques, and the undeciphered Gödel payload is still one of the most famous unsolved puzzles in malware research.",
+      "timeline": [
+        {
+          "date": "2011-09-01",
+          "event": "Gauss is believed to have been developed and deployed, built by the same platform that produced the Flame espionage malware."
+        },
+        {
+          "date": "2012-05-01",
+          "event": "Kaspersky Lab encounters Gauss while investigating Flame at the request of the ITU; first samples are flagged in its telemetry."
+        },
+        {
+          "date": "2012-07-01",
+          "event": "Analysis confirms Gauss contains hard-coded modules to intercept credentials for specific Lebanese banks and for Citibank and PayPal."
+        },
+        {
+          "date": "2012-08-09",
+          "event": "Kaspersky publicly discloses Gauss, describing it as the first known nation-state-sponsored banking Trojan, with most infections in Lebanon."
+        },
+        {
+          "date": "2012-08-14",
+          "event": "Kaspersky publishes 'Gauss: Abnormal Distribution' and crowdsources help to crack the encrypted 'Godel' USB payload, which is never decrypted."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Maliciel d'espionnage bancaire Gauss visant les banques libanaises",
+      "summary": "Gauss, une boîte à outils de cybersurveillance étatique apparentée à Flame et Stuxnet, a infecté plus de 2 500 systèmes — surtout au Liban — et fut le premier maliciel commandité par un État connu publiquement, conçu pour dérober les identifiants de banque en ligne de banques libanaises précises.",
+      "body": "Le **9 août 2012**, **Kaspersky Lab** a révélé **Gauss**, une boîte à outils de cyberespionnage modulaire qu'il avait mise au jour en enquêtant sur le maliciel Flame pour le compte de l'Union internationale des télécommunications. Gauss se distinguait avant tout par un point : il s'agissait du **premier cheval de Troie bancaire connu publiquement commandité par un État**, et ses modules de vol d'identifiants étaient réglés spécifiquement sur les **plateformes de banque en ligne utilisées par des banques libanaises**.\n\n## Ce qui s'est passé\n\nKaspersky a estimé que Gauss avait été produit par la **même plateforme de développement que Flame**, lui-même étroitement apparenté à **Stuxnet** et **Duqu** — une chaîne d'outils largement attribuée par les chercheurs et la presse à un effort de renseignement américano-israélien. Gauss était modulaire, avec des composants nommés d'après des mathématiciens et des scientifiques (Gauss, Lagrange, Gödel, Tailler, Kurt), et se propageait via des clés USB et d'autres vecteurs tout en collectant de nombreuses données système, réseau et navigateur.\n\nSa caractéristique déterminante était un ensemble de **routines codées en dur destinées à intercepter les identifiants** d'institutions financières précises : **Bank of Beirut, Byblos Bank, Fransabank, BlomBank et Credit Libanais**, aux côtés de **Citibank** et **PayPal**. Cela rendait Gauss unique parmi les maliciels étatiques de l'époque, qui s'étaient concentrés sur le sabotage industriel (Stuxnet) ou l'espionnage pur (Flame). La boîte à outils installait également une police personnalisée, **Palida Narrow**, dont la présence sur un système devint une simple signature de détection.\n\n## Impact\n\n- Plus de **2 500 systèmes infectés** ont été enregistrés dans la télémétrie de Kaspersky, dont plus de **1 600 au Liban** — bien davantage qu'en Israël et dans les territoires palestiniens, les zones suivantes les plus touchées.\n- Les banques libanaises ciblées et leurs clients ont été exposés au vol d'**identifiants de banque en ligne, de cookies, de mots de passe de navigateur et de configurations de comptes**.\n- Gauss transportait une **charge USB chiffrée** (« Gödel ») dont la clé de déchiffrement était dérivée des propriétés d'un système cible précis. Malgré un effort public de sollicitation, la charge n'a **jamais été cassée**, laissant son objectif final inconnu.\n\n## Attribution\n\nKaspersky s'est abstenu de nommer un commanditaire mais a affirmé sans détour que Gauss provenait de la **même « usine »** que celle ayant construit Flame, sous-entendant un État-nation bien doté. Les reportages ultérieurs ont systématiquement situé Gauss dans la **lignée américano-israélienne « Olympic Games »/Equation** des opérations ayant produit Stuxnet, Flame et Duqu. Aucun gouvernement n'a reconnu en être responsable.\n\n## Pourquoi c'est important\n\nGauss a effacé la frontière entre **collecte de renseignement et surveillance du système financier**. En concevant une plateforme d'espionnage de niveau étatique pour surveiller les flux d'argent à travers des banques libanaises nommément désignées — des établissements depuis longtemps associés à l'intermédiation financière régionale — il a montré comment les cyberopérations pouvaient viser à **suivre les transactions et les réseaux de financement** plutôt que simplement voler des secrets ou causer des dommages. Il demeure l'exemple canonique d'un État militarisant les techniques de cheval de Troie bancaire, et la charge Gödel non déchiffrée reste l'une des énigmes non résolues les plus célèbres de la recherche sur les maliciels.",
+      "timeline": [
+        {
+          "date": "2011-09-01",
+          "event": "Gauss aurait été développé et déployé, bâti sur la même plateforme que celle ayant produit le maliciel d'espionnage Flame."
+        },
+        {
+          "date": "2012-05-01",
+          "event": "Kaspersky Lab découvre Gauss en enquêtant sur Flame à la demande de l'UIT ; les premiers échantillons apparaissent dans sa télémétrie."
+        },
+        {
+          "date": "2012-07-01",
+          "event": "L'analyse confirme que Gauss contient des modules codés en dur pour intercepter les identifiants de banques libanaises précises ainsi que de Citibank et PayPal."
+        },
+        {
+          "date": "2012-08-09",
+          "event": "Kaspersky divulgue publiquement Gauss, le décrivant comme le premier cheval de Troie bancaire connu commandité par un État, avec la majorité des infections au Liban."
+        },
+        {
+          "date": "2012-08-14",
+          "event": "Kaspersky publie « Gauss : Abnormal Distribution » et sollicite l'aide du public pour casser la charge USB chiffrée « Gödel », qui ne sera jamais déchiffrée."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2012-08-09T12:00:00.000Z",
+  "createdAt": "2026-11-28T07:11:24.452Z",
+  "updatedAt": "2026-11-28T07:11:24.452Z"
 }

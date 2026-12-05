@@ -1,155 +1,124 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2021-00076",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2021-00076",
   "state": "published",
-  "lang": "en",
-  "title": "Saudi Aramco 2021 contractor data extortion",
-  "summary": "A threat actor calling itself ZeroX exfiltrated 1 TB of Saudi Aramco data through a third-party contractor and demanded a $50 million ransom, posting samples on a hacking forum behind a 662-hour countdown.",
-  "dates": {
-    "disclosed": "2021-07-21",
-    "occurred": "2021-06-23",
-    "confirmed": null,
-    "published": "2021-07-21T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:07.795Z"
+  "source": {
+    "key": "cb:saudi-aramco-extortion-2021",
+    "hash": "80a12e686e8bedfe1e6c858885d58ece68501eb83ac5f6e25eb6044a302802e5"
   },
-  "claim": null,
+  "disclosedOn": "2021-07-21",
+  "occurredOn": "2021-06-23",
   "classification": {
-    "vector": "unknown",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "impact": "data-theft",
     "responseStatus": "resolved"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.4,
-    "base": 1.5,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 1,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:M/PS:1/OB:L/OS:U/SB:U/SS:U/H:P-PRI1/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00053",
-    "name": "Saudi Aramco",
-    "slug": "saudi-aramco",
-    "sectors": [
-      "utilities"
-    ],
-    "naics": [
-      "22"
-    ],
-    "countries": [
-      "SA"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00110",
-      "name": "ZeroX",
-      "slug": "zerox"
-    }
+  "sectors": [
+    "utilities"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "countries": [
+    "SA"
+  ],
+  "tags": [
+    "data-breach",
+    "extortion",
+    "supply-chain",
+    "energy",
+    "data-leak"
+  ],
+  "figures": {
     "recordsAffected": 14254,
     "peopleAffected": 14254,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": 50000000,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "ransomDemandedUsd": 50000000
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "victim": {
+    "name": "Saudi Aramco",
+    "hq": {
+      "lat": 26.2885,
+      "lng": 50.15,
+      "city": "Dhahran"
+    }
+  },
+  "actorNames": [
+    "ZeroX"
+  ],
+  "parties": [
     {
-      "date": "2021-06-23",
-      "event": "A threat actor on the RaidForums marketplace advertises 1 TB of stolen Saudi Aramco data, with files dating back to 1993."
+      "role": "victim",
+      "ref": "ORG-00053",
+      "name": "Saudi Aramco"
     },
     {
-      "date": "2021-07-14",
-      "event": "ZeroX begins negotiations, posting a 662-hour countdown timer and a starting bid of $5 million for the dataset."
-    },
-    {
-      "date": "2021-07-21",
-      "event": "Saudi Aramco confirms a data leak, stating it originated with a third-party contractor and did not affect its own operations."
-    },
-    {
-      "date": "2021-07-22",
-      "event": "Media report the extortion demand at $50 million, payable in Monero cryptocurrency."
-    },
-    {
-      "date": "2021-07-23",
-      "event": "Aramco reiterates that the breach had no impact on operations and that it maintains a robust cybersecurity posture."
+      "role": "actor",
+      "ref": "ACT-00110",
+      "name": "ZeroX"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "saudi-aramco-extortion-2021"
+  },
   "references": [
     "https://www.aljazeera.com/economy/2021/7/21/saudi-aramco-confirms-data-leak-after-reports-of-cyber-ransom",
     "https://www.techradar.com/news/saudi-aramco-hit-by-1tb-data-breach",
     "https://flashpoint.io/blog/saudi-aramco-data-breach-highlights-risks-to-oil-and-gas-industry/",
     "https://www.cpomagazine.com/cyber-security/third-party-security-failure-caused-1-tb-data-breach-at-saudi-aramco-hackers-play-puzzle-games-with-oil-giant/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "saudi-aramco-extortion-2021"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Saudi Aramco 2021 contractor data extortion",
+      "summary": "A threat actor calling itself ZeroX exfiltrated 1 TB of Saudi Aramco data through a third-party contractor and demanded a $50 million ransom, posting samples on a hacking forum behind a 662-hour countdown.",
+      "body": "In **July 2021**, the world's largest oil producer, **Saudi Aramco**, confirmed that **1 terabyte** of its proprietary data had been stolen and was being used in a **cyber-extortion** scheme. A group calling itself **ZeroX** demanded a **$50 million** ransom — but, unusually, the company's own networks were never breached.\n\n## What happened\n\nThe data first surfaced on **23 June 2021**, when a seller on the **RaidForums** cybercrime marketplace advertised 1 TB of Aramco files. ZeroX claimed the trove had been obtained roughly a year earlier by exploiting a **zero-day vulnerability**, though it declined to provide specifics. Crucially, Aramco stated the data came not from its own systems but from **one of its third-party contractors** — a classic supply-chain compromise.\n\nZeroX turned the extortion into a public spectacle. On the forum, the group posted a **662-hour countdown timer** before negotiations would begin, framing it as a \"puzzle\" for the oil giant. The opening price was **$5 million**, with an \"exclusive\" buyout option reported at **$50 million**, payable in the privacy coin **Monero**.\n\n## Impact\n\n- The leaked archive contained roughly **14,254 employee records**, including names, photographs, passport and ID scans, emails and phone numbers.\n- It also held **project specifications, internal reports, network topology diagrams, and client lists**, with files dating back to **1993**.\n- Aramco emphasised that the incident had **no impact on its operations** and that the breach did not touch its core OT or production systems.\n- No public evidence indicates Aramco paid the ransom; the data was offered for sale to any buyer.\n\n## Attribution\n\nThe actor is known only by the handle **ZeroX**. Whether ZeroX was the original intruder or simply a broker reselling data stolen by another party was never resolved. No nation-state attribution was made, and the operation appeared to be purely **financially motivated** cybercrime rather than sabotage.\n\n## Why it matters\n\nComing nearly a decade after the destructive 2012 Shamoon attack, this incident showed how Aramco's risk had shifted from **wiper sabotage** to **supply-chain data theft**. The company hardened its own perimeter after 2012, so attackers pivoted to its weaker **contractors and vendors**. The case became a reference point for **third-party risk management** in the energy sector, underscoring that even an organisation with world-class internal defences can be extorted through the data it shares with partners.",
+      "timeline": [
+        {
+          "date": "2021-06-23",
+          "event": "A threat actor on the RaidForums marketplace advertises 1 TB of stolen Saudi Aramco data, with files dating back to 1993."
+        },
+        {
+          "date": "2021-07-14",
+          "event": "ZeroX begins negotiations, posting a 662-hour countdown timer and a starting bid of $5 million for the dataset."
+        },
+        {
+          "date": "2021-07-21",
+          "event": "Saudi Aramco confirms a data leak, stating it originated with a third-party contractor and did not affect its own operations."
+        },
+        {
+          "date": "2021-07-22",
+          "event": "Media report the extortion demand at $50 million, payable in Monero cryptocurrency."
+        },
+        {
+          "date": "2021-07-23",
+          "event": "Aramco reiterates that the breach had no impact on operations and that it maintains a robust cybersecurity posture."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Extorsion des données d'un sous-traitant de Saudi Aramco en 2021",
+      "summary": "Un acteur malveillant se faisant appeler ZeroX a exfiltré 1 To de données de Saudi Aramco via un sous-traitant tiers et a exigé une rançon de 50 millions de dollars, publiant des échantillons sur un forum de pirates derrière un compte à rebours de 662 heures.",
+      "body": "En **juillet 2021**, le plus grand producteur de pétrole au monde, **Saudi Aramco**, a confirmé que **1 téraoctet** de ses données propriétaires avait été volé et était utilisé dans un stratagème de **cyber-extorsion**. Un groupe se faisant appeler **ZeroX** a exigé une rançon de **50 millions de dollars** — mais, fait inhabituel, les propres réseaux de l'entreprise n'ont jamais été compromis.\n\n## Ce qui s'est passé\n\nLes données sont apparues pour la première fois le **23 juin 2021**, lorsqu'un vendeur sur la place de marché cybercriminelle **RaidForums** a mis en vente 1 To de fichiers d'Aramco. ZeroX a affirmé avoir obtenu ce trésor environ un an plus tôt en exploitant une **vulnérabilité zero-day**, sans toutefois fournir de précisions. Surtout, Aramco a déclaré que les données ne provenaient pas de ses propres systèmes mais de **l'un de ses sous-traitants tiers** — une compromission classique de la chaîne d'approvisionnement.\n\nZeroX a transformé l'extorsion en spectacle public. Sur le forum, le groupe a publié un **compte à rebours de 662 heures** avant le début des négociations, le présentant comme une « énigme » pour le géant pétrolier. Le prix de départ était de **5 millions de dollars**, avec une option de rachat « exclusif » rapportée à **50 millions de dollars**, payable dans la cryptomonnaie confidentielle **Monero**.\n\n## Impact\n\n- L'archive divulguée contenait environ **14 254 fiches d'employés**, comprenant noms, photographies, scans de passeports et de pièces d'identité, courriels et numéros de téléphone.\n- Elle renfermait également des **spécifications de projets, des rapports internes, des schémas de topologie réseau et des listes de clients**, avec des fichiers remontant à **1993**.\n- Aramco a souligné que l'incident n'avait **aucun impact sur ses opérations** et que la violation n'avait pas touché ses systèmes OT ou de production essentiels.\n- Aucune preuve publique n'indique qu'Aramco a payé la rançon ; les données ont été proposées à la vente à tout acheteur.\n\n## Attribution\n\nL'acteur n'est connu que sous le pseudonyme **ZeroX**. La question de savoir si ZeroX était l'intrus d'origine ou simplement un courtier revendant des données volées par un tiers n'a jamais été tranchée. Aucune attribution à un État-nation n'a été établie, et l'opération est apparue comme une cybercriminalité purement **motivée par l'appât du gain** plutôt qu'un sabotage.\n\n## Pourquoi c'est important\n\nSurvenant près d'une décennie après l'attaque destructrice Shamoon de 2012, cet incident a montré comment le risque d'Aramco était passé du **sabotage par wiper** au **vol de données via la chaîne d'approvisionnement**. L'entreprise ayant renforcé son propre périmètre après 2012, les attaquants se sont rabattus sur ses **sous-traitants et fournisseurs** plus faibles. Le cas est devenu une référence en matière de **gestion des risques liés aux tiers** dans le secteur de l'énergie, soulignant que même une organisation dotée de défenses internes de classe mondiale peut être victime d'extorsion via les données qu'elle partage avec ses partenaires.",
+      "timeline": [
+        {
+          "date": "2021-06-23",
+          "event": "Un acteur malveillant sur la place de marché RaidForums met en vente 1 To de données volées à Saudi Aramco, avec des fichiers remontant à 1993."
+        },
+        {
+          "date": "2021-07-14",
+          "event": "ZeroX entame les négociations, publiant un compte à rebours de 662 heures et une mise de départ de 5 millions de dollars pour le jeu de données."
+        },
+        {
+          "date": "2021-07-21",
+          "event": "Saudi Aramco confirme une fuite de données, déclarant qu'elle provenait d'un sous-traitant tiers et n'a pas affecté ses propres opérations."
+        },
+        {
+          "date": "2021-07-22",
+          "event": "Les médias rapportent une demande d'extorsion de 50 millions de dollars, payable en cryptomonnaie Monero."
+        },
+        {
+          "date": "2021-07-23",
+          "event": "Aramco réaffirme que la violation n'a eu aucun impact sur ses opérations et qu'elle maintient une posture de cybersécurité robuste."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2021-07-21T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:06.982Z",
+  "updatedAt": "2026-11-30T20:59:07.795Z"
 }

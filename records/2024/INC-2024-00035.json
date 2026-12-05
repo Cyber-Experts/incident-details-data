@@ -1,114 +1,63 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2024-00035",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2024-00035",
   "state": "published",
-  "lang": "en",
-  "title": "Data leak at Ticketmaster",
-  "summary": "In 2024, ticketing giant Ticketmaster (Live Nation) suffered a breach of a third-party Snowflake cloud database; data on up to 560 million customers — names, contact details, order history and partial payment-card data — was stolen and offered for sale by ShinyHunters.",
-  "dates": {
-    "disclosed": "2024-04-28",
-    "occurred": null,
-    "confirmed": "2024-06-22",
-    "published": "2024-04-28T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:17.941Z"
+  "source": {
+    "key": "cb:ticketmaster-2024-04-28-blf",
+    "hash": "d64ece653b9d999db36d527d421d5d6e2135fdbfa62f3ff3db3c94281d8688df"
   },
-  "claim": null,
+  "disclosedOn": "2024-04-28",
+  "confirmedOn": "2024-06-22",
+  "claim": {
+    "victimResponse": "confirmed",
+    "responseOn": "2024-06-22",
+    "responseSource": "https://data.wa.gov/Consumer-Protection/Data-Breach-Notifications-Affecting-Washington-Res/sb4j-ca4h",
+    "responseNote": "breach notice filed with the Washington State Attorney General by Ticketmaster LLC (breach dated 2024-05-23, unauthorized access); the register does not name a group",
+    "checkedOn": "2026-11-28"
+  },
   "classification": {
-    "vector": "supply-chain",
+    "confidence": "confirmed",
     "impact": "data-theft",
-    "motive": "unknown",
+    "vector": "supply-chain",
+    "responseStatus": "contained",
     "causes": [
       "ICE-403"
-    ],
-    "confidence": "confirmed",
-    "actorType": "unknown",
-    "responseStatus": "contained"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 4.8,
-    "base": 4.8,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 4.5,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 2
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "O"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:X/PS:2/OB:L/OS:U/SB:N/SS:0/H:P-PRI2/AS:C/AC:O"
+  "sectors": [
+    "unknown"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "figures": {
+    "recordsAffected": 560000000,
+    "basis": "claimed"
   },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "basic",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "rated": "PB:X/PS:2/OB:L/OS:U/SB:N/SS:0/H:P-PRI2",
   "victim": {
-    "id": "ORG-01037",
     "name": "Ticketmaster",
-    "slug": "ticketmaster",
-    "sectors": [
-      "unknown"
-    ],
-    "naics": [],
-    "countries": [
-      "FR"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 60.1683,
+      "lng": 24.9415,
+      "city": "Ticketmaster, 52"
+    }
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [
+  "parties": [
     {
-      "id": "ORG-03658",
+      "role": "victim",
+      "ref": "ORG-01037",
+      "name": "Ticketmaster"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-03658",
       "name": "Snowflake",
-      "slug": "snowflake"
+      "enriched": true
     }
   ],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "ticketmaster-2024-04-28-blf"
   },
-  "impact": {
-    "recordsAffected": 560000000,
-    "peopleAffected": null,
-    "countBasis": "claimed",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [],
   "references": [
     "https://www.clubic.com/actualite-528357-millions-de-clients-ticketmaster-pirates-le-geant-mondial-de-la-vente-de-billets-dans-la-tourmente.html",
     "https://securityaffairs.com/163999/data-breach/ticketmaster-confirms-data-breach.html",
@@ -117,20 +66,17 @@
     "https://oag.ca.gov/privacy/databreach/list",
     "https://data.wa.gov/Consumer-Protection/Data-Breach-Notifications-Affecting-Washington-Res/sb4j-ca4h"
   ],
-  "crosswalk": {
-    "cyberbreaches": "ticketmaster-2024-04-28-blf"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Data leak at Ticketmaster",
+      "summary": "In 2024, ticketing giant Ticketmaster (Live Nation) suffered a breach of a third-party Snowflake cloud database; data on up to 560 million customers — names, contact details, order history and partial payment-card data — was stolen and offered for sale by ShinyHunters."
+    },
+    "fr": {
+      "title": "Fuite chez Ticketmaster",
+      "summary": "En 2024, le géant de la billetterie Ticketmaster (Live Nation) a subi la compromission d'une base de données cloud tierce hébergée chez Snowflake ; les données d'environ 560 millions de clients — noms, coordonnées, historique des commandes et données de carte partielles — ont été volées et mises en vente par ShinyHunters."
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2024-04-28T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:12.868Z",
+  "updatedAt": "2026-11-30T20:59:17.941Z"
 }

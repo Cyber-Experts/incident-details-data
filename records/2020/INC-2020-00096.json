@@ -1,159 +1,123 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2020-00096",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2020-00096",
   "state": "published",
-  "lang": "en",
-  "title": "Software AG Clop ransomware attack",
-  "summary": "The Clop ransomware gang breached German enterprise-software giant Software AG, demanded a $23 million ransom, forced internal systems offline, and leaked over a terabyte of stolen company and employee data after negotiations failed.",
-  "dates": {
-    "disclosed": "2020-10-03",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2020-10-03T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:04.132Z"
+  "source": {
+    "key": "cb:software-ag-2020",
+    "hash": "288ebc4b782382d47a5344147c53dd7ca9528c35d60a50c014f43901d553019d"
   },
-  "claim": null,
+  "disclosedOn": "2020-10-03",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "criminal",
-    "responseStatus": "resolved"
+    "responseStatus": "resolved",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.1,
-    "base": 1.2,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:1/OB:L/OS:U/SB:U/SS:U/H:P-PRI1/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "DE"
+  ],
+  "tags": [
+    "ransomware",
+    "clop",
+    "double-extortion",
+    "ta505",
+    "data-leak"
+  ],
+  "figures": {
+    "ransomDemandedUsd": 23000000
   },
   "victim": {
-    "id": "ORG-00685",
     "name": "Software AG",
-    "slug": "software-ag",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "DE"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 49.8607,
+      "lng": 8.6797,
+      "city": "Darmstadt, Germany"
+    }
   },
-  "actors": [
+  "actorNames": [
+    "Clop"
+  ],
+  "parties": [
     {
-      "id": "ACT-00070",
-      "name": "Clop",
-      "slug": "clop",
-      "aliases": [
-        "Cl0p"
-      ]
+      "role": "victim",
+      "ref": "ORG-00685",
+      "name": "Software AG"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00070",
+      "name": "Clop"
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "software-ag-2020"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": 23000000,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2020-10-03",
-      "event": "The Clop ransomware gang compromises Software AG's internal network and begins encrypting systems."
-    },
-    {
-      "date": "2020-10-05",
-      "event": "Software AG discloses a malware attack, noting customer cloud services remain unaffected while internal systems are disrupted."
-    },
-    {
-      "date": "2020-10",
-      "event": "A ransom note demands roughly $23 million (about 2,083 BTC) for a decryption key."
-    },
-    {
-      "date": "2020-10",
-      "event": "Negotiations fail; Clop publishes screenshots of stolen passports, invoices, and internal documents on its dark-web leak site."
-    },
-    {
-      "date": "2020-10",
-      "event": "More than a terabyte of data — over a million files including employee and financial records — is exposed."
-    }
-  ],
   "references": [
     "https://www.bleepingcomputer.com/news/security/software-ag-it-giant-hit-with-23-million-ransom-by-clop-ransomware/",
     "https://www.securityweek.com/enterprise-solutions-provider-software-ag-hit-clop-ransomware/",
     "https://threatpost.com/software-ag-data-clop-ransomware/160042/",
     "https://www.cpomagazine.com/cyber-security/clop-ransomware-attack-hits-german-software-giant-software-ag-confidential-documents-stolen-23-million-ransom-demanded/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "software-ag-2020"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "Software AG Clop ransomware attack",
+      "summary": "The Clop ransomware gang breached German enterprise-software giant Software AG, demanded a $23 million ransom, forced internal systems offline, and leaked over a terabyte of stolen company and employee data after negotiations failed.",
+      "body": "In early **October 2020**, the **Clop (Cl0p) ransomware gang** breached **Software AG**, the Darmstadt-based enterprise-software giant and one of Germany's largest software companies, in a **double-extortion** attack that paired data theft with one of the **largest ransom demands** publicly reported at the time: about **$23 million**.\n\n## What happened\n\nThe attackers compromised Software AG's internal network on **3 October 2020**, deploying Clop ransomware to encrypt systems while having already exfiltrated large volumes of data. Software AG — which has more than 5,000 employees and operations in over 70 countries — was forced to **shut down internal systems** to contain the spread.\n\nOn **5 October**, the company publicly disclosed the \"malware attack,\" emphasising that its **customer-facing cloud services were unaffected** and that the disruption was limited to its internal corporate network.\n\n## The ransom and the leak\n\nThe ransom note demanded roughly **$23 million** — about **2,083 bitcoin** at the time — in exchange for a decryption key and a promise not to publish stolen data. Software AG did not pay. When **negotiations failed**, Clop carried out its extortion threat, publishing **screenshots** of sensitive material on its dark-web leak site.\n\nThe stolen trove was substantial: **tens of gigabytes representing more than a million files**, including employee **passport copies**, internal **emails**, and **financial documents** such as invoices. Some reporting put the total exposed data at over a terabyte.\n\n## Attribution\n\nClop is operated by a financially motivated cybercrime group associated with the broader **TA505** threat cluster, known for high-value enterprise targeting and for pioneering **double extortion** — stealing data before encryption to pressure victims who might otherwise restore from backups.\n\n## Why it matters\n\nThe Software AG attack was a high-profile early example of **double-extortion ransomware against a major European technology vendor**, demonstrating that even a sophisticated software company could have its internal network crippled. The choice **not to pay**, followed by Clop's public data dump, illustrated the central dilemma of modern ransomware: refusing the ransom protects against funding criminals but does not prevent the **reputational and privacy damage** of a public leak. It became a reference point in European discussions on ransomware resilience, backup strategy, and breach disclosure — and foreshadowed Clop's later mass-exploitation campaigns against managed file-transfer tools like MOVEit and Accellion.",
+      "timeline": [
+        {
+          "date": "2020-10-03",
+          "event": "The Clop ransomware gang compromises Software AG's internal network and begins encrypting systems."
+        },
+        {
+          "date": "2020-10-05",
+          "event": "Software AG discloses a malware attack, noting customer cloud services remain unaffected while internal systems are disrupted."
+        },
+        {
+          "date": "2020-10",
+          "event": "A ransom note demands roughly $23 million (about 2,083 BTC) for a decryption key."
+        },
+        {
+          "date": "2020-10",
+          "event": "Negotiations fail; Clop publishes screenshots of stolen passports, invoices, and internal documents on its dark-web leak site."
+        },
+        {
+          "date": "2020-10",
+          "event": "More than a terabyte of data — over a million files including employee and financial records — is exposed."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel Clop contre Software AG",
+      "summary": "Le gang du rançongiciel Clop a piraté le géant allemand des logiciels d'entreprise Software AG, exigé une rançon de 23 millions de dollars, mis hors ligne les systèmes internes et divulgué plus d'un téraoctet de données volées de l'entreprise et de ses employés après l'échec des négociations.",
+      "body": "Début **octobre 2020**, le gang du **rançongiciel Clop (Cl0p)** a piraté **Software AG**, le géant des logiciels d'entreprise basé à Darmstadt et l'une des plus grandes sociétés de logiciels d'Allemagne, dans une attaque à **double extorsion** combinant vol de données et l'une des **plus importantes demandes de rançon** publiquement rapportées à l'époque : environ **23 millions de dollars**.\n\n## Ce qui s'est passé\n\nLes attaquants ont compromis le réseau interne de Software AG le **3 octobre 2020**, déployant le rançongiciel Clop pour chiffrer les systèmes après avoir déjà exfiltré de grands volumes de données. Software AG — qui compte plus de 5 000 employés et des activités dans plus de 70 pays — a été contrainte de **fermer ses systèmes internes** pour limiter la propagation.\n\nLe **5 octobre**, l'entreprise a publiquement révélé l'« attaque par maliciel », soulignant que ses **services cloud destinés aux clients n'étaient pas affectés** et que la perturbation se limitait à son réseau interne d'entreprise.\n\n## La rançon et la fuite\n\nLa note de rançon exigeait environ **23 millions de dollars** — soit environ **2 083 bitcoins** à l'époque — en échange d'une clé de déchiffrement et d'une promesse de ne pas publier les données volées. Software AG n'a pas payé. Lorsque les **négociations ont échoué**, Clop a mis sa menace d'extorsion à exécution, publiant des **captures d'écran** de documents sensibles sur son site de fuite du dark web.\n\nLe butin volé était considérable : **des dizaines de gigaoctets représentant plus d'un million de fichiers**, dont des **copies de passeports** d'employés, des **courriels** internes et des **documents financiers** tels que des factures. Certains rapports évaluaient le total des données exposées à plus d'un téraoctet.\n\n## Attribution\n\nClop est exploité par un groupe de cybercriminalité à motivation financière associé au cluster de menaces plus large **TA505**, connu pour cibler des entreprises à forte valeur et pour avoir été pionnier de la **double extorsion** — voler des données avant le chiffrement pour faire pression sur des victimes qui pourraient autrement restaurer à partir de sauvegardes.\n\n## Pourquoi c'est important\n\nL'attaque de Software AG fut un exemple précoce et très médiatisé de **rançongiciel à double extorsion contre un grand éditeur de logiciels européen**, démontrant que même une société logicielle sophistiquée pouvait voir son réseau interne paralysé. Le choix de **ne pas payer**, suivi de la divulgation publique des données par Clop, a illustré le dilemme central du rançongiciel moderne : refuser la rançon évite de financer les criminels mais n'empêche pas le **préjudice réputationnel et de confidentialité** d'une fuite publique. C'est devenu un point de référence dans les discussions européennes sur la résilience face aux rançongiciels, la stratégie de sauvegarde et la divulgation des violations — et un présage des campagnes ultérieures d'exploitation massive de Clop contre des outils de transfert de fichiers gérés comme MOVEit et Accellion.",
+      "timeline": [
+        {
+          "date": "2020-10-03",
+          "event": "Le gang du rançongiciel Clop compromet le réseau interne de Software AG et commence à chiffrer les systèmes."
+        },
+        {
+          "date": "2020-10-05",
+          "event": "Software AG révèle une attaque par maliciel, précisant que les services cloud des clients restent intacts tandis que les systèmes internes sont perturbés."
+        },
+        {
+          "date": "2020-10",
+          "event": "Une note de rançon exige environ 23 millions de dollars (environ 2 083 BTC) pour une clé de déchiffrement."
+        },
+        {
+          "date": "2020-10",
+          "event": "Les négociations échouent ; Clop publie des captures d'écran de passeports, de factures et de documents internes volés sur son site de fuite du dark web."
+        },
+        {
+          "date": "2020-10",
+          "event": "Plus d'un téraoctet de données — plus d'un million de fichiers, dont des dossiers d'employés et financiers — est exposé."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2020-10-03T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:04.312Z",
+  "updatedAt": "2026-11-30T20:59:04.132Z"
 }

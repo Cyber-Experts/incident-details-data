@@ -1,151 +1,62 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2023-00061",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2023-00061",
   "state": "published",
-  "lang": "en",
-  "title": "PhilHealth Medusa ransomware attack",
-  "summary": "The Medusa ransomware gang breached the Philippine Health Insurance Corporation, exfiltrating around 750 GB of sensitive member and medical data and demanding a $300,000 ransom; the government refused to pay and the data was leaked.",
-  "dates": {
-    "disclosed": "2023-09-22",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2023-09-22T12:00:00.000Z",
-    "updated": "2026-11-28T04:48:07.694Z"
+  "source": {
+    "key": "cb:philhealth-2023",
+    "hash": "07c31186725ea8a42136ebb5730fa5051f7bd9b480f2a6d24b48ed7978915ac1"
   },
-  "claim": null,
+  "disclosedOn": "2023-09-22",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "criminal",
-    "responseStatus": "resolved"
+    "responseStatus": "resolved",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 8.2,
-    "base": 9.1,
-    "level": "high",
-    "unscored": null,
-    "parties": {
-      "people": 8.5,
-      "organisations": 0.6,
-      "society": 3.6
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 4
-      },
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 1
-      },
-      {
-        "party": "society",
-        "kind": "FUN",
-        "severity": 2
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:V/PS:4/OB:L/OS:1/SB:H/SS:2/H:P-PRI4+O-FUN1+S-FUN2/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "special",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00983",
-    "name": "Philippine Health Insurance Corporation",
-    "slug": "philippine-health-insurance-corporation",
-    "sectors": [
-      "healthcare"
-    ],
-    "naics": [
-      "62"
-    ],
-    "countries": [
-      "PH"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00160",
-      "name": "Medusa",
-      "slug": "medusa",
-      "aliases": [
-        "Medusa Group"
-      ],
-      "externalIds": {
-        "mitre": "G1051"
-      }
-    }
+  "sectors": [
+    "healthcare"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
+  "countries": [
+    "PH"
+  ],
+  "tags": [
+    "ransomware",
+    "medusa",
+    "healthcare",
+    "government",
+    "philippines"
+  ],
+  "figures": {
     "peopleAffected": 42000000,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": 300000,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "ransomDemandedUsd": 300000
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:V/PS:4/OB:L/OS:1/SB:H/SS:2/H:P-PRI4+O-FUN1+S-FUN2",
+  "victim": {
+    "name": "Philippine Health Insurance Corporation",
+    "hq": {
+      "lat": 14.6386,
+      "lng": 121.044,
+      "city": "Pasig City"
+    }
+  },
+  "actorNames": [
+    "Medusa"
+  ],
+  "parties": [
     {
-      "date": "2023-09-22",
-      "event": "The Medusa ransomware gang attacks PhilHealth, encrypting systems and exfiltrating data; several online services are taken offline."
+      "role": "victim",
+      "ref": "ORG-00983",
+      "name": "Philippine Health Insurance Corporation"
     },
     {
-      "date": "2023-09-25",
-      "event": "Medusa demands a $300,000 (around 17 million peso) ransom to decrypt and delete the stolen data."
-    },
-    {
-      "date": "2023-10-05",
-      "event": "The Philippine government, through the DICT and PhilHealth, publicly refuses to pay the ransom."
-    },
-    {
-      "date": "2023-10-06",
-      "event": "Medusa begins publishing the stolen PhilHealth data on the dark web after the deadline passes."
-    },
-    {
-      "date": "2024-07-08",
-      "event": "Reports indicate up to 42 million people may have been affected; investigations cite an expired antivirus licence as a contributing factor."
+      "role": "actor",
+      "ref": "ACT-00160",
+      "name": "Medusa"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "philhealth-2023"
+  },
   "references": [
     "https://www.philstar.com/headlines/2023/10/06/2301566/medusa-hackers-release-stolen-philhealth-data",
     "https://bitpinas.com/fintech/philhealth-assures-data/",
@@ -153,21 +64,63 @@
     "https://www.hipaajournal.com/lack-of-antivirus-software-behind-philhealth-ransomware-attack/",
     "https://gulfnews.com/world/asia/philippines/philippines-hackers-demand-300k-after-health-insurers-data-compromised-1.1695653631406"
   ],
-  "crosswalk": {
-    "cyberbreaches": "philhealth-2023"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "PhilHealth Medusa ransomware attack",
+      "summary": "The Medusa ransomware gang breached the Philippine Health Insurance Corporation, exfiltrating around 750 GB of sensitive member and medical data and demanding a $300,000 ransom; the government refused to pay and the data was leaked.",
+      "body": "On **22 September 2023**, the **Medusa** ransomware gang struck the **Philippine Health Insurance Corporation (PhilHealth)**, the government-owned agency that administers universal health coverage for the Philippines. The attack encrypted internal systems, knocked member-facing services offline, and exfiltrated roughly **750 GB of highly sensitive data**.\n\n## What happened\n\nMedusa is a financially-motivated ransomware-and-extortion operation. After breaching PhilHealth's network, the gang deployed ransomware and stole a massive trove of records before demanding a **$300,000 ransom** — equivalent to about **17 million Philippine pesos** — in exchange for a decryption key and a promise to delete the stolen data.\n\nA subsequent investigation revealed a striking root cause: at the time of the attack, PhilHealth's systems were **not protected by antivirus software** because the licence had **expired** and renewal had been delayed by government procurement procedures.\n\n## Data exposed\n\nThe roughly 750 GB of exfiltrated data included some of the most sensitive categories of personal information a government holds:\n\n- Patient medical case files and records\n- Member billing records and identifiers\n- Records of rebel returnees under the PAMANA programme\n- **Member records of persons with disabilities (PWD) showing passwords**\n- Indigent and senior-citizen billing records\n- \"Killed in action\" and \"killed in operation\" records\n\nLater reporting indicated the breach may have affected up to **42 million people**.\n\n## Ransom standoff\n\nThe Philippine government, coordinating through the **Department of Information and Communications Technology (DICT)**, publicly **refused to pay** the ransom, citing both policy against funding criminals and uncertainty that payment would protect victims. When the deadline passed in early **October 2023**, Medusa began **publishing the stolen data on the dark web**.\n\n## Impact and response\n\nThe leak exposed millions of Filipinos — including medical patients and vulnerable groups — to identity theft, extortion and fraud. The National Privacy Commission opened an investigation, and PhilHealth urged members to monitor their accounts and remain alert to phishing. The incident became a national scandal over the state of cybersecurity in Philippine government agencies.\n\n## Why it matters\n\nThe PhilHealth breach is the Philippines' defining healthcare-sector incident. An expired antivirus licence — a basic, preventable lapse — left a national health insurer's most sensitive records open to a ransomware gang. It exposed chronic underinvestment and procurement-driven delays in government cybersecurity, and it reinforced, at national scale, the principle that critical public-sector data demands sustained, well-funded protection.",
+      "timeline": [
+        {
+          "date": "2023-09-22",
+          "event": "The Medusa ransomware gang attacks PhilHealth, encrypting systems and exfiltrating data; several online services are taken offline."
+        },
+        {
+          "date": "2023-09-25",
+          "event": "Medusa demands a $300,000 (around 17 million peso) ransom to decrypt and delete the stolen data."
+        },
+        {
+          "date": "2023-10-05",
+          "event": "The Philippine government, through the DICT and PhilHealth, publicly refuses to pay the ransom."
+        },
+        {
+          "date": "2023-10-06",
+          "event": "Medusa begins publishing the stolen PhilHealth data on the dark web after the deadline passes."
+        },
+        {
+          "date": "2024-07-08",
+          "event": "Reports indicate up to 42 million people may have been affected; investigations cite an expired antivirus licence as a contributing factor."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel Medusa contre PhilHealth",
+      "summary": "Le gang de rançongiciel Medusa a piraté la Corporation philippine d'assurance maladie, exfiltrant environ 750 Go de données sensibles de membres et de dossiers médicaux et exigeant une rançon de 300 000 dollars ; le gouvernement a refusé de payer et les données ont été divulguées.",
+      "body": "Le **22 septembre 2023**, le gang de rançongiciel **Medusa** a frappé la **Corporation philippine d'assurance maladie (PhilHealth)**, l'agence publique qui administre la couverture maladie universelle des Philippines. L'attaque a chiffré les systèmes internes, mis hors ligne les services destinés aux membres et exfiltré environ **750 Go de données hautement sensibles**.\n\n## Ce qui s'est passé\n\nMedusa est une opération d'extorsion et de rançongiciel à motivation financière. Après avoir pénétré le réseau de PhilHealth, le gang a déployé un rançongiciel et dérobé une masse considérable de dossiers avant d'exiger une **rançon de 300 000 dollars** — soit environ **17 millions de pesos philippins** — en échange d'une clé de déchiffrement et de la promesse de supprimer les données volées.\n\nUne enquête ultérieure a révélé une cause profonde frappante : au moment de l'attaque, les systèmes de PhilHealth n'étaient **pas protégés par un logiciel antivirus**, car la licence avait **expiré** et son renouvellement avait été retardé par les procédures de marchés publics du gouvernement.\n\n## Données exposées\n\nLes quelque 750 Go de données exfiltrées comprenaient certaines des catégories les plus sensibles d'informations personnelles détenues par un État :\n\n- Dossiers et fichiers médicaux des patients\n- Dossiers de facturation et identifiants des membres\n- Dossiers des rebelles repentis du programme PAMANA\n- **Dossiers de membres en situation de handicap (PWD) révélant des mots de passe**\n- Dossiers de facturation des indigents et des personnes âgées\n- Dossiers « tués au combat » et « tués en opération »\n\nDes rapports ultérieurs ont indiqué que la fuite pourrait avoir touché jusqu'à **42 millions de personnes**.\n\n## Bras de fer sur la rançon\n\nLe gouvernement philippin, coordonnant via le **Département des technologies de l'information et de la communication (DICT)**, a publiquement **refusé de payer** la rançon, invoquant à la fois la politique de non-financement des criminels et l'incertitude qu'un paiement protégerait les victimes. À l'expiration du délai début **octobre 2023**, Medusa a commencé à **publier les données volées sur le dark web**.\n\n## Impact et réponse\n\nLa fuite a exposé des millions de Philippins — y compris des patients et des groupes vulnérables — au vol d'identité, à l'extorsion et à la fraude. La Commission nationale de la protection des données a ouvert une enquête, et PhilHealth a exhorté les membres à surveiller leurs comptes et à rester vigilants face à l'hameçonnage. L'incident est devenu un scandale national sur l'état de la cybersécurité des agences gouvernementales philippines.\n\n## Pourquoi c'est important\n\nLa fuite de PhilHealth est l'incident emblématique du secteur de la santé aux Philippines. Une licence antivirus expirée — une défaillance élémentaire et évitable — a laissé les dossiers les plus sensibles d'un assureur maladie national exposés à un gang de rançongiciel. Elle a mis en lumière un sous-investissement chronique et des retards liés aux marchés publics dans la cybersécurité gouvernementale, et a réaffirmé, à l'échelle nationale, le principe selon lequel les données publiques critiques exigent une protection soutenue et bien financée.",
+      "timeline": [
+        {
+          "date": "2023-09-22",
+          "event": "Le gang de rançongiciel Medusa attaque PhilHealth, chiffrant les systèmes et exfiltrant des données ; plusieurs services en ligne sont mis hors service."
+        },
+        {
+          "date": "2023-09-25",
+          "event": "Medusa exige une rançon de 300 000 dollars (environ 17 millions de pesos) pour déchiffrer et supprimer les données dérobées."
+        },
+        {
+          "date": "2023-10-05",
+          "event": "Le gouvernement philippin, via le DICT et PhilHealth, refuse publiquement de payer la rançon."
+        },
+        {
+          "date": "2023-10-06",
+          "event": "Medusa commence à publier les données volées de PhilHealth sur le dark web après l'expiration du délai."
+        },
+        {
+          "date": "2024-07-08",
+          "event": "Des rapports indiquent que jusqu'à 42 millions de personnes pourraient avoir été touchées ; les enquêtes citent une licence antivirus expirée comme facteur contributif."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2023-09-22T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:11.729Z",
+  "updatedAt": "2026-11-28T04:48:07.694Z"
 }

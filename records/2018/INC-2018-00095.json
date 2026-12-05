@@ -1,130 +1,53 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2018-00095",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2018-00095",
   "state": "published",
-  "lang": "en",
-  "title": "Banxico SPEI interbank heist (Mexico, 2018)",
-  "summary": "Attackers exploited third-party software connecting Mexican banks to SPEI, the central bank's interbank payment system, injecting phantom transfers and draining roughly 300-400 million pesos (~$15-20 million) via cash withdrawals by money mules.",
-  "dates": {
-    "disclosed": "2018-04-17",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2018-04-17T12:00:00.000Z",
-    "updated": "2026-11-28T10:30:31.784Z"
+  "source": {
+    "key": "cb:banxico-spei-2018:banco-del-bajio",
+    "hash": "ce372848dc272bbf29d9365db18f05b394c82943260e20e2fcdb335136252a37"
   },
-  "claim": null,
+  "eventKey": "cb:banxico-spei-2018",
+  "eventFigures": {
+    "lossUsd": 20000000
+  },
+  "disclosedOn": "2018-04-17",
   "classification": {
-    "vector": "vulnerability-exploit",
-    "impact": "financial-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "impact": "financial-theft",
+    "vector": "vulnerability-exploit",
     "responseStatus": "contained"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 0.5,
-    "base": 0.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:L/OS:U/SB:U/SS:U/AS:R/AC:U"
-  },
-  "harm": {
-    "data": null,
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "MX"
+  ],
+  "tags": [
+    "financial-fraud",
+    "payment-systems",
+    "spei",
+    "third-party-risk",
+    "money-mules",
+    "mexico"
+  ],
   "victim": {
-    "id": "ORG-03798",
     "name": "Banco del Bajío",
-    "slug": "banco-del-bajio",
-    "sectors": [
-      "finance"
-    ],
-    "naics": [
-      "52"
-    ],
-    "countries": [
-      "MX"
-    ],
-    "sameEvent": [
-      "INC-2018-00024",
-      "INC-2018-00096"
-    ],
-    "eventFigures": {
-      "lossUsd": 20000000
-    },
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 19.4338,
+      "lng": -99.1411,
+      "city": "Mexico City, Mexico"
+    }
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "parties": [
     {
-      "date": "2018-04-17",
-      "event": "The first fraudulent SPEI transactions are injected through compromised third-party software at a participant institution."
-    },
-    {
-      "date": "2018-04-27",
-      "event": "Banco de México warns SPEI participants of anomalies; Banorte, Banco del Bajío and Banjército are reported among those targeted."
-    },
-    {
-      "date": "2018-05",
-      "event": "Banxico activates a contingency scheme, slowing transfers and routing affected banks through alternative connections; settlement delays ripple across the system."
-    },
-    {
-      "date": "2018-05-24",
-      "event": "Authorities estimate 300-400 million pesos (~$15-20 million) was diverted and withdrawn in cash by money mules at bank branches."
-    },
-    {
-      "date": "2018-09",
-      "event": "Banxico issues new mandatory cybersecurity rules for institutions connecting to SPEI, including a separate, hardened connection architecture."
+      "role": "victim",
+      "ref": "ORG-03798",
+      "name": "Banco del Bajío"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "banxico-spei-2018"
+  },
   "references": [
     "https://threatpost.com/mexicos-banking-system-sees-18m-siphoned-off-in-phantom-transactions/132004/",
     "https://www.bankinfosecurity.com/mexico-investigates-suspected-cyberattacks-against-banks-a-11008",
@@ -132,20 +55,63 @@
     "https://www.msspalert.com/news/five-mexican-banks-financial-groups-pesos-stolen",
     "https://lexology.com/commentary/banking-financial-services/mexico/hogan-lovells-bstl-sc/numerous-cyberattacks-breach-banxicos-interbank-electronic-payments-system"
   ],
-  "crosswalk": {
-    "cyberbreaches": "banxico-spei-2018"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "integrity"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Banxico SPEI interbank heist (Mexico, 2018)",
+      "summary": "Attackers exploited third-party software connecting Mexican banks to SPEI, the central bank's interbank payment system, injecting phantom transfers and draining roughly 300-400 million pesos (~$15-20 million) via cash withdrawals by money mules.",
+      "body": "In **April and May 2018**, Mexico's interbank payment backbone — **SPEI (Sistema de Pagos Electrónicos Interbancarios)**, operated by central bank **Banco de México (Banxico)** — was abused in a series of cyberattacks that injected fraudulent transfers and drained an estimated **300 to 400 million pesos (roughly $15-20 million)**. It remains one of the most significant attacks ever against a national payment system.\n\n## What happened\n\nCritically, **the SPEI core was not breached**. Instead, attackers exploited weaknesses in the **third-party and in-house software** that individual banks used to connect their systems to SPEI. By compromising those connection components, the perpetrators were able to **forge payment orders** — phantom transfers that SPEI processed as legitimate because they arrived through an authenticated participant link.\n\nThe fraudulent transfers funneled money into accounts at other institutions controlled by the attackers. Accomplices — **money mules** — then withdrew the funds in cash at bank branches, an unusual pattern of large withdrawals that suggested possible insider assistance. At least **five financial institutions** were affected, with reporting naming **Banorte, Banco del Bajío and Banjército** among those targeted.\n\n## Impact\n\n- An estimated **300-400 million pesos (~$15-20 million)** was diverted and cashed out.\n- Because the stolen funds moved between **institutional accounts**, ordinary customers' balances were reported not to have been directly debited.\n- Banxico activated a **contingency scheme** that slowed and rerouted transfers, causing settlement delays and longer transaction times across the banking system for weeks.\n\n## Why it matters\n\nThe SPEI episode is a landmark case in **payment-system and third-party risk**. It showed that a robust central infrastructure can be undermined through the **weakest participant's integration layer**, and that financial criminals could combine a technical software compromise with a physical **cash-out network**. In response, Banxico imposed **mandatory minimum cybersecurity standards** for SPEI participants and pushed institutions toward a separate, hardened connection architecture — reforms that reshaped how Mexican banks attach to the national payment rails.",
+      "timeline": [
+        {
+          "date": "2018-04-17",
+          "event": "The first fraudulent SPEI transactions are injected through compromised third-party software at a participant institution."
+        },
+        {
+          "date": "2018-04-27",
+          "event": "Banco de México warns SPEI participants of anomalies; Banorte, Banco del Bajío and Banjército are reported among those targeted."
+        },
+        {
+          "date": "2018-05",
+          "event": "Banxico activates a contingency scheme, slowing transfers and routing affected banks through alternative connections; settlement delays ripple across the system."
+        },
+        {
+          "date": "2018-05-24",
+          "event": "Authorities estimate 300-400 million pesos (~$15-20 million) was diverted and withdrawn in cash by money mules at bank branches."
+        },
+        {
+          "date": "2018-09",
+          "event": "Banxico issues new mandatory cybersecurity rules for institutions connecting to SPEI, including a separate, hardened connection architecture."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Casse interbancaire SPEI de Banxico (Mexique, 2018)",
+      "summary": "Des attaquants ont exploité les logiciels tiers reliant les banques mexicaines au SPEI, le système de paiement interbancaire de la banque centrale, en injectant des virements fantômes et en détournant environ 300 à 400 millions de pesos (~15-20 millions de dollars) retirés en espèces par des mules financières.",
+      "body": "En **avril et mai 2018**, l'épine dorsale des paiements interbancaires du Mexique — le **SPEI (Sistema de Pagos Electrónicos Interbancarios)**, exploité par la banque centrale **Banco de México (Banxico)** — a été détournée lors d'une série de cyberattaques ayant injecté des virements frauduleux et détourné un montant estimé à **300 à 400 millions de pesos (environ 15-20 millions de dollars)**. Cela reste l'une des attaques les plus marquantes jamais menées contre un système de paiement national.\n\n## Ce qui s'est passé\n\nÉlément crucial : **le cœur du SPEI n'a pas été compromis**. Les attaquants ont plutôt exploité des faiblesses dans les **logiciels tiers et internes** que chaque banque utilisait pour connecter ses systèmes au SPEI. En compromettant ces composants de connexion, les auteurs ont pu **falsifier des ordres de paiement** — des virements fantômes que le SPEI a traités comme légitimes parce qu'ils arrivaient via un lien participant authentifié.\n\nLes virements frauduleux ont acheminé l'argent vers des comptes d'autres institutions contrôlés par les attaquants. Des complices — des **mules financières** — ont ensuite retiré les fonds en espèces dans les agences bancaires, un schéma inhabituel de gros retraits suggérant une possible complicité interne. Au moins **cinq institutions financières** ont été touchées, les rapports citant **Banorte, Banco del Bajío et Banjército** parmi les cibles.\n\n## Impact\n\n- Un montant estimé à **300 à 400 millions de pesos (~15-20 millions de dollars)** a été détourné et retiré.\n- Comme les fonds volés circulaient entre des **comptes institutionnels**, les soldes des clients ordinaires n'auraient pas été directement débités.\n- Banxico a activé un **dispositif de contingence** qui ralentissait et reroutait les virements, provoquant des retards de règlement et des délais de traitement plus longs dans tout le système bancaire pendant des semaines.\n\n## Pourquoi c'est important\n\nL'épisode SPEI est un cas emblématique du **risque lié aux systèmes de paiement et aux tiers**. Il a montré qu'une infrastructure centrale robuste peut être minée par la **couche d'intégration du participant le plus faible**, et que des criminels financiers pouvaient combiner une compromission logicielle technique avec un réseau physique de **retrait en espèces**. En réponse, Banxico a imposé des **normes minimales de cybersécurité obligatoires** aux participants du SPEI et poussé les institutions vers une architecture de connexion séparée et durcie — des réformes qui ont remodelé la manière dont les banques mexicaines se raccordent aux rails de paiement nationaux.",
+      "timeline": [
+        {
+          "date": "2018-04-17",
+          "event": "Les premières transactions SPEI frauduleuses sont injectées via un logiciel tiers compromis chez une institution participante."
+        },
+        {
+          "date": "2018-04-27",
+          "event": "La Banco de México alerte les participants du SPEI d'anomalies ; Banorte, Banco del Bajío et Banjército figurent parmi les cibles signalées."
+        },
+        {
+          "date": "2018-05",
+          "event": "Banxico active un dispositif de contingence, ralentissant les virements et routant les banques affectées via des connexions alternatives ; des retards de règlement se propagent dans le système."
+        },
+        {
+          "date": "2018-05-24",
+          "event": "Les autorités estiment que 300 à 400 millions de pesos (~15-20 millions de dollars) ont été détournés et retirés en espèces par des mules financières dans les agences bancaires."
+        },
+        {
+          "date": "2018-09",
+          "event": "Banxico publie de nouvelles règles de cybersécurité obligatoires pour les institutions se connectant au SPEI, dont une architecture de connexion séparée et durcie."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2018-04-17T12:00:00.000Z",
+  "createdAt": "2026-11-28T07:11:26.843Z",
+  "updatedAt": "2026-11-28T10:30:31.784Z"
 }

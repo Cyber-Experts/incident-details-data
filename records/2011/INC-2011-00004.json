@@ -1,176 +1,159 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2011-00004",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2011-00004",
   "state": "published",
-  "lang": "en",
-  "title": "RSA SecurID seed compromise",
-  "summary": "A spear-phishing email carrying a Flash zero-day gave attackers a foothold inside RSA, from which they exfiltrated data tied to the SecurID two-factor authentication system — data later used in an intrusion attempt against Lockheed Martin.",
-  "dates": {
-    "disclosed": "2011-03-17",
-    "occurred": "2011-03-01",
-    "confirmed": null,
-    "published": "2011-03-17T12:00:00.000Z",
-    "updated": "2026-11-30T20:58:35.162Z"
+  "source": {
+    "key": "cb:rsa-securid-2011",
+    "hash": "07d42c2a8fee630d760be54cedbef46d01b881c3980cce37b0a0da8dcf81cbd2"
   },
-  "claim": null,
+  "disclosedOn": "2011-03-17",
+  "occurredOn": "2011-03-01",
   "classification": {
-    "vector": "zero-day",
+    "confidence": "reported",
     "impact": "data-theft",
+    "vector": "zero-day",
     "motive": "espionage",
+    "responseStatus": "resolved",
+    "actorType": "state",
     "causes": [
       "ICE-202"
-    ],
-    "confidence": "reported",
-    "actorType": "state",
-    "responseStatus": "resolved"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.9,
-    "base": 2.1,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 2.1,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "PRI",
-        "severity": 3
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "A",
-      "CO": "7"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:L/OS:3/SB:U/SS:U/H:O-PRI3/AS:R/AC:A/CO:7"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00017",
-    "name": "RSA Security",
-    "slug": "rsa-security",
-    "sectors": [
-      "information",
-      "public-administration"
-    ],
-    "naics": [
-      "51",
-      "92"
-    ],
-    "countries": [
-      "US"
-    ],
-    "stateAttributions": [
-      {
-        "basis": "victim-statement",
-        "country": "CN",
-        "certainty": "suspected"
-      }
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [
+  "sectors": [
+    "information",
+    "public-administration"
+  ],
+  "countries": [
+    "US"
+  ],
+  "stateAttributions": [
     {
-      "name": "Adobe Flash Player",
-      "slug": "adobe-flash-player"
+      "basis": "victim-statement",
+      "country": "CN",
+      "certainty": "suspected"
     }
   ],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
+  "tags": [
+    "espionage",
+    "spear-phishing",
+    "two-factor-authentication",
+    "securid",
+    "zero-day",
+    "supply-chain",
+    "apt"
+  ],
+  "figures": {
     "peopleAffected": 40000000,
-    "countBasis": "stated",
-    "lossUsd": 66000000,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "lossUsd": 66000000
   },
-  "vulnerabilities": [
-    "CVE-2011-0609"
-  ],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:U/PS:U/OB:L/OS:3/SB:U/SS:U/H:O-PRI3",
+  "victim": {
+    "name": "RSA Security",
+    "hq": {
+      "lat": 42.5047,
+      "lng": -71.2294,
+      "city": "Bedford, Massachusetts"
+    }
+  },
+  "parties": [
     {
-      "date": "2011-03",
-      "event": "Attackers send spear-phishing emails titled '2011 Recruitment Plan' with a malicious Excel attachment to small groups of RSA employees."
+      "role": "victim",
+      "ref": "ORG-00017",
+      "name": "RSA Security"
     },
     {
-      "date": "2011-03",
-      "event": "An employee opens the attachment, triggering a Flash Player zero-day (CVE-2011-0609) that installs a remote-access tool and gives the attackers an internal foothold."
-    },
-    {
-      "date": "2011-03",
-      "event": "The attackers move laterally, escalate privileges, and exfiltrate data related to RSA's SecurID two-factor authentication product."
-    },
-    {
-      "date": "2011-03-17",
-      "event": "RSA executive chairman Art Coviello publicly discloses the breach in an open letter to customers, warning of reduced SecurID effectiveness."
-    },
-    {
-      "date": "2011-05-21",
-      "event": "Lockheed Martin detects and blocks an intrusion attempt later linked to information stolen in the RSA breach."
-    },
-    {
-      "date": "2011-06-06",
-      "event": "RSA offers to replace SecurID tokens for customers and confirms the SecurID link to the Lockheed Martin attack."
-    },
-    {
-      "date": "2011-07-26",
-      "event": "Parent company EMC reports spending roughly $66 million on breach remediation, largely on token replacement."
+      "role": "exploited-product",
+      "ref": "product/adobe-flash-player",
+      "name": "Adobe Flash Player",
+      "enriched": true
     }
   ],
+  "cves": [
+    {
+      "id": "CVE-2011-0609"
+    }
+  ],
+  "crosswalk": {
+    "cyberbreaches": "rsa-securid-2011"
+  },
   "references": [
     "https://www.darkreading.com/cyberattacks-data-breaches/rsa-securid-breach-cost-66-million",
     "https://www.bankinfosecurity.com/rsa-breach-costs-parent-emc-663-million-a-3913",
     "https://www.sec.gov/Archives/edgar/data/0000936468/000114420411059333/v237835_ex-99.htm",
     "https://www.theregister.com/2011/07/27/rsa_security_breach/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "rsa-securid-2011"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Espionage"
+  "texts": {
+    "en": {
+      "title": "RSA SecurID seed compromise",
+      "summary": "A spear-phishing email carrying a Flash zero-day gave attackers a foothold inside RSA, from which they exfiltrated data tied to the SecurID two-factor authentication system — data later used in an intrusion attempt against Lockheed Martin.",
+      "body": "In **March 2011**, the security vendor **RSA** — the division of **EMC** whose **SecurID** tokens secured logins at banks, governments, and defense contractors worldwide — disclosed that it had been breached. The attackers had stolen information tied to the **SecurID two-factor authentication** system itself, undermining a product trusted by some **40 million** token users to protect their most sensitive networks. Two months later, that stolen data surfaced in an intrusion attempt against **Lockheed Martin**.\n\n## What happened\n\nThe intrusion began with one of the most studied **spear-phishing** emails in security history. Attackers sent a small number of RSA employees a message with the subject line **\"2011 Recruitment Plan\"** and an attached Excel spreadsheet. The file carried an embedded Flash object exploiting **CVE-2011-0609**, a **zero-day vulnerability** in Adobe Flash Player.\n\nWhen an employee — whose message had been pulled out of a junk folder — opened the attachment, the exploit installed a **remote-access tool** (a variant of Poison Ivy), giving the attackers a foothold inside RSA's network. They then **moved laterally, harvested credentials, and escalated privileges**, ultimately reaching systems holding data related to SecurID and **exfiltrating it** to external staging servers.\n\n## The SecurID problem\n\nSecurID tokens generate a rotating numeric code derived from a **secret \"seed\" value** unique to each token, combined with the current time. If an attacker knows a token's seed, the code it displays becomes predictable — collapsing the second authentication factor. RSA never published exactly what was taken, but the breach was severe enough that RSA warned customers their SecurID protection was **diminished** and ultimately offered to **replace tokens** across its customer base.\n\n## Impact\n\n- Data tied to the **SecurID** system — affecting an installed base of roughly **40 million tokens** — was exfiltrated.\n- In **May 2011**, **Lockheed Martin** detected and blocked an intrusion attempt that RSA confirmed was linked to the stolen SecurID information.\n- Parent company **EMC** reported spending about **$66 million** in the quarter following the breach, largely on **token replacement** and monitoring.\n- RSA characterized the intrusion as an **Advanced Persistent Threat (APT)** consistent with a nation-state actor.\n\n## Why it matters\n\nThe RSA breach is a foundational case study in two ideas now treated as doctrine. First, it showed that the **security vendor is itself a high-value target** — compromising the maker of an authentication product can undermine every downstream customer at once, a textbook **supply-chain** attack. Second, it demonstrated that **two-factor authentication is only as trustworthy as the secrets behind it**: a single phishing email, one zero-day, and patient lateral movement were enough to erode confidence in a product that millions relied on as a last line of defense. The episode accelerated industry moves toward phishing-resistant, public-key-based authentication.",
+      "timeline": [
+        {
+          "date": "2011-03",
+          "event": "Attackers send spear-phishing emails titled '2011 Recruitment Plan' with a malicious Excel attachment to small groups of RSA employees."
+        },
+        {
+          "date": "2011-03",
+          "event": "An employee opens the attachment, triggering a Flash Player zero-day (CVE-2011-0609) that installs a remote-access tool and gives the attackers an internal foothold."
+        },
+        {
+          "date": "2011-03",
+          "event": "The attackers move laterally, escalate privileges, and exfiltrate data related to RSA's SecurID two-factor authentication product."
+        },
+        {
+          "date": "2011-03-17",
+          "event": "RSA executive chairman Art Coviello publicly discloses the breach in an open letter to customers, warning of reduced SecurID effectiveness."
+        },
+        {
+          "date": "2011-05-21",
+          "event": "Lockheed Martin detects and blocks an intrusion attempt later linked to information stolen in the RSA breach."
+        },
+        {
+          "date": "2011-06-06",
+          "event": "RSA offers to replace SecurID tokens for customers and confirms the SecurID link to the Lockheed Martin attack."
+        },
+        {
+          "date": "2011-07-26",
+          "event": "Parent company EMC reports spending roughly $66 million on breach remediation, largely on token replacement."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Compromission des graines SecurID de RSA",
+      "summary": "Un courriel de harponnage porteur d'une faille zero-day Flash a donné aux attaquants un point d'entrée chez RSA, depuis lequel ils ont exfiltré des données liées au système d'authentification à deux facteurs SecurID — données ensuite utilisées dans une tentative d'intrusion contre Lockheed Martin.",
+      "body": "En **mars 2011**, l'éditeur de sécurité **RSA** — la division d'**EMC** dont les jetons **SecurID** sécurisaient les connexions de banques, d'administrations et de sous-traitants de la défense dans le monde entier — a révélé avoir été victime d'une intrusion. Les attaquants avaient dérobé des informations liées au système d'**authentification à deux facteurs SecurID** lui-même, fragilisant un produit auquel quelque **40 millions** d'utilisateurs de jetons faisaient confiance pour protéger leurs réseaux les plus sensibles. Deux mois plus tard, ces données volées sont réapparues dans une tentative d'intrusion contre **Lockheed Martin**.\n\n## Ce qui s'est passé\n\nL'intrusion a commencé par l'un des courriels de **harponnage** les plus étudiés de l'histoire de la sécurité. Les attaquants ont envoyé à un petit nombre d'employés de RSA un message ayant pour objet **« 2011 Recruitment Plan »** accompagné d'un tableur Excel. Le fichier comportait un objet Flash intégré exploitant **CVE-2011-0609**, une **vulnérabilité zero-day** d'Adobe Flash Player.\n\nLorsqu'un employé — dont le message avait été récupéré dans un dossier de courrier indésirable — a ouvert la pièce jointe, l'exploit a installé un **outil d'accès à distance** (une variante de Poison Ivy), donnant aux attaquants un point d'entrée dans le réseau de RSA. Ils se sont ensuite **déplacés latéralement, ont collecté des identifiants et élevé leurs privilèges**, atteignant finalement des systèmes hébergeant des données relatives à SecurID et les **exfiltrant** vers des serveurs de transit externes.\n\n## Le problème SecurID\n\nLes jetons SecurID génèrent un code numérique tournant dérivé d'une **valeur secrète de « graine »** propre à chaque jeton, combinée à l'heure courante. Si un attaquant connaît la graine d'un jeton, le code qu'il affiche devient prévisible — réduisant à néant le second facteur d'authentification. RSA n'a jamais publié exactement ce qui avait été dérobé, mais la violation était assez grave pour que RSA avertisse ses clients que leur protection SecurID était **amoindrie** et propose finalement de **remplacer les jetons** de l'ensemble de sa clientèle.\n\n## Impact\n\n- Des données liées au système **SecurID** — concernant un parc installé d'environ **40 millions de jetons** — ont été exfiltrées.\n- En **mai 2011**, **Lockheed Martin** a détecté et bloqué une tentative d'intrusion que RSA a confirmé être liée aux informations SecurID dérobées.\n- La maison mère **EMC** a déclaré avoir dépensé environ **66 millions de dollars** dans le trimestre suivant la violation, principalement pour le **remplacement des jetons** et la surveillance.\n- RSA a qualifié l'intrusion de **menace persistante avancée (APT)** cohérente avec un acteur étatique.\n\n## Pourquoi c'est important\n\nLa violation de RSA est une étude de cas fondatrice pour deux idées désormais érigées en doctrine. D'abord, elle a montré que **l'éditeur de sécurité est lui-même une cible de grande valeur** — compromettre le fabricant d'un produit d'authentification peut fragiliser d'un seul coup tous ses clients en aval, une attaque de **chaîne d'approvisionnement** d'école. Ensuite, elle a démontré que **l'authentification à deux facteurs ne vaut que par les secrets qui la sous-tendent** : un seul courriel de harponnage, une faille zero-day et un déplacement latéral patient ont suffi à éroder la confiance dans un produit dont des millions d'utilisateurs faisaient leur dernière ligne de défense. L'épisode a accéléré les évolutions du secteur vers une authentification résistante au hameçonnage, fondée sur la cryptographie à clé publique.",
+      "timeline": [
+        {
+          "date": "2011-03",
+          "event": "Les attaquants envoient des courriels de harponnage intitulés « 2011 Recruitment Plan » avec une pièce jointe Excel malveillante à de petits groupes d'employés de RSA."
+        },
+        {
+          "date": "2011-03",
+          "event": "Un employé ouvre la pièce jointe, déclenchant une faille zero-day de Flash Player (CVE-2011-0609) qui installe un outil d'accès à distance et donne aux attaquants un point d'entrée interne."
+        },
+        {
+          "date": "2011-03",
+          "event": "Les attaquants se déplacent latéralement, élèvent leurs privilèges et exfiltrent des données relatives au produit d'authentification à deux facteurs SecurID de RSA."
+        },
+        {
+          "date": "2011-03-17",
+          "event": "Le président exécutif de RSA, Art Coviello, divulgue publiquement la violation dans une lettre ouverte aux clients, avertissant d'une efficacité réduite de SecurID."
+        },
+        {
+          "date": "2011-05-21",
+          "event": "Lockheed Martin détecte et bloque une tentative d'intrusion ultérieurement reliée aux informations dérobées lors de la violation de RSA."
+        },
+        {
+          "date": "2011-06-06",
+          "event": "RSA propose de remplacer les jetons SecurID de ses clients et confirme le lien entre SecurID et l'attaque contre Lockheed Martin."
+        },
+        {
+          "date": "2011-07-26",
+          "event": "La maison mère EMC déclare avoir dépensé environ 66 millions de dollars en remédiation, principalement pour le remplacement des jetons."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2011-03-17T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:25:54.310Z",
+  "updatedAt": "2026-11-30T20:58:35.162Z"
 }

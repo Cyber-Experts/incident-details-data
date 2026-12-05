@@ -1,144 +1,75 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2025-01588",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2025-01588",
   "state": "published",
-  "lang": "en",
-  "title": "Leak at Clinique du Millénaire (via Weda)",
-  "summary": "Clinique du Millénaire in Montpellier was exposed when its medical-records software vendor Weda was breached in November 2025, putting patient identity, contact details and health data at risk among the millions of records handled across Weda's ~23,000 affected practitioners.",
-  "dates": {
-    "disclosed": "2025-11-25",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2025-11-25T12:00:00.000Z",
-    "updated": "2026-11-28T10:30:49.725Z"
+  "source": {
+    "key": "cb:clinique-du-millenaire-2025-11-25-blf",
+    "hash": "bd09dfaf39cf55c3a1bef18bbb2db4a75135ed6547576141f1ac0d6095bcfd04"
   },
-  "claim": null,
+  "eventKey": "chain:weda-2025-11-12-blf",
+  "disclosedOn": "2025-11-25",
   "classification": {
-    "vector": "supply-chain",
+    "confidence": "reported",
     "impact": "data-theft",
-    "motive": "unknown",
+    "vector": "supply-chain",
+    "responseStatus": "contained",
     "causes": [
       "ICE-401"
-    ],
-    "confidence": "reported",
-    "actorType": "unknown",
-    "responseStatus": "contained"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2.3,
-    "base": 2.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 2.1,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "O",
-      "SP": "C"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:3/OB:L/OS:U/SB:U/SS:U/H:P-PRI3/AS:R/AC:O/SP:C"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "special",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "FR"
+  ],
   "victim": {
-    "id": "ORG-02712",
     "name": "Clinique du Millénaire",
-    "slug": "clinique-du-millenaire",
-    "sectors": [
-      "healthcare"
-    ],
-    "naics": [
-      "62"
-    ],
-    "countries": [
-      "FR"
-    ],
-    "sameEvent": [
-      "INC-2025-01568",
-      "INC-2025-01591",
-      "INC-2025-01595"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 43.602,
+      "lng": 3.9138,
+      "city": "Clinique du Millénaire, 220"
+    }
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [
+  "parties": [
     {
-      "id": "ORG-02692",
+      "role": "victim",
+      "ref": "ORG-02712",
+      "name": "Clinique du Millénaire"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-02692",
       "name": "Weda",
-      "slug": "weda"
+      "enriched": true
     }
   ],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [
-      "INC-2025-01568"
-    ],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2025-01568",
+      "createdAt": "2026-11-28T01:46:06.745Z"
+    }
+  ],
+  "crosswalk": {
+    "cyberbreaches": "clinique-du-millenaire-2025-11-25-blf"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [],
   "references": [
     "https://www.lemagit.fr/actualites/366634311/Sante-lediteur-du-logiciel-medical-Weda-coupe-ses-services-par-precaution",
     "https://www.caducee.net/actualite-medicale/16693/cyberattaque-weda-23-000-soignants-concernes.html",
     "https://next.ink/209097/weda-une-cyberattaque-et-une-semaine-de-galere-pour-23-000-medecins/",
     "https://syndicat-smg.fr/cyberattaque-de-weda-et-fuites-de-donnees-medicales-la-mise-en-ligne-des"
   ],
-  "crosswalk": {
-    "cyberbreaches": "clinique-du-millenaire-2025-11-25-blf"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Leak at Clinique du Millénaire (via Weda)",
+      "summary": "Clinique du Millénaire in Montpellier was exposed when its medical-records software vendor Weda was breached in November 2025, putting patient identity, contact details and health data at risk among the millions of records handled across Weda's ~23,000 affected practitioners."
+    },
+    "fr": {
+      "title": "Fuite chez Clinique du Millénaire (via Weda)",
+      "summary": "La Clinique du Millénaire à Montpellier a été exposée par la cyberattaque de novembre 2025 visant Weda, son éditeur de logiciel de dossiers médicaux, mettant en péril identité, coordonnées et données de santé des patients parmi les millions de dossiers gérés pour ~23 000 soignants touchés."
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2025-11-25T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:00.682Z",
+  "updatedAt": "2026-11-28T10:30:49.725Z"
 }

@@ -1,131 +1,63 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2021-00101",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2021-00101",
   "state": "published",
-  "lang": "en",
-  "title": "Argentina RENAPER national ID database breach (2021)",
-  "summary": "An attacker used a compromised government VPN account to query Argentina's RENAPER national ID database for all 45 million Argentines. Photos and ID details for the president, soccer star Lionel Messi, and other public figures were posted to Twitter as proof. The data went on sale on a dark-web forum.",
-  "dates": {
-    "disclosed": "2021-10-13",
-    "occurred": "2021-09-01",
-    "confirmed": null,
-    "published": "2021-10-13T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:08.714Z"
+  "source": {
+    "key": "cb:argentina-renaper-2021",
+    "hash": "c51a08b2d5807af0f54d9f85c1902f2690aeb441cc8170040c56e4ca6076ddba"
   },
-  "claim": null,
+  "disclosedOn": "2021-10-13",
+  "occurredOn": "2021-09-01",
   "classification": {
-    "vector": "unknown",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "impact": "data-theft",
     "responseStatus": "contained"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 5.6,
-    "base": 6.2,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 6,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:V/PS:3/OB:L/OS:U/SB:N/SS:0/H:P-PRI3/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "financial",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00807",
-    "name": "Registro Nacional de las Personas",
-    "slug": "registro-nacional-de-las-personas",
-    "sectors": [
-      "public-administration"
-    ],
-    "naics": [
-      "92"
-    ],
-    "countries": [
-      "AR"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-01305",
-      "name": "@AnibalLeaks",
-      "slug": "aniballeaks"
-    }
+  "sectors": [
+    "public-administration"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "countries": [
+    "AR"
+  ],
+  "tags": [
+    "data-breach",
+    "national-id",
+    "biometric",
+    "vpn-compromise",
+    "argentina",
+    "government"
+  ],
+  "figures": {
     "recordsAffected": 45000000,
-    "peopleAffected": 45000000,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "peopleAffected": 45000000
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:V/PS:3/OB:L/OS:U/SB:N/SS:0/H:P-PRI3",
+  "victim": {
+    "name": "Registro Nacional de las Personas",
+    "hq": {
+      "lat": -34.6037,
+      "lng": -58.3816,
+      "city": "Buenos Aires, Argentina"
+    }
+  },
+  "actorNames": [
+    "@AnibalLeaks"
+  ],
+  "parties": [
     {
-      "date": "2021-09",
-      "event": "An attacker obtains credentials for a VPN account belonging to another branch of the Argentine government and uses it to query RENAPER's national-ID database."
+      "role": "victim",
+      "ref": "ORG-00807",
+      "name": "Registro Nacional de las Personas"
     },
     {
-      "date": "2021-10-13",
-      "event": "A newly registered Twitter account, @AnibalLeaks, posts ID-card photos and personal details for 44 Argentine celebrities, including President Alberto Fernández and footballers Lionel Messi and Sergio Agüero, as proof of access."
-    },
-    {
-      "date": "2021-10-18",
-      "event": "Records on the entire Argentine population — approximately 45 million people, including full names, addresses, dates of birth, gender, ID issuance/expiration dates, employment identifier codes, citizen numbers, and government ID photos — are advertised for sale on a dark-web forum."
-    },
-    {
-      "date": "2021-10",
-      "event": "Argentina's Ministry of Interior states the RENAPER database 'did not suffer any data breach' and investigates eight government employees for possible insider involvement; the seller contradicts the official statement."
+      "role": "actor",
+      "ref": "ACT-01305",
+      "name": "@AnibalLeaks",
+      "enriched": true
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "argentina-renaper-2021"
+  },
   "references": [
     "https://therecord.media/hacker-steals-government-id-database-for-argentinas-entire-population",
     "https://www.bitdefender.com/en-us/blog/hotforsecurity/hacker-says-he-stole-id-data-of-45-million-argentinians",
@@ -135,20 +67,55 @@
     "https://www.bleepingcomputer.com/news/security/hacker-steals-data-of-45-million-from-argentinas-national-id-database/",
     "https://adc.org.ar/en/2021/11/08/adc-requests-renaper-to-explain-huge-data-breach/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "argentina-renaper-2021"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Argentina RENAPER national ID database breach (2021)",
+      "summary": "An attacker used a compromised government VPN account to query Argentina's RENAPER national ID database for all 45 million Argentines. Photos and ID details for the president, soccer star Lionel Messi, and other public figures were posted to Twitter as proof. The data went on sale on a dark-web forum.",
+      "body": "In **October 2021**, an attacker exfiltrated personal identity records for **all 45 million Argentines** from **RENAPER** — the *Registro Nacional de las Personas*, the Argentine state agency that issues national ID cards. Photos and personal details for President **Alberto Fernández**, **Lionel Messi**, **Sergio Agüero**, and 41 other public figures were posted to Twitter as proof; the full dataset was then put up for sale on a dark-web forum.\n\n## What happened\n\nThe intrusion vector was unusual in its simplicity: Argentina's Ministry of Interior subsequently acknowledged that **an unknown party used a compromised VPN account belonging to another branch of the government** to query the RENAPER database and retrieve records.\n\nPublic attention started with a Twitter account, **@AnibalLeaks**, registered specifically to publish the proof: ID-card photos and personal data for **44 Argentine celebrities**, including the president and the country's biggest football stars. The full dataset offered for sale on the underground included:\n\n- Full names, home addresses, dates of birth, gender.\n- ID card issuance and expiration dates.\n- Labour identification (CUIL) codes and Trámite numbers.\n- Citizen numbers and **government-issued photo IDs** — biometric in effect.\n\nThe Argentine Ministry of Interior officially stated that \"**the RENAPER database did not suffer any data breach or leak**\" and announced an investigation of **eight government employees** suspected of insider involvement. The hacker publicly contradicted the government's denial, claiming to hold a copy of the full data.\n\n## Impact\n\n- Identity records for an estimated **45 million Argentines** — effectively the entire population — exposed.\n- Photos (a biometric-equivalent) for all citizens included.\n- Public figures including the president and major footballers used as the public proof-of-access.\n- Government denial vs. underground evidence created a credibility crisis for RENAPER.\n- Investigation of insider-employee involvement; no public indictments reported.\n\n## Why it matters\n\nArgentina RENAPER is the largest publicly disclosed **national-ID database breach** in Latin American history. The case demonstrates how **a single compromised inter-agency VPN account** can convert an entire country's identity register into a saleable underground asset — and how official denials can compound the harm when public, technical evidence contradicts them.",
+      "timeline": [
+        {
+          "date": "2021-09",
+          "event": "An attacker obtains credentials for a VPN account belonging to another branch of the Argentine government and uses it to query RENAPER's national-ID database."
+        },
+        {
+          "date": "2021-10-13",
+          "event": "A newly registered Twitter account, @AnibalLeaks, posts ID-card photos and personal details for 44 Argentine celebrities, including President Alberto Fernández and footballers Lionel Messi and Sergio Agüero, as proof of access."
+        },
+        {
+          "date": "2021-10-18",
+          "event": "Records on the entire Argentine population — approximately 45 million people, including full names, addresses, dates of birth, gender, ID issuance/expiration dates, employment identifier codes, citizen numbers, and government ID photos — are advertised for sale on a dark-web forum."
+        },
+        {
+          "date": "2021-10",
+          "event": "Argentina's Ministry of Interior states the RENAPER database 'did not suffer any data breach' and investigates eight government employees for possible insider involvement; the seller contradicts the official statement."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Fuite de la base d'identité nationale RENAPER (Argentine, 2021)",
+      "summary": "Un attaquant a utilisé un compte VPN gouvernemental compromis pour interroger la base d'identité nationale RENAPER de l'Argentine sur l'ensemble des 45 millions d'Argentins. Les photos et détails d'identité du président, de la star du football Lionel Messi et d'autres personnalités publiques ont été publiés sur Twitter comme preuve. Les données ont été mises en vente sur un forum du dark web.",
+      "body": "En **octobre 2021**, un attaquant a exfiltré les dossiers d'identité personnels de **l'ensemble des 45 millions d'Argentins** auprès du **RENAPER** — le *Registro Nacional de las Personas*, l'agence d'État argentine qui délivre les cartes d'identité nationales. Les photos et détails personnels du président **Alberto Fernández**, de **Lionel Messi**, de **Sergio Agüero** et de 41 autres personnalités publiques ont été publiés sur Twitter comme preuve ; l'ensemble du jeu de données a ensuite été mis en vente sur un forum du dark web.\n\n## Ce qui s'est passé\n\nLe vecteur d'intrusion était inhabituel par sa simplicité : le ministère de l'Intérieur argentin a par la suite reconnu qu'**une partie inconnue avait utilisé un compte VPN compromis appartenant à une autre branche du gouvernement** pour interroger la base RENAPER et en extraire des dossiers.\n\nL'attention publique a démarré avec un compte Twitter, **@AnibalLeaks**, créé spécifiquement pour publier la preuve : photos de carte d'identité et données personnelles de **44 célébrités argentines**, dont le président et les plus grandes stars du football du pays. L'ensemble du jeu de données mis en vente sur le marché clandestin comprenait :\n\n- Nom complet, adresse du domicile, date de naissance, sexe.\n- Dates d'émission et d'expiration de la carte d'identité.\n- Codes d'identification du travail (CUIL) et numéros de Trámite.\n- Numéros de citoyen et **photos d'identité officielles** — de facto biométriques.\n\nLe ministère de l'Intérieur argentin a déclaré officiellement que « **la base RENAPER n'a subi aucune fuite ni divulgation de données** » et a annoncé une enquête sur **huit fonctionnaires** soupçonnés d'implication interne. Le pirate a publiquement contredit le démenti gouvernemental, affirmant détenir une copie de la totalité des données.\n\n## Impact\n\n- Dossiers d'identité d'environ **45 millions d'Argentins** — soit l'ensemble de la population — exposés.\n- Photos (équivalent biométrique) de tous les citoyens incluses.\n- Personnalités publiques, dont le président et de grands footballeurs, utilisées comme preuve d'accès publique.\n- Démenti gouvernemental contre preuves clandestines : crise de crédibilité pour le RENAPER.\n- Enquête sur l'implication de fonctionnaires internes ; aucune inculpation publique signalée.\n\n## Pourquoi cela compte\n\nLe RENAPER argentin est la plus grande **fuite de base d'identité nationale** publiquement révélée de l'histoire latino-américaine. Le cas démontre comment **un seul compte VPN inter-agences compromis** peut convertir le registre d'identité d'un pays entier en un actif clandestin négociable — et comment les démentis officiels peuvent aggraver le préjudice lorsque des preuves techniques publiques les contredisent.",
+      "timeline": [
+        {
+          "date": "2021-09",
+          "event": "Un attaquant obtient les identifiants d'un compte VPN appartenant à une autre branche du gouvernement argentin et l'utilise pour interroger la base d'identité nationale du RENAPER."
+        },
+        {
+          "date": "2021-10-13",
+          "event": "Un compte Twitter nouvellement créé, @AnibalLeaks, publie les photos de carte d'identité et les détails personnels de 44 célébrités argentines, dont le président Alberto Fernández et les footballeurs Lionel Messi et Sergio Agüero, comme preuve d'accès."
+        },
+        {
+          "date": "2021-10-18",
+          "event": "Les dossiers de l'ensemble de la population argentine — environ 45 millions de personnes, dont nom complet, adresse, date de naissance, sexe, dates d'émission/expiration de la carte d'identité, codes d'identification d'emploi, numéros de citoyen et photos d'identité officielles — sont mis en vente sur un forum du dark web."
+        },
+        {
+          "date": "2021-10",
+          "event": "Le ministère de l'Intérieur argentin déclare que la base RENAPER « n'a subi aucune fuite de données » et enquête sur huit fonctionnaires soupçonnés d'implication interne ; le vendeur contredit la déclaration officielle."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2021-10-13T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:07.836Z",
+  "updatedAt": "2026-11-30T20:59:08.714Z"
 }

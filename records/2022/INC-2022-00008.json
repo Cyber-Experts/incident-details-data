@@ -1,166 +1,117 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2022-00008",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2022-00008",
   "state": "published",
-  "lang": "en",
-  "title": "Swissport ransomware attack",
-  "summary": "The BlackCat (ALPHV) ransomware gang struck aviation ground-handling giant Swissport, delaying flights at Zurich Airport and stealing 1.6 TB of data that was later leaked online.",
-  "dates": {
-    "disclosed": "2022-02-03",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2022-02-03T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:09.828Z"
+  "source": {
+    "key": "cb:swissport-2022",
+    "hash": "ce720c98c0f92113b46a5464c66af5a62b9612ee8388d8df6cd479ff27356970"
   },
-  "claim": null,
+  "disclosedOn": "2022-02-03",
   "classification": {
-    "vector": "unknown",
+    "confidence": "confirmed",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "confirmed",
-    "actorType": "criminal",
-    "responseStatus": "resolved"
+    "responseStatus": "resolved",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 4.5,
-    "base": 4.5,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 2.3,
-      "organisations": 1.4,
-      "society": 1.8
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 2
-      },
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 2
-      },
-      {
-        "party": "society",
-        "kind": "FUN",
-        "severity": 2
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:M/PS:2/OB:L/OS:2/SB:L/SS:2/H:P-PRI2+O-FUN2+S-FUN2/AS:C/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00833",
-    "name": "Swissport International",
-    "slug": "swissport-international",
-    "sectors": [
-      "transportation"
-    ],
-    "naics": [
-      "48-49"
-    ],
-    "countries": [
-      "CH"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00158",
-      "name": "ALPHV",
-      "slug": "alphv",
-      "aliases": [
-        "BlackCat",
-        "Noberus"
-      ]
-    }
+  "sectors": [
+    "transportation"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
+  "countries": [
+    "CH"
+  ],
+  "tags": [
+    "ransomware",
+    "blackcat",
+    "alphv",
+    "aviation",
+    "switzerland"
+  ],
+  "figures": {
     "peopleAffected": 1733,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
     "downtimeHours": 48
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:M/PS:2/OB:L/OS:2/SB:L/SS:2/H:P-PRI2+O-FUN2+S-FUN2",
+  "victim": {
+    "name": "Swissport International",
+    "hq": {
+      "lat": 47.4647,
+      "lng": 8.5492,
+      "city": "Opfikon (Zurich)"
+    }
+  },
+  "actorNames": [
+    "ALPHV"
+  ],
+  "parties": [
     {
-      "date": "2022-02-03",
-      "event": "Swissport's IT infrastructure is hit by ransomware, disrupting ground-handling operations."
+      "role": "victim",
+      "ref": "ORG-00833",
+      "name": "Swissport International"
     },
     {
-      "date": "2022-02-04",
-      "event": "Swissport reports the incident and takes affected systems offline; 22 flights are delayed at Zurich Airport."
-    },
-    {
-      "date": "2022-02-06",
-      "event": "Swissport says the attack was largely contained within about 48 hours using manual fallback procedures."
-    },
-    {
-      "date": "2022-02-14",
-      "event": "The BlackCat (ALPHV) gang claims the attack and begins leaking 1.6 TB of stolen data, including personal and HR records."
+      "role": "actor",
+      "ref": "ACT-00158",
+      "name": "ALPHV"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "swissport-2022"
+  },
   "references": [
     "https://www.bleepingcomputer.com/news/security/blackcat-alphv-claims-swissport-ransomware-attack-leaks-data/",
     "https://www.computerweekly.com/news/252513488/BlackCat-ransomware-gang-claims-responsibility-for-Swissport-attack",
     "https://www.pentasecurity.com/blog/security-weekly-swissport-alphv-blackcat-ransomware/",
     "https://cds.thalesgroup.com/en/node/120"
   ],
-  "crosswalk": {
-    "cyberbreaches": "swissport-2022"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "Swissport ransomware attack",
+      "summary": "The BlackCat (ALPHV) ransomware gang struck aviation ground-handling giant Swissport, delaying flights at Zurich Airport and stealing 1.6 TB of data that was later leaked online.",
+      "body": "On **3 February 2022**, **Swissport International** — the world's largest provider of airport ground-handling and air-cargo services, operating at hundreds of airports across some 45 countries — was hit by ransomware. The **BlackCat (ALPHV)** gang later claimed responsibility and leaked **1.6 TB** of stolen data, in an attack that briefly rippled into flight operations at **Zurich Airport**.\n\n## What happened\n\nThe ransomware struck Swissport's IT infrastructure on 3 February. The company reported the incident publicly on **4 February**, stating that parts of its IT systems were affected and that compromised devices had been taken offline. Ground-handling disruptions caused **22 flight delays at Zurich Airport**, though the operational impact stayed limited because staff fell back on manual workarounds and redundant systems.\n\nSwissport said it **contained the incident within about 48 hours**. On **14 February 2022**, the **BlackCat (ALPHV)** ransomware operation — a Russian-speaking group that had evolved out of the DarkSide/BlackMatter lineage behind the 2021 Colonial Pipeline attack — claimed the breach and published a sample of stolen files on its leak site.\n\n## Impact\n\n- **22 flights** were delayed at Zurich Airport on the day of the attack; broader ground-handling operations were degraded for roughly **48 hours**.\n- BlackCat claimed to have stolen and offered for leak **1.6 TB** of data.\n- The leaked sample included **personal and HR information**, such as job-applicant records, passport scans, and other identity documents — a classic **double-extortion** play combining encryption with data theft.\n\n## Response\n\nSwissport activated business-continuity procedures, isolated affected systems, and restored operations within days. The company worked with external incident responders and cooperated with authorities. It publicly stated that flight operations were not materially affected beyond the initial delays and that it had no indication of broader operational compromise.\n\n## Why it matters\n\nThe Swissport attack underscored the **systemic fragility of aviation supply chains**: because ground handlers sit at the operational heart of dozens of airlines and airports, even a quickly contained intrusion can cascade into flight delays across a hub. Coming weeks after ransomware disruptions at European oil terminals, it became a reference case for how the **BlackCat/ALPHV** affiliate model targeted critical-infrastructure operators, and it reinforced calls for stronger third-party and operational-technology resilience across the air-transport sector.",
+      "timeline": [
+        {
+          "date": "2022-02-03",
+          "event": "Swissport's IT infrastructure is hit by ransomware, disrupting ground-handling operations."
+        },
+        {
+          "date": "2022-02-04",
+          "event": "Swissport reports the incident and takes affected systems offline; 22 flights are delayed at Zurich Airport."
+        },
+        {
+          "date": "2022-02-06",
+          "event": "Swissport says the attack was largely contained within about 48 hours using manual fallback procedures."
+        },
+        {
+          "date": "2022-02-14",
+          "event": "The BlackCat (ALPHV) gang claims the attack and begins leaking 1.6 TB of stolen data, including personal and HR records."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Swissport",
+      "summary": "Le gang de rançongiciel BlackCat (ALPHV) a frappé le géant de l'assistance aéroportuaire Swissport, retardant des vols à l'aéroport de Zurich et volant 1,6 To de données ensuite divulguées en ligne.",
+      "body": "Le **3 février 2022**, **Swissport International** — le plus grand prestataire mondial d'assistance au sol aéroportuaire et de fret aérien, présent dans des centaines d'aéroports d'environ 45 pays — a été frappé par un rançongiciel. Le gang **BlackCat (ALPHV)** a revendiqué par la suite l'attaque et divulgué **1,6 To** de données volées, dans une attaque qui a brièvement eu des répercussions sur les opérations de vol à l'**aéroport de Zurich**.\n\n## Ce qui s'est passé\n\nLe rançongiciel a frappé l'infrastructure informatique de Swissport le 3 février. L'entreprise a signalé publiquement l'incident le **4 février**, indiquant que certaines parties de ses systèmes informatiques étaient touchées et que les appareils compromis avaient été mis hors ligne. Les perturbations de l'assistance au sol ont provoqué **22 retards de vols à l'aéroport de Zurich**, bien que l'impact opérationnel soit resté limité car le personnel a eu recours à des solutions manuelles et à des systèmes redondants.\n\nSwissport a indiqué avoir **maîtrisé l'incident en environ 48 heures**. Le **14 février 2022**, l'opération de rançongiciel **BlackCat (ALPHV)** — un groupe russophone issu de la lignée DarkSide/BlackMatter à l'origine de l'attaque de Colonial Pipeline en 2021 — a revendiqué l'atteinte et publié un échantillon de fichiers volés sur son site de fuite.\n\n## Impact\n\n- **22 vols** ont été retardés à l'aéroport de Zurich le jour de l'attaque ; les opérations d'assistance au sol plus larges ont été dégradées pendant environ **48 heures**.\n- BlackCat a affirmé avoir volé et mis en fuite **1,6 To** de données.\n- L'échantillon divulgué comprenait des **informations personnelles et RH**, telles que des dossiers de candidats à l'emploi, des scans de passeport et d'autres pièces d'identité — un cas classique de **double extorsion** combinant chiffrement et vol de données.\n\n## Réponse\n\nSwissport a activé ses procédures de continuité d'activité, isolé les systèmes affectés et rétabli ses opérations en quelques jours. L'entreprise a travaillé avec des intervenants externes en réponse à incident et coopéré avec les autorités. Elle a publiquement déclaré que les opérations de vol n'avaient pas été affectées de manière significative au-delà des retards initiaux et qu'elle n'avait aucune indication d'une compromission opérationnelle plus large.\n\n## Pourquoi c'est important\n\nL'attaque de Swissport a souligné la **fragilité systémique des chaînes d'approvisionnement de l'aviation** : parce que les agents d'assistance au sol se situent au cœur opérationnel de dizaines de compagnies aériennes et d'aéroports, même une intrusion rapidement maîtrisée peut se répercuter en retards de vols sur tout un hub. Survenant quelques semaines après des perturbations par rançongiciel dans des terminaux pétroliers européens, elle est devenue un cas de référence sur la manière dont le modèle d'affiliés **BlackCat/ALPHV** ciblait les opérateurs d'infrastructures critiques, et elle a renforcé les appels à une plus grande résilience des tiers et des technologies opérationnelles dans tout le secteur du transport aérien.",
+      "timeline": [
+        {
+          "date": "2022-02-03",
+          "event": "L'infrastructure informatique de Swissport est frappée par un rançongiciel, perturbant les opérations d'assistance au sol."
+        },
+        {
+          "date": "2022-02-04",
+          "event": "Swissport signale l'incident et met hors ligne les systèmes affectés ; 22 vols sont retardés à l'aéroport de Zurich."
+        },
+        {
+          "date": "2022-02-06",
+          "event": "Swissport indique que l'attaque a été largement maîtrisée en environ 48 heures grâce à des procédures de secours manuelles."
+        },
+        {
+          "date": "2022-02-14",
+          "event": "Le gang BlackCat (ALPHV) revendique l'attaque et commence à divulguer 1,6 To de données volées, dont des données personnelles et RH."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2022-02-03T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:08.433Z",
+  "updatedAt": "2026-11-30T20:59:09.828Z"
 }

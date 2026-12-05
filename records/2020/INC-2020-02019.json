@@ -1,218 +1,136 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2020-02019",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2020-02019",
   "state": "published",
-  "lang": "en",
-  "title": "Microsoft: source code of Azure, Intune and Exchange components viewed and partly downloaded by the SolarWinds intruders",
-  "summary": "Microsoft said on 31 December 2020 that it had found and removed malicious SolarWinds applications in its environment and that an internal account had been used to view source code in several repositories, without the right to change it. Its final update of 18 February 2021 said the intruders first viewed files in late November 2020, downloaded some component source code from a small subset of Azure, Intune and Exchange repositories, and lost access when Microsoft secured the accounts in December; failed attempts continued into early January 2021. Microsoft found no evidence of access to production services or customer data, nor that its systems were used to attack others. The United States attributed the campaign to Russia's foreign intelligence service (SVR) in April 2021.",
-  "dates": {
-    "disclosed": "2020-12-31",
-    "occurred": null,
-    "confirmed": "2020-12-31",
-    "published": "2026-12-02T18:45:46.855Z",
-    "updated": "2026-12-02T18:45:46.856Z"
+  "indexable": true,
+  "source": {
+    "key": "id:2020-12-31-microsoft",
+    "hash": "f2e71dcdd3a57a79cdb908903b6b96e155af9f6ebfc6d70d7a166727e88eb021"
   },
-  "claim": null,
+  "eventKey": "solarwinds-2020",
+  "disclosedOn": "2020-12-31",
+  "confirmedOn": "2020-12-31",
   "classification": {
-    "vector": "supply-chain",
+    "confidence": "confirmed",
     "impact": "data-theft",
+    "vector": "supply-chain",
     "motive": "espionage",
+    "actorType": "state",
     "causes": [
       "ICE-402"
-    ],
-    "confidence": "confirmed",
-    "actorType": "state",
-    "responseStatus": "unknown"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2.1,
-    "base": 2.1,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 2.1,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "PRI",
-        "severity": 3
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "A",
-      "SP": "C"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:N/PS:0/OB:L/OS:3/SB:N/SS:0/H:O-PRI3/AS:C/AC:A/SP:C"
-  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "stateAttributions": [
+    {
+      "by": "US",
+      "basis": "government-attribution",
+      "source": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2021/04/15/fact-sheet-imposing-costs-for-harmful-foreign-activities-by-the-russian-government/",
+      "country": "RU",
+      "certainty": "stated"
+    }
+  ],
   "harm": {
     "data": "stolen",
-    "sensitivity": null,
-    "secrets": "protected",
-    "integrity": "none",
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
+    "integrity": "none"
   },
+  "rated": "PB:N/PS:0/OB:L/OS:3/SB:N/SS:0/H:O-PRI3",
   "victim": {
-    "id": "ORG-03307",
-    "name": "Microsoft",
-    "slug": "microsoft",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "sameEvent": [
-      "INC-2020-00112",
-      "INC-2020-02015",
-      "INC-2020-02016",
-      "INC-2020-02017",
-      "INC-2020-02018",
-      "INC-2021-03846",
-      "INC-2021-03847",
-      "INC-2021-03848",
-      "INC-2021-03849",
-      "INC-2021-03853"
-    ],
-    "stateAttributions": [
-      {
-        "by": "US",
-        "basis": "government-attribution",
-        "source": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2021/04/15/fact-sheet-imposing-costs-for-harmful-foreign-activities-by-the-russian-government/",
-        "country": "RU",
-        "certainty": "stated"
-      }
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "name": "Microsoft"
   },
-  "actors": [
+  "actorNames": [
+    "APT29"
+  ],
+  "parties": [
     {
-      "id": "ACT-00087",
+      "role": "victim",
+      "ref": "ORG-03307",
+      "name": "Microsoft"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00087",
       "name": "APT29",
-      "slug": "apt29",
-      "aliases": [
-        "Group 100",
-        "COZY BEAR",
-        "The Dukes",
-        "Minidionis",
-        "SeaDuke",
-        "YTTRIUM",
-        "IRON HEMLOCK",
-        "Grizzly Steppe",
-        "ATK7",
-        "Cloaked Ursa",
-        "TA421",
-        "Blue Kitsune",
-        "ITG11",
-        "BlueBravo",
-        "Nobelium",
-        "UAC-0029",
-        "Midnight Blizzard",
-        "UNC2452",
-        "DarkHalo",
-        "StellarParticle",
-        "Solar Phoenix"
-      ],
-      "externalIds": {
-        "misp": "b2056ff0-00b9-482e-b11c-c771daa5f28a",
-        "mitre": "G0016",
-        "malpedia": "APT29"
-      },
-      "attribution": {
-        "basis": "government-attribution",
-        "certainty": "stated",
-        "source": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2021/04/15/fact-sheet-imposing-costs-for-harmful-foreign-activities-by-the-russian-government/"
-      }
+      "basis": "government-attribution",
+      "source": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2021/04/15/fact-sheet-imposing-costs-for-harmful-foreign-activities-by-the-russian-government/"
+    },
+    {
+      "role": "malware",
+      "ref": "malware/sunburst",
+      "name": "SUNBURST"
     }
   ],
-  "individuals": [],
-  "malware": [
+  "links": [
     {
-      "name": "SUNBURST",
-      "slug": "sunburst",
-      "externalIds": {
-        "mitre": "S0559"
-      }
-    }
-  ],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [
-      "INC-2020-00112"
-    ],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2020-11",
-      "event": "The intruders first view Microsoft source code files."
-    },
-    {
-      "date": "2020-12",
-      "event": "Microsoft secures the accounts used and removes the malicious SolarWinds binaries."
-    },
-    {
-      "date": "2020-12-31",
-      "event": "Microsoft discloses that source code repositories were viewed."
-    },
-    {
-      "date": "2021-02-18",
-      "event": "Final update: some Azure, Intune and Exchange component code was downloaded."
-    },
-    {
-      "date": "2021-04-15",
-      "event": "The United States names the SVR as the author of the campaign."
+      "type": "downstream-of",
+      "to": "INC-2020-00112",
+      "source": "https://www.microsoft.com/msrc/blog/2020/12/microsoft-internal-solorigate-investigation-update",
+      "createdAt": "2026-12-02T18:45:46.859Z"
     }
   ],
   "references": [
     "https://www.microsoft.com/msrc/blog/2020/12/microsoft-internal-solorigate-investigation-update",
     "https://www.microsoft.com/en-us/msrc/blog/2021/02/microsoft-internal-solorigate-investigation-final-update/"
   ],
-  "crosswalk": {},
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Espionage"
+  "texts": {
+    "en": {
+      "title": "Microsoft: source code of Azure, Intune and Exchange components viewed and partly downloaded by the SolarWinds intruders",
+      "summary": "Microsoft said on 31 December 2020 that it had found and removed malicious SolarWinds applications in its environment and that an internal account had been used to view source code in several repositories, without the right to change it. Its final update of 18 February 2021 said the intruders first viewed files in late November 2020, downloaded some component source code from a small subset of Azure, Intune and Exchange repositories, and lost access when Microsoft secured the accounts in December; failed attempts continued into early January 2021. Microsoft found no evidence of access to production services or customer data, nor that its systems were used to attack others. The United States attributed the campaign to Russia's foreign intelligence service (SVR) in April 2021.",
+      "timeline": [
+        {
+          "date": "2020-11",
+          "event": "The intruders first view Microsoft source code files."
+        },
+        {
+          "date": "2020-12",
+          "event": "Microsoft secures the accounts used and removes the malicious SolarWinds binaries."
+        },
+        {
+          "date": "2020-12-31",
+          "event": "Microsoft discloses that source code repositories were viewed."
+        },
+        {
+          "date": "2021-02-18",
+          "event": "Final update: some Azure, Intune and Exchange component code was downloaded."
+        },
+        {
+          "date": "2021-04-15",
+          "event": "The United States names the SVR as the author of the campaign."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Microsoft : du code source de composants Azure, Intune et Exchange consulté et en partie téléchargé par les auteurs de l’attaque SolarWinds",
+      "summary": "Microsoft a indiqué le 31 décembre 2020 avoir trouvé et supprimé des applications SolarWinds malveillantes dans son environnement et qu’un compte interne, sans droit de modification, avait servi à consulter du code source dans plusieurs dépôts. Dans son point final du 18 février 2021, l’éditeur précise que les intrus ont consulté des fichiers dès fin novembre 2020, téléchargé une partie du code de quelques dépôts de composants Azure, Intune et Exchange, et perdu leur accès lorsque Microsoft a sécurisé les comptes en décembre ; des tentatives infructueuses se sont poursuivies jusqu’au début de janvier 2021. Microsoft n’a trouvé aucune trace d’accès aux services de production ou aux données clients, ni d’usage de ses systèmes pour attaquer des tiers. Les États-Unis ont attribué la campagne au service de renseignement extérieur russe (SVR) en avril 2021.",
+      "timeline": [
+        {
+          "date": "2020-11",
+          "event": "Les intrus consultent pour la première fois des fichiers de code source de Microsoft."
+        },
+        {
+          "date": "2020-12",
+          "event": "Microsoft sécurise les comptes utilisés et supprime les binaires SolarWinds malveillants."
+        },
+        {
+          "date": "2020-12-31",
+          "event": "Microsoft révèle que des dépôts de code source ont été consultés."
+        },
+        {
+          "date": "2021-02-18",
+          "event": "Point final : une partie du code de composants Azure, Intune et Exchange a été téléchargée."
+        },
+        {
+          "date": "2021-04-15",
+          "event": "Les États-Unis désignent le SVR comme auteur de la campagne."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-12-02T18:45:46.855Z",
+  "createdAt": "2026-12-02T18:45:46.856Z",
+  "updatedAt": "2026-12-02T18:45:46.856Z"
 }

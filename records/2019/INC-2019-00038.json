@@ -1,163 +1,134 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2019-00038",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2019-00038",
   "state": "published",
-  "lang": "en",
-  "title": "First American Financial document exposure",
-  "summary": "An insecure direct object reference (IDOR) flaw on First American Financial's website exposed roughly 885 million title-insurance and mortgage documents — including Social Security numbers, bank account details, and driver's-license images — dating back to 2003, accessible to anyone without authentication.",
-  "dates": {
-    "disclosed": "2019-05-24",
-    "occurred": "2003-01-01",
-    "confirmed": null,
-    "published": "2019-05-24T12:00:00.000Z",
-    "updated": "2026-11-28T10:30:32.579Z"
+  "source": {
+    "key": "cb:first-american-2019",
+    "hash": "04d8796e425d6d7c53d52b09f5bd11245058e0e28326070169cd1b559ae6979d"
   },
-  "claim": null,
+  "disclosedOn": "2019-05-24",
+  "occurredOn": "2003-01-01",
   "classification": {
-    "vector": "vulnerability-exploit",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "unknown",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit",
     "responseStatus": "resolved"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 4.8,
-    "base": 4.8,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 4.5,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 2
-      },
-      {
-        "party": "organisations",
-        "kind": "PRO",
-        "severity": 1
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U",
-      "CO": "6"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:X/PS:2/OB:L/OS:1/SB:N/SS:0/H:P-PRI2+O-PRO1/AS:C/AC:U/CO:6"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "financial",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00539",
-    "name": "First American Financial Corporation",
-    "slug": "first-american-financial-corporation",
-    "sectors": [
-      "finance"
-    ],
-    "naics": [
-      "52"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "idor",
+    "data-exposure",
+    "title-insurance",
+    "real-estate",
+    "broken-access-control",
+    "sec-settlement"
+  ],
+  "figures": {
     "recordsAffected": 885000000,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": 1487616,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "lossUsd": 1487616
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:X/PS:2/OB:L/OS:1/SB:N/SS:0/H:P-PRI2+O-PRO1",
+  "victim": {
+    "name": "First American Financial Corporation",
+    "hq": {
+      "lat": 33.6783,
+      "lng": -117.8612,
+      "city": "Santa Ana, California"
+    }
+  },
+  "parties": [
     {
-      "date": "2003",
-      "event": "Earliest documents later found exposed are dated to this year; the affected application accumulates records over the following 16 years."
-    },
-    {
-      "date": "2017-03",
-      "event": "Documents appear to have been publicly accessible via the IDOR flaw from at least this date, per later analysis."
-    },
-    {
-      "date": "2019-05-24",
-      "event": "A cybersecurity journalist (Brian Krebs), tipped off by a real-estate developer, notifies First American of the vulnerability."
-    },
-    {
-      "date": "2019-05-24",
-      "event": "First American takes the affected application offline by Friday afternoon to remediate the exposure."
-    },
-    {
-      "date": "2019-05-25",
-      "event": "The exposure is publicly reported, revealing roughly 885 million documents were accessible without authentication."
-    },
-    {
-      "date": "2020-07-21",
-      "event": "The New York Department of Financial Services files charges under its Cybersecurity Regulation — its first such action."
-    },
-    {
-      "date": "2021-06-15",
-      "event": "The SEC settles charges over disclosure-controls failures; First American agrees to pay a $487,616 penalty."
+      "role": "victim",
+      "ref": "ORG-00539",
+      "name": "First American Financial Corporation"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "first-american-2019"
+  },
   "references": [
     "https://www.securityweek.com/first-american-financial-exposed-millions-sensitive-documents/",
     "https://www.scworld.com/news/first-american-financial-website-leaked-885-million-documents",
     "https://www.engadget.com/2019-05-25-first-american-leak.html",
     "https://www.sec.gov/newsroom/press-releases/2021-102"
   ],
-  "crosswalk": {
-    "cyberbreaches": "first-american-2019"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "First American Financial document exposure",
+      "summary": "An insecure direct object reference (IDOR) flaw on First American Financial's website exposed roughly 885 million title-insurance and mortgage documents — including Social Security numbers, bank account details, and driver's-license images — dating back to 2003, accessible to anyone without authentication.",
+      "body": "On **24 May 2019**, the U.S. title-insurance and real-estate-settlement giant **First American Financial Corporation** was found to have exposed roughly **885 million documents** — among the largest data exposures in history by record count — through a trivially exploitable web-application flaw. The exposed files contained some of the most sensitive personal data imaginable: Social Security numbers, bank-account numbers, mortgage and tax records, wire-transfer receipts, and images of driver's licenses.\n\n## What happened\n\nThe root cause was an **insecure direct object reference (IDOR)** — a form of broken access control. First American's document-sharing application generated URLs containing a **sequential, numeric document identifier**, for example `…/DocumentDisplay.aspx?...&dm=...&numbers...`. Anyone with a single valid link could simply **increment or decrement the number** in the URL to retrieve a different customer's document — with **no login, authentication, or authorization check** of any kind.\n\nBecause the identifiers were sequential, the entire archive of roughly **885 million documents**, the earliest dated to **2003**, could be enumerated automatically by a script. Later analysis indicated the records had likely been publicly reachable since at least **March 2017**.\n\nThe flaw was disclosed to First American on **24 May 2019** by cybersecurity journalist **Brian Krebs**, who had been tipped off by a real-estate developer unable to get the company's attention. First American took the affected application offline the same afternoon. It was never publicly confirmed whether malicious actors had bulk-harvested the archive before remediation.\n\n## What was exposed\n\nThe documents related to real-estate transactions and contained:\n\n- **Social Security numbers**\n- **Bank account numbers and bank statements**\n- **Mortgage and tax records**\n- **Wire-transfer receipts and instructions**\n- **Driver's-license images**\n\n## Impact\n\n- Approximately **885 million documents** spanning 16 years were exposed without authentication.\n- In **July 2020**, the **New York Department of Financial Services** brought charges under its Cybersecurity Regulation — the first enforcement action under that rule — and First American later agreed to a **$1 million** settlement with NYDFS.\n- In **June 2021**, the **U.S. Securities and Exchange Commission** settled charges that First American had **inadequate disclosure controls**: senior executives signing the company's public statements were unaware that the firm's own security team had flagged the same vulnerability months earlier. First American paid a **$487,616** penalty.\n\n## Why it matters\n\nFirst American is the textbook case for **broken access control** — now ranked the **#1 risk in the OWASP Top 10**. No malware, no zero-day, no phishing: just a predictable numeric identifier and a missing authorization check. The incident also became a landmark in **regulatory accountability for cybersecurity disclosure**. The SEC's action established that publicly traded companies must ensure that the executives certifying disclosures are actually informed of known material vulnerabilities — making internal security-to-leadership communication a matter of securities-law compliance, not just IT hygiene.",
+      "timeline": [
+        {
+          "date": "2003",
+          "event": "Earliest documents later found exposed are dated to this year; the affected application accumulates records over the following 16 years."
+        },
+        {
+          "date": "2017-03",
+          "event": "Documents appear to have been publicly accessible via the IDOR flaw from at least this date, per later analysis."
+        },
+        {
+          "date": "2019-05-24",
+          "event": "A cybersecurity journalist (Brian Krebs), tipped off by a real-estate developer, notifies First American of the vulnerability."
+        },
+        {
+          "date": "2019-05-24",
+          "event": "First American takes the affected application offline by Friday afternoon to remediate the exposure."
+        },
+        {
+          "date": "2019-05-25",
+          "event": "The exposure is publicly reported, revealing roughly 885 million documents were accessible without authentication."
+        },
+        {
+          "date": "2020-07-21",
+          "event": "The New York Department of Financial Services files charges under its Cybersecurity Regulation — its first such action."
+        },
+        {
+          "date": "2021-06-15",
+          "event": "The SEC settles charges over disclosure-controls failures; First American agrees to pay a $487,616 penalty."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Exposition de documents First American Financial",
+      "summary": "Une faille de référence directe à un objet non sécurisée (IDOR) sur le site web de First American Financial a exposé environ 885 millions de documents d'assurance-titre et de crédit immobilier — dont des numéros de sécurité sociale, des coordonnées bancaires et des images de permis de conduire — remontant à 2003, accessibles à quiconque sans authentification.",
+      "body": "Le **24 mai 2019**, le géant américain de l'assurance-titre et du règlement des transactions immobilières **First American Financial Corporation** s'est avéré avoir exposé environ **885 millions de documents** — l'une des plus vastes expositions de données de l'histoire en nombre d'enregistrements — à travers une faille d'application web trivialement exploitable. Les fichiers exposés contenaient parmi les données personnelles les plus sensibles qui soient : numéros de sécurité sociale, numéros de compte bancaire, dossiers de crédit immobilier et fiscaux, reçus de virements et images de permis de conduire.\n\n## Ce qui s'est passé\n\nLa cause première était une **référence directe à un objet non sécurisée (IDOR)** — une forme de contrôle d'accès défaillant. L'application de partage de documents de First American générait des URL contenant un **identifiant de document numérique séquentiel**, par exemple `…/DocumentDisplay.aspx?...&dm=...&numéros...`. Quiconque disposait d'un seul lien valide pouvait simplement **incrémenter ou décrémenter le numéro** dans l'URL pour récupérer le document d'un autre client — sans **aucune connexion, authentification ni vérification d'autorisation** d'aucune sorte.\n\nLes identifiants étant séquentiels, l'intégralité de l'archive d'environ **885 millions de documents**, le plus ancien datant de **2003**, pouvait être énumérée automatiquement par un script. Une analyse ultérieure a indiqué que les enregistrements étaient probablement accessibles publiquement depuis au moins **mars 2017**.\n\nLa faille a été signalée à First American le **24 mai 2019** par le journaliste en cybersécurité **Brian Krebs**, alerté par un promoteur immobilier incapable d'attirer l'attention de l'entreprise. First American a mis l'application concernée hors ligne le même après-midi. Il n'a jamais été confirmé publiquement si des acteurs malveillants avaient massivement récolté l'archive avant la remédiation.\n\n## Ce qui a été exposé\n\nLes documents relatifs aux transactions immobilières contenaient :\n\n- **Numéros de sécurité sociale**\n- **Numéros de compte bancaire et relevés bancaires**\n- **Dossiers de crédit immobilier et fiscaux**\n- **Reçus et instructions de virement**\n- **Images de permis de conduire**\n\n## Impact\n\n- Environ **885 millions de documents** couvrant 16 ans ont été exposés sans authentification.\n- En **juillet 2020**, le **New York Department of Financial Services** a déposé des charges au titre de sa réglementation sur la cybersécurité — la première action coercitive sous cette règle — et First American a ensuite accepté un règlement de **1 million de dollars** avec le NYDFS.\n- En **juin 2021**, la **Securities and Exchange Commission** américaine a réglé les charges selon lesquelles First American disposait de **contrôles de divulgation inadéquats** : les hauts dirigeants signant les déclarations publiques de l'entreprise ignoraient que la propre équipe de sécurité de la société avait signalé la même vulnérabilité des mois plus tôt. First American a payé une amende de **487 616 dollars**.\n\n## Pourquoi c'est important\n\nFirst American est le cas d'école du **contrôle d'accès défaillant** — désormais classé **risque n° 1 du Top 10 de l'OWASP**. Pas de logiciel malveillant, pas de faille zero-day, pas d'hameçonnage : seulement un identifiant numérique prévisible et une vérification d'autorisation manquante. L'incident est également devenu une référence en matière de **responsabilité réglementaire pour la divulgation en cybersécurité**. L'action de la SEC a établi que les sociétés cotées doivent veiller à ce que les dirigeants certifiant les divulgations soient effectivement informés des vulnérabilités matérielles connues — faisant de la communication interne entre la sécurité et la direction une question de conformité au droit des valeurs mobilières, et pas seulement d'hygiène informatique.",
+      "timeline": [
+        {
+          "date": "2003",
+          "event": "Les plus anciens documents découverts par la suite exposés datent de cette année ; l'application concernée accumule des enregistrements au cours des 16 années suivantes."
+        },
+        {
+          "date": "2017-03",
+          "event": "Les documents semblent avoir été accessibles publiquement via la faille IDOR au moins à partir de cette date, selon une analyse ultérieure."
+        },
+        {
+          "date": "2019-05-24",
+          "event": "Un journaliste en cybersécurité (Brian Krebs), alerté par un promoteur immobilier, signale la vulnérabilité à First American."
+        },
+        {
+          "date": "2019-05-24",
+          "event": "First American met l'application concernée hors ligne dès le vendredi après-midi pour remédier à l'exposition."
+        },
+        {
+          "date": "2019-05-25",
+          "event": "L'exposition est rendue publique, révélant qu'environ 885 millions de documents étaient accessibles sans authentification."
+        },
+        {
+          "date": "2020-07-21",
+          "event": "Le New York Department of Financial Services dépose des charges au titre de sa réglementation sur la cybersécurité — sa première action de ce type."
+        },
+        {
+          "date": "2021-06-15",
+          "event": "La SEC règle les charges pour manquements aux contrôles de divulgation ; First American accepte de payer une amende de 487 616 dollars."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2019-05-24T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:00.924Z",
+  "updatedAt": "2026-11-28T10:30:32.579Z"
 }

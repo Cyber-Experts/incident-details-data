@@ -1,138 +1,79 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00712",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00712",
   "state": "published",
-  "lang": "en",
-  "title": "Vietnam-linked APIS database exposes 220 million passenger and crew records",
-  "summary": "Security researchers disclosed that an unsecured Advance Passenger Information System database hosted in Vietnamese IP space had exposed roughly 220 million passenger and crew travel records spanning 2017 to 2026 through misconfigurations and default credentials.",
-  "dates": {
-    "disclosed": "2026-09-08",
-    "occurred": "2026-06-03",
-    "confirmed": null,
-    "published": "2026-09-08T12:00:00.000Z",
-    "updated": "2026-11-30T21:01:00.606Z"
+  "source": {
+    "key": "cb:vietnam-apis-leak-2026-09-08",
+    "hash": "bf30f93c040b3291d360ab13657aebfb9807dafd81b71b330b65d223944273dd"
   },
-  "claim": null,
+  "disclosedOn": "2026-09-08",
+  "occurredOn": "2026-06-03",
   "classification": {
-    "vector": "unknown",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
-    "responseStatus": "unknown"
+    "impact": "data-theft"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 4.3,
-    "base": 4.8,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 4.5,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 2
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:X/PS:2/OB:L/OS:U/SB:N/SS:0/H:P-PRI2/AS:R/AC:U"
+  "sectors": [
+    "transportation",
+    "public-administration"
+  ],
+  "countries": [
+    "VN"
+  ],
+  "tags": [
+    "data-breach",
+    "data-exposure",
+    "aviation",
+    "misconfiguration",
+    "passport-data"
+  ],
+  "figures": {
+    "recordsAffected": 220783700
   },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "credentials",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "rated": "PB:X/PS:2/OB:L/OS:U/SB:N/SS:0/H:P-PRI2",
   "victim": {
     "name": "Vietnam-linked APIS database",
-    "kind": "dataset",
-    "slug": null,
-    "sectors": [
-      "transportation",
-      "public-administration"
-    ],
-    "naics": [
-      "48-49",
-      "92"
-    ],
-    "countries": [
-      "VN"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "kind": "dataset"
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "vietnam-apis-leak-2026-09-08"
   },
-  "impact": {
-    "recordsAffected": 220783700,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2026-06-03",
-      "event": "Researchers at Kinryū Labs discover a publicly reachable Elasticsearch cluster named 'pax-info' hosted in Viettel-assigned IP space in Hanoi."
-    },
-    {
-      "date": "2026-09-08",
-      "event": "Kinryū Labs discloses the exposure to journalists; media report that 220 million passenger and crew records were reachable without proper authentication."
-    }
-  ],
   "references": [
     "https://www.bleepingcomputer.com/news/security/220-million-traveler-records-exposed-in-vietnam-linked-apis-leak/",
     "https://securityaffairs.com/198671/data-breach/massive-vietnam-linked-apis-database-exposes-passport-and-flight-data.html",
     "https://oodaloop.com/briefs/cyber/220-million-traveler-records-exposed-in-vietnam-linked-apis-leak/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "vietnam-apis-leak-2026-09-08"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Vietnam-linked APIS database exposes 220 million passenger and crew records",
+      "summary": "Security researchers disclosed that an unsecured Advance Passenger Information System database hosted in Vietnamese IP space had exposed roughly 220 million passenger and crew travel records spanning 2017 to 2026 through misconfigurations and default credentials.",
+      "body": "On **8 September 2026**, security researchers at **Kinryū Labs** disclosed that an unsecured **Advance Passenger Information System (APIS)** database had exposed roughly **220 million** passenger and crew travel records. The database, an Elasticsearch cluster named **'pax-info'**, had been discovered on 3 June 2026 sitting on the public internet, reachable through a chain of security misconfigurations and default credentials. It was hosted in **Viettel-assigned IP space in Hanoi**, giving the leak a Vietnamese connection, though researchers could not confirm which organisation operated the system.\n\nAPIS data is the traveller information airlines transmit to border authorities before a flight. The exposed cluster held roughly **107 GB** of data across 29 indices, with its two principal indices containing about **210,318,069 passenger records and 10,465,631 crew records** — a combined **220,783,700** entries spanning January 2017 to April 2026. Fields included names, dates of birth, sex, nationalities, passport and travel-document numbers with expiry dates and issuing countries, plus flight numbers and dates, airlines, airport codes, seat assignments and baggage references.\n\n## An unclaimed, high-sensitivity exposure\n\nBecause the data was left reachable through misconfiguration rather than stolen in an intrusion, no threat actor claimed the exposure, and it was not attributed to any attacker. The sensitivity of the combination — full identity and passport details tied to detailed movement histories — makes the trove especially valuable for fraud, surveillance and targeting, even absent evidence of malicious download.\n\nAs of the disclosure, the operator of the **'pax-info'** cluster had not been identified and the exposure had not been publicly tied to a specific airline, ground handler or government agency, so remediation status could not be independently confirmed. The incident's status therefore remained **unknown**.",
+      "timeline": [
+        {
+          "date": "2026-06-03",
+          "event": "Researchers at Kinryū Labs discover a publicly reachable Elasticsearch cluster named 'pax-info' hosted in Viettel-assigned IP space in Hanoi."
+        },
+        {
+          "date": "2026-09-08",
+          "event": "Kinryū Labs discloses the exposure to journalists; media report that 220 million passenger and crew records were reachable without proper authentication."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Une base de données APIS liée au Vietnam expose 220 millions de dossiers de passagers et d'équipage",
+      "summary": "Des chercheurs en sécurité ont révélé qu'une base de données Advance Passenger Information System non sécurisée, hébergée dans l'espace IP vietnamien, avait exposé environ 220 millions de dossiers de voyage de passagers et d'équipage couvrant 2017 à 2026, en raison de mauvaises configurations et d'identifiants par défaut.",
+      "body": "Le **8 septembre 2026**, des chercheurs en sécurité de **Kinryū Labs** ont révélé qu'une base de données **Advance Passenger Information System (APIS)** non sécurisée avait exposé environ **220 millions** de dossiers de voyage de passagers et d'équipage. Cette base, un cluster Elasticsearch nommé **« pax-info »**, avait été découverte le 3 juin 2026 accessible sur l'internet public, atteignable via une série de mauvaises configurations et d'identifiants par défaut. Elle était hébergée dans **l'espace IP attribué à Viettel à Hanoï**, ce qui donnait à la fuite un lien vietnamien, même si les chercheurs n'ont pu confirmer quelle organisation exploitait le système.\n\nLes données APIS sont les informations de voyageurs que les compagnies aériennes transmettent aux autorités frontalières avant un vol. Le cluster exposé contenait environ **107 Go** de données réparties sur 29 index, ses deux index principaux renfermant environ **210 318 069 dossiers de passagers et 10 465 631 dossiers d'équipage** — soit un total de **220 783 700** entrées couvrant janvier 2017 à avril 2026. Les champs comprenaient noms, dates de naissance, sexe, nationalités, numéros de passeport et de documents de voyage avec dates d'expiration et pays d'émission, ainsi que numéros et dates de vol, compagnies, codes aéroports, attributions de sièges et références de bagages.\n\n## Une exposition non revendiquée et hautement sensible\n\nLes données ayant été laissées accessibles par mauvaise configuration plutôt que dérobées lors d'une intrusion, aucun acteur malveillant n'a revendiqué l'exposition, et celle-ci n'a été attribuée à aucun attaquant. La sensibilité de la combinaison — identité complète et détails de passeport associés à des historiques de déplacements détaillés — rend cet ensemble particulièrement précieux pour la fraude, la surveillance et le ciblage, même en l'absence de preuve de téléchargement malveillant.\n\nAu moment de la divulgation, l'exploitant du cluster **« pax-info »** n'avait pas été identifié et l'exposition n'avait pas été publiquement rattachée à une compagnie aérienne, un assistant en escale ou une agence gouvernementale précis ; l'état de la remédiation n'a donc pu être confirmé de manière indépendante. Le statut de l'incident demeurait par conséquent **inconnu**.",
+      "timeline": [
+        {
+          "date": "2026-06-03",
+          "event": "Les chercheurs de Kinryū Labs découvrent un cluster Elasticsearch accessible publiquement nommé « pax-info », hébergé dans l'espace IP attribué à Viettel à Hanoï."
+        },
+        {
+          "date": "2026-09-08",
+          "event": "Kinryū Labs divulgue l'exposition à des journalistes ; les médias rapportent que 220 millions de dossiers de passagers et d'équipage étaient accessibles sans authentification adéquate."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-09-08T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:22.988Z",
+  "updatedAt": "2026-11-30T21:01:00.606Z"
 }

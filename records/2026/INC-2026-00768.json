@@ -1,134 +1,87 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00768",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00768",
   "state": "published",
-  "lang": "en",
-  "title": "Bullhorn takes staffing platform offline to contain a cyber incident",
-  "summary": "Recruitment software provider Bullhorn confirmed a cyber incident on its platform and temporarily disabled customer access to contain it, forcing password and API credential resets across its services.",
-  "dates": {
-    "disclosed": "2026-10-17",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2026-10-17T12:00:00.000Z",
-    "updated": "2026-11-30T21:01:02.830Z"
+  "source": {
+    "key": "cb:bullhorn-2026-10-17",
+    "hash": "d262abcfdafbefda261c675f2515963bd52284d220feb59e87e71cef957d2e4c"
   },
-  "claim": null,
+  "disclosedOn": "2026-10-17",
   "classification": {
-    "vector": "unknown",
-    "impact": "unknown",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "unknown",
     "responseStatus": "contained"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 4.5,
-    "base": 4.5,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 4.5,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 2
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:X/OS:2/SB:N/SS:0/H:O-FUN2/AS:C/AC:U"
-  },
-  "harm": {
-    "data": null,
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": true,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "technology",
+    "saas",
+    "bullhorn",
+    "staffing",
+    "recruitment",
+    "outage",
+    "united-states"
+  ],
+  "rated": "PB:U/PS:U/OB:X/OS:2/SB:N/SS:0/H:O-FUN2",
   "victim": {
-    "id": "ORG-03500",
     "name": "Bullhorn",
-    "slug": "bullhorn",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 42.3528,
+      "lng": -71.0589,
+      "city": "Boston"
+    }
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "parties": [
     {
-      "date": "2026-10-17",
-      "event": "Bullhorn confirms a cyber incident on its platform and temporarily disables access to contain it."
-    },
-    {
-      "date": "2026-10-19",
-      "event": "Core ATS/CRM and other services are largely restored, with password and API credential resets required."
+      "role": "victim",
+      "ref": "ORG-03500",
+      "name": "Bullhorn"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "bullhorn-2026-10-17"
+  },
   "references": [
     "https://www.bleepingcomputer.com/news/security/bullhorn-takes-staffing-platform-offline-to-contain-cyberattack/",
     "https://www.cyberdaily.au/security/14323-hacked-ai-recruitment-platform-bullhorn-responding-to-cyber-incident",
     "https://status.bullhorn.com/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "bullhorn-2026-10-17"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Bullhorn takes staffing platform offline to contain a cyber incident",
+      "summary": "Recruitment software provider Bullhorn confirmed a cyber incident on its platform and temporarily disabled customer access to contain it, forcing password and API credential resets across its services.",
+      "body": "On **17 October 2026**, **Bullhorn** — the Boston-based maker of cloud software for staffing and recruitment agencies, serving more than 10,000 customers worldwide — confirmed that it had detected \"a cyber incident on the Bullhorn Platform.\" The company temporarily disabled access to its systems to contain the activity, triggering a system-wide outage that began after customers first reported problems posting jobs. Bullhorn said it had isolated the issue and eradicated the immediate threat, and that it was conducting a security review alongside specialists from CrowdStrike.\n\nThe disruption hit a broad swathe of Bullhorn's portfolio. Its ATS/CRM, Automation, Back Office, Talent Platform, and sandbox environments saw major outages, while products including Bullhorn for Salesforce, Onboarding365, Amplify, Analytics, and Messaging ran in a degraded state. Core services were largely restored by **19 October**, though some single sign-on users continued to report login problems.\n\n## Data and recovery\n\nAs of its disclosure, Bullhorn said it had **not determined** whether any customer data was exfiltrated and promised to notify affected individuals directly if a breach is confirmed. The company required non-SSO users to reset their passwords at next login and expired API passwords, obliging customers to rotate integration credentials; for Bullhorn-hosted instances, those changes were applied automatically. It did not disclose a restoration timeline, the attack vector, the threat actor, or the number of customers affected.\n\n## Why it matters\n\nBullhorn sits at the centre of the staffing industry's operations, holding candidate records, onboarding data, and payroll information for thousands of agencies. An outage of its core applications halts day-to-day placement and billing work across its customer base, and the forced credential resets create a window in which attackers may attempt to impersonate the vendor — a risk the company flagged by urging customers to reset passwords only through Bullhorn's own login flow and to treat unexpected reset emails with caution.",
+      "timeline": [
+        {
+          "date": "2026-10-17",
+          "event": "Bullhorn confirms a cyber incident on its platform and temporarily disables access to contain it."
+        },
+        {
+          "date": "2026-10-19",
+          "event": "Core ATS/CRM and other services are largely restored, with password and API credential resets required."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Bullhorn met sa plateforme de recrutement hors ligne pour contenir un incident cyber",
+      "summary": "L'éditeur de logiciels de recrutement Bullhorn a confirmé un incident cyber sur sa plateforme et a temporairement désactivé l'accès client pour le contenir, imposant la réinitialisation des mots de passe et des identifiants d'API sur l'ensemble de ses services.",
+      "body": "Le **17 octobre 2026**, **Bullhorn** — l'éditeur basé à Boston de logiciels cloud pour agences de recrutement et de placement, qui compte plus de 10 000 clients dans le monde — a confirmé avoir détecté « un incident cyber sur la plateforme Bullhorn ». L'entreprise a temporairement désactivé l'accès à ses systèmes pour contenir l'activité, déclenchant une panne généralisée survenue après les premiers signalements de clients incapables de publier des offres d'emploi. Bullhorn a indiqué avoir isolé le problème et éradiqué la menace immédiate, et mené une revue de sécurité aux côtés de spécialistes de CrowdStrike.\n\nLa perturbation a touché une large partie du portefeuille de Bullhorn. Ses environnements ATS/CRM, Automation, Back Office, Talent Platform et bac à sable ont subi des pannes majeures, tandis que des produits tels que Bullhorn for Salesforce, Onboarding365, Amplify, Analytics et Messaging fonctionnaient en mode dégradé. Les services principaux ont été largement rétablis le **19 octobre**, même si certains utilisateurs d'authentification unique (SSO) continuaient de signaler des problèmes de connexion.\n\n## Données et rétablissement\n\nAu moment de sa divulgation, Bullhorn a déclaré ne **pas avoir déterminé** si des données clients avaient été exfiltrées et s'est engagée à notifier directement les personnes concernées si une fuite venait à être confirmée. L'entreprise a imposé aux utilisateurs hors SSO de réinitialiser leur mot de passe à la prochaine connexion et a expiré les mots de passe d'API, obligeant les clients à renouveler leurs identifiants d'intégration ; pour les instances hébergées par Bullhorn, ces changements ont été appliqués automatiquement. Elle n'a divulgué ni calendrier de rétablissement, ni vecteur d'attaque, ni acteur malveillant, ni le nombre de clients affectés.\n\n## Pourquoi c'est important\n\nBullhorn se trouve au cœur des opérations du secteur du recrutement, hébergeant dossiers de candidats, données d'intégration et informations de paie pour des milliers d'agences. Une panne de ses applications centrales interrompt le travail quotidien de placement et de facturation à l'échelle de sa clientèle, et les réinitialisations forcées d'identifiants créent une fenêtre durant laquelle des attaquants peuvent tenter d'usurper l'identité de l'éditeur — un risque que l'entreprise a signalé en exhortant ses clients à ne réinitialiser leurs mots de passe que via le portail de connexion officiel de Bullhorn et à se méfier des e-mails de réinitialisation inattendus.",
+      "timeline": [
+        {
+          "date": "2026-10-17",
+          "event": "Bullhorn confirme un incident cyber sur sa plateforme et désactive temporairement l'accès pour le contenir."
+        },
+        {
+          "date": "2026-10-19",
+          "event": "L'ATS/CRM principal et d'autres services sont largement rétablis, avec réinitialisation obligatoire des mots de passe et des identifiants d'API."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-10-17T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:25.016Z",
+  "updatedAt": "2026-11-30T21:01:02.830Z"
 }

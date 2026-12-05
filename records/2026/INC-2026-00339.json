@@ -1,157 +1,92 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00339",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00339",
   "state": "published",
-  "lang": "en",
-  "title": "ChipSoft ransomware attack disrupts Dutch hospital software supplier",
-  "summary": "Dutch electronic patient record vendor ChipSoft, whose software is used by around 80% of hospitals in the Netherlands, was hit by ransomware, prompting hospitals to disconnect from its systems and later confirming that patient data was stolen from its cloud-hosted HiX 365 platform.",
-  "dates": {
-    "disclosed": "2026-04-07",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2026-04-07T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:46.356Z"
+  "source": {
+    "key": "cb:chipsoft-2026-04-07",
+    "hash": "f8170ffc67b17766c84163f52fa1457c1d63d188416ca03154302beec0f4bc3f"
   },
-  "claim": null,
+  "disclosedOn": "2026-04-07",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "criminal",
-    "responseStatus": "contained"
+    "responseStatus": "contained",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 5.7,
-    "base": 6.3,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 2.1,
-      "organisations": 2.7,
-      "society": 3.6
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      },
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 1
-      },
-      {
-        "party": "organisations",
-        "kind": "TRU",
-        "severity": 2
-      },
-      {
-        "party": "society",
-        "kind": "FUN",
-        "severity": 2
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:3/OB:H/OS:2/SB:H/SS:2/H:P-PRI3+O-FUN1+O-TRU2+S-FUN2/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "special",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-03083",
-    "name": "ChipSoft",
-    "slug": "chipsoft",
-    "sectors": [
-      "healthcare",
-      "information"
-    ],
-    "naics": [
-      "62",
-      "51"
-    ],
-    "countries": [
-      "NL"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2026-04-07",
-      "event": "Z-CERT, the Dutch healthcare CERT, is notified that ChipSoft has fallen victim to a ransomware attack; the company's website goes offline and hospitals are advised to disconnect and monitor their networks."
-    },
-    {
-      "date": "2026-04-08",
-      "event": "At least eleven hospitals take their patient portals offline as a precaution."
-    },
-    {
-      "date": "2026-04-17",
-      "event": "ChipSoft confirms that patient data was stolen from its cloud-hosted HiX 365 platform, after initially telling clients personal data was probably safe."
-    }
+  "sectors": [
+    "healthcare",
+    "information"
   ],
-  "references": [
-    "https://www.theregister.com/security/2026/04/08/ransomware-knocks-dutch-healthcare-software-vendor-offline/5220887",
-    "https://www.dutchnews.nl/2026/04/patient-medical-data-stolen-in-chipsoft-ransomware-attack/"
+  "countries": [
+    "NL"
+  ],
+  "tags": [
+    "ransomware",
+    "healthcare",
+    "electronic-health-records",
+    "supply-chain",
+    "netherlands",
+    "chipsoft"
+  ],
+  "rated": "PB:U/PS:3/OB:H/OS:2/SB:H/SS:2/H:P-PRI3+O-FUN1+O-TRU2+S-FUN2",
+  "victim": {
+    "name": "ChipSoft"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-03083",
+      "name": "ChipSoft"
+    }
   ],
   "crosswalk": {
     "cyberbreaches": "chipsoft-2026-04-07"
   },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "references": [
+    "https://www.theregister.com/security/2026/04/08/ransomware-knocks-dutch-healthcare-software-vendor-offline/5220887",
+    "https://www.dutchnews.nl/2026/04/patient-medical-data-stolen-in-chipsoft-ransomware-attack/"
+  ],
+  "texts": {
+    "en": {
+      "title": "ChipSoft ransomware attack disrupts Dutch hospital software supplier",
+      "summary": "Dutch electronic patient record vendor ChipSoft, whose software is used by around 80% of hospitals in the Netherlands, was hit by ransomware, prompting hospitals to disconnect from its systems and later confirming that patient data was stolen from its cloud-hosted HiX 365 platform.",
+      "body": "On **7 April 2026**, **ChipSoft**, the Dutch company whose electronic patient record software (HiX) is used by around **80% of hospitals in the Netherlands**, was hit by a **ransomware attack**. Z-CERT, the national computer emergency response team for the healthcare sector, confirmed it had been notified of the incident that day. Parts of ChipSoft's infrastructure, including its public website, were knocked offline.\n\nZ-CERT advised healthcare institutions to disconnect from ChipSoft's systems, check their networks for suspicious traffic and report anything unusual. At least **eleven hospitals** took their patient portals offline as a precaution, although most hospitals using ChipSoft software kept working.\n\n## Patient data stolen\n\nChipSoft initially told clients that personal data was \"probably\" safe. It later confirmed that **patient medical information had been stolen** from its cloud-hosted **HiX 365** platform. Those affected were customers of the hosted service, including dozens of family doctors' practices (with the largest concentration in North Limburg), rehabilitation clinics and the Rotterdam Eye Hospital. Hospitals running ChipSoft software on their own servers were not affected. The Dutch data protection authority received dozens of breach reports from affected organisations. No ransomware group had publicly claimed the attack at the time of reporting, and ChipSoft did not say whether it was in contact with the attackers.\n\n## Why it matters\n\nBecause a single vendor underpins patient records for most Dutch hospitals, the attack showed how a breach at one software supplier can force a sector-wide defensive response. The Dutch Patients' Federation criticised the lack of timely information for patients whose sensitive treatment data was exposed. The incident followed other attacks on European healthcare providers, including the January 2026 attack on Belgian hospital network AZ Monica.",
+      "timeline": [
+        {
+          "date": "2026-04-07",
+          "event": "Z-CERT, the Dutch healthcare CERT, is notified that ChipSoft has fallen victim to a ransomware attack; the company's website goes offline and hospitals are advised to disconnect and monitor their networks."
+        },
+        {
+          "date": "2026-04-08",
+          "event": "At least eleven hospitals take their patient portals offline as a precaution."
+        },
+        {
+          "date": "2026-04-17",
+          "event": "ChipSoft confirms that patient data was stolen from its cloud-hosted HiX 365 platform, after initially telling clients personal data was probably safe."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre ChipSoft, fournisseur de logiciels des hôpitaux néerlandais",
+      "summary": "L'éditeur néerlandais de dossiers patients informatisés ChipSoft, dont le logiciel équipe environ 80 % des hôpitaux des Pays-Bas, a été frappé par un rançongiciel, poussant les hôpitaux à se déconnecter de ses systèmes, avant de confirmer le vol de données de patients sur sa plateforme hébergée HiX 365.",
+      "body": "Le **7 avril 2026**, **ChipSoft**, l'entreprise néerlandaise dont le logiciel de dossier patient informatisé (HiX) est utilisé par environ **80 % des hôpitaux des Pays-Bas**, a été frappée par une **attaque par rançongiciel**. Le Z-CERT, l'équipe nationale de réponse aux incidents informatiques du secteur de la santé, a confirmé avoir été informé de l'incident le jour même. Une partie de l'infrastructure de ChipSoft, dont son site web public, a été mise hors ligne.\n\nLe Z-CERT a recommandé aux établissements de santé de se déconnecter des systèmes de ChipSoft, de rechercher tout trafic suspect sur leurs réseaux et de signaler toute anomalie. Au moins **onze hôpitaux** ont coupé leurs portails patients par précaution, même si la plupart des hôpitaux utilisant les logiciels de ChipSoft ont pu continuer à fonctionner.\n\n## Des données de patients volées\n\nChipSoft a d'abord assuré à ses clients que les données personnelles étaient « probablement » à l'abri. L'entreprise a ensuite confirmé que des **informations médicales de patients avaient été volées** sur sa plateforme hébergée dans le cloud, **HiX 365**. Les clients concernés étaient ceux du service hébergé, notamment des dizaines de cabinets de médecins généralistes (principalement dans le nord du Limbourg), des centres de rééducation et l'hôpital ophtalmologique de Rotterdam. Les hôpitaux exploitant le logiciel sur leurs propres serveurs n'ont pas été touchés. L'autorité néerlandaise de protection des données a reçu des dizaines de notifications de violation de la part des organisations concernées. Aucun groupe de rançongiciel n'avait publiquement revendiqué l'attaque au moment des faits, et ChipSoft n'a pas indiqué s'il était en contact avec les attaquants.\n\n## Pourquoi c'est important\n\nComme un seul éditeur gère les dossiers patients de la majorité des hôpitaux néerlandais, l'attaque a montré comment la compromission d'un fournisseur logiciel peut imposer une réaction défensive à tout un secteur. La Fédération néerlandaise des patients a dénoncé le manque d'information rapide des patients dont les données de traitement sensibles ont été exposées. L'incident fait suite à d'autres attaques contre des acteurs de santé européens, dont celle de janvier 2026 contre le réseau hospitalier belge AZ Monica.",
+      "timeline": [
+        {
+          "date": "2026-04-07",
+          "event": "Le Z-CERT, CERT néerlandais du secteur de la santé, est informé que ChipSoft a été victime d'un rançongiciel ; le site de l'entreprise est hors ligne et les hôpitaux sont invités à se déconnecter et à surveiller leurs réseaux."
+        },
+        {
+          "date": "2026-04-08",
+          "event": "Au moins onze hôpitaux mettent leurs portails patients hors ligne par précaution."
+        },
+        {
+          "date": "2026-04-17",
+          "event": "ChipSoft confirme le vol de données de patients sur sa plateforme hébergée HiX 365, après avoir d'abord indiqué à ses clients que les données personnelles étaient probablement intactes."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-04-07T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:14.117Z",
+  "updatedAt": "2026-11-30T21:00:46.356Z"
 }

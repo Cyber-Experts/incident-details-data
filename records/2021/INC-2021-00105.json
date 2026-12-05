@@ -1,159 +1,122 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2021-00105",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2021-00105",
   "state": "published",
-  "lang": "en",
-  "title": "Centara Hotels & Resorts data breach",
-  "summary": "The Desorden Group stole roughly 400GB of guest data spanning 2003-2021 from Thai luxury hotel chain Centara, demanding a $900,000 ransom that the company refused to pay.",
-  "dates": {
-    "disclosed": "2021-10-14",
-    "occurred": "2021-09-01",
-    "confirmed": null,
-    "published": "2021-10-14T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:08.854Z"
+  "source": {
+    "key": "cb:centara-hotels-2021",
+    "hash": "7b58aad79662eca7dd5e168e4f5a1599d7e36c87e39723402ab8fb0c6e143df3"
   },
-  "claim": null,
+  "disclosedOn": "2021-10-14",
+  "occurredOn": "2021-09-01",
   "classification": {
-    "vector": "unknown",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "impact": "data-theft",
     "responseStatus": "resolved"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.1,
-    "base": 1.2,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:1/OB:L/OS:U/SB:U/SS:U/H:P-PRI1/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
+  "sectors": [
+    "accommodation-food"
+  ],
+  "countries": [
+    "TH"
+  ],
+  "tags": [
+    "data-breach",
+    "extortion",
+    "hospitality",
+    "desorden-group",
+    "ransom-refused"
+  ],
+  "figures": {
+    "ransomDemandedUsd": 900000
   },
   "victim": {
-    "id": "ORG-00810",
     "name": "Centara Hotels & Resorts",
-    "slug": "centara-hotels-and-resorts",
-    "sectors": [
-      "accommodation-food"
-    ],
-    "naics": [
-      "72"
-    ],
-    "countries": [
-      "TH"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 13.7563,
+      "lng": 100.5018,
+      "city": "Bangkok"
+    }
   },
-  "actors": [
+  "actorNames": [
+    "Desorden Group"
+  ],
+  "parties": [
     {
-      "id": "ACT-00117",
-      "name": "Desorden Group",
-      "slug": "desorden-group",
-      "externalIds": {
-        "misp": "e89ebfcb-e7a3-4b2d-b0d7-399bb4904e27",
-        "malpedia": "Desorden Group"
-      }
+      "role": "victim",
+      "ref": "ORG-00810",
+      "name": "Centara Hotels & Resorts"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00117",
+      "name": "Desorden Group"
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "centara-hotels-2021"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": 900000,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2021-09",
-      "event": "The Desorden Group breaches Centara Hotels & Resorts' systems and exfiltrates guest databases."
-    },
-    {
-      "date": "2021-10-14",
-      "event": "The breach is publicly reported; Desorden claims roughly 400GB of files from all 70 Centara properties."
-    },
-    {
-      "date": "2021-10",
-      "event": "Desorden demands a ransom of about $900,000 to prevent publication of the stolen data."
-    },
-    {
-      "date": "2021-10",
-      "event": "Centara declines to pay, and the attackers begin leaking and threatening to publish the data."
-    },
-    {
-      "date": "2021-10",
-      "event": "The attackers claim the breach extended to parent Central Group, including data from over 2,000 restaurants."
-    }
-  ],
   "references": [
     "https://seclists.org/dataloss/2021/q4/70",
     "https://www.bangkokpost.com/business/2202723",
     "https://www.databreaches.net/desorden-group-attacks-and-leaks-data-of-centara-hotels-resorts/",
     "https://www.comparitech.com/news/centara-hotels-data-breach/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "centara-hotels-2021"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Centara Hotels & Resorts data breach",
+      "summary": "The Desorden Group stole roughly 400GB of guest data spanning 2003-2021 from Thai luxury hotel chain Centara, demanding a $900,000 ransom that the company refused to pay.",
+      "body": "In **October 2021**, the cybercriminal collective known as the **Desorden Group** announced that it had breached **Centara Hotels & Resorts**, one of Thailand's largest luxury hotel operators, and exfiltrated roughly **400GB** of guest and corporate data. When Centara refused to pay a **~$900,000 ransom**, the attackers began leaking the stolen files.\n\n## Who was hit\n\n**Centara Hotels & Resorts** operates **around 70 properties** and is owned by **Central Group**, one of Thailand's largest conglomerates. The breach therefore reached well beyond a single hotel: the attackers claimed to have pulled guest records from **all 70 Centara hotels**, with data dating from **2003 to 2021**, plus advance bookings stretching into December 2021.\n\n## What was stolen\n\nAccording to the attackers, the compromised data included:\n\n- Guest **names** and **booking information**\n- **Phone numbers** and **email addresses**\n- **Home addresses**\n- **Photos of identity documents**, plus claimed passport and national ID numbers\n\nThe Desorden Group said the total haul amounted to **approximately 400GB** of files. They further claimed the intrusion extended into parent **Central Group's** systems, exposing a further **80GB** of customer and business records, including details tied to **more than 2,000 restaurants** operating in Thailand.\n\n## The extortion\n\nThe Desorden Group's model was **double-extortion without encryption** — they did not deploy ransomware to lock systems, but instead stole the data and threatened to publish or sell it unless paid. They demanded a ransom of roughly **$900,000**.\n\n**Centara refused to pay.** In response, the attackers published samples and threatened wider release, consistent with their pattern in other regional attacks. The group had previously been linked to intrusions at **Acer** and the Malaysian servers of **ABX Express Enterprise**, marking them as a persistent threat to Southeast Asian targets.\n\n## Why it matters\n\nThe Centara breach stands out as one of the most significant **hospitality-sector** incidents in Thailand. Hotels are high-value targets because they aggregate exactly the data identity thieves want — names, contact details, home addresses and scanned passports — across millions of guests and many years.\n\nThe case also illustrated the rise of **exfiltration-only extortion**: by skipping encryption, attackers avoid disrupting operations (and the attention that brings) while still holding the victim hostage over reputational and regulatory exposure. Centara's decision **not to pay** aligned with law-enforcement guidance, but left affected guests exposed to the consequences of publication — a tension at the heart of every modern data-extortion case.",
+      "timeline": [
+        {
+          "date": "2021-09",
+          "event": "The Desorden Group breaches Centara Hotels & Resorts' systems and exfiltrates guest databases."
+        },
+        {
+          "date": "2021-10-14",
+          "event": "The breach is publicly reported; Desorden claims roughly 400GB of files from all 70 Centara properties."
+        },
+        {
+          "date": "2021-10",
+          "event": "Desorden demands a ransom of about $900,000 to prevent publication of the stolen data."
+        },
+        {
+          "date": "2021-10",
+          "event": "Centara declines to pay, and the attackers begin leaking and threatening to publish the data."
+        },
+        {
+          "date": "2021-10",
+          "event": "The attackers claim the breach extended to parent Central Group, including data from over 2,000 restaurants."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Violation de données de Centara Hotels & Resorts",
+      "summary": "Le groupe Desorden a dérobé environ 400 Go de données clients couvrant 2003-2021 à la chaîne hôtelière de luxe thaïlandaise Centara, exigeant une rançon de 900 000 dollars que l'entreprise a refusé de payer.",
+      "body": "En **octobre 2021**, le collectif cybercriminel connu sous le nom de **groupe Desorden** a annoncé avoir pénétré **Centara Hotels & Resorts**, l'un des plus grands exploitants hôteliers de luxe de Thaïlande, et exfiltré environ **400 Go** de données clients et d'entreprise. Lorsque Centara a refusé de payer une rançon de **~900 000 dollars**, les attaquants ont commencé à divulguer les fichiers dérobés.\n\n## Qui a été touché\n\n**Centara Hotels & Resorts** exploite **environ 70 établissements** et appartient à **Central Group**, l'un des plus grands conglomérats de Thaïlande. La violation dépassait donc largement le cadre d'un seul hôtel : les attaquants ont affirmé avoir extrait des dossiers clients des **70 hôtels Centara**, avec des données datant de **2003 à 2021**, ainsi que des réservations anticipées s'étendant jusqu'en décembre 2021.\n\n## Ce qui a été dérobé\n\nSelon les attaquants, les données compromises comprenaient :\n\n- **Noms** et **informations de réservation** des clients\n- **Numéros de téléphone** et **adresses e-mail**\n- **Adresses du domicile**\n- **Photos de documents d'identité**, ainsi que des numéros de passeport et d'identité nationale revendiqués\n\nLe groupe Desorden a déclaré que le butin total s'élevait à environ **400 Go** de fichiers. Il a en outre affirmé que l'intrusion s'était étendue aux systèmes de la maison mère **Central Group**, exposant **80 Go** supplémentaires de dossiers clients et commerciaux, dont des détails liés à **plus de 2 000 restaurants** exploités en Thaïlande.\n\n## L'extorsion\n\nLe modèle du groupe Desorden était la **double extorsion sans chiffrement** — il n'a pas déployé de rançongiciel pour bloquer les systèmes, mais a plutôt volé les données et menacé de les publier ou de les vendre à défaut de paiement. Il a exigé une rançon d'environ **900 000 dollars**.\n\n**Centara a refusé de payer.** En réponse, les attaquants ont publié des échantillons et menacé d'une diffusion plus large, conformément à leur mode opératoire observé dans d'autres attaques régionales. Le groupe avait précédemment été lié à des intrusions chez **Acer** et sur les serveurs malaisiens d'**ABX Express Enterprise**, ce qui en faisait une menace persistante pour les cibles d'Asie du Sud-Est.\n\n## Pourquoi c'est important\n\nLa violation de Centara se distingue comme l'un des incidents les plus marquants du **secteur de l'hôtellerie** en Thaïlande. Les hôtels sont des cibles de grande valeur car ils agrègent précisément les données convoitées par les usurpateurs d'identité — noms, coordonnées, adresses du domicile et passeports numérisés — pour des millions de clients et sur de nombreuses années.\n\nL'affaire a également illustré l'essor de l'**extorsion par simple exfiltration** : en renonçant au chiffrement, les attaquants évitent de perturber les opérations (et l'attention que cela attire) tout en gardant la victime en otage sur le plan réputationnel et réglementaire. La décision de Centara de **ne pas payer** était conforme aux recommandations des forces de l'ordre, mais a laissé les clients concernés exposés aux conséquences d'une publication — une tension au cœur de chaque affaire moderne d'extorsion de données.",
+      "timeline": [
+        {
+          "date": "2021-09",
+          "event": "Le groupe Desorden pénètre les systèmes de Centara Hotels & Resorts et exfiltre les bases de données clients."
+        },
+        {
+          "date": "2021-10-14",
+          "event": "La violation est rendue publique ; Desorden revendique environ 400 Go de fichiers provenant des 70 établissements Centara."
+        },
+        {
+          "date": "2021-10",
+          "event": "Desorden exige une rançon d'environ 900 000 dollars pour empêcher la publication des données dérobées."
+        },
+        {
+          "date": "2021-10",
+          "event": "Centara refuse de payer, et les attaquants commencent à divulguer et menacent de publier les données."
+        },
+        {
+          "date": "2021-10",
+          "event": "Les attaquants affirment que la violation s'est étendue à la maison mère Central Group, incluant les données de plus de 2 000 restaurants."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2021-10-14T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:07.883Z",
+  "updatedAt": "2026-11-30T20:59:08.854Z"
 }

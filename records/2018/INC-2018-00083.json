@@ -1,135 +1,61 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2018-00083",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2018-00083",
   "state": "published",
-  "lang": "en",
-  "title": "Dubsmash data breach (2018)",
-  "summary": "The video-messaging app Dubsmash was breached in December 2018, exposing roughly 162 million accounts with email addresses, usernames and PBKDF2 password hashes that later surfaced for sale on the Dream Market dark-web bazaar via the broker GnosticPlayers.",
-  "dates": {
-    "disclosed": "2018-12-01",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2018-12-01T12:00:00.000Z",
-    "updated": "2026-11-30T09:40:45.986Z"
+  "source": {
+    "key": "cb:dubsmash-2018-hibp",
+    "hash": "bab08ec9f9abe1634f4b20bed72df36b0db0670d59ef32531520c37a970cc86b"
   },
-  "claim": null,
+  "disclosedOn": "2018-12-01",
   "classification": {
-    "vector": "unknown",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "unknown",
+    "impact": "data-theft",
     "responseStatus": "resolved"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 4.8,
-    "base": 4.8,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 4.5,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 2
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:X/PS:2/OB:L/OS:U/SB:N/SS:0/H:P-PRI2/AS:C/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "credentials",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00490",
-    "name": "Dubsmash",
-    "slug": "dubsmash",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00053",
-      "name": "Gnosticplayers",
-      "slug": "gnosticplayers",
-      "externalIds": {
-        "misp": "f32e3682-9298-11e9-8dcb-639156d97cd1",
-        "malpedia": "Gnosticplayers"
-      }
-    }
+  "sectors": [
+    "information"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "data-breach",
+    "hibp",
+    "credential-leak",
+    "gnosticplayers",
+    "dark-web-market"
+  ],
+  "figures": {
     "recordsAffected": 161749950,
-    "peopleAffected": 161749950,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "peopleAffected": 161749950
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:X/PS:2/OB:L/OS:U/SB:N/SS:0/H:P-PRI2",
+  "victim": {
+    "name": "Dubsmash",
+    "hq": {
+      "lat": 40.7128,
+      "lng": -74.006,
+      "city": "New York, United States"
+    }
+  },
+  "actorNames": [
+    "Gnosticplayers"
+  ],
+  "parties": [
     {
-      "date": "2018-12-01",
-      "event": "Attackers exfiltrate the Dubsmash user database containing roughly 162 million records."
+      "role": "victim",
+      "ref": "ORG-00490",
+      "name": "Dubsmash"
     },
     {
-      "date": "2019-02-11",
-      "event": "The data appears in a 620-million-account collection listed for sale on the Dream Market by the broker GnosticPlayers."
-    },
-    {
-      "date": "2019-02-16",
-      "event": "Have I Been Pwned loads 161,749,950 Dubsmash accounts after verification."
-    },
-    {
-      "date": "2019-03-04",
-      "event": "Reporting confirms Dubsmash among the batch of companies whose stolen data GnosticPlayers monetised across multiple rounds."
+      "role": "actor",
+      "ref": "ACT-00053",
+      "name": "Gnosticplayers"
     }
   ],
+  "crosswalk": {
+    "hibp": "Dubsmash",
+    "cyberbreaches": "dubsmash-2018-hibp"
+  },
   "references": [
     "https://haveibeenpwned.com/Breach/Dubsmash",
     "https://www.bleepingcomputer.com/news/security/collection-of-127-million-stolen-accounts-up-for-sale-on-the-dark-web/",
@@ -137,21 +63,53 @@
     "https://www.theregister.com/2019/03/04/armor_games_breach_disclosure/",
     "https://haveibeenpwned.com/PwnedWebsites#Dubsmash"
   ],
-  "crosswalk": {
-    "hibp": "Dubsmash",
-    "cyberbreaches": "dubsmash-2018-hibp"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Dubsmash data breach (2018)",
+      "summary": "The video-messaging app Dubsmash was breached in December 2018, exposing roughly 162 million accounts with email addresses, usernames and PBKDF2 password hashes that later surfaced for sale on the Dream Market dark-web bazaar via the broker GnosticPlayers.",
+      "timeline": [
+        {
+          "date": "2018-12-01",
+          "event": "Attackers exfiltrate the Dubsmash user database containing roughly 162 million records."
+        },
+        {
+          "date": "2019-02-11",
+          "event": "The data appears in a 620-million-account collection listed for sale on the Dream Market by the broker GnosticPlayers."
+        },
+        {
+          "date": "2019-02-16",
+          "event": "Have I Been Pwned loads 161,749,950 Dubsmash accounts after verification."
+        },
+        {
+          "date": "2019-03-04",
+          "event": "Reporting confirms Dubsmash among the batch of companies whose stolen data GnosticPlayers monetised across multiple rounds."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Fuite de données Dubsmash (2018)",
+      "summary": "L'application de messagerie vidéo Dubsmash a été compromise en décembre 2018, exposant environ 162 millions de comptes avec des adresses e-mail, des noms d'utilisateur et des empreintes de mots de passe PBKDF2 qui ont ensuite été mises en vente sur la place de marché du dark web Dream Market par le courtier GnosticPlayers.",
+      "timeline": [
+        {
+          "date": "2018-12-01",
+          "event": "Les attaquants exfiltrent la base de données utilisateurs de Dubsmash contenant environ 162 millions d'enregistrements."
+        },
+        {
+          "date": "2019-02-11",
+          "event": "Les données apparaissent dans une collection de 620 millions de comptes mise en vente sur Dream Market par le courtier GnosticPlayers."
+        },
+        {
+          "date": "2019-02-16",
+          "event": "Have I Been Pwned intègre 161 749 950 comptes Dubsmash après vérification."
+        },
+        {
+          "date": "2019-03-04",
+          "event": "Des enquêtes confirment que Dubsmash figure parmi les entreprises dont les données volées ont été monétisées par GnosticPlayers en plusieurs vagues."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2018-12-01T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:00.261Z",
+  "updatedAt": "2026-11-30T09:40:45.986Z"
 }

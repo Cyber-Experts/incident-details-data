@@ -1,147 +1,103 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2020-00090",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2020-00090",
   "state": "published",
-  "lang": "en",
-  "title": "Magyar Telekom and Hungarian banks DDoS attack",
-  "summary": "A multi-wave distributed denial-of-service attack with traffic ten times the normal volume briefly disrupted Hungarian banking and telecom services, in what Magyar Telekom called one of the largest cyberattacks ever seen in Hungary.",
-  "dates": {
-    "disclosed": "2020-09-24",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2020-09-24T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:03.926Z"
+  "source": {
+    "key": "cb:magyar-telekom-2020",
+    "hash": "32e1e546621cc52878efcbb2db1624ca45bd16181dc92c0cdb1b4fb8465e15ff"
   },
-  "claim": null,
+  "disclosedOn": "2020-09-24",
   "classification": {
-    "vector": "unknown",
-    "impact": "disruption",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "impact": "disruption",
     "responseStatus": "resolved"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 0.5,
-    "base": 0.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:L/OS:1/SB:U/SS:U/H:O-FUN1/AS:R/AC:U"
-  },
-  "harm": {
-    "data": null,
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": true,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "information",
+    "finance"
+  ],
+  "countries": [
+    "HU"
+  ],
+  "tags": [
+    "ddos",
+    "telecom",
+    "banking",
+    "critical-infrastructure",
+    "hungary"
+  ],
   "victim": {
-    "id": "ORG-00679",
     "name": "Magyar Telekom",
-    "slug": "magyar-telekom",
-    "sectors": [
-      "information",
-      "finance"
-    ],
-    "naics": [
-      "51",
-      "52"
-    ],
-    "countries": [
-      "HU"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 47.4979,
+      "lng": 19.0402,
+      "city": "Budapest"
+    }
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "parties": [
     {
-      "date": "2020-09-24",
-      "event": "A multi-wave DDoS attack hits Magyar Telekom's network and Hungarian banking services, with traffic volume roughly ten times that of a typical DDoS event."
-    },
-    {
-      "date": "2020-09-24",
-      "event": "OTP Bank confirms its services were affected; banking access is intermittently disrupted alongside telecom services in parts of Budapest."
-    },
-    {
-      "date": "2020-09-24",
-      "event": "Magyar Telekom mitigates the assault, restoring services after several waves."
-    },
-    {
-      "date": "2020-09-26",
-      "event": "Magyar Telekom publicly discloses the attack, attributing the traffic to servers in Russia, China and Vietnam."
+      "role": "victim",
+      "ref": "ORG-00679",
+      "name": "Magyar Telekom"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "magyar-telekom-2020"
+  },
   "references": [
     "https://whbl.com/2020/09/26/hungary-hit-by-large-cyber-attack-from-asia-magyar-telekom/",
     "https://www.cybersecurity-insiders.com/cyber-attack-on-hungary-banks-and-telecom-services/",
     "https://kratikal.com/blog/powerful-ddos-attack-hits-hungarian-banks-and-telecoms-service/",
     "https://seclists.org/dataloss/2020/q3/244"
   ],
-  "crosswalk": {
-    "cyberbreaches": "magyar-telekom-2020"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "availability"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Magyar Telekom and Hungarian banks DDoS attack",
+      "summary": "A multi-wave distributed denial-of-service attack with traffic ten times the normal volume briefly disrupted Hungarian banking and telecom services, in what Magyar Telekom called one of the largest cyberattacks ever seen in Hungary.",
+      "body": "On **24 September 2020**, Hungary's largest telecommunications operator **Magyar Telekom** and several of the country's banks were hit by a powerful **distributed denial-of-service (DDoS)** attack. The company later described it as **one of the biggest hacker attacks in Hungary ever**, both in scale and complexity.\n\n## What happened\n\nIn a DDoS attack, adversaries flood a target's network with junk traffic to exhaust its capacity and make services unreachable. In this case Magyar Telekom said the **volume of traffic was roughly ten times** that of a typical DDoS event, and the assault arrived in **several distinct waves** rather than a single surge — a pattern designed to probe and overwhelm mitigation defenses.\n\nThe traffic originated from servers located in **Russia, China, and Vietnam**. As is common with DDoS attacks, the geographic source of the packets does not reliably indicate who was behind the operation, since attackers routinely route traffic through compromised or rented infrastructure in third countries. No threat actor was publicly identified.\n\n## Impact\n\n- Parts of **Magyar Telekom's** network in **Budapest** experienced service lapses.\n- **OTP Bank**, Hungary's largest commercial bank, confirmed it was affected; online and mobile banking services that depended on the targeted telecom links were intermittently disrupted.\n- Other Hungarian banks reported access problems during the waves of the attack.\n\nThe disruption was **brief**: Magyar Telekom's defenses absorbed and repelled the traffic, and services were restored the same day. No data theft or breach of customer records was reported — the attack aimed at availability, not confidentiality.\n\n## Why it matters\n\nThe September 2020 assault was a high-profile demonstration that **availability attacks on shared telecom infrastructure** can cascade into the financial sector. Because banks rely on the same upstream connectivity provided by national carriers, a DDoS aimed at a telecom operator can knock out online banking even when the banks' own systems are intact. The incident reinforced why national carriers and financial institutions in Hungary and across the EU invest heavily in **scrubbing centers and DDoS-mitigation capacity**, and it became a frequently cited example of the systemic risk concentrated in a handful of critical network providers.",
+      "timeline": [
+        {
+          "date": "2020-09-24",
+          "event": "A multi-wave DDoS attack hits Magyar Telekom's network and Hungarian banking services, with traffic volume roughly ten times that of a typical DDoS event."
+        },
+        {
+          "date": "2020-09-24",
+          "event": "OTP Bank confirms its services were affected; banking access is intermittently disrupted alongside telecom services in parts of Budapest."
+        },
+        {
+          "date": "2020-09-24",
+          "event": "Magyar Telekom mitigates the assault, restoring services after several waves."
+        },
+        {
+          "date": "2020-09-26",
+          "event": "Magyar Telekom publicly discloses the attack, attributing the traffic to servers in Russia, China and Vietnam."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Attaque DDoS contre Magyar Telekom et des banques hongroises",
+      "summary": "Une attaque par déni de service distribué en plusieurs vagues, avec un trafic dix fois supérieur à la normale, a brièvement perturbé les services bancaires et de télécommunications hongrois, ce que Magyar Telekom a qualifié de l'une des plus grandes cyberattaques jamais observées en Hongrie.",
+      "body": "Le **24 septembre 2020**, le principal opérateur de télécommunications hongrois **Magyar Telekom** et plusieurs banques du pays ont été frappés par une puissante attaque par **déni de service distribué (DDoS)**. L'entreprise l'a ensuite décrite comme **l'une des plus grandes cyberattaques jamais subies en Hongrie**, tant par son ampleur que par sa complexité.\n\n## Ce qui s'est passé\n\nLors d'une attaque DDoS, les adversaires inondent le réseau d'une cible de trafic parasite pour épuiser sa capacité et rendre les services inaccessibles. Dans ce cas, Magyar Telekom a indiqué que le **volume de trafic était environ dix fois** supérieur à celui d'une attaque DDoS classique, et que l'assaut est arrivé en **plusieurs vagues distinctes** plutôt qu'en une seule poussée — un schéma conçu pour sonder et submerger les défenses d'atténuation.\n\nLe trafic provenait de serveurs situés en **Russie, en Chine et au Vietnam**. Comme souvent avec les attaques DDoS, l'origine géographique des paquets n'indique pas de manière fiable qui se cache derrière l'opération, car les attaquants acheminent régulièrement le trafic via une infrastructure compromise ou louée dans des pays tiers. Aucun acteur malveillant n'a été identifié publiquement.\n\n## Impact\n\n- Certaines parties du réseau de **Magyar Telekom** à **Budapest** ont connu des interruptions de service.\n- **OTP Bank**, la plus grande banque commerciale de Hongrie, a confirmé avoir été touchée ; les services de banque en ligne et mobile dépendant des liaisons télécoms visées ont été perturbés par intermittence.\n- D'autres banques hongroises ont signalé des problèmes d'accès durant les vagues de l'attaque.\n\nLa perturbation a été **brève** : les défenses de Magyar Telekom ont absorbé et repoussé le trafic, et les services ont été rétablis le jour même. Aucun vol de données ni compromission des dossiers clients n'a été signalé — l'attaque visait la disponibilité, et non la confidentialité.\n\n## Pourquoi c'est important\n\nL'assaut de septembre 2020 a démontré de manière retentissante que les **attaques de disponibilité contre une infrastructure télécom partagée** peuvent se répercuter sur le secteur financier. Parce que les banques s'appuient sur la même connectivité en amont fournie par les opérateurs nationaux, une attaque DDoS visant un opérateur télécom peut paralyser la banque en ligne même lorsque les systèmes propres des banques restent intacts. L'incident a renforcé la raison pour laquelle les opérateurs nationaux et les institutions financières, en Hongrie et dans toute l'UE, investissent massivement dans des **centres de nettoyage et des capacités d'atténuation DDoS**, et il est devenu un exemple fréquemment cité du risque systémique concentré entre les mains d'une poignée de fournisseurs de réseaux critiques.",
+      "timeline": [
+        {
+          "date": "2020-09-24",
+          "event": "Une attaque DDoS en plusieurs vagues frappe le réseau de Magyar Telekom et les services bancaires hongrois, avec un volume de trafic environ dix fois supérieur à celui d'une attaque DDoS classique."
+        },
+        {
+          "date": "2020-09-24",
+          "event": "OTP Bank confirme que ses services ont été touchés ; l'accès bancaire est perturbé par intermittence, tout comme les services télécoms dans certaines parties de Budapest."
+        },
+        {
+          "date": "2020-09-24",
+          "event": "Magyar Telekom atténue l'assaut et rétablit les services après plusieurs vagues."
+        },
+        {
+          "date": "2020-09-26",
+          "event": "Magyar Telekom divulgue publiquement l'attaque, attribuant le trafic à des serveurs situés en Russie, en Chine et au Vietnam."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2020-09-24T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:04.085Z",
+  "updatedAt": "2026-11-30T20:59:03.926Z"
 }

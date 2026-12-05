@@ -1,142 +1,89 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00839",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00839",
   "state": "published",
-  "lang": "en",
-  "title": "1Password discloses backend breach after an attacker hijacks an employee's GitHub account",
-  "summary": "1Password said an attacker who hijacked an employee's GitHub account reached backend services and copied customer names and emails, but vaults and stored passwords were not accessed.",
-  "dates": {
-    "disclosed": "2026-11-25",
-    "occurred": "2026-11-19",
-    "confirmed": null,
-    "published": "2026-11-25T12:00:00.000Z",
-    "updated": "2026-11-30T21:01:05.653Z"
+  "source": {
+    "key": "cb:1password-2026-11-25",
+    "hash": "4736752499304733859269f94c41867f9aa24d040109d6d508fdb4fc73fa1d6b"
   },
-  "claim": null,
+  "disclosedOn": "2026-11-25",
+  "occurredOn": "2026-11-19",
   "classification": {
-    "vector": "unknown",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "impact": "data-theft",
     "responseStatus": "contained"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2.3,
-    "base": 2.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 2.1,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      },
-      {
-        "party": "organisations",
-        "kind": "PRI",
-        "severity": 3
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:1/OB:L/OS:3/SB:N/SS:0/H:P-PRI1+O-PRI3/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "credentials",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "CA"
+  ],
+  "tags": [
+    "data-breach",
+    "1password",
+    "password-manager",
+    "github",
+    "source-code",
+    "supply-chain-risk"
+  ],
+  "rated": "PB:U/PS:1/OB:L/OS:3/SB:N/SS:0/H:P-PRI1+O-PRI3",
   "victim": {
-    "id": "ORG-03567",
     "name": "1Password",
-    "slug": "1password",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "CA"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 43.6532,
+      "lng": -79.3832,
+      "city": "Toronto, Ontario"
+    }
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "parties": [
     {
-      "date": "2026-11-19",
-      "event": "1Password begins investigating after detecting signs that an employee's corporate GitHub account had been compromised."
-    },
-    {
-      "date": "2026-11-25",
-      "event": "1Password publicly discloses the breach, saying customer account records including names and emails were copied but that vaults and stored passwords were not accessed."
+      "role": "victim",
+      "ref": "ORG-03567",
+      "name": "1Password"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "1password-2026-11-25"
+  },
   "references": [
     "https://cyberinsider.com/1password-security-breach-customer-data-stolen/",
     "https://thenextweb.com/news/1password-breach-github-account-customer-data",
     "https://www.infosecurity-magazine.com/news/1password-github-account-backend/",
     "https://www.howtogeek.com/1password-security-breach-passwords-safe/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "1password-2026-11-25"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "1Password discloses backend breach after an attacker hijacks an employee's GitHub account",
+      "summary": "1Password said an attacker who hijacked an employee's GitHub account reached backend services and copied customer names and emails, but vaults and stored passwords were not accessed.",
+      "body": "On **25 November 2026**, **1Password** — the Toronto-based maker of one of the world's most widely used password managers, operated by AgileBits — disclosed that an attacker had **breached its backend services after hijacking an employee's corporate GitHub account**. The company said it began investigating on **19 November** after detecting signs that the account had been compromised, then found that the intruder had used that access to push **malicious code to backend services**, which in turn **retrieved customer account records**.\n\nFor a company whose entire product is built on customer trust, the disclosure was carefully scoped. 1Password stressed that **customer vaults and the keys that protect them were never accessed**, stating that \"at no time were customer vault contents accessed by, or available to, the attacker,\" and that account passwords and Secret Keys — which it does not store — were therefore out of reach.\n\n## What the attacker took\n\nAccording to 1Password and corroborating reporting, the copied customer records included:\n\n- **Names and sign-in email addresses**\n- **Account and user IDs**\n- **Account creation and last sign-in timestamps**\n- **Public keys** and other internal metadata\n- **Secure Remote Password (SRP) parameters**, used to verify sign-ins without the company ever seeing passwords\n- **Tokens** embedded in certain invitation, setup and account-recovery emails\n\nIn the same intrusion, the attacker also **copied source code from private repositories** and **accessed the automated build-and-deployment system**, potentially exposing infrastructure credentials. 1Password said its source code contains no user secrets, and that the SRP data **cannot be used to log in as a customer** or to crack passwords offline without the device-held Secret Key, which the company never stores.\n\n## What was not compromised\n\n1Password said it found **no internal evidence of customer account takeovers**, and that its apps and browser extensions were unaffected. Encrypted vaults were neither accessed nor downloaded. The company directly notified only a **small number of users** who had pending provisioning invitations or account-recovery requests — the group most exposed to abuse of the stolen email tokens.\n\n## Response and open questions\n\n1Password said it **disabled the compromised GitHub account, revoked the stolen access token, restored clean versions of the affected services, and rotated or revoked credentials** that may have been exposed, including infrastructure credentials in the build system. It also **lengthened verification codes in invitation and recovery emails from six numeric digits to ten alphanumeric characters** and engaged outside security experts to review its response. As of disclosure, the company had **not said how many customers were affected** or explained how the employee's GitHub account was compromised in the first place. With remediation completed and no evidence of vault access or account takeover, the incident was assessed as **contained**.",
+      "timeline": [
+        {
+          "date": "2026-11-19",
+          "event": "1Password begins investigating after detecting signs that an employee's corporate GitHub account had been compromised."
+        },
+        {
+          "date": "2026-11-25",
+          "event": "1Password publicly discloses the breach, saying customer account records including names and emails were copied but that vaults and stored passwords were not accessed."
+        }
+      ]
+    },
+    "fr": {
+      "title": "1Password révèle une compromission de son infrastructure après le détournement du compte GitHub d'un employé",
+      "summary": "1Password a indiqué qu'un attaquant ayant détourné le compte GitHub d'un employé a atteint ses services d'infrastructure et copié noms et adresses e-mail de clients, sans toucher aux coffres.",
+      "body": "Le **25 novembre 2026**, **1Password** — l'éditeur basé à Toronto de l'un des gestionnaires de mots de passe les plus utilisés au monde, exploité par AgileBits — a révélé qu'un attaquant avait **compromis ses services d'infrastructure après avoir détourné le compte GitHub professionnel d'un employé**. L'entreprise a indiqué avoir ouvert une enquête le **19 novembre** après avoir détecté des signes de compromission du compte, puis découvert que l'intrus avait utilisé cet accès pour pousser **du code malveillant vers ses services d'infrastructure**, lesquels ont à leur tour **extrait des dossiers de comptes clients**.\n\nPour une entreprise dont le produit tout entier repose sur la confiance de ses clients, la divulgation a été soigneusement circonscrite. 1Password a souligné que **les coffres des clients et les clés qui les protègent n'avaient jamais été consultés**, affirmant qu'« à aucun moment le contenu des coffres clients n'a été consulté par l'attaquant ni mis à sa disposition », et que les mots de passe de compte ainsi que les clés secrètes (Secret Keys) — qu'elle ne stocke pas — étaient donc hors d'atteinte.\n\n## Ce que l'attaquant a dérobé\n\nSelon 1Password et les reportages concordants, les dossiers clients copiés comprenaient :\n\n- **Les noms et adresses e-mail de connexion**\n- **Les identifiants de compte et d'utilisateur**\n- **Les horodatages de création de compte et de dernière connexion**\n- **Les clés publiques** et d'autres métadonnées internes\n- **Les paramètres Secure Remote Password (SRP)**, utilisés pour vérifier les connexions sans que l'entreprise ne voie jamais les mots de passe\n- **Des jetons** intégrés à certains e-mails d'invitation, de configuration et de récupération de compte\n\nAu cours de la même intrusion, l'attaquant a également **copié du code source de dépôts privés** et **accédé au système automatisé de compilation et de déploiement**, exposant potentiellement des identifiants d'infrastructure. 1Password a précisé que son code source ne contient aucun secret d'utilisateur, et que les données SRP **ne peuvent pas servir à se connecter en tant que client** ni à casser des mots de passe hors ligne sans la clé secrète conservée sur l'appareil, que l'entreprise ne stocke jamais.\n\n## Ce qui n'a pas été compromis\n\n1Password a déclaré n'avoir trouvé **aucune preuve interne de prise de contrôle de comptes clients**, et que ses applications et extensions de navigateur n'avaient pas été affectées. Les coffres chiffrés n'ont été ni consultés ni téléchargés. L'entreprise n'a notifié directement qu'un **petit nombre d'utilisateurs** ayant des invitations d'approvisionnement ou des demandes de récupération de compte en attente — le groupe le plus exposé à un abus des jetons de messagerie volés.\n\n## Réponse et questions en suspens\n\n1Password a indiqué avoir **désactivé le compte GitHub compromis, révoqué le jeton d'accès dérobé, restauré des versions saines des services affectés et renouvelé ou révoqué les identifiants** susceptibles d'avoir été exposés, y compris les identifiants d'infrastructure du système de compilation. L'entreprise a également **allongé les codes de vérification des e-mails d'invitation et de récupération, les faisant passer de six chiffres à dix caractères alphanumériques**, et fait appel à des experts externes en sécurité pour examiner sa réponse. Au moment de la divulgation, l'entreprise **n'avait pas indiqué combien de clients étaient concernés** ni expliqué comment le compte GitHub de l'employé avait été compromis au départ. La remédiation étant achevée et aucun accès aux coffres ou prise de contrôle de comptes n'ayant été constaté, l'incident a été jugé **contenu**.",
+      "timeline": [
+        {
+          "date": "2026-11-19",
+          "event": "1Password lance une enquête après avoir détecté des signes de compromission du compte GitHub professionnel d'un employé."
+        },
+        {
+          "date": "2026-11-25",
+          "event": "1Password révèle publiquement la compromission, indiquant que des dossiers clients comprenant noms et adresses e-mail ont été copiés, mais que les coffres et les mots de passe stockés n'ont pas été consultés."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-11-25T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:27.636Z",
+  "updatedAt": "2026-11-30T21:01:05.653Z"
 }

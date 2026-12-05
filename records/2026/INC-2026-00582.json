@@ -1,149 +1,71 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00582",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00582",
   "state": "published",
-  "lang": "en",
-  "title": "Oracle PeopleSoft PeopleTools zero-day exploited by ShinyHunters (CVE-2026-35273)",
-  "summary": "Oracle issued an emergency out-of-band alert after the ShinyHunters crew exploited a critical unauthenticated remote-code-execution zero-day in PeopleSoft PeopleTools to steal data from more than 100 organisations, most of them universities.",
-  "dates": {
-    "disclosed": "2026-06-10",
-    "occurred": "2026-05-27",
-    "confirmed": null,
-    "published": "2026-06-10T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:55.167Z"
+  "source": {
+    "key": "cb:oracle-peoplesoft-cve-2026-35273-2026-06-10",
+    "hash": "2f0711e0f348fd4704a258bfe9e087a959ae680d14b961c9caae112d23ed73d8"
   },
-  "claim": null,
+  "disclosedOn": "2026-06-10",
+  "occurredOn": "2026-05-27",
   "classification": {
-    "vector": "zero-day",
-    "impact": "unknown",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "vector": "zero-day",
     "responseStatus": "ongoing"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 3.2,
-    "base": 3.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 3.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "PRI",
-        "severity": 1
-      },
-      {
-        "party": "organisations",
-        "kind": "SEC",
-        "severity": 2
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:V/OS:2/SB:U/SS:U/H:O-PRI1+O-SEC2/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "zero-day",
+    "vulnerability-exploit",
+    "oracle",
+    "peoplesoft",
+    "shinyhunters",
+    "education",
+    "data-theft"
+  ],
+  "rated": "PB:U/PS:U/OB:V/OS:2/SB:U/SS:U/H:O-PRI1+O-SEC2",
   "victim": {
-    "id": "ORG-03317",
-    "name": "Oracle PeopleSoft",
-    "slug": "oracle-peoplesoft",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "name": "Oracle PeopleSoft"
   },
-  "actors": [
+  "actorNames": [
+    "ShinyHunters",
+    "UNC6240"
+  ],
+  "parties": [
     {
-      "id": "ACT-00173",
-      "name": "ShinyHunters",
-      "slug": "shinyhunters",
-      "externalIds": {
-        "misp": "d4fd0a30-15d4-4dfd-bf98-beff5fe34c33",
-        "mitre": "G1057",
-        "malpedia": "ShinyHunters"
-      }
+      "role": "victim",
+      "ref": "ORG-03317",
+      "name": "Oracle PeopleSoft"
     },
     {
-      "id": "ACT-00238",
-      "name": "UNC6240",
-      "slug": "unc6240"
-    }
-  ],
-  "individuals": [],
-  "malware": [],
-  "products": [
+      "role": "actor",
+      "ref": "ACT-00173",
+      "name": "ShinyHunters"
+    },
     {
+      "role": "actor",
+      "ref": "ACT-00238",
+      "name": "UNC6240"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/oracle-peoplesoft-enterprise-peopletools",
       "name": "Oracle PeopleSoft Enterprise PeopleTools",
-      "slug": "oracle-peoplesoft-enterprise-peopletools"
+      "enriched": true
     }
   ],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [
-    "CVE-2026-35273"
-  ],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "cves": [
     {
-      "date": "2026-05-27",
-      "event": "Earliest observed exploitation of CVE-2026-35273 against internet-facing PeopleSoft deployments, per Mandiant."
-    },
-    {
-      "date": "2026-06-09",
-      "event": "ShinyHunters publishes data from victim organisations on its data-leak site; observed exploitation activity runs through this date."
-    },
-    {
-      "date": "2026-06-10",
-      "event": "Oracle publishes an out-of-band security alert and fix for CVE-2026-35273, confirming the flaw is remotely exploitable without authentication."
+      "id": "CVE-2026-35273"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "oracle-peoplesoft-cve-2026-35273-2026-06-10"
+  },
   "references": [
     "https://cloud.google.com/blog/topics/threat-intelligence/shinyhunters-targets-education-sector-oracle-exploit",
     "https://www.oracle.com/security-alerts/alert-cve-2026-35273.html",
@@ -152,18 +74,47 @@
     "https://www.theregister.com/cyber-crime/2026/06/11/shinyhunters-claims-oracle-peoplesoft-0-day-hit-100-orgs/5254443",
     "https://github.com/advisories/GHSA-25mw-359m-f6rj"
   ],
-  "crosswalk": {
-    "cyberbreaches": "oracle-peoplesoft-cve-2026-35273-2026-06-10"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Oracle PeopleSoft PeopleTools zero-day exploited by ShinyHunters (CVE-2026-35273)",
+      "summary": "Oracle issued an emergency out-of-band alert after the ShinyHunters crew exploited a critical unauthenticated remote-code-execution zero-day in PeopleSoft PeopleTools to steal data from more than 100 organisations, most of them universities.",
+      "body": "On **10 June 2026**, **Oracle** published an emergency, out-of-band security alert for **CVE-2026-35273**, a critical zero-day in the Environment Management component (PSEMHUB) of **Oracle PeopleSoft Enterprise PeopleTools**. The flaw had already been exploited in the wild for roughly two weeks by the data-extortion crew **ShinyHunters**, which Google's Mandiant tracks as **UNC6240**, to break into more than 100 organisations and steal their data.\n\n## What happened\n\nCVE-2026-35273 carries a **CVSS v3.1 base score of 9.8** and a vector (AV:N/AC:L/PR:N/UI:N) describing a flaw that an **unauthenticated** attacker can exploit **remotely over the network with no user interaction**, resulting in remote code execution. It affects **PeopleSoft Enterprise PeopleTools 8.61 and 8.62**. Because the bug lives in an internet-facing management component, a single unauthenticated request was enough to give attackers code execution on exposed servers.\n\nMandiant reported that exploitation ran from **27 May 2026 through 9 June 2026** — before Oracle's advisory existed, making this a true zero-day. After gaining a foothold, the attackers mapped PeopleSoft configurations and internal network topology, moved laterally using a custom propagation script and SSH credential spraying, dropped extortion marker files (`README-IF-YOU-SEE-THIS-YOUVE-BEEN-HACKED.TXT`), and exfiltrated compressed data using `zstd`. Stolen datasets began appearing on the ShinyHunters leak site on **9 June**.\n\n## Impact\n\n- A critical (CVSS 9.8) unauthenticated remote-code-execution zero-day in PeopleTools 8.61 and 8.62.\n- **More than 100 organisations** notified by Mandiant, the majority based in the United States.\n- **68% of the affected organisations operated in higher education** — universities and colleges that run PeopleSoft for student, HR, and finance systems.\n- Confirmed data theft and extortion-site publication rather than file-encrypting ransomware.\n- Oracle released a fix and urged customers to patch immediately and review exposed PeopleSoft instances for compromise.\n\n## Why it matters\n\nPeopleSoft is the back-office backbone for a large share of the world's universities and large enterprises, holding student records, payroll, and financial data — exactly the bulk personal information that an extortion group can monetise. The campaign is another example of **ShinyHunters pivoting to mass exploitation of a single enterprise-software zero-day**, echoing earlier cohorts built around Salesforce and SharePoint data theft. The lesson is a familiar one: an internet-exposed management component running an unauthenticated code path is a standing invitation, and the window between first exploitation and vendor advisory — here about two weeks — is more than enough time to empty a database.",
+      "timeline": [
+        {
+          "date": "2026-05-27",
+          "event": "Earliest observed exploitation of CVE-2026-35273 against internet-facing PeopleSoft deployments, per Mandiant."
+        },
+        {
+          "date": "2026-06-09",
+          "event": "ShinyHunters publishes data from victim organisations on its data-leak site; observed exploitation activity runs through this date."
+        },
+        {
+          "date": "2026-06-10",
+          "event": "Oracle publishes an out-of-band security alert and fix for CVE-2026-35273, confirming the flaw is remotely exploitable without authentication."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Faille zero-day d'Oracle PeopleSoft PeopleTools exploitée par ShinyHunters (CVE-2026-35273)",
+      "summary": "Oracle a publié une alerte d'urgence hors calendrier après que le groupe ShinyHunters a exploité une faille zero-day critique d'exécution de code à distance sans authentification dans PeopleSoft PeopleTools pour voler les données de plus de 100 organisations, en majorité des universités.",
+      "body": "Le **10 juin 2026**, **Oracle** a publié une alerte de sécurité d'urgence, hors de son calendrier habituel, pour **CVE-2026-35273**, une faille zero-day critique du composant Environment Management (PSEMHUB) d'**Oracle PeopleSoft Enterprise PeopleTools**. La faille était déjà exploitée depuis près de deux semaines par le groupe d'extorsion de données **ShinyHunters** — suivi par Mandiant (Google) sous le nom **UNC6240** — pour s'introduire dans plus de 100 organisations et en voler les données.\n\n## Ce qui s'est passé\n\nCVE-2026-35273 affiche un **score CVSS v3.1 de 9,8** et un vecteur (AV:N/AC:L/PR:N/UI:N) décrivant une faille qu'un attaquant **non authentifié** peut exploiter **à distance sur le réseau sans interaction de l'utilisateur**, aboutissant à l'exécution de code à distance. Elle touche **PeopleSoft Enterprise PeopleTools 8.61 et 8.62**. Comme le bogue réside dans un composant de gestion exposé sur Internet, une seule requête non authentifiée suffisait à donner aux attaquants l'exécution de code sur les serveurs exposés.\n\nMandiant a indiqué que l'exploitation s'est déroulée du **27 mai 2026 au 9 juin 2026** — avant l'existence de l'avis d'Oracle, ce qui en fait une véritable faille zero-day. Après avoir pris pied, les attaquants ont cartographié les configurations PeopleSoft et la topologie du réseau interne, se sont déplacés latéralement à l'aide d'un script de propagation sur mesure et de pulvérisation d'identifiants SSH, ont déposé des fichiers marqueurs d'extorsion (`README-IF-YOU-SEE-THIS-YOUVE-BEEN-HACKED.TXT`) et ont exfiltré des données compressées avec `zstd`. Les jeux de données volés ont commencé à apparaître sur le site de fuite de ShinyHunters le **9 juin**.\n\n## Impact\n\n- Une faille zero-day critique (CVSS 9,8) d'exécution de code à distance sans authentification dans PeopleTools 8.61 et 8.62.\n- **Plus de 100 organisations** notifiées par Mandiant, la majorité situées aux États-Unis.\n- **68 % des organisations touchées relevaient de l'enseignement supérieur** — universités et établissements qui utilisent PeopleSoft pour leurs systèmes étudiants, RH et financiers.\n- Vol de données confirmé et publication sur le site de fuite, plutôt qu'un rançongiciel chiffrant les fichiers.\n- Oracle a diffusé un correctif et exhorté ses clients à l'appliquer immédiatement et à vérifier toute compromission de leurs instances PeopleSoft exposées.\n\n## Pourquoi c'est important\n\nPeopleSoft est l'épine dorsale administrative d'une large part des universités et des grandes entreprises du monde, hébergeant dossiers étudiants, paie et données financières — précisément les données personnelles en masse qu'un groupe d'extorsion peut monétiser. Cette campagne illustre une nouvelle fois le **basculement de ShinyHunters vers l'exploitation de masse d'une seule faille zero-day de logiciel d'entreprise**, faisant écho à ses précédentes vagues de vol de données via Salesforce et SharePoint. La leçon est connue : un composant de gestion exposé sur Internet exécutant un chemin de code non authentifié est une invitation permanente, et le délai entre la première exploitation et l'avis de l'éditeur — ici environ deux semaines — suffit amplement à vider une base de données.",
+      "timeline": [
+        {
+          "date": "2026-05-27",
+          "event": "Première exploitation observée de CVE-2026-35273 contre des déploiements PeopleSoft exposés sur Internet, selon Mandiant."
+        },
+        {
+          "date": "2026-06-09",
+          "event": "ShinyHunters publie des données de victimes sur son site de fuite ; l'activité d'exploitation observée se prolonge jusqu'à cette date."
+        },
+        {
+          "date": "2026-06-10",
+          "event": "Oracle publie une alerte de sécurité hors calendrier et un correctif pour CVE-2026-35273, confirmant que la faille est exploitable à distance sans authentification."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-06-10T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:20.578Z",
+  "updatedAt": "2026-11-30T21:00:55.167Z"
 }

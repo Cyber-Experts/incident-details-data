@@ -1,144 +1,62 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2020-00061",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2020-00061",
   "state": "published",
-  "lang": "en",
-  "title": "Wattpad data breach (2020)",
-  "summary": "In mid-2020, the user-generated stories platform Wattpad suffered a breach exposing roughly 268.8 million records, including names, email addresses, dates of birth, and bcrypt-hashed passwords. The database was first sold privately, then leaked for free on a hacking forum.",
-  "dates": {
-    "disclosed": "2020-06-29",
-    "occurred": "2020-06-01",
-    "confirmed": null,
-    "published": "2020-06-29T12:00:00.000Z",
-    "updated": "2026-11-30T09:40:46.221Z"
+  "source": {
+    "key": "cb:wattpad-2020-hibp",
+    "hash": "5ff0ad1f92fa8056367cfeaceac2dcceee01df4a3c8a0ad4f511bbae34af1e8e"
   },
-  "claim": null,
+  "disclosedOn": "2020-06-29",
+  "occurredOn": "2020-06-01",
   "classification": {
-    "vector": "unknown",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "unknown",
+    "impact": "data-theft",
     "responseStatus": "resolved"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 4.8,
-    "base": 4.8,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 4.5,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 2
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:X/PS:2/OB:L/OS:U/SB:N/SS:0/H:P-PRI2/AS:C/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "credentials",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00652",
-    "name": "Wattpad",
-    "slug": "wattpad",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "CA"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00173",
-      "name": "ShinyHunters",
-      "slug": "shinyhunters",
-      "externalIds": {
-        "misp": "d4fd0a30-15d4-4dfd-bf98-beff5fe34c33",
-        "mitre": "G1057",
-        "malpedia": "ShinyHunters"
-      }
-    }
+  "sectors": [
+    "information"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "countries": [
+    "CA"
+  ],
+  "tags": [
+    "data-breach",
+    "hibp",
+    "credential-leak",
+    "shinyhunters",
+    "bcrypt"
+  ],
+  "figures": {
     "recordsAffected": 268765495,
-    "peopleAffected": 268765495,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "peopleAffected": 268765495
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:X/PS:2/OB:L/OS:U/SB:N/SS:0/H:P-PRI2",
+  "victim": {
+    "name": "Wattpad",
+    "hq": {
+      "lat": 43.6532,
+      "lng": -79.3832,
+      "city": "Toronto, Canada"
+    }
+  },
+  "actorNames": [
+    "ShinyHunters"
+  ],
+  "parties": [
     {
-      "date": "2020-06",
-      "event": "Wattpad's user database is exfiltrated and offered for private sale on cybercrime channels."
+      "role": "victim",
+      "ref": "ORG-00652",
+      "name": "Wattpad"
     },
     {
-      "date": "2020-07-14",
-      "event": "Researchers observe an actor sharing the compromised Wattpad database, originally breached in June 2020."
-    },
-    {
-      "date": "2020-07-15",
-      "event": "BleepingComputer and other outlets report the breach; the data is being sold for over $100,000."
-    },
-    {
-      "date": "2020-07",
-      "event": "The full database is leaked for free on a public hacking forum, where it is broadly redistributed."
-    },
-    {
-      "date": "2020-07",
-      "event": "Flashpoint analyzes the dump, counting roughly 268.8 million unique records including nearly 3 million .mil-affiliated addresses."
-    },
-    {
-      "date": "2020-07",
-      "event": "Wattpad confirms it is investigating the incident and forces password resets; the breach is later loaded into Have I Been Pwned."
+      "role": "actor",
+      "ref": "ACT-00173",
+      "name": "ShinyHunters"
     }
   ],
+  "crosswalk": {
+    "hibp": "Wattpad",
+    "cyberbreaches": "wattpad-2020-hibp"
+  },
   "references": [
     "https://haveibeenpwned.com/Breach/Wattpad",
     "https://www.bleepingcomputer.com/news/security/wattpad-data-breach-exposes-account-info-for-millions-of-users/",
@@ -146,21 +64,69 @@
     "https://betakit.com/wattpad-investigating-reported-massive-data-breach-of-user-records/",
     "https://haveibeenpwned.com/PwnedWebsites#Wattpad"
   ],
-  "crosswalk": {
-    "hibp": "Wattpad",
-    "cyberbreaches": "wattpad-2020-hibp"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Wattpad data breach (2020)",
+      "summary": "In mid-2020, the user-generated stories platform Wattpad suffered a breach exposing roughly 268.8 million records, including names, email addresses, dates of birth, and bcrypt-hashed passwords. The database was first sold privately, then leaked for free on a hacking forum.",
+      "timeline": [
+        {
+          "date": "2020-06",
+          "event": "Wattpad's user database is exfiltrated and offered for private sale on cybercrime channels."
+        },
+        {
+          "date": "2020-07-14",
+          "event": "Researchers observe an actor sharing the compromised Wattpad database, originally breached in June 2020."
+        },
+        {
+          "date": "2020-07-15",
+          "event": "BleepingComputer and other outlets report the breach; the data is being sold for over $100,000."
+        },
+        {
+          "date": "2020-07",
+          "event": "The full database is leaked for free on a public hacking forum, where it is broadly redistributed."
+        },
+        {
+          "date": "2020-07",
+          "event": "Flashpoint analyzes the dump, counting roughly 268.8 million unique records including nearly 3 million .mil-affiliated addresses."
+        },
+        {
+          "date": "2020-07",
+          "event": "Wattpad confirms it is investigating the incident and forces password resets; the breach is later loaded into Have I Been Pwned."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Fuite de données Wattpad (2020)",
+      "summary": "Mi-2020, la plateforme d'histoires créées par les utilisateurs Wattpad a subi une fuite exposant environ 268,8 millions d'enregistrements, dont des noms, adresses e-mail, dates de naissance et mots de passe hachés en bcrypt. La base a d'abord été vendue en privé, puis diffusée gratuitement sur un forum de piratage.",
+      "timeline": [
+        {
+          "date": "2020-06",
+          "event": "La base d'utilisateurs de Wattpad est exfiltrée et proposée à la vente privée sur des canaux cybercriminels."
+        },
+        {
+          "date": "2020-07-14",
+          "event": "Des chercheurs observent un acteur partageant la base Wattpad compromise, initialement piratée en juin 2020."
+        },
+        {
+          "date": "2020-07-15",
+          "event": "BleepingComputer et d'autres médias rapportent la fuite ; les données sont vendues pour plus de 100 000 dollars."
+        },
+        {
+          "date": "2020-07",
+          "event": "La base complète est diffusée gratuitement sur un forum de piratage public, où elle est largement redistribuée."
+        },
+        {
+          "date": "2020-07",
+          "event": "Flashpoint analyse le dump et dénombre environ 268,8 millions d'enregistrements uniques, dont près de 3 millions d'adresses liées au domaine .mil."
+        },
+        {
+          "date": "2020-07",
+          "event": "Wattpad confirme enquêter sur l'incident et force la réinitialisation des mots de passe ; la fuite est ensuite intégrée à Have I Been Pwned."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2020-06-29T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:03.232Z",
+  "updatedAt": "2026-11-30T09:40:46.221Z"
 }

@@ -1,163 +1,131 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2024-00052",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2024-00052",
   "state": "published",
-  "lang": "en",
-  "title": "Indonesia National Data Centre (PDNS) ransomware attack",
-  "summary": "The Brain Cipher ransomware group encrypted Indonesia's Temporary National Data Centre (PDNS 2), disrupting 282 government services across more than 200 agencies and demanding an $8 million ransom the government refused to pay.",
-  "dates": {
-    "disclosed": "2024-06-20",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2024-06-20T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:18.615Z"
+  "source": {
+    "key": "cb:pdns-indonesia-2024",
+    "hash": "ebe4be01b72477a4f10bf568a05f90572bf440fe9dda5cb54b0cf78247f149ef"
   },
-  "claim": null,
+  "disclosedOn": "2024-06-20",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "criminal",
-    "responseStatus": "resolved"
+    "responseStatus": "resolved",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.1,
-    "base": 1.2,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:1/OB:L/OS:U/SB:U/SS:U/H:P-PRI1/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "ID"
+  ],
+  "tags": [
+    "ransomware",
+    "brain-cipher",
+    "lockbit-3",
+    "government",
+    "indonesia"
+  ],
+  "figures": {
+    "ransomDemandedUsd": 8000000
   },
   "victim": {
-    "id": "ORG-01053",
     "name": "Pusat Data Nasional Sementara",
-    "slug": "pusat-data-nasional-sementara",
-    "sectors": [
-      "public-administration"
-    ],
-    "naics": [
-      "92"
-    ],
-    "countries": [
-      "ID"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": -7.2575,
+      "lng": 112.7521,
+      "city": "Surabaya"
+    }
   },
-  "actors": [
+  "actorNames": [
+    "Braincipher"
+  ],
+  "parties": [
     {
-      "id": "ACT-00212",
-      "name": "Braincipher",
-      "slug": "braincipher",
-      "aliases": [
-        "Brain Cipher"
-      ]
+      "role": "victim",
+      "ref": "ORG-01053",
+      "name": "Pusat Data Nasional Sementara"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00212",
+      "name": "Braincipher"
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "pdns-indonesia-2024"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": 8000000,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2024-06-20",
-      "event": "PDNS 2 in Surabaya is encrypted by the Brain Cipher ransomware group, a variant derived from LockBit 3.0."
-    },
-    {
-      "date": "2024-06-22",
-      "event": "Immigration, passport, and visa systems fail at airports; the government confirms a ransomware attack."
-    },
-    {
-      "date": "2024-06-24",
-      "event": "Attackers demand an $8 million ransom; officials announce they will not pay."
-    },
-    {
-      "date": "2024-06-26",
-      "event": "Authorities reveal that the bulk of affected data had no backups, making most services unrecoverable."
-    },
-    {
-      "date": "2024-07-03",
-      "event": "Brain Cipher publicly apologises and releases a free decryption key to Kominfo."
-    },
-    {
-      "date": "2024-07-04",
-      "event": "Head of the BSSN cyber agency offers to resign before parliament over the failure."
-    }
-  ],
   "references": [
     "https://www.datacenterdynamics.com/en/news/ransomware-incident-shuts-down-indonesian-govt-data-center/",
     "https://en.tempo.co/read/1887231/pdns-decryption-key-offered-but-hackers-threaten-kominfo-data-release-on-denial",
     "https://fulcrum.sg/indonesias-national-data-centre-ransomware-attack-a-digital-governance-failure/",
     "https://databoks.katadata.co.id/en/demographics/statistics/b2e18210406faf2/before-ransomware-attack-national-data-center-received-rp700-billion-in-state-budget-funding"
   ],
-  "crosswalk": {
-    "cyberbreaches": "pdns-indonesia-2024"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "Indonesia National Data Centre (PDNS) ransomware attack",
+      "summary": "The Brain Cipher ransomware group encrypted Indonesia's Temporary National Data Centre (PDNS 2), disrupting 282 government services across more than 200 agencies and demanding an $8 million ransom the government refused to pay.",
+      "body": "On **20 June 2024**, Indonesia's **Temporary National Data Centre (Pusat Data Nasional Sementara, PDNS 2)** in Surabaya was crippled by ransomware deployed by a group calling itself **Brain Cipher**. The attack paralysed core government services nationwide and exposed a catastrophic absence of data backups, becoming the most damaging public-sector cyber incident in Indonesian history.\n\n## What happened\n\nBrain Cipher — a ransomware strain investigators identified as a derivative of **LockBit 3.0** — encrypted the systems hosted at PDNS 2, one of the interim facilities serving Indonesian ministries while permanent national data centres were under construction. Officials later disclosed that the intrusion was aided by basic security failures, including default configurations and disabled protections on the Windows Defender layer.\n\nThe encryption knocked out an estimated **282 government services** spanning **more than 200 agencies**, including the **immigration directorate**, whose outage stranded travellers at major airports as passport and visa checks reverted to manual processing.\n\n## Impact\n\n- **282 services** across 210+ central and regional government bodies were disrupted, with immigration, the national scholarship platform, and local-government systems among the worst hit.\n- Critically, authorities admitted that only around **2 percent** of the data stored at PDNS 2 had been backed up elsewhere, meaning most affected agencies could not restore operations even after decryption.\n- The attackers demanded an **US$8 million ransom**, which the government publicly refused to pay.\n\n## Resolution\n\nOn **3 July 2024**, Brain Cipher posted a statement apologising \"to the citizens of Indonesia\" and released a **free decryption key**, which the National Cyber and Crypto Agency (BSSN) verified as functional. The reversal spared the government a ransom payment but did not undo the data loss from agencies that had never been backed up.\n\n## Why it matters\n\nThe PDNS attack became a national scandal over **digital-governance negligence**. Parliamentary hearings revealed that the centre had received roughly **Rp 700 billion** in state funding yet lacked elementary backup discipline. The head of BSSN offered to resign, and the episode prompted a presidential order to audit government data centres and accelerate backup mandates — a textbook case of how a single under-protected shared facility can become a single point of failure for an entire state's digital services.",
+      "timeline": [
+        {
+          "date": "2024-06-20",
+          "event": "PDNS 2 in Surabaya is encrypted by the Brain Cipher ransomware group, a variant derived from LockBit 3.0."
+        },
+        {
+          "date": "2024-06-22",
+          "event": "Immigration, passport, and visa systems fail at airports; the government confirms a ransomware attack."
+        },
+        {
+          "date": "2024-06-24",
+          "event": "Attackers demand an $8 million ransom; officials announce they will not pay."
+        },
+        {
+          "date": "2024-06-26",
+          "event": "Authorities reveal that the bulk of affected data had no backups, making most services unrecoverable."
+        },
+        {
+          "date": "2024-07-03",
+          "event": "Brain Cipher publicly apologises and releases a free decryption key to Kominfo."
+        },
+        {
+          "date": "2024-07-04",
+          "event": "Head of the BSSN cyber agency offers to resign before parliament over the failure."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel du Centre national de données indonésien (PDNS)",
+      "summary": "Le groupe de rançongiciel Brain Cipher a chiffré le Centre national de données temporaire indonésien (PDNS 2), perturbant 282 services publics dans plus de 200 administrations et exigeant une rançon de 8 millions de dollars que le gouvernement a refusé de payer.",
+      "body": "Le **20 juin 2024**, le **Centre national de données temporaire (Pusat Data Nasional Sementara, PDNS 2)** indonésien, à Surabaya, a été paralysé par un rançongiciel déployé par un groupe se faisant appeler **Brain Cipher**. L'attaque a paralysé des services publics essentiels dans tout le pays et a révélé une absence catastrophique de sauvegardes de données, devenant l'incident cyber du secteur public le plus dommageable de l'histoire indonésienne.\n\n## Ce qui s'est passé\n\nBrain Cipher — une souche de rançongiciel identifiée par les enquêteurs comme un dérivé de **LockBit 3.0** — a chiffré les systèmes hébergés au PDNS 2, l'une des installations intérimaires desservant les ministères indonésiens pendant la construction des centres nationaux de données permanents. Les responsables ont révélé par la suite que l'intrusion avait été facilitée par des défaillances de sécurité élémentaires, notamment des configurations par défaut et des protections désactivées au niveau de Windows Defender.\n\nLe chiffrement a mis hors service environ **282 services publics** répartis sur **plus de 200 administrations**, dont la **direction de l'immigration**, dont la panne a immobilisé des voyageurs dans les grands aéroports lorsque les contrôles de passeport et de visa sont revenus à un traitement manuel.\n\n## Impact\n\n- **282 services** répartis sur plus de 210 administrations centrales et régionales ont été perturbés, l'immigration, la plateforme nationale de bourses d'études et les systèmes des collectivités locales figurant parmi les plus touchés.\n- Fait crucial, les autorités ont admis que seulement environ **2 %** des données stockées au PDNS 2 avaient été sauvegardées ailleurs, ce qui signifie que la plupart des administrations touchées n'ont pas pu rétablir leurs opérations même après le déchiffrement.\n- Les attaquants ont exigé une rançon de **8 millions de dollars américains**, que le gouvernement a publiquement refusé de payer.\n\n## Résolution\n\nLe **3 juillet 2024**, Brain Cipher a publié un message présentant ses excuses « aux citoyens de l'Indonésie » et a remis une **clé de déchiffrement gratuite**, que l'Agence nationale de cybersécurité et de cryptographie (BSSN) a vérifiée comme fonctionnelle. Ce revirement a épargné au gouvernement le paiement d'une rançon mais n'a pas réparé la perte de données pour les administrations qui n'avaient jamais effectué de sauvegarde.\n\n## Pourquoi c'est important\n\nL'attaque du PDNS est devenue un scandale national sur la **négligence en matière de gouvernance numérique**. Les auditions parlementaires ont révélé que le centre avait reçu environ **700 milliards de roupies** de fonds publics tout en manquant d'une discipline de sauvegarde élémentaire. Le chef de la BSSN a proposé sa démission, et l'épisode a conduit à un ordre présidentiel d'auditer les centres de données gouvernementaux et d'accélérer les obligations de sauvegarde — un cas d'école montrant comment une seule installation partagée insuffisamment protégée peut devenir un point de défaillance unique pour l'ensemble des services numériques d'un État.",
+      "timeline": [
+        {
+          "date": "2024-06-20",
+          "event": "Le PDNS 2 de Surabaya est chiffré par le groupe de rançongiciel Brain Cipher, une variante dérivée de LockBit 3.0."
+        },
+        {
+          "date": "2024-06-22",
+          "event": "Les systèmes d'immigration, de passeport et de visa tombent en panne dans les aéroports ; le gouvernement confirme une attaque par rançongiciel."
+        },
+        {
+          "date": "2024-06-24",
+          "event": "Les attaquants exigent une rançon de 8 millions de dollars ; les autorités annoncent qu'elles ne paieront pas."
+        },
+        {
+          "date": "2024-06-26",
+          "event": "Les autorités révèlent que l'essentiel des données touchées n'avait aucune sauvegarde, rendant la plupart des services irrécupérables."
+        },
+        {
+          "date": "2024-07-03",
+          "event": "Brain Cipher présente publiquement ses excuses et remet gratuitement une clé de déchiffrement au Kominfo."
+        },
+        {
+          "date": "2024-07-04",
+          "event": "Le chef de l'agence de cybersécurité BSSN propose sa démission devant le parlement à la suite de cet échec."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2024-06-20T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:13.190Z",
+  "updatedAt": "2026-11-30T20:59:18.615Z"
 }

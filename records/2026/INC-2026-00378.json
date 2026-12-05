@@ -1,149 +1,73 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00378",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00378",
   "state": "published",
-  "lang": "en",
-  "title": "Abrigo data breach (2026)",
-  "summary": "In April 2026, the fintech software company Abrigo was targeted in a \"pay or leak\" extortion attempt by the ShinyHunters group. Shortly after, data allegedly taken from the company's Salesforce instance was published publicly and contained over 700k unique email addresses belonging to both Abrigo…",
-  "dates": {
-    "disclosed": "2026-04-14",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2026-04-14T12:00:00.000Z",
-    "updated": "2026-11-28T01:37:49.946Z"
+  "source": {
+    "key": "cb:abrigo-2026-hibp",
+    "hash": "46d8cc38c0656220ab468396941558966b1168d66ca3efd3cdc01cc273c4363c"
   },
-  "claim": null,
+  "eventKey": "chain:rl-scattered-lapsus-hunters-salesforce",
+  "disclosedOn": "2026-04-14",
   "classification": {
-    "vector": "unknown",
+    "confidence": "confirmed",
     "impact": "data-theft",
-    "motive": "unknown",
+    "responseStatus": "resolved",
     "causes": [
       "ICE-403"
-    ],
-    "confidence": "confirmed",
-    "actorType": "unknown",
-    "responseStatus": "resolved"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 3.6,
-    "base": 3.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 3.2,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 2
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "O",
-      "SP": "C"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:H/PS:2/OB:L/OS:U/SB:N/SS:0/H:P-PRI2/AS:C/AC:O/SP:C"
+  "sectors": [
+    "finance"
+  ],
+  "tags": [
+    "data-breach",
+    "hibp"
+  ],
+  "figures": {
+    "recordsAffected": 711099
   },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "basic",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "rated": "PB:H/PS:2/OB:L/OS:U/SB:N/SS:0/H:P-PRI2",
   "victim": {
-    "id": "ORG-03119",
-    "name": "Abrigo",
-    "slug": "abrigo",
-    "sectors": [
-      "finance"
-    ],
-    "naics": [
-      "52"
-    ],
-    "countries": [],
-    "sameEvent": [
-      "INC-2025-01502",
-      "INC-2025-01520",
-      "INC-2025-01529",
-      "INC-2025-05891",
-      "INC-2026-00304",
-      "INC-2026-00358",
-      "INC-2026-00407",
-      "INC-2026-00560",
-      "INC-2026-00571",
-      "INC-2026-00654",
-      "INC-2026-00684"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "name": "Abrigo"
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [
+  "parties": [
     {
-      "id": "ORG-03660",
+      "role": "victim",
+      "ref": "ORG-03119",
+      "name": "Abrigo"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-03660",
       "name": "Salesforce",
-      "slug": "salesforce"
+      "enriched": true
     }
   ],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [
-      "INC-2025-05891"
-    ],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": 711099,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [],
-  "references": [
-    "https://haveibeenpwned.com/PwnedWebsites#Abrigo",
-    "https://abrigo.com"
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2025-05891",
+      "createdAt": "2026-12-01T13:51:22.203Z"
+    }
   ],
   "crosswalk": {
     "hibp": "Abrigo",
     "cyberbreaches": "abrigo-2026-hibp"
   },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "references": [
+    "https://haveibeenpwned.com/PwnedWebsites#Abrigo",
+    "https://abrigo.com"
+  ],
+  "texts": {
+    "en": {
+      "title": "Abrigo data breach (2026)",
+      "summary": "In April 2026, the fintech software company Abrigo was targeted in a \"pay or leak\" extortion attempt by the ShinyHunters group. Shortly after, data allegedly taken from the company's Salesforce instance was published publicly and contained over 700k unique email addresses belonging to both Abrigo…"
+    },
+    "fr": {
+      "title": "Fuite de données Abrigo (2026)",
+      "summary": "En avril 2026, l'éditeur de logiciels fintech Abrigo a été visé par une tentative d'extorsion « payer ou divulguer » menée par le groupe ShinyHunters. Peu après, des données prétendument issues de l'instance Salesforce de l'entreprise ont été publiées et contenaient plus de 700 000 adresses e-mail uniques appartenant à la fois à Abrigo…"
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-04-14T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:15.066Z",
+  "updatedAt": "2026-11-28T01:37:49.946Z"
 }

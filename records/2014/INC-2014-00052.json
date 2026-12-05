@@ -1,211 +1,172 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2014-00052",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2014-00052",
   "state": "published",
-  "lang": "en",
-  "title": "Sony Pictures Entertainment hack",
-  "summary": "A North Korean wiper attack tied to the release of 'The Interview' destroyed roughly half of Sony Pictures' IT estate and leaked terabytes of internal documents, emails, and unreleased films.",
-  "dates": {
-    "disclosed": "2014-11-24",
-    "occurred": "2014-09-01",
-    "confirmed": null,
-    "published": "2014-11-24T12:00:00.000Z",
-    "updated": "2026-11-30T20:58:40.886Z"
+  "source": {
+    "key": "cb:sony-pictures-2014",
+    "hash": "1ddf4a066c705c1cf640908b1a8f431296a6fdeee3f5feb799ab5815b2cf5967"
   },
-  "claim": null,
+  "disclosedOn": "2014-11-24",
+  "occurredOn": "2014-09-01",
   "classification": {
-    "vector": "unknown",
+    "confidence": "confirmed",
     "impact": "destruction",
     "motive": "sabotage",
-    "causes": [],
-    "confidence": "confirmed",
-    "actorType": "unknown",
     "responseStatus": "resolved"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 4.9,
-    "base": 4.9,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 3.5,
-      "organisations": 2.1,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      },
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 3
-      },
-      {
-        "party": "organisations",
-        "kind": "PRI",
-        "severity": 3
-      },
-      {
-        "party": "organisations",
-        "kind": "PRO",
-        "severity": 1
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U",
-      "CO": "8"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:M/PS:3/OB:L/OS:3/SB:N/SS:0/H:P-PRI3+O-FUN3+O-PRI3+O-PRO1/AS:C/AC:U/CO:8"
-  },
-  "harm": {
-    "data": null,
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": "destroyed",
-    "disrupted": true,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00141",
-    "name": "Sony Pictures Entertainment",
-    "slug": "sony-pictures-entertainment",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00020",
-      "name": "DPRK RGB",
-      "slug": "dprk-rgb"
-    },
-    {
-      "id": "ACT-01291",
-      "name": "Guardians of Peace",
-      "slug": "guardians-of-peace",
-      "attribution": {
-        "basis": "self-claimed",
-        "certainty": "stated"
-      }
-    },
-    {
-      "id": "ACT-00022",
-      "name": "Lazarus Group",
-      "slug": "lazarus-group",
-      "aliases": [
-        "APT38",
-        "Hidden Cobra",
-        "Zinc",
-        "TraderTraitor",
-        "Stardust Chollima"
-      ],
-      "externalIds": {
-        "mitre": "G0082"
-      }
-    }
+  "sectors": [
+    "information"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "wiper",
+    "lazarus",
+    "north-korea",
+    "sony",
+    "data-leak",
+    "indicted"
+  ],
+  "figures": {
     "recordsAffected": 1000000,
     "peopleAffected": 47000,
-    "countBasis": "stated",
     "lossUsd": 100000000,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
     "downtimeHours": 720
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:M/PS:3/OB:L/OS:3/SB:N/SS:0/H:P-PRI3+O-FUN3+O-PRI3+O-PRO1",
+  "victim": {
+    "name": "Sony Pictures Entertainment",
+    "hq": {
+      "lat": 34.0181,
+      "lng": -118.3953,
+      "city": "Culver City, California"
+    }
+  },
+  "actorNames": [
+    "Lazarus Group",
+    "Guardians of Peace",
+    "DPRK RGB"
+  ],
+  "parties": [
     {
-      "date": "2014-09",
-      "event": "Lazarus operators establish foothold in Sony Pictures' network via spearphishing of senior staff, with credentials reportedly harvested over the preceding months."
+      "role": "victim",
+      "ref": "ORG-00141",
+      "name": "Sony Pictures Entertainment"
     },
     {
-      "date": "2014-11-21",
-      "event": "Senior Sony executives receive a 'Guardians of Peace' extortion email demanding monetary compensation; the email is dismissed as spam."
+      "role": "actor",
+      "ref": "ACT-00020",
+      "name": "DPRK RGB"
     },
     {
-      "date": "2014-11-24",
-      "event": "On the morning before Thanksgiving, the destructive wiper triggers across Sony's network. Employees arrive to a skull image on every workstation and a message from 'Guardians of Peace'."
+      "role": "actor",
+      "ref": "ACT-00022",
+      "name": "Lazarus Group"
     },
     {
-      "date": "2014-11-24",
-      "event": "Wiper destroys data on roughly half of Sony Pictures' servers and 75% of staff laptops. Email, payroll, voicemail, and most internal systems go offline."
-    },
-    {
-      "date": "2014-11-27",
-      "event": "First batch of stolen documents leaks online, including five unreleased films and internal emails."
-    },
-    {
-      "date": "2014-12-08",
-      "event": "Personal data of 47,000 current and former Sony employees published. Salary details, social security numbers, medical claims, and personal correspondence are exposed."
-    },
-    {
-      "date": "2014-12-16",
-      "event": "'Guardians of Peace' threatens 9/11-style attacks against cinemas screening 'The Interview'. Major U.S. chains pull the film."
-    },
-    {
-      "date": "2014-12-19",
-      "event": "FBI publicly attributes the attack to North Korea."
-    },
-    {
-      "date": "2018-09-06",
-      "event": "U.S. DOJ unseals indictment of Lazarus operator Park Jin Hyok for the Sony attack along with Bangladesh Bank (2016) and WannaCry (2017)."
+      "role": "actor",
+      "ref": "ACT-01291",
+      "name": "Guardians of Peace",
+      "basis": "self-claimed"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "sony-pictures-2014"
+  },
   "references": [
     "https://www.justice.gov/opa/press-release/file/1092091/dl",
     "https://www.fbi.gov/news/press-releases/update-on-sony-investigation",
     "https://www.reuters.com/article/us-sony-cybersecurity-cost-idUSKBN0LB1XK20150207"
   ],
-  "crosswalk": {
-    "cyberbreaches": "sony-pictures-2014"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "integrity"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Grudge"
+  "texts": {
+    "en": {
+      "title": "Sony Pictures Entertainment hack",
+      "summary": "A North Korean wiper attack tied to the release of 'The Interview' destroyed roughly half of Sony Pictures' IT estate and leaked terabytes of internal documents, emails, and unreleased films.",
+      "body": "On **24 November 2014**, the morning before Thanksgiving, employees at **Sony Pictures Entertainment** in Culver City logged in to find a stylised skull on every workstation and a message from a previously-unheard-of group calling itself **\"Guardians of Peace\"**. Behind the cover persona was North Korea's **Lazarus Group**, which had detonated a destructive wiper across roughly half of Sony's IT estate and exfiltrated terabytes of internal data ahead of the destruction.\n\n## What happened\n\nLazarus operators had been resident on Sony Pictures' network since approximately **September 2014**, gaining access via **spearphishing of senior executives** and dwelling for months while harvesting credentials and mapping the environment. The U.S. FBI's later analysis suggested credentials had been compromised over the preceding months and stockpiled for the eventual destructive payload.\n\nOn **24 November**, the operators triggered the wiper. The malware:\n\n- Destroyed data on **~3,000 servers and ~6,000 employee laptops** — roughly half of Sony Pictures' total IT estate.\n- Disabled Sony Pictures' **internal email, telephone systems, payroll, and most production-related infrastructure**.\n- Left employees physically present in the office with **no working computers** and reduced to using paper documents and personal phones for over a week.\n\nIn parallel, Guardians of Peace began **leaking the exfiltrated data online**:\n\n- **Five unreleased films** including \"Annie\", \"Fury\", and \"Mr. Turner\" (Sony reported $5M in resulting lost revenue).\n- **Internal emails** between executives, agents, and producers, including embarrassing remarks about actors and senior Hollywood figures.\n- **Personal data** on 47,000 current and former employees — names, social security numbers, medical claims, family details.\n- **Unreleased scripts and contract documents**.\n\n## The Interview\n\nThe attack was widely interpreted as retaliation for **\"The Interview\"**, a Sony comedy depicting the assassination of North Korean leader Kim Jong Un, due for theatrical release on **25 December 2014**. On **16 December**, Guardians of Peace published a message warning of **9/11-style attacks** against cinemas that screened the film.\n\nThe four major U.S. cinema chains — AMC, Regal, Cinemark, Carmike, Cineplex — pulled the film. Sony cancelled the theatrical release. Public criticism, including from then-President Obama, prompted Sony to reverse the decision and release the film through a limited theatrical and streaming distribution.\n\n## Impact\n\n- **Direct IT remediation cost**: ~$35M.\n- **Lost revenue, business interruption, and class action settlements**: ~$50M+ over subsequent years.\n- **Personal data class action settlement**: $15M to current and former employees in 2015.\n- **The Interview's lost theatrical release** and re-release via on-demand was estimated at $30M in foregone revenue.\n- **CEO Michael Lynton** and several senior executives stepped down within the following two years.\n\n## Attribution\n\nThe U.S. FBI publicly attributed the attack to North Korea on **19 December 2014** — at the time, the most explicit U.S. government cyberattack attribution to a state actor on record. In **September 2018**, the DOJ unsealed an indictment naming [Park Jin Hyok](/en/attacker/park-jin-hyok), a Lazarus operator, as a participant in the Sony attack along with WannaCry (2017) and the Bangladesh Bank SWIFT heist (2016). The forensic case linked all three operations via shared malware code and command-and-control infrastructure.\n\n## Why it matters\n\nSony Pictures is the **first widely-known nation-state cyberattack on a private company for political reasons**, and remains the canonical case for **destructive-cyber-as-coercion**. It also established a template Lazarus has reused at scale since: **long dwell, credential staging, destructive wipe, public extortion-with-political-framing**. The same operational lineage led to WannaCry, the Bangladesh Bank heist, and over $3 billion in subsequent cryptocurrency thefts.\n\nThe incident also reset corporate thinking on:\n\n- **Insider data exposure** — Sony's email leak is still cited as the most consequential corporate-email exposure in history.\n- **Insurance for nation-state attacks** — the Sony incident was an early test case for what cyber insurance covers when the attribution points to a state actor.\n- **Executive-level cyber accountability** — the CEO turnover post-Sony foreshadowed the SEC's later disclosure rules around material cyber incidents.",
+      "timeline": [
+        {
+          "date": "2014-09",
+          "event": "Lazarus operators establish foothold in Sony Pictures' network via spearphishing of senior staff, with credentials reportedly harvested over the preceding months."
+        },
+        {
+          "date": "2014-11-21",
+          "event": "Senior Sony executives receive a 'Guardians of Peace' extortion email demanding monetary compensation; the email is dismissed as spam."
+        },
+        {
+          "date": "2014-11-24",
+          "event": "On the morning before Thanksgiving, the destructive wiper triggers across Sony's network. Employees arrive to a skull image on every workstation and a message from 'Guardians of Peace'."
+        },
+        {
+          "date": "2014-11-24",
+          "event": "Wiper destroys data on roughly half of Sony Pictures' servers and 75% of staff laptops. Email, payroll, voicemail, and most internal systems go offline."
+        },
+        {
+          "date": "2014-11-27",
+          "event": "First batch of stolen documents leaks online, including five unreleased films and internal emails."
+        },
+        {
+          "date": "2014-12-08",
+          "event": "Personal data of 47,000 current and former Sony employees published. Salary details, social security numbers, medical claims, and personal correspondence are exposed."
+        },
+        {
+          "date": "2014-12-16",
+          "event": "'Guardians of Peace' threatens 9/11-style attacks against cinemas screening 'The Interview'. Major U.S. chains pull the film."
+        },
+        {
+          "date": "2014-12-19",
+          "event": "FBI publicly attributes the attack to North Korea."
+        },
+        {
+          "date": "2018-09-06",
+          "event": "U.S. DOJ unseals indictment of Lazarus operator Park Jin Hyok for the Sony attack along with Bangladesh Bank (2016) and WannaCry (2017)."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Piratage de Sony Pictures Entertainment",
+      "summary": "Une attaque destructrice par wiper nord-coréenne, liée à la sortie du film « L'Interview qui tue », a détruit environ la moitié du parc informatique de Sony Pictures et divulgué des téraoctets de documents internes, d'e-mails et de films inédits.",
+      "body": "Le **24 novembre 2014**, le matin précédant Thanksgiving, les employés de **Sony Pictures Entertainment** à Culver City se sont connectés pour découvrir un crâne stylisé sur chaque poste de travail et un message d'un groupe jusqu'alors inconnu se faisant appeler **« Guardians of Peace »**. Derrière cette façade se trouvait le **Lazarus Group** nord-coréen, qui avait déclenché un wiper destructeur sur environ la moitié du parc informatique de Sony et exfiltré des téraoctets de données internes avant la destruction.\n\n## Ce qui s'est passé\n\nLes opérateurs de Lazarus étaient présents sur le réseau de Sony Pictures depuis environ **septembre 2014**, ayant obtenu un accès via le **harponnage de cadres dirigeants** et y séjournant pendant des mois afin de collecter des identifiants et de cartographier l'environnement. L'analyse ultérieure du FBI américain a suggéré que des identifiants avaient été compromis au cours des mois précédents et stockés en vue de la charge utile destructrice finale.\n\nLe **24 novembre**, les opérateurs ont déclenché le wiper. Le logiciel malveillant a :\n\n- Détruit les données sur **~3 000 serveurs et ~6 000 ordinateurs portables d'employés** — soit environ la moitié du parc informatique total de Sony Pictures.\n- Désactivé la **messagerie interne, les systèmes téléphoniques, la paie et la majeure partie de l'infrastructure liée à la production** de Sony Pictures.\n- Laissé des employés physiquement présents au bureau **sans aucun ordinateur fonctionnel**, réduits à utiliser des documents papier et leurs téléphones personnels pendant plus d'une semaine.\n\nEn parallèle, Guardians of Peace a commencé à **divulguer en ligne les données exfiltrées** :\n\n- **Cinq films inédits**, dont « Annie », « Fury » et « Mr. Turner » (Sony a déclaré 5 millions de dollars de pertes de revenus consécutives).\n- **E-mails internes** entre dirigeants, agents et producteurs, comportant des remarques embarrassantes sur des acteurs et des personnalités majeures d'Hollywood.\n- **Données personnelles** de 47 000 employés actuels et anciens — noms, numéros de sécurité sociale, demandes de remboursement médical, détails familiaux.\n- **Scénarios inédits et documents contractuels**.\n\n## L'Interview qui tue\n\nL'attaque a été largement interprétée comme des représailles à la sortie de **« L'Interview qui tue »**, une comédie de Sony mettant en scène l'assassinat du dirigeant nord-coréen Kim Jong-un, dont la sortie en salles était prévue pour le **25 décembre 2014**. Le **16 décembre**, Guardians of Peace a publié un message menaçant de mener des **attaques de type 11-Septembre** contre les cinémas projetant le film.\n\nLes quatre grandes chaînes de cinémas américaines — AMC, Regal, Cinemark, Carmike, Cineplex — ont retiré le film. Sony a annulé la sortie en salles. Les critiques publiques, y compris du président d'alors Obama, ont poussé Sony à revenir sur sa décision et à distribuer le film via une diffusion limitée en salles et en streaming.\n\n## Impact\n\n- **Coût direct de remédiation informatique** : ~35 millions de dollars.\n- **Pertes de revenus, interruption d'activité et règlements de recours collectifs** : ~50 millions de dollars et plus au cours des années suivantes.\n- **Règlement de recours collectif sur les données personnelles** : 15 millions de dollars aux employés actuels et anciens en 2015.\n- **La perte de la sortie en salles de « L'Interview qui tue »** et sa ressortie en vidéo à la demande ont été estimées à 30 millions de dollars de revenus perdus.\n- **Le PDG Michael Lynton** et plusieurs cadres dirigeants ont démissionné au cours des deux années suivantes.\n\n## Attribution\n\nLe FBI américain a attribué publiquement l'attaque à la Corée du Nord le **19 décembre 2014** — à l'époque, l'attribution gouvernementale américaine d'une cyberattaque à un acteur étatique la plus explicite jamais enregistrée. En **septembre 2018**, le DOJ a rendu public un acte d'accusation désignant [Park Jin Hyok](/fr/attacker/park-jin-hyok), un opérateur de Lazarus, comme participant à l'attaque de Sony ainsi qu'à WannaCry (2017) et au braquage SWIFT de la Banque centrale du Bangladesh (2016). Le dossier forensique a relié les trois opérations via du code de logiciel malveillant et une infrastructure de commande et de contrôle partagés.\n\n## Pourquoi c'est important\n\nSony Pictures est la **première cyberattaque nation-État largement connue contre une entreprise privée pour des motifs politiques**, et demeure le cas canonique du **cyber-destructeur comme outil de coercition**. Elle a également établi un schéma que Lazarus a réutilisé à grande échelle depuis : **présence prolongée, préparation d'identifiants, effacement destructeur, extorsion publique à cadrage politique**. La même filiation opérationnelle a conduit à WannaCry, au braquage de la Banque centrale du Bangladesh et à plus de 3 milliards de dollars de vols de cryptomonnaies ultérieurs.\n\nL'incident a également redéfini la réflexion des entreprises sur :\n\n- **L'exposition de données internes** — la fuite d'e-mails de Sony est encore citée comme l'exposition de messagerie d'entreprise la plus lourde de conséquences de l'histoire.\n- **L'assurance contre les attaques nation-État** — l'incident Sony a été un cas test précoce de ce que couvre la cyberassurance lorsque l'attribution pointe vers un acteur étatique.\n- **La responsabilité cyber au niveau de la direction** — le renouvellement de la direction après Sony a préfiguré les règles de divulgation ultérieures de la SEC concernant les incidents cyber significatifs.",
+      "timeline": [
+        {
+          "date": "2014-09",
+          "event": "Des opérateurs de Lazarus établissent une tête de pont dans le réseau de Sony Pictures via le harponnage de cadres dirigeants, leurs identifiants ayant prétendument été collectés au cours des mois précédents."
+        },
+        {
+          "date": "2014-11-21",
+          "event": "Des cadres dirigeants de Sony reçoivent un e-mail d'extorsion de « Guardians of Peace » exigeant une compensation financière ; l'e-mail est écarté comme du spam."
+        },
+        {
+          "date": "2014-11-24",
+          "event": "Le matin précédant Thanksgiving, le wiper destructeur se déclenche sur l'ensemble du réseau de Sony. Les employés découvrent une image de crâne sur chaque poste de travail et un message de « Guardians of Peace »."
+        },
+        {
+          "date": "2014-11-24",
+          "event": "Le wiper détruit les données sur environ la moitié des serveurs de Sony Pictures et 75 % des ordinateurs portables du personnel. La messagerie, la paie, la messagerie vocale et la plupart des systèmes internes sont hors service."
+        },
+        {
+          "date": "2014-11-27",
+          "event": "Un premier lot de documents dérobés est divulgué en ligne, dont cinq films inédits et des e-mails internes."
+        },
+        {
+          "date": "2014-12-08",
+          "event": "Les données personnelles de 47 000 employés actuels et anciens de Sony sont publiées. Détails salariaux, numéros de sécurité sociale, demandes de remboursement médical et correspondance personnelle sont exposés."
+        },
+        {
+          "date": "2014-12-16",
+          "event": "« Guardians of Peace » menace de mener des attaques de type 11-Septembre contre les cinémas projetant « L'Interview qui tue ». De grandes chaînes américaines retirent le film."
+        },
+        {
+          "date": "2014-12-19",
+          "event": "Le FBI attribue publiquement l'attaque à la Corée du Nord."
+        },
+        {
+          "date": "2018-09-06",
+          "event": "Le DOJ américain rend public l'acte d'accusation visant l'opérateur de Lazarus Park Jin Hyok pour l'attaque de Sony, ainsi que pour la Banque centrale du Bangladesh (2016) et WannaCry (2017)."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2014-11-24T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:25:55.732Z",
+  "updatedAt": "2026-11-30T20:58:40.886Z"
 }

@@ -1,158 +1,128 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2024-00072",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2024-00072",
   "state": "published",
-  "lang": "en",
-  "title": "Star Health insurance breach and senior-official extortion (India, 2024)",
-  "summary": "A hacker using the alias xenZen exposed personal and medical data on 31.2 million Star Health customers via Telegram bots, alongside 5.76 million claims records. The leak escalated into a public extortion drama implicating a senior Star Health official.",
-  "dates": {
-    "disclosed": "2024-08-13",
-    "occurred": "2024-07-01",
-    "confirmed": null,
-    "published": "2024-08-13T12:00:00.000Z",
-    "updated": "2026-11-30T01:29:28.302Z"
+  "source": {
+    "key": "cb:star-health-india-2024",
+    "hash": "915c6d05486f4fd4c532d52f7295adbb7b3be694faecd38ac466a5e88a60f5b0"
   },
-  "claim": null,
+  "disclosedOn": "2024-08-13",
+  "occurredOn": "2024-07-01",
   "classification": {
-    "vector": "unknown",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "impact": "data-theft",
     "responseStatus": "contained"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2.3,
-    "base": 2.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 2.1,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U",
-      "CN": "V",
-      "CO": "7"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:3/OB:L/OS:U/SB:U/SS:U/H:P-PRI3/AS:R/AC:U/CN:V/CO:7"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "special",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-01072",
-    "name": "Star Health and Allied Insurance",
-    "slug": "star-health-and-allied-insurance",
-    "sectors": [
-      "healthcare",
-      "finance"
-    ],
-    "naics": [
-      "62",
-      "52"
-    ],
-    "countries": [
-      "IN"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00179",
-      "name": "xenZen",
-      "slug": "xenzen"
-    }
+  "sectors": [
+    "healthcare",
+    "finance"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "countries": [
+    "IN"
+  ],
+  "tags": [
+    "data-breach",
+    "insurance",
+    "healthcare",
+    "telegram-bots",
+    "extortion",
+    "india",
+    "dpdp"
+  ],
+  "figures": {
     "recordsAffected": 31216953,
     "peopleAffected": 31216953,
-    "countBasis": "claimed",
+    "basis": "claimed",
     "lossUsd": 30000000,
-    "ransomDemandedUsd": 150000,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "ransomDemandedUsd": 150000
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "victim": {
+    "name": "Star Health and Allied Insurance",
+    "hq": {
+      "lat": 13.0827,
+      "lng": 80.2707,
+      "city": "Chennai, India"
+    }
+  },
+  "actorNames": [
+    "xenZen"
+  ],
+  "parties": [
     {
-      "date": "2024-07",
-      "event": "Telegram bots are created to serve Star Health customer records — 31,216,953 customer records and 5,758,425 claim records."
+      "role": "victim",
+      "ref": "ORG-01072",
+      "name": "Star Health and Allied Insurance"
     },
     {
-      "date": "2024-08-13",
-      "event": "An actor using the alias 'xenZen' publicly claims access to Star Health customer data, including PAN details, phone numbers, residential addresses, tax details, and medical records."
-    },
-    {
-      "date": "2024-09",
-      "event": "xenZen publishes video evidence of email correspondence with a senior Star Health official, alleging an initial $28,000 deal and a later $150,000 demand to keep the leak flowing — implicating insider involvement."
-    },
-    {
-      "date": "2024-10",
-      "event": "Madras High Court, Indian law enforcement, and the I4C cybercrime task force coordinate to take down the Telegram bots distributing the data."
-    },
-    {
-      "date": "2025",
-      "event": "Star Health faces a proposed ₹250 crore (~$30M) penalty under India's emerging Digital Personal Data Protection (DPDP) Act."
+      "role": "actor",
+      "ref": "ACT-00179",
+      "name": "xenZen"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "star-health-india-2024"
+  },
   "references": [
     "https://www.bwhealthcareworld.com/article/massive-data-breach-exposes-personal-information-of-31-crore-star-health-customers-535915",
     "https://www.indiatvnews.com/news/india/star-health-insurance-data-leak-data-of-31-million-customers-up-on-sale-for-150-000-2024-10-09-956357",
     "https://www.dpdpconsultants.com/newsletter.php?id=22&title=star-health-faces-250-cr-penalty-after-data-breach-raising-dpdp-concerns"
   ],
-  "crosswalk": {
-    "cyberbreaches": "star-health-india-2024"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Star Health insurance breach and senior-official extortion (India, 2024)",
+      "summary": "A hacker using the alias xenZen exposed personal and medical data on 31.2 million Star Health customers via Telegram bots, alongside 5.76 million claims records. The leak escalated into a public extortion drama implicating a senior Star Health official.",
+      "body": "In August 2024, **Star Health and Allied Insurance** — India's largest standalone health insurer — became the centre of one of the country's most consequential data-breach scandals. A threat actor using the alias **xenZen** publicly claimed to have access to records on **31.2 million customers**, exposed via custom Telegram bots that anyone could query.\n\n## What happened\n\nBy mid-2024, xenZen had stood up Telegram bots capable of returning customer data on demand: **31,216,953 customer records** and **5,758,425 claim records**. The data set was unusually rich, including **PAN numbers, phone numbers, residential addresses, tax details, and medical records** — exactly the combination India's emerging Digital Personal Data Protection Act is built to prevent.\n\nWhat turned an already-bad breach into a national scandal was the **extortion correspondence** that xenZen subsequently published. According to the actor — corroborated by video evidence of email exchanges — the data was initially offered to a **senior Star Health official** for around **$28,000**. The official later demanded **$150,000**, with xenZen alleging that part of that demand was framed as compensation owed to senior management for allowing the leak to continue.\n\nThe implication of insider complicity transformed the story from a security failure into a governance and ethics scandal.\n\n## Impact\n\n- **31.2 million** customer records exposed, including PAN, address, tax, and medical data.\n- **5.76 million** claim records exposed.\n- Telegram bots taken down in October 2024 by coordinated action of the Madras High Court, I4C, and the Indian cybercrime task force.\n- Proposed **₹250 crore (~$30M USD)** regulatory penalty under India's DPDP framework.\n- Insider-involvement allegations against a senior official triggered governance reviews and class-action litigation.\n\n## Why it matters\n\nThe Star Health incident is the breach where India's data-protection regime grew up. The DPDP Act, which was still settling into its enforcement posture in 2024, was given a textbook reference case. And the implication of senior-management involvement reframed the public debate from \"how secure are insurers' systems\" to **\"how trustworthy are the people who run them\"**.",
+      "timeline": [
+        {
+          "date": "2024-07",
+          "event": "Telegram bots are created to serve Star Health customer records — 31,216,953 customer records and 5,758,425 claim records."
+        },
+        {
+          "date": "2024-08-13",
+          "event": "An actor using the alias 'xenZen' publicly claims access to Star Health customer data, including PAN details, phone numbers, residential addresses, tax details, and medical records."
+        },
+        {
+          "date": "2024-09",
+          "event": "xenZen publishes video evidence of email correspondence with a senior Star Health official, alleging an initial $28,000 deal and a later $150,000 demand to keep the leak flowing — implicating insider involvement."
+        },
+        {
+          "date": "2024-10",
+          "event": "Madras High Court, Indian law enforcement, and the I4C cybercrime task force coordinate to take down the Telegram bots distributing the data."
+        },
+        {
+          "date": "2025",
+          "event": "Star Health faces a proposed ₹250 crore (~$30M) penalty under India's emerging Digital Personal Data Protection (DPDP) Act."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Fuite chez Star Health et extorsion d'un haut responsable (Inde, 2024)",
+      "summary": "Un pirate utilisant l'alias xenZen a exposé les données personnelles et médicales de 31,2 millions de clients de Star Health via des bots Telegram, accompagnées de 5,76 millions de dossiers de sinistres. La fuite a dégénéré en un drame public d'extorsion impliquant un haut responsable de Star Health.",
+      "body": "En août 2024, **Star Health and Allied Insurance** — le plus grand assureur santé indépendant d'Inde — est devenu l'épicentre de l'un des scandales de fuite de données les plus lourds de conséquences du pays. Un acteur de menace utilisant l'alias **xenZen** a publiquement affirmé avoir accès aux dossiers de **31,2 millions de clients**, exposés via des bots Telegram personnalisés que n'importe qui pouvait interroger.\n\n## Ce qui s'est passé\n\nÀ la mi-2024, xenZen avait mis en place des bots Telegram capables de renvoyer des données clients à la demande : **31 216 953 dossiers clients** et **5 758 425 dossiers de sinistres**. Le jeu de données était d'une richesse inhabituelle, comprenant **numéros PAN, numéros de téléphone, adresses de domicile, données fiscales et dossiers médicaux** — exactement la combinaison que la loi indienne émergente sur la protection des données personnelles numériques est conçue pour prévenir.\n\nCe qui a transformé une fuite déjà grave en scandale national, c'est la **correspondance d'extorsion** que xenZen a ensuite publiée. Selon l'acteur — corroboré par des preuves vidéo des échanges e-mail — les données ont d'abord été proposées à un **haut responsable de Star Health** pour environ **28 000 $**. Le responsable a ensuite exigé **150 000 $**, xenZen alléguant qu'une partie de cette demande était présentée comme une compensation due à la direction pour avoir laissé la fuite se poursuivre.\n\nL'implication d'une complicité interne a transformé l'affaire d'un échec de sécurité en un scandale de gouvernance et d'éthique.\n\n## Impact\n\n- **31,2 millions** de dossiers clients exposés, y compris PAN, adresse, données fiscales et médicales.\n- **5,76 millions** de dossiers de sinistres exposés.\n- Bots Telegram démantelés en octobre 2024 par l'action coordonnée de la Haute Cour de Madras, de I4C et de la task force indienne de cybercriminalité.\n- Pénalité réglementaire proposée de **250 crores de roupies (~30 M$)** au titre du cadre DPDP indien.\n- Les allégations de complicité d'un haut responsable ont déclenché des revues de gouvernance et des actions collectives en justice.\n\n## Pourquoi c'est important\n\nL'incident Star Health est la fuite par laquelle le régime indien de protection des données est devenu adulte. La loi DPDP, encore en train de stabiliser sa posture d'application en 2024, s'est vu offrir un cas de référence d'école. Et l'implication présumée de la haute direction a recadré le débat public : non plus « à quel point les systèmes des assureurs sont-ils sécurisés », mais **« à quel point les personnes qui les dirigent sont-elles dignes de confiance »**.",
+      "timeline": [
+        {
+          "date": "2024-07",
+          "event": "Des bots Telegram sont créés pour distribuer les dossiers clients de Star Health — 31 216 953 dossiers clients et 5 758 425 dossiers de sinistres."
+        },
+        {
+          "date": "2024-08-13",
+          "event": "Un acteur utilisant l'alias « xenZen » revendique publiquement l'accès aux données clients de Star Health, y compris les informations PAN, numéros de téléphone, adresses de domicile, données fiscales et dossiers médicaux."
+        },
+        {
+          "date": "2024-09",
+          "event": "xenZen publie des preuves vidéo d'une correspondance e-mail avec un haut responsable de Star Health, alléguant un accord initial de 28 000 $ puis une demande ultérieure de 150 000 $ pour maintenir le flux de fuites — impliquant la complicité d'un initié."
+        },
+        {
+          "date": "2024-10",
+          "event": "La Haute Cour de Madras, les forces de l'ordre indiennes et la task force cybercriminalité I4C coordonnent le démantèlement des bots Telegram distribuant les données."
+        },
+        {
+          "date": "2025",
+          "event": "Star Health s'expose à une pénalité proposée de 250 crores de roupies (~30 M$) au titre de la loi indienne émergente sur la protection des données personnelles numériques (DPDP)."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2024-08-13T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:13.843Z",
+  "updatedAt": "2026-11-30T01:29:28.302Z"
 }

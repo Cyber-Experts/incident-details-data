@@ -1,161 +1,123 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2020-00037",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2020-00037",
   "state": "published",
-  "lang": "en",
-  "title": "Tokopedia data breach (2020)",
-  "summary": "In April 2020, Indonesia's largest online store Tokopedia was breached and roughly 91 million user records — names, emails, hashed passwords, and dates of birth — were put up for sale on dark-web forums.",
-  "dates": {
-    "disclosed": "2020-04-17",
-    "occurred": "2020-03-01",
-    "confirmed": null,
-    "published": "2020-04-17T12:00:00.000Z",
-    "updated": "2026-11-28T01:42:10.354Z"
+  "source": {
+    "key": "cb:tokopedia-2020-hibp",
+    "hash": "0699a204fd89be94dcb1090258c957d33ac0c9319ab363fa7a71c57804be8a15"
   },
-  "claim": null,
+  "disclosedOn": "2020-04-17",
+  "occurredOn": "2020-03-01",
   "classification": {
-    "vector": "unknown",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "unknown",
+    "impact": "data-theft",
     "responseStatus": "resolved"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 4.2,
-    "base": 4.2,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 3.8,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 2
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:V/PS:2/OB:L/OS:U/SB:N/SS:0/H:P-PRI2/AS:C/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "credentials",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00628",
-    "name": "Tokopedia",
-    "slug": "tokopedia",
-    "sectors": [
-      "retail"
-    ],
-    "naics": [
-      "44-45"
-    ],
-    "countries": [
-      "ID"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00173",
-      "name": "ShinyHunters",
-      "slug": "shinyhunters",
-      "externalIds": {
-        "misp": "d4fd0a30-15d4-4dfd-bf98-beff5fe34c33",
-        "mitre": "G1057",
-        "malpedia": "ShinyHunters"
-      }
-    }
+  "sectors": [
+    "retail"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "countries": [
+    "ID"
+  ],
+  "tags": [
+    "data-breach",
+    "hibp",
+    "credential-leak",
+    "e-commerce",
+    "shinyhunters"
+  ],
+  "figures": {
     "recordsAffected": 91173991,
-    "peopleAffected": 91173991,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "peopleAffected": 91173991
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:V/PS:2/OB:L/OS:U/SB:N/SS:0/H:P-PRI2",
+  "victim": {
+    "name": "Tokopedia",
+    "hq": {
+      "lat": -6.2088,
+      "lng": 106.8456,
+      "city": "Jakarta, Indonesia"
+    }
+  },
+  "actorNames": [
+    "ShinyHunters"
+  ],
+  "parties": [
     {
-      "date": "2020-03",
-      "event": "A threat actor using the handle 'Whysodank' advertises data on 15 million Tokopedia users on a hacking forum."
+      "role": "victim",
+      "ref": "ORG-00628",
+      "name": "Tokopedia"
     },
     {
-      "date": "2020-04-17",
-      "event": "Tokopedia confirms a data breach after attackers attempt to compromise its systems; user-account data is found exposed."
-    },
-    {
-      "date": "2020-05-02",
-      "event": "A seller offers the full 91 million-record database on the Empire Market dark-web marketplace for around USD 5,000."
-    },
-    {
-      "date": "2020-05-04",
-      "event": "Over 200,000 cracked (dehashed) account passwords are shared for free on hacking forums."
-    },
-    {
-      "date": "2020-07",
-      "event": "An additional tranche of records is provided to Have I Been Pwned, bringing the indexed total to roughly 91 million accounts."
+      "role": "actor",
+      "ref": "ACT-00173",
+      "name": "ShinyHunters"
     }
   ],
+  "crosswalk": {
+    "hibp": "Tokopedia",
+    "cyberbreaches": "tokopedia-2020-hibp"
+  },
   "references": [
     "https://haveibeenpwned.com/PwnedWebsites#Tokopedia",
     "https://www.bleepingcomputer.com/news/security/hacker-sells-91-million-tokopedia-accounts-cracked-passwords-shared/",
     "https://www.infosecurity-magazine.com/news/tokopedia-breach-91-million/",
     "https://www.thejakartapost.com/news/2020/05/04/tokopedia-data-breach-exposes-vulnerability-of-personal-data.html"
   ],
-  "crosswalk": {
-    "hibp": "Tokopedia",
-    "cyberbreaches": "tokopedia-2020-hibp"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Tokopedia data breach (2020)",
+      "summary": "In April 2020, Indonesia's largest online store Tokopedia was breached and roughly 91 million user records — names, emails, hashed passwords, and dates of birth — were put up for sale on dark-web forums.",
+      "timeline": [
+        {
+          "date": "2020-03",
+          "event": "A threat actor using the handle 'Whysodank' advertises data on 15 million Tokopedia users on a hacking forum."
+        },
+        {
+          "date": "2020-04-17",
+          "event": "Tokopedia confirms a data breach after attackers attempt to compromise its systems; user-account data is found exposed."
+        },
+        {
+          "date": "2020-05-02",
+          "event": "A seller offers the full 91 million-record database on the Empire Market dark-web marketplace for around USD 5,000."
+        },
+        {
+          "date": "2020-05-04",
+          "event": "Over 200,000 cracked (dehashed) account passwords are shared for free on hacking forums."
+        },
+        {
+          "date": "2020-07",
+          "event": "An additional tranche of records is provided to Have I Been Pwned, bringing the indexed total to roughly 91 million accounts."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Fuite de données Tokopedia (2020)",
+      "summary": "En avril 2020, le plus grand site de vente en ligne d'Indonésie, Tokopedia, a été compromis et environ 91 millions de comptes utilisateurs — noms, e-mails, mots de passe hachés et dates de naissance — ont été mis en vente sur des forums du dark web.",
+      "timeline": [
+        {
+          "date": "2020-03",
+          "event": "Un acteur malveillant utilisant le pseudonyme « Whysodank » met en vente les données de 15 millions d'utilisateurs Tokopedia sur un forum de piratage."
+        },
+        {
+          "date": "2020-04-17",
+          "event": "Tokopedia confirme une fuite de données après une tentative d'intrusion dans ses systèmes ; des données de comptes utilisateurs sont retrouvées exposées."
+        },
+        {
+          "date": "2020-05-02",
+          "event": "Un vendeur propose la base de données complète de 91 millions d'enregistrements sur la place de marché Empire Market pour environ 5 000 USD."
+        },
+        {
+          "date": "2020-05-04",
+          "event": "Plus de 200 000 mots de passe déchiffrés (dehashed) sont partagés gratuitement sur des forums de piratage."
+        },
+        {
+          "date": "2020-07",
+          "event": "Une tranche supplémentaire d'enregistrements est fournie à Have I Been Pwned, portant le total indexé à environ 91 millions de comptes."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2020-04-17T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:02.948Z",
+  "updatedAt": "2026-11-28T01:42:10.354Z"
 }

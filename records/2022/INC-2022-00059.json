@@ -1,163 +1,120 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2022-00059",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2022-00059",
   "state": "published",
-  "lang": "en",
-  "title": "LastPass two-stage breach and customer vault theft (2022)",
-  "summary": "An August 2022 source-code theft from one LastPass developer's laptop chained into a November 2022 compromise of a DevOps engineer's personal computer — yielding access to backups of customer password vaults. Federal investigators later linked LastPass-stolen vaults to a $150 million crypto heist.",
-  "dates": {
-    "disclosed": "2022-08-08",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2022-08-08T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:11.825Z"
+  "source": {
+    "key": "cb:lastpass-2022",
+    "hash": "ef8d4230200dde8c80d2044a582e92d1d67d3f83f8466f89b58ce32e33270827"
   },
-  "claim": null,
+  "disclosedOn": "2022-08-08",
   "classification": {
-    "vector": "unknown",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "unknown",
+    "impact": "data-theft",
     "responseStatus": "contained"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 5.1,
-    "base": 5.1,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 3.8,
-      "organisations": 2.1,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 2
-      },
-      {
-        "party": "organisations",
-        "kind": "PRI",
-        "severity": 3
-      },
-      {
-        "party": "organisations",
-        "kind": "TRU",
-        "severity": 3
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:V/PS:2/OB:L/OS:3/SB:N/SS:0/H:P-PRI2+O-PRI3+O-TRU3/AS:C/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "credentials",
-    "secrets": "protected",
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "data-breach",
+    "password-manager",
+    "vault-theft",
+    "developer-compromise",
+    "keylogger",
+    "supply-chain"
+  ],
+  "rated": "PB:V/PS:2/OB:L/OS:3/SB:N/SS:0/H:P-PRI2+O-PRI3+O-TRU3",
   "victim": {
-    "id": "ORG-00883",
     "name": "LastPass",
-    "slug": "lastpass",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 30.2672,
+      "lng": -97.7431,
+      "city": "Boston, Massachusetts (HQ); engineering team distributed"
+    }
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "parties": [
     {
-      "date": "2022-08-08",
-      "event": "Attackers compromise a LastPass software engineer's corporate laptop to access a cloud-based development environment; 14 of approximately 200 source-code repositories and internal technical documentation are exfiltrated, including an encrypted backup key for customer-data backups stored in Amazon S3."
-    },
-    {
-      "date": "2022-09-15",
-      "event": "LastPass states that the investigation has determined no customer data or password vaults were accessed."
-    },
-    {
-      "date": "2022-09-10",
-      "event": "Using technical knowledge from the August breach, attackers compromise the personal computer of a senior DevOps engineer with a keylogger, capturing credentials that grant access to an internal vault holding production keys."
-    },
-    {
-      "date": "2022-11-30",
-      "event": "LastPass discloses the second, more serious incident: backup database access and exfiltration of customer password vaults — including some unencrypted URLs and encrypted username/password fields."
-    },
-    {
-      "date": "2022-12-22",
-      "event": "LastPass acknowledges customer vaults — encrypted — are in attacker hands; users with weak master passwords are at risk of offline brute-force attacks."
-    },
-    {
-      "date": "2025-03",
-      "event": "U.S. federal investigators publicly link LastPass-stolen vault contents to a $150 million cryptocurrency theft, confirming long-feared downstream impact."
+      "role": "victim",
+      "ref": "ORG-00883",
+      "name": "LastPass"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "lastpass-2022"
+  },
   "references": [
     "https://en.wikipedia.org/wiki/2022_LastPass_data_breach",
     "https://www.cybersecuritydive.com/news/lastpass-cyberattack-timeline/643958/",
     "https://blog.lastpass.com/posts/notice-of-recent-security-incident",
     "https://krebsonsecurity.com/2025/03/feds-link-150m-cyberheist-to-2022-lastpass-hacks/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "lastpass-2022"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "LastPass two-stage breach and customer vault theft (2022)",
+      "summary": "An August 2022 source-code theft from one LastPass developer's laptop chained into a November 2022 compromise of a DevOps engineer's personal computer — yielding access to backups of customer password vaults. Federal investigators later linked LastPass-stolen vaults to a $150 million crypto heist.",
+      "body": "In 2022, the password manager **LastPass** suffered a two-stage breach that became one of the most consequential security incidents in the consumer-software industry. An **August 2022** compromise of a single developer's corporate laptop gave attackers source code, technical documentation, and internal secrets. Months later, the attackers used that knowledge to **compromise a second engineer's personal computer**, capture credentials with a keylogger, and reach the backups of **customer password vaults**.\n\n## What happened\n\n**Stage 1 — 8 August 2022.** Attackers compromised a LastPass software engineer's **corporate laptop** to reach a cloud-based development environment. They exfiltrated **14 of approximately 200 source-code repositories**, internal technical documentation, and **internal system secrets**. Critically, the haul included an **encrypted backup key** used to protect customer-data backups stored in Amazon S3, plus the **MFA / Federation Database backup**, with authenticator seeds and a split-knowledge component (the K2 \"key\") used for federation.\n\nIn **September 2022**, LastPass publicly stated that no customer data or password vaults had been accessed. That statement was true at the time — but the attackers were not done.\n\n**Stage 2 — September–October 2022.** Using the technical knowledge gathered in the August intrusion, attackers compromised the **personal computer** of a senior DevOps engineer (one of only four employees with the keys needed to access certain production secrets). A **keylogger** installed on the personal device captured the engineer's credentials. With them, the attackers reached an **internal vault holding further keys** — and from there a backup database and copies of customer password vaults.\n\nLastPass disclosed the second incident on **30 November 2022**. By **22 December**, the company acknowledged that some customer vaults had been exfiltrated. The vaults were encrypted, but the protection ultimately depended on **the strength of each customer's master password** — and any customer with a weak master password was now exposed to offline brute-force.\n\nIn **March 2025**, U.S. federal investigators publicly linked LastPass-stolen vault contents to a **$150 million cryptocurrency theft** — the kind of downstream consequence security researchers had warned about for years.\n\n## Impact\n\n- Source code for 14 LastPass repositories exfiltrated.\n- Backup database and customer password vault copies stolen.\n- Some unencrypted URL fields and encrypted username/password fields in vaults exposed.\n- MFA / Federation Database backup stolen, including authenticator seeds.\n- **$150 million** cryptocurrency theft later attributed to the LastPass vault stolen data.\n- Triggered industry-wide reckoning about password-manager architecture and master-password security.\n\n## Why it matters\n\nLastPass changed how the security industry thinks about **single-point-of-failure SaaS**. A password manager holds, by design, the most concentrated identity data a consumer owns. The two-stage chain — corporate laptop → developer's personal computer with a keylogger → production backup keys — also highlights the **personal-device blind spot** in most enterprise security programmes.",
+      "timeline": [
+        {
+          "date": "2022-08-08",
+          "event": "Attackers compromise a LastPass software engineer's corporate laptop to access a cloud-based development environment; 14 of approximately 200 source-code repositories and internal technical documentation are exfiltrated, including an encrypted backup key for customer-data backups stored in Amazon S3."
+        },
+        {
+          "date": "2022-09-15",
+          "event": "LastPass states that the investigation has determined no customer data or password vaults were accessed."
+        },
+        {
+          "date": "2022-09-10",
+          "event": "Using technical knowledge from the August breach, attackers compromise the personal computer of a senior DevOps engineer with a keylogger, capturing credentials that grant access to an internal vault holding production keys."
+        },
+        {
+          "date": "2022-11-30",
+          "event": "LastPass discloses the second, more serious incident: backup database access and exfiltration of customer password vaults — including some unencrypted URLs and encrypted username/password fields."
+        },
+        {
+          "date": "2022-12-22",
+          "event": "LastPass acknowledges customer vaults — encrypted — are in attacker hands; users with weak master passwords are at risk of offline brute-force attacks."
+        },
+        {
+          "date": "2025-03",
+          "event": "U.S. federal investigators publicly link LastPass-stolen vault contents to a $150 million cryptocurrency theft, confirming long-feared downstream impact."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Compromission en deux temps de LastPass et vol des coffres clients (2022)",
+      "summary": "Un vol de code source en août 2022 sur l'ordinateur portable d'un développeur LastPass s'est enchaîné en novembre 2022 avec la compromission de l'ordinateur personnel d'un ingénieur DevOps — donnant accès aux sauvegardes des coffres de mots de passe des clients. Les enquêteurs fédéraux ont ensuite relié les coffres volés à LastPass à un casse crypto de 150 millions de dollars.",
+      "body": "En 2022, le gestionnaire de mots de passe **LastPass** a subi une compromission en deux temps qui est devenue l'un des incidents de sécurité les plus lourds de conséquences de l'industrie du logiciel grand public. Une compromission en **août 2022** de l'ordinateur portable professionnel d'un seul développeur a donné aux attaquants du code source, de la documentation technique et des secrets internes. Quelques mois plus tard, les attaquants ont utilisé cette connaissance pour **compromettre l'ordinateur personnel d'un second ingénieur**, capturer des identifiants avec un enregistreur de frappe et atteindre les sauvegardes des **coffres de mots de passe clients**.\n\n## Ce qui s'est passé\n\n**Étape 1 — 8 août 2022.** Les attaquants ont compromis l'**ordinateur portable professionnel** d'un ingénieur logiciel de LastPass pour atteindre un environnement de développement cloud. Ils ont exfiltré **14 dépôts de code source sur environ 200**, de la documentation technique interne et des **secrets de systèmes internes**. Élément critique : le butin incluait une **clé de sauvegarde chiffrée** utilisée pour protéger les sauvegardes de données clients stockées dans Amazon S3, ainsi que la sauvegarde de la **base MFA / fédération**, avec les graines des authentificateurs et un composant à connaissance partagée (la « clé » K2) utilisé pour la fédération.\n\nEn **septembre 2022**, LastPass a déclaré publiquement qu'aucune donnée client ni coffre de mots de passe n'avait été consulté. Cette déclaration était vraie à ce moment-là — mais les attaquants n'avaient pas terminé.\n\n**Étape 2 — septembre-octobre 2022.** S'appuyant sur la connaissance technique acquise lors de l'intrusion d'août, les attaquants ont compromis l'**ordinateur personnel** d'un ingénieur DevOps senior (l'un des quatre seuls employés disposant des clés nécessaires pour accéder à certains secrets de production). Un **enregistreur de frappe** installé sur l'appareil personnel a capturé les identifiants de l'ingénieur. Avec eux, les attaquants ont atteint un **coffre interne contenant d'autres clés** — et de là, une base de sauvegarde et des copies des coffres de mots de passe clients.\n\nLastPass a révélé le second incident le **30 novembre 2022**. Le **22 décembre**, l'entreprise a reconnu que certains coffres clients avaient été exfiltrés. Les coffres étaient chiffrés, mais la protection reposait en définitive sur **la robustesse du mot de passe maître de chaque client** — et tout client ayant un mot de passe maître faible était désormais exposé à de la force brute hors ligne.\n\nEn **mars 2025**, les enquêteurs fédéraux américains ont publiquement relié le contenu des coffres volés à LastPass à un **vol de cryptomonnaie de 150 millions de dollars** — le genre de conséquence en cascade que les chercheurs en sécurité avaient avertie depuis des années.\n\n## Impact\n\n- Code source de 14 dépôts LastPass exfiltré.\n- Base de sauvegarde et copies de coffres de mots de passe clients volées.\n- Certains champs d'URL non chiffrés et champs nom d'utilisateur/mot de passe chiffrés dans les coffres exposés.\n- Sauvegarde de la base MFA / fédération volée, dont les graines des authentificateurs.\n- **150 millions de dollars** de vol de cryptomonnaie ensuite attribués aux données des coffres volés à LastPass.\n- A déclenché une remise en question à l'échelle de l'industrie sur l'architecture des gestionnaires de mots de passe et la sécurité du mot de passe maître.\n\n## Pourquoi cela compte\n\nLastPass a transformé la manière dont l'industrie de la sécurité conçoit les **SaaS à point de défaillance unique**. Un gestionnaire de mots de passe détient, par conception, les données d'identité les plus concentrées qu'un consommateur possède. La chaîne en deux étapes — ordinateur portable professionnel → ordinateur personnel d'un développeur avec un enregistreur de frappe → clés de sauvegarde de production — met également en lumière l'**angle mort des appareils personnels** dans la plupart des programmes de sécurité d'entreprise.",
+      "timeline": [
+        {
+          "date": "2022-08-08",
+          "event": "Des attaquants compromettent l'ordinateur portable professionnel d'un ingénieur logiciel de LastPass pour accéder à un environnement de développement cloud ; 14 dépôts de code source sur environ 200, ainsi que de la documentation technique interne, sont exfiltrés, dont une clé de sauvegarde chiffrée pour les sauvegardes de données clients stockées dans Amazon S3."
+        },
+        {
+          "date": "2022-09-15",
+          "event": "LastPass déclare que l'enquête a établi qu'aucune donnée client ni coffre de mots de passe n'a été consulté."
+        },
+        {
+          "date": "2022-09-10",
+          "event": "S'appuyant sur la connaissance technique acquise lors de la compromission d'août, les attaquants infectent l'ordinateur personnel d'un ingénieur DevOps senior avec un enregistreur de frappe, capturant des identifiants qui donnent accès à un coffre interne contenant des clés de production."
+        },
+        {
+          "date": "2022-11-30",
+          "event": "LastPass révèle le second incident, plus grave : accès à la base de sauvegarde et exfiltration de coffres de mots de passe clients — dont certaines URL non chiffrées et des champs nom d'utilisateur/mot de passe chiffrés."
+        },
+        {
+          "date": "2022-12-22",
+          "event": "LastPass reconnaît que des coffres clients — chiffrés — sont entre les mains des attaquants ; les utilisateurs ayant un mot de passe maître faible sont exposés à des attaques par force brute hors ligne."
+        },
+        {
+          "date": "2025-03",
+          "event": "Les enquêteurs fédéraux américains relient publiquement le contenu des coffres volés à LastPass à un vol de cryptomonnaie de 150 millions de dollars, confirmant l'impact en cascade longtemps redouté."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2022-08-08T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:09.474Z",
+  "updatedAt": "2026-11-30T20:59:11.825Z"
 }

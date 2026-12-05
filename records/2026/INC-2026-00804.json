@@ -1,141 +1,91 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00804",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00804",
   "state": "published",
-  "lang": "en",
-  "title": "NIKKE game launcher hijacked in supply-chain attack on players",
-  "summary": "Attackers tampered with the PC launcher of Goddess of Victory: NIKKE, abusing publisher Level Infinite's own CDN to push remote-access and data-stealing malware to players.",
-  "dates": {
-    "disclosed": "2026-11-04",
-    "occurred": "2026-09-27",
-    "confirmed": null,
-    "published": "2026-11-04T12:00:00.000Z",
-    "updated": "2026-11-30T21:01:04.204Z"
+  "source": {
+    "key": "cb:level-infinite-nikke-2026-11-04",
+    "hash": "a479f22f6b70ccab7239beebfdd7b4c3a68faa36e382d0ead3439f69a55f5840"
   },
-  "claim": null,
+  "disclosedOn": "2026-11-04",
+  "occurredOn": "2026-09-27",
   "classification": {
-    "vector": "supply-chain",
-    "impact": "unknown",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "vector": "supply-chain",
     "responseStatus": "ongoing"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2.3,
-    "base": 2.5,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 1.4,
-      "organisations": 1.4,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 2
-      },
-      {
-        "party": "organisations",
-        "kind": "SEC",
-        "severity": 2
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:2/OB:L/OS:2/SB:N/SS:0/H:P-PRI2+O-SEC2/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-03535",
-    "name": "Level Infinite",
-    "slug": "level-infinite",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "SG"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2026-09-27",
-      "event": "Four JavaScript files on Level Infinite's official CDN are modified to deliver a malicious loader when players open the NIKKE PC launcher."
-    },
-    {
-      "date": "2026-11-03",
-      "event": "Independent researcher MotherSphere publicly reports the tampering; three of the four files are replaced with clean versions."
-    },
-    {
-      "date": "2026-11-04",
-      "event": "Level Infinite warns the launcher scripts may have been tampered with by a third party and ships a client update at roughly 02:30 local time (UTC+9)."
-    }
+  "sectors": [
+    "information"
   ],
-  "references": [
-    "https://www.bleepingcomputer.com/news/security/nikke-pc-game-launcher-hacked-to-spread-remote-access-data-stealing-malware/"
+  "countries": [
+    "SG"
+  ],
+  "tags": [
+    "technology",
+    "gaming",
+    "supply-chain",
+    "malware",
+    "remote-access-trojan",
+    "infostealer",
+    "nikke",
+    "level-infinite"
+  ],
+  "rated": "PB:U/PS:2/OB:L/OS:2/SB:N/SS:0/H:P-PRI2+O-SEC2",
+  "victim": {
+    "name": "Level Infinite"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-03535",
+      "name": "Level Infinite"
+    }
   ],
   "crosswalk": {
     "cyberbreaches": "level-infinite-nikke-2026-11-04"
   },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "references": [
+    "https://www.bleepingcomputer.com/news/security/nikke-pc-game-launcher-hacked-to-spread-remote-access-data-stealing-malware/"
+  ],
+  "texts": {
+    "en": {
+      "title": "NIKKE game launcher hijacked in supply-chain attack on players",
+      "summary": "Attackers tampered with the PC launcher of Goddess of Victory: NIKKE, abusing publisher Level Infinite's own CDN to push remote-access and data-stealing malware to players.",
+      "body": "On **4 November 2026**, the publisher of **Goddess of Victory: NIKKE** — the sci-fi shooter RPG developed by South Korea's Shift Up and published globally by **Level Infinite** — confirmed that the game's Windows launcher had been tampered with in a supply-chain attack that pushed malware to players. The game has recorded more than 45 million downloads since its 2022 launch, and the compromise turned a trusted update channel into a malware-delivery pipeline for anyone who opened the launcher.\n\n## How the compromise worked\n\nAccording to independent researcher MotherSphere, four JavaScript files hosted on Level Infinite's own content-delivery network were modified on **27 September 2026** so that the launcher downloaded additional payloads each time it ran. The injected code used obfuscation to conceal two attacker-controlled domains, and the loader was built to fall back to the second domain if the first was unreachable — a resilience trick that kept the delivery chain working even after partial cleanup. Because the malicious files were served from the publisher's legitimate infrastructure, players had no visible signal that anything was wrong.\n\n## The payload\n\nThe loader fetched a LuaJIT bundle that installed a remote-access agent tracked as K2F, capable of running commands, browsing and exfiltrating files, taking screenshots, and stealing both NIKKE account credentials and browser data. A follow-on command could install a Windows DLL designed to persist after the launcher closed, and researchers found code in a DLL sample that targeted cryptocurrency wallet browser extensions including MetaMask and Phantom. It was not established whether that wallet-targeting capability was actually deployed, or whether any cryptocurrency was stolen.\n\n## Response\n\nThe compromise surfaced through MotherSphere's public report, after which Level Infinite acknowledged on social media that the launcher scripts \"may have been tampered with by a third party\" and released a client update early on **4 November 2026**. The researcher noted that three of the four affected files were restored to clean versions on 3 November, but that a tampered copy of the fourth was still being served after the update shipped, leaving the incident unresolved at the time of reporting. No threat actor was named. Level Infinite said it was investigating the scope and would issue follow-up measures, while security researchers advised affected players to run a full antivirus scan, change credentials from a clean device, and — for confirmed infections — reinstall Windows, given the remote-access agent's persistence.",
+      "timeline": [
+        {
+          "date": "2026-09-27",
+          "event": "Four JavaScript files on Level Infinite's official CDN are modified to deliver a malicious loader when players open the NIKKE PC launcher."
+        },
+        {
+          "date": "2026-11-03",
+          "event": "Independent researcher MotherSphere publicly reports the tampering; three of the four files are replaced with clean versions."
+        },
+        {
+          "date": "2026-11-04",
+          "event": "Level Infinite warns the launcher scripts may have been tampered with by a third party and ships a client update at roughly 02:30 local time (UTC+9)."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Le lanceur du jeu NIKKE détourné dans une attaque de la chaîne d'approvisionnement visant les joueurs",
+      "summary": "Des attaquants ont altéré le lanceur PC de Goddess of Victory: NIKKE, abusant du propre CDN de l'éditeur Level Infinite pour diffuser aux joueurs un logiciel d'accès à distance et de vol de données.",
+      "body": "Le **4 novembre 2026**, l'éditeur de **Goddess of Victory: NIKKE** — le jeu de tir et de rôle de science-fiction développé par le studio sud-coréen Shift Up et publié dans le monde entier par **Level Infinite** — a confirmé que le lanceur Windows du jeu avait été altéré lors d'une attaque de la chaîne d'approvisionnement qui a diffusé un logiciel malveillant aux joueurs. Le jeu a enregistré plus de 45 millions de téléchargements depuis sa sortie en 2022, et la compromission a transformé un canal de mise à jour de confiance en un circuit de diffusion de malware pour quiconque ouvrait le lanceur.\n\n## Comment la compromission a fonctionné\n\nSelon le chercheur indépendant MotherSphere, quatre fichiers JavaScript hébergés sur le propre réseau de diffusion de contenu de Level Infinite ont été modifiés le **27 septembre 2026** de sorte que le lanceur téléchargeait des charges supplémentaires à chaque exécution. Le code injecté utilisait de l'obfuscation pour dissimuler deux domaines contrôlés par les attaquants, et le chargeur était conçu pour se rabattre sur le second domaine si le premier était injoignable — une astuce de résilience qui maintenait la chaîne de diffusion opérationnelle même après un nettoyage partiel. Comme les fichiers malveillants étaient servis depuis l'infrastructure légitime de l'éditeur, les joueurs n'avaient aucun signe visible d'anomalie.\n\n## La charge utile\n\nLe chargeur récupérait un paquet LuaJIT qui installait un agent d'accès à distance suivi sous le nom de K2F, capable d'exécuter des commandes, de parcourir et d'exfiltrer des fichiers, de réaliser des captures d'écran et de voler à la fois les identifiants de compte NIKKE et les données des navigateurs. Une commande ultérieure pouvait installer une DLL Windows conçue pour persister après la fermeture du lanceur, et les chercheurs ont trouvé dans un échantillon de DLL du code ciblant des extensions de portefeuilles de cryptomonnaies pour navigateur, dont MetaMask et Phantom. Il n'a pas été établi si cette capacité de ciblage des portefeuilles avait réellement été déployée, ni si des cryptomonnaies avaient été dérobées.\n\n## Réponse\n\nLa compromission a été mise au jour par le rapport public de MotherSphere, après quoi Level Infinite a reconnu sur les réseaux sociaux que les scripts du lanceur « ont pu être altérés par un tiers » et a publié une mise à jour du client tôt le **4 novembre 2026**. Le chercheur a noté que trois des quatre fichiers concernés avaient été restaurés dans des versions saines le 3 novembre, mais qu'une copie altérée du quatrième était toujours servie après le déploiement de la mise à jour, laissant l'incident non résolu au moment de la publication. Aucun acteur malveillant n'a été nommé. Level Infinite a indiqué enquêter sur l'ampleur de l'incident et annoncer des mesures de suivi, tandis que des chercheurs en sécurité conseillaient aux joueurs concernés de lancer une analyse antivirus complète, de changer leurs identifiants depuis un appareil sain et — en cas d'infection confirmée — de réinstaller Windows, compte tenu de la persistance de l'agent d'accès à distance.",
+      "timeline": [
+        {
+          "date": "2026-09-27",
+          "event": "Quatre fichiers JavaScript du CDN officiel de Level Infinite sont modifiés pour diffuser un chargeur malveillant à l'ouverture du lanceur PC de NIKKE."
+        },
+        {
+          "date": "2026-11-03",
+          "event": "Le chercheur indépendant MotherSphere signale publiquement l'altération ; trois des quatre fichiers sont remplacés par des versions saines."
+        },
+        {
+          "date": "2026-11-04",
+          "event": "Level Infinite avertit que les scripts du lanceur ont pu être altérés par un tiers et déploie une mise à jour du client vers 2 h 30 heure locale (UTC+9)."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-11-04T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:26.252Z",
+  "updatedAt": "2026-11-30T21:01:04.204Z"
 }

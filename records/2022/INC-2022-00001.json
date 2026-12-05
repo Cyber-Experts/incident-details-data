@@ -1,164 +1,112 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2022-00001",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2022-00001",
   "state": "published",
-  "lang": "en",
-  "title": "Impresa media group ransomware attack",
-  "summary": "The Lapsus$ group seized the Amazon Web Services account of Impresa, Portugal's largest media conglomerate, knocking the Expresso newspaper and SIC television channels offline, defacing their websites and hijacking Expresso's verified Twitter account in what authorities called the country's largest ransomware attack.",
-  "dates": {
-    "disclosed": "2022-01-01",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2022-01-01T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:09.610Z"
+  "source": {
+    "key": "cb:impresa-2022",
+    "hash": "36ea4169fee2b4b61663b9d46ff1076931dce9a55646067a7e9c94fd56a13513"
   },
-  "claim": null,
+  "disclosedOn": "2022-01-01",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "criminal",
-    "responseStatus": "resolved"
+    "responseStatus": "resolved",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.1,
-    "base": 1.2,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:1/OB:L/OS:U/SB:U/SS:U/H:P-PRI1/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "PT"
+  ],
+  "tags": [
+    "ransomware",
+    "lapsus",
+    "media",
+    "cloud-account-takeover",
+    "website-defacement"
+  ],
   "victim": {
-    "id": "ORG-00827",
     "name": "Impresa",
-    "slug": "impresa",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "PT"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 38.7397,
+      "lng": -9.2543,
+      "city": "Paço de Arcos, Portugal"
+    }
   },
-  "actors": [
+  "actorNames": [
+    "LAPSUS"
+  ],
+  "parties": [
     {
-      "id": "ACT-00122",
-      "name": "LAPSUS",
-      "slug": "lapsus",
-      "aliases": [
-        "LAPSUS$",
-        "DEV-0537",
-        "SLIPPY SPIDER",
-        "Strawberry Tempest",
-        "UNC3661"
-      ],
-      "externalIds": {
-        "misp": "d9e5be22-1a04-4956-af6c-37af02330980",
-        "mitre": "G1004",
-        "malpedia": "LAPSUS"
-      }
+      "role": "victim",
+      "ref": "ORG-00827",
+      "name": "Impresa"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00122",
+      "name": "LAPSUS"
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "impresa-2022"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2022-01-01",
-      "event": "Over the New Year's weekend, the Lapsus$ group breaches Impresa, compromising its Amazon Web Services account."
-    },
-    {
-      "date": "2022-01-02",
-      "event": "Expresso's and SIC's websites are defaced with a Lapsus$ ransom note; the attackers hijack Expresso's verified Twitter account and send messages to subscribers."
-    },
-    {
-      "date": "2022-01-04",
-      "event": "The websites of Impresa, Expresso and the SIC channels remain offline days into the new year as the company warns audiences to ignore fraudulent communications."
-    },
-    {
-      "date": "2022-01-07",
-      "event": "Impresa gradually restores services; Portuguese authorities describe the incident as the largest ransomware attack in the country's history."
-    }
-  ],
   "references": [
     "https://threatpost.com/portuguese-media-giant-impresa-ransomware/177323/",
     "https://cyberscoop.com/portugal-expresso-sic-impresa-ransowmare-lapsus/",
     "https://securityaffairs.com/126236/cyber-crime/impresa-lapsus-ransomware.html",
     "https://ipi.media/portugals-expresso-newspaper-still-recovering-from-debilitating-ransomware-attack/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "impresa-2022"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "Impresa media group ransomware attack",
+      "summary": "The Lapsus$ group seized the Amazon Web Services account of Impresa, Portugal's largest media conglomerate, knocking the Expresso newspaper and SIC television channels offline, defacing their websites and hijacking Expresso's verified Twitter account in what authorities called the country's largest ransomware attack.",
+      "body": "In the opening hours of **2022**, the **Lapsus$** extortion group struck **Impresa**, Portugal's largest media conglomerate and owner of the weekly newspaper **Expresso** and the **SIC** family of television channels. By seizing control of Impresa's cloud infrastructure, the attackers silenced two of the country's most influential newsrooms and turned their own platforms into ransom billboards.\n\n## What happened\n\nOver the New Year's weekend, Lapsus$ compromised Impresa's **Amazon Web Services (AWS)** account — the backbone hosting the group's websites and digital publishing systems. With that access, the attackers **defaced every Impresa property**, replacing the Expresso and SIC homepages with a ransom note announcing that the company's data was in their hands.\n\nThe intrusion went beyond defacement. Lapsus$ **hijacked Expresso's verified Twitter account**, using it to mock the outlet — including a tweet declaring the group \"the president of Portugal\" — and sent **text messages to Expresso subscribers** to amplify the breach and pressure the company. Impresa publicly urged its audiences not to open or forward any communications appearing to come from its brands, since the attackers were impersonating them.\n\n## Impact\n\n- The websites of **Impresa, Expresso and the SIC channels** were knocked offline and remained down for days into the new year.\n- Expresso lost access to internal data and its **digital archives**, which held decades of its own journalism as well as content from other titles, severely hampering its ability to publish.\n- Live TV broadcasts on SIC were disrupted around the attack, and the newsroom had to improvise publishing through social channels and a temporary site.\n- Portuguese authorities characterised the incident as the **largest ransomware attack in the country's history**.\n\nNo ransom payment was reported, and the attack centred on disruption, extortion pressure and reputational humiliation rather than confirmed mass data exfiltration of customer records.\n\n## Attribution\n\n**Lapsus$** claimed the attack directly through its ransom note and the hijacked accounts. The group — later linked to a cluster of young, English-speaking actors operating largely through social engineering and account takeover — went on to breach major technology firms including Nvidia, Samsung, Microsoft and Okta in early 2022. The Impresa hit was one of its first high-profile operations and established its signature mix of brazen public taunting and cloud-account compromise.\n\n## Why it matters\n\nThe Impresa breach showed how **a single compromised cloud account** can take down an entire national media group, and how **press freedom** becomes collateral when newsrooms are targeted. By weaponising Impresa's own verified social channels, Lapsus$ demonstrated that the reputational and disinformation dimensions of an attack can rival the technical disruption — a warning that media organisations are high-value targets whose trusted platforms can be turned against their audiences.",
+      "timeline": [
+        {
+          "date": "2022-01-01",
+          "event": "Over the New Year's weekend, the Lapsus$ group breaches Impresa, compromising its Amazon Web Services account."
+        },
+        {
+          "date": "2022-01-02",
+          "event": "Expresso's and SIC's websites are defaced with a Lapsus$ ransom note; the attackers hijack Expresso's verified Twitter account and send messages to subscribers."
+        },
+        {
+          "date": "2022-01-04",
+          "event": "The websites of Impresa, Expresso and the SIC channels remain offline days into the new year as the company warns audiences to ignore fraudulent communications."
+        },
+        {
+          "date": "2022-01-07",
+          "event": "Impresa gradually restores services; Portuguese authorities describe the incident as the largest ransomware attack in the country's history."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre le groupe média Impresa",
+      "summary": "Le groupe Lapsus$ a pris le contrôle du compte Amazon Web Services d'Impresa, le plus grand conglomérat médiatique du Portugal, mettant hors ligne le journal Expresso et les chaînes de télévision SIC, défigurant leurs sites web et détournant le compte Twitter vérifié d'Expresso, dans ce que les autorités ont qualifié de plus grande attaque par rançongiciel du pays.",
+      "body": "Dans les premières heures de **2022**, le groupe d'extorsion **Lapsus$** a frappé **Impresa**, le plus grand conglomérat médiatique du Portugal et propriétaire de l'hebdomadaire **Expresso** et de la famille de chaînes de télévision **SIC**. En prenant le contrôle de l'infrastructure cloud d'Impresa, les attaquants ont réduit au silence deux des rédactions les plus influentes du pays et transformé leurs propres plateformes en panneaux d'affichage de rançon.\n\n## Ce qui s'est passé\n\nDurant le week-end du Nouvel An, Lapsus$ a compromis le compte **Amazon Web Services (AWS)** d'Impresa — l'ossature hébergeant les sites web et les systèmes de publication numérique du groupe. Fort de cet accès, les attaquants ont **défiguré toutes les propriétés d'Impresa**, remplaçant les pages d'accueil d'Expresso et de SIC par une note de rançon annonçant que les données de l'entreprise étaient entre leurs mains.\n\nL'intrusion ne s'est pas limitée à la défiguration. Lapsus$ a **détourné le compte Twitter vérifié d'Expresso**, l'utilisant pour railler le média — notamment un tweet déclarant le groupe « président du Portugal » — et a envoyé des **SMS aux abonnés d'Expresso** pour amplifier la compromission et faire pression sur l'entreprise. Impresa a publiquement exhorté son public à ne pas ouvrir ni transférer les communications semblant provenir de ses marques, les attaquants se faisant passer pour elles.\n\n## Conséquences\n\n- Les sites web d'**Impresa, d'Expresso et des chaînes SIC** ont été mis hors ligne et sont restés inaccessibles pendant plusieurs jours après le début de l'année.\n- Expresso a perdu l'accès à ses données internes et à ses **archives numériques**, qui contenaient des décennies de son propre journalisme ainsi que du contenu d'autres titres, entravant gravement sa capacité à publier.\n- Les diffusions télévisées en direct de SIC ont été perturbées autour de l'attaque, et la rédaction a dû improviser la publication via les réseaux sociaux et un site temporaire.\n- Les autorités portugaises ont qualifié l'incident de **plus grande attaque par rançongiciel de l'histoire du pays**.\n\nAucun paiement de rançon n'a été signalé, et l'attaque visait la perturbation, la pression d'extorsion et l'humiliation réputationnelle plutôt qu'une exfiltration massive confirmée de dossiers clients.\n\n## Attribution\n\n**Lapsus$** a revendiqué l'attaque directement par sa note de rançon et les comptes détournés. Le groupe — ultérieurement relié à un noyau de jeunes acteurs anglophones opérant largement par ingénierie sociale et prise de contrôle de comptes — a ensuite compromis de grandes entreprises technologiques dont Nvidia, Samsung, Microsoft et Okta début 2022. L'attaque contre Impresa fut l'une de ses premières opérations très médiatisées et établit son mélange caractéristique de provocations publiques effrontées et de compromission de comptes cloud.\n\n## Pourquoi c'est important\n\nLa compromission d'Impresa a montré comment **un seul compte cloud compromis** peut paralyser tout un groupe média national, et comment la **liberté de la presse** devient un dommage collatéral lorsque les rédactions sont visées. En instrumentalisant les propres canaux sociaux vérifiés d'Impresa, Lapsus$ a démontré que les dimensions réputationnelle et désinformationnelle d'une attaque peuvent rivaliser avec la perturbation technique — un avertissement que les organisations médiatiques sont des cibles de grande valeur dont les plateformes de confiance peuvent être retournées contre leur public.",
+      "timeline": [
+        {
+          "date": "2022-01-01",
+          "event": "Durant le week-end du Nouvel An, le groupe Lapsus$ compromet Impresa en prenant le contrôle de son compte Amazon Web Services."
+        },
+        {
+          "date": "2022-01-02",
+          "event": "Les sites d'Expresso et de SIC sont défigurés avec une note de rançon de Lapsus$ ; les attaquants détournent le compte Twitter vérifié d'Expresso et envoient des messages aux abonnés."
+        },
+        {
+          "date": "2022-01-04",
+          "event": "Les sites d'Impresa, d'Expresso et des chaînes SIC restent hors ligne plusieurs jours après le début de l'année, tandis que l'entreprise met en garde son public contre les communications frauduleuses."
+        },
+        {
+          "date": "2022-01-07",
+          "event": "Impresa rétablit progressivement ses services ; les autorités portugaises décrivent l'incident comme la plus grande attaque par rançongiciel de l'histoire du pays."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2022-01-01T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:08.373Z",
+  "updatedAt": "2026-11-30T20:59:09.610Z"
 }

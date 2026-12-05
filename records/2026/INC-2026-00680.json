@@ -1,152 +1,110 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00680",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00680",
   "state": "published",
-  "lang": "en",
-  "title": "Latvia CSDD vehicle-registry data breach",
-  "summary": "An attacker exploited an unpatched, internet-facing system at Latvia's Road Traffic Safety Directorate (CSDD) to steal historical payment and vehicle records covering roughly 1.2 million people and 200,000 businesses, triggering the resignation of the agency's entire management board and supervisory council.",
-  "dates": {
-    "disclosed": "2026-08-18",
-    "occurred": "2026-08-07",
-    "confirmed": null,
-    "published": "2026-08-18T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:59.050Z"
+  "source": {
+    "key": "cb:csdd-latvia-2026-08-18",
+    "hash": "1f414415dd48bd274bc442a9ccd5f35078107160b5b919e2a6b4eb66775f0b0b"
   },
-  "claim": null,
+  "disclosedOn": "2026-08-18",
+  "occurredOn": "2026-08-07",
   "classification": {
-    "vector": "vulnerability-exploit",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit",
     "responseStatus": "contained"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 5.3,
-    "base": 5.9,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 4.9,
-      "organisations": 2,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      },
-      {
-        "party": "organisations",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:H/PS:3/OB:X/OS:1/SB:N/SS:0/H:P-PRI3+O-PRI1/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-03415",
-    "name": "Ceļu satiksmes drošības direkcija",
-    "slug": "celu-satiksmes-drosibas-direkcija",
-    "sectors": [
-      "public-administration",
-      "transportation"
-    ],
-    "naics": [
-      "92",
-      "48-49"
-    ],
-    "countries": [
-      "LV"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "sectors": [
+    "public-administration",
+    "transportation"
+  ],
+  "countries": [
+    "LV"
+  ],
+  "tags": [
+    "data-breach",
+    "government",
+    "latvia",
+    "vulnerability-exploit",
+    "csdd"
+  ],
+  "figures": {
     "recordsAffected": 1200000,
-    "peopleAffected": 1200000,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "peopleAffected": 1200000
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:H/PS:3/OB:X/OS:1/SB:N/SS:0/H:P-PRI3+O-PRI1",
+  "victim": {
+    "name": "Ceļu satiksmes drošības direkcija",
+    "hq": {
+      "lat": 56.9068,
+      "lng": 24.0906,
+      "city": "Riga, Latvia"
+    }
+  },
+  "parties": [
     {
-      "date": "2026-08-07",
-      "event": "An attacker breaks into an internet-facing CSDD system overnight, exploiting a vulnerability the agency says had never been patched."
-    },
-    {
-      "date": "2026-08-10",
-      "event": "CSDD notifies the national CERT.LV of the intrusion, days after the initial access."
-    },
-    {
-      "date": "2026-08-18",
-      "event": "CSDD publicly reports that personal data on roughly 1.2 million people was obtained in the cyberattack."
-    },
-    {
-      "date": "2026-08-19",
-      "event": "CSDD's management board and supervisory council resign; the president refers the officials' conduct to the prosecutor general."
+      "role": "victim",
+      "ref": "ORG-03415",
+      "name": "Ceļu satiksmes drošības direkcija"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "csdd-latvia-2026-08-18"
+  },
   "references": [
     "https://therecord.media/latvia-cyberattack-vehicle-data",
     "https://cybernews.com/security/latvia-csdd-cyberattack-personal-data-stolen/",
     "https://eng.lsm.lv/article/society/crime/18.08.2026-data-of-12-million-people-breached-in-recent-csdd-cyberattack.a659333/",
     "https://eng.lsm.lv/article/society/crime/19.08.2026-csdd-boss-ready-to-quit-over-massive-database-leak.a659407/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "csdd-latvia-2026-08-18"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Latvia CSDD vehicle-registry data breach",
+      "summary": "An attacker exploited an unpatched, internet-facing system at Latvia's Road Traffic Safety Directorate (CSDD) to steal historical payment and vehicle records covering roughly 1.2 million people and 200,000 businesses, triggering the resignation of the agency's entire management board and supervisory council.",
+      "body": "On **18 August 2026**, **Latvia's Road Traffic Safety Directorate** — the state agency known by its Latvian initials **CSDD**, which runs vehicle registration, driver licensing and roadworthiness testing — confirmed that a cyberattack had exposed personal data on roughly **1.2 million people** and **200,000 businesses and other legal entities**, a figure equivalent to a large share of the country's population. The stolen records were historical payment receipts and related vehicle data reaching back to 2008.\n\nAccording to CSDD and Latvian reporting, an attacker broke into an internet-facing CSDD system overnight between **7 and 8 August 2026** by exploiting a vulnerability that, by the agency's own account, had never been patched and had gone undetected. The stolen records can include a person's **name, Latvian personal identification number, vehicle registration plate, payment information and the address recorded when a CSDD service was provided**.\n\n## What happened\n\nThe breach drew heavy criticism not only for its scale but for the agency's handling of it. The initial intrusion occurred during the night of 7-8 August, yet CSDD did not notify the national cybersecurity authority **CERT.LV** until **10 August**, and it was only on **18 August** that the directorate stated publicly that data on 1.2 million people had been taken. Investigators later described a chain of failures — an unpatched, exposed system and delayed detection and disclosure — behind the incident.\n\nThe fallout was swift. On **19 August 2026**, CSDD's **management board and supervisory council both resigned**, and President Edgars Rinkēvičs referred the conduct of CSDD officials to the prosecutor general. The case has been widely cited as an early test of accountability and incident-reporting obligations under the EU's NIS2 directive.\n\n## Impact\n\n- Personal and vehicle records for approximately **1.2 million individuals** and **200,000 businesses** were exposed, spanning receipts and service data back to 2008.\n- Exposed fields include **names, national identification numbers, licence plates, payment details and addresses** — a combination well suited to identity fraud and targeted scams.\n- The breach forced the **resignation of CSDD's entire governing leadership** and a referral to prosecutors over the agency's response.\n\n## Why it matters\n\nThe CSDD breach is a textbook illustration of how a single **unpatched, internet-facing system** in a public registry can compromise a substantial fraction of a nation's citizens at once. Because motor-vehicle authorities concentrate durable identifiers — national ID numbers tied to names, addresses and plates — a single lapse yields a data set that stays useful to fraudsters for years. The leadership resignations and prosecutorial referral also underscore that, under NIS2, delayed detection and reporting now carry direct governance consequences for essential-service operators.",
+      "timeline": [
+        {
+          "date": "2026-08-07",
+          "event": "An attacker breaks into an internet-facing CSDD system overnight, exploiting a vulnerability the agency says had never been patched."
+        },
+        {
+          "date": "2026-08-10",
+          "event": "CSDD notifies the national CERT.LV of the intrusion, days after the initial access."
+        },
+        {
+          "date": "2026-08-18",
+          "event": "CSDD publicly reports that personal data on roughly 1.2 million people was obtained in the cyberattack."
+        },
+        {
+          "date": "2026-08-19",
+          "event": "CSDD's management board and supervisory council resign; the president refers the officials' conduct to the prosecutor general."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Fuite de données du registre automobile letton (CSDD)",
+      "summary": "Un attaquant a exploité un système exposé sur Internet et non corrigé de la Direction de la sécurité routière de Lettonie (CSDD) pour dérober des historiques de paiements et de données véhicules concernant environ 1,2 million de personnes et 200 000 entreprises, provoquant la démission de l'ensemble du conseil d'administration et du conseil de surveillance de l'agence.",
+      "body": "Le **18 août 2026**, la **Direction de la sécurité routière de Lettonie** — l'agence d'État connue sous ses initiales lettones **CSDD**, qui gère l'immatriculation des véhicules, les permis de conduire et le contrôle technique — a confirmé qu'une cyberattaque avait exposé les données personnelles d'environ **1,2 million de personnes** et de **200 000 entreprises et autres entités juridiques**, un chiffre équivalent à une part importante de la population du pays. Les enregistrements dérobés étaient des reçus de paiement historiques et des données véhicules associées remontant à 2008.\n\nSelon la CSDD et la presse lettone, un attaquant s'est introduit dans un système de la CSDD exposé sur Internet durant la nuit du **7 au 8 août 2026** en exploitant une vulnérabilité qui, de l'aveu même de l'agence, n'avait jamais été corrigée et était passée inaperçue. Les enregistrements volés peuvent inclure le **nom d'une personne, son numéro d'identification personnel letton, sa plaque d'immatriculation, ses informations de paiement et l'adresse enregistrée lors de la prestation d'un service CSDD**.\n\n## Ce qui s'est passé\n\nLa fuite a été vivement critiquée non seulement pour son ampleur mais aussi pour la gestion de l'agence. L'intrusion initiale s'est produite dans la nuit du 7 au 8 août, mais la CSDD n'a averti l'autorité nationale de cybersécurité **CERT.LV** que le **10 août**, et ce n'est que le **18 août** que la direction a déclaré publiquement que les données de 1,2 million de personnes avaient été dérobées. Les enquêteurs ont ensuite décrit une chaîne de défaillances — un système exposé et non corrigé, une détection et une divulgation tardives — à l'origine de l'incident.\n\nLes conséquences ont été rapides. Le **19 août 2026**, le **conseil d'administration et le conseil de surveillance de la CSDD ont tous deux démissionné**, et le président Edgars Rinkēvičs a saisi le procureur général au sujet de la conduite des responsables de la CSDD. L'affaire a été largement citée comme l'un des premiers tests des obligations de responsabilité et de signalement d'incidents prévues par la directive européenne NIS2.\n\n## Impact\n\n- Des données personnelles et véhicules concernant environ **1,2 million de personnes** et **200 000 entreprises** ont été exposées, couvrant des reçus et des données de service remontant à 2008.\n- Les champs exposés comprennent **noms, numéros d'identification nationaux, plaques d'immatriculation, coordonnées bancaires et adresses** — une combinaison propice à la fraude à l'identité et aux escroqueries ciblées.\n- La fuite a entraîné la **démission de l'ensemble de la direction de la CSDD** et une saisine du parquet concernant la réponse de l'agence.\n\n## Pourquoi c'est important\n\nLa fuite de la CSDD illustre à merveille comment un unique **système exposé sur Internet et non corrigé** au sein d'un registre public peut compromettre d'un coup une fraction substantielle des citoyens d'une nation. Parce que les autorités d'immatriculation concentrent des identifiants durables — numéros d'identification nationaux liés aux noms, adresses et plaques —, une seule défaillance produit un jeu de données qui reste exploitable par les fraudeurs pendant des années. Les démissions de la direction et la saisine du parquet soulignent aussi qu'avec NIS2, une détection et un signalement tardifs entraînent désormais des conséquences directes de gouvernance pour les opérateurs de services essentiels.",
+      "timeline": [
+        {
+          "date": "2026-08-07",
+          "event": "Un attaquant s'introduit dans un système CSDD exposé sur Internet durant la nuit, en exploitant une vulnérabilité que l'agence dit n'avoir jamais corrigée."
+        },
+        {
+          "date": "2026-08-10",
+          "event": "La CSDD signale l'intrusion au CERT.LV national, plusieurs jours après l'accès initial."
+        },
+        {
+          "date": "2026-08-18",
+          "event": "La CSDD annonce publiquement que les données personnelles d'environ 1,2 million de personnes ont été obtenues lors de la cyberattaque."
+        },
+        {
+          "date": "2026-08-19",
+          "event": "Le conseil d'administration et le conseil de surveillance de la CSDD démissionnent ; le président saisit le procureur général au sujet de la conduite des responsables."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-08-18T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:22.082Z",
+  "updatedAt": "2026-11-30T21:00:59.050Z"
 }

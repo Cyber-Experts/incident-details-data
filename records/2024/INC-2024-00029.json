@@ -1,168 +1,84 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2024-00029",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2024-00029",
   "state": "published",
-  "lang": "en",
-  "title": "Neiman Marcus data breach (2024)",
-  "summary": "In 2024, the luxury retailer Neiman Marcus had data stolen from its Snowflake cloud environment via stolen credentials. The company reported about 64,000 individuals to regulators, but the leaked dataset exposed roughly 31 million unique email addresses along with names, contact details and gift-card numbers.",
-  "dates": {
-    "disclosed": "2024-04-14",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2024-04-14T12:00:00.000Z",
-    "updated": "2026-11-28T17:02:59.823Z"
+  "source": {
+    "key": "cb:neiman-marcus-2024-hibp",
+    "hash": "12b419607c8e4e5fd576df08bfff0efe3659d6b64725800296acdfb0bb33af08"
   },
-  "claim": null,
+  "eventKey": "chain:snowflake-shinyhunters-2024",
+  "disclosedOn": "2024-04-14",
   "classification": {
-    "vector": "credential-abuse",
+    "confidence": "confirmed",
     "impact": "data-theft",
-    "motive": "unknown",
+    "vector": "credential-abuse",
+    "responseStatus": "resolved",
     "causes": [
       "ICE-403"
-    ],
-    "confidence": "confirmed",
-    "actorType": "unknown",
-    "responseStatus": "resolved"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2.7,
-    "base": 2.7,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 2.3,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 2
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "O",
-      "SP": "C"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:M/PS:2/OB:L/OS:U/SB:U/SS:U/H:P-PRI2/AS:C/AC:O/SP:C"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "financial",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "data-breach",
+    "hibp",
+    "retail",
+    "snowflake",
+    "credential-theft"
+  ],
+  "figures": {
+    "recordsAffected": 31152842,
+    "peopleAffected": 64472
   },
   "victim": {
-    "id": "ORG-01031",
     "name": "Neiman Marcus",
-    "slug": "neiman-marcus",
-    "sectors": [
-      "retail"
-    ],
-    "naics": [
-      "44-45"
-    ],
-    "countries": [
-      "US"
-    ],
-    "sameEvent": [
-      "INC-2024-00044",
-      "INC-2024-00048",
-      "INC-2024-00067",
-      "INC-2024-07815",
-      "INC-2024-07819",
-      "INC-2024-07820",
-      "INC-2024-07821"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 32.7767,
+      "lng": -96.797,
+      "city": "Dallas, United States"
+    }
   },
-  "actors": [
+  "actorNames": [
+    "Sp1d3r",
+    "UNC5537"
+  ],
+  "parties": [
     {
-      "id": "ACT-00170",
-      "name": "Sp1d3r",
-      "slug": "sp1d3r",
-      "externalIds": {
-        "misp": "2be04e23-4376-4333-87df-27d635e43a98",
-        "malpedia": "Sp1d3r"
-      }
+      "role": "victim",
+      "ref": "ORG-01031",
+      "name": "Neiman Marcus"
     },
     {
-      "id": "ACT-00174",
-      "name": "UNC5537",
-      "slug": "unc5537",
-      "externalIds": {
-        "misp": "b8c6da46-4c9a-4075-b9f3-3b5ef7bd3534",
-        "malpedia": "UNC5537"
-      }
-    }
-  ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [
+      "role": "actor",
+      "ref": "ACT-00170",
+      "name": "Sp1d3r"
+    },
     {
-      "id": "ORG-03658",
+      "role": "actor",
+      "ref": "ACT-00174",
+      "name": "UNC5537"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-03658",
       "name": "Snowflake",
-      "slug": "snowflake"
+      "enriched": true
     }
   ],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [
-      "INC-2024-00044"
-    ],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": 31152842,
-    "peopleAffected": 64472,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "links": [
     {
-      "date": "2024-04-14",
-      "event": "Attackers begin accessing Neiman Marcus data stored in a third-party Snowflake cloud environment using stolen credentials."
-    },
-    {
-      "date": "2024-05-24",
-      "event": "The unauthorized access is detected, ending the intrusion window."
-    },
-    {
-      "date": "2024-06-24",
-      "event": "Neiman Marcus begins notifying affected individuals and files with the Maine Attorney General, reporting 64,472 people."
-    },
-    {
-      "date": "2024-06-25",
-      "event": "A threat actor using the alias Sp1d3r offers the stolen Neiman Marcus database for sale on a hacking forum."
-    },
-    {
-      "date": "2024-06-27",
-      "event": "Sp1d3r/ShinyHunters-linked actors leak databases tied to multiple Snowflake-customer victims."
+      "type": "downstream-of",
+      "to": "INC-2024-00044",
+      "createdAt": "2026-11-28T04:17:10.507Z"
     }
   ],
+  "crosswalk": {
+    "hibp": "NeimanMarcus",
+    "cyberbreaches": "neiman-marcus-2024-hibp"
+  },
   "references": [
     "https://haveibeenpwned.com/PwnedWebsites#NeimanMarcus",
     "https://www.bleepingcomputer.com/news/security/neiman-marcus-confirms-data-breach-after-snowflake-account-hack/",
@@ -170,21 +86,63 @@
     "https://therecord.media/neiman-marcus-snowflake-breach-thousands",
     "https://en.wikipedia.org/wiki/Snowflake_data_breach"
   ],
-  "crosswalk": {
-    "hibp": "NeimanMarcus",
-    "cyberbreaches": "neiman-marcus-2024-hibp"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Neiman Marcus data breach (2024)",
+      "summary": "In 2024, the luxury retailer Neiman Marcus had data stolen from its Snowflake cloud environment via stolen credentials. The company reported about 64,000 individuals to regulators, but the leaked dataset exposed roughly 31 million unique email addresses along with names, contact details and gift-card numbers.",
+      "body": "In **2024**, the U.S. luxury retailer **Neiman Marcus** — which also operates **Bergdorf Goodman** — had customer data stolen from a **third-party Snowflake cloud database** as part of the wider **Snowflake credential-theft campaign** that hit roughly 160 organizations. The company formally reported about **64,000** affected individuals to regulators, but the leaked dataset surfaced on a hacking forum exposing roughly **31 million unique email addresses**.\n\n## What happened\n\nNeiman Marcus stored customer data in **Snowflake**, a cloud data-warehouse platform. Beginning around **14 April 2024**, attackers logged into the company's Snowflake instance using **valid stolen credentials** — usernames and passwords harvested from earlier infostealer-malware infections, in many cases on personal or contractor devices. The targeted Snowflake accounts were **not protected by multi-factor authentication**, so a username and password alone were sufficient to authenticate.\n\nThe unauthorized access went undetected until around **24 May 2024**. The intrusion was not a compromise of Snowflake's own platform but of customer-side credentials, a pattern repeated across dozens of Snowflake customers including Ticketmaster, Santander, AT&T and Advance Auto Parts.\n\n## Data exposed\n\nAccording to the company's breach notification, the stolen information included:\n\n- **Names and contact information**\n- **Email addresses and phone numbers**\n- **Dates of birth**\n- **Partial Social Security numbers** and **employee identification numbers** (for a subset)\n- **Neiman Marcus / Bergdorf Goodman gift-card numbers** (without PINs)\n- **Transaction data**\n\nNeiman Marcus reported **64,472 individuals** to the Maine Attorney General's Office. However, when the dataset was independently analyzed after a threat actor put it up for sale, researchers found roughly **31 million unique email addresses** — the figure recorded by Have I Been Pwned at **31,152,842** records. The gap reflects the difference between individuals the company chose to formally notify and the total volume of records in the exfiltrated tables.\n\n## Threat actor and aftermath\n\nA threat actor using the alias **Sp1d3r** claimed the breach and listed the data for sale on **27 June 2024**. The activity is tied to the loose collective tracked as **UNC5537 / ShinyHunters**, which monetized the Snowflake campaign through extortion and forum sales. Neiman Marcus subsequently faced **class-action litigation** over its handling of the incident.\n\n## Why it matters\n\nThe Neiman Marcus breach is a representative case of the **2024 Snowflake campaign**, where the root cause was not a vendor zero-day but **credential reuse and missing MFA** on cloud data-warehouse accounts. It also highlights a recurring **disclosure-scope mismatch**: the ~64,000 figure reported to regulators sat far below the ~31 million email addresses actually present in the leaked data, a discrepancy that fueled both litigation and public scrutiny.",
+      "timeline": [
+        {
+          "date": "2024-04-14",
+          "event": "Attackers begin accessing Neiman Marcus data stored in a third-party Snowflake cloud environment using stolen credentials."
+        },
+        {
+          "date": "2024-05-24",
+          "event": "The unauthorized access is detected, ending the intrusion window."
+        },
+        {
+          "date": "2024-06-24",
+          "event": "Neiman Marcus begins notifying affected individuals and files with the Maine Attorney General, reporting 64,472 people."
+        },
+        {
+          "date": "2024-06-25",
+          "event": "A threat actor using the alias Sp1d3r offers the stolen Neiman Marcus database for sale on a hacking forum."
+        },
+        {
+          "date": "2024-06-27",
+          "event": "Sp1d3r/ShinyHunters-linked actors leak databases tied to multiple Snowflake-customer victims."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Fuite de données Neiman Marcus (2024)",
+      "summary": "En 2024, le détaillant de luxe Neiman Marcus s'est fait voler des données depuis son environnement cloud Snowflake via des identifiants dérobés. L'entreprise a déclaré environ 64 000 personnes aux régulateurs, mais le jeu de données fuité a exposé environ 31 millions d'adresses e-mail uniques ainsi que des noms, des coordonnées et des numéros de cartes-cadeaux.",
+      "body": "En **2024**, le détaillant de luxe américain **Neiman Marcus** — qui exploite également **Bergdorf Goodman** — s'est fait voler des données client depuis une **base de données cloud Snowflake tierce**, dans le cadre de la vaste **campagne de vol d'identifiants Snowflake** ayant touché environ 160 organisations. L'entreprise a officiellement déclaré environ **64 000** personnes concernées aux régulateurs, mais le jeu de données fuité a fait surface sur un forum de piratage, exposant environ **31 millions d'adresses e-mail uniques**.\n\n## Ce qui s'est passé\n\nNeiman Marcus stockait des données client dans **Snowflake**, une plateforme d'entrepôt de données dans le cloud. À partir du **14 avril 2024** environ, les attaquants se sont connectés à l'instance Snowflake de l'entreprise à l'aide d'**identifiants volés valides** — des noms d'utilisateur et mots de passe collectés lors d'infections antérieures par des logiciels malveillants de type infostealer, souvent sur des appareils personnels ou de prestataires. Les comptes Snowflake ciblés n'étaient **pas protégés par une authentification multifacteur**, de sorte qu'un simple couple identifiant/mot de passe suffisait à s'authentifier.\n\nL'accès non autorisé est resté indétecté jusqu'au **24 mai 2024** environ. L'intrusion ne résultait pas d'une compromission de la plateforme Snowflake elle-même, mais d'identifiants côté client, un schéma reproduit chez des dizaines de clients de Snowflake, dont Ticketmaster, Santander, AT&T et Advance Auto Parts.\n\n## Données exposées\n\nSelon la notification de fuite de l'entreprise, les informations dérobées comprenaient :\n\n- **Noms et coordonnées**\n- **Adresses e-mail et numéros de téléphone**\n- **Dates de naissance**\n- **Numéros de sécurité sociale partiels** et **numéros d'identification d'employé** (pour une partie)\n- **Numéros de cartes-cadeaux Neiman Marcus / Bergdorf Goodman** (sans code PIN)\n- **Données de transaction**\n\nNeiman Marcus a déclaré **64 472 personnes** au bureau du procureur général du Maine. Cependant, lorsque le jeu de données a été analysé de manière indépendante après sa mise en vente par un acteur malveillant, les chercheurs ont trouvé environ **31 millions d'adresses e-mail uniques** — le chiffre enregistré par Have I Been Pwned, soit **31 152 842** enregistrements. L'écart reflète la différence entre les personnes que l'entreprise a choisi de notifier formellement et le volume total d'enregistrements présents dans les tables exfiltrées.\n\n## Acteur malveillant et conséquences\n\nUn acteur malveillant utilisant l'alias **Sp1d3r** a revendiqué la fuite et mis les données en vente le **27 juin 2024**. Cette activité est liée au collectif informel suivi sous le nom **UNC5537 / ShinyHunters**, qui a monétisé la campagne Snowflake par extorsion et ventes sur forums. Neiman Marcus a ensuite fait l'objet d'**actions collectives** concernant sa gestion de l'incident.\n\n## Pourquoi c'est important\n\nLa fuite Neiman Marcus est un cas représentatif de la **campagne Snowflake de 2024**, dont la cause profonde n'était pas une faille zero-day d'un fournisseur, mais la **réutilisation d'identifiants et l'absence de MFA** sur des comptes d'entrepôt de données cloud. Elle met aussi en évidence un **décalage récurrent dans le périmètre de divulgation** : le chiffre d'environ 64 000 déclaré aux régulateurs était bien inférieur aux quelque 31 millions d'adresses e-mail réellement présentes dans les données fuitées, un écart qui a alimenté à la fois les litiges et l'attention du public.",
+      "timeline": [
+        {
+          "date": "2024-04-14",
+          "event": "Les attaquants commencent à accéder aux données de Neiman Marcus stockées dans un environnement cloud Snowflake tiers à l'aide d'identifiants dérobés."
+        },
+        {
+          "date": "2024-05-24",
+          "event": "L'accès non autorisé est détecté, mettant fin à la fenêtre d'intrusion."
+        },
+        {
+          "date": "2024-06-24",
+          "event": "Neiman Marcus commence à notifier les personnes concernées et dépose une déclaration auprès du procureur général du Maine, faisant état de 64 472 personnes."
+        },
+        {
+          "date": "2024-06-25",
+          "event": "Un acteur malveillant utilisant l'alias Sp1d3r met en vente la base volée de Neiman Marcus sur un forum de piratage."
+        },
+        {
+          "date": "2024-06-27",
+          "event": "Des acteurs liés à Sp1d3r/ShinyHunters publient des bases associées à plusieurs victimes clientes de Snowflake."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2024-04-14T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:12.745Z",
+  "updatedAt": "2026-11-28T17:02:59.823Z"
 }

@@ -1,201 +1,149 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2025-01204",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2025-01204",
   "state": "published",
-  "lang": "en",
-  "title": "Marks & Spencer DragonForce ransomware (Scattered Spider, 2025)",
-  "summary": "Social-engineering of a third-party service desk gave Scattered Spider a domain administrator, which they used to deploy DragonForce ransomware on M&S's VMware ESXi estate at Easter 2025 — knocking out contactless payments, Click & Collect, and online ordering for over six weeks.",
-  "dates": {
-    "disclosed": "2025-04-21",
-    "occurred": "2025-02-01",
-    "confirmed": null,
-    "published": "2025-04-21T12:00:00.000Z",
-    "updated": "2026-11-28T01:37:15.166Z"
+  "source": {
+    "key": "cb:marks-and-spencer-2025",
+    "hash": "34cb4d57222ff0da9af6255d35622d1efe62432e4a3be59271a9aa34c4eec040"
   },
-  "claim": null,
+  "disclosedOn": "2025-04-21",
+  "occurredOn": "2025-02-01",
   "classification": {
-    "vector": "unknown",
+    "confidence": "confirmed",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "confirmed",
-    "actorType": "criminal",
-    "responseStatus": "contained"
+    "responseStatus": "contained",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2.6,
-    "base": 2.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 2.1,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      },
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 3
-      },
-      {
-        "party": "organisations",
-        "kind": "PRO",
-        "severity": 2
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U",
-      "CO": "8"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:1/OB:L/OS:3/SB:N/SS:0/H:P-PRI1+O-FUN3+O-PRO2/AS:C/AC:U/CO:8"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-02337",
-    "name": "Marks & Spencer",
-    "slug": "marks-and-spencer",
-    "sectors": [
-      "retail"
-    ],
-    "naics": [
-      "44-45"
-    ],
-    "countries": [
-      "GB"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00219",
-      "name": "DragonForce",
-      "slug": "dragonforce",
-      "externalIds": {
-        "misp": "40375ed2-04ec-433f-969d-b9a004c0272e",
-        "malpedia": "DragonForce"
-      }
-    },
-    {
-      "id": "ACT-00157",
-      "name": "Scattered Spider",
-      "slug": "scattered-spider",
-      "aliases": [
-        "UNC3944",
-        "Muddled Libra",
-        "Oktapus",
-        "Scattered Swine",
-        "Scatter Swine",
-        "Octo Tempest",
-        "0ktapus",
-        "Storm-0971",
-        "DEV-0971",
-        "Starfraud"
-      ],
-      "externalIds": {
-        "misp": "3b238f3a-c67a-4a9e-b474-dc3897e00129",
-        "mitre": "G1015",
-        "malpedia": "Scattered Spider"
-      }
-    }
+  "sectors": [
+    "retail"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
+  "countries": [
+    "GB"
+  ],
+  "tags": [
+    "ransomware",
+    "retail",
+    "scattered-spider",
+    "dragonforce",
+    "social-engineering",
+    "service-desk"
+  ],
+  "figures": {
     "lossUsd": 550000000,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
     "downtimeHours": 1100
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:U/PS:1/OB:L/OS:3/SB:N/SS:0/H:P-PRI1+O-FUN3+O-PRO2",
+  "victim": {
+    "name": "Marks & Spencer",
+    "hq": {
+      "lat": 51.5191,
+      "lng": -0.1633,
+      "city": "London, United Kingdom"
+    }
+  },
+  "actorNames": [
+    "Scattered Spider",
+    "DragonForce"
+  ],
+  "parties": [
     {
-      "date": "2025-02",
-      "event": "Attackers gain initial access to M&S's network and exfiltrate the Active Directory NTDS.dit file after socially-engineering a password reset from a third-party service desk."
+      "role": "victim",
+      "ref": "ORG-02337",
+      "name": "Marks & Spencer"
     },
     {
-      "date": "2025-04-19",
-      "event": "Easter weekend: in-store contactless payments and Click & Collect order pickups begin failing across the UK."
+      "role": "actor",
+      "ref": "ACT-00157",
+      "name": "Scattered Spider"
     },
     {
-      "date": "2025-04-24",
-      "event": "DragonForce ransomware is detonated against M&S's VMware ESXi hosts, encrypting virtual machines running e-commerce, payments, and logistics."
-    },
-    {
-      "date": "2025-04-25",
-      "event": "M&S suspends online shopping via website and mobile app."
-    },
-    {
-      "date": "2025-05-21",
-      "event": "M&S brings its website back online in read-only mode."
-    },
-    {
-      "date": "2025-06-10",
-      "event": "Limited online clothing orders resume after a 46-day outage."
-    },
-    {
-      "date": "2025-07",
-      "event": "UK National Crime Agency arrests four people, including a 17-year-old, in connection with the M&S, Co-op, and Harrods attacks."
+      "role": "actor",
+      "ref": "ACT-00219",
+      "name": "DragonForce"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "marks-and-spencer-2025"
+  },
   "references": [
     "https://www.blackfog.com/marks-and-spencer-ransomware-attack/",
     "https://thehackernews.com/2025/07/four-arrested-in-440m-cyber-attack-on.html",
     "https://www.picussecurity.com/resource/blog/dragonforce-ransomware-attacks-retail-giants",
     "https://specopssoft.com/blog/marks-spencer-ransomware-active-directory/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "marks-and-spencer-2025"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "Marks & Spencer DragonForce ransomware (Scattered Spider, 2025)",
+      "summary": "Social-engineering of a third-party service desk gave Scattered Spider a domain administrator, which they used to deploy DragonForce ransomware on M&S's VMware ESXi estate at Easter 2025 — knocking out contactless payments, Click & Collect, and online ordering for over six weeks.",
+      "body": "In April 2025, **Marks & Spencer** — one of the UK's largest retailers — was crippled by a ransomware attack that bridged two of the most prolific English-speaking extortion crews: **Scattered Spider** for the initial intrusion, **DragonForce** for the encryption payload. The disruption defined the UK retail cyber story of 2025 and is now a reference case for **service-desk social engineering**.\n\n## What happened\n\nAttackers compromised M&S as early as **February 2025**, impersonating an employee on a call to a **third-party service desk** which then performed a password reset for them. From that foothold they escalated to a domain administrator and exfiltrated the Active Directory **NTDS.dit** file (which contains hashes for every account in the domain).\n\nDisruption became visible to customers on Easter weekend, **19–21 April 2025**, when contactless payments and Click & Collect started failing in stores. On **24 April** the operators deployed **DragonForce ransomware** against M&S's VMware ESXi hosts, encrypting the virtual machines that ran e-commerce, payment processing, and logistics. The company suspended online ordering the next day; the website did not fully return for over six weeks.\n\nM&S CEO Stuart Machin received a taunting message from DragonForce sent **from an internal M&S employee account**, confirming both the attribution and the depth of the access.\n\n## Impact\n\n- Online ordering offline for **~46 days** (25 April to 10 June 2025).\n- Estimated annual profit hit: **£300 million**; total economic impact estimated by the UK Cyber Monitoring Centre at **£270m–£440m** ($350–550m) for the combined M&S / Co-op / Harrods campaign.\n- Active Directory hash dump means every M&S domain credential had to be considered compromised and rotated.\n- **Four arrests** by the UK National Crime Agency in July 2025, including a 17-year-old, linked to the campaign against UK retailers.\n\n## Why it matters\n\nThe intrusion did not require a zero-day or a sophisticated implant — it required a phone call to a help desk and a willingness to read a script. **The weakest link was a third-party support contractor with the authority to reset passwords on privileged accounts.** Identity verification at the help desk is now top of every UK retail CISO's agenda.",
+      "timeline": [
+        {
+          "date": "2025-02",
+          "event": "Attackers gain initial access to M&S's network and exfiltrate the Active Directory NTDS.dit file after socially-engineering a password reset from a third-party service desk."
+        },
+        {
+          "date": "2025-04-19",
+          "event": "Easter weekend: in-store contactless payments and Click & Collect order pickups begin failing across the UK."
+        },
+        {
+          "date": "2025-04-24",
+          "event": "DragonForce ransomware is detonated against M&S's VMware ESXi hosts, encrypting virtual machines running e-commerce, payments, and logistics."
+        },
+        {
+          "date": "2025-04-25",
+          "event": "M&S suspends online shopping via website and mobile app."
+        },
+        {
+          "date": "2025-05-21",
+          "event": "M&S brings its website back online in read-only mode."
+        },
+        {
+          "date": "2025-06-10",
+          "event": "Limited online clothing orders resume after a 46-day outage."
+        },
+        {
+          "date": "2025-07",
+          "event": "UK National Crime Agency arrests four people, including a 17-year-old, in connection with the M&S, Co-op, and Harrods attacks."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Rançongiciel DragonForce chez Marks & Spencer (Scattered Spider, 2025)",
+      "summary": "L'ingénierie sociale d'un service d'assistance tiers a permis à Scattered Spider d'obtenir un compte administrateur de domaine, utilisé pour déployer le rançongiciel DragonForce sur le parc VMware ESXi de M&S pendant le week-end de Pâques 2025 — paralysant les paiements sans contact, le Click & Collect et les commandes en ligne pendant plus de six semaines.",
+      "body": "En avril 2025, **Marks & Spencer** — l'un des plus grands distributeurs du Royaume-Uni — a été paralysé par une attaque par rançongiciel qui a fait le pont entre deux des groupes d'extorsion anglophones les plus prolifiques : **Scattered Spider** pour l'intrusion initiale, **DragonForce** pour la charge de chiffrement. La perturbation a défini le récit cyber de la distribution britannique en 2025 et constitue désormais un cas de référence pour l'**ingénierie sociale des services d'assistance**.\n\n## Ce qui s'est passé\n\nLes attaquants ont compromis M&S dès **février 2025** en se faisant passer pour un employé lors d'un appel à un **service d'assistance tiers** qui a alors effectué une réinitialisation de mot de passe à leur profit. À partir de ce point d'ancrage, ils ont obtenu des privilèges d'administrateur de domaine et exfiltré le fichier Active Directory **NTDS.dit** (qui contient les empreintes de chaque compte du domaine).\n\nLa perturbation est devenue visible pour les clients pendant le week-end de Pâques, du **19 au 21 avril 2025**, lorsque les paiements sans contact et le Click & Collect ont commencé à tomber en panne en magasin. Le **24 avril**, les opérateurs ont déployé le **rançongiciel DragonForce** contre les hôtes VMware ESXi de M&S, chiffrant les machines virtuelles qui faisaient tourner l'e-commerce, le traitement des paiements et la logistique. L'entreprise a suspendu les commandes en ligne le lendemain ; le site web n'est pas pleinement revenu avant plus de six semaines.\n\nLe PDG de M&S, Stuart Machin, a reçu un message narquois de DragonForce envoyé **depuis un compte interne d'employé M&S**, confirmant à la fois l'attribution et la profondeur de l'accès.\n\n## Impact\n\n- Commandes en ligne hors ligne pendant **~46 jours** (du 25 avril au 10 juin 2025).\n- Impact annuel estimé sur le bénéfice : **300 millions de livres** ; impact économique total estimé par le UK Cyber Monitoring Centre à **270–440 millions de livres** (350–550 M$) pour la campagne combinée M&S / Co-op / Harrods.\n- Le vol des empreintes Active Directory implique que chaque identifiant de domaine M&S devait être considéré comme compromis et renouvelé.\n- **Quatre arrestations** par la National Crime Agency britannique en juillet 2025, dont un adolescent de 17 ans, liées à la campagne contre les distributeurs britanniques.\n\n## Pourquoi c'est important\n\nL'intrusion n'a pas nécessité de faille zero-day ni d'implant sophistiqué — elle a nécessité un appel téléphonique à un service d'assistance et la volonté de lire un script. **Le maillon faible était un prestataire de support tiers ayant l'autorité de réinitialiser les mots de passe de comptes à privilèges.** La vérification d'identité au service d'assistance figure désormais en tête de l'agenda de chaque RSSI de la distribution britannique.",
+      "timeline": [
+        {
+          "date": "2025-02",
+          "event": "Les attaquants obtiennent un accès initial au réseau de M&S et exfiltrent le fichier Active Directory NTDS.dit après avoir obtenu par ingénierie sociale une réinitialisation de mot de passe auprès d'un service d'assistance tiers."
+        },
+        {
+          "date": "2025-04-19",
+          "event": "Week-end de Pâques : les paiements sans contact en magasin et les retraits Click & Collect commencent à échouer dans tout le Royaume-Uni."
+        },
+        {
+          "date": "2025-04-24",
+          "event": "Le rançongiciel DragonForce est déclenché contre les hôtes VMware ESXi de M&S, chiffrant les machines virtuelles qui font tourner l'e-commerce, les paiements et la logistique."
+        },
+        {
+          "date": "2025-04-25",
+          "event": "M&S suspend les achats en ligne via son site web et son application mobile."
+        },
+        {
+          "date": "2025-05-21",
+          "event": "M&S remet son site web en ligne en mode lecture seule."
+        },
+        {
+          "date": "2025-06-10",
+          "event": "Reprise limitée des commandes de vêtements en ligne après 46 jours d'interruption."
+        },
+        {
+          "date": "2025-07",
+          "event": "La National Crime Agency britannique arrête quatre personnes, dont un adolescent de 17 ans, en lien avec les attaques contre M&S, Co-op et Harrods."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2025-04-21T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:48.785Z",
+  "updatedAt": "2026-11-28T01:37:15.166Z"
 }

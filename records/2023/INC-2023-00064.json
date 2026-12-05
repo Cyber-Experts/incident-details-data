@@ -1,129 +1,53 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2023-00064",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2023-00064",
   "state": "published",
-  "lang": "en",
-  "title": "Bangladesh Smart NID Telegram data leak",
-  "summary": "A Telegram bot offered up the names, photos, parents' names, phone numbers and addresses of Bangladeshi voters on demand from a 10-digit NID number, leaked through one of 174 organisations with access to the Election Commission's National ID server.",
-  "dates": {
-    "disclosed": "2023-10-05",
-    "occurred": "2023-10-03",
-    "confirmed": null,
-    "published": "2023-10-05T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:15.848Z"
+  "source": {
+    "key": "cb:bangladesh-nid-telegram-2023",
+    "hash": "8f7eea7302565b38fb470d3eaa722f992bef51637a4a5905aa03da6d36f1f025"
   },
-  "claim": null,
+  "disclosedOn": "2023-10-05",
+  "occurredOn": "2023-10-03",
   "classification": {
-    "vector": "unknown",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "impact": "data-theft",
     "responseStatus": "resolved"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 5.6,
-    "base": 6.2,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 6,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:V/PS:3/OB:L/OS:U/SB:N/SS:0/H:P-PRI3/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "financial",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00986",
-    "name": "Bangladesh Election Commission",
-    "slug": "bangladesh-election-commission",
-    "sectors": [
-      "public-administration"
-    ],
-    "naics": [
-      "92"
-    ],
-    "countries": [
-      "BD"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "BD"
+  ],
+  "tags": [
+    "data-breach",
+    "data-exposure",
+    "government",
+    "national-id",
+    "telegram"
+  ],
+  "figures": {
     "recordsAffected": 55000000,
-    "peopleAffected": 55000000,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "peopleAffected": 55000000
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:V/PS:3/OB:L/OS:U/SB:N/SS:0/H:P-PRI3",
+  "victim": {
+    "name": "Bangladesh Election Commission",
+    "hq": {
+      "lat": 23.7639,
+      "lng": 90.3889,
+      "city": "Dhaka"
+    }
+  },
+  "parties": [
     {
-      "date": "2023-10-03",
-      "event": "A Telegram bot is observed returning full citizen records when fed a 10-digit Smart NID number."
-    },
-    {
-      "date": "2023-10-05",
-      "event": "The Daily Star and Prothom Alo report that the data of about 5.5 crore (55 million) Smart NID holders is accessible through the Telegram channel."
-    },
-    {
-      "date": "2023-10-05",
-      "event": "Election Commission officials acknowledge the issue but say the NID server itself is safe; the leak is traced to a partner organisation."
-    },
-    {
-      "date": "2023-12",
-      "event": "EC investigation identifies primary evidence of NID data leaks against several public and private institutions with server access."
-    },
-    {
-      "date": "2024-12-20",
-      "event": "The Election Commission terminates its data-verification contract with the Bangladesh Computer Council over breaches of the access agreement."
+      "role": "victim",
+      "ref": "ORG-00986",
+      "name": "Bangladesh Election Commission"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "bangladesh-nid-telegram-2023"
+  },
   "references": [
     "https://www.thedailystar.net/news/bangladesh/crime-justice/news/smart-nid-data-leak-voters-info-now-telegram-channel-3435186",
     "https://en.prothomalo.com/bangladesh/crime-and-law/q31fpcoidv",
@@ -131,20 +55,63 @@
     "https://en.prothomalo.com/bangladesh/ni5m1c1s4m",
     "https://thefinancialexpress.com.bd/editorial/breaching-of-nid-server"
   ],
-  "crosswalk": {
-    "cyberbreaches": "bangladesh-nid-telegram-2023"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Bangladesh Smart NID Telegram data leak",
+      "summary": "A Telegram bot offered up the names, photos, parents' names, phone numbers and addresses of Bangladeshi voters on demand from a 10-digit NID number, leaked through one of 174 organisations with access to the Election Commission's National ID server.",
+      "body": "In **October 2023**, just months after a government website leaked the records of 50 million Bangladeshis, citizens' identity data resurfaced in an even more weaponised form: a **Telegram bot** that returned a person's full profile on demand. Anyone could feed it a **10-digit Smart National ID (NID) number** and receive names, parents' names, gender, phone number, address and photograph in return.\n\n## What happened\n\nOn **3–5 October 2023**, Bangladeshi journalists confirmed that a Telegram channel was running an automated bot connected to a copy of National ID data. The bot exposed the records of citizens holding Bangladesh's **Smart NID** card. The country's NID database covers roughly **12 crore (120 million) voters**, of whom about **5.5 crore (55 million)** hold smart cards — the population whose records were retrievable through the channel.\n\nThe Election Commission's NID Wing operates the master server, but access is shared with **174 partner organisations** — banks, telecoms, ministries and agencies — each a potential leak point. Officials concluded the data had escaped through one of these partners rather than from the central server itself.\n\n## Impact\n\n- Records of up to **55 million** Smart NID holders were queryable through the Telegram bot.\n- Because the bot keyed off the immutable NID number, the leak enabled **targeted impersonation, SIM-swap and financial fraud** at scale.\n- The incident compounded the June–July 2023 Registrar General exposure, cementing a perception that Bangladesh's identity data was effectively public.\n\n## Official response\n\n**Mohammad Ashraf Hussain**, system manager at the EC's NID Wing, said he had learned of the Telegram channel but did not know who was behind it. The NID Wing's director general initially said he was unaware of the matter and insisted \"the NID server is safe.\" The Commission opened an investigation and, by December 2023, said it had found **primary evidence** implicating several institutions with NID access, including a state bank's mobile-money platform, a port authority and government directorates. In **December 2024**, the EC terminated its registration-data-verification contract with the **Bangladesh Computer Council** for breaching the access agreement.\n\n## Why it matters\n\nThe Telegram leak demonstrated the core flaw of centralised national-ID schemes: the security of 120 million citizens' data is only as strong as the **weakest of 174 connected organisations**. Once an NID number leaks, it cannot be reissued like a password. The episode intensified calls in Bangladesh for a binding Data Protection Act, granular access logging, and real accountability for the third parties entrusted with the population's identity records.",
+      "timeline": [
+        {
+          "date": "2023-10-03",
+          "event": "A Telegram bot is observed returning full citizen records when fed a 10-digit Smart NID number."
+        },
+        {
+          "date": "2023-10-05",
+          "event": "The Daily Star and Prothom Alo report that the data of about 5.5 crore (55 million) Smart NID holders is accessible through the Telegram channel."
+        },
+        {
+          "date": "2023-10-05",
+          "event": "Election Commission officials acknowledge the issue but say the NID server itself is safe; the leak is traced to a partner organisation."
+        },
+        {
+          "date": "2023-12",
+          "event": "EC investigation identifies primary evidence of NID data leaks against several public and private institutions with server access."
+        },
+        {
+          "date": "2024-12-20",
+          "event": "The Election Commission terminates its data-verification contract with the Bangladesh Computer Council over breaches of the access agreement."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Fuite de données NID intelligentes du Bangladesh via Telegram",
+      "summary": "Un robot Telegram fournissait à la demande les noms, photos, noms des parents, numéros de téléphone et adresses d'électeurs bangladais à partir d'un numéro NID à 10 chiffres, divulgués via l'une des 174 organisations ayant accès au serveur d'identité nationale de la Commission électorale.",
+      "body": "En **octobre 2023**, quelques mois seulement après qu'un site gouvernemental eut laissé fuiter les dossiers de 50 millions de Bangladais, les données d'identité des citoyens réapparaissaient sous une forme encore plus instrumentalisée : un **robot Telegram** qui renvoyait à la demande le profil complet d'une personne. N'importe qui pouvait lui fournir un **numéro d'identité nationale intelligente (NID) à 10 chiffres** et recevoir en retour noms, noms des parents, sexe, numéro de téléphone, adresse et photographie.\n\n## Ce qui s'est passé\n\nDu **3 au 5 octobre 2023**, des journalistes bangladais ont confirmé qu'un canal Telegram faisait fonctionner un robot automatisé connecté à une copie des données NID. Le robot exposait les dossiers des citoyens détenteurs de la carte **NID intelligente** du Bangladesh. La base nationale NID couvre environ **12 crore (120 millions) d'électeurs**, dont environ **5,5 crore (55 millions)** détiennent une carte intelligente — la population dont les dossiers étaient récupérables via le canal.\n\nLe NID Wing de la Commission électorale exploite le serveur central, mais l'accès est partagé avec **174 organisations partenaires** — banques, opérateurs télécoms, ministères et agences —, chacune constituant un point de fuite potentiel. Les responsables ont conclu que les données avaient fuité via l'un de ces partenaires plutôt que depuis le serveur central lui-même.\n\n## Conséquences\n\n- Les dossiers de jusqu'à **55 millions** de détenteurs de NID intelligente étaient interrogeables via le robot Telegram.\n- Comme le robot fonctionnait à partir du numéro NID immuable, la fuite permettait une **usurpation ciblée, l'échange de carte SIM et la fraude financière** à grande échelle.\n- L'incident s'ajoutait à l'exposition du registre de juin-juillet 2023, ancrant l'idée que les données d'identité du Bangladesh étaient de fait publiques.\n\n## Réponse officielle\n\n**Mohammad Ashraf Hussain**, responsable des systèmes au NID Wing de la Commission, a déclaré avoir eu connaissance du canal Telegram mais ignorer qui en était à l'origine. Le directeur général du NID Wing a d'abord affirmé ne pas être au courant et a soutenu que « le serveur NID est sûr ». La Commission a ouvert une enquête et, en décembre 2023, a déclaré avoir trouvé des **preuves initiales** impliquant plusieurs institutions disposant d'un accès NID, dont la plateforme de paiement mobile d'une banque publique, une autorité portuaire et des directions gouvernementales. En **décembre 2024**, la Commission a résilié son contrat de vérification de données d'enregistrement avec le **Bangladesh Computer Council** pour violation de l'accord d'accès.\n\n## Pourquoi c'est important\n\nLa fuite Telegram a démontré le défaut central des systèmes d'identité nationale centralisés : la sécurité des données de 120 millions de citoyens n'est aussi solide que la **plus faible des 174 organisations connectées**. Une fois qu'un numéro NID fuite, il ne peut pas être réémis comme un mot de passe. L'épisode a intensifié les appels au Bangladesh en faveur d'une loi contraignante de protection des données, d'une journalisation granulaire des accès et d'une véritable responsabilisation des tiers à qui sont confiés les dossiers d'identité de la population.",
+      "timeline": [
+        {
+          "date": "2023-10-03",
+          "event": "Un robot Telegram est observé renvoyant des dossiers complets de citoyens lorsqu'on lui fournit un numéro NID intelligent à 10 chiffres."
+        },
+        {
+          "date": "2023-10-05",
+          "event": "The Daily Star et Prothom Alo rapportent que les données d'environ 5,5 crore (55 millions) de détenteurs de NID intelligente sont accessibles via le canal Telegram."
+        },
+        {
+          "date": "2023-10-05",
+          "event": "Les responsables de la Commission électorale reconnaissent le problème mais affirment que le serveur NID lui-même est sûr ; la fuite est attribuée à une organisation partenaire."
+        },
+        {
+          "date": "2023-12",
+          "event": "L'enquête de la Commission identifie des preuves initiales de fuites de données NID contre plusieurs institutions publiques et privées disposant d'un accès au serveur."
+        },
+        {
+          "date": "2024-12-20",
+          "event": "La Commission électorale résilie son contrat de vérification de données avec le Bangladesh Computer Council pour violation de l'accord d'accès."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2023-10-05T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:11.755Z",
+  "updatedAt": "2026-11-30T20:59:15.848Z"
 }

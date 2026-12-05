@@ -1,155 +1,109 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2021-03852",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2021-03852",
   "state": "published",
-  "lang": "en",
-  "title": "Chile's Financial Market Commission: Exchange email server compromised with web shells",
-  "summary": "Chile's financial regulator, the Comisión para el Mercado Financiero (CMF), said on 14 March 2021 that it had been hit on 12 March by a cybersecurity incident caused by vulnerabilities in its Microsoft Exchange email platform, and that early detection allowed it to contain the incident. It said its analysis had ruled out ransomware and that the incident appeared limited to Exchange. It published indicators of compromise from the server, including two China Chopper web shells and a credential-dumping batch file, ten days after Microsoft had released fixes for the ProxyLogon flaws.",
-  "dates": {
-    "disclosed": "2021-03-14",
-    "occurred": "2021-03-12",
-    "confirmed": "2021-03-14",
-    "published": "2026-12-02T18:45:47.296Z",
-    "updated": "2026-12-02T18:45:47.296Z"
+  "indexable": true,
+  "source": {
+    "key": "id:2021-03-14-comision-para-el-mercado-financiero",
+    "hash": "e30fcbf90b683aa0967cb6b056253e534566e6c8d914acd0122002a01f293906"
   },
-  "claim": null,
+  "eventKey": "proxylogon-2021",
+  "disclosedOn": "2021-03-14",
+  "occurredOn": "2021-03-12",
+  "confirmedOn": "2021-03-14",
   "classification": {
+    "confidence": "confirmed",
     "vector": "vulnerability-exploit",
-    "impact": "unknown",
-    "motive": "unknown",
     "causes": [
       "ICE-201"
-    ],
-    "confidence": "confirmed",
-    "actorType": "unknown",
-    "responseStatus": "unknown"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.4,
-    "base": 1.4,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 1.4,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "SEC",
-        "severity": 2
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "O",
-      "SP": "C"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:N/PS:0/OB:L/OS:2/SB:N/SS:0/H:O-SEC2/AS:C/AC:O/SP:C"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "CL"
+  ],
+  "rated": "PB:N/PS:0/OB:L/OS:2/SB:N/SS:0/H:O-SEC2",
   "victim": {
-    "id": "ORG-48214",
-    "name": "Comisión para el Mercado Financiero",
-    "slug": "comision-para-el-mercado-financiero",
-    "sectors": [
-      "public-administration"
-    ],
-    "naics": [
-      "92"
-    ],
-    "countries": [
-      "CL"
-    ],
-    "sameEvent": [
-      "INC-2021-00030",
-      "INC-2021-03850",
-      "INC-2021-03851"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "name": "Comisión para el Mercado Financiero"
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [
+  "parties": [
     {
-      "name": "Microsoft Exchange Server",
-      "slug": "microsoft-exchange-server"
+      "role": "victim",
+      "ref": "ORG-48214",
+      "name": "Comisión para el Mercado Financiero"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/microsoft-exchange-server",
+      "name": "Microsoft Exchange Server"
     }
   ],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [
-      "INC-2021-00030"
-    ],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [
-    "CVE-2021-26855",
-    "CVE-2021-26857",
-    "CVE-2021-26858",
-    "CVE-2021-27065"
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2021-00030",
+      "source": "https://www.bleepingcomputer.com/news/security/chiles-bank-regulator-shares-iocs-after-microsoft-exchange-hack/",
+      "createdAt": "2026-12-02T18:45:47.300Z"
+    }
   ],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "cves": [
     {
-      "date": "2021-03-02",
-      "event": "Microsoft releases fixes for the ProxyLogon vulnerabilities."
+      "id": "CVE-2021-26855"
     },
     {
-      "date": "2021-03-12",
-      "event": "The CMF is hit through its Exchange email platform."
+      "id": "CVE-2021-26857"
     },
     {
-      "date": "2021-03-14",
-      "event": "The CMF discloses the incident."
+      "id": "CVE-2021-26858"
+    },
+    {
+      "id": "CVE-2021-27065"
     }
   ],
   "references": [
     "http://www.cmfchile.cl/portal/principal/623/w4-article-47227.html",
     "https://www.bleepingcomputer.com/news/security/chiles-bank-regulator-shares-iocs-after-microsoft-exchange-hack/"
   ],
-  "crosswalk": {},
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Chile's Financial Market Commission: Exchange email server compromised with web shells",
+      "summary": "Chile's financial regulator, the Comisión para el Mercado Financiero (CMF), said on 14 March 2021 that it had been hit on 12 March by a cybersecurity incident caused by vulnerabilities in its Microsoft Exchange email platform, and that early detection allowed it to contain the incident. It said its analysis had ruled out ransomware and that the incident appeared limited to Exchange. It published indicators of compromise from the server, including two China Chopper web shells and a credential-dumping batch file, ten days after Microsoft had released fixes for the ProxyLogon flaws.",
+      "timeline": [
+        {
+          "date": "2021-03-02",
+          "event": "Microsoft releases fixes for the ProxyLogon vulnerabilities."
+        },
+        {
+          "date": "2021-03-12",
+          "event": "The CMF is hit through its Exchange email platform."
+        },
+        {
+          "date": "2021-03-14",
+          "event": "The CMF discloses the incident."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Commission chilienne des marchés financiers : son serveur de messagerie Exchange compromis par des web shells",
+      "summary": "Le régulateur financier chilien, la Comisión para el Mercado Financiero (CMF), a annoncé le 14 mars 2021 avoir été touché le 12 mars par un incident de cybersécurité dû à des failles de sa plateforme de messagerie Microsoft Exchange, et qu’une détection précoce lui avait permis de le contenir. Elle a indiqué que son analyse écartait un rançongiciel et que l’incident semblait limité à Exchange. Elle a publié des indicateurs de compromission relevés sur le serveur, dont deux web shells China Chopper et un script de vol d’identifiants, dix jours après la publication par Microsoft des correctifs des failles ProxyLogon.",
+      "timeline": [
+        {
+          "date": "2021-03-02",
+          "event": "Microsoft publie les correctifs des failles ProxyLogon."
+        },
+        {
+          "date": "2021-03-12",
+          "event": "La CMF est touchée via sa plateforme de messagerie Exchange."
+        },
+        {
+          "date": "2021-03-14",
+          "event": "La CMF annonce l’incident."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-12-02T18:45:47.296Z",
+  "createdAt": "2026-12-02T18:45:47.296Z",
+  "updatedAt": "2026-12-02T18:45:47.296Z"
 }

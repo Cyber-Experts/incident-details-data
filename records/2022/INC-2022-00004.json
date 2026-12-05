@@ -1,177 +1,117 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2022-00004",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2022-00004",
   "state": "published",
-  "lang": "en",
-  "title": "WhisperGate wiper attack",
-  "summary": "On the eve of Russia's invasion, a destructive wiper disguised as ransomware corrupted master boot records and files across dozens of Ukrainian government, IT and non-profit organisations, defacing official websites and signalling the cyber dimension of the coming war.",
-  "dates": {
-    "disclosed": "2022-01-13",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2022-01-13T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:09.704Z"
+  "source": {
+    "key": "cb:whispergate-2022",
+    "hash": "b6ec3cc3ed3725f514dcc8e31486a7f39d93fda9eb1b9b6e6e91f34ccda3fb09"
   },
-  "claim": null,
+  "disclosedOn": "2022-01-13",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "destruction",
     "motive": "sabotage",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "unknown",
     "responseStatus": "resolved"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 5.7,
-    "base": 6.3,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 4.2,
-      "society": 3.6
-    },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 3
-      },
-      {
-        "party": "society",
-        "kind": "FUN",
-        "severity": 2
-      },
-      {
-        "party": "society",
-        "kind": "TRU",
-        "severity": 2
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:H/OS:3/SB:H/SS:2/H:O-FUN3+S-FUN2+S-TRU2/AS:R/AC:U"
-  },
-  "harm": {
-    "data": null,
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": "destroyed",
-    "disrupted": true,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "public-administration",
+    "information"
+  ],
+  "countries": [
+    "UA"
+  ],
+  "tags": [
+    "wiper",
+    "fake-ransomware",
+    "government",
+    "cadet-blizzard",
+    "ukraine"
+  ],
+  "rated": "PB:U/PS:U/OB:H/OS:3/SB:H/SS:2/H:O-FUN3+S-FUN2+S-TRU2",
   "victim": {
     "name": "Ukrainian government, IT and non-profit organisations",
     "kind": "group",
-    "slug": null,
-    "sectors": [
-      "public-administration",
-      "information"
-    ],
-    "naics": [
-      "92",
-      "51"
-    ],
-    "countries": [
-      "UA"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 50.4501,
+      "lng": 30.5234,
+      "city": "Kyiv, Ukraine"
+    }
   },
-  "actors": [
+  "actorNames": [
+    "DEV-0586"
+  ],
+  "parties": [
     {
-      "id": "ACT-00123",
-      "name": "DEV-0586",
-      "slug": "dev-0586",
-      "aliases": [
-        "Ruinous Ursa",
-        "Cadet Blizzard",
-        "EMBER BEAR"
-      ],
-      "externalIds": {
-        "misp": "a5f64c1a-c829-4855-903d-e0ff2098b2d7",
-        "malpedia": "DEV-0586"
-      }
+      "role": "actor",
+      "ref": "ACT-00123",
+      "name": "DEV-0586"
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "whispergate-2022"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2022-01-13",
-      "event": "Microsoft first observes the WhisperGate wiper deployed against Ukrainian organisations."
-    },
-    {
-      "date": "2022-01-13",
-      "event": "Around 70 Ukrainian government websites, including the Cabinet of Ministers, Foreign Ministry and Diia portal, are defaced or taken offline."
-    },
-    {
-      "date": "2022-01-15",
-      "event": "Microsoft publicly discloses the destructive malware, tracking the actor as DEV-0586."
-    },
-    {
-      "date": "2022-02-24",
-      "event": "Russia launches its full-scale invasion of Ukraine; WhisperGate is retrospectively seen as a precursor strike."
-    },
-    {
-      "date": "2023-06-14",
-      "event": "The U.S. Department of Justice indicts GRU officers and links WhisperGate to GRU Unit 29155."
-    }
-  ],
   "references": [
     "https://www.recordedfuture.com/research/whispergate-malware-corrupts-computers-ukraine",
     "https://www.securityweek.com/microsoft-uncovers-destructive-malware-used-ukraine-cyberattacks/",
     "https://www.helpnetsecurity.com/2022/01/17/ukraine-wiper-malware/",
     "https://www.cfr.org/cyber-operations/targeting-of-ukrainian-government-and-information-technology-it-sector-systems-with-whispergate-malware"
   ],
-  "crosswalk": {
-    "cyberbreaches": "whispergate-2022"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "integrity"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Grudge"
+  "texts": {
+    "en": {
+      "title": "WhisperGate wiper attack",
+      "summary": "On the eve of Russia's invasion, a destructive wiper disguised as ransomware corrupted master boot records and files across dozens of Ukrainian government, IT and non-profit organisations, defacing official websites and signalling the cyber dimension of the coming war.",
+      "body": "On **13 January 2022**, six weeks before Russia's full-scale invasion, a destructive malware called **WhisperGate** struck dozens of **Ukrainian government, IT and non-profit organisations**. Disguised as ransomware but built only to destroy, it became one of the opening cyber salvos of the war.\n\n## What happened\n\nWhisperGate was a **multi-stage master-boot-record (MBR) wiper**. The first stage **overwrote the MBR** of infected machines with a fake ransom note demanding $10,000 in Bitcoin — but the malware had **no recovery mechanism**, making the \"ransom\" a deception. Later stages, staged from a **Discord CDN link**, downloaded a file-corrupter that searched for **191 file extensions** and overwrote their contents with fixed data, rendering documents and systems unrecoverable.\n\nIn parallel, attackers **defaced around 70 Ukrainian government websites**, including those of the **Cabinet of Ministers, the Ministry of Foreign Affairs, the State Treasury and the Diia e-government portal**, posting threatening messages telling Ukrainians to \"be afraid and expect the worst.\"\n\n## Impact\n\n- Dozens of Ukrainian organisations across **government, IT and non-profit sectors** had systems wiped or corrupted.\n- Around **70 government websites** were defaced or knocked offline in the coordinated operation.\n- Because WhisperGate masqueraded as ransomware, initial triage risked misclassifying it; in reality recovery required **full rebuilds from backup**, not decryption.\n\n## Attribution\n\nMicrosoft initially tracked the operation as **DEV-0586**, later named **Cadet Blizzard**. In **June 2023**, the U.S. Department of Justice **indicted Russian GRU officers** (linked to **Unit 29155**) and civilian co-conspirators for the WhisperGate campaign, formally attributing it to Russian military intelligence. The operation was distinct from — though contemporaneous with — Sandworm's activity, reflecting multiple GRU units operating against Ukraine.\n\n## Why it matters\n\nWhisperGate established the **wiper-masquerading-as-ransomware** playbook that would recur throughout the 2022 invasion, including the **HermeticWiper** and **IsaacWiper** strikes days before tanks crossed the border. It demonstrated that **fake-ransomware framing** could sow confusion and delay attribution while inflicting pure destruction. As an early warning of state-grade destructive malware, it prompted **CISA's \"Shields Up\"** guidance and a global re-examination of wiper resilience, backup integrity and incident-response assumptions for organisations far beyond Ukraine.",
+      "timeline": [
+        {
+          "date": "2022-01-13",
+          "event": "Microsoft first observes the WhisperGate wiper deployed against Ukrainian organisations."
+        },
+        {
+          "date": "2022-01-13",
+          "event": "Around 70 Ukrainian government websites, including the Cabinet of Ministers, Foreign Ministry and Diia portal, are defaced or taken offline."
+        },
+        {
+          "date": "2022-01-15",
+          "event": "Microsoft publicly discloses the destructive malware, tracking the actor as DEV-0586."
+        },
+        {
+          "date": "2022-02-24",
+          "event": "Russia launches its full-scale invasion of Ukraine; WhisperGate is retrospectively seen as a precursor strike."
+        },
+        {
+          "date": "2023-06-14",
+          "event": "The U.S. Department of Justice indicts GRU officers and links WhisperGate to GRU Unit 29155."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Attaque par effaceur WhisperGate",
+      "summary": "À la veille de l'invasion russe, un effaceur destructeur déguisé en rançongiciel a corrompu des secteurs d'amorçage maîtres et des fichiers dans des dizaines d'organisations gouvernementales, informatiques et associatives ukrainiennes, défigurant des sites officiels et annonçant la dimension cyber de la guerre à venir.",
+      "body": "Le **13 janvier 2022**, six semaines avant l'invasion à grande échelle de la Russie, un logiciel malveillant destructeur appelé **WhisperGate** a frappé des dizaines d'**organisations gouvernementales, informatiques et associatives ukrainiennes**. Déguisé en rançongiciel mais conçu uniquement pour détruire, il est devenu l'une des premières salves cyber de la guerre.\n\n## Ce qui s'est passé\n\nWhisperGate était un **effaceur du secteur d'amorçage maître (MBR) en plusieurs étapes**. La première étape **écrasait le MBR** des machines infectées avec une fausse note de rançon réclamant 10 000 $ en Bitcoin — mais le logiciel malveillant n'avait **aucun mécanisme de récupération**, faisant de la « rançon » une supercherie. Les étapes ultérieures, déployées depuis un **lien CDN de Discord**, téléchargeaient un corrupteur de fichiers qui recherchait **191 extensions de fichiers** et en écrasait le contenu avec des données fixes, rendant documents et systèmes irrécupérables.\n\nEn parallèle, les attaquants ont **défiguré environ 70 sites web gouvernementaux ukrainiens**, dont ceux du **Cabinet des ministres, du ministère des Affaires étrangères, du Trésor public et du portail d'administration en ligne Diia**, affichant des messages menaçants enjoignant aux Ukrainiens d'« avoir peur et de s'attendre au pire ».\n\n## Impact\n\n- Des dizaines d'organisations ukrainiennes des secteurs **gouvernemental, informatique et associatif** ont vu leurs systèmes effacés ou corrompus.\n- Environ **70 sites web gouvernementaux** ont été défigurés ou mis hors ligne dans l'opération coordonnée.\n- Comme WhisperGate se faisait passer pour un rançongiciel, le triage initial risquait de le mal classer ; en réalité, la reprise nécessitait des **reconstructions complètes à partir de sauvegardes**, et non un déchiffrement.\n\n## Attribution\n\nMicrosoft a d'abord suivi l'opération sous le nom de **DEV-0586**, plus tard nommée **Cadet Blizzard**. En **juin 2023**, le ministère américain de la Justice a **inculpé des officiers du GRU russe** (liés à l'**unité 29155**) et des civils complices pour la campagne WhisperGate, l'attribuant formellement au renseignement militaire russe. L'opération était distincte de — bien que contemporaine de — l'activité de Sandworm, reflétant plusieurs unités du GRU opérant contre l'Ukraine.\n\n## Pourquoi c'est important\n\nWhisperGate a établi le scénario de l'**effaceur déguisé en rançongiciel** qui se reproduirait tout au long de l'invasion de 2022, notamment avec les frappes **HermeticWiper** et **IsaacWiper** quelques jours avant le franchissement de la frontière par les chars. Il a démontré que le **cadrage en faux rançongiciel** pouvait semer la confusion et retarder l'attribution tout en infligeant une destruction pure. En tant qu'avertissement précoce de logiciels malveillants destructeurs de niveau étatique, il a déclenché les recommandations **« Shields Up » de la CISA** et un réexamen mondial de la résilience face aux effaceurs, de l'intégrité des sauvegardes et des hypothèses de réponse aux incidents pour des organisations bien au-delà de l'Ukraine.",
+      "timeline": [
+        {
+          "date": "2022-01-13",
+          "event": "Microsoft observe pour la première fois l'effaceur WhisperGate déployé contre des organisations ukrainiennes."
+        },
+        {
+          "date": "2022-01-13",
+          "event": "Environ 70 sites web gouvernementaux ukrainiens, dont le Cabinet des ministres, le ministère des Affaires étrangères et le portail Diia, sont défigurés ou mis hors ligne."
+        },
+        {
+          "date": "2022-01-15",
+          "event": "Microsoft divulgue publiquement le logiciel malveillant destructeur, suivant l'acteur sous le nom de DEV-0586."
+        },
+        {
+          "date": "2022-02-24",
+          "event": "La Russie lance son invasion à grande échelle de l'Ukraine ; WhisperGate est rétrospectivement perçu comme une frappe annonciatrice."
+        },
+        {
+          "date": "2023-06-14",
+          "event": "Le ministère américain de la Justice inculpe des officiers du GRU et relie WhisperGate à l'unité 29155 du GRU."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2022-01-13T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:08.397Z",
+  "updatedAt": "2026-11-30T20:59:09.704Z"
 }

@@ -1,186 +1,145 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2025-01547",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2025-01547",
   "state": "published",
-  "lang": "en",
-  "title": "Cl0p Oracle E-Business Suite extortion wave",
-  "summary": "An extortion actor using the Cl0p brand exploited a zero-day in Oracle E-Business Suite (CVE-2025-61882) to steal data from customers' ERP environments, then sent mass extortion emails to executives from late September 2025.",
-  "dates": {
-    "disclosed": "2025-10-02",
-    "occurred": "2025-07-10",
-    "confirmed": null,
-    "published": "2025-10-02T12:00:00.000Z",
-    "updated": "2026-12-02T16:11:57.748Z"
+  "source": {
+    "key": "cb:clop-oracle-e-business-suite-2026-08-13",
+    "hash": "422304a9e19879d06609a576678092d9044c638b21d7784e1ca584af912a15d3"
   },
-  "claim": null,
+  "eventKey": "chain:clop-oracle-e-business-suite-2026-08-13",
+  "disclosedOn": "2025-10-02",
+  "occurredOn": "2025-07-10",
   "classification": {
-    "vector": "zero-day",
-    "impact": "unknown",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "vector": "zero-day",
     "responseStatus": "ongoing"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.3,
-    "base": 1.4,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 0.9,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U",
-      "SP": "O"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:1/OB:M/OS:1/SB:U/SS:U/H:P-PRI1/AS:R/AC:U/SP:O"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "manufacturing",
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "extortion",
+    "cl0p",
+    "oracle",
+    "e-business-suite",
+    "zero-day",
+    "data-theft"
+  ],
   "victim": {
     "name": "Oracle E-Business Suite customers",
-    "kind": "group",
-    "slug": null,
-    "sectors": [
-      "manufacturing",
-      "information"
-    ],
-    "naics": [
-      "31-33",
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "sameEvent": [
-      "INC-2025-01580",
-      "INC-2026-00644"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "kind": "group"
   },
-  "actors": [
-    {
-      "id": "ACT-00070",
-      "name": "Clop",
-      "slug": "clop",
-      "aliases": [
-        "Cl0p"
-      ]
-    }
+  "actorNames": [
+    "Clop"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [
+  "parties": [
     {
+      "role": "actor",
+      "ref": "ACT-00070",
+      "name": "Clop"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/oracle-e-business-suite",
       "name": "Oracle E-Business Suite",
-      "slug": "oracle-e-business-suite"
-    }
-  ],
-  "campaigns": [
+      "enriched": true
+    },
     {
-      "name": "Cl0p mass-exploitation campaign",
-      "slug": "cl0p-mass-exploitation-campaign"
+      "role": "campaign",
+      "ref": "campaign/cl0p-mass-exploitation-campaign",
+      "name": "Cl0p mass-exploitation campaign"
     }
   ],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": "origin",
-    "origins": [],
-    "downstream": [
-      "INC-2026-00644",
-      "INC-2025-01580"
-    ],
-    "downstreamTotal": 2,
-    "affected": []
+  "cves": [
+    {
+      "id": "CVE-2025-61882"
+    }
+  ],
+  "crosswalk": {
+    "cyberbreaches": "clop-oracle-e-business-suite-2026-08-13"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [
-    "CVE-2025-61882"
-  ],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2025-07-10",
-      "event": "Google Threat Intelligence Group observes the earliest suspicious activity against Oracle E-Business Suite servers linked to the campaign."
-    },
-    {
-      "date": "2025-08-09",
-      "event": "Earliest confirmed exploitation of the Oracle EBS zero-day later tracked as CVE-2025-61882."
-    },
-    {
-      "date": "2025-09-29",
-      "event": "A high-volume extortion email campaign begins, sent to executives at Oracle EBS customer organisations and claiming Cl0p affiliation."
-    },
-    {
-      "date": "2025-10-02",
-      "event": "Oracle confirms it is investigating the extortion emails; Google and Mandiant publicly report the campaign."
-    },
-    {
-      "date": "2025-10-04",
-      "event": "Oracle releases an emergency patch for CVE-2025-61882."
-    },
-    {
-      "date": "2025-10-09",
-      "event": "Google Threat Intelligence Group publishes its analysis of the zero-day exploitation and post-exploitation tooling."
-    },
-    {
-      "date": "2025-10-11",
-      "event": "Oracle patches a further E-Business Suite flaw, CVE-2025-61884."
-    }
-  ],
   "references": [
     "https://www.cybersecuritydive.com/news/oracle-investigating-extortion-emails-e-business-suite-customers/801932/",
     "https://www.bankinfosecurity.com/extortionists-claim-mass-oracle-e-business-suite-data-theft-a-29620",
     "https://cloud.google.com/blog/topics/threat-intelligence/oracle-ebusiness-suite-zero-day-exploitation",
     "https://www.computerweekly.com/news/366632397/Oracle-patches-E-Business-suite-targeted-by-Cl0p-ransomware"
   ],
-  "crosswalk": {
-    "cyberbreaches": "clop-oracle-e-business-suite-2026-08-13"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Cl0p Oracle E-Business Suite extortion wave",
+      "summary": "An extortion actor using the Cl0p brand exploited a zero-day in Oracle E-Business Suite (CVE-2025-61882) to steal data from customers' ERP environments, then sent mass extortion emails to executives from late September 2025.",
+      "body": "From **29 September 2025**, executives at organisations running **Oracle E-Business Suite (EBS)**, Oracle's enterprise ERP platform for finance, HR, procurement and supply-chain functions, began receiving **extortion emails** from an actor claiming affiliation with the **Cl0p** extortion group. The emails claimed that sensitive business data had been stolen from the recipients' EBS environments and pointed to contact addresses already listed on Cl0p's data-leak site. On **2 October 2025**, Oracle confirmed it was **investigating** the messages, and Google and Mandiant publicly reported the campaign.\n\n## What happened\n\nThe campaign follows Cl0p's now-familiar model: rather than encrypting systems, the actor **quietly exfiltrates data** and then threatens to publish it unless the victim pays, an extortion built on the fear of exposure rather than operational disruption. Early reporting cited seven- and eight-figure ransom demands, including one demand of $50 million.\n\n**Google Threat Intelligence Group** linked the data theft to exploitation of a **zero-day vulnerability in Oracle E-Business Suite** tracked as **CVE-2025-61882**, a flaw allowing unauthenticated remote code execution. It observed suspicious activity as early as **10 July 2025** and confirmed zero-day exploitation from **9 August 2025**, weeks before any extortion email was sent. Oracle released an emergency patch on **4 October 2025** and fixed a further EBS flaw, **CVE-2025-61884**, on 11 October.\n\nGoogle did not formally attribute the activity to a tracked group. It noted that the post-exploitation tooling, including the in-memory Java loader **GOLDVEIN.JAVA**, resembles malware used by the suspected **FIN11** cluster, while cautioning that the Cl0p brand and leak site are not used exclusively by FIN11.\n\nLarge companies named in August 2026 alongside Cl0p, such as Shell, Philips, General Electric and Fiserv, belong to a separate operation: [Cl0p's PTC Windchill campaign](/en/incidents/ptc-windchill-cl0p-2026-07-24), which exploited CVE-2026-12569 in PTC Windchill and FlexPLM rather than Oracle EBS.\n\n## Impact\n\n- Executives at **numerous Oracle EBS customer organisations** received extortion emails; Google did not publish a victim count.\n- The stolen material came from **ERP systems of record**, which hold financial, HR, procurement and supply-chain data.\n- Organisations that patched only after the emails began may already have been compromised, given the weeks of exploitation that preceded the extortion wave.\n\n## Why it matters\n\nThe Oracle EBS wave echoes Cl0p's earlier mass-exploitation campaigns against managed file-transfer products such as MOVEit, GoAnywhere and Accellion: identify a **single widely deployed enterprise product**, exploit a zero-day at scale, and monetise through **data-theft extortion** rather than encryption. Targeting a core **ERP platform** shifts the exposure from file-transfer gateways to the systems of record that hold a company's financial, procurement and HR data. It also underlines the danger of **long-dwell zero-day exploitation**: the gap of more than two months between the first suspicious activity and the extortion emails means victims may have been compromised long before receiving any demand.",
+      "timeline": [
+        {
+          "date": "2025-07-10",
+          "event": "Google Threat Intelligence Group observes the earliest suspicious activity against Oracle E-Business Suite servers linked to the campaign."
+        },
+        {
+          "date": "2025-08-09",
+          "event": "Earliest confirmed exploitation of the Oracle EBS zero-day later tracked as CVE-2025-61882."
+        },
+        {
+          "date": "2025-09-29",
+          "event": "A high-volume extortion email campaign begins, sent to executives at Oracle EBS customer organisations and claiming Cl0p affiliation."
+        },
+        {
+          "date": "2025-10-02",
+          "event": "Oracle confirms it is investigating the extortion emails; Google and Mandiant publicly report the campaign."
+        },
+        {
+          "date": "2025-10-04",
+          "event": "Oracle releases an emergency patch for CVE-2025-61882."
+        },
+        {
+          "date": "2025-10-09",
+          "event": "Google Threat Intelligence Group publishes its analysis of the zero-day exploitation and post-exploitation tooling."
+        },
+        {
+          "date": "2025-10-11",
+          "event": "Oracle patches a further E-Business Suite flaw, CVE-2025-61884."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Vague d'extorsion Cl0p contre Oracle E-Business Suite",
+      "summary": "Un acteur d'extorsion se réclamant de Cl0p a exploité une faille zero-day d'Oracle E-Business Suite (CVE-2025-61882) pour voler des données dans les environnements ERP de clients, puis a envoyé des e-mails d'extorsion en masse à des dirigeants à partir de fin septembre 2025.",
+      "body": "À partir du **29 septembre 2025**, des dirigeants d'organisations utilisant **Oracle E-Business Suite (EBS)**, la plateforme ERP d'entreprise d'Oracle pour les fonctions de finance, de RH, d'achats et de chaîne d'approvisionnement, ont commencé à recevoir des **e-mails d'extorsion** d'un acteur se réclamant du groupe **Cl0p**. Ces messages affirmaient que des données sensibles avaient été dérobées dans les environnements EBS des destinataires et renvoyaient vers des adresses de contact déjà présentes sur le site de fuite de Cl0p. Le **2 octobre 2025**, Oracle a confirmé **enquêter** sur ces messages, et Google et Mandiant ont rendu la campagne publique.\n\n## Ce qui s'est passé\n\nLa campagne suit le modèle désormais familier de Cl0p : plutôt que de chiffrer les systèmes, l'acteur **exfiltre discrètement les données** puis menace de les publier si la victime ne paie pas, une extorsion fondée sur la crainte de la divulgation plutôt que sur la perturbation opérationnelle. Les premiers rapports faisaient état de demandes de rançon à sept et huit chiffres, dont une de 50 millions de dollars.\n\nLe **Google Threat Intelligence Group** a relié le vol de données à l'exploitation d'une **vulnérabilité zero-day d'Oracle E-Business Suite** référencée **CVE-2025-61882**, une faille permettant l'exécution de code à distance sans authentification. Il a observé une activité suspecte dès le **10 juillet 2025** et confirmé une exploitation zero-day à partir du **9 août 2025**, plusieurs semaines avant l'envoi du moindre e-mail d'extorsion. Oracle a publié un correctif d'urgence le **4 octobre 2025** et corrigé une autre faille d'EBS, **CVE-2025-61884**, le 11 octobre.\n\nGoogle n'a pas formellement attribué l'activité à un groupe suivi. Il a relevé que les outils de post-exploitation, dont le chargeur Java en mémoire **GOLDVEIN.JAVA**, ressemblent à des logiciels malveillants employés par le groupe présumé **FIN11**, tout en précisant que la marque Cl0p et son site de fuite ne sont pas utilisés exclusivement par FIN11.\n\nLes grandes entreprises citées en août 2026 en lien avec Cl0p, comme Shell, Philips, General Electric et Fiserv, relèvent d'une opération distincte : [la campagne de Cl0p contre PTC Windchill](/fr/incidents/ptc-windchill-cl0p-2026-07-24), qui exploitait CVE-2026-12569 dans PTC Windchill et FlexPLM et non Oracle EBS.\n\n## Impact\n\n- Des dirigeants de **nombreuses organisations clientes d'Oracle EBS** ont reçu des e-mails d'extorsion ; Google n'a pas publié de nombre de victimes.\n- Les données dérobées proviennent de **systèmes ERP de référence**, qui hébergent les données financières, RH, d'achats et de chaîne d'approvisionnement.\n- Les organisations qui n'ont appliqué le correctif qu'après le début des e-mails ont pu être compromises auparavant, compte tenu des semaines d'exploitation qui ont précédé la vague d'extorsion.\n\n## Pourquoi c'est important\n\nLa vague Oracle EBS fait écho aux précédentes campagnes d'exploitation de masse de Cl0p contre les produits de transfert de fichiers managés tels que MOVEit, GoAnywhere et Accellion : repérer un **produit d'entreprise largement déployé**, exploiter une zero-day à grande échelle et monétiser par l'**extorsion sur vol de données** plutôt que par le chiffrement. Cibler une **plateforme ERP** centrale déplace l'exposition des passerelles de transfert de fichiers vers les systèmes de référence qui hébergent les données financières, d'achats et RH d'une entreprise. Elle souligne aussi le danger de l'**exploitation zero-day à longue latence** : plus de deux mois séparent la première activité suspecte des e-mails d'extorsion, si bien que des victimes ont pu être compromises bien avant de recevoir la moindre demande.",
+      "timeline": [
+        {
+          "date": "2025-07-10",
+          "event": "Le Google Threat Intelligence Group observe la première activité suspecte liée à la campagne contre des serveurs Oracle E-Business Suite."
+        },
+        {
+          "date": "2025-08-09",
+          "event": "Première exploitation confirmée de la faille zero-day d'Oracle EBS, référencée ensuite CVE-2025-61882."
+        },
+        {
+          "date": "2025-09-29",
+          "event": "Début d'une campagne massive d'e-mails d'extorsion visant des dirigeants d'organisations clientes d'Oracle EBS et se réclamant de Cl0p."
+        },
+        {
+          "date": "2025-10-02",
+          "event": "Oracle confirme enquêter sur les e-mails d'extorsion ; Google et Mandiant rendent la campagne publique."
+        },
+        {
+          "date": "2025-10-04",
+          "event": "Oracle publie un correctif d'urgence pour CVE-2025-61882."
+        },
+        {
+          "date": "2025-10-09",
+          "event": "Le Google Threat Intelligence Group publie son analyse de l'exploitation zero-day et des outils de post-exploitation."
+        },
+        {
+          "date": "2025-10-11",
+          "event": "Oracle corrige une autre faille d'E-Business Suite, CVE-2025-61884."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2025-10-02T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:59.203Z",
+  "updatedAt": "2026-12-02T16:11:57.748Z"
 }

@@ -1,164 +1,132 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2017-00054",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2017-00054",
   "state": "published",
-  "lang": "en",
-  "title": "Far Eastern International Bank SWIFT heist",
-  "summary": "North Korea's Lazarus Group used custom malware to commandeer Far Eastern International Bank's SWIFT terminal and wire roughly $60 million to accounts in the U.S., Cambodia, and Sri Lanka, deploying Hermes ransomware as a diversion.",
-  "dates": {
-    "disclosed": "2017-10-06",
-    "occurred": "2017-10-03",
-    "confirmed": null,
-    "published": "2017-10-06T12:00:00.000Z",
-    "updated": "2026-11-28T10:30:31.485Z"
+  "source": {
+    "key": "cb:feib-2017",
+    "hash": "5634a81a42bfd07a7884b020b5ca413f8d8fbb17e24bbdeca3ef8405d3fdf124"
   },
-  "claim": null,
+  "disclosedOn": "2017-10-06",
+  "occurredOn": "2017-10-03",
   "classification": {
-    "vector": "malware",
-    "impact": "financial-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "impact": "financial-theft",
+    "vector": "malware",
     "responseStatus": "resolved"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 0.5,
-    "base": 0.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U",
-      "CO": "5"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:L/OS:U/SB:U/SS:U/AS:R/AC:U/CO:5"
-  },
-  "harm": {
-    "data": null,
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "TW"
+  ],
+  "tags": [
+    "malware",
+    "swift",
+    "lazarus-group",
+    "north-korea",
+    "banking-heist",
+    "hermes-ransomware"
+  ],
+  "figures": {
+    "lossUsd": 500000
   },
   "victim": {
-    "id": "ORG-00393",
     "name": "Far Eastern International Bank",
-    "slug": "far-eastern-international-bank",
-    "sectors": [
-      "finance"
-    ],
-    "naics": [
-      "52"
-    ],
-    "countries": [
-      "TW"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 25.0421,
+      "lng": 121.5654,
+      "city": "Taipei, Taiwan"
+    }
   },
-  "actors": [
+  "actorNames": [
+    "Lazarus Group"
+  ],
+  "parties": [
     {
-      "id": "ACT-00022",
-      "name": "Lazarus Group",
-      "slug": "lazarus-group",
-      "aliases": [
-        "APT38",
-        "Hidden Cobra",
-        "Zinc",
-        "TraderTraitor",
-        "Stardust Chollima"
-      ],
-      "externalIds": {
-        "mitre": "G0082"
-      }
+      "role": "victim",
+      "ref": "ORG-00393",
+      "name": "Far Eastern International Bank"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00022",
+      "name": "Lazarus Group"
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "feib-2017"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": 500000,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2017-10-03",
-      "event": "Lazarus operators activate custom malware on FEIB systems and begin issuing fraudulent SWIFT transfer instructions."
-    },
-    {
-      "date": "2017-10-06",
-      "event": "Roughly $60 million is wired to beneficiary accounts in the United States, Cambodia, and Sri Lanka; Hermes ransomware is deployed on bank machines as a diversion."
-    },
-    {
-      "date": "2017-10-06",
-      "event": "FEIB staff notice the anomalous transactions and alert correspondent banks and SWIFT to begin clawing back funds."
-    },
-    {
-      "date": "2017-10-10",
-      "event": "The bank reports that all but about $500,000 of the stolen funds has been recovered."
-    },
-    {
-      "date": "2017-10-11",
-      "event": "Two suspects are arrested in Sri Lanka, including the head of state-run Litro Gas, after $1.1 million is traced to a personal account."
-    },
-    {
-      "date": "2017-10-16",
-      "event": "BAE Systems researchers publicly link the toolset and ransomware diversion to North Korea's Lazarus Group."
-    }
-  ],
   "references": [
     "https://www.theregister.com/2017/10/11/hackers_swift_taiwan/",
     "https://baesystemsai.blogspot.com/2017/10/taiwan-heist-lazarus-tools.html",
     "https://www.securityweek.com/taiwan-bank-heist-linked-north-korean-hackers/",
     "https://www.bankinfosecurity.com/report-malware-wielding-hackers-hit-taiwanese-bank-a-10368"
   ],
-  "crosswalk": {
-    "cyberbreaches": "feib-2017"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "integrity"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Far Eastern International Bank SWIFT heist",
+      "summary": "North Korea's Lazarus Group used custom malware to commandeer Far Eastern International Bank's SWIFT terminal and wire roughly $60 million to accounts in the U.S., Cambodia, and Sri Lanka, deploying Hermes ransomware as a diversion.",
+      "body": "In **October 2017**, Taiwan's **Far Eastern International Bank (FEIB)** became the latest victim in North Korea's campaign to plunder the global financial system. Attackers later linked to the **Lazarus Group** planted custom malware inside the bank, hijacked its connection to the **SWIFT** interbank messaging network, and pushed through fraudulent transfers totalling roughly **$60 million** before staff noticed.\n\n## What happened\n\nThe intruders deployed malware described by FEIB as \"of a type never seen before\" across the bank's computers and servers. The toolset harvested the credentials needed to commandeer the bank's SWIFT terminal — the endpoint that authorises international wire transfers. With control of that terminal, the operators issued instructions moving funds to beneficiary accounts in the **United States, Cambodia, and Sri Lanka**.\n\nCrucially, the **SWIFT network itself was not compromised**. As in the 2016 Bangladesh Bank heist, the breach occurred at the bank's own endpoint, where attackers abused legitimate access rather than breaking SWIFT's cryptography.\n\nTo slow the bank's response, the attackers detonated **Hermes ransomware** across FEIB machines. BAE Systems assessed that the encryption was not a money-making scheme but **a distraction or cover-up** to occupy the security team while the heist completed.\n\n## Impact\n\n- Approximately **$60 million** in fraudulent transfers were initiated.\n- Thanks to rapid coordination with correspondent banks and SWIFT, **almost all of the money was clawed back** — only about **$500,000** remained unrecovered.\n- **Two suspects were arrested in Sri Lanka**, including the head of the state-run Litro Gas company, in whose personal account about $1.1 million had landed.\n\n## Attribution\n\nResearchers at **BAE Systems** tied the operation to **Lazarus**, North Korea's state-linked threat group. Samples reused an x86 variant of the `fdsvc.dll` backdoor seen in earlier Lazarus attacks in Poland and Mexico, contained Russian-transliterated commands such as \"Nachalo\" and \"vykhodit,\" and routed money through Sri Lanka and Cambodia — both previously used as Lazarus cash-out destinations. The methodology mirrored the Bangladesh Bank theft.\n\n## Why it matters\n\nFEIB demonstrated that the **SWIFT endpoint** remained a soft target two years after Bangladesh, and that **state-sponsored financial theft** had become a recurring revenue stream for a sanctioned regime. It also showcased a now-signature Lazarus tactic: pairing a wire-fraud heist with **destructive ransomware as cover**, foreshadowing the Hermes-derived Ryuk ransomware that would terrorise enterprises in the following years. The near-total recovery underscored that **speed of detection and interbank cooperation** — not perimeter defences alone — can blunt even a well-resourced nation-state heist.",
+      "timeline": [
+        {
+          "date": "2017-10-03",
+          "event": "Lazarus operators activate custom malware on FEIB systems and begin issuing fraudulent SWIFT transfer instructions."
+        },
+        {
+          "date": "2017-10-06",
+          "event": "Roughly $60 million is wired to beneficiary accounts in the United States, Cambodia, and Sri Lanka; Hermes ransomware is deployed on bank machines as a diversion."
+        },
+        {
+          "date": "2017-10-06",
+          "event": "FEIB staff notice the anomalous transactions and alert correspondent banks and SWIFT to begin clawing back funds."
+        },
+        {
+          "date": "2017-10-10",
+          "event": "The bank reports that all but about $500,000 of the stolen funds has been recovered."
+        },
+        {
+          "date": "2017-10-11",
+          "event": "Two suspects are arrested in Sri Lanka, including the head of state-run Litro Gas, after $1.1 million is traced to a personal account."
+        },
+        {
+          "date": "2017-10-16",
+          "event": "BAE Systems researchers publicly link the toolset and ransomware diversion to North Korea's Lazarus Group."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Casse SWIFT de la Far Eastern International Bank",
+      "summary": "Le groupe nord-coréen Lazarus a utilisé un logiciel malveillant sur mesure pour prendre le contrôle du terminal SWIFT de la Far Eastern International Bank et virer environ 60 millions de dollars vers des comptes aux États-Unis, au Cambodge et au Sri Lanka, en déployant le rançongiciel Hermes comme diversion.",
+      "body": "En **octobre 2017**, la **Far Eastern International Bank (FEIB)** de Taïwan est devenue la dernière victime de la campagne nord-coréenne visant à piller le système financier mondial. Des attaquants ultérieurement reliés au **groupe Lazarus** ont implanté un logiciel malveillant sur mesure au sein de la banque, détourné sa connexion au réseau de messagerie interbancaire **SWIFT** et fait passer de faux virements pour un total d'environ **60 millions de dollars** avant que le personnel ne s'en aperçoive.\n\n## Ce qui s'est passé\n\nLes intrus ont déployé un logiciel malveillant décrit par FEIB comme étant « d'un type jamais vu auparavant » sur les ordinateurs et serveurs de la banque. L'arsenal a collecté les identifiants nécessaires pour prendre le contrôle du terminal SWIFT de la banque — le point d'accès qui autorise les virements internationaux. Avec le contrôle de ce terminal, les opérateurs ont émis des instructions transférant des fonds vers des comptes bénéficiaires aux **États-Unis, au Cambodge et au Sri Lanka**.\n\nFait essentiel, le **réseau SWIFT lui-même n'a pas été compromis**. Comme lors du casse de la Bangladesh Bank en 2016, la brèche s'est produite au niveau du point d'accès de la banque elle-même, où les attaquants ont abusé d'un accès légitime plutôt que de briser la cryptographie de SWIFT.\n\nPour ralentir la réponse de la banque, les attaquants ont déclenché le **rançongiciel Hermes** sur les machines de FEIB. BAE Systems a estimé que ce chiffrement n'était pas une manœuvre lucrative mais **une diversion ou une dissimulation** destinée à occuper l'équipe de sécurité pendant que le casse s'achevait.\n\n## Impact\n\n- Environ **60 millions de dollars** de virements frauduleux ont été initiés.\n- Grâce à une coordination rapide avec les banques correspondantes et SWIFT, **la quasi-totalité de l'argent a été récupérée** — seuls environ **500 000 dollars** sont restés irrécupérables.\n- **Deux suspects ont été arrêtés au Sri Lanka**, dont le dirigeant de la société publique Litro Gas, sur le compte personnel duquel environ 1,1 million de dollars avaient atterri.\n\n## Attribution\n\nLes chercheurs de **BAE Systems** ont relié l'opération à **Lazarus**, le groupe lié à l'État nord-coréen. Les échantillons réutilisaient une variante x86 de la porte dérobée `fdsvc.dll` observée lors d'attaques antérieures de Lazarus en Pologne et au Mexique, contenaient des commandes translittérées du russe telles que « Nachalo » et « vykhodit », et acheminaient l'argent via le Sri Lanka et le Cambodge — tous deux déjà utilisés comme destinations de retrait par Lazarus. La méthodologie reflétait le vol de la Bangladesh Bank.\n\n## Pourquoi c'est important\n\nFEIB a démontré que le **point d'accès SWIFT** restait une cible vulnérable deux ans après le Bangladesh, et que le **vol financier commandité par un État** était devenu une source de revenus récurrente pour un régime sous sanctions. L'affaire a également mis en lumière une tactique désormais emblématique de Lazarus : associer un casse par fraude au virement à un **rançongiciel destructeur servant de couverture**, préfigurant le rançongiciel Ryuk, dérivé d'Hermes, qui allait terroriser les entreprises les années suivantes. La récupération quasi totale a souligné que **la rapidité de détection et la coopération interbancaire** — et non les seules défenses périmétriques — peuvent émousser même un casse étatique bien doté en moyens.",
+      "timeline": [
+        {
+          "date": "2017-10-03",
+          "event": "Les opérateurs de Lazarus activent un logiciel malveillant sur mesure sur les systèmes de FEIB et commencent à émettre de fausses instructions de virement SWIFT."
+        },
+        {
+          "date": "2017-10-06",
+          "event": "Environ 60 millions de dollars sont virés vers des comptes bénéficiaires aux États-Unis, au Cambodge et au Sri Lanka ; le rançongiciel Hermes est déployé sur les machines de la banque comme diversion."
+        },
+        {
+          "date": "2017-10-06",
+          "event": "Le personnel de FEIB remarque les transactions anormales et alerte les banques correspondantes et SWIFT pour récupérer les fonds."
+        },
+        {
+          "date": "2017-10-10",
+          "event": "La banque indique que la totalité des fonds dérobés a été récupérée, à l'exception d'environ 500 000 dollars."
+        },
+        {
+          "date": "2017-10-11",
+          "event": "Deux suspects sont arrêtés au Sri Lanka, dont le dirigeant de la société publique Litro Gas, après que 1,1 million de dollars a été retracé jusqu'à un compte personnel."
+        },
+        {
+          "date": "2017-10-16",
+          "event": "Les chercheurs de BAE Systems relient publiquement l'arsenal et la diversion par rançongiciel au groupe nord-coréen Lazarus."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2017-10-06T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:25:59.026Z",
+  "updatedAt": "2026-11-28T10:30:31.485Z"
 }

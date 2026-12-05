@@ -1,134 +1,87 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00632",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00632",
   "state": "published",
-  "lang": "en",
-  "title": "Jscrambler's official npm package trojanised to drop a Rust infostealer on install",
-  "summary": "Attackers pushed five malicious releases of the widely used jscrambler npm package under its legitimate maintainer account, each running a preinstall hook that dropped a cross-platform Rust infostealer onto developers' machines.",
-  "dates": {
-    "disclosed": "2026-07-11",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2026-07-11T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:57.200Z"
+  "source": {
+    "key": "cb:jscrambler-2026-07-11",
+    "hash": "a9e345354a29676677f1867c86aa65dca7be827601a4c4e4be482f558bba54a3"
   },
-  "claim": null,
+  "disclosedOn": "2026-07-11",
   "classification": {
-    "vector": "supply-chain",
-    "impact": "unknown",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "vector": "supply-chain",
     "responseStatus": "contained"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.3,
-    "base": 1.4,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 1.4,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "SEC",
-        "severity": 2
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:L/OS:2/SB:N/SS:0/H:O-SEC2/AS:R/AC:U"
-  },
-  "harm": {
-    "data": null,
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "PT"
+  ],
+  "tags": [
+    "supply-chain",
+    "npm",
+    "jscrambler",
+    "infostealer",
+    "open-source",
+    "portugal"
+  ],
+  "rated": "PB:U/PS:U/OB:L/OS:2/SB:N/SS:0/H:O-SEC2",
   "victim": {
-    "id": "ORG-03368",
     "name": "Jscrambler",
-    "slug": "jscrambler",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "PT"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 41.178,
+      "lng": -8.598,
+      "city": "Porto"
+    }
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "parties": [
     {
-      "date": "2026-07-11",
-      "event": "The malicious jscrambler 8.14.0 release is published to npm under the legitimate jscrambler maintainer account; Socket flags it roughly six minutes later."
-    },
-    {
-      "date": "2026-07-11",
-      "event": "Over about three hours the attacker publishes five malicious releases (8.14.0, 8.16.0, 8.17.0, 8.18.0 and 8.20.0), interleaved with clean versions the maintainers push as remediation."
+      "role": "victim",
+      "ref": "ORG-03368",
+      "name": "Jscrambler"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "jscrambler-2026-07-11"
+  },
   "references": [
     "https://thehackernews.com/2026/07/compromised-jscrambler-8140-npm-release.html",
     "https://safedep.io/jscrambler-npm-supply-chain-compromise/",
     "https://www.stepsecurity.io/blog/jscrambler-npm-package-publishes-malicious-preinstall-binary"
   ],
-  "crosswalk": {
-    "cyberbreaches": "jscrambler-2026-07-11"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Jscrambler's official npm package trojanised to drop a Rust infostealer on install",
+      "summary": "Attackers pushed five malicious releases of the widely used jscrambler npm package under its legitimate maintainer account, each running a preinstall hook that dropped a cross-platform Rust infostealer onto developers' machines.",
+      "body": "On **11 July 2026**, the official **jscrambler** npm package — maintained by the Portuguese client-side application-security firm of the same name — was **trojanised to run an infostealer on any machine that installed it**. The tampered 8.14.0 release was published straight to npm under the legitimate `jscrambler` maintainer account, bypassing the project's normal release flow and pointing to a compromised npm account or build pipeline rather than a typosquat or lookalike package.\n\nThe malicious version carried a **preinstall hook** that dropped and executed a native binary as soon as the package was installed. The package diff showed two new files under `dist/`: a small loader named `setup.js`, and a file called `intro.js` that — despite its name — was not JavaScript at all but a roughly **7.8 MB container** packing three gzip-compressed native binaries, one build each for Windows, macOS and Linux. The payload was a **Rust infostealer** that swept the developer's machine for secrets and shipped them to a drop server over TLS, targeting browser profile data from Chrome, Brave, Edge and Chromium, the Bitwarden browser extension, and Steam sessions, while installing persistence through Windows Task Scheduler and macOS LaunchAgents.\n\n## A three-hour tug-of-war\n\nThe compromise turned into a rapid back-and-forth between the attacker and the project's defenders. Socket flagged the first malicious release about **six minutes** after it went live, but over roughly **three hours** the attacker published **five** poisoned versions in total — 8.14.0, 8.16.0, 8.17.0, 8.18.0 and 8.20.0 — interleaved with clean releases that the maintainers appear to have pushed in an effort to remediate. The rapid re-publishing under a trusted account is characteristic of a live account or pipeline compromise, where whoever controlled the credentials kept racing to re-seed the malicious build faster than it could be pulled down.\n\n## Why it matters\n\nA preinstall infostealer in a security vendor's own package is a particularly acute software-supply-chain risk: the malware executes automatically during `npm install`, before any code is even run, and it targets exactly the credentials — browser-stored secrets, password-manager data and session tokens — that a compromised developer machine can turn into onward access to source repositories, cloud accounts and CI systems. Coming amid a wave of npm account takeovers in 2026, the incident is another reminder that developers should pin exact versions, disable install scripts where practical, and treat a package from a trusted maintainer as no guarantee that the account behind it has not itself been hijacked.",
+      "timeline": [
+        {
+          "date": "2026-07-11",
+          "event": "The malicious jscrambler 8.14.0 release is published to npm under the legitimate jscrambler maintainer account; Socket flags it roughly six minutes later."
+        },
+        {
+          "date": "2026-07-11",
+          "event": "Over about three hours the attacker publishes five malicious releases (8.14.0, 8.16.0, 8.17.0, 8.18.0 and 8.20.0), interleaved with clean versions the maintainers push as remediation."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Le paquet npm officiel de Jscrambler piégé pour déposer un voleur d'informations écrit en Rust dès l'installation",
+      "summary": "Des attaquants ont publié cinq versions malveillantes du paquet npm très utilisé de jscrambler sous le compte de mainteneur légitime, chacune exécutant un script de préinstallation déposant un voleur d'informations multiplateforme écrit en Rust sur les machines des développeurs.",
+      "body": "Le **11 juillet 2026**, le paquet npm officiel **jscrambler** — maintenu par la société portugaise de sécurité applicative côté client du même nom — a été **piégé pour exécuter un voleur d'informations sur toute machine où il était installé**. La version 8.14.0 falsifiée a été publiée directement sur npm sous le compte de mainteneur légitime `jscrambler`, contournant le processus de publication habituel du projet et pointant vers un compte npm ou une chaîne de compilation compromis plutôt que vers un typosquat ou un paquet sosie.\n\nLa version malveillante embarquait un **script de préinstallation** qui déposait et exécutait un binaire natif dès l'installation du paquet. Le diff du paquet révélait deux nouveaux fichiers sous `dist/` : un petit chargeur nommé `setup.js`, et un fichier appelé `intro.js` qui — malgré son nom — n'était pas du JavaScript mais un **conteneur d'environ 7,8 Mo** renfermant trois binaires natifs compressés en gzip, une compilation pour Windows, une pour macOS et une pour Linux. La charge utile était un **voleur d'informations écrit en Rust** qui passait au crible la machine du développeur à la recherche de secrets et les expédiait vers un serveur de collecte via TLS, ciblant les données de profil des navigateurs Chrome, Brave, Edge et Chromium, l'extension de navigateur Bitwarden et les sessions Steam, tout en installant une persistance via le Planificateur de tâches de Windows et les LaunchAgents de macOS.\n\n## Un bras de fer de trois heures\n\nLa compromission s'est transformée en un rapide va-et-vient entre l'attaquant et les défenseurs du projet. Socket a signalé la première version malveillante environ **six minutes** après sa mise en ligne, mais en près de **trois heures**, l'attaquant a publié **cinq** versions empoisonnées au total — 8.14.0, 8.16.0, 8.17.0, 8.18.0 et 8.20.0 — entrecoupées de versions saines que les mainteneurs semblent avoir poussées pour tenter de corriger la situation. Cette republication rapide sous un compte de confiance est caractéristique d'une compromission active d'un compte ou d'une chaîne de compilation, où celui qui contrôlait les identifiants s'efforçait de réinjecter la version malveillante plus vite qu'elle ne pouvait être retirée.\n\n## Pourquoi c'est important\n\nUn voleur d'informations en préinstallation dans le propre paquet d'un éditeur de sécurité représente un risque particulièrement aigu pour la chaîne d'approvisionnement logicielle : le maliciel s'exécute automatiquement pendant le `npm install`, avant même que le moindre code ne soit lancé, et il vise précisément les identifiants — secrets stockés dans le navigateur, données de gestionnaire de mots de passe et jetons de session — qu'une machine de développeur compromise peut transformer en accès aux dépôts de code source, aux comptes cloud et aux systèmes d'intégration continue. Survenant au cœur d'une vague de détournements de comptes npm en 2026, l'incident rappelle une fois de plus que les développeurs devraient épingler des versions exactes, désactiver les scripts d'installation lorsque c'est possible, et considérer qu'un paquet issu d'un mainteneur de confiance ne garantit en rien que le compte à son origine n'a pas lui-même été piraté.",
+      "timeline": [
+        {
+          "date": "2026-07-11",
+          "event": "La version malveillante jscrambler 8.14.0 est publiée sur npm sous le compte de mainteneur légitime de jscrambler ; Socket la signale environ six minutes plus tard."
+        },
+        {
+          "date": "2026-07-11",
+          "event": "En environ trois heures, l'attaquant publie cinq versions malveillantes (8.14.0, 8.16.0, 8.17.0, 8.18.0 et 8.20.0), entrecoupées de versions saines poussées par les mainteneurs pour remédier à l'attaque."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-07-11T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:21.266Z",
+  "updatedAt": "2026-11-30T21:00:57.200Z"
 }

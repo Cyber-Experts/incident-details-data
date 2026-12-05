@@ -1,131 +1,56 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2021-00026",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2021-00026",
   "state": "published",
-  "lang": "en",
-  "title": "Ticketcounter data breach and extortion",
-  "summary": "A Dutch e-ticketing platform left a database backup exposed on an unsecured Azure server; an attacker downloaded the data on 1.9 million people and demanded 7 bitcoin (~$337,000) not to leak it.",
-  "dates": {
-    "disclosed": "2021-02-22",
-    "occurred": "2020-08-01",
-    "confirmed": null,
-    "published": "2021-02-22T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:05.988Z"
+  "source": {
+    "key": "cb:ticketcounter-2021",
+    "hash": "c62f98ea3faccd4b653e04d1d51810d757b9d9ea78bfa805caed79820cc6f3c0"
   },
-  "claim": null,
+  "disclosedOn": "2021-02-22",
+  "occurredOn": "2020-08-01",
   "classification": {
-    "vector": "misconfiguration",
-    "impact": "exposure",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "impact": "exposure",
+    "vector": "misconfiguration",
     "responseStatus": "resolved"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.7,
-    "base": 1.9,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 1.4,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:H/PS:1/OB:L/OS:U/SB:U/SS:U/H:P-PRI1/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "exposed",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00735",
-    "name": "Ticketcounter",
-    "slug": "ticketcounter",
-    "sectors": [
-      "information",
-      "arts-entertainment"
-    ],
-    "naics": [
-      "51",
-      "71"
-    ],
-    "countries": [
-      "NL"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "sectors": [
+    "information",
+    "arts-entertainment"
+  ],
+  "countries": [
+    "NL"
+  ],
+  "tags": [
+    "misconfiguration",
+    "cloud-storage",
+    "data-breach",
+    "extortion",
+    "azure"
+  ],
+  "figures": {
     "recordsAffected": 1900000,
     "peopleAffected": 1900000,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": 337000,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "ransomDemandedUsd": 337000
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "victim": {
+    "name": "Ticketcounter",
+    "hq": {
+      "lat": 52.0907,
+      "lng": 5.1214,
+      "city": "Utrecht"
+    }
+  },
+  "parties": [
     {
-      "date": "2020-08",
-      "event": "Ticketcounter copies a production database to a Microsoft Azure server to test an anonymisation process, but fails to secure it."
-    },
-    {
-      "date": "2021-02",
-      "event": "An attacker discovers the exposed backup and downloads the full database of 1.9 million unique records."
-    },
-    {
-      "date": "2021-02-22",
-      "event": "The attacker contacts Ticketcounter and demands 7 bitcoin (~$337,000) to prevent public release of the data."
-    },
-    {
-      "date": "2021-03-02",
-      "event": "Ticketcounter publicly confirms the breach after the data is offered for sale on a hacking forum."
-    },
-    {
-      "date": "2021-03",
-      "event": "The 1.9 million email addresses and associated personal data circulate on breach forums; Have I Been Pwned ingests the dataset."
+      "role": "victim",
+      "ref": "ORG-00735",
+      "name": "Ticketcounter"
     }
   ],
+  "crosswalk": {
+    "hibp": "Ticketcounter",
+    "cyberbreaches": "ticketcounter-2021"
+  },
   "references": [
     "https://www.bleepingcomputer.com/news/security/european-e-ticketing-platform-ticketcounter-extorted-in-data-breach/",
     "https://haveibeenpwned.com/Breach/Ticketcounter",
@@ -133,21 +58,63 @@
     "https://seclists.org/dataloss/2021/q1/143",
     "https://haveibeenpwned.com/PwnedWebsites#Ticketcounter"
   ],
-  "crosswalk": {
-    "hibp": "Ticketcounter",
-    "cyberbreaches": "ticketcounter-2021"
-  },
-  "veris": {
-    "action": [
-      "error"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Ticketcounter data breach and extortion",
+      "summary": "A Dutch e-ticketing platform left a database backup exposed on an unsecured Azure server; an attacker downloaded the data on 1.9 million people and demanded 7 bitcoin (~$337,000) not to leak it.",
+      "body": "In early 2021, the Dutch e-ticketing platform **Ticketcounter** — which sells admission tickets for zoos, museums, amusement parks and other attractions across the Netherlands — disclosed a data breach affecting **1.9 million people**, followed by an extortion demand. The root cause was not a sophisticated intrusion but a **misconfigured cloud server** that left a full database backup exposed to the internet.\n\n## What happened\n\nIn **August 2020**, Ticketcounter copied a production database to a **Microsoft Azure** server in order to test an **anonymisation process** that replaces real personal data with fake values. As CEO Sjoerd Bakker later explained, after the database was copied it was **not secured properly**, leaving the backup accessible to anyone who found it.\n\nIn **February 2021**, an attacker located the exposed backup and downloaded the entire dataset. On **22 February 2021**, the attacker contacted Ticketcounter directly and demanded **7 bitcoin — roughly $337,000 at the time — not to leak the data publicly**. Ticketcounter did not pay, and the data was subsequently offered for sale on a hacking forum.\n\n## Impact\n\n- The breach exposed **1.9 million unique email addresses**. For affected individuals the records also included names, physical addresses, IP addresses, genders, dates of birth, payment histories, and in some cases **bank account numbers**.\n- The combination of identity and financial data created elevated risk of **phishing, fraud, and account-takeover** against affected customers.\n- The dataset was ingested into **Have I Been Pwned**, allowing affected users to check their exposure.\n- Although Ticketcounter refused the ransom, the public circulation of the data meant the damage to customers was effectively done.\n\n## Why it matters\n\nThe Ticketcounter breach is a clear illustration of how **cloud misconfiguration** — not advanced attacker tradecraft — drives a large share of modern data exposures. A routine engineering task (testing an anonymisation pipeline) on an unsecured Azure instance was enough to compromise nearly two million people. It reinforced several enduring lessons: production data should never be copied into test environments without strict access controls; cloud storage must default to private and be continuously audited; and **paying an extortion demand offers no guarantee** once data has already been exfiltrated. For a mid-sized platform handling sensitive payment-adjacent data, the incident also highlighted the disproportionate reputational and regulatory exposure that GDPR places on even unintentional leaks.",
+      "timeline": [
+        {
+          "date": "2020-08",
+          "event": "Ticketcounter copies a production database to a Microsoft Azure server to test an anonymisation process, but fails to secure it."
+        },
+        {
+          "date": "2021-02",
+          "event": "An attacker discovers the exposed backup and downloads the full database of 1.9 million unique records."
+        },
+        {
+          "date": "2021-02-22",
+          "event": "The attacker contacts Ticketcounter and demands 7 bitcoin (~$337,000) to prevent public release of the data."
+        },
+        {
+          "date": "2021-03-02",
+          "event": "Ticketcounter publicly confirms the breach after the data is offered for sale on a hacking forum."
+        },
+        {
+          "date": "2021-03",
+          "event": "The 1.9 million email addresses and associated personal data circulate on breach forums; Have I Been Pwned ingests the dataset."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Violation de données et extorsion de Ticketcounter",
+      "summary": "Une plateforme néerlandaise de billetterie en ligne a laissé une sauvegarde de base de données exposée sur un serveur Azure non sécurisé ; un attaquant a téléchargé les données de 1,9 million de personnes et exigé 7 bitcoins (~337 000 $) pour ne pas les divulguer.",
+      "body": "Début 2021, la plateforme néerlandaise de billetterie en ligne **Ticketcounter** — qui vend des billets d'entrée pour des zoos, musées, parcs d'attractions et autres sites partout aux Pays-Bas — a révélé une violation de données touchant **1,9 million de personnes**, suivie d'une demande d'extorsion. La cause profonde n'était pas une intrusion sophistiquée mais un **serveur cloud mal configuré** ayant laissé une sauvegarde complète de base de données exposée sur Internet.\n\n## Ce qui s'est passé\n\nEn **août 2020**, Ticketcounter a copié une base de données de production sur un serveur **Microsoft Azure** afin de tester un **processus d'anonymisation** remplaçant les données personnelles réelles par des valeurs fictives. Comme l'a expliqué plus tard le PDG Sjoerd Bakker, après la copie de la base de données, celle-ci **n'a pas été correctement sécurisée**, rendant la sauvegarde accessible à quiconque la trouvait.\n\nEn **février 2021**, un attaquant a localisé la sauvegarde exposée et a téléchargé l'intégralité du jeu de données. Le **22 février 2021**, l'attaquant a contacté directement Ticketcounter et a exigé **7 bitcoins — soit environ 337 000 $ à l'époque — pour ne pas divulguer publiquement les données**. Ticketcounter n'a pas payé, et les données ont ensuite été mises en vente sur un forum de piratage.\n\n## Impact\n\n- La violation a exposé **1,9 million d'adresses e-mail uniques**. Pour les personnes concernées, les fiches comprenaient également des noms, adresses postales, adresses IP, genres, dates de naissance, historiques de paiement et, dans certains cas, des **numéros de compte bancaire**.\n- La combinaison de données d'identité et financières créait un risque accru de **hameçonnage, de fraude et de prise de contrôle de comptes** pour les clients touchés.\n- Le jeu de données a été intégré à **Have I Been Pwned**, permettant aux utilisateurs concernés de vérifier leur exposition.\n- Bien que Ticketcounter ait refusé la rançon, la circulation publique des données signifiait que le préjudice pour les clients était de fait déjà causé.\n\n## Pourquoi c'est important\n\nLa violation de Ticketcounter illustre clairement comment une **mauvaise configuration du cloud** — et non un savoir-faire avancé d'attaquant — est à l'origine d'une grande part des fuites de données modernes. Une tâche d'ingénierie de routine (tester un pipeline d'anonymisation) sur une instance Azure non sécurisée a suffi à compromettre près de deux millions de personnes. Elle a renforcé plusieurs leçons durables : les données de production ne devraient jamais être copiées dans des environnements de test sans contrôles d'accès stricts ; le stockage cloud doit être privé par défaut et audité en continu ; et **payer une demande d'extorsion n'offre aucune garantie** une fois les données déjà exfiltrées. Pour une plateforme de taille moyenne traitant des données sensibles proches du paiement, l'incident a également mis en évidence l'exposition réglementaire et réputationnelle disproportionnée que le RGPD fait peser même sur les fuites involontaires.",
+      "timeline": [
+        {
+          "date": "2020-08",
+          "event": "Ticketcounter copie une base de données de production sur un serveur Microsoft Azure pour tester un processus d'anonymisation, mais ne la sécurise pas."
+        },
+        {
+          "date": "2021-02",
+          "event": "Un attaquant découvre la sauvegarde exposée et télécharge l'intégralité de la base de données de 1,9 million de fiches uniques."
+        },
+        {
+          "date": "2021-02-22",
+          "event": "L'attaquant contacte Ticketcounter et exige 7 bitcoins (~337 000 $) pour empêcher la divulgation publique des données."
+        },
+        {
+          "date": "2021-03-02",
+          "event": "Ticketcounter confirme publiquement la violation après que les données ont été mises en vente sur un forum de piratage."
+        },
+        {
+          "date": "2021-03",
+          "event": "Les 1,9 million d'adresses e-mail et les données personnelles associées circulent sur les forums de fuite ; Have I Been Pwned intègre le jeu de données."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2021-02-22T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:05.877Z",
+  "updatedAt": "2026-11-30T20:59:05.988Z"
 }

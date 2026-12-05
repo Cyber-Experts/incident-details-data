@@ -1,199 +1,73 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2021-00053",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2021-00053",
   "state": "published",
-  "lang": "en",
-  "title": "HSE Ireland ransomware (Conti)",
-  "summary": "Conti ransomware paralysed Ireland's Health Service Executive, forcing cancellation of outpatient appointments nationwide for weeks. Conti released the decryptor for free; recovery still cost an estimated €100M+.",
-  "dates": {
-    "disclosed": "2021-05-14",
-    "occurred": "2021-03-18",
-    "confirmed": null,
-    "published": "2021-05-14T12:00:00.000Z",
-    "updated": "2026-11-28T09:35:24.384Z"
+  "source": {
+    "key": "cb:hse-ireland-2021",
+    "hash": "fe6a081f66f8ecf993508858267f2b76f8d03da0b685c238467bd23bfe0b60cb"
   },
-  "claim": null,
+  "disclosedOn": "2021-05-14",
+  "occurredOn": "2021-03-18",
   "classification": {
-    "vector": "unknown",
+    "confidence": "confirmed",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "confirmed",
-    "actorType": "criminal",
-    "responseStatus": "contained"
+    "responseStatus": "contained",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 8.2,
-    "base": 8.2,
-    "level": "high",
-    "unscored": null,
-    "parties": {
-      "people": 4.9,
-      "organisations": 2.1,
-      "society": 5.6
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "FUN",
-        "severity": 3
-      },
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      },
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 3
-      },
-      {
-        "party": "organisations",
-        "kind": "PRO",
-        "severity": 2
-      },
-      {
-        "party": "society",
-        "kind": "FUN",
-        "severity": 3
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U",
-      "CO": "8"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:H/PS:3/OB:L/OS:3/SB:H/SS:3/H:P-FUN3+P-PRI3+O-FUN3+O-PRO2+S-FUN3/AS:C/AC:U/CO:8"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "special",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00760",
-    "name": "Health Service Executive (HSE) of Ireland",
-    "slug": "health-service-executive-hse-of-ireland",
-    "sectors": [
-      "healthcare"
-    ],
-    "naics": [
-      "62"
-    ],
-    "countries": [
-      "IE"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00100",
-      "name": "Conti",
-      "slug": "conti"
-    },
-    {
-      "id": "ACT-00101",
-      "name": "WIZARD SPIDER",
-      "slug": "wizard-spider",
-      "aliases": [
-        "TEMP.MixMaster",
-        "GOLD BLACKBURN",
-        "FIN12",
-        "Periwinkle Tempest",
-        "DEV-0193",
-        "Storm-0193",
-        "Trickbot LLC",
-        "UNC2053",
-        "Pistachio Tempest",
-        "DEV-0237",
-        "Storm-0230"
-      ],
-      "externalIds": {
-        "misp": "bdf4fe4f-af8a-495f-a719-cf175cecda1f",
-        "mitre": "G0102",
-        "malpedia": "WIZARD SPIDER"
-      }
-    }
+  "sectors": [
+    "healthcare"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "countries": [
+    "IE"
+  ],
+  "tags": [
+    "ransomware",
+    "conti",
+    "healthcare",
+    "ireland",
+    "hse",
+    "indicted"
+  ],
+  "figures": {
     "recordsAffected": 700000,
     "peopleAffected": 80000,
-    "countBasis": "stated",
     "lossUsd": 130000000,
     "ransomDemandedUsd": 20000000,
-    "ransomPaidUsd": null,
     "downtimeHours": 1440
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:H/PS:3/OB:L/OS:3/SB:H/SS:3/H:P-FUN3+P-PRI3+O-FUN3+O-PRO2+S-FUN3",
+  "victim": {
+    "name": "Health Service Executive (HSE) of Ireland",
+    "hq": {
+      "lat": 53.3367,
+      "lng": -6.2842,
+      "city": "Dublin, Ireland"
+    }
+  },
+  "actorNames": [
+    "Conti",
+    "WIZARD SPIDER"
+  ],
+  "parties": [
     {
-      "date": "2021-03-18",
-      "event": "An HSE employee opens a malicious Excel attachment in a spearphishing email. Conti initial-access broker (TA551) drops a Cobalt Strike beacon."
+      "role": "victim",
+      "ref": "ORG-00760",
+      "name": "Health Service Executive (HSE) of Ireland"
     },
     {
-      "date": "2021-03-18",
-      "event": "Eight weeks of dwell time. Conti operators harvest domain credentials, move laterally across HSE's national network (which lacked segmentation between hospitals and central administration), and stage data exfiltration."
+      "role": "actor",
+      "ref": "ACT-00100",
+      "name": "Conti"
     },
     {
-      "date": "2021-05-13",
-      "event": "Approximately 700GB of HSE data exfiltrated to attacker-controlled infrastructure."
-    },
-    {
-      "date": "2021-05-14",
-      "event": "Conti detonates ransomware across HSE servers at ~4am local time. Hospitals begin discovering encrypted systems as staff arrive for morning shifts."
-    },
-    {
-      "date": "2021-05-14",
-      "event": "HSE makes the unprecedented decision to take all IT systems offline nationwide to prevent further propagation. Outpatient appointments cancelled nationally."
-    },
-    {
-      "date": "2021-05-15",
-      "event": "Conti demands $20M ransom. Irish Taoiseach Micheál Martin publicly refuses to pay."
-    },
-    {
-      "date": "2021-05-20",
-      "event": "Conti unexpectedly releases the decryption key for free, citing 'humanitarian reasons' after the U.S. and Irish governments publicly demand it."
-    },
-    {
-      "date": "2021-05-27",
-      "event": "Conti begins selectively leaking patient records to pressure HSE despite providing the decryptor."
-    },
-    {
-      "date": "2021-12-10",
-      "event": "PwC's independent review estimates the total impact at €100M+ in direct response and recovery."
-    },
-    {
-      "date": "2023-02-09",
-      "event": "U.S./U.K. OFAC jointly sanction Vitaly Kovalev ('Stern') and six other Conti / TrickBot operators."
+      "role": "actor",
+      "ref": "ACT-00101",
+      "name": "WIZARD SPIDER"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "hse-ireland-2021"
+  },
   "references": [
     "https://www.hse.ie/eng/services/publications/conti-cyber-attack-on-the-hse-full-report.pdf",
     "https://www.bbc.com/news/world-europe-57184977",
@@ -204,21 +78,103 @@
     "https://en.wikipedia.org/wiki/Health_Service_Executive_ransomware_attack",
     "https://krebsonsecurity.com/2021/12/inside-irelands-public-healthcare-ransomware-scare/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "hse-ireland-2021"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "HSE Ireland ransomware (Conti)",
+      "summary": "Conti ransomware paralysed Ireland's Health Service Executive, forcing cancellation of outpatient appointments nationwide for weeks. Conti released the decryptor for free; recovery still cost an estimated €100M+.",
+      "body": "On the morning of **14 May 2021**, Ireland's **Health Service Executive** — the national authority responsible for public healthcare across the Republic — discovered that the **Conti** ransomware crew had encrypted servers across the HSE estate during the night. By morning, hospitals from Dublin to Cork were operating on paper, outpatient appointments were cancelled nationwide, and the Irish government was making the public decision to **refuse the ransom demand**.\n\n## What happened\n\nThe intrusion began with a **single spearphishing email** opened by an HSE employee on **18 March 2021**. The attached Excel document contained malicious macros that dropped a **Cobalt Strike** beacon. From that single foothold, Conti operators spent **eight weeks of unimpeded dwell time** on the HSE network:\n\n- The HSE network had **no meaningful segmentation** between the 70,000-endpoint estate spanning hospitals, central administration, and primary care.\n- Domain admin credentials were obtained within days.\n- The independent **PwC post-incident report** later identified that the HSE's antivirus solution flagged Conti activity on multiple occasions during the dwell period, but the alerts were not triaged because there was no 24×7 SOC.\n- Approximately **700 GB of patient data** was exfiltrated in the days before the encryption event.\n\nAt approximately **04:00 on 14 May 2021**, the Conti operators detonated the encryptor across HSE servers nationwide. The HSE's immediate response was unprecedented in scale: it took **all IT systems across the public health service offline** as a precaution against further spread.\n\n## Impact\n\n- **Hospitals and clinics nationwide**: all running on paper for weeks. Lab results, imaging, prescription records, appointment scheduling, payroll — everything was disrupted.\n- **Outpatient appointments**: cancelled for several weeks; cancer care, diagnostic imaging, and elective procedures affected nationwide.\n- **~700 GB of patient and employee data** exfiltrated, including birth records, medical histories, and child protection information. **~80,000 individuals** were ultimately notified of their data being directly involved.\n- **Independent PwC post-mortem** estimated the total cost at **€100M+**, with the majority falling on **IT rebuild and external incident response**.\n- The disclosed data is still circulating on dark-web forums years later.\n\n## The unpaid ransom\n\nConti demanded **$20 million in bitcoin**. Within hours, **Taoiseach (PM) Micheál Martin** publicly stated that the Irish government would not pay. Six days later, Conti unexpectedly **published the decryption key for free**, citing \"humanitarian reasons\" after the U.S. and Irish governments had publicly applied pressure.\n\nThe decryptor worked but recovery was slow — at HSE's scale and with the network architecture's limited backup integrity, restoring 70,000 endpoints and rebuilding the network's trust took **months**, not days. Conti also continued to **leak patient records selectively** to maintain pressure despite providing the decryptor — a calculated reputational attack rather than a recovery option.\n\n## Attribution\n\nThe operation was attributed to the **Conti** ransomware operation early in the incident. The **Conti Leaks** of February 2022 — 170,000 internal Jabber messages from a Ukrainian insider — later confirmed the operation's organisational structure and named multiple Conti members.\n\nIn **February 2023**, the U.S. and U.K. jointly sanctioned **seven Conti / TrickBot operators**, with [Vitaly Kovalev (Stern)](/en/attacker/vitaly-kovalev) identified as the CEO-equivalent of the operation.\n\n## Why it matters\n\nHSE is the **canonical case for ransomware against a national healthcare system that refused to pay**. It established:\n\n- That a national government can publicly refuse a ransom and still recover, given enough resilience and external support.\n- That ransom-refusal does not stop secondary leaks: Conti continued to release stolen records years later.\n- That **network segmentation** is not a luxury for healthcare networks — Conti's eight-week dwell time on the HSE network was a function of one flat L2 broadcast domain across 70,000 endpoints.\n\nThe HSE's published [post-incident report (PwC)](https://www.hse.ie/eng/services/publications/conti-cyber-attack-on-the-hse-full-report.pdf) is one of the most-cited public ransomware incident reports in healthcare cybersecurity and remains required reading for any large healthcare operator.",
+      "timeline": [
+        {
+          "date": "2021-03-18",
+          "event": "An HSE employee opens a malicious Excel attachment in a spearphishing email. Conti initial-access broker (TA551) drops a Cobalt Strike beacon."
+        },
+        {
+          "date": "2021-03-18",
+          "event": "Eight weeks of dwell time. Conti operators harvest domain credentials, move laterally across HSE's national network (which lacked segmentation between hospitals and central administration), and stage data exfiltration."
+        },
+        {
+          "date": "2021-05-13",
+          "event": "Approximately 700GB of HSE data exfiltrated to attacker-controlled infrastructure."
+        },
+        {
+          "date": "2021-05-14",
+          "event": "Conti detonates ransomware across HSE servers at ~4am local time. Hospitals begin discovering encrypted systems as staff arrive for morning shifts."
+        },
+        {
+          "date": "2021-05-14",
+          "event": "HSE makes the unprecedented decision to take all IT systems offline nationwide to prevent further propagation. Outpatient appointments cancelled nationally."
+        },
+        {
+          "date": "2021-05-15",
+          "event": "Conti demands $20M ransom. Irish Taoiseach Micheál Martin publicly refuses to pay."
+        },
+        {
+          "date": "2021-05-20",
+          "event": "Conti unexpectedly releases the decryption key for free, citing 'humanitarian reasons' after the U.S. and Irish governments publicly demand it."
+        },
+        {
+          "date": "2021-05-27",
+          "event": "Conti begins selectively leaking patient records to pressure HSE despite providing the decryptor."
+        },
+        {
+          "date": "2021-12-10",
+          "event": "PwC's independent review estimates the total impact at €100M+ in direct response and recovery."
+        },
+        {
+          "date": "2023-02-09",
+          "event": "U.S./U.K. OFAC jointly sanction Vitaly Kovalev ('Stern') and six other Conti / TrickBot operators."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Rançongiciel contre le HSE irlandais (Conti)",
+      "summary": "Le rançongiciel Conti a paralysé le Health Service Executive irlandais, forçant l'annulation de rendez-vous externes à l'échelle nationale pendant des semaines. Conti a fourni le déchiffreur gratuitement ; la récupération a tout de même coûté plus de 100 M€ selon les estimations.",
+      "body": "Au matin du **14 mai 2021**, le **Health Service Executive** irlandais — l'autorité nationale responsable des soins de santé publics dans toute la République — a découvert que l'équipe du rançongiciel **Conti** avait chiffré des serveurs dans l'ensemble du parc du HSE pendant la nuit. Au matin, les hôpitaux de Dublin à Cork fonctionnaient sur papier, les rendez-vous externes étaient annulés à l'échelle nationale, et le gouvernement irlandais prenait publiquement la décision de **refuser la demande de rançon**.\n\n## Ce qui s'est passé\n\nL'intrusion a commencé par un **unique courriel d'hameçonnage ciblé** ouvert par un employé du HSE le **18 mars 2021**. Le document Excel joint contenait des macros malveillantes qui ont déposé une balise **Cobalt Strike**. À partir de ce seul point d'ancrage, les opérateurs de Conti ont passé **huit semaines de séjour sans entrave** sur le réseau du HSE :\n\n- Le réseau du HSE ne présentait **aucune segmentation significative** entre les 70 000 terminaux du parc s'étendant aux hôpitaux, à l'administration centrale et aux soins primaires.\n- Les identifiants d'administrateur de domaine ont été obtenus en quelques jours.\n- Le **rapport post-incident indépendant de PwC** a ultérieurement constaté que la solution antivirus du HSE avait signalé l'activité de Conti à plusieurs reprises pendant la période de séjour, mais que les alertes n'avaient pas été triées faute de SOC 24×7.\n- Environ **700 Go de données de patients** ont été exfiltrés dans les jours précédant l'événement de chiffrement.\n\nVers **04 h 00 le 14 mai 2021**, les opérateurs de Conti ont déclenché le chiffreur sur les serveurs du HSE à l'échelle nationale. La réaction immédiate du HSE a été d'une ampleur sans précédent : il a mis **hors ligne tous les systèmes informatiques de l'ensemble du service de santé publique** par précaution contre toute propagation supplémentaire.\n\n## Impact\n\n- **Hôpitaux et cliniques à l'échelle nationale** : tous fonctionnant sur papier pendant des semaines. Résultats de laboratoire, imagerie, dossiers de prescription, planification des rendez-vous, paie — tout a été perturbé.\n- **Rendez-vous externes** : annulés pendant plusieurs semaines ; soins en oncologie, imagerie diagnostique et interventions programmées touchés à l'échelle nationale.\n- **~700 Go de données de patients et d'employés** exfiltrés, dont des actes de naissance, des antécédents médicaux et des informations de protection de l'enfance. **~80 000 personnes** ont finalement été avisées que leurs données étaient directement concernées.\n- Le **post-mortem indépendant de PwC** a estimé le coût total à **plus de 100 M€**, la majeure partie incombant à la **reconstruction informatique et à la réponse à incident externe**.\n- Les données divulguées circulent toujours sur des forums du dark web des années plus tard.\n\n## La rançon impayée\n\nConti a exigé **20 millions de dollars en bitcoin**. En quelques heures, le **Taoiseach (Premier ministre) Micheál Martin** a déclaré publiquement que le gouvernement irlandais ne paierait pas. Six jours plus tard, Conti a publié de manière inattendue **la clé de déchiffrement gratuitement**, invoquant des « raisons humanitaires » après que les gouvernements américain et irlandais eurent publiquement exercé une pression.\n\nLe déchiffreur fonctionnait mais la récupération a été lente — à l'échelle du HSE et compte tenu de l'intégrité limitée des sauvegardes liée à l'architecture du réseau, restaurer 70 000 terminaux et reconstruire la confiance du réseau a pris **des mois**, et non des jours. Conti a également continué à **divulguer sélectivement des dossiers de patients** pour maintenir la pression malgré la fourniture du déchiffreur — une attaque réputationnelle calculée plutôt qu'une option de récupération.\n\n## Attribution\n\nL'opération a été attribuée à l'opération de rançongiciel **Conti** tôt dans l'incident. Les **Conti Leaks** de février 2022 — 170 000 messages Jabber internes provenant d'un informateur ukrainien — ont ultérieurement confirmé la structure organisationnelle de l'opération et nommé plusieurs membres de Conti.\n\nEn **février 2023**, les États-Unis et le Royaume-Uni ont conjointement sanctionné **sept opérateurs de Conti / TrickBot**, [Vitaly Kovalev (Stern)](/fr/attacker/vitaly-kovalev) étant identifié comme l'équivalent du PDG de l'opération.\n\n## Pourquoi c'est important\n\nLe HSE est le **cas de référence d'un rançongiciel contre un système de santé national ayant refusé de payer**. Il a établi :\n\n- Qu'un gouvernement national peut refuser publiquement une rançon et tout de même récupérer, à condition de disposer de suffisamment de résilience et de soutien externe.\n- Que le refus de payer n'arrête pas les fuites secondaires : Conti a continué à diffuser des dossiers volés des années plus tard.\n- Que la **segmentation du réseau** n'est pas un luxe pour les réseaux de santé — le séjour de huit semaines de Conti sur le réseau du HSE était la conséquence d'un unique domaine de diffusion L2 plat couvrant 70 000 terminaux.\n\nLe [rapport post-incident publié par le HSE (PwC)](https://www.hse.ie/eng/services/publications/conti-cyber-attack-on-the-hse-full-report.pdf) est l'un des rapports publics d'incident de rançongiciel les plus cités en cybersécurité de la santé et demeure une lecture obligatoire pour tout grand opérateur de santé.",
+      "timeline": [
+        {
+          "date": "2021-03-18",
+          "event": "Un employé du HSE ouvre une pièce jointe Excel malveillante dans un courriel d'hameçonnage ciblé. Le courtier d'accès initial de Conti (TA551) dépose une balise Cobalt Strike."
+        },
+        {
+          "date": "2021-03-18",
+          "event": "Huit semaines de séjour. Les opérateurs de Conti récoltent des identifiants de domaine, se déplacent latéralement à travers le réseau national du HSE (qui ne disposait d'aucune segmentation entre les hôpitaux et l'administration centrale) et préparent l'exfiltration de données."
+        },
+        {
+          "date": "2021-05-13",
+          "event": "Environ 700 Go de données du HSE sont exfiltrés vers une infrastructure contrôlée par les attaquants."
+        },
+        {
+          "date": "2021-05-14",
+          "event": "Conti déclenche le rançongiciel sur les serveurs du HSE vers 4 h, heure locale. Les hôpitaux commencent à découvrir des systèmes chiffrés à mesure que le personnel arrive pour les équipes du matin."
+        },
+        {
+          "date": "2021-05-14",
+          "event": "Le HSE prend la décision sans précédent de mettre hors ligne tous les systèmes informatiques à l'échelle nationale afin d'empêcher toute propagation supplémentaire. Les rendez-vous externes sont annulés au niveau national."
+        },
+        {
+          "date": "2021-05-15",
+          "event": "Conti exige une rançon de 20 M$. Le Taoiseach irlandais Micheál Martin refuse publiquement de payer."
+        },
+        {
+          "date": "2021-05-20",
+          "event": "Conti publie de manière inattendue la clé de déchiffrement gratuitement, invoquant des « raisons humanitaires » après que les gouvernements américain et irlandais l'ont publiquement exigée."
+        },
+        {
+          "date": "2021-05-27",
+          "event": "Conti commence à divulguer sélectivement des dossiers de patients pour faire pression sur le HSE malgré la fourniture du déchiffreur."
+        },
+        {
+          "date": "2021-12-10",
+          "event": "L'examen indépendant de PwC estime l'impact total à plus de 100 M€ en réponse directe et en récupération."
+        },
+        {
+          "date": "2023-02-09",
+          "event": "Les États-Unis et le Royaume-Uni, via l'OFAC, sanctionnent conjointement Vitaly Kovalev (« Stern ») et six autres opérateurs de Conti / TrickBot."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2021-05-14T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:06.516Z",
+  "updatedAt": "2026-11-28T09:35:24.384Z"
 }

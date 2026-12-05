@@ -1,194 +1,183 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2013-00032",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2013-00032",
   "state": "published",
-  "lang": "en",
-  "title": "Target POS malware breach",
-  "summary": "Attackers entered Target via stolen credentials from an HVAC contractor, pivoted to the payment network, and stole magstripe data on 40 million credit and debit cards plus PII on 70 million customers.",
-  "dates": {
-    "disclosed": "2013-12-19",
-    "occurred": "2013-09-15",
-    "confirmed": "2013-12-20",
-    "published": "2013-12-19T12:00:00.000Z",
-    "updated": "2026-11-28T10:30:28.939Z"
+  "source": {
+    "key": "cb:target-2013",
+    "hash": "c111ebd253573bdad3dce2f1dc1e8ba7091a0e1187540078786552ff7792436b"
   },
-  "claim": null,
+  "eventKey": "chain:origin-fazio-mechanical-services",
+  "disclosedOn": "2013-12-19",
+  "occurredOn": "2013-09-15",
+  "confirmedOn": "2013-12-20",
+  "claim": {
+    "victimResponse": "confirmed",
+    "responseOn": "2013-12-20",
+    "responseSource": "https://oag.ca.gov/privacy/databreach/list",
+    "checkedOn": "2026-11-28"
+  },
   "classification": {
-    "vector": "supply-chain",
+    "confidence": "confirmed",
     "impact": "data-theft",
-    "motive": "unknown",
+    "vector": "supply-chain",
+    "responseStatus": "resolved",
+    "actorType": "criminal",
     "causes": [
       "ICE-401"
-    ],
-    "confidence": "confirmed",
-    "actorType": "criminal",
-    "responseStatus": "resolved"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 4.7,
-    "base": 4.7,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 3.8,
-      "organisations": 1.4,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 2
-      },
-      {
-        "party": "organisations",
-        "kind": "PRO",
-        "severity": 1
-      },
-      {
-        "party": "organisations",
-        "kind": "TRU",
-        "severity": 2
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "O",
-      "CO": "8",
-      "SP": "C"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:V/PS:2/OB:L/OS:2/SB:N/SS:0/H:P-PRI2+O-PRO1+O-TRU2/AS:C/AC:O/CO:8/SP:C"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "credentials",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00089",
-    "name": "Target Corporation",
-    "slug": "target-corporation",
-    "sectors": [
-      "retail"
-    ],
-    "naics": [
-      "44-45"
-    ],
-    "countries": [
-      "US"
-    ],
-    "sameEvent": [
-      "INC-2013-00033"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [
-    {
-      "id": "ORG-03780",
-      "name": "Fazio Mechanical Services",
-      "slug": "fazio-mechanical-services"
-    }
+  "sectors": [
+    "retail"
   ],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [
-      "INC-2013-00033"
-    ],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "supply-chain",
+    "pos-malware",
+    "retail",
+    "kaptoxa",
+    "magstripe"
+  ],
+  "figures": {
     "recordsAffected": 110000000,
     "peopleAffected": 110000000,
-    "countBasis": "stated",
-    "lossUsd": 292000000,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "lossUsd": 292000000
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:V/PS:2/OB:L/OS:2/SB:N/SS:0/H:P-PRI2+O-PRO1+O-TRU2",
+  "victim": {
+    "name": "Target Corporation",
+    "hq": {
+      "lat": 44.974,
+      "lng": -93.275,
+      "city": "Minneapolis, Minnesota"
+    }
+  },
+  "parties": [
     {
-      "date": "2013-09-15",
-      "event": "Attackers send a Citadel-variant trojan via spearphishing email to Fazio Mechanical Services, a Pennsylvania HVAC contractor servicing Target HVAC systems."
+      "role": "victim",
+      "ref": "ORG-00089",
+      "name": "Target Corporation"
     },
     {
-      "date": "2013-11-15",
-      "event": "Attackers use Fazio's compromised credentials to log into Target's external billing portal, then pivot internally to Target's corporate network."
-    },
-    {
-      "date": "2013-11-27",
-      "event": "On the eve of Black Friday, BlackPOS / Kaptoxa malware is deployed across Target's point-of-sale infrastructure. RAM-scraping captures track-1/track-2 magstripe data at checkout."
-    },
-    {
-      "date": "2013-11-30",
-      "event": "FireEye's network monitoring (deployed at Target) detects and alerts on the malware. The alerts are not actioned by Target's SOC in Bangalore."
-    },
-    {
-      "date": "2013-12-12",
-      "event": "U.S. Department of Justice notifies Target of the breach after stolen cards begin appearing on Russian criminal markets ('Rescator' carding store)."
-    },
-    {
-      "date": "2013-12-18",
-      "event": "Brian Krebs publicly breaks the story; Target confirms 40M payment cards stolen."
-    },
-    {
-      "date": "2014-01-10",
-      "event": "Target expands disclosure: 70M additional records (names, addresses, emails) also stolen."
-    },
-    {
-      "date": "2014-03-05",
-      "event": "CIO Beth Jacob resigns."
-    },
-    {
-      "date": "2014-05-05",
-      "event": "CEO Gregg Steinhafel resigns — first U.S. Fortune 500 CEO to leave directly over a cyber incident."
-    },
-    {
-      "date": "2017-05-23",
-      "event": "Target settles with 47 U.S. state attorneys general for $18.5M; total combined settlements + remediation exceed $292M."
+      "role": "third-party",
+      "ref": "ORG-03780",
+      "name": "Fazio Mechanical Services",
+      "enriched": true
     }
   ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2013-00033",
+      "createdAt": "2026-11-28T09:47:20.571Z"
+    }
+  ],
+  "crosswalk": {
+    "cyberbreaches": "target-2013"
+  },
   "references": [
     "https://krebsonsecurity.com/2014/02/target-hackers-broke-in-via-hvac-company/",
     "https://www.commerce.senate.gov/services/files/24d3c229-4f2f-405d-b8db-a3a67f183883",
     "https://www.ftc.gov/news-events/news/press-releases/2017/05/target-pay-185-million-multistate-settlement-2013-data-breach",
     "https://oag.ca.gov/privacy/databreach/list"
   ],
-  "crosswalk": {
-    "cyberbreaches": "target-2013"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Target POS malware breach",
+      "summary": "Attackers entered Target via stolen credentials from an HVAC contractor, pivoted to the payment network, and stole magstripe data on 40 million credit and debit cards plus PII on 70 million customers.",
+      "body": "In the run-up to Christmas 2013, attackers planted **BlackPOS** memory-scraping malware on **Target Corporation**'s point-of-sale terminals across the United States and exfiltrated **magstripe data on 40 million payment cards** plus **PII on 70 million customers**. The entry point was a **third-party HVAC contractor** that had remote network access to Target's billing portal — making this the case study that put **third-party risk** on every CISO's agenda.\n\n## What happened\n\nThe intrusion began with a **spearphishing email** to **Fazio Mechanical Services**, a Pennsylvania HVAC contractor that monitored Target's heating, ventilation, and air conditioning systems for energy efficiency. Fazio's anti-malware was a free consumer-grade tool unsuitable for an organization with privileged remote access to a Fortune 50 retailer's network.\n\nAttackers harvested Fazio's credentials for **Target's external Ariba billing portal** and used them to log in. From there, they pivoted internally — exploiting weak network segmentation between Target's vendor-management infrastructure and its **payment processing network**. The vendor portal should never have had a path to the POS environment; it did, and the attackers found it.\n\nOn the eve of **Black Friday 2013**, the operators deployed **BlackPOS** (also known as **Kaptoxa**, \"potato\" in transliterated Russian) — a memory-scraping POS malware that captured payment card track data from RAM at the moment of swipe, before the data was encrypted. Card data was staged on a small number of internal servers, then exfiltrated to **drop sites in Brazil and Russia**.\n\nThe most painful detail in the post-mortem: **Target's FireEye deployment alerted on the malware on 30 November 2013** — three weeks before public disclosure. The alerts were forwarded to Target's outsourced **SOC in Bangalore**, which deemed them not critical. Internal Target SOC also did not action them.\n\n## Impact\n\n- **40 million payment cards** stolen with full track-1/track-2 magstripe data — enabling clone-card fraud across U.S. retailers.\n- **70 million customer records** (names, addresses, phone numbers, email) stolen separately.\n- **Direct costs to Target**: ~$202M before insurance, including:\n  - $18.5M multi-state attorneys general settlement (2017, the largest U.S. AG breach settlement at the time)\n  - ~$10M class action settlement for affected consumers\n  - $39.4M settlement with banks for card reissuance costs\n  - $100M+ in EMV upgrade / IT remediation\n- **CEO Gregg Steinhafel** resigned in May 2014 — the **first Fortune 500 CEO to leave directly over a cyber incident**, setting a precedent for board-level cyber accountability.\n- **CIO Beth Jacob** resigned in March 2014.\n\n## Why it matters\n\nTarget is the **canonical case for third-party risk and network segmentation failure**. It established:\n\n- That a **single weak link in the vendor chain** can compromise a Fortune 50 retailer. The HVAC contractor was treated as a low-priority vendor; their credential set was the entry vector for the most damaging U.S. retail breach to date.\n- That **alerts without action are worse than no alerts** — Target had top-tier detection (FireEye), and it caught the attack, but the response chain failed.\n- That **board-level cyber accountability is a viable consequence** of major incidents. The Steinhafel resignation reset C-suite expectations about who owns cyber outcomes.\n- That **payment card industry standards** (PCI-DSS) by themselves do not prevent breaches. Target was PCI-compliant at the time of the attack.\n\nThe U.S. retail sector's accelerated transition to **EMV chip cards** following Target was the largest behavioural change driven by a single breach — by late 2015, U.S. liability for magstripe fraud had shifted to whichever party (merchant or issuer) had failed to support chip transactions.",
+      "timeline": [
+        {
+          "date": "2013-09-15",
+          "event": "Attackers send a Citadel-variant trojan via spearphishing email to Fazio Mechanical Services, a Pennsylvania HVAC contractor servicing Target HVAC systems."
+        },
+        {
+          "date": "2013-11-15",
+          "event": "Attackers use Fazio's compromised credentials to log into Target's external billing portal, then pivot internally to Target's corporate network."
+        },
+        {
+          "date": "2013-11-27",
+          "event": "On the eve of Black Friday, BlackPOS / Kaptoxa malware is deployed across Target's point-of-sale infrastructure. RAM-scraping captures track-1/track-2 magstripe data at checkout."
+        },
+        {
+          "date": "2013-11-30",
+          "event": "FireEye's network monitoring (deployed at Target) detects and alerts on the malware. The alerts are not actioned by Target's SOC in Bangalore."
+        },
+        {
+          "date": "2013-12-12",
+          "event": "U.S. Department of Justice notifies Target of the breach after stolen cards begin appearing on Russian criminal markets ('Rescator' carding store)."
+        },
+        {
+          "date": "2013-12-18",
+          "event": "Brian Krebs publicly breaks the story; Target confirms 40M payment cards stolen."
+        },
+        {
+          "date": "2014-01-10",
+          "event": "Target expands disclosure: 70M additional records (names, addresses, emails) also stolen."
+        },
+        {
+          "date": "2014-03-05",
+          "event": "CIO Beth Jacob resigns."
+        },
+        {
+          "date": "2014-05-05",
+          "event": "CEO Gregg Steinhafel resigns — first U.S. Fortune 500 CEO to leave directly over a cyber incident."
+        },
+        {
+          "date": "2017-05-23",
+          "event": "Target settles with 47 U.S. state attorneys general for $18.5M; total combined settlements + remediation exceed $292M."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Violation par logiciel malveillant des terminaux de paiement de Target",
+      "summary": "Les attaquants ont pénétré chez Target grâce à des identifiants dérobés à un sous-traitant en CVC, ont pivoté vers le réseau de paiement et ont volé les données de piste magnétique de 40 millions de cartes de crédit et de débit ainsi que les données personnelles de 70 millions de clients.",
+      "body": "À l'approche de Noël 2013, des attaquants ont implanté le logiciel malveillant de balayage de mémoire **BlackPOS** sur les terminaux de point de vente de **Target Corporation** à travers les États-Unis et exfiltré les **données de piste magnétique de 40 millions de cartes de paiement** ainsi que les **données personnelles de 70 millions de clients**. Le point d'entrée était un **sous-traitant en CVC tiers** disposant d'un accès réseau distant au portail de facturation de Target — faisant de cette affaire l'étude de cas qui a inscrit le **risque lié aux tiers** à l'ordre du jour de tout RSSI.\n\n## Ce qui s'est passé\n\nL'intrusion a débuté par un **e-mail de harponnage** adressé à **Fazio Mechanical Services**, un sous-traitant en CVC de Pennsylvanie qui surveillait les systèmes de chauffage, de ventilation et de climatisation de Target à des fins d'efficacité énergétique. L'antivirus de Fazio était un outil gratuit de qualité grand public, inadapté à une organisation disposant d'un accès distant privilégié au réseau d'un distributeur du Fortune 50.\n\nLes attaquants ont collecté les identifiants de Fazio pour le **portail de facturation externe Ariba de Target** et les ont utilisés pour se connecter. À partir de là, ils ont pivoté en interne — exploitant une faible segmentation réseau entre l'infrastructure de gestion des fournisseurs de Target et son **réseau de traitement des paiements**. Le portail fournisseurs n'aurait jamais dû avoir de chemin vers l'environnement des terminaux de paiement ; il en avait un, et les attaquants l'ont trouvé.\n\nÀ la veille du **Black Friday 2013**, les opérateurs ont déployé **BlackPOS** (également connu sous le nom de **Kaptoxa**, « pomme de terre » en russe translittéré) — un logiciel malveillant de balayage de mémoire pour terminaux de paiement qui capturait les données de piste des cartes de paiement depuis la RAM au moment du passage de la carte, avant leur chiffrement. Les données de cartes étaient regroupées sur un petit nombre de serveurs internes, puis exfiltrées vers des **sites de dépôt au Brésil et en Russie**.\n\nLe détail le plus douloureux du post-mortem : **le déploiement FireEye de Target a alerté sur le logiciel malveillant le 30 novembre 2013** — trois semaines avant la divulgation publique. Les alertes ont été transmises au **SOC externalisé de Target à Bangalore**, qui les a jugées non critiques. Le SOC interne de Target n'a pas non plus donné suite.\n\n## Impact\n\n- **40 millions de cartes de paiement** volées avec l'intégralité des données de piste 1/piste 2 des bandes magnétiques — permettant la fraude par clonage de cartes chez les distributeurs américains.\n- **70 millions d'enregistrements clients** (noms, adresses, numéros de téléphone, e-mails) volés séparément.\n- **Coûts directs pour Target** : ~202 millions de dollars avant assurance, dont :\n  - 18,5 millions de dollars de règlement multi-États avec les procureurs généraux (2017, le plus important règlement de violation avec des procureurs généraux américains à l'époque)\n  - ~10 millions de dollars de règlement de recours collectif pour les consommateurs affectés\n  - 39,4 millions de dollars de règlement avec les banques pour les coûts de réémission de cartes\n  - plus de 100 millions de dollars de mise à niveau EMV / remédiation informatique\n- **Le PDG Gregg Steinhafel** a démissionné en mai 2014 — le **premier PDG d'une entreprise du Fortune 500 à partir directement à la suite d'un incident cyber**, créant un précédent en matière de responsabilité cyber au niveau du conseil d'administration.\n- **La DSI Beth Jacob** a démissionné en mars 2014.\n\n## Pourquoi c'est important\n\nTarget est le **cas canonique de l'échec en matière de risque lié aux tiers et de segmentation réseau**. Il a établi :\n\n- Qu'un **seul maillon faible dans la chaîne des fournisseurs** peut compromettre un distributeur du Fortune 50. Le sous-traitant en CVC était traité comme un fournisseur de faible priorité ; son jeu d'identifiants a constitué le vecteur d'entrée de la violation de la distribution américaine la plus dommageable à ce jour.\n- Que des **alertes sans action sont pires que pas d'alertes du tout** — Target disposait d'une détection de premier ordre (FireEye), qui a bien détecté l'attaque, mais la chaîne de réponse a échoué.\n- Que la **responsabilité cyber au niveau du conseil d'administration est une conséquence viable** des incidents majeurs. La démission de Steinhafel a redéfini les attentes du comité de direction quant à la responsabilité des résultats cyber.\n- Que les **normes du secteur des cartes de paiement** (PCI-DSS) ne préviennent pas à elles seules les violations. Target était conforme à la norme PCI au moment de l'attaque.\n\nLa transition accélérée du secteur de la distribution américain vers les **cartes à puce EMV** à la suite de Target a constitué le plus grand changement comportemental induit par une seule violation — fin 2015, la responsabilité américaine de la fraude par bande magnétique avait été transférée à la partie (commerçant ou émetteur) ayant omis de prendre en charge les transactions par puce.",
+      "timeline": [
+        {
+          "date": "2013-09-15",
+          "event": "Les attaquants envoient un cheval de Troie variante de Citadel par e-mail de harponnage à Fazio Mechanical Services, un sous-traitant en CVC de Pennsylvanie assurant la maintenance des systèmes CVC de Target."
+        },
+        {
+          "date": "2013-11-15",
+          "event": "Les attaquants utilisent les identifiants compromis de Fazio pour se connecter au portail de facturation externe de Target, puis pivotent en interne vers le réseau d'entreprise de Target."
+        },
+        {
+          "date": "2013-11-27",
+          "event": "À la veille du Black Friday, le logiciel malveillant BlackPOS / Kaptoxa est déployé sur l'infrastructure de point de vente de Target. Le balayage de la RAM capture les données de piste 1/piste 2 des bandes magnétiques au moment du passage en caisse."
+        },
+        {
+          "date": "2013-11-30",
+          "event": "La supervision réseau de FireEye (déployée chez Target) détecte le logiciel malveillant et émet une alerte. Les alertes ne donnent lieu à aucune action de la part du SOC de Target à Bangalore."
+        },
+        {
+          "date": "2013-12-12",
+          "event": "Le département américain de la Justice avertit Target de la violation après que des cartes dérobées commencent à apparaître sur des marchés criminels russes (boutique de carding « Rescator »)."
+        },
+        {
+          "date": "2013-12-18",
+          "event": "Brian Krebs révèle publiquement l'affaire ; Target confirme le vol de 40 millions de cartes de paiement."
+        },
+        {
+          "date": "2014-01-10",
+          "event": "Target étend sa divulgation : 70 millions d'enregistrements supplémentaires (noms, adresses, e-mails) ont également été volés."
+        },
+        {
+          "date": "2014-03-05",
+          "event": "La DSI Beth Jacob démissionne."
+        },
+        {
+          "date": "2014-05-05",
+          "event": "Le PDG Gregg Steinhafel démissionne — premier PDG d'une entreprise du Fortune 500 américaine à partir directement à la suite d'un incident cyber."
+        },
+        {
+          "date": "2017-05-23",
+          "event": "Target conclut un accord avec 47 procureurs généraux d'États américains pour 18,5 millions de dollars ; le total combiné des règlements et de la remédiation dépasse 292 millions de dollars."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2013-12-19T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:25:55.083Z",
+  "updatedAt": "2026-11-28T10:30:28.939Z"
 }

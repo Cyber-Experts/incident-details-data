@@ -1,181 +1,86 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2023-00056",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2023-00056",
   "state": "published",
-  "lang": "en",
-  "title": "MGM Resorts ransomware (Scattered Spider + ALPHV)",
-  "summary": "Scattered Spider vished an MGM IT-desk agent, gained Okta admin, and let ALPHV detonate ransomware. Casinos went offline for ten days; the loss to MGM exceeded $100 million.",
-  "dates": {
-    "disclosed": "2023-09-10",
-    "occurred": "2023-09-08",
-    "confirmed": "2023-10-05",
-    "published": "2023-09-10T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:15.510Z"
+  "source": {
+    "key": "cb:mgm-resorts-2023",
+    "hash": "7e77b4b860117e618b64f6be3a427de92d10596cc710c0b52ed0dbea89b42cf4"
   },
-  "claim": null,
+  "disclosedOn": "2023-09-10",
+  "occurredOn": "2023-09-08",
+  "confirmedOn": "2023-10-05",
+  "claim": {
+    "victimResponse": "confirmed",
+    "responseOn": "2023-10-05",
+    "responseSource": "https://data.wa.gov/Consumer-Protection/Data-Breach-Notifications-Affecting-Washington-Res/sb4j-ca4h",
+    "responseNote": "breach notice filed with the Washington State Attorney General by MGM Resorts International (breach dated 2023-09-08, cyberattack: other); the register does not name a group",
+    "checkedOn": "2026-11-28"
+  },
   "classification": {
-    "vector": "social-engineering",
-    "impact": "extortion",
-    "motive": "financial",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "criminal",
-    "responseStatus": "contained"
+    "impact": "extortion",
+    "vector": "social-engineering",
+    "motive": "financial",
+    "responseStatus": "contained",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 6,
-    "base": 6,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 4.9,
-      "organisations": 2.1,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      },
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 3
-      },
-      {
-        "party": "organisations",
-        "kind": "SEC",
-        "severity": 2
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U",
-      "CO": "8"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:H/PS:3/OB:L/OS:3/SB:N/SS:0/H:P-PRI3+O-FUN3+O-SEC2/AS:C/AC:U/CO:8"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00978",
-    "name": "MGM Resorts International",
-    "slug": "mgm-resorts-international",
-    "sectors": [
-      "accommodation-food"
-    ],
-    "naics": [
-      "72"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00158",
-      "name": "ALPHV",
-      "slug": "alphv",
-      "aliases": [
-        "BlackCat",
-        "Noberus"
-      ]
-    },
-    {
-      "id": "ACT-00157",
-      "name": "Scattered Spider",
-      "slug": "scattered-spider",
-      "aliases": [
-        "UNC3944",
-        "Muddled Libra",
-        "Oktapus",
-        "Scattered Swine",
-        "Scatter Swine",
-        "Octo Tempest",
-        "0ktapus",
-        "Storm-0971",
-        "DEV-0971",
-        "Starfraud"
-      ],
-      "externalIds": {
-        "misp": "3b238f3a-c67a-4a9e-b474-dc3897e00129",
-        "mitre": "G1015",
-        "malpedia": "Scattered Spider"
-      }
-    }
+  "sectors": [
+    "accommodation-food"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [
-    {
-      "name": "LockBit ransomware-as-a-service franchise",
-      "slug": "lockbit-ransomware-as-a-service-franchise"
-    }
+  "countries": [
+    "US"
   ],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
+  "tags": [
+    "ransomware",
+    "vishing",
+    "social-engineering",
+    "scattered-spider",
+    "alphv",
+    "okta"
+  ],
+  "figures": {
     "peopleAffected": 6000000,
-    "countBasis": "stated",
     "lossUsd": 100000000,
     "ransomDemandedUsd": 30000000,
-    "ransomPaidUsd": null,
     "downtimeHours": 240
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:H/PS:3/OB:L/OS:3/SB:N/SS:0/H:P-PRI3+O-FUN3+O-SEC2",
+  "victim": {
+    "name": "MGM Resorts International",
+    "hq": {
+      "lat": 36.1023,
+      "lng": -115.1745,
+      "city": "Las Vegas, Nevada"
+    }
+  },
+  "actorNames": [
+    "Scattered Spider",
+    "ALPHV"
+  ],
+  "parties": [
     {
-      "date": "2023-09-08",
-      "event": "Scattered Spider operators identify an MGM IT employee on LinkedIn and place a vishing call to the IT help desk."
+      "role": "victim",
+      "ref": "ORG-00978",
+      "name": "MGM Resorts International"
     },
     {
-      "date": "2023-09-08",
-      "event": "The help desk resets the targeted employee's MFA, granting access. Attackers escalate to Okta administrative privileges."
+      "role": "actor",
+      "ref": "ACT-00157",
+      "name": "Scattered Spider"
     },
     {
-      "date": "2023-09-10",
-      "event": "MGM detects anomalous Okta activity and shuts down significant portions of its IT estate. Casinos, slot machines, room keys, and websites go offline."
+      "role": "actor",
+      "ref": "ACT-00158",
+      "name": "ALPHV"
     },
     {
-      "date": "2023-09-11",
-      "event": "ALPHV/BlackCat detonates ransomware on more than 100 ESXi hypervisors after MGM declines to negotiate."
-    },
-    {
-      "date": "2023-09-20",
-      "event": "Most guest-facing systems are restored after ten days of disruption."
-    },
-    {
-      "date": "2023-10-05",
-      "event": "MGM 8-K filing puts the cost at roughly $100 million in lost revenue and incident response."
+      "role": "campaign",
+      "ref": "campaign/lockbit-ransomware-as-a-service-franchise",
+      "name": "LockBit ransomware-as-a-service franchise"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "mgm-resorts-2023"
+  },
   "references": [
     "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000789570&type=8-K&dateb=&owner=include&count=40",
     "https://www.mandiant.com/resources/blog/unc3944-sms-phishing-sim-swapping-ransomware",
@@ -183,22 +88,71 @@
     "https://oag.ca.gov/privacy/databreach/list",
     "https://data.wa.gov/Consumer-Protection/Data-Breach-Notifications-Affecting-Washington-Res/sb4j-ca4h"
   ],
-  "crosswalk": {
-    "cyberbreaches": "mgm-resorts-2023"
-  },
-  "veris": {
-    "action": [
-      "social",
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "MGM Resorts ransomware (Scattered Spider + ALPHV)",
+      "summary": "Scattered Spider vished an MGM IT-desk agent, gained Okta admin, and let ALPHV detonate ransomware. Casinos went offline for ten days; the loss to MGM exceeded $100 million.",
+      "body": "Across **8–10 September 2023**, the loosely-organized social-engineering crew known as **Scattered Spider (UNC3944)** brought MGM Resorts to a near-complete IT halt — not through malware, but through a **ten-minute phone call to the IT help desk**.\n\n## What happened\n\nScattered Spider operators identified an MGM IT employee on LinkedIn, called the help desk impersonating that employee, and convinced an agent to reset the victim's MFA. From the foothold, they escalated to **Okta** administrative privileges, federated the directory to attacker-controlled infrastructure, and harvested credentials across MGM's environment.\n\nWhen MGM detected the activity on **10 September** and began severing access, Scattered Spider handed off to **ALPHV/BlackCat affiliates**, who detonated ransomware on more than **100 ESXi hypervisors**. MGM refused to pay; the casino floor went dark.\n\n## Impact\n\n- **Roughly ten days of disruption** across MGM's Las Vegas properties: slot machines, room keys, ATMs, and reservation systems offline; hotel guests checked in by hand.\n- **~$100 million** in lost revenue per MGM's SEC 8-K filing.\n- Approximately **6 million guests** had names, contact info, dates of birth, and some driver's license numbers exposed.\n- The same crew was tied to a parallel attack on **Caesars Entertainment**, which paid a ~$15 million ransom.\n\n## Why it matters\n\nMGM is now the canonical case for **help-desk social engineering as a tier-one attack vector**. MFA does not help if the help desk will reset it for whoever calls; identity providers like Okta are crown-jewel infrastructure that deserve administrative rigor on par with domain controllers; and the **commoditization of initial access via vishing** has lowered the technical bar for catastrophic intrusions.",
+      "timeline": [
+        {
+          "date": "2023-09-08",
+          "event": "Scattered Spider operators identify an MGM IT employee on LinkedIn and place a vishing call to the IT help desk."
+        },
+        {
+          "date": "2023-09-08",
+          "event": "The help desk resets the targeted employee's MFA, granting access. Attackers escalate to Okta administrative privileges."
+        },
+        {
+          "date": "2023-09-10",
+          "event": "MGM detects anomalous Okta activity and shuts down significant portions of its IT estate. Casinos, slot machines, room keys, and websites go offline."
+        },
+        {
+          "date": "2023-09-11",
+          "event": "ALPHV/BlackCat detonates ransomware on more than 100 ESXi hypervisors after MGM declines to negotiate."
+        },
+        {
+          "date": "2023-09-20",
+          "event": "Most guest-facing systems are restored after ten days of disruption."
+        },
+        {
+          "date": "2023-10-05",
+          "event": "MGM 8-K filing puts the cost at roughly $100 million in lost revenue and incident response."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Rançongiciel MGM Resorts (Scattered Spider + ALPHV)",
+      "summary": "Scattered Spider a vishé un agent du helpdesk IT de MGM, obtenu les droits admin Okta, puis laissé ALPHV déclencher un rançongiciel. Les casinos sont restés hors-ligne dix jours ; pertes pour MGM > 100 M$.",
+      "body": "Du **8 au 10 septembre 2023**, le collectif d’ingénierie sociale **Scattered Spider (UNC3944)** a mis le SI de MGM Resorts quasiment à l’arrêt — non par du malware, mais par un **appel de dix minutes au helpdesk IT**.\n\n## Ce qui s’est passé\n\nLes opérateurs de Scattered Spider ont identifié un employé IT de MGM sur LinkedIn, appelé le helpdesk en se faisant passer pour cet employé, et convaincu un agent de réinitialiser sa MFA. À partir de ce point d’appui, ils ont escaladé jusqu’aux droits **administrateur Okta**, fédéré l’annuaire vers une infrastructure contrôlée par les attaquants et collecté des identifiants sur l’ensemble de l’environnement MGM.\n\nQuand MGM a détecté l’activité le **10 septembre** et a commencé à couper l’accès, Scattered Spider a passé le relais à des **affiliés ALPHV/BlackCat**, qui ont déclenché un rançongiciel sur plus de **100 hyperviseurs ESXi**. MGM a refusé de payer ; le casino s’est éteint.\n\n## Conséquences\n\n- **Environ dix jours de perturbation** sur les propriétés MGM de Las Vegas : machines à sous, clés de chambres, distributeurs et systèmes de réservation hors-ligne ; check-in à la main pour les clients.\n- **Environ 100 millions de dollars** de manque à gagner selon le 8-K déposé à la SEC.\n- Environ **6 millions de clients** ont vu leur nom, contact, date de naissance et parfois numéro de permis exposés.\n- Le même groupe a été lié à une attaque parallèle sur **Caesars Entertainment**, qui a payé une rançon d’environ 15 millions de dollars.\n\n## Pourquoi c’est important\n\nMGM est désormais le cas d’école pour **l’ingénierie sociale du helpdesk comme vecteur d’attaque de premier rang**. La MFA n’aide à rien si le helpdesk la réinitialise pour quiconque appelle ; les fournisseurs d’identité comme Okta sont des infrastructures « joyaux de la couronne » qui méritent la rigueur administrative qu’on accorderait à un contrôleur de domaine ; et la **banalisation de l’accès initial via vishing** a abaissé la barre technique des intrusions catastrophiques.",
+      "timeline": [
+        {
+          "date": "2023-09-08",
+          "event": "Les opérateurs de Scattered Spider identifient un employé IT de MGM sur LinkedIn et appellent le helpdesk IT en se faisant passer pour lui."
+        },
+        {
+          "date": "2023-09-08",
+          "event": "Le helpdesk réinitialise la MFA de l’employé ciblé, ouvrant l’accès. Les attaquants escaladent jusqu’aux droits admin Okta."
+        },
+        {
+          "date": "2023-09-10",
+          "event": "MGM détecte une activité anormale sur Okta et arrête de larges portions de son SI. Casinos, machines à sous, clés de chambres et sites web tombent."
+        },
+        {
+          "date": "2023-09-11",
+          "event": "ALPHV/BlackCat déclenche un rançongiciel sur plus de 100 hyperviseurs ESXi après le refus de MGM de négocier."
+        },
+        {
+          "date": "2023-09-20",
+          "event": "La plupart des systèmes côté client sont rétablis après dix jours de perturbation."
+        },
+        {
+          "date": "2023-10-05",
+          "event": "Le 8-K de MGM chiffre l’impact à environ 100 millions de dollars de manque à gagner et de réponse à incident."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2023-09-10T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:11.648Z",
+  "updatedAt": "2026-11-30T20:59:15.510Z"
 }

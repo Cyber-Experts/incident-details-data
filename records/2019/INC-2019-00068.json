@@ -1,143 +1,61 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2019-00068",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2019-00068",
   "state": "published",
-  "lang": "en",
-  "title": "Zynga data breach (2019)",
-  "summary": "In September 2019, the hacker Gnosticplayers breached game developer Zynga, accessing data for nearly 173 million Words With Friends and Draw Something players. Exposed data included emails, usernames, phone numbers, and salted SHA-1 password hashes.",
-  "dates": {
-    "disclosed": "2019-09-01",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2019-09-01T12:00:00.000Z",
-    "updated": "2026-11-30T09:40:46.065Z"
+  "source": {
+    "key": "cb:zynga-2019-hibp",
+    "hash": "9b6a074e9966bcad535d3de44b69392bd0e065ff4aaeefe217fc9ae7b96c3f40"
   },
-  "claim": null,
+  "disclosedOn": "2019-09-01",
   "classification": {
-    "vector": "unknown",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "unknown",
+    "impact": "data-theft",
     "responseStatus": "resolved"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 4.8,
-    "base": 4.8,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 4.5,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 2
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:X/PS:2/OB:L/OS:U/SB:N/SS:0/H:P-PRI2/AS:C/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "credentials",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00566",
-    "name": "Zynga",
-    "slug": "zynga",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00053",
-      "name": "Gnosticplayers",
-      "slug": "gnosticplayers",
-      "externalIds": {
-        "misp": "f32e3682-9298-11e9-8dcb-639156d97cd1",
-        "malpedia": "Gnosticplayers"
-      }
-    }
+  "sectors": [
+    "information"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "data-breach",
+    "hibp",
+    "gnosticplayers",
+    "gaming",
+    "credential-leak"
+  ],
+  "figures": {
     "recordsAffected": 172869660,
-    "peopleAffected": 172869660,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "peopleAffected": 172869660
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:X/PS:2/OB:L/OS:U/SB:N/SS:0/H:P-PRI2",
+  "victim": {
+    "name": "Zynga",
+    "hq": {
+      "lat": 37.7749,
+      "lng": -122.4194,
+      "city": "San Francisco, United States"
+    }
+  },
+  "actorNames": [
+    "Gnosticplayers"
+  ],
+  "parties": [
     {
-      "date": "2019-09-02",
-      "event": "Cutoff date: accounts of players who installed Words With Friends before this date are exposed."
+      "role": "victim",
+      "ref": "ORG-00566",
+      "name": "Zynga"
     },
     {
-      "date": "2019-09",
-      "event": "The hacker Gnosticplayers breaches Zynga and exfiltrates player account data."
-    },
-    {
-      "date": "2019-09-12",
-      "event": "Zynga publicly acknowledges that certain player account information may have been illegally accessed."
-    },
-    {
-      "date": "2019-09",
-      "event": "Gnosticplayers claims to have stolen data on over 218 million users; investigation later puts the figure near 173 million."
-    },
-    {
-      "date": "2019-12",
-      "event": "The breach is reported in detail, with about 173 million unique accounts confirmed affected."
-    },
-    {
-      "date": "2019-12",
-      "event": "A proposed class-action lawsuit is filed against Zynga over the breach; data is loaded into Have I Been Pwned."
+      "role": "actor",
+      "ref": "ACT-00053",
+      "name": "Gnosticplayers"
     }
   ],
+  "crosswalk": {
+    "hibp": "Zynga",
+    "cyberbreaches": "zynga-2019-hibp"
+  },
   "references": [
     "https://haveibeenpwned.com/Breach/Zynga",
     "https://securityaffairs.com/95696/data-breach/zynga-data-breach.html",
@@ -145,21 +63,69 @@
     "https://www.cpomagazine.com/cyber-security/password-breach-of-game-developer-zynga-compromises-170-million-accounts/",
     "https://haveibeenpwned.com/PwnedWebsites#Zynga"
   ],
-  "crosswalk": {
-    "hibp": "Zynga",
-    "cyberbreaches": "zynga-2019-hibp"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Zynga data breach (2019)",
+      "summary": "In September 2019, the hacker Gnosticplayers breached game developer Zynga, accessing data for nearly 173 million Words With Friends and Draw Something players. Exposed data included emails, usernames, phone numbers, and salted SHA-1 password hashes.",
+      "timeline": [
+        {
+          "date": "2019-09-02",
+          "event": "Cutoff date: accounts of players who installed Words With Friends before this date are exposed."
+        },
+        {
+          "date": "2019-09",
+          "event": "The hacker Gnosticplayers breaches Zynga and exfiltrates player account data."
+        },
+        {
+          "date": "2019-09-12",
+          "event": "Zynga publicly acknowledges that certain player account information may have been illegally accessed."
+        },
+        {
+          "date": "2019-09",
+          "event": "Gnosticplayers claims to have stolen data on over 218 million users; investigation later puts the figure near 173 million."
+        },
+        {
+          "date": "2019-12",
+          "event": "The breach is reported in detail, with about 173 million unique accounts confirmed affected."
+        },
+        {
+          "date": "2019-12",
+          "event": "A proposed class-action lawsuit is filed against Zynga over the breach; data is loaded into Have I Been Pwned."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Fuite de données Zynga (2019)",
+      "summary": "En septembre 2019, le pirate Gnosticplayers a compromis le développeur de jeux Zynga, accédant aux données de près de 173 millions de joueurs de Words With Friends et Draw Something. Les données exposées comprenaient e-mails, noms d'utilisateur, numéros de téléphone et hachages de mots de passe SHA-1 salés.",
+      "timeline": [
+        {
+          "date": "2019-09-02",
+          "event": "Date butoir : les comptes des joueurs ayant installé Words With Friends avant cette date sont exposés."
+        },
+        {
+          "date": "2019-09",
+          "event": "Le pirate Gnosticplayers compromet Zynga et exfiltre les données de comptes de joueurs."
+        },
+        {
+          "date": "2019-09-12",
+          "event": "Zynga reconnaît publiquement que certaines informations de comptes de joueurs ont pu être consultées illégalement."
+        },
+        {
+          "date": "2019-09",
+          "event": "Gnosticplayers affirme avoir dérobé les données de plus de 218 millions d'utilisateurs ; l'enquête établira ensuite le chiffre à près de 173 millions."
+        },
+        {
+          "date": "2019-12",
+          "event": "La fuite est rapportée en détail, avec environ 173 millions de comptes uniques confirmés touchés."
+        },
+        {
+          "date": "2019-12",
+          "event": "Une proposition de recours collectif est déposée contre Zynga à propos de la fuite ; les données sont intégrées à Have I Been Pwned."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2019-09-01T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:01.611Z",
+  "updatedAt": "2026-11-30T09:40:46.065Z"
 }

@@ -1,125 +1,50 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00575",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00575",
   "state": "published",
-  "lang": "en",
-  "title": "ServiceNow discloses unauthenticated API flaw that let attackers query customer instance data",
-  "summary": "ServiceNow disclosed that a misconfigured, unauthenticated REST API endpoint allowed actors to query data from hosted customer instances, an issue the company patched on 5 June but did not publish a (login-gated) advisory for until days later.",
-  "dates": {
-    "disclosed": "2026-06-09",
-    "occurred": "2026-04-22",
-    "confirmed": null,
-    "published": "2026-06-09T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:54.910Z"
+  "source": {
+    "key": "cb:servicenow-unauthenticated-api-2026-06-09",
+    "hash": "eeaf804e29d4e2c0464ac68c069ee0a8e552b514532761ae205df3c020f47cbb"
   },
-  "claim": null,
+  "disclosedOn": "2026-06-09",
+  "occurredOn": "2026-04-22",
   "classification": {
-    "vector": "vulnerability-exploit",
-    "impact": "unknown",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "vector": "vulnerability-exploit",
     "responseStatus": "contained"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 0.5,
-    "base": 0.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 0,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:1/OB:U/OS:U/SB:N/SS:0/H:P-PRI1/AS:R/AC:U"
-  },
-  "harm": {
-    "data": null,
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "vulnerability-exploit",
+    "api-security",
+    "saas",
+    "data-exposure",
+    "servicenow",
+    "unauthenticated-access"
+  ],
+  "rated": "PB:U/PS:1/OB:U/OS:U/SB:N/SS:0/H:P-PRI1",
   "victim": {
-    "id": "ORG-03312",
     "name": "ServiceNow",
-    "slug": "servicenow",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 37.3879,
+      "lng": -121.9637,
+      "city": "Santa Clara, California, USA"
+    }
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "parties": [
     {
-      "date": "2026-04-22",
-      "event": "ServiceNow receives a confidential bug-bounty submission describing a similar unauthenticated-access issue."
-    },
-    {
-      "date": "2026-06-02",
-      "event": "Observed activity querying customer instances via the vulnerable endpoint begins, per reporting (around 2–3 June)."
-    },
-    {
-      "date": "2026-06-05",
-      "event": "ServiceNow applies a security update to hosted customer instances."
-    },
-    {
-      "date": "2026-06-09",
-      "event": "ServiceNow publishes advisory KB3067321 about the incident; the bulletin requires a customer support-portal login to read."
+      "role": "victim",
+      "ref": "ORG-03312",
+      "name": "ServiceNow"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "servicenow-unauthenticated-api-2026-06-09"
+  },
   "references": [
     "https://www.bleepingcomputer.com/news/security/servicenow-discloses-security-incident-exposing-customer-data/",
     "https://www.techtimes.com/articles/318166/20260610/servicenow-data-breach-gated-advisory-left-customers-unaware-exploited-zero-auth-api.htm",
@@ -127,18 +52,55 @@
     "https://www.triskelelabs.com/resources/servicenow-security-incident-unauthenticated-api-access-exposing-customer-data",
     "https://www.rescana.com/post/servicenow-api-security-incident-exposes-customer-data-analysis-of-unauthenticated-access-vulnerability-june-2026"
   ],
-  "crosswalk": {
-    "cyberbreaches": "servicenow-unauthenticated-api-2026-06-09"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "ServiceNow discloses unauthenticated API flaw that let attackers query customer instance data",
+      "summary": "ServiceNow disclosed that a misconfigured, unauthenticated REST API endpoint allowed actors to query data from hosted customer instances, an issue the company patched on 5 June but did not publish a (login-gated) advisory for until days later.",
+      "body": "On **9 June 2026**, **ServiceNow** — the Santa Clara enterprise software firm whose workflow platform underpins IT, HR, and customer-service operations at thousands of large organisations — disclosed a security incident in which actors had exploited an **unauthenticated REST API endpoint** to query data from hosted customer instances. The company applied a fix on 5 June but only posted an advisory, **KB3067321**, days later, and that bulletin sits behind a customer support-portal login.\n\n## What happened\n\nReporting attributes the issue to a Scripted REST Resource reachable at **`/api/now/related_list_edit/create`** that was deployed with its authentication requirement disabled (`requires_authentication=false`). That misconfiguration let a request without credentials query customer instance tables — potentially reaching data held by multiple tenants. Observed activity against customer instances is reported to trace back to around **2–3 June 2026**, before ServiceNow pushed its security update to hosted instances on **5 June**.\n\nServiceNow stated it believes the observed activity was **likely tied to security researchers or customer-led research** associated with bug-bounty submissions rather than malicious threat actors. The company had received a confidential bug-bounty report describing a similar issue on **22 April 2026** — roughly six weeks before the patch was applied.\n\n## Impact\n\n- An unauthenticated API endpoint that could be used to **query data from hosted customer instances**, with cross-tenant exposure reported as the central risk.\n- ServiceNow patched hosted instances on **5 June 2026** and characterises the activity as likely research-related rather than confirmed malicious exploitation.\n- The advisory (KB3067321) is **gated behind a support-portal login**, which several outlets noted left customers slow to learn of the exploited flaw.\n\n## Why it matters\n\nServiceNow sits at the centre of back-office automation for governments and large enterprises, so an unauthenticated path into instance data is a high-value target regardless of who first walked through it. The episode is a reminder of two recurring failure modes in SaaS security: a single mis-set authentication flag on one REST resource can undo the platform's tenant isolation, and **login-gated advisories** slow the very customers who most need to assess their exposure. Even where a vendor assesses the activity as likely benign research, the window between the original bug-bounty report and the fix — about six weeks — is the interval that matters to defenders.",
+      "timeline": [
+        {
+          "date": "2026-04-22",
+          "event": "ServiceNow receives a confidential bug-bounty submission describing a similar unauthenticated-access issue."
+        },
+        {
+          "date": "2026-06-02",
+          "event": "Observed activity querying customer instances via the vulnerable endpoint begins, per reporting (around 2–3 June)."
+        },
+        {
+          "date": "2026-06-05",
+          "event": "ServiceNow applies a security update to hosted customer instances."
+        },
+        {
+          "date": "2026-06-09",
+          "event": "ServiceNow publishes advisory KB3067321 about the incident; the bulletin requires a customer support-portal login to read."
+        }
+      ]
+    },
+    "fr": {
+      "title": "ServiceNow révèle une faille d'API sans authentification ayant permis d'interroger les données d'instances clientes",
+      "summary": "ServiceNow a révélé qu'un point de terminaison REST mal configuré et accessible sans authentification permettait d'interroger les données d'instances clientes hébergées, un problème corrigé le 5 juin mais dont l'avis (réservé aux clients connectés) n'a été publié que plusieurs jours plus tard.",
+      "body": "Le **9 juin 2026**, **ServiceNow** — l'éditeur de logiciels d'entreprise de Santa Clara dont la plateforme de gestion de flux soutient les opérations informatiques, RH et de service client de milliers de grandes organisations — a révélé un incident de sécurité au cours duquel des acteurs avaient exploité un **point de terminaison REST accessible sans authentification** pour interroger les données d'instances clientes hébergées. L'entreprise a appliqué un correctif le 5 juin, mais n'a publié son avis, **KB3067321**, que plusieurs jours plus tard, ce bulletin étant en outre réservé aux clients connectés au portail de support.\n\n## Ce qui s'est passé\n\nLes rapports attribuent le problème à une ressource REST scriptée accessible à l'adresse **`/api/now/related_list_edit/create`**, déployée avec son exigence d'authentification désactivée (`requires_authentication=false`). Cette mauvaise configuration permettait à une requête sans identifiants d'interroger les tables d'instances clientes — atteignant potentiellement des données détenues par plusieurs locataires. L'activité observée contre les instances clientes remonterait à environ les **2-3 juin 2026**, avant que ServiceNow ne diffuse sa mise à jour de sécurité aux instances hébergées le **5 juin**.\n\nServiceNow a déclaré estimer que l'activité observée était **vraisemblablement liée à des chercheurs en sécurité ou à des recherches menées par des clients** dans le cadre de signalements de bug bounty, plutôt qu'à des acteurs malveillants. L'entreprise avait reçu un signalement confidentiel de bug bounty décrivant un problème similaire le **22 avril 2026** — soit environ six semaines avant l'application du correctif.\n\n## Impact\n\n- Un point de terminaison d'API sans authentification pouvant servir à **interroger les données d'instances clientes hébergées**, l'exposition entre locataires étant présentée comme le risque central.\n- ServiceNow a corrigé les instances hébergées le **5 juin 2026** et qualifie l'activité de probablement liée à de la recherche plutôt que d'exploitation malveillante confirmée.\n- L'avis (KB3067321) est **réservé aux utilisateurs connectés au portail de support**, ce que plusieurs médias ont relevé comme ayant ralenti l'information des clients sur la faille exploitée.\n\n## Pourquoi c'est important\n\nServiceNow se situe au cœur de l'automatisation administrative des gouvernements et des grandes entreprises ; un accès sans authentification aux données d'instances constitue donc une cible de grande valeur, quel que soit celui qui l'a emprunté en premier. L'épisode rappelle deux défaillances récurrentes de la sécurité SaaS : un seul indicateur d'authentification mal réglé sur une ressource REST peut anéantir l'isolation entre locataires de la plateforme, et les **avis réservés aux clients connectés** ralentissent précisément ceux qui ont le plus besoin d'évaluer leur exposition. Même lorsqu'un éditeur juge l'activité probablement bénigne, le délai entre le signalement initial du bug bounty et le correctif — environ six semaines — est l'intervalle qui compte pour les défenseurs.",
+      "timeline": [
+        {
+          "date": "2026-04-22",
+          "event": "ServiceNow reçoit un signalement confidentiel de bug bounty décrivant un problème similaire d'accès sans authentification."
+        },
+        {
+          "date": "2026-06-02",
+          "event": "Une activité d'interrogation des instances clientes via le point de terminaison vulnérable débute, selon les rapports (vers les 2-3 juin)."
+        },
+        {
+          "date": "2026-06-05",
+          "event": "ServiceNow applique une mise à jour de sécurité aux instances clientes hébergées."
+        },
+        {
+          "date": "2026-06-09",
+          "event": "ServiceNow publie l'avis KB3067321 au sujet de l'incident ; le bulletin nécessite une connexion au portail de support client pour être consulté."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-06-09T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:20.484Z",
+  "updatedAt": "2026-11-30T21:00:54.910Z"
 }

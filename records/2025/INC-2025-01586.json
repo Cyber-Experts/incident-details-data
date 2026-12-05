@@ -1,144 +1,74 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2025-01586",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2025-01586",
   "state": "published",
-  "lang": "en",
-  "title": "Leak at Malakoff Humanis (via Itelis)",
-  "summary": "In November 2025, optical-care platform Itelis was breached via the impersonation of a partner optician, exposing health and identity data of Malakoff Humanis (and AXA) members from optical reimbursement claims processed between 2020 and 2022.",
-  "dates": {
-    "disclosed": "2025-11-24",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2025-11-24T12:00:00.000Z",
-    "updated": "2026-11-28T10:30:49.693Z"
+  "source": {
+    "key": "cb:malakoff-humanis-2025-11-24-blf",
+    "hash": "bec424ef46585b431e27859f0d14e4ed7b712513c521c9ae55e5d82ce3f8c28c"
   },
-  "claim": null,
+  "eventKey": "chain:itelis-2025-11-25-blf",
+  "disclosedOn": "2025-11-24",
   "classification": {
-    "vector": "supply-chain",
+    "confidence": "reported",
     "impact": "data-theft",
-    "motive": "unknown",
+    "vector": "supply-chain",
+    "responseStatus": "ongoing",
     "causes": [
       "ICE-401"
-    ],
-    "confidence": "reported",
-    "actorType": "unknown",
-    "responseStatus": "ongoing"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2.3,
-    "base": 2.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 2.1,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "O",
-      "SP": "C"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:3/OB:L/OS:U/SB:U/SS:U/H:P-PRI3/AS:R/AC:O/SP:C"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "special",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "FR"
+  ],
   "victim": {
-    "id": "ORG-02708",
     "name": "Malakoff Humanis",
-    "slug": "malakoff-humanis",
-    "sectors": [
-      "healthcare"
-    ],
-    "naics": [
-      "62"
-    ],
-    "countries": [
-      "FR"
-    ],
-    "sameEvent": [
-      "INC-2025-01582",
-      "INC-2025-01587",
-      "INC-2025-01590",
-      "INC-2025-01601"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 47.9047,
+      "lng": 1.9475,
+      "city": "Malakoff Humanis, Saint-Jean-de-Braye"
+    }
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [
+  "parties": [
     {
-      "id": "ORG-02714",
+      "role": "victim",
+      "ref": "ORG-02708",
+      "name": "Malakoff Humanis"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-02714",
       "name": "Itelis",
-      "slug": "itelis"
+      "enriched": true
     }
   ],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [
-      "INC-2025-01590"
-    ],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2025-01590",
+      "createdAt": "2026-11-28T01:46:06.713Z"
+    }
+  ],
+  "crosswalk": {
+    "cyberbreaches": "malakoff-humanis-2025-11-24-blf"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [],
   "references": [
     "https://www.stroople.com/data-breach-observatory/data-breach-itelis-november-2025/",
     "https://next.ink/brief_article/fuite-de-donnees-personnelles-chez-itelis-axa-nom-dossier-correction-numero-secu/",
     "https://frenchbreaches.com/alertes/itelis-impactant-aprs-axa-malakoff-humanis-ag2r--b73e8c179406"
   ],
-  "crosswalk": {
-    "cyberbreaches": "malakoff-humanis-2025-11-24-blf"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Leak at Malakoff Humanis (via Itelis)",
+      "summary": "In November 2025, optical-care platform Itelis was breached via the impersonation of a partner optician, exposing health and identity data of Malakoff Humanis (and AXA) members from optical reimbursement claims processed between 2020 and 2022."
+    },
+    "fr": {
+      "title": "Fuite chez Malakoff Humanis (via Itelis)",
+      "summary": "En novembre 2025, la plateforme de soins optiques Itelis a été compromise via l'usurpation de l'identité d'un opticien partenaire, exposant des données de santé et d'identité d'adhérents Malakoff Humanis (et AXA) issues de remboursements optiques traités entre 2020 et 2022."
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2025-11-24T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:00.557Z",
+  "updatedAt": "2026-11-28T10:30:49.693Z"
 }

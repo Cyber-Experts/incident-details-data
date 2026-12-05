@@ -1,163 +1,96 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2022-00055",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2022-00055",
   "state": "published",
-  "lang": "en",
-  "title": "Greek Predatorgate surveillance scandal",
-  "summary": "Greece's 'Predatorgate' wiretapping scandal exposed the use of Intellexa/Cytrox's Predator spyware and parallel legal surveillance against journalists, politicians and officials, toppling intelligence chiefs and ending in landmark 2026 convictions.",
-  "dates": {
-    "disclosed": "2022-07-26",
-    "occurred": "2021-01-01",
-    "confirmed": null,
-    "published": "2022-07-26T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:11.672Z"
+  "source": {
+    "key": "cb:greece-predatorgate-2022",
+    "hash": "b18e34d50414ad16d138af71431c268577f1178c4ddcd016702f01fd0a534795"
   },
-  "claim": null,
+  "disclosedOn": "2022-07-26",
+  "occurredOn": "2021-01-01",
   "classification": {
-    "vector": "zero-day",
-    "impact": "data-theft",
-    "motive": "espionage",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "state",
-    "responseStatus": "resolved"
+    "impact": "data-theft",
+    "vector": "zero-day",
+    "motive": "espionage",
+    "responseStatus": "resolved",
+    "actorType": "state"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.1,
-    "base": 1.2,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:L/PS:1/OB:L/OS:U/SB:U/SS:U/H:P-PRI1/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "GR"
+  ],
+  "tags": [
+    "espionage",
+    "spyware",
+    "predator",
+    "intellexa",
+    "surveillance",
+    "greece"
+  ],
+  "figures": {
+    "peopleAffected": 92
   },
   "victim": {
     "name": "Greek journalists, politicians and state officials",
     "kind": "group",
-    "slug": null,
-    "sectors": [
-      "public-administration"
-    ],
-    "naics": [
-      "92"
-    ],
-    "countries": [
-      "GR"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 37.9838,
+      "lng": 23.7275,
+      "city": "Athens"
+    }
   },
-  "actors": [
+  "actorNames": [
+    "Intellexa",
+    "Cytrox"
+  ],
+  "parties": [
     {
-      "id": "ACT-01308",
-      "name": "Cytrox",
-      "slug": "cytrox"
+      "role": "actor",
+      "ref": "ACT-01307",
+      "name": "Intellexa"
     },
     {
-      "id": "ACT-01307",
-      "name": "Intellexa",
-      "slug": "intellexa"
-    }
-  ],
-  "individuals": [],
-  "malware": [
+      "role": "actor",
+      "ref": "ACT-01308",
+      "name": "Cytrox"
+    },
     {
-      "name": "Predator",
-      "slug": "predator"
-    }
-  ],
-  "products": [
+      "role": "malware",
+      "ref": "malware/predator",
+      "name": "Predator"
+    },
     {
+      "role": "exploited-product",
+      "ref": "product/apple-multiple-products",
       "name": "Apple Multiple Products",
-      "slug": "apple-multiple-products"
+      "enriched": true
     },
     {
+      "role": "exploited-product",
+      "ref": "product/google-chromium-portals",
       "name": "Google Chromium Portals",
-      "slug": "google-chromium-portals"
+      "enriched": true
     }
   ],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": 92,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [
-    "CVE-2021-37973",
-    "CVE-2023-41991",
-    "CVE-2023-41992",
-    "CVE-2023-41993"
-  ],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "cves": [
     {
-      "date": "2021-01-01",
-      "event": "The first confirmed SMS messages carrying Predator infection links are sent, some appearing to originate from a phone tied to the PM's general secretary."
+      "id": "CVE-2021-37973"
     },
     {
-      "date": "2022-03-01",
-      "event": "Journalist Thanasis Koukakis learns his phone was infected with Predator spyware after analysis by Citizen Lab and inquiries to ADAE."
+      "id": "CVE-2023-41991"
     },
     {
-      "date": "2022-07-26",
-      "event": "PASOK-KINAL leader and MEP Nikos Androulakis reveals an attempted Predator infection of his phone, igniting the national scandal."
+      "id": "CVE-2023-41992"
     },
     {
-      "date": "2022-08-05",
-      "event": "Grigoris Dimitriadis, the PM's nephew and general secretary, and EYP intelligence chief Panagiotis Kontoleon both resign."
-    },
-    {
-      "date": "2023-01-24",
-      "event": "Regulator ADAE confirms surveillance of several individuals; investigations document 92 phones targeted via 220 malicious SMS."
-    },
-    {
-      "date": "2026-02-26",
-      "event": "An Athens court convicts four people, including Intellexa executives and two Israeli nationals, for the illegal spyware operation."
+      "id": "CVE-2023-41993"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "greece-predatorgate-2022"
+  },
   "references": [
     "https://en.wikipedia.org/wiki/2022_Greek_surveillance_scandal",
     "https://www.amnesty.org/en/latest/news/2026/02/greece-spyware-scandal/",
@@ -165,20 +98,71 @@
     "https://www.aljazeera.com/news/2026/2/26/greek-court-finds-4-guilty-in-major-2022-spyware-scandal",
     "https://thehackernews.com/2022/05/cytroxs-predator-spyware-target-android.html"
   ],
-  "crosswalk": {
-    "cyberbreaches": "greece-predatorgate-2022"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Espionage"
+  "texts": {
+    "en": {
+      "title": "Greek Predatorgate surveillance scandal",
+      "summary": "Greece's 'Predatorgate' wiretapping scandal exposed the use of Intellexa/Cytrox's Predator spyware and parallel legal surveillance against journalists, politicians and officials, toppling intelligence chiefs and ending in landmark 2026 convictions.",
+      "body": "The **Greek 'Predatorgate' scandal** — also called the Greek Watergate — was a sprawling surveillance affair that erupted in **2022** when it emerged that journalists, opposition politicians, ministers and senior officials had been targeted both by the state intelligence service and by the commercial **Predator** spyware sold by the Athens-based **Intellexa** alliance (and its component firm **Cytrox**).\n\n## What happened\n\nThe scandal surfaced in stages. In early **2022**, financial journalist **Thanasis Koukakis** discovered, with help from **Citizen Lab**, that his phone had been infected with **Predator** — invasive mercenary spyware that can silently access a device's messages, microphone and camera. Months later, on **26 July 2022**, **Nikos Androulakis**, leader of the opposition **PASOK-KINAL** party and a Member of the European Parliament, revealed an attempted Predator infection of his own phone.\n\nInvestigations documented that around **92 smartphones** had been targeted via roughly **220 malicious SMS messages** sent through bulk-messaging services, with infection links sometimes appearing to originate from a number linked to the Prime Minister's office. Targets spanned businessmen, prosecutors, military officers, government ministers and journalists. Predator relied on **zero-day and n-day exploit chains** (in Chrome, Android and later iOS) to compromise fully-patched phones.\n\n## Impact\n\n- Approximately **92 phones** were targeted; confirmed Predator victims included journalists and the leader of a parliamentary opposition party.\n- On **5 August 2022**, **Grigoris Dimitriadis** (the PM's nephew and general secretary) and **Panagiotis Kontoleon**, head of the **EYP** national intelligence service, both resigned.\n- The affair triggered a **European Parliament PEGA committee** inquiry into spyware abuse across the EU.\n\n## Resolution\n\nIn a landmark ruling on **26 February 2026**, an **Athens court convicted four individuals** — including executives of the Intellexa spyware business and two Israeli nationals — of unlawfully accessing information systems, violating communications privacy and interfering with personal-data systems, handing down prison sentences. Human-rights groups described it as a rare instance of **judicial accountability** for commercial spyware abuse.\n\n## Why it matters\n\nPredatorgate is one of Europe's most consequential **mercenary-spyware** scandals. It demonstrated that EU-based vendors could supply intrusion tools used against a member state's own journalists and politicians, blurring the line between lawful intelligence and illegal surveillance. It fuelled EU-wide debate over spyware regulation, contributed to **U.S. sanctions and visa restrictions** on the Intellexa group, and — through the 2026 convictions — set an early precedent that executives behind such tools can face criminal liability.",
+      "timeline": [
+        {
+          "date": "2021-01-01",
+          "event": "The first confirmed SMS messages carrying Predator infection links are sent, some appearing to originate from a phone tied to the PM's general secretary."
+        },
+        {
+          "date": "2022-03-01",
+          "event": "Journalist Thanasis Koukakis learns his phone was infected with Predator spyware after analysis by Citizen Lab and inquiries to ADAE."
+        },
+        {
+          "date": "2022-07-26",
+          "event": "PASOK-KINAL leader and MEP Nikos Androulakis reveals an attempted Predator infection of his phone, igniting the national scandal."
+        },
+        {
+          "date": "2022-08-05",
+          "event": "Grigoris Dimitriadis, the PM's nephew and general secretary, and EYP intelligence chief Panagiotis Kontoleon both resign."
+        },
+        {
+          "date": "2023-01-24",
+          "event": "Regulator ADAE confirms surveillance of several individuals; investigations document 92 phones targeted via 220 malicious SMS."
+        },
+        {
+          "date": "2026-02-26",
+          "event": "An Athens court convicts four people, including Intellexa executives and two Israeli nationals, for the illegal spyware operation."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Scandale de surveillance grec « Predatorgate »",
+      "summary": "Le scandale d'écoutes grec « Predatorgate » a révélé l'usage du logiciel espion Predator d'Intellexa/Cytrox et d'une surveillance légale parallèle contre des journalistes, politiciens et fonctionnaires, faisant tomber des chefs du renseignement et aboutissant aux condamnations historiques de 2026.",
+      "body": "Le **scandale grec « Predatorgate »** — aussi appelé le Watergate grec — fut une vaste affaire de surveillance qui a éclaté en **2022** lorsqu'il est apparu que des journalistes, des politiciens d'opposition, des ministres et de hauts fonctionnaires avaient été ciblés à la fois par le service de renseignement de l'État et par le logiciel espion commercial **Predator** vendu par l'alliance **Intellexa**, basée à Athènes (et sa société composante **Cytrox**).\n\n## Ce qui s'est passé\n\nLe scandale a éclaté par étapes. Début **2022**, le journaliste financier **Thanasis Koukakis** a découvert, avec l'aide de **Citizen Lab**, que son téléphone avait été infecté par **Predator** — un logiciel espion mercenaire invasif capable d'accéder silencieusement aux messages, au microphone et à la caméra d'un appareil. Des mois plus tard, le **26 juillet 2022**, **Nikos Androulakis**, chef du parti d'opposition **PASOK-KINAL** et député au Parlement européen, a révélé une tentative d'infection Predator de son propre téléphone.\n\nLes enquêtes ont établi qu'environ **92 smartphones** avaient été ciblés via quelque **220 SMS malveillants** envoyés par des services d'envoi en masse, les liens d'infection semblant parfois provenir d'un numéro lié au cabinet du Premier ministre. Les cibles allaient d'hommes d'affaires à des procureurs, officiers militaires, ministres et journalistes. Predator s'appuyait sur des **chaînes d'exploits zero-day et n-day** (dans Chrome, Android puis iOS) pour compromettre des téléphones entièrement à jour.\n\n## Impact\n\n- Environ **92 téléphones** ont été ciblés ; les victimes confirmées de Predator comprenaient des journalistes et le chef d'un parti d'opposition parlementaire.\n- Le **5 août 2022**, **Grigoris Dimitriadis** (neveu et secrétaire général du Premier ministre) et **Panagiotis Kontoleon**, chef du service de renseignement national **EYP**, ont tous deux démissionné.\n- L'affaire a déclenché une enquête de la **commission PEGA du Parlement européen** sur les abus de logiciels espions dans l'UE.\n\n## Résolution\n\nDans une décision historique du **26 février 2026**, un **tribunal d'Athènes a condamné quatre personnes** — dont des dirigeants de l'entreprise de logiciels espions Intellexa et deux ressortissants israéliens — pour accès illégal à des systèmes d'information, violation de la confidentialité des communications et interférence avec des systèmes de données personnelles, prononçant des peines de prison. Les organisations de défense des droits humains y ont vu un rare cas de **responsabilité judiciaire** pour l'abus de logiciels espions commerciaux.\n\n## Pourquoi c'est important\n\nPredatorgate est l'un des scandales de **logiciels espions mercenaires** les plus lourds de conséquences en Europe. Il a démontré que des éditeurs basés dans l'UE pouvaient fournir des outils d'intrusion utilisés contre les propres journalistes et politiciens d'un État membre, brouillant la frontière entre renseignement légal et surveillance illégale. Il a alimenté le débat à l'échelle de l'UE sur la régulation des logiciels espions, a contribué à des **sanctions et restrictions de visa américaines** contre le groupe Intellexa, et — par les condamnations de 2026 — a créé un précédent précoce selon lequel les dirigeants à l'origine de tels outils peuvent voir leur responsabilité pénale engagée.",
+      "timeline": [
+        {
+          "date": "2021-01-01",
+          "event": "Les premiers SMS confirmés portant des liens d'infection Predator sont envoyés, certains semblant provenir d'un téléphone lié au secrétaire général du Premier ministre."
+        },
+        {
+          "date": "2022-03-01",
+          "event": "Le journaliste Thanasis Koukakis apprend que son téléphone a été infecté par le logiciel espion Predator après une analyse de Citizen Lab et des demandes auprès de l'ADAE."
+        },
+        {
+          "date": "2022-07-26",
+          "event": "Le chef du PASOK-KINAL et eurodéputé Nikos Androulakis révèle une tentative d'infection Predator de son téléphone, déclenchant le scandale national."
+        },
+        {
+          "date": "2022-08-05",
+          "event": "Grigoris Dimitriadis, neveu et secrétaire général du Premier ministre, et le chef du renseignement EYP Panagiotis Kontoleon démissionnent tous deux."
+        },
+        {
+          "date": "2023-01-24",
+          "event": "Le régulateur ADAE confirme la surveillance de plusieurs personnes ; les enquêtes documentent 92 téléphones ciblés via 220 SMS malveillants."
+        },
+        {
+          "date": "2026-02-26",
+          "event": "Un tribunal d'Athènes condamne quatre personnes, dont des dirigeants d'Intellexa et deux ressortissants israéliens, pour l'opération illégale de logiciel espion."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2022-07-26T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:09.345Z",
+  "updatedAt": "2026-11-30T20:59:11.672Z"
 }

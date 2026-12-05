@@ -1,134 +1,48 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2021-00097",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2021-00097",
   "state": "published",
-  "lang": "en",
-  "title": "Twitch source-code and creator-payout leak",
-  "summary": "A server misconfiguration exposed Twitch's entire Git repository to an anonymous attacker, who leaked 125 GB of data — the full source code with commit history, internal tools, and three years of creator payout figures — as a torrent on 4chan.",
-  "dates": {
-    "disclosed": "2021-10-06",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2021-10-06T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:08.571Z"
+  "source": {
+    "key": "cb:twitch-2021",
+    "hash": "ca5f509574827715410baca8c6d2f566669ed12573c392bed6e22575648847c0"
   },
-  "claim": null,
+  "disclosedOn": "2021-10-06",
   "classification": {
-    "vector": "unknown",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "impact": "data-theft",
     "responseStatus": "resolved"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2.3,
-    "base": 2.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 2.1,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      },
-      {
-        "party": "organisations",
-        "kind": "PRI",
-        "severity": 3
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:1/OB:L/OS:3/SB:U/SS:U/H:P-PRI1+O-PRI3/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": "protected",
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "data-breach",
+    "source-code-leak",
+    "misconfiguration",
+    "twitch",
+    "amazon",
+    "git"
+  ],
   "victim": {
-    "id": "ORG-00802",
     "name": "Twitch",
-    "slug": "twitch",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 47.6092,
+      "lng": -122.3391,
+      "city": "San Francisco, California (Amazon HQ Seattle, Washington)"
+    }
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "parties": [
     {
-      "date": "2021-10-06",
-      "event": "An anonymous user posts a 125 GB torrent to 4chan labelled \"part one,\" containing Twitch's source code, internal tools, and creator payout data."
-    },
-    {
-      "date": "2021-10-06",
-      "event": "Streamers begin confirming that the leaked payout figures for their own accounts are accurate; Twitch acknowledges a breach has occurred."
-    },
-    {
-      "date": "2021-10-06",
-      "event": "Twitch confirms the breach publicly, stating its teams are \"working with urgency\" to investigate."
-    },
-    {
-      "date": "2021-10-08",
-      "event": "Twitch attributes the breach to a server configuration change that mistakenly exposed data to an unauthorised third party, and resets all stream keys."
-    },
-    {
-      "date": "2021-10-15",
-      "event": "Twitch confirms login credentials and full credit-card numbers were not exposed; passwords on the platform are hashed and were not among compromised systems."
+      "role": "victim",
+      "ref": "ORG-00802",
+      "name": "Twitch"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "twitch-2021"
+  },
   "references": [
     "https://techcrunch.com/2021/10/06/hacker-leaks-twitch-source-code-and-creator-payout-data/",
     "https://www.engadget.com/twitch-data-breach-reveals-creator-payouts-source-code-and-more-112012011.html",
@@ -136,20 +50,63 @@
     "https://portswigger.net/daily-swig/twitch-breach-leads-to-leak-of-source-code-and-streamer-earnings-data",
     "https://www.bbc.com/news/technology-58817658"
   ],
-  "crosswalk": {
-    "cyberbreaches": "twitch-2021"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Twitch source-code and creator-payout leak",
+      "summary": "A server misconfiguration exposed Twitch's entire Git repository to an anonymous attacker, who leaked 125 GB of data — the full source code with commit history, internal tools, and three years of creator payout figures — as a torrent on 4chan.",
+      "body": "On **6 October 2021**, an anonymous user posted a **125 GB torrent** to the 4chan message board, labelling it \"part one\" of a leak from **Twitch**, the Amazon-owned live-streaming platform. The dump contained the entirety of Twitch's source code, internal developer tooling, and — most damagingly for the company's relationships with its biggest stars — **three years of creator payout figures**. The leaker stated the goal was to \"foster more disruption and competition in the online video streaming space,\" and tagged the post with a slur describing the Twitch community as a \"disgusting toxic cesspool.\"\n\n## What happened\n\nThe breach did not involve malware, ransomware, or an exploited software vulnerability. Twitch attributed it to a **server configuration change** that \"was subsequently accessed by a malicious third party.\" In effect, a change to a server's settings inadvertently exposed an internal **Git repository** to the public internet, and the attacker simply cloned it.\n\nBecause the attacker had pulled the Git repository wholesale, the leak included the **full commit history** of Twitch's codebase \"going back to its early beginnings.\"\n\n## What was leaked\n\nThe 125 GB archive included:\n\n- **The complete source code** for Twitch's website, mobile, desktop, and console clients, with full commit history.\n- **Proprietary SDKs** and internal AWS services Twitch relied on.\n- The source for Twitch-owned properties **IGDB** and **CurseForge**.\n- **Creator payout reports** spanning 2019, 2020, and the first three quarters of 2021 — exposing exactly how much Twitch paid each of its top streamers. The data revealed that **more than 13 accounts** had earned over $108,000 annually since 2019, with top earners pulling in millions.\n- **\"Vapor,\"** an unreleased Amazon Game Studios project described as a Steam competitor.\n- **Twitch's internal red-teaming and security tooling** — the very tools its security team used to test its own defences.\n\n## What was not leaked\n\nTwitch's investigation determined that the breach **did not expose login credentials or full credit-card numbers**. User passwords are hashed (bcrypt), and the systems storing password data were not among those compromised. As a precaution, Twitch **reset all stream keys** and urged users to enable two-factor authentication.\n\n## Impact\n\nThe financial figures were the most viral element of the leak, recalibrating public understanding of how Twitch's economy worked and souring relations between the platform and creators who learned how their earnings compared to peers. The exposure of the full source code and internal security tooling was a serious long-term risk: adversaries gained a roadmap of Twitch's architecture and defensive playbook.\n\nThe attacker promised additional \"parts\" that never materialised at the same scale, suggesting the leak may have been opportunistic rather than part of a sustained campaign.\n\n## Why it matters\n\nThe Twitch leak is a textbook case of a **single misconfiguration cascading into a total-source-code exposure**. There was no sophisticated intrusion chain — just a server whose access controls were changed incorrectly. It underscores that for organisations with monolithic Git infrastructure, **a configuration error can be as catastrophic as a zero-day**, and that segmenting source code, payout data, and internal tooling across separate trust boundaries is essential. Leaking a company's own red-team tooling alongside its source code is a worst-case combination: it hands attackers both the map and the methodology.",
+      "timeline": [
+        {
+          "date": "2021-10-06",
+          "event": "An anonymous user posts a 125 GB torrent to 4chan labelled \"part one,\" containing Twitch's source code, internal tools, and creator payout data."
+        },
+        {
+          "date": "2021-10-06",
+          "event": "Streamers begin confirming that the leaked payout figures for their own accounts are accurate; Twitch acknowledges a breach has occurred."
+        },
+        {
+          "date": "2021-10-06",
+          "event": "Twitch confirms the breach publicly, stating its teams are \"working with urgency\" to investigate."
+        },
+        {
+          "date": "2021-10-08",
+          "event": "Twitch attributes the breach to a server configuration change that mistakenly exposed data to an unauthorised third party, and resets all stream keys."
+        },
+        {
+          "date": "2021-10-15",
+          "event": "Twitch confirms login credentials and full credit-card numbers were not exposed; passwords on the platform are hashed and were not among compromised systems."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Fuite du code source et des rémunérations des créateurs de Twitch",
+      "summary": "Une mauvaise configuration de serveur a exposé l'intégralité du dépôt Git de Twitch à un attaquant anonyme, qui a diffusé 125 Go de données — le code source complet avec l'historique des commits, les outils internes et trois ans de chiffres de rémunération des créateurs — sous forme de torrent sur 4chan.",
+      "body": "Le **6 octobre 2021**, un utilisateur anonyme a publié un **torrent de 125 Go** sur le forum 4chan, l'intitulant « part one » d'une fuite provenant de **Twitch**, la plateforme de diffusion en direct détenue par Amazon. L'archive contenait l'intégralité du code source de Twitch, ses outils de développement internes et — élément le plus dommageable pour les relations de l'entreprise avec ses plus grandes vedettes — **trois ans de chiffres de rémunération des créateurs**. L'auteur de la fuite a déclaré que son but était de « favoriser davantage de perturbation et de concurrence dans l'espace du streaming vidéo en ligne », et a accompagné sa publication d'une insulte décrivant la communauté Twitch comme un « cloaque toxique répugnant ».\n\n## Ce qui s'est passé\n\nLa fuite n'a impliqué ni maliciel, ni rançongiciel, ni exploitation d'une vulnérabilité logicielle. Twitch l'a attribuée à une **modification de configuration serveur** « à laquelle un tiers malveillant a ensuite accédé ». Concrètement, un changement dans les paramètres d'un serveur a exposé par inadvertance un **dépôt Git** interne à l'Internet public, et l'attaquant l'a simplement cloné.\n\nComme l'attaquant avait récupéré le dépôt Git dans son intégralité, la fuite incluait l'**historique complet des commits** de la base de code de Twitch « remontant à ses tout débuts ».\n\n## Ce qui a fuité\n\nL'archive de 125 Go comprenait :\n\n- **Le code source complet** du site web, des clients mobile, ordinateur et console de Twitch, avec l'historique complet des commits.\n- Des **SDK propriétaires** et des services AWS internes sur lesquels Twitch s'appuyait.\n- Le code source des propriétés détenues par Twitch, **IGDB** et **CurseForge**.\n- Des **rapports de rémunération des créateurs** couvrant 2019, 2020 et les trois premiers trimestres de 2021 — révélant exactement combien Twitch payait chacun de ses meilleurs streamers. Les données ont révélé que **plus de 13 comptes** avaient gagné plus de 108 000 dollars par an depuis 2019, les mieux rémunérés engrangeant des millions.\n- **« Vapor »**, un projet inédit d'Amazon Game Studios décrit comme un concurrent de Steam.\n- **Les outils internes de red team et de sécurité de Twitch** — les outils mêmes que son équipe de sécurité utilisait pour tester ses propres défenses.\n\n## Ce qui n'a pas fuité\n\nL'enquête de Twitch a déterminé que la fuite **n'a pas exposé les identifiants de connexion ni les numéros de carte de crédit complets**. Les mots de passe des utilisateurs sont hachés (bcrypt), et les systèmes stockant ces données ne faisaient pas partie de ceux compromis. Par précaution, Twitch a **réinitialisé toutes les clés de stream** et exhorté les utilisateurs à activer l'authentification à deux facteurs.\n\n## Impact\n\nLes chiffres financiers ont été l'élément le plus viral de la fuite, recalibrant la perception publique du fonctionnement de l'économie de Twitch et dégradant les relations entre la plateforme et les créateurs qui ont découvert comment leurs revenus se comparaient à ceux de leurs pairs. L'exposition du code source complet et des outils de sécurité internes constituait un risque grave à long terme : les adversaires ont obtenu une cartographie de l'architecture de Twitch et de son arsenal défensif.\n\nL'attaquant a promis d'autres « parties » qui ne se sont jamais matérialisées à la même échelle, ce qui laisse penser que la fuite était opportuniste plutôt que partie d'une campagne soutenue.\n\n## Pourquoi c'est important\n\nLa fuite Twitch est un cas d'école d'une **simple mauvaise configuration dégénérant en une exposition totale du code source**. Il n'y a eu aucune chaîne d'intrusion sophistiquée — seulement un serveur dont les contrôles d'accès ont été modifiés de façon incorrecte. Elle souligne que pour les organisations dotées d'une infrastructure Git monolithique, **une erreur de configuration peut être aussi catastrophique qu'une faille zero-day**, et qu'il est essentiel de cloisonner code source, données de rémunération et outils internes dans des périmètres de confiance distincts. Divulguer les propres outils de red team d'une entreprise aux côtés de son code source est une combinaison du pire scénario : elle remet aux attaquants à la fois la carte et la méthodologie.",
+      "timeline": [
+        {
+          "date": "2021-10-06",
+          "event": "Un utilisateur anonyme publie sur 4chan un torrent de 125 Go intitulé « part one », contenant le code source de Twitch, ses outils internes et les données de rémunération des créateurs."
+        },
+        {
+          "date": "2021-10-06",
+          "event": "Des streamers commencent à confirmer que les chiffres de rémunération divulgués pour leurs propres comptes sont exacts ; Twitch reconnaît qu'une intrusion a eu lieu."
+        },
+        {
+          "date": "2021-10-06",
+          "event": "Twitch confirme publiquement la fuite, déclarant que ses équipes « travaillent avec urgence » pour enquêter."
+        },
+        {
+          "date": "2021-10-08",
+          "event": "Twitch attribue la fuite à une modification de configuration serveur ayant exposé par erreur des données à un tiers non autorisé, et réinitialise toutes les clés de stream."
+        },
+        {
+          "date": "2021-10-15",
+          "event": "Twitch confirme que les identifiants de connexion et les numéros de carte de crédit complets n'ont pas été exposés ; les mots de passe de la plateforme sont hachés et ne faisaient pas partie des systèmes compromis."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2021-10-06T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:07.701Z",
+  "updatedAt": "2026-11-30T20:59:08.571Z"
 }

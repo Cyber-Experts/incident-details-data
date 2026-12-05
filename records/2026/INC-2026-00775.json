@@ -1,121 +1,53 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00775",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00775",
   "state": "published",
-  "lang": "en",
-  "title": "LiteLLM 1.107.0 release hijacked in supply-chain attack that stole credentials and loaded a backdoor",
-  "summary": "A malicious LiteLLM 1.107.0 build, pushed to PyPI and public Docker registries via stolen developer tokens, planted a credential stealer and a backdoor in the popular open-source LLM proxy.",
-  "dates": {
-    "disclosed": "2026-10-21",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2026-10-21T12:00:00.000Z",
-    "updated": "2026-11-30T21:01:03.148Z"
+  "source": {
+    "key": "cb:litellm-2026-10-21",
+    "hash": "3a25761e0b724f267ae448408161bd3002a8a0a0b61521de59a9b1bf3bb5c575"
   },
-  "claim": null,
+  "disclosedOn": "2026-10-21",
   "classification": {
-    "vector": "supply-chain",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "impact": "data-theft",
+    "vector": "supply-chain",
     "responseStatus": "contained"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.3,
-    "base": 1.4,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 1.4,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "SEC",
-        "severity": 2
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:L/OS:2/SB:N/SS:0/H:O-SEC2/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "credentials",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "technology",
+    "supply-chain",
+    "litellm",
+    "pypi",
+    "docker",
+    "open-source",
+    "credential-theft",
+    "artificial-intelligence",
+    "united-states"
+  ],
+  "rated": "PB:U/PS:U/OB:L/OS:2/SB:N/SS:0/H:O-SEC2",
   "victim": {
-    "id": "ORG-03507",
     "name": "LiteLLM",
-    "slug": "litellm",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 37.7749,
+      "lng": -122.4194,
+      "city": "San Francisco"
+    }
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "parties": [
     {
-      "date": "2026-10-21",
-      "event": "At 10:08 UTC an attacker-controlled developer credential overrides GitHub branch protections and alters the private release workflow; a staging run then starts from an attacker-controlled repository."
-    },
-    {
-      "date": "2026-10-21",
-      "event": "Between 11:39 and 11:40 UTC, seven malicious litellm==1.107.0 wheels are uploaded to PyPI; at 11:46 UTC the compromised container image is published."
-    },
-    {
-      "date": "2026-10-21",
-      "event": "PyPI removes the package at 13:23 UTC and the affected Docker Hub and GHCR tags are pulled or repointed to clean artifacts by 14:20 UTC; LiteLLM declares the incident contained."
+      "role": "victim",
+      "ref": "ORG-03507",
+      "name": "LiteLLM"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "litellm-2026-10-21"
+  },
   "references": [
     "https://docs.litellm.ai/blog/security-incident-oct-21-2026",
     "https://thehackernews.com/2026/10/litellm-compromised-in-supply-chain.html",
@@ -123,20 +55,47 @@
     "https://research.jfrog.com/post/litellm-hijacked-again/",
     "https://www.theregister.com/security/2026/10/21/litellm-supply-chain-attack-hoovers-up-passwords-and-secrets/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "litellm-2026-10-21"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "LiteLLM 1.107.0 release hijacked in supply-chain attack that stole credentials and loaded a backdoor",
+      "summary": "A malicious LiteLLM 1.107.0 build, pushed to PyPI and public Docker registries via stolen developer tokens, planted a credential stealer and a backdoor in the popular open-source LLM proxy.",
+      "body": "On **21 October 2026**, **LiteLLM** — a widely used open-source Python proxy that gives applications a single, OpenAI-compatible interface to more than a hundred large language model providers — disclosed that attackers had hijacked its release pipeline to publish a malicious version **1.107.0** to the Python Package Index and to public Docker registries. The tampered build shipped a credential stealer and a remote-code-execution backdoor inside the official package, making it the project's second supply-chain compromise of 2026 after a separate incident in March.\n\nThe malicious wheels were live on PyPI for roughly two hours, from **11:39 to 13:23 UTC**, and the project said **all seven wheels** published for that version were affected, spanning macOS, Linux and Windows builds. Compromised container tags — including `v1.107.0`, `latest`, `main-latest` and `main-stable` on Docker Hub and GitHub Container Registry — were active from 11:46 until they were removed or repointed to clean artifacts by **14:20 UTC**. The official `v1.107.0` source tag on GitHub was clean; LiteLLM said the poisoned artifacts had been built from an **attacker-controlled repository**, so reviewing the source would not have revealed the tampering. Maintainers urged users to pin back to **1.106.2** or another version published before the incident.\n\n## How the attackers got in\n\nLiteLLM's director of security, Oliver Jensen, said the malicious actions were carried out through **three engineers' GitHub accounts**, apparently using stolen GitHub CLI OAuth tokens. According to the project's incident report, one organisation-owner token was used to **disable branch protections and force-push a change** to the private release workflow, a second credential satisfied the production approval gate, and a third later deleted workflow records in an apparent attempt to cover the tracks. The company believes the tokens were pulled from the logs of an internal deployment that had been exposed to the public internet, though it said it had not yet confirmed the original attack vector and \"cannot yet assert that no further access\" to the accounts had occurred. LiteLLM revoked every token involved, cut its registries' trusted publishing links, and removed all but one unaffected user from its GitHub organisation.\n\n## The payload\n\nResearchers at SafeDep, Socket, StepSecurity and Upwind analysed the build. The first-stage payload — which StepSecurity dubbed \"privcollect\" — was wired to run at **Python interpreter startup** through a `cook.pth` path file containing `import cook`, meaning it executed even when an application never imported LiteLLM. It harvested cloud tokens, developer account credentials, private keys, AI-tool credential files, Chromium and Firefox browser data, environment variables and LiteLLM proxy secrets, then packed them into a compressed archive and exfiltrated them over HTTP. A second-stage backdoor forked a background daemon that polled a GitHub \"dead drop\" roughly every hour and executed whatever Python the attacker served. JFrog noted that it found no evidence linking this campaign to the March TeamPCP compromise, so the two should be treated as separate incidents.\n\nLiteLLM said private enterprise releases were not affected and that the incident was contained with the investigation ongoing. Because the malicious `.pth` file reloads on any Python start, the project warned that simply reinstalling is unsafe: operators should remove the indicator files, kill the daemon, rebuild affected environments and container images from scratch, and rotate every credential the compromised hosts could reach from a clean machine.",
+      "timeline": [
+        {
+          "date": "2026-10-21",
+          "event": "At 10:08 UTC an attacker-controlled developer credential overrides GitHub branch protections and alters the private release workflow; a staging run then starts from an attacker-controlled repository."
+        },
+        {
+          "date": "2026-10-21",
+          "event": "Between 11:39 and 11:40 UTC, seven malicious litellm==1.107.0 wheels are uploaded to PyPI; at 11:46 UTC the compromised container image is published."
+        },
+        {
+          "date": "2026-10-21",
+          "event": "PyPI removes the package at 13:23 UTC and the affected Docker Hub and GHCR tags are pulled or repointed to clean artifacts by 14:20 UTC; LiteLLM declares the incident contained."
+        }
+      ]
+    },
+    "fr": {
+      "title": "La version 1.107.0 de LiteLLM détournée dans une attaque de la chaîne d'approvisionnement volant des identifiants et installant une porte dérobée",
+      "summary": "Une version malveillante 1.107.0 de LiteLLM, diffusée sur PyPI et des registres Docker publics via des jetons de développeurs dérobés, a dissimulé un voleur d'identifiants et une porte dérobée dans ce proxy LLM open source très utilisé.",
+      "body": "Le **21 octobre 2026**, **LiteLLM** — un proxy Python open source très utilisé qui offre aux applications une interface unique, compatible avec OpenAI, vers plus d'une centaine de fournisseurs de grands modèles de langage — a révélé que des attaquants avaient détourné sa chaîne de publication pour diffuser une version malveillante **1.107.0** sur le Python Package Index et sur des registres Docker publics. La version altérée embarquait un voleur d'identifiants et une porte dérobée d'exécution de code à distance au sein du paquet officiel, ce qui en fait la deuxième compromission de la chaîne d'approvisionnement du projet en 2026, après un incident distinct survenu en mars.\n\nLes paquets malveillants sont restés disponibles sur PyPI pendant environ deux heures, de **11h39 à 13h23 UTC**, et le projet a indiqué que **les sept paquets** publiés pour cette version étaient concernés, couvrant des builds macOS, Linux et Windows. Les tags de conteneurs compromis — dont `v1.107.0`, `latest`, `main-latest` et `main-stable` sur Docker Hub et GitHub Container Registry — ont été actifs à partir de 11h46 jusqu'à leur suppression ou leur redirection vers des artefacts sains avant **14h20 UTC**. Le tag source officiel `v1.107.0` sur GitHub était sain ; LiteLLM a précisé que les artefacts empoisonnés avaient été compilés depuis un **dépôt contrôlé par l'attaquant**, de sorte qu'un examen du code source n'aurait rien révélé. Les mainteneurs ont exhorté les utilisateurs à revenir à la version **1.106.2** ou à toute version publiée avant l'incident.\n\n## Comment les attaquants sont entrés\n\nLe directeur de la sécurité de LiteLLM, Oliver Jensen, a indiqué que les actions malveillantes avaient été menées via **les comptes GitHub de trois ingénieurs**, apparemment à l'aide de jetons OAuth de GitHub CLI dérobés. Selon le rapport d'incident du projet, un jeton de propriétaire de l'organisation a servi à **désactiver les protections de branche et à forcer la modification** du workflow de publication privé, un deuxième identifiant a franchi la porte d'approbation de production, et un troisième a ensuite supprimé des enregistrements de workflow dans une tentative apparente d'effacer les traces. L'entreprise pense que les jetons ont été récupérés dans les journaux d'un déploiement interne qui avait été exposé à l'internet public, tout en précisant qu'elle n'avait pas encore confirmé le vecteur d'attaque initial et qu'elle « ne peut pas encore affirmer qu'aucun autre accès » aux comptes n'avait eu lieu. LiteLLM a révoqué tous les jetons impliqués, coupé les liens de publication de confiance de ses registres et retiré de son organisation GitHub tous les utilisateurs sauf un, non concerné.\n\n## La charge malveillante\n\nDes chercheurs de SafeDep, Socket, StepSecurity et Upwind ont analysé la version. La charge de première étape — que StepSecurity a baptisée « privcollect » — était configurée pour s'exécuter au **démarrage de l'interpréteur Python** via un fichier de chemin `cook.pth` contenant `import cook`, ce qui signifie qu'elle s'exécutait même lorsqu'une application n'importait jamais LiteLLM. Elle collectait des jetons cloud, des identifiants de comptes de développeurs, des clés privées, des fichiers d'identifiants d'outils d'IA, des données des navigateurs Chromium et Firefox, des variables d'environnement et des secrets du proxy LiteLLM, puis les regroupait dans une archive compressée et les exfiltrait via HTTP. Une porte dérobée de seconde étape lançait un démon en arrière-plan qui interrogeait une « boîte aux lettres morte » GitHub environ toutes les heures et exécutait le code Python servi par l'attaquant. JFrog a souligné n'avoir trouvé aucune preuve reliant cette campagne à la compromission TeamPCP de mars, les deux incidents devant donc être traités séparément.\n\nLiteLLM a indiqué que les versions privées pour entreprises n'étaient pas concernées et que l'incident était contenu, l'enquête restant en cours. Comme le fichier `.pth` malveillant se recharge à chaque démarrage de Python, le projet a averti qu'une simple réinstallation n'était pas sûre : les exploitants doivent supprimer les fichiers indicateurs, arrêter le démon, reconstruire de zéro les environnements et les images de conteneurs concernés, et renouveler, depuis une machine saine, tous les identifiants accessibles depuis les hôtes compromis.",
+      "timeline": [
+        {
+          "date": "2026-10-21",
+          "event": "À 10h08 UTC, un identifiant de développeur contrôlé par l'attaquant contourne les protections de branche de GitHub et modifie le workflow de publication privé ; une exécution de préproduction démarre alors depuis un dépôt contrôlé par l'attaquant."
+        },
+        {
+          "date": "2026-10-21",
+          "event": "Entre 11h39 et 11h40 UTC, sept paquets (« wheels ») malveillants litellm==1.107.0 sont téléversés sur PyPI ; à 11h46 UTC, l'image de conteneur compromise est publiée."
+        },
+        {
+          "date": "2026-10-21",
+          "event": "PyPI retire le paquet à 13h23 UTC et les tags Docker Hub et GHCR concernés sont supprimés ou redirigés vers des artefacts sains avant 14h20 UTC ; LiteLLM déclare l'incident contenu."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-10-21T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:25.183Z",
+  "updatedAt": "2026-11-30T21:01:03.148Z"
 }

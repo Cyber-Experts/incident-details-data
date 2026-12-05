@@ -1,140 +1,63 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00677",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00677",
   "state": "published",
-  "lang": "en",
-  "title": "RingCentral data breach (ShinyHunters)",
-  "summary": "After RingCentral refused to pay an extortion demand, the ShinyHunters group dumped a data archive exposing names, email addresses, phone numbers and physical addresses linked to roughly 1.6 million customer accounts, stolen via a social-engineering intrusion earlier in the summer.",
-  "dates": {
-    "disclosed": "2026-08-14",
-    "occurred": "2026-07-27",
-    "confirmed": null,
-    "published": "2026-08-14T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:58.915Z"
+  "source": {
+    "key": "cb:ringcentral-2026-08-14",
+    "hash": "91e0e9e3f36117bfa3ee7c1e0b149efbaf5060a6388697092ed1951e65e67f83"
   },
-  "claim": null,
+  "disclosedOn": "2026-08-14",
+  "occurredOn": "2026-07-27",
   "classification": {
-    "vector": "social-engineering",
-    "impact": "extortion",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "impact": "extortion",
+    "vector": "social-engineering",
     "responseStatus": "contained"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 3.2,
-    "base": 3.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 3.2,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 2
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:H/PS:2/OB:L/OS:U/SB:N/SS:0/H:P-PRI2/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "basic",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-03412",
-    "name": "RingCentral, Inc.",
-    "slug": "ringcentral-inc",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00173",
-      "name": "ShinyHunters",
-      "slug": "shinyhunters",
-      "externalIds": {
-        "misp": "d4fd0a30-15d4-4dfd-bf98-beff5fe34c33",
-        "mitre": "G1057",
-        "malpedia": "ShinyHunters"
-      }
-    }
+  "sectors": [
+    "information"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "data-breach",
+    "social-engineering",
+    "shinyhunters",
+    "extortion",
+    "ringcentral"
+  ],
+  "figures": {
     "recordsAffected": 1600000,
-    "peopleAffected": 1600000,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "peopleAffected": 1600000
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:H/PS:2/OB:L/OS:U/SB:N/SS:0/H:P-PRI2",
+  "victim": {
+    "name": "RingCentral, Inc.",
+    "hq": {
+      "lat": 37.5183,
+      "lng": -122.2755,
+      "city": "Belmont, California"
+    }
+  },
+  "actorNames": [
+    "ShinyHunters"
+  ],
+  "parties": [
     {
-      "date": "2026-07 (a",
-      "event": "ShinyHunters gains access to RingCentral systems through a social-engineering attack and exfiltrates roughly 623 GB of data."
+      "role": "victim",
+      "ref": "ORG-03412",
+      "name": "RingCentral, Inc."
     },
     {
-      "date": "2026-07-27",
-      "event": "ShinyHunters claims responsibility for the intrusion and issues an extortion demand."
-    },
-    {
-      "date": "2026-07-28",
-      "event": "RingCentral discloses the unauthorised activity, engages a third-party forensic firm, and says its core platform and service availability were not affected."
-    },
-    {
-      "date": "2026-08-13",
-      "event": "Have I Been Pwned adds the breach to its database after confirming the leaked data."
-    },
-    {
-      "date": "2026-08-14",
-      "event": "After RingCentral declines to pay, ShinyHunters publishes a ~280 GB archive covering roughly 1.6 million accounts, prompting wide reporting of the breach's scope."
+      "role": "actor",
+      "ref": "ACT-00173",
+      "name": "ShinyHunters"
     }
   ],
+  "crosswalk": {
+    "hibp": "RingCentral",
+    "cyberbreaches": "ringcentral-2026-08-14"
+  },
   "references": [
     "https://www.theregister.com/cyber-crime/2026/08/14/16m-ringcentral-accounts-data-dumped-after-shinyhunters-extortion-attack/5288003",
     "https://www.bleepingcomputer.com/news/security/ringcentral-data-breach-exposed-info-of-16-million-accounts/",
@@ -142,23 +65,63 @@
     "https://haveibeenpwned.com/Breach/RingCentral",
     "https://haveibeenpwned.com/PwnedWebsites#RingCentral"
   ],
-  "crosswalk": {
-    "hibp": "RingCentral",
-    "cyberbreaches": "ringcentral-2026-08-14"
-  },
-  "veris": {
-    "action": [
-      "social",
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "RingCentral data breach (ShinyHunters)",
+      "summary": "After RingCentral refused to pay an extortion demand, the ShinyHunters group dumped a data archive exposing names, email addresses, phone numbers and physical addresses linked to roughly 1.6 million customer accounts, stolen via a social-engineering intrusion earlier in the summer.",
+      "body": "On **14 August 2026**, the extortion group **ShinyHunters** published a large data archive exposing information tied to roughly **1.6 million accounts** of **RingCentral, Inc.** — the U.S. cloud-communications and VoIP provider — after the company refused to pay a ransom. The data had been stolen weeks earlier through a **social-engineering intrusion**, and its release turned a quiet July disclosure into one of the more widely reported breaches of the summer.\n\nRingCentral said the exposed fields were limited to **names, email addresses, phone numbers and physical addresses**; there is no indication that the core RingCentral platform, call data or service availability were affected.\n\n## What happened\n\nAccording to RingCentral and to security reporting, ShinyHunters gained access to the company's systems in **July 2026** via a social-engineering attack and exfiltrated approximately **623 GB of data**. On **27 July 2026**, the group claimed the intrusion and demanded payment. RingCentral disclosed the unauthorised activity the following day, brought in a third-party forensic firm, and stressed that its production communications platform was not compromised.\n\nWhen RingCentral declined to pay, ShinyHunters escalated. On **13 August 2026**, **Have I Been Pwned** added the breach to its database after confirming the leaked records, and on **14 August** the group published a roughly **280 GB archive** covering about **1.6 million accounts**. The wider release is what fixed the incident's scale in public reporting.\n\n## Impact\n\n- Personal data — **names, emails, phone numbers and physical addresses** — for approximately **1.6 million accounts** was exposed and ultimately leaked.\n- No evidence that seed data such as passwords, payment details, or call content was taken; RingCentral's core service was not disrupted.\n- Affected individuals face heightened **phishing and social-engineering risk**, particularly because contact details were paired with the RingCentral brand.\n\n## Why it matters\n\nThe RingCentral case is another entry in ShinyHunters' 2026 run of **social-engineering-led extortion** against enterprise SaaS and communications vendors. It reinforces two recurring lessons: that **human-targeted intrusion** — rather than a software exploit — remains a leading path into well-defended cloud providers, and that **refusing to pay** does not prevent data exposure once the attacker has already exfiltrated the records. For a communications vendor whose customers are themselves businesses, the leaked contact directory is a ready-made target list for downstream phishing.",
+      "timeline": [
+        {
+          "date": "2026-07 (a",
+          "event": "ShinyHunters gains access to RingCentral systems through a social-engineering attack and exfiltrates roughly 623 GB of data."
+        },
+        {
+          "date": "2026-07-27",
+          "event": "ShinyHunters claims responsibility for the intrusion and issues an extortion demand."
+        },
+        {
+          "date": "2026-07-28",
+          "event": "RingCentral discloses the unauthorised activity, engages a third-party forensic firm, and says its core platform and service availability were not affected."
+        },
+        {
+          "date": "2026-08-13",
+          "event": "Have I Been Pwned adds the breach to its database after confirming the leaked data."
+        },
+        {
+          "date": "2026-08-14",
+          "event": "After RingCentral declines to pay, ShinyHunters publishes a ~280 GB archive covering roughly 1.6 million accounts, prompting wide reporting of the breach's scope."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Fuite de données RingCentral (ShinyHunters)",
+      "summary": "Après le refus de RingCentral de payer une rançon, le groupe ShinyHunters a diffusé une archive de données exposant noms, adresses e-mail, numéros de téléphone et adresses postales liés à environ 1,6 million de comptes clients, volés lors d'une intrusion par ingénierie sociale plus tôt dans l'été.",
+      "body": "Le **14 août 2026**, le groupe d'extorsion **ShinyHunters** a publié une vaste archive de données exposant les informations liées à environ **1,6 million de comptes** de **RingCentral, Inc.** — le fournisseur américain de communications cloud et de VoIP — après le refus de l'entreprise de payer une rançon. Les données avaient été volées quelques semaines plus tôt lors d'une **intrusion par ingénierie sociale**, et leur diffusion a transformé une divulgation discrète de juillet en l'une des fuites les plus médiatisées de l'été.\n\nRingCentral a indiqué que les champs exposés se limitaient aux **noms, adresses e-mail, numéros de téléphone et adresses postales** ; rien n'indique que la plateforme principale de RingCentral, les données d'appel ou la disponibilité du service aient été affectées.\n\n## Ce qui s'est passé\n\nSelon RingCentral et les rapports de sécurité, ShinyHunters a accédé aux systèmes de l'entreprise en **juillet 2026** via une attaque d'ingénierie sociale et a exfiltré environ **623 Go de données**. Le **27 juillet 2026**, le groupe a revendiqué l'intrusion et exigé un paiement. RingCentral a divulgué l'activité non autorisée le lendemain, a fait appel à un cabinet de forensique tiers et a souligné que sa plateforme de communication de production n'avait pas été compromise.\n\nLorsque RingCentral a refusé de payer, ShinyHunters a intensifié la pression. Le **13 août 2026**, **Have I Been Pwned** a ajouté la fuite à sa base de données après avoir confirmé les enregistrements divulgués, et le **14 août**, le groupe a publié une archive d'environ **280 Go** couvrant près de **1,6 million de comptes**. C'est cette diffusion plus large qui a fixé l'ampleur de l'incident dans la couverture médiatique.\n\n## Impact\n\n- Des données personnelles — **noms, e-mails, numéros de téléphone et adresses postales** — pour environ **1,6 million de comptes** ont été exposées puis finalement divulguées.\n- Aucun élément n'indique que des données sensibles telles que mots de passe, informations de paiement ou contenu d'appels aient été dérobées ; le service principal de RingCentral n'a pas été perturbé.\n- Les personnes concernées font face à un risque accru de **hameçonnage et d'ingénierie sociale**, d'autant plus que les coordonnées étaient associées à la marque RingCentral.\n\n## Pourquoi c'est important\n\nLe cas RingCentral s'ajoute à la série d'**extorsions par ingénierie sociale** menées par ShinyHunters en 2026 contre les éditeurs SaaS et les fournisseurs de communications d'entreprise. Il rappelle deux enseignements récurrents : l'**intrusion ciblant l'humain** — plutôt qu'une faille logicielle — reste une voie d'accès privilégiée vers des fournisseurs cloud pourtant bien défendus, et le **refus de payer** n'empêche pas l'exposition des données une fois que l'attaquant a déjà exfiltré les enregistrements. Pour un fournisseur de communications dont les clients sont eux-mêmes des entreprises, l'annuaire de contacts divulgué constitue une liste de cibles toute prête pour des campagnes de hameçonnage en aval.",
+      "timeline": [
+        {
+          "date": "2026-07 (a",
+          "event": "ShinyHunters accède aux systèmes de RingCentral via une attaque d'ingénierie sociale et exfiltre environ 623 Go de données."
+        },
+        {
+          "date": "2026-07-27",
+          "event": "ShinyHunters revendique l'intrusion et formule une demande d'extorsion."
+        },
+        {
+          "date": "2026-07-28",
+          "event": "RingCentral divulgue l'activité non autorisée, engage un cabinet de forensique tiers et affirme que sa plateforme principale et la disponibilité du service n'ont pas été affectées."
+        },
+        {
+          "date": "2026-08-13",
+          "event": "Have I Been Pwned ajoute la fuite à sa base de données après avoir confirmé les données divulguées."
+        },
+        {
+          "date": "2026-08-14",
+          "event": "Après le refus de payer de RingCentral, ShinyHunters publie une archive d'environ 280 Go couvrant près de 1,6 million de comptes, déclenchant une large couverture médiatique de l'ampleur de la fuite."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-08-14T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:22.048Z",
+  "updatedAt": "2026-11-30T21:00:58.915Z"
 }

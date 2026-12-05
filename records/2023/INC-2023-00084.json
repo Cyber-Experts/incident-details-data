@@ -1,115 +1,49 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2023-00084",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2023-00084",
   "state": "published",
-  "lang": "en",
-  "title": "Comcast Xfinity: customer data taken through the Citrix Bleed flaw (October 2023)",
-  "summary": "Comcast's Xfinity said on 18 December 2023 that intruders had reached its internal systems between 16 and 19 October 2023 through CVE-2023-4966, the flaw in Citrix NetScaler devices known as Citrix Bleed, which Citrix had disclosed on 10 October. Comcast Cable Communications LLC notified the California Attorney General, the Delaware Attorney General, the Indiana Attorney General, the Oregon Department of Justice and the Washington State Attorney General of a breach affecting 35,879,455 people, which the filings date to 16 October 2023. The first filing on record is dated 18 December 2023. The registers give the cause as a cyberattack.",
-  "dates": {
-    "disclosed": "2023-12-18",
-    "occurred": "2023-10-16",
-    "confirmed": null,
-    "published": "2026-11-28T11:16:09.943Z",
-    "updated": "2026-11-30T21:01:10.897Z"
+  "indexable": true,
+  "source": {
+    "key": "cb:reg:ca-ag:2acad419e748d952",
+    "hash": "237b74161111d7681cb662cf13042a279da1bcbe734dd81ed6d37fd570c23470"
   },
-  "claim": null,
+  "disclosedOn": "2023-12-18",
+  "occurredOn": "2023-10-16",
   "classification": {
-    "vector": "vulnerability-exploit",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "unknown",
-    "responseStatus": "unknown"
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2.2,
-    "base": 2.2,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 1.7,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:V/PS:1/OB:L/OS:U/SB:U/SS:U/H:P-PRI1/AS:C/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "figures": {
+    "peopleAffected": 35879455
   },
   "victim": {
-    "id": "ORG-00213",
-    "name": "Comcast",
-    "slug": "comcast",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "name": "Comcast"
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [
+  "parties": [
     {
+      "role": "victim",
+      "ref": "ORG-00213",
+      "name": "Comcast"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/citrix-netscaler-adc-and-netscaler-gateway",
       "name": "Citrix NetScaler ADC and NetScaler Gateway",
-      "slug": "citrix-netscaler-adc-and-netscaler-gateway"
+      "enriched": true
     }
   ],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": 35879455,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [
-    "CVE-2023-4966"
+  "cves": [
+    {
+      "id": "CVE-2023-4966",
+      "basis": "named"
+    }
   ],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [],
   "references": [
     "https://oag.ca.gov/privacy/databreach/list",
     "https://attorneygeneral.delaware.gov/fraud/cpu/securitybreachnotification/database/",
@@ -119,18 +53,19 @@
     "https://www.bleepingcomputer.com/news/security/xfinity-discloses-data-breach-affecting-over-35-million-people/",
     "https://techcrunch.com/2023/12/19/comcast-xfinity-hackers-36-million-customers/amp"
   ],
-  "crosswalk": {},
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Comcast Xfinity: customer data taken through the Citrix Bleed flaw (October 2023)",
+      "summary": "Comcast's Xfinity said on 18 December 2023 that intruders had reached its internal systems between 16 and 19 October 2023 through CVE-2023-4966, the flaw in Citrix NetScaler devices known as Citrix Bleed, which Citrix had disclosed on 10 October. Comcast Cable Communications LLC notified the California Attorney General, the Delaware Attorney General, the Indiana Attorney General, the Oregon Department of Justice and the Washington State Attorney General of a breach affecting 35,879,455 people, which the filings date to 16 October 2023. The first filing on record is dated 18 December 2023. The registers give the cause as a cyberattack.",
+      "body": "Xfinity found the activity on 25 October, learned on 16 November that data had been taken, and concluded on 6 December that it included user names and hashed passwords, and for some customers names, contact details, the last four digits of Social Security numbers, dates of birth and security questions and answers. It required customers to reset their passwords."
+    },
+    "fr": {
+      "title": "Comcast Xfinity : données de clients prises par la faille Citrix Bleed (octobre 2023)",
+      "summary": "Xfinity, la marque grand public de Comcast, a annoncé le 18 décembre 2023 que des intrus avaient atteint ses systèmes internes entre le 16 et le 19 octobre 2023 par la CVE-2023-4966, la faille des équipements Citrix NetScaler connue sous le nom de Citrix Bleed, que Citrix avait publiée le 10 octobre. Comcast Cable Communications LLC a déclaré au procureur général de Californie, au procureur général du Delaware, au procureur général de l’Indiana, au ministère de la Justice de l’Oregon et au procureur général de l’État de Washington une violation touchant 35 879 455 personnes, que les déclarations datent du 16 octobre 2023. La première déclaration recensée est datée du 18 décembre 2023. Les registres donnent pour cause une cyberattaque.",
+      "body": "Xfinity a repéré l’activité le 25 octobre, appris le 16 novembre que des données avaient été prises, et conclu le 6 décembre qu’elles comprenaient des noms d’utilisateur et des mots de passe hachés et, pour certains clients, des noms, coordonnées, les quatre derniers chiffres du numéro de sécurité sociale, des dates de naissance et des questions et réponses de sécurité. Elle a imposé aux clients de changer de mot de passe."
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-11-28T11:16:09.943Z",
+  "createdAt": "2026-11-28T11:16:09.944Z",
+  "updatedAt": "2026-11-30T21:01:10.897Z"
 }

@@ -1,153 +1,100 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00711",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00711",
   "state": "published",
-  "lang": "en",
-  "title": "Veradigm discloses patient data breach after The Gentlemen ransomware gang claims attack",
-  "summary": "Healthcare technology firm Veradigm disclosed that attackers used credentials stolen from a third-party vendor to reach a customer-service API and copy patient data, after The Gentlemen ransomware gang claimed to hold roughly 3.5 million records.",
-  "dates": {
-    "disclosed": "2026-09-08",
-    "occurred": "2026-09-05",
-    "confirmed": null,
-    "published": "2026-09-08T12:00:00.000Z",
-    "updated": "2026-11-30T21:01:00.583Z"
+  "source": {
+    "key": "cb:veradigm-2026-09-08",
+    "hash": "bba03d83a12de1b5ffc6adaee0de3272f164f07387a789781b6ac7cdeacc67e2"
   },
-  "claim": null,
+  "disclosedOn": "2026-09-08",
+  "occurredOn": "2026-09-05",
   "classification": {
-    "vector": "unknown",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "unknown",
+    "impact": "data-theft",
     "responseStatus": "ongoing"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2.6,
-    "base": 2.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 2.1,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:3/OB:L/OS:U/SB:N/SS:0/H:P-PRI3/AS:C/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "special",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-03444",
-    "name": "Veradigm",
-    "slug": "veradigm",
-    "sectors": [
-      "healthcare",
-      "information"
-    ],
-    "naics": [
-      "62",
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00237",
-      "name": "The Gentlemen",
-      "slug": "the-gentlemen",
-      "aliases": [
-        "GOLD SHERWOOD",
-        "Storm-2697"
-      ],
-      "externalIds": {
-        "misp": "1c047671-227b-466f-9929-37df40abd485",
-        "mitre": "G1058",
-        "malpedia": "The Gentlemen"
-      }
-    }
+  "sectors": [
+    "healthcare",
+    "information"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "data-breach",
+    "healthcare",
+    "ransomware",
+    "third-party",
+    "extortion"
+  ],
+  "figures": {
     "recordsAffected": 3500000,
-    "peopleAffected": null,
-    "countBasis": "claimed",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "basis": "claimed"
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:U/PS:3/OB:L/OS:U/SB:N/SS:0/H:P-PRI3",
+  "victim": {
+    "name": "Veradigm",
+    "hq": {
+      "lat": 41.8781,
+      "lng": -87.6298,
+      "city": "Chicago, Illinois"
+    }
+  },
+  "actorNames": [
+    "The Gentlemen"
+  ],
+  "parties": [
     {
-      "date": "2026-09-05",
-      "event": "The Gentlemen ransomware operation lists Veradigm on its dark web leak site, threatening to publish stolen data if no ransom negotiation begins."
+      "role": "victim",
+      "ref": "ORG-03444",
+      "name": "Veradigm"
     },
     {
-      "date": "2026-09-08",
-      "event": "Veradigm discloses the incident in a filing with the U.S. Securities and Exchange Commission, confirming a third party accessed patient data through a customer-service API."
+      "role": "actor",
+      "ref": "ACT-00237",
+      "name": "The Gentlemen"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "veradigm-2026-09-08"
+  },
   "references": [
     "https://www.bleepingcomputer.com/news/security/veradigm-discloses-patient-data-breach-after-gentlemen-gang-claims-attack/",
     "https://www.hipaajournal.com/veradigm-data-breach-2026/",
     "https://socradar.io/data-breach/veradigm-thegentlemen-ransomware-2026/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "veradigm-2026-09-08"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Veradigm discloses patient data breach after The Gentlemen ransomware gang claims attack",
+      "summary": "Healthcare technology firm Veradigm disclosed that attackers used credentials stolen from a third-party vendor to reach a customer-service API and copy patient data, after The Gentlemen ransomware gang claimed to hold roughly 3.5 million records.",
+      "body": "On **8 September 2026**, **Veradigm** — a Chicago-based healthcare technology company formerly known as Allscripts that supplies electronic health record and practice-management software — disclosed a data breach in a filing with the U.S. Securities and Exchange Commission. The company said an unauthorized party had obtained credentials from a third-party vendor's environment and used them to access a Veradigm API reserved for customer-service functions, then copied patient information.\n\nThe disclosure followed the appearance of Veradigm on the leak site of **The Gentlemen** ransomware operation on **5 September 2026**. The group claimed to be holding roughly **3.5 million patient records** and threatened to publish the data by 11 September if the company did not enter ransom negotiations. According to the reporting, the exposed information included names, home addresses, Social Security numbers, email addresses and phone numbers, while clinical and medical information was said not to have been taken.\n\n## No disruption to core platforms\n\nVeradigm stated that the incident did **not disrupt daily operations** across its electronic health record and practice-management platforms, and that the intrusion was confined to data accessible through the compromised customer-service API rather than a broad encryption event. Because the theft relied on stolen third-party credentials and involved data exfiltration and extortion rather than system-wide ransomware, the incident is best characterised as a data breach with an ongoing extortion dimension.\n\nThe company said it had engaged external cybersecurity specialists, was investigating the scope of the access, and would notify affected individuals as required. With the extortion demand outstanding and the full count of affected patients still being validated, the incident's status remained **ongoing** at the time of disclosure.",
+      "timeline": [
+        {
+          "date": "2026-09-05",
+          "event": "The Gentlemen ransomware operation lists Veradigm on its dark web leak site, threatening to publish stolen data if no ransom negotiation begins."
+        },
+        {
+          "date": "2026-09-08",
+          "event": "Veradigm discloses the incident in a filing with the U.S. Securities and Exchange Commission, confirming a third party accessed patient data through a customer-service API."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Veradigm divulgue une fuite de données de patients après la revendication du gang de rançongiciel The Gentlemen",
+      "summary": "L'entreprise de technologies de santé Veradigm a révélé que des attaquants avaient utilisé des identifiants dérobés à un prestataire tiers pour atteindre une API de service client et copier des données de patients, après que le gang de rançongiciel The Gentlemen a affirmé détenir environ 3,5 millions de dossiers.",
+      "body": "Le **8 septembre 2026**, **Veradigm** — une entreprise de technologies de santé basée à Chicago, anciennement connue sous le nom d'Allscripts, qui fournit des logiciels de dossiers médicaux électroniques et de gestion de cabinet — a divulgué une fuite de données dans un dépôt auprès de la Securities and Exchange Commission américaine. L'entreprise a indiqué qu'une partie non autorisée avait obtenu des identifiants dans l'environnement d'un prestataire tiers et s'en était servie pour accéder à une API de Veradigm réservée aux fonctions de service client, puis avait copié des informations de patients.\n\nCette divulgation a suivi l'apparition de Veradigm sur le site de fuite de l'opération de rançongiciel **The Gentlemen** le **5 septembre 2026**. Le groupe a affirmé détenir environ **3,5 millions de dossiers de patients** et a menacé de publier les données au plus tard le 11 septembre si l'entreprise n'entamait pas de négociations. Selon les informations disponibles, les données exposées comprenaient noms, adresses postales, numéros de sécurité sociale, adresses électroniques et numéros de téléphone, tandis que les informations cliniques et médicales n'auraient pas été dérobées.\n\n## Aucune perturbation des plateformes principales\n\nVeradigm a déclaré que l'incident n'avait **pas perturbé ses opérations quotidiennes** sur ses plateformes de dossiers médicaux électroniques et de gestion de cabinet, et que l'intrusion se limitait aux données accessibles via l'API de service client compromise plutôt qu'à un chiffrement généralisé. L'attaque reposant sur des identifiants tiers volés et relevant de l'exfiltration de données et de l'extorsion plutôt que d'un rançongiciel touchant l'ensemble des systèmes, l'incident se qualifie avant tout de fuite de données assortie d'une dimension d'extorsion.\n\nL'entreprise a indiqué avoir fait appel à des experts externes en cybersécurité, enquêter sur l'ampleur de l'accès et prévoir de notifier les personnes concernées comme l'exige la réglementation. La demande d'extorsion restant en suspens et le décompte définitif des patients touchés étant toujours en cours de validation, le statut de l'incident demeurait **en cours** au moment de la divulgation.",
+      "timeline": [
+        {
+          "date": "2026-09-05",
+          "event": "L'opération de rançongiciel The Gentlemen inscrit Veradigm sur son site de fuite du dark web, menaçant de publier les données volées si aucune négociation de rançon ne débute."
+        },
+        {
+          "date": "2026-09-08",
+          "event": "Veradigm divulgue l'incident dans un dépôt auprès de la Securities and Exchange Commission américaine, confirmant qu'un tiers a accédé à des données de patients via une API de service client."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-09-08T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:22.954Z",
+  "updatedAt": "2026-11-30T21:01:00.583Z"
 }

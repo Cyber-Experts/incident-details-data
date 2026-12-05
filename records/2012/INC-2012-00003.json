@@ -1,156 +1,123 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2012-00003",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2012-00003",
   "state": "published",
-  "lang": "en",
-  "title": "VK data breach (2012)",
-  "summary": "Russia's largest social network VK was compromised around 2012, exposing roughly 93 million accounts with names, phone numbers, email addresses and plaintext passwords. The data surfaced for sale in 2016 via the broker 'Peace'.",
-  "dates": {
-    "disclosed": "2012-01-01",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2012-01-01T12:00:00.000Z",
-    "updated": "2026-11-30T20:58:36.062Z"
+  "source": {
+    "key": "cb:vk-2012-hibp",
+    "hash": "05732d4ac4cceb6777bdda6958f4ae83b35e3cebfa7dbe6876a03161d329106c"
   },
-  "claim": null,
+  "disclosedOn": "2012-01-01",
   "classification": {
-    "vector": "unknown",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "criminal",
-    "responseStatus": "resolved"
+    "impact": "data-theft",
+    "responseStatus": "resolved",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 4.2,
-    "base": 4.2,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 3.8,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 2
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:V/PS:2/OB:L/OS:U/SB:N/SS:0/H:P-PRI2/AS:C/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "credentials",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00038",
-    "name": "VK",
-    "slug": "vk",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "RU"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-01288",
-      "name": "peace_of_mind",
-      "slug": "peace-of-mind"
-    }
+  "sectors": [
+    "information"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "countries": [
+    "RU"
+  ],
+  "tags": [
+    "data-breach",
+    "hibp",
+    "credential-leak",
+    "plaintext-passwords",
+    "social-network"
+  ],
+  "figures": {
     "recordsAffected": 93338602,
-    "peopleAffected": 93338602,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "peopleAffected": 93338602
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:V/PS:2/OB:L/OS:U/SB:N/SS:0/H:P-PRI2",
+  "victim": {
+    "name": "VK",
+    "hq": {
+      "lat": 59.9311,
+      "lng": 30.3609,
+      "city": "Saint Petersburg, Russia"
+    }
+  },
+  "actorNames": [
+    "peace_of_mind"
+  ],
+  "parties": [
     {
-      "date": "2012-01-01",
-      "event": "VK user credentials are compromised (the breach is later dated to the 2011-2012 period)."
+      "role": "victim",
+      "ref": "ORG-00038",
+      "name": "VK"
     },
     {
-      "date": "2016-06-05",
-      "event": "A seller using the alias 'Peace' lists ~100 million VK accounts on a Tor-based market for 1 bitcoin."
-    },
-    {
-      "date": "2016-06-06",
-      "event": "LeakedSource and press confirm the dump; passwords are found stored in plaintext."
-    },
-    {
-      "date": "2016-06-06",
-      "event": "VK states the data was old credentials collected by fraudsters in 2011-2012, not a fresh breach of its systems."
-    },
-    {
-      "date": "2016-06",
-      "event": "Have I Been Pwned loads 93,338,602 unique VK accounts after de-duplication."
+      "role": "actor",
+      "ref": "ACT-01288",
+      "name": "peace_of_mind"
     }
   ],
+  "crosswalk": {
+    "hibp": "VK",
+    "cyberbreaches": "vk-2012-hibp"
+  },
   "references": [
     "https://haveibeenpwned.com/breach/VK",
     "https://www.helpnetsecurity.com/2016/06/06/100-milion-vk-accounts-put-sale/",
     "https://www.infosecurity-magazine.com/news/over-100-million-vkcom-customer/",
     "https://haveibeenpwned.com/PwnedWebsites#VK"
   ],
-  "crosswalk": {
-    "hibp": "VK",
-    "cyberbreaches": "vk-2012-hibp"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "VK data breach (2012)",
+      "summary": "Russia's largest social network VK was compromised around 2012, exposing roughly 93 million accounts with names, phone numbers, email addresses and plaintext passwords. The data surfaced for sale in 2016 via the broker 'Peace'.",
+      "timeline": [
+        {
+          "date": "2012-01-01",
+          "event": "VK user credentials are compromised (the breach is later dated to the 2011-2012 period)."
+        },
+        {
+          "date": "2016-06-05",
+          "event": "A seller using the alias 'Peace' lists ~100 million VK accounts on a Tor-based market for 1 bitcoin."
+        },
+        {
+          "date": "2016-06-06",
+          "event": "LeakedSource and press confirm the dump; passwords are found stored in plaintext."
+        },
+        {
+          "date": "2016-06-06",
+          "event": "VK states the data was old credentials collected by fraudsters in 2011-2012, not a fresh breach of its systems."
+        },
+        {
+          "date": "2016-06",
+          "event": "Have I Been Pwned loads 93,338,602 unique VK accounts after de-duplication."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Fuite de données VK (2012)",
+      "summary": "Le plus grand réseau social russe, VK, a été compromis vers 2012, exposant environ 93 millions de comptes avec noms, numéros de téléphone, adresses e-mail et mots de passe en clair. Les données ont été mises en vente en 2016 par le courtier « Peace ».",
+      "timeline": [
+        {
+          "date": "2012-01-01",
+          "event": "Les identifiants des utilisateurs de VK sont compromis (la fuite sera ensuite datée de la période 2011-2012)."
+        },
+        {
+          "date": "2016-06-05",
+          "event": "Un vendeur utilisant l'alias « Peace » met en vente ~100 millions de comptes VK sur une place de marché Tor pour 1 bitcoin."
+        },
+        {
+          "date": "2016-06-06",
+          "event": "LeakedSource et la presse confirment le dump ; les mots de passe sont stockés en clair."
+        },
+        {
+          "date": "2016-06-06",
+          "event": "VK affirme qu'il s'agit d'anciens identifiants collectés par des fraudeurs en 2011-2012, et non d'une nouvelle compromission de ses systèmes."
+        },
+        {
+          "date": "2016-06",
+          "event": "Have I Been Pwned intègre 93 338 602 comptes VK uniques après déduplication."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2012-01-01T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:25:54.506Z",
+  "updatedAt": "2026-11-30T20:58:36.062Z"
 }

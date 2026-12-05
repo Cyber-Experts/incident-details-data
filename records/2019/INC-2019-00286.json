@@ -1,126 +1,54 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2019-00286",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2019-00286",
   "state": "published",
-  "lang": "en",
-  "title": "LabCorp: patients' data accessed at its collection agency AMCA (2018 to 2019)",
-  "summary": "Laboratory Corporation of America (LabCorp) reported to the US Securities and Exchange Commission in June 2019 that American Medical Collection Agency (AMCA), a collection agency it used, had told it of unauthorised access to AMCA's web payment page between 1 August 2018 and 30 March 2019. Laboratory Corporation of America Holdings (LabCorp) notified the California Attorney General, the US Department of Health and Human Services' Office for Civil Rights, the Oregon Department of Justice and the Washington State Attorney General of a breach affecting 10,251,784 people, which the filings date to 1 August 2018. The first filing on record is dated 13 July 2019. The registers give the cause as a cyberattack.",
-  "dates": {
-    "disclosed": "2019-07-13",
-    "occurred": "2018-08-01",
-    "confirmed": null,
-    "published": "2026-11-28T16:55:46.610Z",
-    "updated": "2026-11-29T22:44:42.437Z"
+  "indexable": true,
+  "source": {
+    "key": "cb:reg:ca-ag:2a2136011c13f860",
+    "hash": "e04bf227ad3825f518b14eed1786e0147aaf596c33902f00c23383140fd59a1a"
   },
-  "claim": null,
+  "eventKey": "chain:reg-or-doj-8cb4b92ba2650047",
+  "disclosedOn": "2019-07-13",
+  "occurredOn": "2018-08-01",
   "classification": {
-    "vector": "supply-chain",
+    "confidence": "confirmed",
     "impact": "data-theft",
-    "motive": "unknown",
+    "vector": "supply-chain",
     "causes": [
       "ICE-401"
-    ],
-    "confidence": "confirmed",
-    "actorType": "unknown",
-    "responseStatus": "unknown"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 6.2,
-    "base": 6.2,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 6,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "O",
-      "SP": "C"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:V/PS:3/OB:L/OS:U/SB:U/SS:U/H:P-PRI3/AS:C/AC:O/SP:C"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "special",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "US"
+  ],
+  "figures": {
+    "peopleAffected": 10251784
   },
   "victim": {
-    "id": "ORG-05418",
-    "name": "Laboratory Corporation of America Holdings",
-    "slug": "laboratory-corporation-of-america-holdings",
-    "sectors": [
-      "healthcare"
-    ],
-    "naics": [
-      "62"
-    ],
-    "countries": [
-      "US"
-    ],
-    "sameEvent": [
-      "INC-2019-00096",
-      "INC-2019-00547"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "name": "Laboratory Corporation of America Holdings"
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [
+  "parties": [
     {
-      "id": "ORG-03834",
+      "role": "victim",
+      "ref": "ORG-05418",
+      "name": "Laboratory Corporation of America Holdings"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-03834",
       "name": "American Medical Collection Agency",
-      "slug": "american-medical-collection-agency",
-      "aliases": [
-        "Retrieval-Masters Creditors Bureau, Inc. (d/b/a/ American Medical Collection Agency)"
-      ]
+      "enriched": true
     }
   ],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [
-      "INC-2019-00096"
-    ],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": 10251784,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2019-00096",
+      "createdAt": "2026-11-28T23:27:00.787Z"
+    }
+  ],
   "references": [
     "https://oag.ca.gov/privacy/databreach/list",
     "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf",
@@ -129,18 +57,19 @@
     "https://www.securityweek.com/labcorp-says-77-million-patients-caught-amca-data-breach/",
     "https://www.pymnts.com/cybersecurity/2019/labcorp-amca-data-breach-quest-diagnostics/"
   ],
-  "crosswalk": {},
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "LabCorp: patients' data accessed at its collection agency AMCA (2018 to 2019)",
+      "summary": "Laboratory Corporation of America (LabCorp) reported to the US Securities and Exchange Commission in June 2019 that American Medical Collection Agency (AMCA), a collection agency it used, had told it of unauthorised access to AMCA's web payment page between 1 August 2018 and 30 March 2019. Laboratory Corporation of America Holdings (LabCorp) notified the California Attorney General, the US Department of Health and Human Services' Office for Civil Rights, the Oregon Department of Justice and the Washington State Attorney General of a breach affecting 10,251,784 people, which the filings date to 1 August 2018. The first filing on record is dated 13 July 2019. The registers give the cause as a cyberattack.",
+      "body": "LabCorp said AMCA's system held the data of about 7.7 million of its patients (names, dates of birth, addresses, phone numbers, dates of service, providers and balances) and that AMCA was writing to about 200,000 of them whose card or bank account details may have been accessed. Laboratory results were not involved."
+    },
+    "fr": {
+      "title": "LabCorp : accès aux données de patients chez son agence de recouvrement AMCA (2018-2019)",
+      "summary": "Laboratory Corporation of America (LabCorp) a déclaré à l’autorité américaine des marchés financiers (SEC) en juin 2019 qu’American Medical Collection Agency (AMCA), agence de recouvrement à laquelle elle recourait, l’avait informée d’un accès non autorisé à la page de paiement en ligne d’AMCA entre le 1er août 2018 et le 30 mars 2019. Laboratory Corporation of America Holdings (LabCorp) a déclaré au procureur général de Californie, au Bureau des droits civils du ministère américain de la Santé, au ministère de la Justice de l’Oregon et au procureur général de l’État de Washington une violation touchant 10 251 784 personnes, que les déclarations datent du 1er août 2018. La première déclaration recensée est datée du 13 juillet 2019. Les registres donnent pour cause une cyberattaque.",
+      "body": "LabCorp a indiqué que le système d’AMCA contenait les données d’environ 7,7 millions de ses patients (noms, dates de naissance, adresses, numéros de téléphone, dates de soins, prestataires et soldes) et qu’AMCA écrivait à environ 200 000 d’entre eux dont les coordonnées de carte ou de compte bancaire avaient pu être consultées. Les résultats d’analyses n’étaient pas concernés."
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-11-28T16:55:46.610Z",
+  "createdAt": "2026-11-28T16:55:46.610Z",
+  "updatedAt": "2026-11-29T22:44:42.437Z"
 }

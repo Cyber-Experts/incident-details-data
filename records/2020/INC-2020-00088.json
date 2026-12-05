@@ -1,0 +1,117 @@
+{
+  "id": "INC-2020-00088",
+  "state": "withdrawn",
+  "mergedInto": "INC-2020-00081",
+  "source": {
+    "key": "cb:reddoorz-2020"
+  },
+  "disclosedOn": "2020-09-19",
+  "classification": {
+    "confidence": "reported",
+    "impact": "exposure",
+    "vector": "misconfiguration",
+    "responseStatus": "resolved"
+  },
+  "sectors": [
+    "accommodation-food",
+    "information"
+  ],
+  "countries": [
+    "SG"
+  ],
+  "tags": [
+    "misconfiguration",
+    "cloud-security",
+    "data-leak",
+    "hospitality",
+    "pdpc-fine"
+  ],
+  "figures": {
+    "recordsAffected": 5900000,
+    "peopleAffected": 5900000,
+    "lossUsd": 54456
+  },
+  "victim": {
+    "name": "RedDoorz",
+    "hq": {
+      "lat": 1.3048,
+      "lng": 103.8318,
+      "city": "Singapore"
+    }
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-00671",
+      "name": "RedDoorz"
+    }
+  ],
+  "crosswalk": {
+    "cyberbreaches": "reddoorz-2020"
+  },
+  "references": [
+    "https://www.marketing-interactive.com/personal-data-protection-commission-fines-reddoorz-sgs-site-operator-over-data-breach",
+    "https://www.theregister.com/2021/11/18/redoorz_fined_for_massive_data_leak/",
+    "https://theindependent.sg/spores-largest-data-breach-affects-5-9-million-reddoorz-hotel-booking-site-customers/",
+    "https://www.secureblink.com/cyber-security-news/reddoorz-incurred-a-fine-of-dollar54456-by-pdpc-of-singapore-following-a-data-breach-exposing-5.9-million-customers"
+  ],
+  "texts": {
+    "en": {
+      "title": "RedDoorz data breach",
+      "summary": "A misconfigured cloud database exposed the records of about 5.9 million RedDoorz hotel-booking customers, making it Singapore's largest data breach at the time and drawing a record-context PDPC fine against operator Commeasure.",
+      "body": "In **September 2020**, Singapore-headquartered hospitality start-up **RedDoorz** suffered a breach that exposed roughly **5.9 million customer records** — at the time the **largest data breach** since Singapore's Personal Data Protection Act (PDPA) came into force in 2014. The breach stemmed not from a sophisticated attack but from a **cloud-credential left embedded in an old mobile app**.\n\n## What happened\n\nRedDoorz, operated by **Commeasure Pte Ltd**, runs a budget-hotel booking platform across Southeast Asia. On **19 September 2020**, an American cybersecurity firm alerted the company that one of its databases had been accessed without authorisation. Commeasure notified the **Personal Data Protection Commission (PDPC)** on 25 September.\n\nInvestigators traced the exposure to an **access key embedded in an outdated, unused Android APK** still publicly available. The key granted access to a database hosted on **Amazon Web Services**, allowing an attacker to query and exfiltrate the full customer dataset. The PDPC found that Commeasure had **no process to manage or remove credentials in legacy code** and had not detected the exposure itself.\n\n## Impact\n\n- About **5.9 million customer records** were exposed, including **names, contact numbers, email addresses, dates of birth, encrypted passwords and booking information**.\n- **Masked credit-card numbers** were present but the full card numbers and CVVs were not compromised, limiting direct financial fraud.\n- Only around 9,000 affected customers were Singaporeans, but the breach fell under the PDPA because Commeasure is Singapore-based.\n\n## Penalty\n\nOn **15 November 2021**, the PDPC fined Commeasure **S$74,000** (about **US$54,000**). Although this was the largest breach by volume to date, the fine was comparatively modest — the Commission explicitly cited the **financial hardship the COVID-19 pandemic had inflicted on the hospitality sector** as a mitigating factor in setting the penalty.\n\n## Why it matters\n\nThe RedDoorz case became a textbook example of **cloud-misconfiguration and secrets-management failure**. The root cause — a hard-coded credential shipped in a mobile app and never rotated or revoked — is among the most common and preventable cloud-security mistakes. The PDPC's decision underscored that organisations are responsible for **the full lifecycle of access credentials**, including those buried in deprecated code, and that protective-obligation breaches can be enforced even when most affected individuals are overseas. It remains a frequently cited Singapore enforcement precedent for startups scaling on cloud infrastructure faster than their security practices.",
+      "timeline": [
+        {
+          "date": "2020-09-19",
+          "event": "Commeasure is alerted by a U.S. cybersecurity firm that a database holding customer data has been compromised."
+        },
+        {
+          "date": "2020-09-25",
+          "event": "Commeasure notifies Singapore's Personal Data Protection Commission of the breach."
+        },
+        {
+          "date": "2020-09",
+          "event": "Investigation finds an embedded access key in an old, unused Android APK exposed an AWS-hosted database of 5.9 million records."
+        },
+        {
+          "date": "2021-11-15",
+          "event": "The PDPC fines Commeasure S$74,000 for failing to put in place reasonable security arrangements."
+        },
+        {
+          "date": "2021-11-18",
+          "event": "The penalty and breach details are made public, then the largest data breach since Singapore's PDPA took effect."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Violation de données RedDoorz",
+      "summary": "Une base de données cloud mal configurée a exposé les dossiers d'environ 5,9 millions de clients de la plateforme de réservation hôtelière RedDoorz, ce qui en fait la plus grande violation de données de Singapour à l'époque et a valu une amende emblématique du PDPC à l'exploitant Commeasure.",
+      "body": "En **septembre 2020**, la start-up hôtelière **RedDoorz**, basée à Singapour, a subi une violation qui a exposé environ **5,9 millions de dossiers clients** — à l'époque la **plus grande violation de données** depuis l'entrée en vigueur en 2014 de la loi sur la protection des données personnelles (PDPA) de Singapour. La violation ne découlait pas d'une attaque sophistiquée mais d'un **identifiant cloud laissé intégré dans une ancienne application mobile**.\n\n## Ce qui s'est passé\n\nRedDoorz, exploitée par **Commeasure Pte Ltd**, gère une plateforme de réservation d'hôtels économiques en Asie du Sud-Est. Le **19 septembre 2020**, une société de cybersécurité américaine a alerté l'entreprise que l'une de ses bases de données avait fait l'objet d'un accès non autorisé. Commeasure a notifié la **Commission de protection des données personnelles (PDPC)** le 25 septembre.\n\nLes enquêteurs ont attribué l'exposition à une **clé d'accès intégrée dans un APK Android obsolète et inutilisé** toujours disponible publiquement. La clé donnait accès à une base de données hébergée sur **Amazon Web Services**, permettant à un attaquant d'interroger et d'exfiltrer l'intégralité du jeu de données clients. Le PDPC a constaté que Commeasure n'avait **aucun processus de gestion ou de suppression des identifiants dans le code hérité** et n'avait pas détecté l'exposition par elle-même.\n\n## Impact\n\n- Environ **5,9 millions de dossiers clients** ont été exposés, notamment **noms, numéros de téléphone, adresses e-mail, dates de naissance, mots de passe chiffrés et informations de réservation**.\n- Des **numéros de carte de crédit masqués** étaient présents, mais les numéros de carte complets et les CVV n'ont pas été compromis, limitant la fraude financière directe.\n- Seuls environ 9 000 clients concernés étaient des Singapouriens, mais la violation relevait du PDPA car Commeasure est basée à Singapour.\n\n## Sanction\n\nLe **15 novembre 2021**, le PDPC a infligé à Commeasure une amende de **74 000 S$** (environ **54 000 US$**). Bien qu'il s'agisse de la plus grande violation par le volume à ce jour, l'amende était relativement modeste — la Commission a explicitement cité les **difficultés financières que la pandémie de COVID-19 avait infligées au secteur de l'hôtellerie** comme circonstance atténuante dans la fixation de la sanction.\n\n## Pourquoi c'est important\n\nLe cas RedDoorz est devenu un exemple type de **mauvaise configuration cloud et d'échec de la gestion des secrets**. La cause première — un identifiant codé en dur, livré dans une application mobile et jamais renouvelé ni révoqué — figure parmi les erreurs de sécurité cloud les plus courantes et les plus évitables. La décision du PDPC a souligné que les organisations sont responsables de **l'ensemble du cycle de vie des identifiants d'accès**, y compris ceux enfouis dans du code obsolète, et que les manquements à l'obligation de protection peuvent être sanctionnés même lorsque la plupart des personnes concernées résident à l'étranger. Cela demeure un précédent d'application fréquemment cité à Singapour pour les start-up qui se développent sur une infrastructure cloud plus vite que leurs pratiques de sécurité.",
+      "timeline": [
+        {
+          "date": "2020-09-19",
+          "event": "Commeasure est alertée par une société de cybersécurité américaine qu'une base de données contenant des données clients a été compromise."
+        },
+        {
+          "date": "2020-09-25",
+          "event": "Commeasure notifie la Commission de protection des données personnelles (PDPC) de Singapour de la violation."
+        },
+        {
+          "date": "2020-09",
+          "event": "L'enquête révèle qu'une clé d'accès intégrée dans un ancien APK Android inutilisé exposait une base de données hébergée sur AWS de 5,9 millions de dossiers."
+        },
+        {
+          "date": "2021-11-15",
+          "event": "Le PDPC inflige à Commeasure une amende de 74 000 S$ pour absence de mesures de sécurité raisonnables."
+        },
+        {
+          "date": "2021-11-18",
+          "event": "La sanction et les détails de la violation sont rendus publics ; il s'agit alors de la plus grande violation de données depuis l'entrée en vigueur du PDPA de Singapour."
+        }
+      ]
+    }
+  },
+  "publishedAt": "2020-09-19T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:04.031Z",
+  "updatedAt": "2026-11-28T03:30:58.116Z"
+}

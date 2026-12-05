@@ -1,224 +1,199 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2021-00067",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2021-00067",
   "state": "published",
-  "lang": "en",
-  "title": "Kaseya VSA supply-chain ransomware (REvil)",
-  "summary": "REvil affiliates exploited a SQL injection zero-day in Kaseya's VSA remote-management platform to push ransomware to ~60 MSPs and through them to ~1,500 downstream organisations. The largest supply-chain ransomware attack on record.",
-  "dates": {
-    "disclosed": "2021-07-02",
-    "occurred": "2021-04-01",
-    "confirmed": null,
-    "published": "2021-07-02T12:00:00.000Z",
-    "updated": "2026-12-02T16:11:57.614Z"
+  "source": {
+    "key": "cb:kaseya-vsa-2021",
+    "hash": "8725204773b2e77ae7ed904d40017af34a08290bf316a59ddb67f814a6cf671b"
   },
-  "claim": null,
+  "eventKey": "chain:kaseya-vsa-2021",
+  "disclosedOn": "2021-07-02",
+  "occurredOn": "2021-04-01",
   "classification": {
-    "vector": "supply-chain",
+    "confidence": "confirmed",
     "impact": "extortion",
-    "motive": "unknown",
+    "vector": "supply-chain",
+    "responseStatus": "contained",
     "causes": [
       "ICE-402"
-    ],
-    "confidence": "confirmed",
-    "actorType": "unknown",
-    "responseStatus": "contained"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 7,
-    "base": 7,
-    "level": "high",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 7,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 3
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "A",
-      "CO": "8",
-      "SP": "O"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:X/OS:3/SB:N/SS:0/H:O-FUN3/AS:C/AC:A/CO:8/SP:O"
+  "sectors": [
+    "information",
+    "retail",
+    "manufacturing"
+  ],
+  "countries": [
+    "US",
+    "SE",
+    "DE",
+    "GB"
+  ],
+  "tags": [
+    "ransomware",
+    "revil",
+    "supply-chain",
+    "kaseya",
+    "msp",
+    "zero-day"
+  ],
+  "figures": {
+    "lossUsd": 200000000,
+    "ransomDemandedUsd": 70000000,
+    "downtimeHours": 168
   },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "rated": "PB:U/PS:U/OB:X/OS:3/SB:N/SS:0/H:O-FUN3",
   "victim": {
     "name": "Kaseya VSA customers",
     "kind": "group",
-    "slug": null,
-    "sectors": [
-      "information",
-      "retail",
-      "manufacturing"
-    ],
-    "naics": [
-      "51",
-      "44-45",
-      "31-33"
-    ],
-    "countries": [
-      "US",
-      "SE",
-      "DE",
-      "GB"
-    ],
-    "sameEvent": [
-      "INC-2021-00068"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 25.7617,
+      "lng": -80.1918,
+      "city": "Miami, Florida"
+    }
   },
-  "actors": [
-    {
-      "id": "ACT-00072",
-      "name": "REvil",
-      "slug": "revil",
-      "aliases": [
-        "Sodinokibi"
-      ]
-    }
+  "actorNames": [
+    "REvil"
   ],
-  "individuals": [
+  "parties": [
     {
-      "id": "ACT-01267",
-      "name": "Yaroslav Vasinskyi",
-      "slug": "yaroslav-vasinskyi",
-      "aliases": [
-        "Robotnik",
-        "Yaroslav Vasinskiy"
-      ]
-    }
-  ],
-  "malware": [],
-  "products": [
+      "role": "actor",
+      "ref": "ACT-00072",
+      "name": "REvil"
+    },
     {
+      "role": "individual",
+      "ref": "ACT-01267",
+      "name": "Yaroslav Vasinskyi"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/kaseya-virtual-system-server-administrator-vsa",
       "name": "Kaseya Virtual System/Server Administrator (VSA)",
-      "slug": "kaseya-virtual-system-server-administrator-vsa"
-    }
-  ],
-  "campaigns": [],
-  "thirdParties": [
+      "enriched": true
+    },
     {
-      "id": "ORG-03633",
+      "role": "third-party",
+      "ref": "ORG-03633",
       "name": "Kaseya",
-      "slug": "kaseya",
-      "externalIds": {
-        "lei": "254900MISXMLRZ63NH46",
-        "wikidata": "Q107420131"
-      }
+      "enriched": true
     }
   ],
-  "supplyChain": {
-    "role": "origin",
-    "origins": [],
-    "downstream": [
-      "INC-2021-00068"
-    ],
-    "downstreamTotal": 1,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": 200000000,
-    "ransomDemandedUsd": 70000000,
-    "ransomPaidUsd": null,
-    "downtimeHours": 168
-  },
-  "vulnerabilities": [
-    "CVE-2021-30116",
-    "CVE-2021-30117",
-    "CVE-2021-30118"
-  ],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "cves": [
     {
-      "date": "2021-04-01",
-      "event": "Dutch Institute for Vulnerability Disclosure (DIVD) discovers CVE-2021-30116 and CVE-2021-30117 in Kaseya VSA and privately reports them to Kaseya."
+      "id": "CVE-2021-30116"
     },
     {
-      "date": "2021-04 / ",
-      "event": "Kaseya and DIVD coordinate fixes; some patches are deployed but the SQL injection (CVE-2021-30116) remains unpatched as REvil prepares its weaponisation."
+      "id": "CVE-2021-30117"
     },
     {
-      "date": "2021-07-02",
-      "event": "At ~12:30 EDT on Friday afternoon ahead of the U.S. Independence Day long weekend, REvil affiliates exploit CVE-2021-30116 against Kaseya VSA on-prem servers and push the REvil encryptor disguised as a 'VSA hotfix'."
-    },
-    {
-      "date": "2021-07-02",
-      "event": "Kaseya detects the attack and within hours instructs all on-prem VSA customers to shut down servers immediately. ~60 MSPs and ~1,500 downstream organisations are encrypted."
-    },
-    {
-      "date": "2021-07-04",
-      "event": "Coop, Sweden's second-largest grocery chain, closes all 800 stores after their point-of-sale terminals are encrypted via a downstream MSP."
-    },
-    {
-      "date": "2021-07-05",
-      "event": "REvil publishes a single ransom demand on its leak site: $70 million for a universal decryptor."
-    },
-    {
-      "date": "2021-07-13",
-      "event": "REvil's infrastructure mysteriously goes offline. The U.S. government is widely believed to have applied pressure on Russia; the FBI later confirms it had quietly compromised REvil infrastructure during the attack."
-    },
-    {
-      "date": "2021-07-22",
-      "event": "Kaseya obtains a universal decryptor (origin attributed to the FBI's REvil-infrastructure access) and provides it free to affected customers."
-    },
-    {
-      "date": "2021-10-08",
-      "event": "Yaroslav Vasinskyi is arrested at the Polish-Ukrainian border on a U.S. warrant."
-    },
-    {
-      "date": "2024-05-01",
-      "event": "Vasinskyi sentenced to 13 years 7 months and ordered to pay $16M restitution."
+      "id": "CVE-2021-30118"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "kaseya-vsa-2021"
+  },
   "references": [
     "https://www.justice.gov/opa/pr/sodinokibirevil-affiliate-sentenced-role-kaseya-ransomware-attack-affecting-thousands",
     "https://helpdesk.kaseya.com/hc/en-gb/articles/4403440684689",
     "https://www.cisa.gov/news-events/cybersecurity-advisories/aa21-209a"
   ],
-  "crosswalk": {
-    "cyberbreaches": "kaseya-vsa-2021"
-  },
-  "veris": {
-    "action": [
-      "hacking",
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Kaseya VSA supply-chain ransomware (REvil)",
+      "summary": "REvil affiliates exploited a SQL injection zero-day in Kaseya's VSA remote-management platform to push ransomware to ~60 MSPs and through them to ~1,500 downstream organisations. The largest supply-chain ransomware attack on record.",
+      "body": "On **Friday afternoon, 2 July 2021**, hours before the long U.S. Independence Day weekend, **REvil** ransomware affiliates exploited a SQL injection zero-day in **Kaseya VSA** — a remote-management platform used by Managed Service Providers (MSPs) — to push their encryptor through Kaseya's update mechanism to roughly **60 MSPs** and from there to between **1,500 and 2,000 downstream organisations**. It was the **largest supply-chain ransomware attack on record** and the first to demonstrate the catastrophic blast radius of compromising the MSP layer.\n\n## What happened\n\nThe attack chain was unusually clean. REvil operators:\n\n1. **Exploited CVE-2021-30116**, a SQL injection vulnerability in Kaseya VSA's web interface. The vulnerability had been privately reported to Kaseya by the **Dutch Institute for Vulnerability Disclosure** in April 2021 and was in the process of being patched when REvil weaponised it.\n2. **Authenticated to the VSA platform** via the injected SQL, then exploited an **authentication bypass** to obtain administrative session tokens.\n3. **Pushed the REvil encryptor through the VSA update channel**, disguising it as a \"VSA Agent Hot-fix\". Because VSA agents run as SYSTEM on every endpoint they manage, the encryptor executed with full privileges on every workstation, server, and POS terminal connected to an affected MSP.\n4. **Disabled Microsoft Defender** before encryption via signed scripts that VSA legitimately uses.\n\nBy the time Kaseya detected the attack at approximately **14:00 EDT** on 2 July and instructed all on-prem VSA customers to shut down servers, the encryptor had already propagated. Within hours, retail point-of-sale terminals, accounting systems, dental practice EMRs, and small-business backups had been encrypted across **six continents**.\n\n## Impact\n\n- **Coop (Sweden)**: closed **all 800 grocery stores** for several days after every point-of-sale terminal was encrypted. The single most visible impact of the attack.\n- **Synnex / VirtualSystems / IT By Design and other MSPs**: each had dozens of customers encrypted simultaneously, in some cases destroying the MSP's business model.\n- **Roughly 1,500 small and mid-sized businesses worldwide** had at least some systems encrypted.\n- **Total estimated direct and indirect damage**: $150–300 million.\n\nREvil's ransom demand was unusual: **a single $70 million payment for a universal decryptor**. The framing of the demand (universal rather than per-victim) suggested the attackers had not anticipated the scale of the impact and were attempting to package a clean exit.\n\n## Response\n\nOn **13 July 2021**, REvil's infrastructure went offline. Public reporting at the time speculated about Russian government pressure following a Biden-Putin call. The actual mechanism was later confirmed by the FBI: U.S. operators had **compromised REvil's infrastructure** during the attack, leading to the eventual recovery of:\n\n- A **universal decryptor** that the FBI provided to Kaseya, which Kaseya then distributed free to affected customers on 22 July.\n- **Operator communications and cryptocurrency wallets** that supported the subsequent arrest of [Yaroslav Vasinskyi](/en/attacker/yaroslav-vasinskyi) at the Polish-Ukrainian border on 8 October 2021.\n\nVasinskyi was extradited to the United States in March 2022 and sentenced on **1 May 2024** to **13 years 7 months federal prison** plus **$16 million in restitution** — one of the very few ransomware operators to actually face trial in a Western courtroom.\n\n## Why it matters\n\nKaseya is the **canonical case for MSP-as-supply-chain risk**. The attack revealed:\n\n- **The MSP layer is a force-multiplier for ransomware**: compromise one MSP and you compromise every customer downstream.\n- **Patch windows matter operationally**: REvil exploited CVE-2021-30116 during the brief window between private disclosure and public patch.\n- **Hands-on-keyboard response works**: the FBI's covert infrastructure access during the active incident yielded both the decryptor and the operator identification that supported the eventual conviction.\n- **Long-weekend timing is the standard ransomware playbook**: the Friday-before-July-4 timing is now the canonical example of intentional weekend / holiday targeting.",
+      "timeline": [
+        {
+          "date": "2021-04-01",
+          "event": "Dutch Institute for Vulnerability Disclosure (DIVD) discovers CVE-2021-30116 and CVE-2021-30117 in Kaseya VSA and privately reports them to Kaseya."
+        },
+        {
+          "date": "2021-04 / ",
+          "event": "Kaseya and DIVD coordinate fixes; some patches are deployed but the SQL injection (CVE-2021-30116) remains unpatched as REvil prepares its weaponisation."
+        },
+        {
+          "date": "2021-07-02",
+          "event": "At ~12:30 EDT on Friday afternoon ahead of the U.S. Independence Day long weekend, REvil affiliates exploit CVE-2021-30116 against Kaseya VSA on-prem servers and push the REvil encryptor disguised as a 'VSA hotfix'."
+        },
+        {
+          "date": "2021-07-02",
+          "event": "Kaseya detects the attack and within hours instructs all on-prem VSA customers to shut down servers immediately. ~60 MSPs and ~1,500 downstream organisations are encrypted."
+        },
+        {
+          "date": "2021-07-04",
+          "event": "Coop, Sweden's second-largest grocery chain, closes all 800 stores after their point-of-sale terminals are encrypted via a downstream MSP."
+        },
+        {
+          "date": "2021-07-05",
+          "event": "REvil publishes a single ransom demand on its leak site: $70 million for a universal decryptor."
+        },
+        {
+          "date": "2021-07-13",
+          "event": "REvil's infrastructure mysteriously goes offline. The U.S. government is widely believed to have applied pressure on Russia; the FBI later confirms it had quietly compromised REvil infrastructure during the attack."
+        },
+        {
+          "date": "2021-07-22",
+          "event": "Kaseya obtains a universal decryptor (origin attributed to the FBI's REvil-infrastructure access) and provides it free to affected customers."
+        },
+        {
+          "date": "2021-10-08",
+          "event": "Yaroslav Vasinskyi is arrested at the Polish-Ukrainian border on a U.S. warrant."
+        },
+        {
+          "date": "2024-05-01",
+          "event": "Vasinskyi sentenced to 13 years 7 months and ordered to pay $16M restitution."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Rançongiciel par chaîne d'approvisionnement contre Kaseya VSA (REvil)",
+      "summary": "Des affiliés de REvil ont exploité une faille zero-day d'injection SQL dans la plateforme de gestion à distance Kaseya VSA pour déployer un rançongiciel auprès d'environ 60 MSP et, à travers eux, d'environ 1 500 organisations en aval. La plus grande attaque par rançongiciel via la chaîne d'approvisionnement jamais enregistrée.",
+      "body": "Le **vendredi après-midi 2 juillet 2021**, quelques heures avant le long week-end de la fête de l'Indépendance américaine, des affiliés du rançongiciel **REvil** ont exploité une faille zero-day d'injection SQL dans **Kaseya VSA** — une plateforme de gestion à distance utilisée par les fournisseurs de services managés (MSP) — pour déployer leur chiffreur via le mécanisme de mise à jour de Kaseya auprès d'environ **60 MSP** et, de là, vers **1 500 à 2 000 organisations en aval**. Il s'agissait de la **plus grande attaque par rançongiciel via la chaîne d'approvisionnement jamais enregistrée** et de la première à démontrer le rayon d'impact catastrophique d'une compromission de la couche MSP.\n\n## Ce qui s'est passé\n\nLa chaîne d'attaque était exceptionnellement nette. Les opérateurs de REvil ont :\n\n1. **Exploité la CVE-2021-30116**, une vulnérabilité d'injection SQL dans l'interface web de Kaseya VSA. La vulnérabilité avait été signalée en privé à Kaseya par le **Dutch Institute for Vulnerability Disclosure** en avril 2021 et était en cours de correction lorsque REvil l'a exploitée.\n2. **S'authentifié auprès de la plateforme VSA** via l'injection SQL, puis exploité un **contournement d'authentification** pour obtenir des jetons de session administratifs.\n3. **Déployé le chiffreur REvil via le canal de mise à jour VSA**, en le déguisant en « VSA Agent Hot-fix ». Comme les agents VSA s'exécutent en tant que SYSTEM sur chaque endpoint qu'ils gèrent, le chiffreur s'est exécuté avec des privilèges complets sur chaque poste de travail, serveur et terminal de point de vente connecté à un MSP affecté.\n4. **Désactivé Microsoft Defender** avant le chiffrement via des scripts signés que VSA utilise légitimement.\n\nAu moment où Kaseya a détecté l'attaque vers **14 h 00 EDT** le 2 juillet et a ordonné à tous les clients VSA on-premise d'éteindre leurs serveurs, le chiffreur s'était déjà propagé. En quelques heures, des terminaux de point de vente, des systèmes comptables, des dossiers médicaux informatisés de cabinets dentaires et des sauvegardes de petites entreprises avaient été chiffrés sur **six continents**.\n\n## Impact\n\n- **Coop (Suède)** : fermeture de l'ensemble de ses **800 supermarchés** pendant plusieurs jours après le chiffrement de chaque terminal de point de vente. L'impact le plus visible de l'attaque.\n- **Synnex / VirtualSystems / IT By Design et d'autres MSP** : chacun a vu des dizaines de clients chiffrés simultanément, détruisant dans certains cas le modèle économique du MSP.\n- **Environ 1 500 petites et moyennes entreprises dans le monde** ont eu au moins une partie de leurs systèmes chiffrés.\n- **Dommages directs et indirects totaux estimés** : 150 à 300 millions de dollars.\n\nLa demande de rançon de REvil était inhabituelle : **un paiement unique de 70 millions de dollars pour un déchiffreur universel**. La formulation de la demande (universelle plutôt que par victime) suggérait que les attaquants n'avaient pas anticipé l'ampleur de l'impact et tentaient d'organiser une sortie propre.\n\n## Réponse\n\nLe **13 juillet 2021**, l'infrastructure de REvil a été mise hors ligne. Les reportages publics de l'époque spéculaient sur des pressions du gouvernement russe à la suite d'un appel Biden-Poutine. Le mécanisme réel a été confirmé plus tard par le FBI : des opérateurs américains avaient **compromis l'infrastructure de REvil** pendant l'attaque, ce qui a permis de récupérer in fine :\n\n- Un **déchiffreur universel** que le FBI a fourni à Kaseya, qui l'a ensuite distribué gratuitement aux clients affectés le 22 juillet.\n- Des **communications d'opérateurs et des portefeuilles de cryptomonnaie** qui ont contribué à l'arrestation ultérieure de [Yaroslav Vasinskyi](/fr/attacker/yaroslav-vasinskyi) à la frontière polono-ukrainienne le 8 octobre 2021.\n\nVasinskyi a été extradé vers les États-Unis en mars 2022 et condamné le **1er mai 2024** à **13 ans et 7 mois de prison fédérale** plus **16 millions de dollars de dédommagement** — l'un des très rares opérateurs de rançongiciel à avoir effectivement été jugé devant un tribunal occidental.\n\n## Pourquoi c'est important\n\nKaseya est le **cas emblématique du risque MSP-en-tant-que-chaîne-d'approvisionnement**. L'attaque a révélé :\n\n- **La couche MSP est un multiplicateur de force pour les rançongiciels** : compromettez un MSP et vous compromettez chaque client en aval.\n- **Les fenêtres de correctifs comptent sur le plan opérationnel** : REvil a exploité la CVE-2021-30116 pendant la brève fenêtre entre la divulgation privée et le correctif public.\n- **Une réponse active sur le clavier fonctionne** : l'accès clandestin du FBI à l'infrastructure pendant l'incident actif a permis d'obtenir à la fois le déchiffreur et l'identification de l'opérateur ayant soutenu la condamnation finale.\n- **Le calendrier des longs week-ends est le mode opératoire standard des rançongiciels** : le choix du vendredi précédant le 4 juillet est désormais l'exemple emblématique d'un ciblage intentionnel des week-ends et jours fériés.",
+      "timeline": [
+        {
+          "date": "2021-04-01",
+          "event": "Le Dutch Institute for Vulnerability Disclosure (DIVD) découvre les failles CVE-2021-30116 et CVE-2021-30117 dans Kaseya VSA et les signale en privé à Kaseya."
+        },
+        {
+          "date": "2021-04 / ",
+          "event": "Kaseya et le DIVD coordonnent les correctifs ; certains correctifs sont déployés, mais l'injection SQL (CVE-2021-30116) reste non corrigée tandis que REvil prépare son exploitation."
+        },
+        {
+          "date": "2021-07-02",
+          "event": "Vers 12 h 30 EDT, le vendredi après-midi précédant le long week-end de la fête de l'Indépendance américaine, des affiliés de REvil exploitent la CVE-2021-30116 contre les serveurs Kaseya VSA on-premise et déploient le chiffreur REvil déguisé en « correctif VSA »."
+        },
+        {
+          "date": "2021-07-02",
+          "event": "Kaseya détecte l'attaque et, en quelques heures, ordonne à tous les clients VSA on-premise d'éteindre immédiatement leurs serveurs. Environ 60 MSP et 1 500 organisations en aval sont chiffrés."
+        },
+        {
+          "date": "2021-07-04",
+          "event": "Coop, la deuxième chaîne de supermarchés de Suède, ferme l'ensemble de ses 800 magasins après le chiffrement de ses terminaux de point de vente via un MSP en aval."
+        },
+        {
+          "date": "2021-07-05",
+          "event": "REvil publie une unique demande de rançon sur son site de fuite : 70 millions de dollars pour un déchiffreur universel."
+        },
+        {
+          "date": "2021-07-13",
+          "event": "L'infrastructure de REvil est mystérieusement mise hors ligne. On pense largement que le gouvernement américain a fait pression sur la Russie ; le FBI confirmera plus tard avoir discrètement compromis l'infrastructure de REvil pendant l'attaque."
+        },
+        {
+          "date": "2021-07-22",
+          "event": "Kaseya obtient un déchiffreur universel (dont l'origine est attribuée à l'accès du FBI à l'infrastructure de REvil) et le fournit gratuitement aux clients affectés."
+        },
+        {
+          "date": "2021-10-08",
+          "event": "Yaroslav Vasinskyi est arrêté à la frontière polono-ukrainienne en vertu d'un mandat américain."
+        },
+        {
+          "date": "2024-05-01",
+          "event": "Vasinskyi est condamné à 13 ans et 7 mois de prison et au versement de 16 M$ de dédommagement."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2021-07-02T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:06.806Z",
+  "updatedAt": "2026-12-02T16:11:57.614Z"
 }

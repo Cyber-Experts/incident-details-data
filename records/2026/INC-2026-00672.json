@@ -1,133 +1,54 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00672",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00672",
   "state": "published",
-  "lang": "en",
-  "title": "MyDr medical records platform breach exposes data on nearly 19 million Poles",
-  "summary": "Poland's Ministry of Digital Affairs confirmed that attackers stole more than 2 TB of patient data from MyDr, a medical documentation platform used by about 12,000 facilities, affecting nearly half the country's population.",
-  "dates": {
-    "disclosed": "2026-08-12",
-    "occurred": "2026-08-08",
-    "confirmed": null,
-    "published": "2026-08-12T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:58.725Z"
+  "source": {
+    "key": "cb:mydr-2026-08-12",
+    "hash": "ad3d04e5b7465f4e7e1ac09e3f903c537137600defbad4cd5a83e15b65b1d1b1"
   },
-  "claim": null,
+  "disclosedOn": "2026-08-12",
+  "occurredOn": "2026-08-08",
   "classification": {
-    "vector": "unknown",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
-    "responseStatus": "unknown"
+    "impact": "data-theft"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 6.1,
-    "base": 6.8,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 6,
-      "organisations": 2,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      },
-      {
-        "party": "organisations",
-        "kind": "TRU",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U",
-      "CN": "V"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:V/PS:3/OB:X/OS:1/SB:N/SS:0/H:P-PRI3+O-TRU1/AS:R/AC:U/CN:V"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "special",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-03408",
-    "name": "MyDr",
-    "slug": "mydr",
-    "sectors": [
-      "healthcare",
-      "information"
-    ],
-    "naics": [
-      "62",
-      "51"
-    ],
-    "countries": [
-      "PL"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
+  "sectors": [
+    "healthcare",
+    "information"
+  ],
+  "countries": [
+    "PL"
+  ],
+  "tags": [
+    "data-breach",
+    "healthcare",
+    "pesel",
+    "electronic-health-records",
+    "poland",
+    "mydr"
+  ],
+  "figures": {
     "peopleAffected": 18814422,
-    "countBasis": "claimed",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "basis": "claimed"
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:V/PS:3/OB:X/OS:1/SB:N/SS:0/H:P-PRI3+O-TRU1",
+  "victim": {
+    "name": "MyDr",
+    "hq": {
+      "lat": 52.2297,
+      "lng": 21.0122,
+      "city": "Warsaw"
+    }
+  },
+  "parties": [
     {
-      "date": "2026-08-08",
-      "event": "The attackers contact Polish security outlets over the weekend with samples of the stolen data."
-    },
-    {
-      "date": "2026-08-12",
-      "event": "Poland's Ministry of Digital Affairs confirms that more than 2 TB of patient data was taken from MyDr, affecting nearly 19 million people."
-    },
-    {
-      "date": "2026-08-14",
-      "event": "BadCyber publishes the attackers' claim of 18,814,422 unique PESEL numbers and about 2.5 TB of data, along with MyDr's statement that it is investigating."
-    },
-    {
-      "date": "2026-09-17",
-      "event": "Poland's data protection authority reports more than 2,000 breach notifications from data controllers linked to the incident."
+      "role": "victim",
+      "ref": "ORG-03408",
+      "name": "MyDr"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "mydr-2026-08-12"
+  },
   "references": [
     "https://badcyber.com/hackers-claim-to-have-stolen-the-data-of-more-than-18-million-poles-from-mydr/",
     "https://unn.ua/en/news/a-massive-data-breach-in-poland-affected-nearly-19-million-people",
@@ -135,20 +56,55 @@
     "https://www.helpnetsecurity.com/2026/09/29/qbusoft-medyc-data-breach-poland/",
     "https://www.bankinfosecurity.com/poland-probes-hack-second-health-software-vendor-a-32980"
   ],
-  "crosswalk": {
-    "cyberbreaches": "mydr-2026-08-12"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "MyDr medical records platform breach exposes data on nearly 19 million Poles",
+      "summary": "Poland's Ministry of Digital Affairs confirmed that attackers stole more than 2 TB of patient data from MyDr, a medical documentation platform used by about 12,000 facilities, affecting nearly half the country's population.",
+      "body": "On **12 August 2026**, Poland's **Ministry of Digital Affairs** confirmed that attackers had stolen more than **2 terabytes of patient data** from **MyDr**, a Warsaw-based provider of electronic medical documentation software used by around **12,000 healthcare facilities**. Minister Krzysztof Gawkowski described it as an extraordinary leak affecting **nearly 19 million people**, roughly half of Poland's population.\n\nThe attackers had approached Polish security outlets over the weekend of 8 August with samples. According to the claim published by BadCyber, the haul contained **18,814,422 unique PESEL numbers** (Poland's lifetime national identification number) and about 2.5 TB of data in total. To prove their access, the attackers leaked the PESEL number, phone numbers and prescriptions of a senior Polish politician.\n\n## What was exposed\n\nThe stolen records reportedly include patient names, dates of birth, PESEL numbers, phone numbers and email addresses, along with **consultation notes, diagnoses, visit history and prescription records**. The attackers also claimed to hold internal company correspondence and databases of doctors and employees. MyDr EDM integrates with the government's **P1** national e-health platform for e-prescriptions and e-sick leave, which is why its records mirror so much of the country's patient activity.\n\nThe attackers claimed they gained remote code execution through an XXE flaw in the handling of PKCS#12 certificates, then found a GitHub API key that led them into the company's AWS infrastructure. MyDr said it had activated its incident response procedures, brought in external experts and notified the authorities. The **Central Bureau for Combating Cybercrime** opened an investigation, and the government urged citizens to check their exposure and consider **blocking their PESEL** to prevent fraudulent loans.\n\n## Why it matters\n\nA single breach at one software vendor exposed sensitive health data on a scale usually associated with national registries. Because PESEL numbers never change, the data has long-term value for identity fraud and targeted scams. Weeks later, a second Polish medical software provider, Qbusoft, was also breached, raising questions about the security of the vendors that connect to the national e-health system.",
+      "timeline": [
+        {
+          "date": "2026-08-08",
+          "event": "The attackers contact Polish security outlets over the weekend with samples of the stolen data."
+        },
+        {
+          "date": "2026-08-12",
+          "event": "Poland's Ministry of Digital Affairs confirms that more than 2 TB of patient data was taken from MyDr, affecting nearly 19 million people."
+        },
+        {
+          "date": "2026-08-14",
+          "event": "BadCyber publishes the attackers' claim of 18,814,422 unique PESEL numbers and about 2.5 TB of data, along with MyDr's statement that it is investigating."
+        },
+        {
+          "date": "2026-09-17",
+          "event": "Poland's data protection authority reports more than 2,000 breach notifications from data controllers linked to the incident."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Violation de la plateforme de dossiers médicaux MyDr : près de 19 millions de Polonais exposés",
+      "summary": "Le ministère polonais des Affaires numériques a confirmé que des attaquants avaient dérobé plus de 2 To de données de patients chez MyDr, plateforme de documentation médicale utilisée par environ 12 000 établissements, touchant près de la moitié de la population.",
+      "body": "Le **12 août 2026**, le **ministère polonais des Affaires numériques** a confirmé que des attaquants avaient dérobé plus de **2 téraoctets de données de patients** chez **MyDr**, éditeur varsovien de logiciels de documentation médicale électronique utilisés par environ **12 000 établissements de santé**. Le ministre Krzysztof Gawkowski a qualifié l'incident de fuite extraordinaire touchant **près de 19 millions de personnes**, soit environ la moitié de la population polonaise.\n\nLes attaquants avaient contacté des médias polonais spécialisés au cours du week-end du 8 août avec des échantillons. Selon la revendication publiée par BadCyber, le butin contenait **18 814 422 numéros PESEL uniques** (l'identifiant national attribué à vie en Pologne) et environ 2,5 To de données au total. Pour prouver leur accès, les attaquants ont divulgué le numéro PESEL, les numéros de téléphone et les ordonnances d'une personnalité politique polonaise de premier plan.\n\n## Ce qui a été exposé\n\nLes données volées comprendraient les noms des patients, leurs dates de naissance, numéros PESEL, numéros de téléphone et adresses e-mail, ainsi que des **comptes rendus de consultation, des diagnostics, l'historique des visites et des ordonnances**. Les attaquants affirment aussi détenir de la correspondance interne de l'entreprise et des bases de données de médecins et de salariés. MyDr EDM est intégré à la plateforme nationale de e-santé **P1** pour les ordonnances et arrêts de travail électroniques, ce qui explique pourquoi ses dossiers reflètent une si grande part de l'activité médicale du pays.\n\nLes attaquants affirment avoir obtenu une exécution de code à distance via une faille XXE dans le traitement des certificats PKCS#12, puis avoir trouvé une clé d'API GitHub qui leur a ouvert l'infrastructure AWS de l'entreprise. MyDr a indiqué avoir activé ses procédures de réponse à incident, fait appel à des experts externes et prévenu les autorités. Le **Bureau central de lutte contre la cybercriminalité** a ouvert une enquête, et le gouvernement a invité les citoyens à vérifier leur exposition et à envisager de **bloquer leur numéro PESEL** afin d'empêcher les crédits frauduleux.\n\n## Pourquoi c'est important\n\nUne seule violation chez un éditeur de logiciels a exposé des données de santé sensibles à une échelle habituellement réservée aux registres nationaux. Les numéros PESEL ne changeant jamais, ces données conservent une valeur durable pour l'usurpation d'identité et les escroqueries ciblées. Quelques semaines plus tard, un second éditeur polonais de logiciels médicaux, Qbusoft, a également été piraté, ce qui interroge sur la sécurité des fournisseurs connectés au système national de e-santé.",
+      "timeline": [
+        {
+          "date": "2026-08-08",
+          "event": "Les attaquants contactent des médias polonais spécialisés en sécurité au cours du week-end avec des échantillons des données volées."
+        },
+        {
+          "date": "2026-08-12",
+          "event": "Le ministère polonais des Affaires numériques confirme que plus de 2 To de données de patients ont été dérobés chez MyDr, touchant près de 19 millions de personnes."
+        },
+        {
+          "date": "2026-08-14",
+          "event": "BadCyber publie la revendication des attaquants (18 814 422 numéros PESEL uniques et environ 2,5 To de données) ainsi que la déclaration de MyDr indiquant qu'une enquête est en cours."
+        },
+        {
+          "date": "2026-09-17",
+          "event": "L'autorité polonaise de protection des données fait état de plus de 2 000 notifications de violation de la part de responsables de traitement liées à l'incident."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-08-12T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:21.976Z",
+  "updatedAt": "2026-11-30T21:00:58.725Z"
 }

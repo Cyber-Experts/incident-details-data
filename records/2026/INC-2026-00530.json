@@ -1,173 +1,126 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00530",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00530",
   "state": "published",
-  "lang": "en",
-  "title": "Grafana Labs codebase stolen via missed GitHub token after TanStack supply-chain attack; ransom refused",
-  "summary": "Observability vendor Grafana Labs disclosed that an attacker used a GitHub workflow token it had failed to rotate after the TanStack npm supply-chain attack to download its public and private source code, then refused the resulting ransom demand.",
-  "dates": {
-    "disclosed": "2026-05-17",
-    "occurred": "2026-05-11",
-    "confirmed": null,
-    "published": "2026-05-17T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:53.198Z"
+  "source": {
+    "key": "cb:grafana-labs-2026-05-17",
+    "hash": "e07b3f8f4508490ed9cc3c021a0ff29d618b5573f0b7aaa208ce8a5eb7f0335a"
   },
-  "claim": null,
+  "disclosedOn": "2026-05-17",
+  "occurredOn": "2026-05-11",
   "classification": {
-    "vector": "supply-chain",
+    "confidence": "confirmed",
     "impact": "extortion",
-    "motive": "unknown",
+    "vector": "supply-chain",
+    "responseStatus": "resolved",
     "causes": [
       "ICE-402"
-    ],
-    "confidence": "confirmed",
-    "actorType": "unknown",
-    "responseStatus": "resolved"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2.6,
-    "base": 2.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 2.1,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      },
-      {
-        "party": "organisations",
-        "kind": "PRI",
-        "severity": 3
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "A"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:1/OB:L/OS:3/SB:N/SS:0/H:P-PRI1+O-PRI3/AS:C/AC:A"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": "protected",
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "supply-chain",
+    "npm",
+    "tanstack",
+    "github",
+    "source-code",
+    "extortion"
+  ],
+  "rated": "PB:U/PS:1/OB:L/OS:3/SB:N/SS:0/H:P-PRI1+O-PRI3",
   "victim": {
-    "id": "ORG-03267",
-    "name": "Grafana Labs",
-    "slug": "grafana-labs",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "name": "Grafana Labs"
   },
-  "actors": [
-    {
-      "id": "ACT-00234",
-      "name": "Coinbase Cartel",
-      "slug": "coinbase-cartel",
-      "externalIds": {
-        "misp": "bebcafbd-49ec-442f-9184-260c8c327f89",
-        "malpedia": "Coinbase Cartel"
-      }
-    }
+  "actorNames": [
+    "Coinbase Cartel"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [
+  "parties": [
     {
+      "role": "victim",
+      "ref": "ORG-03267",
+      "name": "Grafana Labs"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00234",
+      "name": "Coinbase Cartel"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/tanstack",
       "name": "TanStack",
-      "slug": "tanstack"
+      "enriched": true
     }
   ],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "grafana-labs-2026-05-17"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2026-05-11",
-      "event": "Grafana Labs detects malicious activity linked to the TanStack npm supply-chain attack and starts incident response."
-    },
-    {
-      "date": "2026-05-16",
-      "event": "The company receives a ransom demand threatening to leak its downloaded codebase and decides not to pay."
-    },
-    {
-      "date": "2026-05-17",
-      "event": "Grafana Labs publicly discloses that an attacker accessed its GitHub environment and downloaded its codebase."
-    },
-    {
-      "date": "2026-05-21",
-      "event": "Grafana confirms the compromise originated from the TanStack npm supply-chain attack."
-    },
-    {
-      "date": "2026-06-23",
-      "event": "Grafana publishes its post-incident review after completing the investigation with Mandiant's assistance."
-    }
-  ],
   "references": [
     "https://grafana.com/blog/grafana-labs-security-update-latest-on-tanstack-npm-supply-chain-ransomware-incident/",
     "https://techcrunch.com/2026/05/18/open-source-tool-maker-grafana-labs-says-hackers-stole-its-code-refuses-to-pay-ransom/",
     "https://www.helpnetsecurity.com/2026/05/18/attackers-accessed-downloaded-code-from-grafana-labs-github/",
     "https://thehackernews.com/2026/05/grafana-github-breach-exposes-source.html"
   ],
-  "crosswalk": {
-    "cyberbreaches": "grafana-labs-2026-05-17"
-  },
-  "veris": {
-    "action": [
-      "hacking",
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Grafana Labs codebase stolen via missed GitHub token after TanStack supply-chain attack; ransom refused",
+      "summary": "Observability vendor Grafana Labs disclosed that an attacker used a GitHub workflow token it had failed to rotate after the TanStack npm supply-chain attack to download its public and private source code, then refused the resulting ransom demand.",
+      "body": "On **17 May 2026**, **Grafana Labs**, the company behind the open-source Grafana observability platform, disclosed that an unauthorized party had obtained a token granting access to its **GitHub environment** and used it to **download the company's codebase**, including proprietary code. The attacker then demanded a ransom to keep the code private; Grafana refused, citing FBI guidance that paying \"doesn't guarantee\" the return of data and encourages further attacks.\n\n## How it happened\n\nGrafana was one of the organizations caught up in the **TanStack npm supply-chain attack**, part of the \"Mini Shai-Hulud\" campaign in which malicious versions of `@tanstack/*` packages harvested secrets from developer and CI environments. Grafana detected the malicious activity on **11 May** and rotated a large number of GitHub workflow tokens, but **one token was missed**. The attacker used that token to reach the company's repositories.\n\nThe extortion group **Coinbase Cartel** claimed responsibility for the theft.\n\n## Impact\n\nGrafana said the codebase was **not altered** and the incident was limited to its GitHub environment. Public and private source code was downloaded, along with internal repositories containing business contact names and email addresses exchanged in professional relationships. The company found no evidence that customer production systems, Grafana Cloud or customer personal data were affected.\n\n## Why it matters\n\nThe incident shows how a single supply-chain compromise keeps paying out for attackers: OpenAI, Mistral AI and Grafana were all hit through the same poisoned packages. Incomplete secret rotation turned a contained developer-machine infection into a full source-code theft, and Grafana's public refusal to pay made it one of the more transparent extortion cases of 2026.",
+      "timeline": [
+        {
+          "date": "2026-05-11",
+          "event": "Grafana Labs detects malicious activity linked to the TanStack npm supply-chain attack and starts incident response."
+        },
+        {
+          "date": "2026-05-16",
+          "event": "The company receives a ransom demand threatening to leak its downloaded codebase and decides not to pay."
+        },
+        {
+          "date": "2026-05-17",
+          "event": "Grafana Labs publicly discloses that an attacker accessed its GitHub environment and downloaded its codebase."
+        },
+        {
+          "date": "2026-05-21",
+          "event": "Grafana confirms the compromise originated from the TanStack npm supply-chain attack."
+        },
+        {
+          "date": "2026-06-23",
+          "event": "Grafana publishes its post-incident review after completing the investigation with Mandiant's assistance."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Le code source de Grafana Labs volé via un jeton GitHub oublié après l'attaque TanStack ; la rançon refusée",
+      "summary": "L'éditeur d'outils d'observabilité Grafana Labs a révélé qu'un attaquant avait utilisé un jeton de workflow GitHub non renouvelé après l'attaque de la chaîne d'approvisionnement npm TanStack pour télécharger son code source public et privé, avant de refuser la demande de rançon qui a suivi.",
+      "body": "Le **17 mai 2026**, **Grafana Labs**, l'entreprise à l'origine de la plateforme open source d'observabilité Grafana, a révélé qu'un tiers non autorisé avait obtenu un jeton donnant accès à son **environnement GitHub** et s'en était servi pour **télécharger le code source de l'entreprise**, y compris sa partie propriétaire. L'attaquant a ensuite exigé une rançon pour ne pas diffuser le code ; Grafana a refusé, citant la position du FBI selon laquelle payer ne garantit pas la récupération des données et encourage de nouvelles attaques.\n\n## Comment c'est arrivé\n\nGrafana fait partie des organisations touchées par l'**attaque de la chaîne d'approvisionnement npm TanStack**, volet de la campagne « Mini Shai-Hulud » au cours de laquelle des versions piégées des paquets `@tanstack/*` ont aspiré des secrets dans les environnements de développement et d'intégration continue. Grafana a détecté l'activité malveillante le **11 mai** et a renouvelé un grand nombre de jetons de workflow GitHub, mais **un jeton a été oublié**. L'attaquant l'a utilisé pour accéder aux dépôts de l'entreprise.\n\nLe groupe d'extorsion **Coinbase Cartel** a revendiqué le vol.\n\n## Conséquences\n\nGrafana affirme que le code n'a **pas été modifié** et que l'incident s'est limité à son environnement GitHub. Du code source public et privé a été téléchargé, ainsi que des dépôts internes contenant des noms et adresses e-mail de contacts professionnels. L'entreprise n'a trouvé aucune preuve d'atteinte aux systèmes de production des clients, à Grafana Cloud ou aux données personnelles des clients.\n\n## Pourquoi c'est important\n\nL'incident montre qu'une seule compromission de la chaîne d'approvisionnement continue de rapporter aux attaquants : OpenAI, Mistral AI et Grafana ont tous été touchés par les mêmes paquets piégés. Un renouvellement incomplet des secrets a transformé une infection limitée de postes de développeurs en vol complet de code source, et le refus public de payer de Grafana en fait l'un des cas d'extorsion les plus transparents de 2026.",
+      "timeline": [
+        {
+          "date": "2026-05-11",
+          "event": "Grafana Labs détecte une activité malveillante liée à l'attaque de la chaîne d'approvisionnement npm TanStack et lance sa réponse à incident."
+        },
+        {
+          "date": "2026-05-16",
+          "event": "L'entreprise reçoit une demande de rançon menaçant de divulguer le code téléchargé et décide de ne pas payer."
+        },
+        {
+          "date": "2026-05-17",
+          "event": "Grafana Labs révèle publiquement qu'un attaquant a accédé à son environnement GitHub et téléchargé son code source."
+        },
+        {
+          "date": "2026-05-21",
+          "event": "Grafana confirme que la compromission trouve son origine dans l'attaque de la chaîne d'approvisionnement npm TanStack."
+        },
+        {
+          "date": "2026-06-23",
+          "event": "Grafana publie son retour d'expérience après avoir achevé l'enquête avec l'aide de Mandiant."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-05-17T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:19.852Z",
+  "updatedAt": "2026-11-30T21:00:53.198Z"
 }

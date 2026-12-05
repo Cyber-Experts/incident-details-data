@@ -1,134 +1,54 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2023-00057",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2023-00057",
   "state": "published",
-  "lang": "en",
-  "title": "Lanka Government Cloud ransomware attack",
-  "summary": "A ransomware attack on Sri Lanka's Lanka Government Cloud encrypted around 5,000 gov.lk email accounts — including the Cabinet Office — and, because backups were also encrypted, permanently destroyed roughly three months of government email.",
-  "dates": {
-    "disclosed": "2023-09-11",
-    "occurred": "2023-08-26",
-    "confirmed": null,
-    "published": "2023-09-11T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:15.553Z"
+  "source": {
+    "key": "cb:lanka-government-cloud-2023",
+    "hash": "3c19325d39bebdd9118b0de1c6c4d8bc61a4a4f8f939137aabc36a498d6e86f5"
   },
-  "claim": null,
+  "disclosedOn": "2023-09-11",
+  "occurredOn": "2023-08-26",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "criminal",
-    "responseStatus": "resolved"
+    "responseStatus": "resolved",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.4,
-    "base": 1.5,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 1,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      },
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:M/PS:1/OB:L/OS:1/SB:U/SS:U/H:P-PRI1+O-FUN1/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00979",
-    "name": "Lanka Government Cloud",
-    "slug": "lanka-government-cloud",
-    "sectors": [
-      "public-administration"
-    ],
-    "naics": [
-      "92"
-    ],
-    "countries": [
-      "LK"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "LK"
+  ],
+  "tags": [
+    "ransomware",
+    "government",
+    "data-loss",
+    "microsoft-exchange",
+    "backup-failure"
+  ],
+  "figures": {
     "peopleAffected": 5000,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
     "downtimeHours": 12
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "victim": {
+    "name": "Lanka Government Cloud",
+    "hq": {
+      "lat": 6.9271,
+      "lng": 79.8612,
+      "city": "Colombo"
+    }
+  },
+  "parties": [
     {
-      "date": "2023-08-26",
-      "event": "A gov.lk user reports suspicious links; investigators later treat this as the likely start of the intrusion."
-    },
-    {
-      "date": "2023-09-11",
-      "event": "Sri Lanka's ICT Agency (ICTA) confirms a ransomware attack on the Lanka Government Cloud."
-    },
-    {
-      "date": "2023-09",
-      "event": "Officials restore the LGC system within roughly 12 hours, but find online backups were also encrypted."
-    },
-    {
-      "date": "2023-09",
-      "event": "Data spanning 17 May to 26 August 2023 is declared permanently lost for affected accounts; the government decides not to pay any ransom."
-    },
-    {
-      "date": "2023-09",
-      "event": "ICTA pledges daily offline backups and an upgrade from the obsolete Microsoft Exchange 2013 platform; Sri Lanka CERT|CC opens an investigation."
+      "role": "victim",
+      "ref": "ORG-00979",
+      "name": "Lanka Government Cloud"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "lanka-government-cloud-2023"
+  },
   "references": [
     "https://therecord.media/sri-lanka-loses-months-of-government-data-in-ransomware-attack",
     "https://www.theregister.com/2023/09/13/ransomware_attack_hits_sri_lanka/",
@@ -136,21 +56,63 @@
     "https://www.sundaytimes.lk/230910/news/massive-ransomware-attack-on-state-email-domain-532126.html",
     "https://www.bankinfosecurity.asia/ransomware-attack-wipes-out-sri-lankan-government-emails-a-23075"
   ],
-  "crosswalk": {
-    "cyberbreaches": "lanka-government-cloud-2023"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "Lanka Government Cloud ransomware attack",
+      "summary": "A ransomware attack on Sri Lanka's Lanka Government Cloud encrypted around 5,000 gov.lk email accounts — including the Cabinet Office — and, because backups were also encrypted, permanently destroyed roughly three months of government email.",
+      "body": "On **11 September 2023**, Sri Lanka's Information and Communication Technology Agency (**ICTA**) confirmed that the **Lanka Government Cloud (LGC)** — the central platform hosting the state's official `gov.lk` email — had been hit by ransomware. Because the attack also encrypted the system's online backups, roughly **three months of government email was permanently destroyed**, including correspondence of the Cabinet Office.\n\n## What happened\n\nInvestigators traced the likely intrusion to around **26 August 2023**, when a `gov.lk` user reported receiving suspicious links — consistent with a phishing-led compromise. The attackers encrypted the LGC mail servers, and the corruption then **replicated to the online backup systems**, defeating the agency's recovery plan.\n\nThe platform ran on **Microsoft Exchange Server 2013**, software that had reached end-of-support in **April 2023** and was, in officials' words, obsolete and vulnerable. ICTA had planned to modernise the LGC as far back as 2021, but the upgrade was repeatedly delayed because of \"budget constraints\" and prior board decisions.\n\n## Impact\n\n- Around **5,000 government email accounts** on the `gov.lk` domain were affected, including the **Cabinet Office**, presidential officials, and the **Ministries of Education and Health**.\n- All email from **17 May to 26 August 2023** was **unrecoverable** for affected accounts — destroyed because no offline backup existed for that window, attributed to unresolved \"administrative problems.\"\n- The core system itself was restored within roughly **12 hours**, but the lost data could not be brought back.\n\n## Response\n\nSri Lanka's government stated it had **no intention of negotiating or paying any ransom**. ICTA head **Mahesh Perera** publicly described the data loss and the failed backups. Going forward, the agency committed to **daily offline backups** and an urgent upgrade to a supported email platform. The country's computer emergency response team, **CERT|CC**, opened an investigation into the incident.\n\n## Why it matters\n\nThe LGC attack is a textbook case of how a **backup strategy that only exists online** offers no protection against ransomware — the very replication meant to ensure resilience carried the encryption into the backups. Combined with an **end-of-life Exchange server** left unpatched for budgetary reasons, it exposed the fragility of a nation's core digital infrastructure. The incident accelerated Sri Lanka's move toward a dedicated cyber-security authority and a hardened, properly air-gapped backup regime for government systems.",
+      "timeline": [
+        {
+          "date": "2023-08-26",
+          "event": "A gov.lk user reports suspicious links; investigators later treat this as the likely start of the intrusion."
+        },
+        {
+          "date": "2023-09-11",
+          "event": "Sri Lanka's ICT Agency (ICTA) confirms a ransomware attack on the Lanka Government Cloud."
+        },
+        {
+          "date": "2023-09",
+          "event": "Officials restore the LGC system within roughly 12 hours, but find online backups were also encrypted."
+        },
+        {
+          "date": "2023-09",
+          "event": "Data spanning 17 May to 26 August 2023 is declared permanently lost for affected accounts; the government decides not to pay any ransom."
+        },
+        {
+          "date": "2023-09",
+          "event": "ICTA pledges daily offline backups and an upgrade from the obsolete Microsoft Exchange 2013 platform; Sri Lanka CERT|CC opens an investigation."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel du Lanka Government Cloud",
+      "summary": "Une attaque par rançongiciel sur le Lanka Government Cloud du Sri Lanka a chiffré environ 5 000 comptes de messagerie gov.lk — dont le Cabinet Office — et, les sauvegardes ayant également été chiffrées, a détruit définitivement environ trois mois de courriels gouvernementaux.",
+      "body": "Le **11 septembre 2023**, l'Agence des technologies de l'information et de la communication du Sri Lanka (**ICTA**) a confirmé que le **Lanka Government Cloud (LGC)** — la plateforme centrale hébergeant la messagerie officielle de l'État `gov.lk` — avait été touché par un rançongiciel. L'attaque ayant également chiffré les sauvegardes en ligne du système, environ **trois mois de courriels gouvernementaux ont été définitivement détruits**, y compris la correspondance du Cabinet Office.\n\n## Ce qui s'est passé\n\nLes enquêteurs ont fait remonter l'intrusion probable au **26 août 2023** environ, lorsqu'un utilisateur `gov.lk` a signalé la réception de liens suspects — compatible avec une compromission par hameçonnage. Les attaquants ont chiffré les serveurs de messagerie du LGC, et la corruption s'est ensuite **répliquée vers les systèmes de sauvegarde en ligne**, mettant en échec le plan de récupération de l'agence.\n\nLa plateforme fonctionnait sous **Microsoft Exchange Server 2013**, un logiciel arrivé en fin de support en **avril 2023** et qualifié par les responsables d'obsolète et vulnérable. L'ICTA avait prévu de moderniser le LGC dès 2021, mais la mise à niveau avait été repoussée à plusieurs reprises en raison de « contraintes budgétaires » et de décisions antérieures du conseil.\n\n## Conséquences\n\n- Environ **5 000 comptes de messagerie gouvernementaux** du domaine `gov.lk` ont été touchés, dont le **Cabinet Office**, des responsables présidentiels et les **ministères de l'Éducation et de la Santé**.\n- Tous les courriels du **17 mai au 26 août 2023** étaient **irrécupérables** pour les comptes concernés — détruits faute de sauvegarde hors ligne pour cette période, attribuée à des « problèmes administratifs » non résolus.\n- Le système central lui-même a été restauré en environ **12 heures**, mais les données perdues n'ont pas pu être récupérées.\n\n## Réponse\n\nLe gouvernement sri-lankais a déclaré n'avoir **aucune intention de négocier ni de payer une quelconque rançon**. Le directeur de l'ICTA, **Mahesh Perera**, a publiquement décrit la perte de données et l'échec des sauvegardes. Pour l'avenir, l'agence s'est engagée à mettre en place des **sauvegardes hors ligne quotidiennes** et une mise à niveau urgente vers une plateforme de messagerie prise en charge. L'équipe de réponse aux urgences informatiques du pays, **CERT|CC**, a ouvert une enquête sur l'incident.\n\n## Pourquoi c'est important\n\nL'attaque du LGC est un cas d'école illustrant comment une **stratégie de sauvegarde uniquement en ligne** n'offre aucune protection contre les rançongiciels — la réplication même censée garantir la résilience a propagé le chiffrement jusqu'aux sauvegardes. Combinée à un **serveur Exchange en fin de vie** laissé sans correctif pour des raisons budgétaires, elle a révélé la fragilité de l'infrastructure numérique essentielle d'une nation. L'incident a accéléré la création par le Sri Lanka d'une autorité dédiée à la cybersécurité et la mise en place d'un régime de sauvegarde durci et correctement isolé pour les systèmes gouvernementaux.",
+      "timeline": [
+        {
+          "date": "2023-08-26",
+          "event": "Un utilisateur gov.lk signale des liens suspects ; les enquêteurs considèrent ensuite cette date comme le début probable de l'intrusion."
+        },
+        {
+          "date": "2023-09-11",
+          "event": "L'Agence des TIC du Sri Lanka (ICTA) confirme une attaque par rançongiciel sur le Lanka Government Cloud."
+        },
+        {
+          "date": "2023-09",
+          "event": "Les responsables restaurent le système LGC en environ 12 heures, mais constatent que les sauvegardes en ligne ont également été chiffrées."
+        },
+        {
+          "date": "2023-09",
+          "event": "Les données du 17 mai au 26 août 2023 sont déclarées définitivement perdues pour les comptes concernés ; le gouvernement décide de ne payer aucune rançon."
+        },
+        {
+          "date": "2023-09",
+          "event": "L'ICTA s'engage à mettre en place des sauvegardes hors ligne quotidiennes et à abandonner la plateforme obsolète Microsoft Exchange 2013 ; le CERT|CC du Sri Lanka ouvre une enquête."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2023-09-11T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:11.657Z",
+  "updatedAt": "2026-11-30T20:59:15.553Z"
 }

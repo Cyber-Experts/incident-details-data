@@ -1,159 +1,74 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2023-00052",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2023-00052",
   "state": "published",
-  "lang": "en",
-  "title": "Caesars Entertainment Scattered Spider ransom payment (2023)",
-  "summary": "Scattered Spider impersonated a Caesars employee on a call to a third-party IT support vendor and convinced the vendor to grant Okta credentials, then exfiltrated customer loyalty data including SSNs and driver's licences. Caesars paid roughly $15 million ransom; the FBI later froze a substantial portion of the funds with Chainalysis assistance.",
-  "dates": {
-    "disclosed": "2023-08-18",
-    "occurred": null,
-    "confirmed": "2023-10-06",
-    "published": "2023-08-18T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:15.344Z"
+  "source": {
+    "key": "cb:caesars-entertainment-2023",
+    "hash": "11196baa9d292ca15c337ab734359647fca4d84dfc91fcef102280213ca062e1"
   },
-  "claim": null,
+  "disclosedOn": "2023-08-18",
+  "confirmedOn": "2023-10-06",
+  "claim": {
+    "victimResponse": "confirmed",
+    "responseOn": "2023-10-06",
+    "responseSource": "https://data.wa.gov/Consumer-Protection/Data-Breach-Notifications-Affecting-Washington-Res/sb4j-ca4h",
+    "responseNote": "breach notice filed with the Washington State Attorney General by Caesars Entertainment, Inc. (breach dated 2023-08-19, unauthorized access); the register does not name a group",
+    "checkedOn": "2026-11-28"
+  },
   "classification": {
-    "vector": "unknown",
+    "confidence": "confirmed",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "confirmed",
-    "actorType": "criminal",
-    "responseStatus": "resolved"
+    "responseStatus": "resolved",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 3.9,
-    "base": 3.9,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 3.5,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      },
-      {
-        "party": "organisations",
-        "kind": "PRO",
-        "severity": 1
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U",
-      "CO": "7",
-      "RN": "P"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:M/PS:3/OB:L/OS:1/SB:N/SS:0/H:P-PRI3+O-PRO1/AS:C/AC:U/CO:7/RN:P"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "financial",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00974",
-    "name": "Caesars Entertainment",
-    "slug": "caesars-entertainment",
-    "sectors": [
-      "accommodation-food"
-    ],
-    "naics": [
-      "72"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00157",
-      "name": "Scattered Spider",
-      "slug": "scattered-spider",
-      "aliases": [
-        "UNC3944",
-        "Muddled Libra",
-        "Oktapus",
-        "Scattered Swine",
-        "Scatter Swine",
-        "Octo Tempest",
-        "0ktapus",
-        "Storm-0971",
-        "DEV-0971",
-        "Starfraud"
-      ],
-      "externalIds": {
-        "misp": "3b238f3a-c67a-4a9e-b474-dc3897e00129",
-        "mitre": "G1015",
-        "malpedia": "Scattered Spider"
-      }
-    }
+  "sectors": [
+    "accommodation-food"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "ransomware",
+    "scattered-spider",
+    "social-engineering",
+    "service-desk",
+    "okta",
+    "hospitality",
+    "ransom-paid",
+    "fbi-recovery"
+  ],
+  "figures": {
     "lossUsd": 15000000,
     "ransomDemandedUsd": 30000000,
-    "ransomPaidUsd": 15000000,
-    "downtimeHours": null
+    "ransomPaidUsd": 15000000
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:M/PS:3/OB:L/OS:1/SB:N/SS:0/H:P-PRI3+O-PRO1",
+  "victim": {
+    "name": "Caesars Entertainment",
+    "hq": {
+      "lat": 36.1146,
+      "lng": -115.1728,
+      "city": "Las Vegas, Nevada"
+    }
+  },
+  "actorNames": [
+    "Scattered Spider"
+  ],
+  "parties": [
     {
-      "date": "2023-08-18",
-      "event": "Scattered Spider impersonates a Caesars employee on a call to a third-party IT support vendor and persuades the vendor to provide login credentials for Caesars' Okta access-management platform."
+      "role": "victim",
+      "ref": "ORG-00974",
+      "name": "Caesars Entertainment"
     },
     {
-      "date": "2023-08-23",
-      "event": "Attackers reach Caesars' customer loyalty database — including Social Security numbers and driver's licence information."
-    },
-    {
-      "date": "2023-09-mi",
-      "event": "Scattered Spider demands $30M; Caesars pays approximately $15M in cryptocurrency to forestall public data release."
-    },
-    {
-      "date": "2023-09-14",
-      "event": "Caesars discloses the ransomware event in an SEC filing — the first time a major U.S. casino operator publicly confirms a ransomware payment in regulatory disclosure."
-    },
-    {
-      "date": "2023-09 — ",
-      "event": "The FBI, working with Chainalysis, traces the ransom payment across multiple blockchains and protocols and freezes a substantial portion of the funds."
+      "role": "actor",
+      "ref": "ACT-00157",
+      "name": "Scattered Spider"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "caesars-entertainment-2023"
+  },
   "references": [
     "https://www.courtwatch.news/p/how-the-fbi-tracked-down-the-15-million-caesars-casino-ransom",
     "https://cybernews.com/news/caesars-15m-ransom-sec-breach-report-6t-stolen-data/",
@@ -163,21 +78,63 @@
     "https://oag.ca.gov/privacy/databreach/list",
     "https://data.wa.gov/Consumer-Protection/Data-Breach-Notifications-Affecting-Washington-Res/sb4j-ca4h"
   ],
-  "crosswalk": {
-    "cyberbreaches": "caesars-entertainment-2023"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "Caesars Entertainment Scattered Spider ransom payment (2023)",
+      "summary": "Scattered Spider impersonated a Caesars employee on a call to a third-party IT support vendor and convinced the vendor to grant Okta credentials, then exfiltrated customer loyalty data including SSNs and driver's licences. Caesars paid roughly $15 million ransom; the FBI later froze a substantial portion of the funds with Chainalysis assistance.",
+      "body": "In August 2023, **Caesars Entertainment** — one of the largest U.S. casino and hospitality operators — was breached by **Scattered Spider** through a phone call to a **third-party IT support vendor**. The attackers exfiltrated customer loyalty data including **Social Security numbers and driver's licences**, and within weeks Caesars paid approximately **$15 million in cryptocurrency** to keep the data from being published. The case is also a rare counter-example: the **FBI, using Chainalysis tooling, froze a substantial portion of the ransom** on the blockchain after Caesars paid.\n\n## What happened\n\nScattered Spider's playbook by 2023 was well-rehearsed: identify a third-party IT support vendor with privileged access to the target's identity systems, social-engineer the vendor into resetting credentials or granting access, and ride that access into the customer environment. At Caesars, the attackers impersonated a Caesars employee on a call to the vendor and obtained credentials for **Caesars' Okta access-management platform**.\n\nBy **23 August 2023**, they had reached the **customer loyalty database** — which contained Social Security numbers and driver's licence information for tens of millions of guests. The attackers exfiltrated the data and demanded **$30 million**. Caesars negotiated and paid approximately **$15 million** in cryptocurrency to forestall public release.\n\nCaesars disclosed the incident in an **SEC filing on 14 September 2023** — making it one of the first U.S. public-company filings to explicitly state that a ransomware payment had been made. (The same Scattered Spider crew hit MGM Resorts at almost exactly the same time; MGM refused to pay and absorbed roughly $100M in operational losses.)\n\nThe FBI, in collaboration with Chainalysis, **traced the ransom on the blockchain** and froze a substantial portion of the funds — a rare publicised counter-example to the usual narrative that crypto ransom payments are unrecoverable.\n\n## Impact\n\n- Customer loyalty data including SSNs and driver's licences exfiltrated.\n- **~$15 million** ransom paid (down from a $30M demand).\n- First high-profile SEC-filing disclosure of a ransomware payment by a major U.S. casino.\n- **FBI and Chainalysis** traced and froze a substantial portion of the paid ransom.\n\n## Why it matters\n\nCaesars is the contemporary reference case for two things: **social-engineering of third-party IT support** as the dominant initial-access vector for high-value targets, and **blockchain-recovery** as a real (if uncertain) post-payment outcome. The pairing with MGM Resorts — same crew, same week, opposite decisions — gave U.S. boards their cleanest possible side-by-side comparison of pay vs. refuse.",
+      "timeline": [
+        {
+          "date": "2023-08-18",
+          "event": "Scattered Spider impersonates a Caesars employee on a call to a third-party IT support vendor and persuades the vendor to provide login credentials for Caesars' Okta access-management platform."
+        },
+        {
+          "date": "2023-08-23",
+          "event": "Attackers reach Caesars' customer loyalty database — including Social Security numbers and driver's licence information."
+        },
+        {
+          "date": "2023-09-mi",
+          "event": "Scattered Spider demands $30M; Caesars pays approximately $15M in cryptocurrency to forestall public data release."
+        },
+        {
+          "date": "2023-09-14",
+          "event": "Caesars discloses the ransomware event in an SEC filing — the first time a major U.S. casino operator publicly confirms a ransomware payment in regulatory disclosure."
+        },
+        {
+          "date": "2023-09 — ",
+          "event": "The FBI, working with Chainalysis, traces the ransom payment across multiple blockchains and protocols and freezes a substantial portion of the funds."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Paiement de rançon Scattered Spider chez Caesars Entertainment (2023)",
+      "summary": "Scattered Spider s'est fait passer pour un employé de Caesars lors d'un appel à un prestataire tiers de support informatique et a convaincu le prestataire d'accorder des identifiants Okta, puis a exfiltré des données de fidélité clients dont des numéros de sécurité sociale et des permis de conduire. Caesars a payé environ 15 millions de dollars de rançon ; le FBI a ensuite gelé une part substantielle des fonds avec l'aide de Chainalysis.",
+      "body": "En août 2023, **Caesars Entertainment** — l'un des plus grands opérateurs américains de casinos et d'hôtellerie — a été pénétré par **Scattered Spider** au moyen d'un appel téléphonique à un **prestataire tiers de support informatique**. Les attaquants ont exfiltré des données de fidélité clients dont des **numéros de sécurité sociale et des permis de conduire**, et en quelques semaines, Caesars a payé environ **15 millions de dollars en cryptomonnaie** pour empêcher la publication des données. Le cas est aussi un rare contre-exemple : le **FBI, à l'aide de l'outillage Chainalysis, a gelé une part substantielle de la rançon** sur la blockchain après le paiement de Caesars.\n\n## Ce qui s'est passé\n\nLe manuel de Scattered Spider en 2023 était bien rodé : identifier un prestataire tiers de support informatique disposant d'un accès privilégié aux systèmes d'identité de la cible, manipuler le prestataire par ingénierie sociale pour qu'il réinitialise des identifiants ou accorde un accès, et utiliser cet accès pour pénétrer dans l'environnement client. Chez Caesars, les attaquants se sont fait passer pour un employé de Caesars lors d'un appel au prestataire et ont obtenu des identifiants pour la **plateforme de gestion des accès Okta de Caesars**.\n\nLe **23 août 2023**, ils avaient atteint la **base de fidélité clients** — qui contenait les numéros de sécurité sociale et les informations de permis de conduire de dizaines de millions de clients. Les attaquants ont exfiltré les données et exigé **30 millions de dollars**. Caesars a négocié et payé environ **15 millions de dollars** en cryptomonnaie pour empêcher la publication.\n\nCaesars a révélé l'incident dans un **dépôt SEC le 14 septembre 2023** — ce qui en fait l'un des premiers dépôts publics américains à indiquer explicitement qu'un paiement de rançon avait été effectué. (La même équipe Scattered Spider a frappé MGM Resorts presque exactement au même moment ; MGM a refusé de payer et a absorbé environ 100 M$ de pertes opérationnelles.)\n\nLe FBI, en collaboration avec Chainalysis, a **retracé la rançon sur la blockchain** et gelé une part substantielle des fonds — un rare contre-exemple médiatisé au récit habituel selon lequel les paiements de rançon en crypto ne sont pas récupérables.\n\n## Impact\n\n- Données de fidélité clients dont SSN et permis de conduire exfiltrées.\n- **~15 millions de dollars** de rançon payés (contre une demande de 30 M$).\n- Première divulgation très médiatisée d'un paiement de rançon dans un dépôt SEC par un grand casino américain.\n- Le **FBI et Chainalysis** ont retracé et gelé une part substantielle de la rançon payée.\n\n## Pourquoi cela compte\n\nCaesars est le cas de référence contemporain pour deux choses : l'**ingénierie sociale du support informatique tiers** comme vecteur d'accès initial dominant pour les cibles de grande valeur, et la **récupération via blockchain** comme une issue post-paiement réelle (mais incertaine). L'appariement avec MGM Resorts — même équipe, même semaine, décisions opposées — a offert aux conseils d'administration américains la comparaison côte à côte la plus nette possible entre payer et refuser.",
+      "timeline": [
+        {
+          "date": "2023-08-18",
+          "event": "Scattered Spider se fait passer pour un employé de Caesars lors d'un appel à un prestataire tiers de support informatique et persuade ce prestataire de fournir les identifiants de connexion à la plateforme de gestion des accès Okta de Caesars."
+        },
+        {
+          "date": "2023-08-23",
+          "event": "Les attaquants atteignent la base de fidélité clients de Caesars — incluant des numéros de sécurité sociale et des informations de permis de conduire."
+        },
+        {
+          "date": "2023-09-mi",
+          "event": "Scattered Spider exige 30 M$ ; Caesars paie environ 15 M$ en cryptomonnaie pour empêcher la divulgation publique des données."
+        },
+        {
+          "date": "2023-09-14",
+          "event": "Caesars révèle l'incident de rançongiciel dans un dépôt SEC — première fois qu'un grand opérateur de casino américain confirme publiquement un paiement de rançon dans une publication réglementaire."
+        },
+        {
+          "date": "2023-09 — ",
+          "event": "Le FBI, en collaboration avec Chainalysis, retrace le paiement de la rançon à travers plusieurs blockchains et protocoles et gèle une part substantielle des fonds."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2023-08-18T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:11.557Z",
+  "updatedAt": "2026-11-30T20:59:15.344Z"
 }

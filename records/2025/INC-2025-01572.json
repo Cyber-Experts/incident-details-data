@@ -1,146 +1,78 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2025-01572",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2025-01572",
   "state": "published",
-  "lang": "en",
-  "title": "Leak at Brest town hall (via RDV360)",
-  "summary": "Around 50,000 residents who booked ID-card or passport appointments in Brest had personal contact details exposed after a supply-chain breach of the RDV360 appointment-booking platform used by the town hall.",
-  "dates": {
-    "disclosed": "2025-11-17",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2025-11-17T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:31.118Z"
+  "source": {
+    "key": "cb:mairie-de-brest-2025-11-17-blf",
+    "hash": "77818528a454de3c66ced4be0bc6bf6c73be8cd850cde4573245355c1618de88"
   },
-  "claim": null,
+  "eventKey": "chain:origin-rdv360",
+  "disclosedOn": "2025-11-17",
   "classification": {
-    "vector": "supply-chain",
+    "confidence": "reported",
     "impact": "data-theft",
-    "motive": "unknown",
+    "vector": "supply-chain",
+    "responseStatus": "contained",
     "causes": [
       "ICE-401"
-    ],
-    "confidence": "reported",
-    "actorType": "unknown",
-    "responseStatus": "contained"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.4,
-    "base": 1.5,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 1,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "O",
-      "SP": "C"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:M/PS:1/OB:L/OS:U/SB:U/SS:U/H:P-PRI1/AS:R/AC:O/SP:C"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "basic",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "figures": {
+    "recordsAffected": 50000
   },
   "victim": {
-    "id": "ORG-02695",
     "name": "Brest town hall",
-    "slug": "brest-town-hall",
-    "sectors": [
-      "public-administration"
-    ],
-    "naics": [
-      "92"
-    ],
-    "countries": [
-      "FR"
-    ],
-    "sameEvent": [
-      "INC-2025-01577",
-      "INC-2025-01583",
-      "INC-2025-01584",
-      "INC-2025-01585",
-      "INC-2025-01678"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 48.3276,
+      "lng": -4.1591,
+      "city": "Place de la Mairie, Ty Kermarec"
+    }
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [
+  "parties": [
     {
-      "id": "ORG-03663",
+      "role": "victim",
+      "ref": "ORG-02695",
+      "name": "Brest town hall"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-03663",
       "name": "RDV360",
-      "slug": "rdv360"
+      "enriched": true
     }
   ],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [
-      "INC-2025-01678"
-    ],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2025-01678",
+      "createdAt": "2026-11-28T09:47:20.912Z"
+    }
+  ],
+  "crosswalk": {
+    "cyberbreaches": "mairie-de-brest-2025-11-17-blf"
   },
-  "impact": {
-    "recordsAffected": 50000,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [],
   "references": [
     "https://xcancel.com/_SaxX_/status/1990359988280152238",
     "https://brest.fr/actualites/fuite-de-donnees-personnelles-la-ville-de-brest-appelle-la-vigilance",
     "https://france3-regions.franceinfo.fr/bretagne/finistere/brest/piratage-informatique-la-ville-de-brest-victime-d-une-intrusion-malveillante-50-000-personnes-concernees-3249715.html",
     "https://www.banquedesterritoires.fr/fuite-de-donnees-dans-1300-communes-les-prestataires-en-cause"
   ],
-  "crosswalk": {
-    "cyberbreaches": "mairie-de-brest-2025-11-17-blf"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Leak at Brest town hall (via RDV360)",
+      "summary": "Around 50,000 residents who booked ID-card or passport appointments in Brest had personal contact details exposed after a supply-chain breach of the RDV360 appointment-booking platform used by the town hall."
+    },
+    "fr": {
+      "title": "Fuite chez Mairie de Brest (via RDV360)",
+      "summary": "Environ 50 000 habitants ayant pris rendez-vous pour une carte d'identité ou un passeport à Brest ont vu leurs coordonnées exposées après une attaque par rebond visant la plateforme de prise de rendez-vous RDV360 utilisée par la mairie."
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2025-11-17T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:00.101Z",
+  "updatedAt": "2026-11-30T21:00:31.118Z"
 }

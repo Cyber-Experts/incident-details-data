@@ -1,162 +1,145 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2023-00021",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2023-00021",
   "state": "published",
-  "lang": "en",
-  "title": "Latitude Financial Services data breach",
-  "summary": "Australian consumer-credit lender Latitude Financial disclosed that attackers had exfiltrated 14 million records — including 7.9 million driver's licence numbers and 53,000 passport numbers — via credentials stolen from a service provider.",
-  "dates": {
-    "disclosed": "2023-03-16",
-    "occurred": "2023-02-04",
-    "confirmed": null,
-    "published": "2023-03-16T12:00:00.000Z",
-    "updated": "2026-11-30T00:47:15.420Z"
+  "source": {
+    "key": "cb:latitude-financial-2023",
+    "hash": "28fbee4b834d172f63cc83f50996c062996539cc07f486cbfc0915d81fda3168"
   },
-  "claim": null,
+  "disclosedOn": "2023-03-16",
+  "occurredOn": "2023-02-04",
   "classification": {
-    "vector": "credential-abuse",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "criminal",
-    "responseStatus": "contained"
+    "impact": "data-theft",
+    "vector": "credential-abuse",
+    "responseStatus": "contained",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 6.2,
-    "base": 6.2,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 6,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U",
-      "CO": "7"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:V/PS:3/OB:L/OS:U/SB:N/SS:0/H:P-PRI3/AS:C/AC:U/CO:7"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "financial",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00943",
-    "name": "Latitude Financial Services",
-    "slug": "latitude-financial-services",
-    "sectors": [
-      "finance"
-    ],
-    "naics": [
-      "52"
-    ],
-    "countries": [
-      "AU",
-      "NZ"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "AU",
+    "NZ"
+  ],
+  "tags": [
+    "data-breach",
+    "finance",
+    "australia",
+    "latitude",
+    "supply-chain",
+    "passport"
+  ],
+  "figures": {
     "recordsAffected": 14000000,
     "peopleAffected": 14000000,
-    "countBasis": "stated",
     "lossUsd": 50000000,
-    "ransomDemandedUsd": 1000000,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "ransomDemandedUsd": 1000000
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:V/PS:3/OB:L/OS:U/SB:N/SS:0/H:P-PRI3",
+  "victim": {
+    "name": "Latitude Financial Services",
+    "hq": {
+      "lat": -37.8221,
+      "lng": 144.956,
+      "city": "Melbourne, Victoria"
+    }
+  },
+  "parties": [
     {
-      "date": "2023-02-04",
-      "event": "Attackers obtain credentials of a Latitude employee from infostealer-harvested credential markets."
-    },
-    {
-      "date": "2023-02-04",
-      "event": "Operators pivot to Latitude's service provider environments, where the stolen credentials grant excessive privileges. They exfiltrate ~14 million records over six weeks."
-    },
-    {
-      "date": "2023-03-16",
-      "event": "Latitude detects anomalous activity and publicly discloses an active incident; initial scope estimated at 330,000 records."
-    },
-    {
-      "date": "2023-03-20",
-      "event": "Revised scope: 'significantly more than originally thought'."
-    },
-    {
-      "date": "2023-03-27",
-      "event": "Latitude announces 14 million records affected: 7.9M Australian and New Zealand driver's licences, 53K passport numbers, 100+ monthly financial statements."
-    },
-    {
-      "date": "2023-04-11",
-      "event": "Attackers contact Latitude with a ransom demand (~$1M AUD); Latitude publicly states it will not pay."
-    },
-    {
-      "date": "2023-05-09",
-      "event": "Latitude reports cyber-incident cost between AUD $76M and $95M before insurance."
-    },
-    {
-      "date": "2024-09-24",
-      "event": "OAIC accepts an enforceable undertaking from Latitude — substantial cybersecurity remediation in lieu of a civil penalty proceeding."
+      "role": "victim",
+      "ref": "ORG-00943",
+      "name": "Latitude Financial Services"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "latitude-financial-2023"
+  },
   "references": [
     "https://www.latitudefinancial.com.au/customer-service/cyber-incident.html",
     "https://www.oaic.gov.au/news/media-centre/oaic-statement-on-latitude-financial-cyber-incident",
     "https://www.afr.com/companies/financial-services/latitude-cyberattack-cost-might-hit-95m-20230510-p5d77b"
   ],
-  "crosswalk": {
-    "cyberbreaches": "latitude-financial-2023"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Latitude Financial Services data breach",
+      "summary": "Australian consumer-credit lender Latitude Financial disclosed that attackers had exfiltrated 14 million records — including 7.9 million driver's licence numbers and 53,000 passport numbers — via credentials stolen from a service provider.",
+      "body": "On **16 March 2023**, **Latitude Financial Services** — an Australian and New Zealand consumer-credit lender — publicly disclosed an active cyber incident affecting an estimated 330,000 records. Within two weeks, the scope expanded to **14 million records** including **7.9 million Australian and New Zealand driver's licence numbers**, making it the **largest data breach in Australian financial-services history**.\n\n## What happened\n\nThe intrusion began with **stolen employee credentials** purchased from criminal markets — the same credential-economy origin that drove the [Medibank 2022 breach](/en/incidents/medibank-2022). The credentials had been harvested by an infostealer (likely **RedLine** or **Raccoon**) and surfaced on a Russian-language criminal forum in early February 2023.\n\nThe credentials in question belonged to a Latitude employee with access to **two third-party service providers** that hosted significant volumes of Latitude customer data — the providers were not named publicly but were assessed to be a customer-data management vendor and an identity-verification provider. The employee's account had **single-sign-on access** to both providers, and the credentials did not have multi-factor authentication enabled for those specific portals.\n\nThe attackers:\n\n- **Authenticated to the service providers** using the stolen credentials.\n- **Pivoted within the provider environments** to access bulk customer record databases.\n- **Exfiltrated approximately 14 million records** over six weeks, January and February 2023.\n\nDetection finally came on **15 March 2023**, when Latitude noticed unusual outbound traffic from its environment.\n\n## Records exposed\n\n- **7.9 million** Australian and New Zealand **driver's licence numbers** (issued 2005–2023).\n- **6.1 million** records of names, addresses, dates of birth, phone numbers — some dating back to **2005**.\n- **53,000** passport numbers.\n- **100+** monthly financial statements containing detailed payment history.\n\nThe age of the data — some records eighteen years old — was a particularly painful detail. Latitude had retained customer records from credit applications and loan products **going back to 2005**, when many of the affected customers were no longer active Latitude customers and had no expectation of ongoing data retention.\n\n## Refused ransom\n\nOn **11 April 2023**, the attackers contacted Latitude with a ransom demand — reportedly approximately **AUD $1 million** for non-publication of the stolen data. Latitude's CEO **Bob Belan** publicly announced the same day that **Latitude would not pay**, citing the same Australian government guidance that had supported Medibank's earlier refusal:\n\n- Payment provides no guarantee of deletion or non-publication.\n- Payment funds further criminal activity.\n- Payment may breach OFAC or Australian sanctions if the attackers are tied to designated entities.\n\nAs of the time of writing, the stolen data has not been published on a public leak site, though sample records circulated on criminal forums during 2023.\n\n## Impact\n\n- **14 million records** exposed, including **7.9 million driver's licences** requiring reissuance for many affected residents.\n- **Direct cost**: Latitude reported between **AUD $76M and $95M** before insurance.\n- **Class actions** filed in Australian Federal Court remain ongoing as of 2024.\n- **OAIC enforceable undertaking** in September 2024 — Latitude committed to substantial cybersecurity uplift in lieu of a civil penalty proceeding.\n\n## Why it matters\n\nLatitude Financial is the **second canonical Australian case** (alongside Medibank) for the **stolen-credentials + no-MFA-on-third-party** vector. It established:\n\n- That **third-party service provider access is a primary attack vector** for financial services. The breach was not against Latitude's own infrastructure; it was against vendors who hosted Latitude's data.\n- That **long-tail data retention** is a major hidden liability. Records from 2005 were exposed in a 2023 breach because Latitude had no aggressive purge policy for inactive customer data.\n- That **driver's licence numbers function similarly to passport numbers** as effectively-permanent identifiers. Reissuance is administratively expensive and creates downstream fraud exposure across all government and financial services that use the licence as identity.\n- That **two major Australian refusals to pay** in successive years (Medibank 2022, Latitude 2023) have established a national posture distinct from the U.S. or U.K. ransomware-response culture — public refusal as default, with government coordination behind it.",
+      "timeline": [
+        {
+          "date": "2023-02-04",
+          "event": "Attackers obtain credentials of a Latitude employee from infostealer-harvested credential markets."
+        },
+        {
+          "date": "2023-02-04",
+          "event": "Operators pivot to Latitude's service provider environments, where the stolen credentials grant excessive privileges. They exfiltrate ~14 million records over six weeks."
+        },
+        {
+          "date": "2023-03-16",
+          "event": "Latitude detects anomalous activity and publicly discloses an active incident; initial scope estimated at 330,000 records."
+        },
+        {
+          "date": "2023-03-20",
+          "event": "Revised scope: 'significantly more than originally thought'."
+        },
+        {
+          "date": "2023-03-27",
+          "event": "Latitude announces 14 million records affected: 7.9M Australian and New Zealand driver's licences, 53K passport numbers, 100+ monthly financial statements."
+        },
+        {
+          "date": "2023-04-11",
+          "event": "Attackers contact Latitude with a ransom demand (~$1M AUD); Latitude publicly states it will not pay."
+        },
+        {
+          "date": "2023-05-09",
+          "event": "Latitude reports cyber-incident cost between AUD $76M and $95M before insurance."
+        },
+        {
+          "date": "2024-09-24",
+          "event": "OAIC accepts an enforceable undertaking from Latitude — substantial cybersecurity remediation in lieu of a civil penalty proceeding."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Violation de données de Latitude Financial Services",
+      "summary": "Le prêteur australien de crédit à la consommation Latitude Financial a révélé que des attaquants avaient exfiltré 14 millions d'enregistrements — dont 7,9 millions de numéros de permis de conduire et 53 000 numéros de passeport — grâce à des identifiants dérobés à un prestataire de services.",
+      "body": "Le **16 mars 2023**, **Latitude Financial Services** — un prêteur de crédit à la consommation australien et néo-zélandais — a révélé publiquement un incident cyber en cours affectant environ 330 000 enregistrements. En l'espace de deux semaines, la portée s'est étendue à **14 millions d'enregistrements**, dont **7,9 millions de numéros de permis de conduire australiens et néo-zélandais**, ce qui en fait la **plus grande violation de données de l'histoire des services financiers australiens**.\n\n## Ce qui s'est passé\n\nL'intrusion a commencé par des **identifiants d'employé volés** achetés sur des marchés criminels — la même origine liée à l'économie des identifiants qui a alimenté la [violation Medibank de 2022](/fr/incidents/medibank-2022). Les identifiants avaient été collectés par un infostealer (probablement **RedLine** ou **Raccoon**) et avaient fait surface sur un forum criminel russophone début février 2023.\n\nLes identifiants en question appartenaient à un employé de Latitude ayant accès à **deux prestataires de services tiers** qui hébergeaient d'importants volumes de données clients de Latitude — les prestataires n'ont pas été nommés publiquement, mais ont été évalués comme étant un fournisseur de gestion de données clients et un prestataire de vérification d'identité. Le compte de l'employé disposait d'un **accès par authentification unique (SSO)** aux deux prestataires, et les identifiants n'avaient pas l'authentification multifacteur activée pour ces portails spécifiques.\n\nLes attaquants ont :\n\n- **S'authentifié auprès des prestataires de services** à l'aide des identifiants volés.\n- **Pivoté au sein des environnements des prestataires** pour accéder à des bases de données d'enregistrements clients en masse.\n- **Exfiltré environ 14 millions d'enregistrements** sur six semaines, en janvier et février 2023.\n\nLa détection est finalement intervenue le **15 mars 2023**, lorsque Latitude a remarqué un trafic sortant inhabituel depuis son environnement.\n\n## Données exposées\n\n- **7,9 millions** de **numéros de permis de conduire** australiens et néo-zélandais (délivrés de 2005 à 2023).\n- **6,1 millions** d'enregistrements de noms, adresses, dates de naissance, numéros de téléphone — certains remontant à **2005**.\n- **53 000** numéros de passeport.\n- **Plus de 100** relevés financiers mensuels contenant un historique de paiement détaillé.\n\nL'ancienneté des données — certains enregistrements vieux de dix-huit ans — était un détail particulièrement douloureux. Latitude avait conservé des enregistrements clients issus de demandes de crédit et de produits de prêt **remontant à 2005**, alors que beaucoup des clients affectés n'étaient plus des clients actifs de Latitude et n'avaient aucune attente quant à une conservation continue de leurs données.\n\n## Rançon refusée\n\nLe **11 avril 2023**, les attaquants ont contacté Latitude avec une demande de rançon — d'environ **1 million de dollars AUD** selon les informations rapportées, pour la non-publication des données volées. Le PDG de Latitude **Bob Belan** a annoncé publiquement le même jour que **Latitude ne paierait pas**, invoquant les mêmes recommandations du gouvernement australien qui avaient soutenu le refus antérieur de Medibank :\n\n- Le paiement n'offre aucune garantie de suppression ou de non-publication.\n- Le paiement finance de nouvelles activités criminelles.\n- Le paiement peut enfreindre les sanctions de l'OFAC ou australiennes si les attaquants sont liés à des entités désignées.\n\nÀ l'heure où ces lignes sont écrites, les données volées n'ont pas été publiées sur un site de fuite public, bien que des échantillons d'enregistrements aient circulé sur des forums criminels au cours de 2023.\n\n## Impact\n\n- **14 millions d'enregistrements** exposés, dont **7,9 millions de permis de conduire** nécessitant une réémission pour de nombreux résidents affectés.\n- **Coût direct** : Latitude a annoncé un coût compris entre **76 M$ et 95 M$ AUD** avant assurance.\n- **Des recours collectifs** déposés devant la Cour fédérale australienne demeurent en cours en 2024.\n- **Engagement exécutoire de l'OAIC** en septembre 2024 — Latitude s'est engagée à un renforcement substantiel de sa cybersécurité en lieu et place d'une procédure de sanction civile.\n\n## Pourquoi c'est important\n\nLatitude Financial est le **deuxième cas australien emblématique** (aux côtés de Medibank) pour le vecteur **identifiants volés + absence de MFA sur un tiers**. Il a établi :\n\n- Que **l'accès via un prestataire de services tiers est un vecteur d'attaque majeur** pour les services financiers. La violation ne visait pas l'infrastructure de Latitude elle-même ; elle visait des fournisseurs qui hébergeaient les données de Latitude.\n- Que la **conservation des données à longue traîne** est une responsabilité cachée majeure. Des enregistrements de 2005 ont été exposés lors d'une violation de 2023 parce que Latitude n'avait aucune politique de purge agressive pour les données des clients inactifs.\n- Que les **numéros de permis de conduire fonctionnent de manière similaire aux numéros de passeport** comme identifiants effectivement permanents. La réémission est administrativement coûteuse et crée une exposition à la fraude en aval pour l'ensemble des services publics et financiers utilisant le permis comme identité.\n- Que **deux refus de payer majeurs en Australie** au cours d'années successives (Medibank 2022, Latitude 2023) ont établi une posture nationale distincte de la culture de réponse aux rançongiciels des États-Unis ou du Royaume-Uni — le refus public par défaut, avec une coordination gouvernementale en arrière-plan.",
+      "timeline": [
+        {
+          "date": "2023-02-04",
+          "event": "Les attaquants obtiennent les identifiants d'un employé de Latitude sur des marchés d'identifiants collectés par infostealer."
+        },
+        {
+          "date": "2023-02-04",
+          "event": "Les opérateurs pivotent vers les environnements du prestataire de services de Latitude, où les identifiants volés accordent des privilèges excessifs. Ils exfiltrent environ 14 millions d'enregistrements sur six semaines."
+        },
+        {
+          "date": "2023-03-16",
+          "event": "Latitude détecte une activité anormale et révèle publiquement un incident en cours ; portée initiale estimée à 330 000 enregistrements."
+        },
+        {
+          "date": "2023-03-20",
+          "event": "Portée revue : « nettement plus importante que ce qui était initialement pensé »."
+        },
+        {
+          "date": "2023-03-27",
+          "event": "Latitude annonce que 14 millions d'enregistrements sont affectés : 7,9 M de permis de conduire australiens et néo-zélandais, 53 K numéros de passeport, plus de 100 relevés financiers mensuels."
+        },
+        {
+          "date": "2023-04-11",
+          "event": "Les attaquants contactent Latitude avec une demande de rançon (~1 M$ AUD) ; Latitude déclare publiquement qu'elle ne paiera pas."
+        },
+        {
+          "date": "2023-05-09",
+          "event": "Latitude estime le coût de l'incident cyber entre 76 M$ et 95 M$ AUD avant assurance."
+        },
+        {
+          "date": "2024-09-24",
+          "event": "L'OAIC accepte un engagement exécutoire de la part de Latitude — une remédiation substantielle de cybersécurité en lieu et place d'une procédure de sanction civile."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2023-03-16T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:10.688Z",
+  "updatedAt": "2026-11-30T00:47:15.420Z"
 }

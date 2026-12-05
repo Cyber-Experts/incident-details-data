@@ -1,170 +1,142 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00688",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00688",
   "state": "published",
-  "lang": "en",
-  "title": "Apollo Global Management data breach",
-  "summary": "Apollo Global Management disclosed that a phone-based social-engineering attack gave intruders access to its cloud systems for four days in July 2026, exposing names, dates of birth, contact details, home addresses and Social Security numbers as part of a wider campaign targeting financial firms.",
-  "dates": {
-    "disclosed": "2026-08-21",
-    "occurred": "2026-07-06",
-    "confirmed": null,
-    "published": "2026-08-21T12:00:00.000Z",
-    "updated": "2026-11-28T17:02:59.595Z"
+  "source": {
+    "key": "cb:apollo-global-management-2026-08-21",
+    "hash": "d24ac1490e87767c74bc323094f0a9b017e974d084f0fbb9914e51845e2608e6"
   },
-  "claim": null,
+  "disclosedOn": "2026-08-21",
+  "occurredOn": "2026-07-06",
   "classification": {
-    "vector": "social-engineering",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "unknown",
+    "impact": "data-theft",
+    "vector": "social-engineering",
     "responseStatus": "contained"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 3.9,
-    "base": 3.9,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 3.5,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:M/PS:3/OB:L/OS:U/SB:N/SS:0/H:P-PRI3/AS:C/AC:U"
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "social-engineering",
+    "data-breach",
+    "finance",
+    "cloud",
+    "apollo"
+  ],
+  "figures": {
+    "peopleAffected": 7506
   },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "financial",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "rated": "PB:M/PS:3/OB:L/OS:U/SB:N/SS:0/H:P-PRI3",
   "victim": {
-    "id": "ORG-03422",
     "name": "Apollo Global Management, Inc.",
-    "slug": "apollo-global-management-inc",
-    "sectors": [
-      "finance"
-    ],
-    "naics": [
-      "52"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 40.7644,
+      "lng": -73.9741,
+      "city": "New York City, New York"
+    }
   },
-  "actors": [
+  "actorNames": [
+    "Falcon",
+    "Helix",
+    "Pink",
+    "Redact"
+  ],
+  "parties": [
     {
-      "id": "ACT-00262",
-      "name": "Falcon",
-      "slug": "falcon"
+      "role": "victim",
+      "ref": "ORG-03422",
+      "name": "Apollo Global Management, Inc."
     },
     {
-      "id": "ACT-00263",
-      "name": "Helix",
-      "slug": "helix"
+      "role": "actor",
+      "ref": "ACT-00262",
+      "name": "Falcon"
     },
     {
-      "id": "ACT-00264",
-      "name": "Pink",
-      "slug": "pink"
+      "role": "actor",
+      "ref": "ACT-00263",
+      "name": "Helix"
     },
     {
-      "id": "ACT-00265",
-      "name": "Redact",
-      "slug": "redact"
+      "role": "actor",
+      "ref": "ACT-00264",
+      "name": "Pink"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00265",
+      "name": "Redact"
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "apollo-global-management-2026-08-21"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": 7506,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2026-07-06",
-      "event": "An unauthorized user gains access to certain Apollo cloud platforms via a phone-based social-engineering scheme."
-    },
-    {
-      "date": "2026-07-10",
-      "event": "The unauthorized access ends after four days."
-    },
-    {
-      "date": "2026-08-12",
-      "event": "Apollo determines the exposed data includes names, dates of birth, contact details, home addresses and Social Security numbers."
-    },
-    {
-      "date": "2026-08-20",
-      "event": "Apollo reports the breach to the California Attorney General."
-    },
-    {
-      "date": "2026-08-21",
-      "event": "Apollo mails notification letters to affected individuals and the breach is widely reported."
-    }
-  ],
   "references": [
     "https://techcrunch.com/2026/08/21/private-equity-firm-apollo-confirms-data-breach-amid-hacking-wave-targeting-financial-giants/",
     "https://www.pymnts.com/cybersecurity/2026/apollo-global-management-social-engineering-attack-data-breach/",
     "https://www.securitymagazine.com/articles/102509-social-engineering-scheme-led-to-apollo-data-breach",
     "https://databreaches.net/2026/08/24/personal-information-exposed-in-apollo-global-data-breach/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "apollo-global-management-2026-08-21"
-  },
-  "veris": {
-    "action": [
-      "social"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Apollo Global Management data breach",
+      "summary": "Apollo Global Management disclosed that a phone-based social-engineering attack gave intruders access to its cloud systems for four days in July 2026, exposing names, dates of birth, contact details, home addresses and Social Security numbers as part of a wider campaign targeting financial firms.",
+      "body": "On **21 August 2026**, **Apollo Global Management, Inc.** — one of the world's largest alternative-asset managers and private-equity firms — confirmed that a **phone-based social-engineering attack** had given intruders access to certain of its cloud platforms for four days in July, exposing sensitive personal data. The disclosure came amid a broader hacking wave targeting large financial institutions during the summer of 2026.\n\nAccording to Apollo and security reporting, an unauthorized user had access to certain cloud systems from **6 to 10 July 2026**. Rather than a technical exploit, the attackers used a **help-desk impersonation scheme** — calling employees and posing as IT support to trick them into granting access. The campaign has been tracked under several names, including **Falcon, Helix, Pink and Redact**, associated with a cluster of actors known for voice-phishing enterprise cloud tenants.\n\n## What happened\n\nOn **12 August 2026**, Apollo determined that the information involved included individuals' **names, dates of birth, contact information, home addresses and Social Security numbers**. The firm reported the breach to the **California Attorney General on 20 August** and mailed notification letters to affected individuals on **21 August**. Apollo said it found no evidence that the compromised personal information had been made public or used for fraud.\n\nThe incident stood out less for its technical sophistication than for its method: attackers walked in through the help desk. It reinforced a pattern seen repeatedly across 2026, in which financial and enterprise targets were breached not through unpatched software but through **human-targeted deception** aimed at cloud-identity access.\n\n## Impact\n\n- Exposed personal data included **names, dates of birth, contact details, home addresses and Social Security numbers**.\n- Access was limited to a **four-day window** (6-10 July 2026) in certain cloud platforms; Apollo reported no evidence of public exposure or fraud.\n- Affected individuals face heightened **identity-theft and targeted-fraud risk**, and the breach prompted class-action interest.\n\n## Why it matters\n\nThe Apollo breach is a clear example of how **social engineering against the help desk** has become a leading path into well-resourced financial firms. When attackers can talk their way to cloud-identity access, defenses built around patching and perimeter controls do little; the decisive control is **rigorous identity verification for support and reset workflows**, paired with phishing-resistant MFA. For a private-equity manager holding sensitive data on employees, investors and portfolio companies, even a short window of unauthorized cloud access can expose durable identifiers with long-lived fraud value.",
+      "timeline": [
+        {
+          "date": "2026-07-06",
+          "event": "An unauthorized user gains access to certain Apollo cloud platforms via a phone-based social-engineering scheme."
+        },
+        {
+          "date": "2026-07-10",
+          "event": "The unauthorized access ends after four days."
+        },
+        {
+          "date": "2026-08-12",
+          "event": "Apollo determines the exposed data includes names, dates of birth, contact details, home addresses and Social Security numbers."
+        },
+        {
+          "date": "2026-08-20",
+          "event": "Apollo reports the breach to the California Attorney General."
+        },
+        {
+          "date": "2026-08-21",
+          "event": "Apollo mails notification letters to affected individuals and the breach is widely reported."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Fuite de données Apollo Global Management",
+      "summary": "Apollo Global Management a révélé qu'une attaque d'ingénierie sociale par téléphone avait donné aux intrus l'accès à ses systèmes cloud pendant quatre jours en juillet 2026, exposant noms, dates de naissance, coordonnées, adresses postales et numéros de sécurité sociale, dans le cadre d'une campagne plus large visant les sociétés financières.",
+      "body": "Le **21 août 2026**, **Apollo Global Management, Inc.** — l'un des plus grands gestionnaires d'actifs alternatifs et sociétés de capital-investissement au monde — a confirmé qu'une **attaque d'ingénierie sociale par téléphone** avait donné aux intrus l'accès à certaines de ses plateformes cloud pendant quatre jours en juillet, exposant des données personnelles sensibles. La divulgation est intervenue dans le contexte d'une vague plus large de piratages visant les grandes institutions financières durant l'été 2026.\n\nSelon Apollo et la presse spécialisée, un utilisateur non autorisé a eu accès à certains systèmes cloud du **6 au 10 juillet 2026**. Plutôt qu'une faille technique, les attaquants ont utilisé un **stratagème d'usurpation du service d'assistance** — appelant des employés en se faisant passer pour le support informatique afin de les tromper et d'obtenir un accès. La campagne a été suivie sous plusieurs noms, dont **Falcon, Helix, Pink et Redact**, associés à un ensemble d'acteurs connus pour l'hameçonnage vocal des locataires cloud d'entreprise.\n\n## Ce qui s'est passé\n\nLe **12 août 2026**, Apollo a établi que les informations concernées comprenaient les **noms, dates de naissance, coordonnées, adresses postales et numéros de sécurité sociale** des personnes. La société a signalé la fuite au **procureur général de Californie le 20 août** et a envoyé des lettres de notification aux personnes concernées le **21 août**. Apollo a indiqué n'avoir trouvé aucune preuve que les informations personnelles compromises aient été rendues publiques ou utilisées à des fins de fraude.\n\nL'incident s'est distingué moins par sa sophistication technique que par sa méthode : les attaquants sont entrés par le service d'assistance. Il a renforcé un schéma observé à maintes reprises en 2026, où des cibles financières et d'entreprise ont été compromises non pas via un logiciel non corrigé mais par une **tromperie ciblant l'humain** visant l'accès à l'identité cloud.\n\n## Impact\n\n- Les données personnelles exposées comprenaient **noms, dates de naissance, coordonnées, adresses postales et numéros de sécurité sociale**.\n- L'accès s'est limité à une **fenêtre de quatre jours** (6-10 juillet 2026) sur certaines plateformes cloud ; Apollo n'a signalé aucune preuve d'exposition publique ou de fraude.\n- Les personnes concernées font face à un risque accru de **vol d'identité et de fraude ciblée**, et la fuite a suscité l'intérêt de recours collectifs.\n\n## Pourquoi c'est important\n\nLa fuite Apollo illustre clairement comment l'**ingénierie sociale contre le service d'assistance** est devenue une voie d'accès privilégiée vers des sociétés financières pourtant bien dotées. Lorsque les attaquants parviennent à obtenir par la parole un accès à l'identité cloud, les défenses fondées sur les correctifs et les contrôles de périmètre ne servent guère ; le contrôle décisif est une **vérification rigoureuse de l'identité pour les flux d'assistance et de réinitialisation**, associée à une MFA résistante à l'hameçonnage. Pour un gestionnaire de capital-investissement détenant des données sensibles sur ses employés, investisseurs et sociétés du portefeuille, même une courte fenêtre d'accès cloud non autorisé peut exposer des identifiants durables à forte valeur frauduleuse dans le temps.",
+      "timeline": [
+        {
+          "date": "2026-07-06",
+          "event": "Un utilisateur non autorisé accède à certaines plateformes cloud d'Apollo via un stratagème d'ingénierie sociale par téléphone."
+        },
+        {
+          "date": "2026-07-10",
+          "event": "L'accès non autorisé prend fin après quatre jours."
+        },
+        {
+          "date": "2026-08-12",
+          "event": "Apollo établit que les données exposées incluent noms, dates de naissance, coordonnées, adresses postales et numéros de sécurité sociale."
+        },
+        {
+          "date": "2026-08-20",
+          "event": "Apollo signale la fuite au procureur général de Californie."
+        },
+        {
+          "date": "2026-08-21",
+          "event": "Apollo envoie des lettres de notification aux personnes concernées et la fuite est largement rapportée."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-08-21T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:22.267Z",
+  "updatedAt": "2026-11-28T17:02:59.595Z"
 }

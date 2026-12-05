@@ -1,166 +1,136 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2022-00074",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2022-00074",
   "state": "published",
-  "lang": "en",
-  "title": "Chilean Joint Chiefs of Staff (EMCO) Guacamaya leak",
-  "summary": "The hacktivist group Guacamaya breached the Chilean armed forces' Estado Mayor Conjunto, exfiltrating over 400,000 emails from 162 military accounts spanning a decade and exposing sensitive national-defense intelligence and operational documents.",
-  "dates": {
-    "disclosed": "2022-09-22",
-    "occurred": "2021-08-01",
-    "confirmed": null,
-    "published": "2022-09-22T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:12.423Z"
+  "source": {
+    "key": "cb:emco-guacamaya-2022",
+    "hash": "24476172295550c27f2941e474a331ca0d810cd2708dffc24415c17457d9eed9"
   },
-  "claim": null,
+  "disclosedOn": "2022-09-22",
+  "occurredOn": "2021-08-01",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "data-theft",
     "motive": "hacktivism",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "hacktivist",
-    "responseStatus": "resolved"
+    "responseStatus": "resolved",
+    "actorType": "hacktivist"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.1,
-    "base": 1.2,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:L/PS:1/OB:L/OS:U/SB:U/SS:U/H:P-PRI1/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "CL"
+  ],
+  "tags": [
+    "data-breach",
+    "hacktivism",
+    "guacamaya",
+    "military",
+    "email-leak"
+  ],
+  "figures": {
+    "recordsAffected": 400000,
+    "peopleAffected": 162
   },
   "victim": {
-    "id": "ORG-00898",
     "name": "Estado Mayor Conjunto",
-    "slug": "estado-mayor-conjunto",
-    "sectors": [
-      "public-administration"
-    ],
-    "naics": [
-      "92"
-    ],
-    "countries": [
-      "CL"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00137",
-      "name": "Guacamaya",
-      "slug": "guacamaya",
-      "externalIds": {
-        "misp": "51f056f5-b596-446e-9394-a310af4e2e75",
-        "malpedia": "Guacamaya"
-      }
+    "hq": {
+      "lat": -33.438,
+      "lng": -70.6504,
+      "city": "Santiago"
     }
+  },
+  "actorNames": [
+    "Guacamaya"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [
+  "parties": [
     {
+      "role": "victim",
+      "ref": "ORG-00898",
+      "name": "Estado Mayor Conjunto"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00137",
+      "name": "Guacamaya"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/zoho-manageengine",
       "name": "Zoho ManageEngine",
-      "slug": "zoho-manageengine"
+      "enriched": true
     }
   ],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": 400000,
-    "peopleAffected": 162,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [
-    "CVE-2021-40539"
-  ],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "cves": [
     {
-      "date": "2021-08",
-      "event": "A Chilean cybersecurity firm reportedly warns EMCO of an exploitable vulnerability; the agency leaves it unpatched."
-    },
-    {
-      "date": "2022-05",
-      "event": "Guacamaya's exfiltration of EMCO mailboxes captures messages up to this date, the most recent in the trove."
-    },
-    {
-      "date": "2022-09-22",
-      "event": "Chilean outlet CIPER and the consortium reveal Guacamaya breached EMCO, exposing over 400,000 emails from 162 accounts."
-    },
-    {
-      "date": "2022-09-23",
-      "event": "Guacamaya publicly claims the attack as part of its 'Fuerzas Represivas' release against Latin American militaries and police."
-    },
-    {
-      "date": "2022-09-28",
-      "event": "Investigative reporting reveals the hackers say EMCO 'chose' not to fix the flaw that enabled the intrusion."
+      "id": "CVE-2021-40539"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "emco-guacamaya-2022"
+  },
   "references": [
     "https://www.ciperchile.cl/2022/09/22/hackeo-masivo-al-estado-mayor-conjunto-expuso-miles-de-documentos-de-areas-sensibles-de-la-defensa/",
     "https://es.wikipedia.org/wiki/Hackeo_al_Estado_Mayor_Conjunto_de_Chile_de_2022",
     "https://www.biobiochile.cl/especial/bbcl-investiga/noticias/reportajes/2022/09/28/hablan-hackers-revelan-que-estado-mayor-conjunto-eligio-no-reparar-falla-que-posibilito-ataque.shtml",
     "https://expansion.mx/mundo/2022/09/30/hackeo-ejercito-chile-guacamaya"
   ],
-  "crosswalk": {
-    "cyberbreaches": "emco-guacamaya-2022"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Ideology"
+  "texts": {
+    "en": {
+      "title": "Chilean Joint Chiefs of Staff (EMCO) Guacamaya leak",
+      "summary": "The hacktivist group Guacamaya breached the Chilean armed forces' Estado Mayor Conjunto, exfiltrating over 400,000 emails from 162 military accounts spanning a decade and exposing sensitive national-defense intelligence and operational documents.",
+      "body": "In **September 2022**, the hacktivist collective **Guacamaya** disclosed a sweeping breach of Chile's **Estado Mayor Conjunto (EMCO)** — the Joint Chiefs of Staff responsible for the armed forces' intelligence, operations, and logistics — leaking a decade of military email and exposing some of the country's most sensitive defense material.\n\n## What happened\n\nGuacamaya exfiltrated the contents of **162 EMCO email accounts**, yielding **more than 400,000 messages** sent and received between **2012 and May 2022**, with the bulk concentrated from 2018 onward. The leak was released to journalists and published in collaboration with investigative outlets including Chile's **CIPER** and the **DDoSecrets** transparency consortium.\n\nAccording to the hackers, a **Chilean cybersecurity company had warned EMCO of an exploitable vulnerability in August 2021**, but the agency \"chose to leave it open.\" The intrusion is widely associated with the exploitation of an unpatched flaw in internet-facing infrastructure — consistent with the **Zoho ManageEngine ADSelfService Plus vulnerability (CVE-2021-40539)** that Guacamaya used against several Latin American military and government targets in the same campaign.\n\n## What was exposed\n\nThe trove included highly sensitive operational documents, among them EMCO reports sent in 2021 and early 2022 to the Defense Minister detailing the **daily security situation in the Biobío and La Araucanía regions** — including **deployed troop numbers, operational vehicles, patrol locations, critical-infrastructure protection points**, and event reports. Internal correspondence on intelligence, procurement, and inter-service coordination was also exposed.\n\n## Part of a regional campaign\n\nThe EMCO breach was one chapter in Guacamaya's massive **\"Fuerzas Represivas\"** release, which dumped terabytes of data stolen from military and police institutions across **Mexico, Peru, El Salvador, Colombia, and Chile**. The group framed its actions as anti-imperialist hacktivism aimed at exposing state repression and the militarization of Latin America, declaring it would hand the data \"to those who can legitimately do something with this information.\"\n\n## Why it matters\n\nThe Guacamaya leak was an unprecedented compromise of Chilean national-security information and triggered a political crisis: it contributed to the **resignation of the head of the Joint Chiefs of Staff** and intensified scrutiny of the armed forces' cyber hygiene. The most damning detail — that EMCO had been warned of the vulnerability more than a year earlier and declined to remediate it — made the incident a defining example of how **unpatched, internet-exposed enterprise software** can hand an entire defense apparatus to hacktivists. It accelerated Chile's push toward a national cybersecurity framework and dedicated state cyber-defense capabilities.",
+      "timeline": [
+        {
+          "date": "2021-08",
+          "event": "A Chilean cybersecurity firm reportedly warns EMCO of an exploitable vulnerability; the agency leaves it unpatched."
+        },
+        {
+          "date": "2022-05",
+          "event": "Guacamaya's exfiltration of EMCO mailboxes captures messages up to this date, the most recent in the trove."
+        },
+        {
+          "date": "2022-09-22",
+          "event": "Chilean outlet CIPER and the consortium reveal Guacamaya breached EMCO, exposing over 400,000 emails from 162 accounts."
+        },
+        {
+          "date": "2022-09-23",
+          "event": "Guacamaya publicly claims the attack as part of its 'Fuerzas Represivas' release against Latin American militaries and police."
+        },
+        {
+          "date": "2022-09-28",
+          "event": "Investigative reporting reveals the hackers say EMCO 'chose' not to fix the flaw that enabled the intrusion."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Fuite Guacamaya de l'État-major interarmées chilien (EMCO)",
+      "summary": "Le groupe hacktiviste Guacamaya a compromis l'État-major interarmées des forces armées chiliennes, exfiltrant plus de 400 000 courriels de 162 comptes militaires couvrant une décennie et exposant des renseignements et documents opérationnels sensibles de la défense nationale.",
+      "body": "En **septembre 2022**, le collectif hacktiviste **Guacamaya** a révélé une vaste compromission de l'**Estado Mayor Conjunto (EMCO)** du Chili — l'État-major interarmées responsable du renseignement, des opérations et de la logistique des forces armées — divulguant une décennie de courriels militaires et exposant une partie des données de défense les plus sensibles du pays.\n\n## Ce qui s'est passé\n\nGuacamaya a exfiltré le contenu de **162 comptes de messagerie de l'EMCO**, totalisant **plus de 400 000 messages** envoyés et reçus entre **2012 et mai 2022**, l'essentiel se concentrant à partir de 2018. La fuite a été transmise à des journalistes et publiée en collaboration avec des médias d'investigation, dont le **CIPER** chilien et le consortium de transparence **DDoSecrets**.\n\nSelon les pirates, une **société de cybersécurité chilienne avait averti l'EMCO d'une vulnérabilité exploitable en août 2021**, mais l'agence « a choisi de la laisser ouverte ». L'intrusion est largement associée à l'exploitation d'une faille non corrigée dans une infrastructure exposée sur Internet — cohérente avec la **vulnérabilité Zoho ManageEngine ADSelfService Plus (CVE-2021-40539)** que Guacamaya a utilisée contre plusieurs cibles militaires et gouvernementales d'Amérique latine dans la même campagne.\n\n## Ce qui a été exposé\n\nLe lot comprenait des documents opérationnels hautement sensibles, parmi lesquels des rapports de l'EMCO envoyés en 2021 et début 2022 au ministre de la Défense détaillant la **situation sécuritaire quotidienne dans les régions du Biobío et de l'Araucanía** — y compris **effectifs déployés, véhicules opérationnels, emplacements des patrouilles, points de protection des infrastructures critiques** et comptes rendus d'événements. Des correspondances internes sur le renseignement, les acquisitions et la coordination interarmées ont également été exposées.\n\n## Un volet d'une campagne régionale\n\nLa compromission de l'EMCO constituait un chapitre de la diffusion massive **« Fuerzas Represivas »** de Guacamaya, qui a divulgué des téraoctets de données volées à des institutions militaires et policières du **Mexique, du Pérou, du Salvador, de la Colombie et du Chili**. Le groupe présentait ses actions comme un hacktivisme anti-impérialiste visant à dénoncer la répression étatique et la militarisation de l'Amérique latine, déclarant qu'il remettrait les données « à ceux qui peuvent légitimement en faire quelque chose ».\n\n## Pourquoi c'est important\n\nLa fuite Guacamaya a constitué une compromission sans précédent des informations de sécurité nationale chilienne et a déclenché une crise politique : elle a contribué à la **démission du chef de l'État-major interarmées** et intensifié l'examen de l'hygiène cyber des forces armées. Le détail le plus accablant — l'EMCO avait été averti de la vulnérabilité plus d'un an auparavant et avait refusé d'y remédier — a fait de l'incident un exemple emblématique de la manière dont un **logiciel d'entreprise non corrigé et exposé sur Internet** peut livrer tout un appareil de défense à des hacktivistes. Il a accéléré la marche du Chili vers un cadre national de cybersécurité et des capacités de cyberdéfense étatiques dédiées.",
+      "timeline": [
+        {
+          "date": "2021-08",
+          "event": "Une société de cybersécurité chilienne aurait averti l'EMCO d'une vulnérabilité exploitable ; l'agence la laisse non corrigée."
+        },
+        {
+          "date": "2022-05",
+          "event": "L'exfiltration des boîtes mail de l'EMCO par Guacamaya capture des messages jusqu'à cette date, les plus récents du lot."
+        },
+        {
+          "date": "2022-09-22",
+          "event": "Le média chilien CIPER et le consortium révèlent que Guacamaya a compromis l'EMCO, exposant plus de 400 000 courriels de 162 comptes."
+        },
+        {
+          "date": "2022-09-23",
+          "event": "Guacamaya revendique publiquement l'attaque dans le cadre de sa diffusion « Fuerzas Represivas » visant les armées et polices d'Amérique latine."
+        },
+        {
+          "date": "2022-09-28",
+          "event": "Une enquête journalistique révèle que les pirates affirment que l'EMCO a « choisi » de ne pas corriger la faille ayant permis l'intrusion."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2022-09-22T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:09.924Z",
+  "updatedAt": "2026-11-30T20:59:12.423Z"
 }

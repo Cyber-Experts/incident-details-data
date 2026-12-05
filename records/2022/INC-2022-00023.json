@@ -1,185 +1,135 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2022-00023",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2022-00023",
   "state": "published",
-  "lang": "en",
-  "title": "Hellenic Post (ELTA) ransomware attack",
-  "summary": "A ransomware attack attributed to the Vice Society gang paralysed Greece's national postal operator ELTA for roughly eight days, halting financial services and pension payments, with data later leaked and a €2.99 million GDPR fine in 2024.",
-  "dates": {
-    "disclosed": "2022-03-20",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2022-03-20T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:10.469Z"
+  "source": {
+    "key": "cb:hellenic-post-2022",
+    "hash": "bafaab9eef812e80fa9af034066cb5dd3d11874f190a3153817c9ce08b9a63d1"
   },
-  "claim": null,
+  "disclosedOn": "2022-03-20",
   "classification": {
-    "vector": "vulnerability-exploit",
-    "impact": "extortion",
-    "motive": "financial",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "criminal",
-    "responseStatus": "resolved"
+    "impact": "extortion",
+    "vector": "vulnerability-exploit",
+    "motive": "financial",
+    "responseStatus": "resolved",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 6.8,
-    "base": 7.6,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 3.2,
-      "organisations": 2.1,
-      "society": 5.6
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "FUN",
-        "severity": 2
-      },
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 3
-      },
-      {
-        "party": "organisations",
-        "kind": "PRI",
-        "severity": 2
-      },
-      {
-        "party": "society",
-        "kind": "FUN",
-        "severity": 3
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U",
-      "CO": "6"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:H/PS:2/OB:L/OS:3/SB:H/SS:3/H:P-FUN2+O-FUN3+O-PRI2+S-FUN3/AS:R/AC:U/CO:6"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00848",
-    "name": "Hellenic Post",
-    "slug": "hellenic-post",
-    "sectors": [
-      "transportation"
-    ],
-    "naics": [
-      "48-49"
-    ],
-    "countries": [
-      "GR"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00128",
-      "name": "Vice Society",
-      "slug": "vice-society",
-      "aliases": [
-        "Vanilla Tempest",
-        "DEV-0832"
-      ],
-      "externalIds": {
-        "misp": "c4132d43-2405-43ca-9940-a6f78e007861",
-        "malpedia": "Vanilla Tempest"
-      }
-    }
+  "sectors": [
+    "transportation"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
+  "countries": [
+    "GR"
+  ],
+  "tags": [
+    "ransomware",
+    "vice-society",
+    "postal",
+    "gdpr-fine",
+    "greece"
+  ],
+  "figures": {
     "peopleAffected": 5000000,
-    "countBasis": "stated",
     "lossUsd": 3200000,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
     "downtimeHours": 192
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:H/PS:2/OB:L/OS:3/SB:H/SS:3/H:P-FUN2+O-FUN3+O-PRI2+S-FUN3",
+  "victim": {
+    "name": "Hellenic Post",
+    "hq": {
+      "lat": 37.9838,
+      "lng": 23.7275,
+      "city": "Athens"
+    }
+  },
+  "actorNames": [
+    "Vice Society"
+  ],
+  "parties": [
     {
-      "date": "2022-03-20",
-      "event": "On Sunday evening, attackers exploit an unpatched vulnerability and deploy ransomware across ELTA's commercial information systems using an HTTPS reverse shell."
+      "role": "victim",
+      "ref": "ORG-00848",
+      "name": "Hellenic Post"
     },
     {
-      "date": "2022-03-21",
-      "event": "ELTA publicly reports the attack; all post offices lose access to commercial, bill-collection, mail and financial services."
-    },
-    {
-      "date": "2022-03-22",
-      "event": "Partial services resume — mail and parcel distribution restart without financial functions."
-    },
-    {
-      "date": "2022-03-24",
-      "event": "Financial services and bill-collection are restored after examining over 2,500 terminal systems."
-    },
-    {
-      "date": "2022-03-28",
-      "event": "Pension payments resume nationally, completing about eight days of disruption."
-    },
-    {
-      "date": "2024-02-28",
-      "event": "The Greek Data Protection Authority fines ELTA 2,995,140 euro for breaching GDPR Articles 5(1) and 32 over inadequate security."
+      "role": "actor",
+      "ref": "ACT-00128",
+      "name": "Vice Society"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "hellenic-post-2022"
+  },
   "references": [
     "https://therecord.media/greeces-national-postal-service-restoring-systems-after-ransomware-attack",
     "https://www.databreachtoday.com/ransomware-attack-disrupts-greek-postal-services-a-18778",
     "https://govwatch.gr/en/finds/apd-paraviasi-toy-gkpd-apo-ta-ellinika-tachydromeia/",
     "https://vpnoverview.com/news/greeces-hellenic-post-crippled-by-cyberattack/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "hellenic-post-2022"
-  },
-  "veris": {
-    "action": [
-      "hacking",
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "Hellenic Post (ELTA) ransomware attack",
+      "summary": "A ransomware attack attributed to the Vice Society gang paralysed Greece's national postal operator ELTA for roughly eight days, halting financial services and pension payments, with data later leaked and a €2.99 million GDPR fine in 2024.",
+      "body": "On the evening of **20 March 2022**, **Hellenic Post (ELTA)** — Greece's national postal operator — was crippled by a **ransomware** attack that knocked out commercial systems across the entire post-office network for roughly **eight days**. Reporting attributed the attack to the **Vice Society** extortion gang, which struck a service millions of Greeks rely on for mail, bill payment and pensions.\n\n## What happened\n\nAttackers gained entry by exploiting an **unpatched vulnerability**, then used an **HTTPS reverse shell** to move through ELTA's network before deploying ransomware against its **commercial information systems**. With those systems down, every post office lost the ability to process **mail and parcels, bill collection, financial services and pension payments**.\n\nELTA detected the intrusion on Sunday evening, immediately notified law enforcement and engaged an IT-security firm. As a containment measure, more than **2,500 terminal systems** were individually examined before services could be safely restored.\n\n## Impact\n\n- The disruption affected an estimated **five million** customers, employees and partners who interact with ELTA.\n- Services were restored in stages: partial mail/parcel distribution on **22 March**, financial services and bill collection on **24 March**, and nationwide **pension payments on 28 March** — about eight days of disruption.\n- The **Vice Society** gang later leaked stolen data, including financial information, on its dark-web site, turning the incident into a **double-extortion** data breach.\n\n## Regulatory aftermath\n\nOn **28 February 2024**, the **Greek Data Protection Authority (HDPA)** imposed an administrative fine of **2,995,140 euro** (about $3.2 million) on ELTA, finding violations of **Articles 5(1) and 32 of the GDPR**. The regulator concluded ELTA had **not implemented sufficient technical security measures** and lacked adequate data-protection policies — a rare multimillion-euro penalty against a state-owned operator.\n\n## Why it matters\n\nThe ELTA attack is a landmark **national postal infrastructure** case. It showed how a single unpatched vulnerability could halt an essential public service that underpins payments and pensions for an entire country, and how **double-extortion** ransomware combines operational paralysis with data leakage. The subsequent **GDPR fine** made clear that even critical state operators face serious financial and legal consequences when basic patching and security controls fail — cementing the incident as a reference point for **resilience and accountability** in the postal and logistics sector.",
+      "timeline": [
+        {
+          "date": "2022-03-20",
+          "event": "On Sunday evening, attackers exploit an unpatched vulnerability and deploy ransomware across ELTA's commercial information systems using an HTTPS reverse shell."
+        },
+        {
+          "date": "2022-03-21",
+          "event": "ELTA publicly reports the attack; all post offices lose access to commercial, bill-collection, mail and financial services."
+        },
+        {
+          "date": "2022-03-22",
+          "event": "Partial services resume — mail and parcel distribution restart without financial functions."
+        },
+        {
+          "date": "2022-03-24",
+          "event": "Financial services and bill-collection are restored after examining over 2,500 terminal systems."
+        },
+        {
+          "date": "2022-03-28",
+          "event": "Pension payments resume nationally, completing about eight days of disruption."
+        },
+        {
+          "date": "2024-02-28",
+          "event": "The Greek Data Protection Authority fines ELTA 2,995,140 euro for breaching GDPR Articles 5(1) and 32 over inadequate security."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre la Poste hellénique (ELTA)",
+      "summary": "Une attaque par rançongiciel attribuée au gang Vice Society a paralysé l'opérateur postal national grec ELTA pendant environ huit jours, interrompant les services financiers et les paiements de pensions, avec une fuite de données et une amende RGPD de 2,99 millions d'euros en 2024.",
+      "body": "Le soir du **20 mars 2022**, la **Poste hellénique (ELTA)** — l'opérateur postal national grec — a été paralysée par une attaque par **rançongiciel** qui a mis hors service les systèmes commerciaux de l'ensemble du réseau des bureaux de poste pendant environ **huit jours**. Les comptes rendus ont attribué l'attaque au gang d'extorsion **Vice Society**, qui a frappé un service dont des millions de Grecs dépendent pour le courrier, le paiement des factures et les pensions.\n\n## Ce qui s'est passé\n\nLes attaquants sont entrés en exploitant une **vulnérabilité non corrigée**, puis ont utilisé un **reverse shell HTTPS** pour se déplacer dans le réseau d'ELTA avant de déployer le rançongiciel contre ses **systèmes d'information commerciaux**. Ces systèmes étant hors service, chaque bureau de poste a perdu la capacité de traiter le **courrier et les colis, l'encaissement des factures, les services financiers et les paiements de pensions**.\n\nELTA a détecté l'intrusion le dimanche soir, a immédiatement averti les forces de l'ordre et a fait appel à une société de cybersécurité. Comme mesure de confinement, plus de **2 500 systèmes terminaux** ont été examinés individuellement avant que les services puissent être rétablis en toute sécurité.\n\n## Impact\n\n- La perturbation a touché environ **cinq millions** de clients, d'employés et de partenaires en relation avec ELTA.\n- Les services ont été rétablis par étapes : distribution partielle courrier/colis le **22 mars**, services financiers et encaissement le **24 mars**, et **paiements de pensions à l'échelle nationale le 28 mars** — environ huit jours de perturbation.\n- Le gang **Vice Society** a ensuite divulgué des données volées, dont des informations financières, sur son site du dark web, transformant l'incident en une fuite de données par **double extorsion**.\n\n## Conséquences réglementaires\n\nLe **28 février 2024**, l'**Autorité grecque de protection des données (HDPA)** a infligé à ELTA une amende administrative de **2 995 140 euros** (environ 3,2 millions de dollars), constatant des violations des **articles 5(1) et 32 du RGPD**. Le régulateur a conclu qu'ELTA n'avait **pas mis en place de mesures de sécurité techniques suffisantes** et manquait de politiques adéquates de protection des données — une sanction de plusieurs millions d'euros rare contre un opérateur public.\n\n## Pourquoi c'est important\n\nL'attaque d'ELTA est un cas emblématique d'**infrastructure postale nationale**. Elle a montré comment une seule vulnérabilité non corrigée pouvait arrêter un service public essentiel qui sous-tend les paiements et les pensions d'un pays entier, et comment un rançongiciel à **double extorsion** combine paralysie opérationnelle et fuite de données. L'**amende RGPD** qui a suivi a clairement établi que même les opérateurs publics critiques s'exposent à de lourdes conséquences financières et juridiques lorsque les contrôles de base de correctifs et de sécurité font défaut — ancrant l'incident comme une référence en matière de **résilience et de responsabilité** dans le secteur postal et logistique.",
+      "timeline": [
+        {
+          "date": "2022-03-20",
+          "event": "Le dimanche soir, les attaquants exploitent une vulnérabilité non corrigée et déploient un rançongiciel sur les systèmes d'information commerciaux d'ELTA via un reverse shell HTTPS."
+        },
+        {
+          "date": "2022-03-21",
+          "event": "ELTA signale publiquement l'attaque ; tous les bureaux de poste perdent l'accès aux services commerciaux, d'encaissement, postaux et financiers."
+        },
+        {
+          "date": "2022-03-22",
+          "event": "Des services partiels reprennent — la distribution du courrier et des colis redémarre sans les fonctions financières."
+        },
+        {
+          "date": "2022-03-24",
+          "event": "Les services financiers et l'encaissement des factures sont rétablis après examen de plus de 2 500 systèmes terminaux."
+        },
+        {
+          "date": "2022-03-28",
+          "event": "Les paiements de pensions reprennent à l'échelle nationale, achevant environ huit jours de perturbation."
+        },
+        {
+          "date": "2024-02-28",
+          "event": "L'Autorité grecque de protection des données inflige à ELTA une amende de 2 995 140 euros pour violation des articles 5(1) et 32 du RGPD au titre d'une sécurité insuffisante."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2022-03-20T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:08.648Z",
+  "updatedAt": "2026-11-30T20:59:10.469Z"
 }

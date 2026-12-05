@@ -1,217 +1,174 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2025-00620",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2025-00620",
   "state": "published",
-  "lang": "en",
-  "title": "Bybit cold wallet heist",
-  "summary": "Lazarus operators substituted the implementation contract during a routine Safe multisig transaction, draining ~$1.5 billion in ETH and staked-ETH derivatives from Bybit's Ethereum cold wallet — the largest single cryptocurrency theft in history.",
-  "dates": {
-    "disclosed": "2025-02-21",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2025-02-21T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:50.371Z"
+  "source": {
+    "key": "cb:bybit-2025",
+    "hash": "25987b98de1701d1afd8fae10a4f7eff53e60a39797bbfbc888a1dcaeb356616"
   },
-  "claim": null,
+  "disclosedOn": "2025-02-21",
   "classification": {
-    "vector": "supply-chain",
-    "impact": "financial-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
-    "responseStatus": "unknown"
+    "impact": "financial-theft",
+    "vector": "supply-chain"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.9,
-    "base": 2.1,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 2.1,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "PRO",
-        "severity": 3
-      },
-      {
-        "party": "organisations",
-        "kind": "SEC",
-        "severity": 2
-      },
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 3
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U",
-      "CO": "9"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:L/OS:3/SB:N/SS:0/H:O-PRO3+O-SEC2+O-FUN3/AS:R/AC:U/CO:9"
-  },
-  "harm": {
-    "data": null,
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-01757",
-    "name": "Bybit",
-    "slug": "bybit",
-    "sectors": [
-      "finance",
-      "information"
-    ],
-    "naics": [
-      "52",
-      "51"
-    ],
-    "countries": [
-      "AE"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00020",
-      "name": "DPRK RGB",
-      "slug": "dprk-rgb"
-    },
-    {
-      "id": "ACT-00022",
-      "name": "Lazarus Group",
-      "slug": "lazarus-group",
-      "aliases": [
-        "APT38",
-        "Hidden Cobra",
-        "Zinc",
-        "TraderTraitor",
-        "Stardust Chollima"
-      ],
-      "externalIds": {
-        "mitre": "G0082"
-      }
-    },
-    {
-      "id": "ACT-01073",
-      "name": "TraderTraitor",
-      "slug": "tradertraitor",
-      "aliases": [
-        "Jade Sleet",
-        "UNC4899",
-        "Pukchong"
-      ],
-      "externalIds": {
-        "misp": "825abfd9-7238-4438-a9e7-c08791f4df4e",
-        "malpedia": "TraderTraitor"
-      }
-    }
+  "sectors": [
+    "finance",
+    "information"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [
-    {
-      "name": "Lazarus cryptocurrency-theft programme",
-      "slug": "lazarus-cryptocurrency-theft-programme"
-    }
+  "countries": [
+    "AE"
   ],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
+  "tags": [
+    "crypto",
+    "lazarus",
+    "north-korea",
+    "exchange",
+    "bybit",
+    "supply-chain",
+    "safe-multisig"
+  ],
+  "figures": {
     "lossUsd": 1500000000,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
     "downtimeHours": 240
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:U/PS:U/OB:L/OS:3/SB:N/SS:0/H:O-PRO3+O-SEC2+O-FUN3",
+  "victim": {
+    "name": "Bybit",
+    "hq": {
+      "lat": 25.2048,
+      "lng": 55.2708,
+      "city": "Dubai, United Arab Emirates"
+    }
+  },
+  "actorNames": [
+    "Lazarus Group",
+    "TraderTraitor",
+    "DPRK RGB"
+  ],
+  "parties": [
     {
-      "date": "2024 (mid)",
-      "event": "Lazarus operators establish persistence on a Safe{Wallet} developer's workstation — Safe being the multisig wallet infrastructure used by Bybit (and most institutional crypto custody) for cold wallet management."
+      "role": "victim",
+      "ref": "ORG-01757",
+      "name": "Bybit"
     },
     {
-      "date": "2025-02-21",
-      "event": "Bybit signers prepare a routine cold-to-hot wallet transfer using their Safe multisig interface. The Safe{Wallet} front-end the signers are using has been compromised; it serves a malicious transaction payload while displaying a legitimate-looking UI."
+      "role": "actor",
+      "ref": "ACT-00020",
+      "name": "DPRK RGB"
     },
     {
-      "date": "2025-02-21",
-      "event": "Three of three required signers approve the transaction, believing they are signing a routine transfer. The signed transaction is actually a `delegateCall` that overwrites the Safe contract's implementation pointer with attacker-controlled code."
+      "role": "actor",
+      "ref": "ACT-00022",
+      "name": "Lazarus Group"
     },
     {
-      "date": "2025-02-21",
-      "event": "Lazarus operators immediately drain ~401,000 ETH and ~90,000 stETH/cmETH from the cold wallet to attacker-controlled addresses. Total stolen value at the time: ~$1.5 billion."
+      "role": "actor",
+      "ref": "ACT-01073",
+      "name": "TraderTraitor"
     },
     {
-      "date": "2025-02-21",
-      "event": "Bybit CEO Ben Zhou publicly confirms the breach via livestream within hours, taking exceptional public-communications steps to reassure depositors."
-    },
-    {
-      "date": "2025-02-22",
-      "event": "Bybit pauses withdrawals briefly, then resumes after confirming the cold-wallet theft did not affect hot-wallet or customer-account balances directly."
-    },
-    {
-      "date": "2025-02-25",
-      "event": "FBI publicly attributes the heist to North Korea's Lazarus Group (specifically the 'TraderTraitor' subset cluster). On-chain tracking firms identify the attacker addresses."
-    },
-    {
-      "date": "2025-02 / ",
-      "event": "Lazarus laundering moves funds through eXch and a long chain of cross-chain bridges. eXch refuses to cooperate with law enforcement and is later sanctioned by U.S. and EU."
-    },
-    {
-      "date": "2025-03",
-      "event": "Bybit covers depositor balances from corporate reserves and a series of OTC bridge-loan arrangements. Operations continue without imposed haircut on customers."
+      "role": "campaign",
+      "ref": "campaign/lazarus-cryptocurrency-theft-programme",
+      "name": "Lazarus cryptocurrency-theft programme"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "bybit-2025"
+  },
   "references": [
     "https://announcements.bybit.com/article/the-truth-about-bybit-s-recent-attack--blt38aae8b3aaab19b1/",
     "https://www.fbi.gov/news/press-releases/fbi-statement-on-north-korea-responsibility-for-15-billion-bybit-hack",
     "https://www.chainalysis.com/blog/bybit-hack-february-2025/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "bybit-2025"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "integrity"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Bybit cold wallet heist",
+      "summary": "Lazarus operators substituted the implementation contract during a routine Safe multisig transaction, draining ~$1.5 billion in ETH and staked-ETH derivatives from Bybit's Ethereum cold wallet — the largest single cryptocurrency theft in history.",
+      "body": "On **21 February 2025**, **Bybit** — a Dubai-based cryptocurrency exchange that ranks among the world's largest by spot and derivatives volume — lost approximately **$1.5 billion** in ETH and staked-ETH derivatives from its Ethereum cold wallet, in what immediately became the **largest single cryptocurrency theft in history**.\n\nThe operation, attributed by the FBI to **North Korea's Lazarus Group**, was structurally novel: rather than compromise Bybit's keys directly, the attackers compromised the **Safe{Wallet} front-end interface** that Bybit's signers used to prepare and sign multisig transactions.\n\n## What happened\n\nBybit's cold wallet was secured by a **Safe (Gnosis Safe) multisig** — the dominant institutional crypto custody primitive — with a 3-of-N quorum of human signers. On 21 February 2025, the signers were preparing what they believed was a **routine cold-to-hot wallet transfer**, batching a standard top-up of operational liquidity.\n\nThe Safe{Wallet} front-end the signers were using had been compromised earlier — Lazarus operators had pre-positioned access on a **Safe{Wallet} developer's workstation** weeks or months earlier (per subsequent forensic disclosures from Safe's incident response). The compromise modified the JavaScript served to certain whitelisted client IPs — specifically, the Bybit signers' offices.\n\nThe signers' UI showed the expected, legitimate transaction. The actual transaction payload presented to their hardware wallets for signing was different:\n\n- Instead of a standard transfer, the transaction encoded a **`delegateCall`** to attacker-controlled code that overwrote the Safe contract's implementation pointer.\n- After the three required signatures were collected, the malicious implementation replaced the Safe's logic.\n- Lazarus operators then **drained the wallet to attacker-controlled addresses** in a series of follow-up transactions.\n\nApproximately **401,000 ETH and 90,000 stETH/cmETH** moved out — about $1.5 billion at prices at the time.\n\nThe signers' hardware wallets had **displayed the malicious transaction's payload** during signing. Hardware wallet transaction-data review is, in principle, the defence against this exact attack. But Safe transactions involve complex calldata that is not easily human-readable, and the signers — like virtually all institutional crypto signers — relied on the front-end UI's interpretation rather than parsing the raw calldata. The discrepancy between displayed and signed data was the silent payoff.\n\n## Response\n\nBybit's response was unusually transparent and operationally aggressive:\n\n- **CEO Ben Zhou livestream confirmation within hours** of the breach, addressing depositor concerns publicly while the response was still active.\n- **Withdrawals briefly paused, then resumed** after Bybit confirmed customer-account balances were unaffected — the loss was to corporate reserves held in the cold wallet, not directly to customer balances.\n- **Reserves and OTC bridge loans** covered the deficit during the immediate days, with multiple major counterparties extending lines.\n- **Continued exchange operations** through the incident without imposing a haircut on any customer.\n\nThe financial restoration cost Bybit a meaningful share of its corporate reserves. The reputational handling — public CEO accessibility, clear communication, no imposed customer losses — was widely cited as a positive example versus historical exchange-failure precedents.\n\n## Attribution\n\nOn **25 February 2025**, the **U.S. FBI** publicly attributed the operation to **North Korea's Lazarus Group**, naming the **TraderTraitor** cluster specifically — the subset of Lazarus operations focused on cryptocurrency theft. On-chain tracking firms (Chainalysis, Elliptic, TRM Labs) identified the attacker-controlled addresses and tracked the laundering.\n\nThe laundering pipeline used **eXch** — a non-KYC crypto-to-crypto swap service that refused to cooperate with law enforcement. **U.S. Treasury OFAC sanctioned eXch in May 2025**, the second OFAC designation of a swap service after Tornado Cash and Sinbad.\n\n## Why it matters\n\nBybit is the **canonical case for front-end compromise as a route into institutional crypto custody**. It established:\n\n- That **the security perimeter of crypto custody is not just the keys** — it includes the operator's UI, the front-end JavaScript supply chain, the developer's workstation, and the deploy pipeline of every dependency. Compromise any of these and the multisig itself becomes a liability.\n- That **hardware wallet transaction review is functionally insufficient** for complex EVM transactions involving Safe-like proxy contracts. The signers had hardware wallets displaying the malicious calldata; they did not detect it.\n- That **Lazarus's targeting of crypto infrastructure suppliers** — Safe{Wallet}, in this case — is operationally continuous with its decade-long campaign against exchange engineers, wallet teams, and DeFi protocol developers. The supplier-compromise vector scales: one Safe developer compromise enables theft against any Safe customer.\n- That **transparent CEO response during an active incident** is reputationally survivable even at $1.5 billion in losses. Bybit's customer trust did not collapse, and the exchange continued operating.\n\nSubsequent industry response to Bybit has centered on **transaction-simulation review** at the signing step (so signers see the predicted state changes, not just the calldata), **client-side payload verification**, and structural separation of front-end infrastructure from signing operations.",
+      "timeline": [
+        {
+          "date": "2024 (mid)",
+          "event": "Lazarus operators establish persistence on a Safe{Wallet} developer's workstation — Safe being the multisig wallet infrastructure used by Bybit (and most institutional crypto custody) for cold wallet management."
+        },
+        {
+          "date": "2025-02-21",
+          "event": "Bybit signers prepare a routine cold-to-hot wallet transfer using their Safe multisig interface. The Safe{Wallet} front-end the signers are using has been compromised; it serves a malicious transaction payload while displaying a legitimate-looking UI."
+        },
+        {
+          "date": "2025-02-21",
+          "event": "Three of three required signers approve the transaction, believing they are signing a routine transfer. The signed transaction is actually a `delegateCall` that overwrites the Safe contract's implementation pointer with attacker-controlled code."
+        },
+        {
+          "date": "2025-02-21",
+          "event": "Lazarus operators immediately drain ~401,000 ETH and ~90,000 stETH/cmETH from the cold wallet to attacker-controlled addresses. Total stolen value at the time: ~$1.5 billion."
+        },
+        {
+          "date": "2025-02-21",
+          "event": "Bybit CEO Ben Zhou publicly confirms the breach via livestream within hours, taking exceptional public-communications steps to reassure depositors."
+        },
+        {
+          "date": "2025-02-22",
+          "event": "Bybit pauses withdrawals briefly, then resumes after confirming the cold-wallet theft did not affect hot-wallet or customer-account balances directly."
+        },
+        {
+          "date": "2025-02-25",
+          "event": "FBI publicly attributes the heist to North Korea's Lazarus Group (specifically the 'TraderTraitor' subset cluster). On-chain tracking firms identify the attacker addresses."
+        },
+        {
+          "date": "2025-02 / ",
+          "event": "Lazarus laundering moves funds through eXch and a long chain of cross-chain bridges. eXch refuses to cooperate with law enforcement and is later sanctioned by U.S. and EU."
+        },
+        {
+          "date": "2025-03",
+          "event": "Bybit covers depositor balances from corporate reserves and a series of OTC bridge-loan arrangements. Operations continue without imposed haircut on customers."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Casse du portefeuille froid de Bybit",
+      "summary": "Les opérateurs de Lazarus ont substitué le contrat d'implémentation lors d'une transaction multisig Safe de routine, siphonnant ~1,5 milliard de dollars en ETH et en dérivés d'ETH stakés depuis le portefeuille froid Ethereum de Bybit — le plus grand vol de cryptomonnaie en une seule fois de l'histoire.",
+      "body": "Le **21 février 2025**, **Bybit** — une plateforme d'échange de cryptomonnaies basée à Dubaï qui figure parmi les plus grandes au monde par le volume au comptant et en dérivés — a perdu environ **1,5 milliard de dollars** en ETH et en dérivés d'ETH stakés depuis son portefeuille froid Ethereum, dans ce qui est immédiatement devenu le **plus grand vol de cryptomonnaie en une seule fois de l'histoire**.\n\nL'opération, attribuée par le FBI au **groupe Lazarus de Corée du Nord**, était structurellement inédite : plutôt que de compromettre directement les clés de Bybit, les attaquants ont compromis l'**interface front-end Safe{Wallet}** que les signataires de Bybit utilisaient pour préparer et signer les transactions multisig.\n\n## Ce qui s'est passé\n\nLe portefeuille froid de Bybit était sécurisé par un **multisig Safe (Gnosis Safe)** — la primitive de conservation institutionnelle de cryptomonnaies dominante — avec un quorum de 3 signataires humains sur N. Le 21 février 2025, les signataires préparaient ce qu'ils croyaient être un **transfert de routine de portefeuille froid vers portefeuille chaud**, regroupant une recharge standard de liquidité opérationnelle.\n\nLe front-end Safe{Wallet} utilisé par les signataires avait été compromis plus tôt — les opérateurs de Lazarus avaient pré-positionné un accès sur le poste de travail d'un **développeur de Safe{Wallet}** des semaines ou des mois auparavant (selon les divulgations forensiques ultérieures de la réponse à incident de Safe). La compromission modifiait le JavaScript servi à certaines IP clientes sur liste blanche — en particulier, les bureaux des signataires de Bybit.\n\nL'interface des signataires affichait la transaction attendue et légitime. La charge utile réelle de la transaction présentée à leurs portefeuilles matériels pour signature était différente :\n\n- Au lieu d'un transfert standard, la transaction encodait un **`delegateCall`** vers du code contrôlé par l'attaquant qui écrasait le pointeur d'implémentation du contrat Safe.\n- Une fois les trois signatures requises collectées, l'implémentation malveillante a remplacé la logique du Safe.\n- Les opérateurs de Lazarus ont ensuite **siphonné le portefeuille vers des adresses contrôlées par l'attaquant** au cours d'une série de transactions de suivi.\n\nEnviron **401 000 ETH et 90 000 stETH/cmETH** ont été transférés — soit environ 1,5 milliard de dollars aux prix de l'époque.\n\nLes portefeuilles matériels des signataires avaient **affiché la charge utile de la transaction malveillante** lors de la signature. L'examen des données de transaction sur le portefeuille matériel constitue, en principe, la défense contre exactement ce type d'attaque. Mais les transactions Safe impliquent des calldata complexes peu lisibles pour un humain, et les signataires — comme la quasi-totalité des signataires institutionnels de cryptomonnaies — se sont fiés à l'interprétation de l'interface front-end plutôt que d'analyser les calldata brutes. L'écart entre les données affichées et les données signées a été le gain silencieux.\n\n## Réponse\n\nLa réponse de Bybit a été d'une transparence et d'une agressivité opérationnelle inhabituelles :\n\n- **Confirmation par le PDG Ben Zhou en diffusion en direct en quelques heures** après la violation, répondant publiquement aux inquiétudes des déposants alors que la réponse était encore en cours.\n- **Retraits brièvement suspendus, puis repris** après que Bybit a confirmé que les soldes des comptes clients n'étaient pas affectés — la perte concernait des réserves d'entreprise détenues dans le portefeuille froid, et non directement les soldes des clients.\n- **Réserves et prêts-relais de gré à gré** ont couvert le déficit pendant les jours qui ont immédiatement suivi, plusieurs contreparties majeures accordant des lignes de crédit.\n- **Poursuite des opérations de la plateforme** tout au long de l'incident sans imposer de décote à aucun client.\n\nLe rétablissement financier a coûté à Bybit une part significative de ses réserves d'entreprise. La gestion réputationnelle — accessibilité publique du PDG, communication claire, absence de pertes imposées aux clients — a été largement citée comme un exemple positif par rapport aux précédents historiques de faillites de plateformes.\n\n## Attribution\n\nLe **25 février 2025**, le **FBI américain** a attribué publiquement l'opération au **groupe Lazarus de Corée du Nord**, nommant spécifiquement le groupe **TraderTraitor** — le sous-ensemble des opérations de Lazarus axé sur le vol de cryptomonnaies. Les sociétés de traçage on-chain (Chainalysis, Elliptic, TRM Labs) ont identifié les adresses contrôlées par l'attaquant et ont suivi le blanchiment.\n\nLe circuit de blanchiment a utilisé **eXch** — un service d'échange crypto-à-crypto sans KYC qui a refusé de coopérer avec les forces de l'ordre. L'**OFAC du Trésor américain a sanctionné eXch en mai 2025**, deuxième désignation OFAC d'un service d'échange après Tornado Cash et Sinbad.\n\n## Pourquoi c'est important\n\nBybit est le **cas canonique de la compromission du front-end comme voie d'accès à la conservation institutionnelle de cryptomonnaies**. Il a établi :\n\n- Que **le périmètre de sécurité de la conservation de cryptomonnaies ne se limite pas aux clés** — il inclut l'interface de l'opérateur, la chaîne d'approvisionnement du JavaScript front-end, le poste de travail du développeur et le pipeline de déploiement de chaque dépendance. Compromettez l'un de ces éléments et le multisig lui-même devient une vulnérabilité.\n- Que **l'examen des transactions sur portefeuille matériel est fonctionnellement insuffisant** pour les transactions EVM complexes impliquant des contrats proxy de type Safe. Les signataires disposaient de portefeuilles matériels affichant les calldata malveillantes ; ils ne les ont pas détectées.\n- Que **le ciblage par Lazarus des fournisseurs d'infrastructure de cryptomonnaies** — Safe{Wallet}, en l'occurrence — s'inscrit dans la continuité opérationnelle de sa campagne décennale contre les ingénieurs de plateformes, les équipes de portefeuilles et les développeurs de protocoles DeFi. Le vecteur de compromission de fournisseur passe à l'échelle : la compromission d'un seul développeur Safe permet le vol contre n'importe quel client de Safe.\n- Que la **réponse transparente du PDG pendant un incident actif** permet de survivre sur le plan réputationnel, même avec 1,5 milliard de dollars de pertes. La confiance des clients de Bybit ne s'est pas effondrée, et la plateforme a continué à fonctionner.\n\nLa réponse ultérieure du secteur à Bybit s'est concentrée sur l'**examen par simulation de transaction** à l'étape de signature (afin que les signataires voient les changements d'état prévus, et non seulement les calldata), la **vérification de la charge utile côté client** et la séparation structurelle de l'infrastructure front-end des opérations de signature.",
+      "timeline": [
+        {
+          "date": "2024 (mid)",
+          "event": "Les opérateurs de Lazarus établissent une persistance sur le poste de travail d'un développeur de Safe{Wallet} — Safe étant l'infrastructure de portefeuille multisig utilisée par Bybit (et la plupart de la conservation institutionnelle de cryptomonnaies) pour la gestion des portefeuilles froids."
+        },
+        {
+          "date": "2025-02-21",
+          "event": "Les signataires de Bybit préparent un transfert de routine de portefeuille froid vers portefeuille chaud via leur interface multisig Safe. Le front-end Safe{Wallet} utilisé par les signataires a été compromis ; il sert une charge utile de transaction malveillante tout en affichant une interface d'apparence légitime."
+        },
+        {
+          "date": "2025-02-21",
+          "event": "Les trois signataires requis sur trois approuvent la transaction, croyant signer un transfert de routine. La transaction signée est en réalité un `delegateCall` qui écrase le pointeur d'implémentation du contrat Safe avec du code contrôlé par l'attaquant."
+        },
+        {
+          "date": "2025-02-21",
+          "event": "Les opérateurs de Lazarus siphonnent immédiatement ~401 000 ETH et ~90 000 stETH/cmETH du portefeuille froid vers des adresses contrôlées par l'attaquant. Valeur totale dérobée à ce moment : ~1,5 milliard de dollars."
+        },
+        {
+          "date": "2025-02-21",
+          "event": "Le PDG de Bybit, Ben Zhou, confirme publiquement la violation par diffusion en direct en quelques heures, prenant des mesures de communication publique exceptionnelles pour rassurer les déposants."
+        },
+        {
+          "date": "2025-02-22",
+          "event": "Bybit suspend brièvement les retraits, puis les reprend après avoir confirmé que le vol du portefeuille froid n'avait pas directement affecté les soldes du portefeuille chaud ni des comptes clients."
+        },
+        {
+          "date": "2025-02-25",
+          "event": "Le FBI attribue publiquement le casse au groupe Lazarus de Corée du Nord (en particulier le sous-groupe « TraderTraitor »). Des sociétés de traçage on-chain identifient les adresses de l'attaquant."
+        },
+        {
+          "date": "2025-02 / ",
+          "event": "Le blanchiment de Lazarus fait transiter les fonds par eXch et une longue chaîne de ponts inter-chaînes. eXch refuse de coopérer avec les forces de l'ordre et est ensuite sanctionné par les États-Unis et l'UE."
+        },
+        {
+          "date": "2025-03",
+          "event": "Bybit couvre les soldes des déposants à partir de ses réserves d'entreprise et d'une série d'arrangements de prêts-relais de gré à gré. Les opérations se poursuivent sans décote imposée aux clients."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2025-02-21T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:33.112Z",
+  "updatedAt": "2026-11-30T20:59:50.371Z"
 }

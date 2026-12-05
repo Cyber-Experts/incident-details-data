@@ -1,215 +1,118 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2021-03848",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2021-03848",
   "state": "published",
-  "lang": "en",
-  "title": "Mimecast: certificates, customer connection data and some source code taken by the SolarWinds intruders",
-  "summary": "Email security provider Mimecast disclosed in January 2021 that a certificate it issued had been compromised and used against a small number of shared customers' Microsoft 365 tenants. Its March 2021 incident report said the intruders entered through the SUNBURST backdoor in SolarWinds Orion and accessed certain Mimecast-issued certificates and customer server connection information, a subset of email addresses and contact details, encrypted or hashed and salted credentials, and a limited number of source code repositories, with no evidence the code was modified or that email or archive content was accessed. The United States attributed the campaign to Russia's foreign intelligence service (SVR) in April 2021.",
-  "dates": {
-    "disclosed": "2021-01-12",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2026-12-02T18:45:47.044Z",
-    "updated": "2026-12-02T18:45:47.044Z"
+  "indexable": true,
+  "source": {
+    "key": "id:2021-01-12-mimecast",
+    "hash": "8f15eac7ea67c59e289b40672db00fd57532c2d0c12cf7024437a22de28403cc"
   },
-  "claim": null,
+  "eventKey": "solarwinds-2020",
+  "disclosedOn": "2021-01-12",
   "classification": {
-    "vector": "supply-chain",
+    "confidence": "confirmed",
     "impact": "data-theft",
+    "vector": "supply-chain",
     "motive": "espionage",
+    "actorType": "state",
     "causes": [
       "ICE-402"
-    ],
-    "confidence": "confirmed",
-    "actorType": "state",
-    "responseStatus": "unknown"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 3.2,
-    "base": 3.2,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 1.4,
-      "organisations": 2.1,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 2
-      },
-      {
-        "party": "organisations",
-        "kind": "PRI",
-        "severity": 3
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "A",
-      "SP": "C"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:2/OB:L/OS:3/SB:U/SS:U/H:P-PRI2+O-PRI3/AS:C/AC:A/SP:C"
-  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "GB",
+    "US"
+  ],
+  "stateAttributions": [
+    {
+      "by": "US",
+      "basis": "government-attribution",
+      "source": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2021/04/15/fact-sheet-imposing-costs-for-harmful-foreign-activities-by-the-russian-government/",
+      "country": "RU",
+      "certainty": "stated"
+    }
+  ],
   "harm": {
     "data": "stolen",
-    "sensitivity": "credentials",
-    "secrets": "protected",
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
+    "sensitivity": "credentials"
   },
   "victim": {
-    "id": "ORG-48212",
-    "name": "Mimecast",
-    "slug": "mimecast",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "GB",
-      "US"
-    ],
-    "sameEvent": [
-      "INC-2020-00112",
-      "INC-2020-02015",
-      "INC-2020-02016",
-      "INC-2020-02017",
-      "INC-2020-02018",
-      "INC-2020-02019",
-      "INC-2021-03846",
-      "INC-2021-03847",
-      "INC-2021-03849",
-      "INC-2021-03853"
-    ],
-    "stateAttributions": [
-      {
-        "by": "US",
-        "basis": "government-attribution",
-        "source": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2021/04/15/fact-sheet-imposing-costs-for-harmful-foreign-activities-by-the-russian-government/",
-        "country": "RU",
-        "certainty": "stated"
-      }
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "name": "Mimecast"
   },
-  "actors": [
+  "actorNames": [
+    "APT29"
+  ],
+  "parties": [
     {
-      "id": "ACT-00087",
+      "role": "victim",
+      "ref": "ORG-48212",
+      "name": "Mimecast"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00087",
       "name": "APT29",
-      "slug": "apt29",
-      "aliases": [
-        "Group 100",
-        "COZY BEAR",
-        "The Dukes",
-        "Minidionis",
-        "SeaDuke",
-        "YTTRIUM",
-        "IRON HEMLOCK",
-        "Grizzly Steppe",
-        "ATK7",
-        "Cloaked Ursa",
-        "TA421",
-        "Blue Kitsune",
-        "ITG11",
-        "BlueBravo",
-        "Nobelium",
-        "UAC-0029",
-        "Midnight Blizzard",
-        "UNC2452",
-        "DarkHalo",
-        "StellarParticle",
-        "Solar Phoenix"
-      ],
-      "externalIds": {
-        "misp": "b2056ff0-00b9-482e-b11c-c771daa5f28a",
-        "mitre": "G0016",
-        "malpedia": "APT29"
-      },
-      "attribution": {
-        "basis": "government-attribution",
-        "certainty": "stated",
-        "source": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2021/04/15/fact-sheet-imposing-costs-for-harmful-foreign-activities-by-the-russian-government/"
-      }
-    }
-  ],
-  "individuals": [],
-  "malware": [
-    {
-      "name": "SUNBURST",
-      "slug": "sunburst",
-      "externalIds": {
-        "mitre": "S0559"
-      }
-    }
-  ],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [
-      "INC-2020-00112"
-    ],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2021-01-12",
-      "event": "Mimecast discloses that one of its certificates was compromised."
+      "basis": "government-attribution",
+      "source": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2021/04/15/fact-sheet-imposing-costs-for-harmful-foreign-activities-by-the-russian-government/"
     },
     {
-      "date": "2021-03-16",
-      "event": "Mimecast publishes its incident report: initial access through SUNBURST, source code repositories downloaded."
-    },
+      "role": "malware",
+      "ref": "malware/sunburst",
+      "name": "SUNBURST"
+    }
+  ],
+  "links": [
     {
-      "date": "2021-04-15",
-      "event": "The United States names the SVR as the author of the campaign."
+      "type": "downstream-of",
+      "to": "INC-2020-00112",
+      "source": "https://www.bleepingcomputer.com/news/security/mimecast-solarwinds-hackers-used-sunburst-malware-for-initial-intrusion/",
+      "createdAt": "2026-12-02T18:45:47.048Z"
     }
   ],
   "references": [
     "https://www.bleepingcomputer.com/news/security/mimecast-solarwinds-hackers-used-sunburst-malware-for-initial-intrusion/"
   ],
-  "crosswalk": {},
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Espionage"
+  "texts": {
+    "en": {
+      "title": "Mimecast: certificates, customer connection data and some source code taken by the SolarWinds intruders",
+      "summary": "Email security provider Mimecast disclosed in January 2021 that a certificate it issued had been compromised and used against a small number of shared customers' Microsoft 365 tenants. Its March 2021 incident report said the intruders entered through the SUNBURST backdoor in SolarWinds Orion and accessed certain Mimecast-issued certificates and customer server connection information, a subset of email addresses and contact details, encrypted or hashed and salted credentials, and a limited number of source code repositories, with no evidence the code was modified or that email or archive content was accessed. The United States attributed the campaign to Russia's foreign intelligence service (SVR) in April 2021.",
+      "timeline": [
+        {
+          "date": "2021-01-12",
+          "event": "Mimecast discloses that one of its certificates was compromised."
+        },
+        {
+          "date": "2021-03-16",
+          "event": "Mimecast publishes its incident report: initial access through SUNBURST, source code repositories downloaded."
+        },
+        {
+          "date": "2021-04-15",
+          "event": "The United States names the SVR as the author of the campaign."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Mimecast : certificats, données de connexion de clients et une partie du code source dérobés par les auteurs de l’attaque SolarWinds",
+      "summary": "Le spécialiste de la sécurité des e-mails Mimecast a révélé en janvier 2021 qu’un certificat qu’il délivrait avait été compromis et utilisé contre un petit nombre de tenants Microsoft 365 de clients communs. Son rapport d’incident de mars 2021 indique que les intrus sont entrés par la porte dérobée SUNBURST de SolarWinds Orion et ont eu accès à certains certificats émis par Mimecast et aux informations de connexion des serveurs de clients, à une partie des adresses e-mail et coordonnées, à des identifiants chiffrés ou hachés et salés, ainsi qu’à un nombre limité de dépôts de code source, sans signe de modification du code ni d’accès au contenu des e-mails ou des archives. Les États-Unis ont attribué la campagne au service de renseignement extérieur russe (SVR) en avril 2021.",
+      "timeline": [
+        {
+          "date": "2021-01-12",
+          "event": "Mimecast annonce la compromission de l’un de ses certificats."
+        },
+        {
+          "date": "2021-03-16",
+          "event": "Mimecast publie son rapport d’incident : accès initial par SUNBURST, dépôts de code source téléchargés."
+        },
+        {
+          "date": "2021-04-15",
+          "event": "Les États-Unis désignent le SVR comme auteur de la campagne."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-12-02T18:45:47.044Z",
+  "createdAt": "2026-12-02T18:45:47.044Z",
+  "updatedAt": "2026-12-02T18:45:47.044Z"
 }

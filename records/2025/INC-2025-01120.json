@@ -1,152 +1,64 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2025-01120",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2025-01120",
   "state": "published",
-  "lang": "en",
-  "title": "Morocco CNSS social security data leak",
-  "summary": "A hacktivist using the alias Jabaroot leaked more than 53,000 PDF files and CSV databases from Morocco's National Social Security Fund, exposing national ID numbers, salaries, and banking details for nearly 2 million employees across some 500,000 companies.",
-  "dates": {
-    "disclosed": "2025-04-08",
-    "occurred": "2024-11-29",
-    "confirmed": null,
-    "published": "2025-04-08T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:11.680Z"
+  "source": {
+    "key": "cb:cnss-morocco-2025",
+    "hash": "b2ac195ee701970f79eda8e04f80e5a7949dd17a972aecc44f638b6de3c0d374"
   },
-  "claim": null,
+  "disclosedOn": "2025-04-08",
+  "occurredOn": "2024-11-29",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "data-theft",
     "motive": "hacktivism",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "hacktivist",
-    "responseStatus": "resolved"
+    "responseStatus": "resolved",
+    "actorType": "hacktivist"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 6.5,
-    "base": 7.2,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 4.9,
-      "organisations": 4.5,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      },
-      {
-        "party": "organisations",
-        "kind": "PRI",
-        "severity": 2
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U",
-      "CO": "6"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:H/PS:3/OB:X/OS:2/SB:N/SS:0/H:P-PRI3+O-PRI2/AS:R/AC:U/CO:6"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "financial",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-02253",
-    "name": "Caisse Nationale de Sécurité Sociale",
-    "slug": "caisse-nationale-de-securite-sociale",
-    "sectors": [
-      "public-administration"
-    ],
-    "naics": [
-      "92"
-    ],
-    "countries": [
-      "MA"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00670",
-      "name": "Jabaroot",
-      "slug": "jabaroot",
-      "aliases": [
-        "Jabaroot DZ"
-      ],
-      "externalIds": {
-        "misp": "7f657494-2948-41c2-b4be-0a344197495f",
-        "malpedia": "Jabaroot"
-      }
-    }
+  "sectors": [
+    "public-administration"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "countries": [
+    "MA"
+  ],
+  "tags": [
+    "data-breach",
+    "hacktivism",
+    "social-security",
+    "north-africa",
+    "geopolitical"
+  ],
+  "figures": {
     "recordsAffected": 1996026,
     "peopleAffected": 1996026,
-    "countBasis": "stated",
-    "lossUsd": 4000000,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "lossUsd": 4000000
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:H/PS:3/OB:X/OS:2/SB:N/SS:0/H:P-PRI3+O-PRI2",
+  "victim": {
+    "name": "Caisse Nationale de Sécurité Sociale",
+    "hq": {
+      "lat": 33.5899,
+      "lng": -7.6039,
+      "city": "Casablanca, Morocco"
+    }
+  },
+  "actorNames": [
+    "Jabaroot"
+  ],
+  "parties": [
     {
-      "date": "2024-11-29",
-      "event": "The compressed archive later published by the attacker is timestamped, suggesting the underlying data was exfiltrated on or before this date."
+      "role": "victim",
+      "ref": "ORG-02253",
+      "name": "Caisse Nationale de Sécurité Sociale"
     },
     {
-      "date": "2025-04-08",
-      "event": "An actor using the alias Jabaroot posts the CNSS dataset on BreachForums and opens a Telegram channel that quickly draws over 8,000 subscribers."
-    },
-    {
-      "date": "2025-04-09",
-      "event": "Moroccan authorities and the CNSS publicly acknowledge the leak; the CNSS claims many circulating documents are 'false, inaccurate or truncated.'"
-    },
-    {
-      "date": "2025-04-10",
-      "event": "Morocco's data-protection authority (CNDP) warns citizens against unauthorised use of the exposed personal data."
-    },
-    {
-      "date": "2025-06-02",
-      "event": "Jabaroot strikes again, leaking data from Morocco's national land registry (ANCFCC), confirming a sustained campaign against Moroccan institutions."
-    },
-    {
-      "date": "2025-09-09",
-      "event": "The CNSS launches an international tender worth MAD 40 million (~$4 million) to overhaul its cybersecurity infrastructure."
+      "role": "actor",
+      "ref": "ACT-00670",
+      "name": "Jabaroot"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "cnss-morocco-2025"
+  },
   "references": [
     "https://www.resecurity.com/blog/article/cybercriminals-attacked-national-social-security-fund-of-morocco-millions-of-digital-identities-at-risk-of-data-breach",
     "https://securityaffairs.com/176388/security/national-social-security-fund-of-morocco-suffers-data-breach.html",
@@ -154,20 +66,71 @@
     "https://www.biometricupdate.com/202504/sensitive-pii-of-millions-leaked-in-historic-moroccan-data-breach",
     "https://www.moroccoworldnews.com/2025/09/258923/after-jabaroot-data-leaks-cnss-allocates-4-million-for-cybersecurity/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "cnss-morocco-2025"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Ideology"
+  "texts": {
+    "en": {
+      "title": "Morocco CNSS social security data leak",
+      "summary": "A hacktivist using the alias Jabaroot leaked more than 53,000 PDF files and CSV databases from Morocco's National Social Security Fund, exposing national ID numbers, salaries, and banking details for nearly 2 million employees across some 500,000 companies.",
+      "body": "On **8 April 2025**, an actor using the alias **Jabaroot** published a vast trove of data stolen from Morocco's **Caisse Nationale de Sécurité Sociale (CNSS)** — the public agency that administers mandatory social-security coverage for the country's private sector. Security researchers described it as likely **the largest breach by number of victims in Moroccan history**.\n\n## What happened\n\nThe leak comprised **over 53,000 PDF files** and two large CSV databases posted on **BreachForums**, a dark-web cybercrime forum. The CSV records covered nearly **500,000 companies** and approximately **2 million employees** (precisely **1,996,026** records). Exposed fields included full names, **national ID numbers**, passport details, email addresses, phone numbers, **salary information**, and **banking credentials**, alongside enterprise documents such as affiliate numbers and administrator details.\n\nThe dataset reached deep into the Moroccan state: affected entities reportedly included the Ministry of Economy and Finance, the Ministry of Health, the Moroccan Pension Fund, the General Treasury of the Kingdom, and the investment-promotion agency. The compressed archive was timestamped **29 November 2024**, indicating the exfiltration occurred months before publication.\n\n## Attribution and motive\n\nJabaroot framed the attack as **politically motivated retaliation** — specifically a response to a prior compromise of the **Algerian Press Service (APS)** Twitter account attributed to Moroccan-aligned actors, set against the long-running geopolitical tensions over **Western Sahara**. Analysts variously described Jabaroot as Algeria-linked, as a loosely affiliated North African collective, or — via OSINT username pivots — as a single engineer. The actor **never sought ransom or sold the data**, behaviour consistent with hacktivism rather than financial crime. Resecurity confirmed the leaked data was genuine.\n\n## Response and impact\n\nThe CNSS publicly disputed the authenticity of some circulating files, calling them \"often false, inaccurate or truncated,\" while Morocco's **CNDP** data-protection authority warned citizens against misuse of their exposed information. Critics noted a slow governmental response and limited legal or regulatory follow-through. In **September 2025**, the CNSS finally launched an international tender worth **MAD 40 million (~$4 million)** to rebuild its cybersecurity posture.\n\n## Why it matters\n\nThe CNSS leak exposed the fragility of **centralised public-sector identity systems** in the region and showed how a **geopolitical grievance** can translate into a mass civilian data breach. It became the opening salvo of a broader Jabaroot campaign against Moroccan institutions — followed weeks later by the **ANCFCC land-registry leak** — and a case study in how hacktivist data dumps, even without monetisation, can inflict lasting identity-theft and fraud risk on an entire national workforce.",
+      "timeline": [
+        {
+          "date": "2024-11-29",
+          "event": "The compressed archive later published by the attacker is timestamped, suggesting the underlying data was exfiltrated on or before this date."
+        },
+        {
+          "date": "2025-04-08",
+          "event": "An actor using the alias Jabaroot posts the CNSS dataset on BreachForums and opens a Telegram channel that quickly draws over 8,000 subscribers."
+        },
+        {
+          "date": "2025-04-09",
+          "event": "Moroccan authorities and the CNSS publicly acknowledge the leak; the CNSS claims many circulating documents are 'false, inaccurate or truncated.'"
+        },
+        {
+          "date": "2025-04-10",
+          "event": "Morocco's data-protection authority (CNDP) warns citizens against unauthorised use of the exposed personal data."
+        },
+        {
+          "date": "2025-06-02",
+          "event": "Jabaroot strikes again, leaking data from Morocco's national land registry (ANCFCC), confirming a sustained campaign against Moroccan institutions."
+        },
+        {
+          "date": "2025-09-09",
+          "event": "The CNSS launches an international tender worth MAD 40 million (~$4 million) to overhaul its cybersecurity infrastructure."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Fuite de données de la sécurité sociale marocaine (CNSS)",
+      "summary": "Un hacktiviste opérant sous l'alias Jabaroot a divulgué plus de 53 000 fichiers PDF et des bases de données CSV de la Caisse Nationale de Sécurité Sociale du Maroc, exposant numéros de carte d'identité nationale, salaires et coordonnées bancaires de près de 2 millions de salariés répartis dans environ 500 000 entreprises.",
+      "body": "Le **8 avril 2025**, un acteur opérant sous l'alias **Jabaroot** a publié un vaste ensemble de données dérobées à la **Caisse Nationale de Sécurité Sociale (CNSS)** du Maroc — l'organisme public qui gère la couverture sociale obligatoire du secteur privé du pays. Les chercheurs en sécurité l'ont décrite comme probablement **la plus importante fuite par nombre de victimes de l'histoire marocaine**.\n\n## Ce qui s'est passé\n\nLa fuite comprenait **plus de 53 000 fichiers PDF** et deux grandes bases de données CSV publiées sur **BreachForums**, un forum cybercriminel du dark web. Les enregistrements CSV couvraient près de **500 000 entreprises** et environ **2 millions de salariés** (précisément **1 996 026** enregistrements). Les champs exposés comprenaient noms complets, **numéros de carte d'identité nationale**, données de passeport, adresses e-mail, numéros de téléphone, **informations salariales** et **coordonnées bancaires**, ainsi que des documents d'entreprise tels que numéros d'affiliation et identifiants d'administrateurs.\n\nLe jeu de données touchait profondément l'État marocain : les entités concernées comprenaient le ministère de l'Économie et des Finances, le ministère de la Santé, la Caisse marocaine des retraites, la Trésorerie Générale du Royaume et l'agence de promotion des investissements. L'archive compressée portait l'horodatage du **29 novembre 2024**, indiquant que l'exfiltration avait eu lieu plusieurs mois avant la publication.\n\n## Attribution et mobile\n\nJabaroot a présenté l'attaque comme une **représaille politiquement motivée** — en réponse à une précédente compromission du compte Twitter de l'**Agence Algérie Presse Service (APS)** attribuée à des acteurs proches du Maroc, sur fond de tensions géopolitiques persistantes liées au **Sahara occidental**. Les analystes ont décrit Jabaroot tantôt comme lié à l'Algérie, tantôt comme un collectif nord-africain peu structuré, ou — via des recoupements OSINT de pseudonymes — comme un ingénieur isolé. L'acteur **n'a jamais réclamé de rançon ni vendu les données**, un comportement cohérent avec le hacktivisme plutôt qu'avec la criminalité financière. Resecurity a confirmé l'authenticité des données divulguées.\n\n## Réponse et impact\n\nLa CNSS a publiquement contesté l'authenticité de certains fichiers en circulation, les qualifiant de « souvent faux, inexacts ou tronqués », tandis que l'autorité marocaine de protection des données **CNDP** mettait en garde les citoyens contre tout usage abusif de leurs informations exposées. Les critiques ont relevé une réponse gouvernementale lente et un suivi juridique ou réglementaire limité. En **septembre 2025**, la CNSS a finalement lancé un appel d'offres international de **40 millions de MAD (environ 4 millions de dollars)** pour reconstruire sa posture de cybersécurité.\n\n## Pourquoi c'est important\n\nLa fuite de la CNSS a révélé la fragilité des **systèmes d'identité centralisés du secteur public** dans la région et a montré comment un **grief géopolitique** peut se traduire par une fuite massive de données civiles. Elle a constitué le premier acte d'une campagne plus large de Jabaroot contre les institutions marocaines — suivie quelques semaines plus tard par la **fuite du registre foncier ANCFCC** — et un cas d'école montrant comment les divulgations hacktivistes, même sans monétisation, peuvent infliger un risque durable d'usurpation d'identité et de fraude à toute une population active nationale.",
+      "timeline": [
+        {
+          "date": "2024-11-29",
+          "event": "L'archive compressée publiée ultérieurement par l'attaquant porte cet horodatage, suggérant que les données ont été exfiltrées à cette date ou avant."
+        },
+        {
+          "date": "2025-04-08",
+          "event": "Un acteur opérant sous l'alias Jabaroot publie le jeu de données de la CNSS sur BreachForums et ouvre une chaîne Telegram qui rassemble rapidement plus de 8 000 abonnés."
+        },
+        {
+          "date": "2025-04-09",
+          "event": "Les autorités marocaines et la CNSS reconnaissent publiquement la fuite ; la CNSS affirme que de nombreux documents en circulation sont « faux, inexacts ou tronqués »."
+        },
+        {
+          "date": "2025-04-10",
+          "event": "L'autorité marocaine de protection des données (CNDP) met en garde les citoyens contre l'usage non autorisé des données personnelles exposées."
+        },
+        {
+          "date": "2025-06-02",
+          "event": "Jabaroot frappe de nouveau, divulguant les données du registre foncier national du Maroc (ANCFCC), confirmant une campagne soutenue contre les institutions marocaines."
+        },
+        {
+          "date": "2025-09-09",
+          "event": "La CNSS lance un appel d'offres international de 40 millions de MAD (environ 4 millions de dollars) pour refondre son infrastructure de cybersécurité."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2025-04-08T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:46.397Z",
+  "updatedAt": "2026-11-30T21:00:11.680Z"
 }

@@ -1,163 +1,123 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2014-00006",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2014-00006",
   "state": "published",
-  "lang": "en",
-  "title": "Korea Credit Bureau card-data theft",
-  "summary": "A contractor at the Korea Credit Bureau copied the card and identity data of about 20 million customers of KB Kookmin, Lotte and NH Nonghyup card firms onto a USB drive and sold it — one of the largest financial-data thefts in South Korean history.",
-  "dates": {
-    "disclosed": "2014-01-08",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2014-01-08T12:00:00.000Z",
-    "updated": "2026-11-28T10:30:29.008Z"
+  "source": {
+    "key": "cb:korea-credit-bureau-2014",
+    "hash": "b275c9e4dd93fa6e7309cb739b88a680df820741bd546d62c3730bba9665b90f"
   },
-  "claim": null,
+  "eventKey": "cb:korea-credit-bureau-2014",
+  "eventFigures": {
+    "peopleAffected": 20000000,
+    "recordsAffected": 20000000
+  },
+  "disclosedOn": "2014-01-08",
   "classification": {
-    "vector": "insider",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "insider",
-    "responseStatus": "resolved"
+    "impact": "data-theft",
+    "vector": "insider",
+    "responseStatus": "resolved",
+    "actorType": "insider"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.1,
-    "base": 1.2,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:1/OB:L/OS:U/SB:U/SS:U/H:P-PRI1/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "tags": [
+    "insider-threat",
+    "credit-card",
+    "data-theft",
+    "south-korea",
+    "financial-data",
+    "regulatory-fine"
+  ],
   "victim": {
-    "id": "ORG-03718",
     "name": "KB Kookmin Card",
-    "slug": "kb-kookmin-card",
-    "sectors": [
-      "finance"
-    ],
-    "naics": [
-      "52"
-    ],
-    "countries": [
-      "KR"
-    ],
-    "sameEvent": [
-      "INC-2014-00057",
-      "INC-2014-00058"
-    ],
-    "eventFigures": {
-      "peopleAffected": 20000000,
-      "recordsAffected": 20000000
-    },
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 37.5663,
+      "lng": 126.9779,
+      "city": "Seoul"
+    }
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [
+  "parties": [
     {
-      "id": "ORG-03719",
-      "name": "Korea Credit Bureau",
-      "slug": "korea-credit-bureau"
+      "role": "victim",
+      "ref": "ORG-03718",
+      "name": "KB Kookmin Card"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-03719",
+      "name": "Korea Credit Bureau"
     }
   ],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "korea-credit-bureau-2014"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2012-2013",
-      "event": "A consultant from the Korea Credit Bureau, embedded at the card firms, secretly copies customer data to an external drive over roughly 18 months."
-    },
-    {
-      "date": "2014-01-08",
-      "event": "Prosecutors announce the arrest of the KCB contractor for stealing the personal data of about 20 million card customers."
-    },
-    {
-      "date": "2014-01-19",
-      "event": "KB Kookmin, Lotte and NH Nonghyup card chiefs publicly apologise and offer to resign as the scale becomes clear."
-    },
-    {
-      "date": "2014-02-16",
-      "event": "Financial regulators suspend the three card firms from issuing new cards and taking new customers for three months."
-    },
-    {
-      "date": "2014-02",
-      "event": "Regulators fine the firms and order remediation; millions of South Koreans request card reissues."
-    }
-  ],
   "references": [
     "https://thehackernews.com/2014/01/bank-data-and-credit-card-details-of-20.html",
     "https://www.scmp.com/news/asia/article/1409314/20-million-south-korean-bank-card-users-fall-victim-personal-data-leak",
     "https://www.securityweek.com/south-korean-credit-card-firms-punished-data-leak/",
     "https://money.cnn.com/2014/01/21/technology/korea-data-hack/index.html"
   ],
-  "crosswalk": {
-    "cyberbreaches": "korea-credit-bureau-2014"
-  },
-  "veris": {
-    "action": [
-      "misuse"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "internal",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Korea Credit Bureau card-data theft",
+      "summary": "A contractor at the Korea Credit Bureau copied the card and identity data of about 20 million customers of KB Kookmin, Lotte and NH Nonghyup card firms onto a USB drive and sold it — one of the largest financial-data thefts in South Korean history.",
+      "body": "In **January 2014**, South Korea was rocked by one of the largest financial-data thefts in its history: a contractor at the **Korea Credit Bureau (KCB)** had stolen the card and identity data of roughly **20 million customers** — equivalent to around **40% of the population** — and sold it to marketers.\n\n## What happened\n\nThe KCB is a personal-credit-ratings firm that develops anti-fraud systems for South Korean card issuers. A **consultant** dispatched by the KCB worked on-site at three major card companies — **KB Kookmin Card, Lotte Card and NH Nonghyup Card** — where he had legitimate access to their customer databases.\n\nOver roughly **18 months**, he secretly copied vast volumes of customer records onto a **USB external drive** and walked them out of the building. The breach was possible largely because the **sensitive data was not encrypted**, leaving it readable to anyone with database access. He then **sold the data** to phone-marketing companies and loan brokers, whose managers were also arrested.\n\n## What was stolen\n\nThe stolen records included customers' **names, resident-registration (national ID) numbers, phone numbers, home addresses, credit-card numbers and expiration dates**. The combination of national ID numbers and full card details made the data acutely dangerous for identity theft and financial fraud.\n\n## Impact and aftermath\n\n- About **20 million** card customers were affected — a staggering share of South Korea's roughly 50 million people.\n- Public anger was intense. The heads of the three card units **publicly apologised and offered to resign**.\n- In February 2014, the **Financial Services Commission** suspended the three card firms from issuing new cards or signing up new customers for **three months**, and imposed fines.\n- Millions of customers demanded **card reissues**, and the episode triggered a national debate over the pervasive use of resident-registration numbers.\n\n## Why it matters\n\nThe KCB theft is the canonical South Korean **insider-threat and data-minimisation case**. It exposed how trusted third-party contractors with broad database access — combined with **unencrypted storage** and weak removable-media controls — can cause nationwide harm without any external \"hack.\" It drove reforms limiting the collection and use of resident-registration numbers, mandated stronger encryption of financial data, and tightened oversight of outsourced IT staff across Korea's financial sector.",
+      "timeline": [
+        {
+          "date": "2012-2013",
+          "event": "A consultant from the Korea Credit Bureau, embedded at the card firms, secretly copies customer data to an external drive over roughly 18 months."
+        },
+        {
+          "date": "2014-01-08",
+          "event": "Prosecutors announce the arrest of the KCB contractor for stealing the personal data of about 20 million card customers."
+        },
+        {
+          "date": "2014-01-19",
+          "event": "KB Kookmin, Lotte and NH Nonghyup card chiefs publicly apologise and offer to resign as the scale becomes clear."
+        },
+        {
+          "date": "2014-02-16",
+          "event": "Financial regulators suspend the three card firms from issuing new cards and taking new customers for three months."
+        },
+        {
+          "date": "2014-02",
+          "event": "Regulators fine the firms and order remediation; millions of South Koreans request card reissues."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Vol de données de cartes du Korea Credit Bureau",
+      "summary": "Un sous-traitant du Korea Credit Bureau a copié sur une clé USB les données de cartes et d'identité d'environ 20 millions de clients des émetteurs KB Kookmin, Lotte et NH Nonghyup, puis les a revendues — l'un des plus grands vols de données financières de l'histoire de la Corée du Sud.",
+      "body": "En **janvier 2014**, la Corée du Sud a été ébranlée par l'un des plus grands vols de données financières de son histoire : un sous-traitant du **Korea Credit Bureau (KCB)** avait dérobé les données de cartes et d'identité d'environ **20 millions de clients** — soit près de **40 % de la population** — et les avait revendues à des démarcheurs.\n\n## Ce qui s'est passé\n\nLe KCB est une société d'évaluation du crédit des particuliers qui développe des systèmes anti-fraude pour les émetteurs de cartes sud-coréens. Un **consultant** envoyé par le KCB travaillait sur place chez trois grands émetteurs — **KB Kookmin Card, Lotte Card et NH Nonghyup Card** — où il disposait d'un accès légitime à leurs bases de données clients.\n\nPendant environ **18 mois**, il a copié en secret d'énormes volumes d'enregistrements clients sur un **disque externe USB** et les a sortis du bâtiment. La violation a été possible en grande partie parce que les **données sensibles n'étaient pas chiffrées**, les rendant lisibles par quiconque ayant accès à la base. Il a ensuite **revendu les données** à des sociétés de démarchage téléphonique et à des courtiers en prêts, dont les dirigeants ont également été arrêtés.\n\n## Ce qui a été volé\n\nLes enregistrements dérobés comprenaient les **noms, numéros d'enregistrement de résident (identifiant national), numéros de téléphone, adresses, numéros de carte bancaire et dates d'expiration** des clients. La combinaison des numéros d'identité nationale et des coordonnées complètes de cartes rendait ces données particulièrement dangereuses pour l'usurpation d'identité et la fraude financière.\n\n## Impact et conséquences\n\n- Environ **20 millions** de clients de cartes ont été touchés — une part stupéfiante des quelque 50 millions d'habitants de la Corée du Sud.\n- La colère du public a été intense. Les dirigeants des trois unités cartes ont **présenté publiquement leurs excuses et proposé de démissionner**.\n- En février 2014, la **Financial Services Commission** a suspendu les trois émetteurs de l'émission de nouvelles cartes et de l'acquisition de nouveaux clients pendant **trois mois**, et a infligé des amendes.\n- Des millions de clients ont demandé le **remplacement de leur carte**, et l'épisode a déclenché un débat national sur l'usage généralisé des numéros d'enregistrement de résident.\n\n## Pourquoi c'est important\n\nLe vol du KCB est le cas canonique sud-coréen de **menace interne et de minimisation des données**. Il a révélé comment des sous-traitants de confiance disposant d'un large accès aux bases — combinés à un **stockage non chiffré** et à de faibles contrôles des supports amovibles — peuvent causer un préjudice national sans aucun « piratage » externe. Il a entraîné des réformes limitant la collecte et l'usage des numéros d'enregistrement de résident, imposé un chiffrement renforcé des données financières et durci la surveillance du personnel informatique externalisé dans tout le secteur financier coréen.",
+      "timeline": [
+        {
+          "date": "2012-2013",
+          "event": "Un consultant du Korea Credit Bureau, détaché auprès des émetteurs de cartes, copie en secret des données clients sur un disque externe pendant environ 18 mois."
+        },
+        {
+          "date": "2014-01-08",
+          "event": "Le parquet annonce l'arrestation du sous-traitant du KCB pour le vol des données personnelles d'environ 20 millions de clients de cartes."
+        },
+        {
+          "date": "2014-01-19",
+          "event": "Les dirigeants des cartes KB Kookmin, Lotte et NH Nonghyup présentent publiquement leurs excuses et proposent de démissionner à mesure que l'ampleur se précise."
+        },
+        {
+          "date": "2014-02-16",
+          "event": "Les régulateurs financiers suspendent les trois émetteurs de cartes de l'émission de nouvelles cartes et de l'acquisition de nouveaux clients pendant trois mois."
+        },
+        {
+          "date": "2014-02",
+          "event": "Les régulateurs infligent des amendes aux entreprises et ordonnent des mesures correctives ; des millions de Sud-Coréens demandent le remplacement de leur carte."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2014-01-08T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:25:55.133Z",
+  "updatedAt": "2026-11-28T10:30:29.008Z"
 }

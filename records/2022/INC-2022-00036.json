@@ -1,159 +1,122 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2022-00036",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2022-00036",
   "state": "published",
-  "lang": "en",
-  "title": "Carinthia state government BlackCat ransomware attack",
-  "summary": "The BlackCat/ALPHV ransomware gang encrypted around 3,000 computers of Austria's Carinthia state government and demanded $5 million, halting passport issuance, traffic-fine processing and COVID-19 contact tracing for weeks. The state refused to pay and rebuilt from backups.",
-  "dates": {
-    "disclosed": "2022-05-24",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2022-05-24T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:10.967Z"
+  "source": {
+    "key": "cb:carinthia-2022",
+    "hash": "b5a6695a968da0f222425eb833d7689cf4cea7bdb657fa13a6320857bde8ec8a"
   },
-  "claim": null,
+  "disclosedOn": "2022-05-24",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "criminal",
-    "responseStatus": "resolved"
+    "responseStatus": "resolved",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2.3,
-    "base": 2.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 2.1,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:3/OB:L/OS:U/SB:U/SS:U/H:P-PRI3/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "financial",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "AT"
+  ],
+  "tags": [
+    "ransomware",
+    "blackcat",
+    "alphv",
+    "government",
+    "ransom-refused"
+  ],
+  "figures": {
+    "ransomDemandedUsd": 5000000
   },
   "victim": {
-    "id": "ORG-00861",
     "name": "State of Carinthia",
-    "slug": "state-of-carinthia",
-    "sectors": [
-      "public-administration"
-    ],
-    "naics": [
-      "92"
-    ],
-    "countries": [
-      "AT"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 46.6228,
+      "lng": 14.3076,
+      "city": "Klagenfurt, Austria"
+    }
   },
-  "actors": [
+  "actorNames": [
+    "ALPHV"
+  ],
+  "parties": [
     {
-      "id": "ACT-00158",
-      "name": "ALPHV",
-      "slug": "alphv",
-      "aliases": [
-        "BlackCat",
-        "Noberus"
-      ]
+      "role": "victim",
+      "ref": "ORG-00861",
+      "name": "State of Carinthia"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00158",
+      "name": "ALPHV"
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "carinthia-2022"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": 5000000,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2022-05-24",
-      "event": "The BlackCat/ALPHV ransomware gang breaches the Carinthia state government's network and begins encrypting systems."
-    },
-    {
-      "date": "2022-05-25",
-      "event": "Around 3,000 workstations are locked; the state's website and email go offline and citizen services are disrupted."
-    },
-    {
-      "date": "2022-05-25",
-      "event": "Attackers demand a $5 million ransom in Bitcoin for a decryption tool."
-    },
-    {
-      "date": "2022-05-25",
-      "event": "State spokesperson Gerd Kurath publicly states Carinthia will not meet the attackers' demands and will restore from backups."
-    },
-    {
-      "date": "2022-06",
-      "event": "Carinthia gradually rebuilds affected systems and restores disrupted public services without paying the ransom."
-    }
-  ],
   "references": [
     "https://www.bleepingcomputer.com/news/security/blackcat-alphv-ransomware-asks-5-million-to-unlock-austrian-state/",
     "https://www.bankinfosecurity.com/blackcat-ransom-demand-5m-from-austrian-state-carinthia-a-19171",
     "https://www.acronis.com/en-us/cyber-protection-center/posts/austrian-state-of-carinthia-hit-by-blackcat-ransomware/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "carinthia-2022"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "Carinthia state government BlackCat ransomware attack",
+      "summary": "The BlackCat/ALPHV ransomware gang encrypted around 3,000 computers of Austria's Carinthia state government and demanded $5 million, halting passport issuance, traffic-fine processing and COVID-19 contact tracing for weeks. The state refused to pay and rebuilt from backups.",
+      "body": "On **24 May 2022**, the government of **Carinthia** (German: *Land Kärnten*), one of Austria's nine federal states, was struck by the **BlackCat/ALPHV** ransomware gang. The attack froze a large share of the state administration's computing estate and disrupted everyday public services for residents — and became a high-profile test of the increasingly common policy of refusing to pay.\n\n## What happened\n\nThe BlackCat operators penetrated the Carinthian government network and deployed their ransomware, encrypting roughly **3,000 workstations**. The state's **website and email systems went offline**, and core citizen-facing services seized up. Among the functions disrupted were **passport and travel-document issuance, processing of traffic-fine payments, and the state's COVID-19 testing and contact-tracing operations** — at a time when those services were still in heavy use.\n\nThe attackers demanded a **$5 million** ransom, payable in Bitcoin, in exchange for a decryption tool. As is standard for BlackCat — a double-extortion operation — the gang implied it could also leak data, though state officials said there was **no evidence that any data had actually been exfiltrated** from Carinthia's systems.\n\n## Impact\n\n- Approximately **3,000 computers** rendered unusable across the state administration.\n- Public services including passports, traffic-fine processing and pandemic contact tracing were interrupted, forcing manual workarounds.\n- The state's email and web presence were down, hampering both internal operations and communication with citizens.\n- Recovery stretched over weeks as IT teams rebuilt systems from backups.\n\n## Response and attribution\n\nState spokesperson **Gerd Kurath** stated plainly that Carinthia **would not meet the attackers' demands** and would instead restore its systems from backups. No ransom was paid.\n\n**BlackCat/ALPHV** emerged in late 2021 and was widely assessed to be a rebrand of the **DarkSide/BlackMatter** operation — the same lineage behind the 2021 Colonial Pipeline attack. Written in Rust and run as a ransomware-as-a-service, BlackCat became one of the most prolific gangs of 2022, with the FBI warning it had compromised dozens of organisations worldwide. The operation was disrupted by an FBI-led action in December 2023.\n\n## Why it matters\n\nThe Carinthia attack is a model case for **public-sector ransomware resilience**. By holding firm on a no-pay stance and relying on backups, the state avoided funding a criminal enterprise — but the prolonged disruption to passports, fines and health services showed the real cost borne by citizens when a regional government's IT is encrypted. It reinforced why public administrations across Europe have prioritised offline backups, network segmentation and tested recovery plans as the practical answer to ransomware demands.",
+      "timeline": [
+        {
+          "date": "2022-05-24",
+          "event": "The BlackCat/ALPHV ransomware gang breaches the Carinthia state government's network and begins encrypting systems."
+        },
+        {
+          "date": "2022-05-25",
+          "event": "Around 3,000 workstations are locked; the state's website and email go offline and citizen services are disrupted."
+        },
+        {
+          "date": "2022-05-25",
+          "event": "Attackers demand a $5 million ransom in Bitcoin for a decryption tool."
+        },
+        {
+          "date": "2022-05-25",
+          "event": "State spokesperson Gerd Kurath publicly states Carinthia will not meet the attackers' demands and will restore from backups."
+        },
+        {
+          "date": "2022-06",
+          "event": "Carinthia gradually rebuilds affected systems and restores disrupted public services without paying the ransom."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel BlackCat contre le gouvernement de Carinthie",
+      "summary": "Le gang de rançongiciel BlackCat/ALPHV a chiffré environ 3 000 ordinateurs du gouvernement de l'État autrichien de Carinthie et exigé 5 millions de dollars, paralysant pendant des semaines la délivrance de passeports, le traitement des amendes routières et le traçage des contacts COVID-19. L'État a refusé de payer et a reconstruit ses systèmes à partir de sauvegardes.",
+      "body": "Le **24 mai 2022**, le gouvernement de **Carinthie** (en allemand : *Land Kärnten*), l'un des neuf États fédéraux d'Autriche, a été frappé par le gang de rançongiciel **BlackCat/ALPHV**. L'attaque a paralysé une large part du parc informatique de l'administration de l'État et perturbé les services publics quotidiens pour les habitants — devenant un test très médiatisé de la politique de plus en plus courante du refus de payer.\n\n## Ce qui s'est passé\n\nLes opérateurs de BlackCat ont pénétré le réseau du gouvernement carinthien et déployé leur rançongiciel, chiffrant environ **3 000 postes de travail**. Le **site web et les systèmes de messagerie** de l'État sont passés hors ligne, et les services essentiels aux citoyens se sont bloqués. Parmi les fonctions perturbées figuraient la **délivrance de passeports et de documents de voyage, le traitement des paiements d'amendes routières et les opérations de dépistage et de traçage des contacts COVID-19** de l'État — à une époque où ces services étaient encore très sollicités.\n\nLes attaquants ont exigé une rançon de **5 millions de dollars**, payable en Bitcoin, en échange d'un outil de déchiffrement. Comme à l'accoutumée pour BlackCat — une opération de double extorsion — le gang laissait entendre qu'il pouvait également divulguer des données, bien que les responsables de l'État aient affirmé qu'il n'existait **aucune preuve d'exfiltration effective de données** des systèmes de la Carinthie.\n\n## Conséquences\n\n- Environ **3 000 ordinateurs** rendus inutilisables dans l'ensemble de l'administration de l'État.\n- Des services publics dont les passeports, le traitement des amendes routières et le traçage des contacts liés à la pandémie ont été interrompus, imposant des solutions manuelles de contournement.\n- La messagerie et la présence web de l'État étaient hors service, entravant à la fois les opérations internes et la communication avec les citoyens.\n- Le rétablissement s'est étalé sur plusieurs semaines tandis que les équipes informatiques reconstruisaient les systèmes à partir de sauvegardes.\n\n## Réponse et attribution\n\nLe porte-parole de l'État, **Gerd Kurath**, a déclaré sans détour que la Carinthie **ne répondrait pas aux exigences des attaquants** et restaurerait plutôt ses systèmes à partir de sauvegardes. Aucune rançon n'a été payée.\n\n**BlackCat/ALPHV** est apparu fin 2021 et était largement considéré comme une nouvelle image de marque de l'opération **DarkSide/BlackMatter** — la même lignée à l'origine de l'attaque de Colonial Pipeline en 2021. Écrit en Rust et exploité en tant que rançongiciel-as-a-service, BlackCat est devenu l'un des gangs les plus prolifiques de 2022, le FBI avertissant qu'il avait compromis des dizaines d'organisations dans le monde. L'opération a été démantelée par une action menée par le FBI en décembre 2023.\n\n## Pourquoi c'est important\n\nL'attaque contre la Carinthie est un cas d'école de **résilience du secteur public face au rançongiciel**. En maintenant fermement sa position de non-paiement et en s'appuyant sur des sauvegardes, l'État a évité de financer une entreprise criminelle — mais la perturbation prolongée des passeports, des amendes et des services de santé a montré le coût réel supporté par les citoyens lorsque l'informatique d'un gouvernement régional est chiffrée. Cela a renforcé les raisons pour lesquelles les administrations publiques de toute l'Europe ont privilégié les sauvegardes hors ligne, la segmentation des réseaux et des plans de reprise testés comme réponse pratique aux exigences des rançongiciels.",
+      "timeline": [
+        {
+          "date": "2022-05-24",
+          "event": "Le gang de rançongiciel BlackCat/ALPHV pénètre le réseau du gouvernement de l'État de Carinthie et commence à chiffrer les systèmes."
+        },
+        {
+          "date": "2022-05-25",
+          "event": "Environ 3 000 postes de travail sont verrouillés ; le site web et la messagerie de l'État sont hors ligne et les services aux citoyens sont perturbés."
+        },
+        {
+          "date": "2022-05-25",
+          "event": "Les attaquants exigent une rançon de 5 millions de dollars en Bitcoin pour un outil de déchiffrement."
+        },
+        {
+          "date": "2022-05-25",
+          "event": "Le porte-parole de l'État, Gerd Kurath, déclare publiquement que la Carinthie ne répondra pas aux exigences des attaquants et restaurera ses systèmes à partir de sauvegardes."
+        },
+        {
+          "date": "2022-06",
+          "event": "La Carinthie reconstruit progressivement les systèmes affectés et rétablit les services publics perturbés sans payer la rançon."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2022-05-24T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:08.864Z",
+  "updatedAt": "2026-11-30T20:59:10.967Z"
 }

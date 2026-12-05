@@ -1,139 +1,60 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00698",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00698",
   "state": "published",
-  "lang": "en",
-  "title": "McKesson third-party application breach (ShinyHunters extortion)",
-  "summary": "Pharmaceutical distribution giant McKesson disclosed a cybersecurity incident involving unauthorized access to third-party applications and the exfiltration of data belonging to a subset of customers in its Oncology & Multispecialty and Medical-Surgical business units.",
-  "dates": {
-    "disclosed": "2026-08-28",
-    "occurred": "2026-08-25",
-    "confirmed": null,
-    "published": "2026-08-28T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:59.745Z"
+  "source": {
+    "key": "cb:mckesson-2026-08-28",
+    "hash": "8869b65f88612b491119729afee62362931d8da108984aab283b5e4e469d0dd1"
   },
-  "claim": null,
+  "disclosedOn": "2026-08-28",
+  "occurredOn": "2026-08-25",
   "classification": {
-    "vector": "unknown",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "unknown",
+    "impact": "data-theft",
     "responseStatus": "contained"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 4.1,
-    "base": 4.1,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 3.2,
-      "organisations": 1.4,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 2
-      },
-      {
-        "party": "organisations",
-        "kind": "PRI",
-        "severity": 2
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:H/PS:2/OB:L/OS:2/SB:N/SS:0/H:P-PRI2+O-PRI2/AS:C/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "special",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "healthcare",
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "data-breach",
+    "healthcare",
+    "pharmaceutical",
+    "third-party",
+    "shinyhunters",
+    "mckesson"
+  ],
+  "rated": "PB:H/PS:2/OB:L/OS:2/SB:N/SS:0/H:P-PRI2+O-PRI2",
   "victim": {
-    "id": "ORG-03430",
     "name": "McKesson Corporation",
-    "slug": "mckesson-corporation",
-    "sectors": [
-      "healthcare",
-      "information"
-    ],
-    "naics": [
-      "62",
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00173",
-      "name": "ShinyHunters",
-      "slug": "shinyhunters",
-      "externalIds": {
-        "misp": "d4fd0a30-15d4-4dfd-bf98-beff5fe34c33",
-        "mitre": "G1057",
-        "malpedia": "ShinyHunters"
-      }
+    "hq": {
+      "lat": 32.9126,
+      "lng": -96.9705,
+      "city": "Irving, Texas"
     }
+  },
+  "actorNames": [
+    "ShinyHunters"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "parties": [
     {
-      "date": "2026-08-25",
-      "event": "McKesson detects a cybersecurity incident involving unauthorized access to third-party applications."
+      "role": "victim",
+      "ref": "ORG-03430",
+      "name": "McKesson Corporation"
     },
     {
-      "date": "2026-08-28",
-      "event": "McKesson files a Form 8-K with the SEC disclosing the incident and the exfiltration of data."
-    },
-    {
-      "date": "2026-08-29",
-      "event": "The company narrows the scope publicly to a subset of customers in its Oncology & Multispecialty and Medical-Surgical units."
+      "role": "actor",
+      "ref": "ACT-00173",
+      "name": "ShinyHunters"
     }
   ],
+  "crosswalk": {
+    "hibp": "McKesson",
+    "cyberbreaches": "mckesson-2026-08-28"
+  },
   "references": [
     "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000927653&type=8-K",
     "https://www.hipaajournal.com/mckesson-data-breach/",
@@ -141,21 +62,47 @@
     "https://www.helpnetsecurity.com/2026/08/31/healthcare-company-mckesson-data-breach/",
     "https://haveibeenpwned.com/PwnedWebsites#McKesson"
   ],
-  "crosswalk": {
-    "hibp": "McKesson",
-    "cyberbreaches": "mckesson-2026-08-28"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "McKesson third-party application breach (ShinyHunters extortion)",
+      "summary": "Pharmaceutical distribution giant McKesson disclosed a cybersecurity incident involving unauthorized access to third-party applications and the exfiltration of data belonging to a subset of customers in its Oncology & Multispecialty and Medical-Surgical business units.",
+      "body": "On **28 August 2026**, **McKesson Corporation** — one of the world's largest pharmaceutical distributors and healthcare-services companies — disclosed in a filing with the U.S. Securities and Exchange Commission that it had launched an investigation following a **cybersecurity incident involving third-party applications** and the unauthorized access and exfiltration of data. The company said it had first detected the incident on **25 August 2026**.\n\nMcKesson stated that its initial actions to prevent further unauthorized access appeared to have been successful, with no additional unauthorized activity detected afterward. The company later narrowed the scope publicly, saying the incident involved data relating to a **subset of customers of its Oncology & Multispecialty and Medical-Surgical business units** — two segments that together account for a small share of a company that reported roughly $403 billion in fiscal 2026 revenue.\n\n## What happened\n\nWhile McKesson did not name the group responsible, the extortion collective **ShinyHunters** added the company to its data-leak site, claiming to have exfiltrated a large volume of records. The group's headline figure of 284 million \"patient records\" referred to rows of raw data rather than unique individuals; independent analysis of the leaked material identified roughly **6.4 million unique email addresses**, indicating the true number of affected people is far smaller than the group's claim.\n\nThe breach fits a pattern of 2026 ShinyHunters campaigns that targeted enterprise SaaS and third-party application environments rather than core corporate networks, extracting customer data and then attempting \"pay-or-leak\" extortion.\n\n## Why it matters\n\nMcKesson sits at the center of the U.S. pharmaceutical supply chain, and any exposure of oncology and medical-surgical customer data raises concerns about downstream patient and provider information. The incident again underscores how **third-party applications** — often outside an organization's core security perimeter — have become a primary avenue for data theft, and how attackers inflate victim counts to maximize extortion pressure even when the verifiable exposure is materially smaller.",
+      "timeline": [
+        {
+          "date": "2026-08-25",
+          "event": "McKesson detects a cybersecurity incident involving unauthorized access to third-party applications."
+        },
+        {
+          "date": "2026-08-28",
+          "event": "McKesson files a Form 8-K with the SEC disclosing the incident and the exfiltration of data."
+        },
+        {
+          "date": "2026-08-29",
+          "event": "The company narrows the scope publicly to a subset of customers in its Oncology & Multispecialty and Medical-Surgical units."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Violation via des applications tierces chez McKesson (extorsion ShinyHunters)",
+      "summary": "Le géant de la distribution pharmaceutique McKesson a révélé un incident de cybersécurité impliquant un accès non autorisé à des applications tierces et l'exfiltration de données appartenant à une partie des clients de ses divisions Oncology & Multispecialty et Medical-Surgical.",
+      "body": "Le **28 août 2026**, **McKesson Corporation** — l'un des plus grands distributeurs pharmaceutiques et prestataires de services de santé au monde — a révélé, dans un dépôt auprès de la Securities and Exchange Commission américaine, avoir ouvert une enquête à la suite d'un **incident de cybersécurité impliquant des applications tierces** ainsi que l'accès non autorisé et l'exfiltration de données. L'entreprise a indiqué avoir détecté l'incident pour la première fois le **25 août 2026**.\n\nMcKesson a précisé que ses actions initiales visant à empêcher tout accès non autorisé supplémentaire semblaient avoir réussi, aucune activité non autorisée additionnelle n'ayant été détectée par la suite. L'entreprise a ensuite restreint publiquement le périmètre, indiquant que l'incident concernait des données relatives à une **partie des clients de ses divisions Oncology & Multispecialty et Medical-Surgical** — deux segments qui, ensemble, ne représentent qu'une faible part d'une entreprise ayant déclaré environ 403 milliards de dollars de chiffre d'affaires pour l'exercice 2026.\n\n## Ce qui s'est passé\n\nBien que McKesson n'ait pas nommé le groupe responsable, le collectif d'extorsion **ShinyHunters** a ajouté l'entreprise à son site de fuite de données, affirmant avoir exfiltré un volume important d'enregistrements. Le chiffre avancé par le groupe de 284 millions de « dossiers patients » renvoyait à des lignes de données brutes plutôt qu'à des individus uniques ; l'analyse indépendante des données divulguées a permis d'identifier environ **6,4 millions d'adresses e-mail uniques**, indiquant que le nombre réel de personnes concernées est bien inférieur à l'allégation du groupe.\n\nCette violation s'inscrit dans une série de campagnes ShinyHunters en 2026 ayant visé des environnements SaaS d'entreprise et des applications tierces plutôt que les réseaux d'entreprise centraux, extrayant des données clients avant de tenter une extorsion de type « payer ou fuiter ».\n\n## Pourquoi c'est important\n\nMcKesson occupe une place centrale dans la chaîne d'approvisionnement pharmaceutique américaine, et toute exposition de données de clients en oncologie et en chirurgie soulève des inquiétudes quant aux informations de patients et de prestataires en aval. L'incident souligne une nouvelle fois à quel point les **applications tierces** — souvent situées hors du périmètre de sécurité central d'une organisation — sont devenues une voie privilégiée pour le vol de données, et comment les attaquants gonflent le nombre de victimes pour maximiser la pression d'extorsion, même lorsque l'exposition vérifiable est nettement plus faible.",
+      "timeline": [
+        {
+          "date": "2026-08-25",
+          "event": "McKesson détecte un incident de cybersécurité impliquant un accès non autorisé à des applications tierces."
+        },
+        {
+          "date": "2026-08-28",
+          "event": "McKesson dépose un formulaire 8-K auprès de la SEC divulguant l'incident et l'exfiltration de données."
+        },
+        {
+          "date": "2026-08-29",
+          "event": "L'entreprise restreint publiquement le périmètre à une partie des clients de ses divisions Oncology & Multispecialty et Medical-Surgical."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-08-28T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:22.526Z",
+  "updatedAt": "2026-11-30T21:00:59.745Z"
 }

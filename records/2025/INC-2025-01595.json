@@ -1,144 +1,70 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2025-01595",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2025-01595",
   "state": "published",
-  "lang": "en",
-  "title": "Leak at MSP Givors Presqu'Île (via Weda)",
-  "summary": "Patient data held by the Givors Presqu'Île multidisciplinary health centre was exposed through the November 2025 cyberattack on its medical-software provider Weda, including identity, contact details and sensitive health data.",
-  "dates": {
-    "disclosed": "2025-11-27",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2025-11-27T12:00:00.000Z",
-    "updated": "2026-11-28T10:30:49.798Z"
+  "source": {
+    "key": "cb:msp-givors-presqu-ile-2025-11-27-blf",
+    "hash": "adf876a136400ccc3083ff8a176b3a50c2701941508f324f1193a3dac8c5fbeb"
   },
-  "claim": null,
+  "eventKey": "chain:weda-2025-11-12-blf",
+  "disclosedOn": "2025-11-27",
   "classification": {
-    "vector": "supply-chain",
+    "confidence": "reported",
     "impact": "data-theft",
-    "motive": "unknown",
+    "vector": "supply-chain",
+    "responseStatus": "contained",
     "causes": [
       "ICE-401"
-    ],
-    "confidence": "reported",
-    "actorType": "unknown",
-    "responseStatus": "contained"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2.3,
-    "base": 2.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 2.1,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "O",
-      "SP": "C"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:3/OB:L/OS:U/SB:U/SS:U/H:P-PRI3/AS:R/AC:O/SP:C"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "special",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "FR"
+  ],
   "victim": {
-    "id": "ORG-02718",
-    "name": "MSP Givors Presqu'Île",
-    "slug": "msp-givors-presqu-ile",
-    "sectors": [
-      "healthcare"
-    ],
-    "naics": [
-      "62"
-    ],
-    "countries": [
-      "FR"
-    ],
-    "sameEvent": [
-      "INC-2025-01568",
-      "INC-2025-01588",
-      "INC-2025-01591"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "name": "MSP Givors Presqu'Île"
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [
+  "parties": [
     {
-      "id": "ORG-02692",
+      "role": "victim",
+      "ref": "ORG-02718",
+      "name": "MSP Givors Presqu'Île"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-02692",
       "name": "Weda",
-      "slug": "weda"
+      "enriched": true
     }
   ],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [
-      "INC-2025-01568"
-    ],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2025-01568",
+      "createdAt": "2026-11-28T01:46:06.754Z"
+    }
+  ],
+  "crosswalk": {
+    "cyberbreaches": "msp-givors-presqu-ile-2025-11-27-blf"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [],
   "references": [
     "https://www.silicon.fr/cybersecurite-1371/comment-une-cyberattaque-a-paralyse-23-000-professionnels-de-sante-224548",
     "https://www.lemagit.fr/actualites/366634311/Sante-lediteur-du-logiciel-medical-Weda-coupe-ses-services-par-precaution",
     "https://www.houdart.org/cyberattaque-weda-quelles-actions-rgpd-pour-les-msp/",
     "https://syndicat-smg.fr/cyberattaque-de-weda-et-fuites-de-donnees-medicales-la-mise-en-ligne-des"
   ],
-  "crosswalk": {
-    "cyberbreaches": "msp-givors-presqu-ile-2025-11-27-blf"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Leak at MSP Givors Presqu'Île (via Weda)",
+      "summary": "Patient data held by the Givors Presqu'Île multidisciplinary health centre was exposed through the November 2025 cyberattack on its medical-software provider Weda, including identity, contact details and sensitive health data."
+    },
+    "fr": {
+      "title": "Fuite chez MSP Givors Presqu’Île (via Weda)",
+      "summary": "Les données des patients de la maison de santé de Givors Presqu’Île ont été exposées via la cyberattaque de novembre 2025 visant son éditeur de logiciel médical Weda : identité, coordonnées et données de santé sensibles."
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2025-11-27T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:00.863Z",
+  "updatedAt": "2026-11-28T10:30:49.798Z"
 }

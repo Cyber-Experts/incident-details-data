@@ -1,153 +1,124 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2019-00071",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2019-00071",
   "state": "published",
-  "lang": "en",
-  "title": "Novaestrat Ecuador data leak",
-  "summary": "An unsecured Elasticsearch server run by Ecuadorian consultancy Novaestrat exposed 20.8 million records covering nearly the entire population of Ecuador, including 6.7 million children, financial records, and vehicle data.",
-  "dates": {
-    "disclosed": "2019-09-16",
-    "occurred": "2019-09-11",
-    "confirmed": null,
-    "published": "2019-09-16T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:00.058Z"
+  "source": {
+    "key": "cb:novaestrat-2019",
+    "hash": "eb173dd4e0631fbd3b11202db2f6ed6dd69d574540c99ff0d572a6e74906acec"
   },
-  "claim": null,
+  "disclosedOn": "2019-09-16",
+  "occurredOn": "2019-09-11",
   "classification": {
-    "vector": "unknown",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "impact": "data-theft",
     "responseStatus": "resolved"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 3.8,
-    "base": 4.2,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 3.8,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 2
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:V/PS:2/OB:L/OS:U/SB:N/SS:0/H:P-PRI2/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "special",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00569",
-    "name": "Novaestrat",
-    "slug": "novaestrat",
-    "sectors": [
-      "professional-services"
-    ],
-    "naics": [
-      "54"
-    ],
-    "countries": [
-      "EC"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "sectors": [
+    "professional-services"
+  ],
+  "countries": [
+    "EC"
+  ],
+  "tags": [
+    "data-breach",
+    "elasticsearch",
+    "misconfiguration",
+    "pii-exposure",
+    "national-population"
+  ],
+  "figures": {
     "recordsAffected": 20800000,
-    "peopleAffected": 16600000,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "peopleAffected": 16600000
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:V/PS:2/OB:L/OS:U/SB:N/SS:0/H:P-PRI2",
+  "victim": {
+    "name": "Novaestrat",
+    "hq": {
+      "lat": -0.1807,
+      "lng": -78.4678,
+      "city": "Quito, Ecuador"
+    }
+  },
+  "parties": [
     {
-      "date": "2019-09-11",
-      "event": "vpnMentor researchers Noam Rotem and Ran Locar discover an unsecured Elasticsearch server hosted in Miami and notify Ecuador's EcuCERT."
-    },
-    {
-      "date": "2019-09-11",
-      "event": "EcuCERT intervenes and the exposed database is taken offline."
-    },
-    {
-      "date": "2019-09-16",
-      "event": "The breach is made public; researchers report roughly 20.8 million records on nearly every Ecuadorian citizen."
-    },
-    {
-      "date": "2019-09-16",
-      "event": "Ecuadorian authorities raid the home of Novaestrat's managing director, William Roberto G., seizing computers and storage devices."
-    },
-    {
-      "date": "2019-09-17",
-      "event": "The telecommunications ministry states Novaestrat obtained the government data illegally; the manager is arrested."
-    },
-    {
-      "date": "2019-09-18",
-      "event": "Ecuador's National Assembly fast-tracks work on a comprehensive personal data protection law in response."
+      "role": "victim",
+      "ref": "ORG-00569",
+      "name": "Novaestrat"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "novaestrat-2019"
+  },
   "references": [
     "https://thehackernews.com/2019/09/ecuador-data-breach.html",
     "https://www.welivesecurity.com/2019/09/17/ecuador-citizens-data-leak/",
     "https://www.cpomagazine.com/cyber-security/leak-of-the-personal-information-of-20-million-in-ecuador-data-breach-leads-to-fast-tracking-of-an-improved-data-privacy-law/",
     "https://hub.packtpub.com/an-unsecured-elasticsearch-database-exposes-personal-information-of-20-million-ecuadoreans-including-6-77m-children-under-18"
   ],
-  "crosswalk": {
-    "cyberbreaches": "novaestrat-2019"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Novaestrat Ecuador data leak",
+      "summary": "An unsecured Elasticsearch server run by Ecuadorian consultancy Novaestrat exposed 20.8 million records covering nearly the entire population of Ecuador, including 6.7 million children, financial records, and vehicle data.",
+      "body": "In **September 2019**, security researchers revealed that an **unsecured Elasticsearch server** operated by the small Ecuadorian consultancy **Novaestrat** had exposed roughly **20.8 million records** — more than the country's entire living population of about 16.6 million — in what became the largest data breach in Ecuador's history.\n\n## What happened\n\nResearchers Noam Rotem and Ran Locar of **vpnMentor** found an **18-gigabyte Elasticsearch database** sitting on a Miami-based server with no authentication. Anyone who knew the IP address could browse it. The data did not come from a single hack; instead, Novaestrat appeared to have **aggregated information from multiple sources**, including Ecuadorian government registries, the AEADE automotive association, and the state bank **BIESS**.\n\nBecause Ecuador's national civil registry assigns every citizen a unique **cédula** identifier, the consolidated database effectively re-created the population register — and linked it to family relationships, financial standing, and asset ownership.\n\n## Impact\n\nThe exposed records included:\n\n- **Full names, cédula identification numbers, dates and places of birth, home addresses, phone numbers, and email addresses.**\n- Data on **6.7 million children** under 18, a particularly sensitive category.\n- Roughly **7.5 million financial and banking records** drawn from BIESS, including account balances and credit information.\n- About **2.5 million vehicle and ownership records** from the automotive association.\n- Entries for prominent figures including then-President **Lenín Moreno** and **Julian Assange**, who had been granted Ecuadorian citizenship.\n\n## Response\n\nAfter being notified, **EcuCERT** — Ecuador's computer emergency response team — moved to secure the server, which went offline on **11 September 2019**. Investigators raided the home of Novaestrat's managing director, identified as **William Roberto G.**, seizing computers, storage devices, and documentation. The telecommunications ministry stated the firm had \"obtained the data in an illegal manner,\" and the manager was arrested.\n\n## Why it matters\n\nAt the time of the breach, **Ecuador had no comprehensive data protection law**. The Novaestrat exposure became the catalyst that pushed the **National Assembly** to fast-track the **Ley Orgánica de Protección de Datos Personales**, modeled on the EU's GDPR, which was ultimately enacted in 2021. The incident is now the standard cautionary tale in Latin America for two distinct failures: the **unchecked aggregation of citizen data by private brokers**, and the **trivial misconfiguration** — a database left open to the internet — that exposed an entire nation.",
+      "timeline": [
+        {
+          "date": "2019-09-11",
+          "event": "vpnMentor researchers Noam Rotem and Ran Locar discover an unsecured Elasticsearch server hosted in Miami and notify Ecuador's EcuCERT."
+        },
+        {
+          "date": "2019-09-11",
+          "event": "EcuCERT intervenes and the exposed database is taken offline."
+        },
+        {
+          "date": "2019-09-16",
+          "event": "The breach is made public; researchers report roughly 20.8 million records on nearly every Ecuadorian citizen."
+        },
+        {
+          "date": "2019-09-16",
+          "event": "Ecuadorian authorities raid the home of Novaestrat's managing director, William Roberto G., seizing computers and storage devices."
+        },
+        {
+          "date": "2019-09-17",
+          "event": "The telecommunications ministry states Novaestrat obtained the government data illegally; the manager is arrested."
+        },
+        {
+          "date": "2019-09-18",
+          "event": "Ecuador's National Assembly fast-tracks work on a comprehensive personal data protection law in response."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Fuite de données Novaestrat en Équateur",
+      "summary": "Un serveur Elasticsearch non sécurisé exploité par le cabinet équatorien Novaestrat a exposé 20,8 millions d'enregistrements couvrant la quasi-totalité de la population de l'Équateur, dont 6,7 millions d'enfants, des données financières et automobiles.",
+      "body": "En **septembre 2019**, des chercheurs en sécurité ont révélé qu'un **serveur Elasticsearch non sécurisé** exploité par le petit cabinet de conseil équatorien **Novaestrat** avait exposé environ **20,8 millions d'enregistrements** — soit plus que l'ensemble de la population vivante du pays, estimée à 16,6 millions d'habitants — dans ce qui est devenu la plus grande fuite de données de l'histoire de l'Équateur.\n\n## Ce qui s'est passé\n\nLes chercheurs Noam Rotem et Ran Locar de **vpnMentor** ont trouvé une **base de données Elasticsearch de 18 gigaoctets** hébergée sur un serveur basé à Miami, sans aucune authentification. Quiconque connaissait l'adresse IP pouvait la consulter. Ces données ne provenaient pas d'un piratage unique ; Novaestrat semblait plutôt avoir **agrégé des informations issues de multiples sources**, notamment des registres gouvernementaux équatoriens, l'association automobile AEADE et la banque d'État **BIESS**.\n\nComme le registre civil national équatorien attribue à chaque citoyen un identifiant unique, la **cédula**, la base de données consolidée recréait de fait le registre de population — en le liant aux relations familiales, à la situation financière et à la propriété des biens.\n\n## Conséquences\n\nLes enregistrements exposés comprenaient :\n\n- **Noms complets, numéros de cédula, dates et lieux de naissance, adresses de domicile, numéros de téléphone et adresses électroniques.**\n- Des données sur **6,7 millions d'enfants** de moins de 18 ans, catégorie particulièrement sensible.\n- Environ **7,5 millions d'enregistrements financiers et bancaires** provenant de la BIESS, dont des soldes de comptes et des informations de crédit.\n- Environ **2,5 millions d'enregistrements de véhicules et de propriété** issus de l'association automobile.\n- Des entrées concernant des personnalités telles que le président d'alors **Lenín Moreno** et **Julian Assange**, qui avait obtenu la citoyenneté équatorienne.\n\n## Réponse\n\nAprès avoir été alerté, l'**EcuCERT** — l'équipe nationale de réponse aux incidents informatiques de l'Équateur — a sécurisé le serveur, mis hors ligne le **11 septembre 2019**. Les enquêteurs ont perquisitionné le domicile du directeur général de Novaestrat, identifié comme **William Roberto G.**, saisissant ordinateurs, supports de stockage et documentation. Le ministère des Télécommunications a déclaré que l'entreprise avait « obtenu les données de manière illégale », et le dirigeant a été arrêté.\n\n## Pourquoi c'est important\n\nAu moment de la fuite, l'**Équateur ne disposait d'aucune loi complète de protection des données**. L'exposition de Novaestrat est devenue le catalyseur qui a poussé l'**Assemblée nationale** à accélérer l'adoption de la **Ley Orgánica de Protección de Datos Personales**, inspirée du RGPD européen et finalement promulguée en 2021. L'incident constitue aujourd'hui la mise en garde de référence en Amérique latine pour deux défaillances distinctes : l'**agrégation incontrôlée des données citoyennes par des courtiers privés** et la **simple erreur de configuration** — une base de données laissée ouverte sur Internet — qui a exposé une nation entière.",
+      "timeline": [
+        {
+          "date": "2019-09-11",
+          "event": "Les chercheurs de vpnMentor Noam Rotem et Ran Locar découvrent un serveur Elasticsearch non sécurisé hébergé à Miami et alertent l'EcuCERT équatorien."
+        },
+        {
+          "date": "2019-09-11",
+          "event": "L'EcuCERT intervient et la base de données exposée est mise hors ligne."
+        },
+        {
+          "date": "2019-09-16",
+          "event": "La fuite est rendue publique ; les chercheurs font état d'environ 20,8 millions d'enregistrements concernant presque chaque citoyen équatorien."
+        },
+        {
+          "date": "2019-09-16",
+          "event": "Les autorités équatoriennes perquisitionnent le domicile du directeur général de Novaestrat, William Roberto G., saisissant ordinateurs et supports de stockage."
+        },
+        {
+          "date": "2019-09-17",
+          "event": "Le ministère des Télécommunications déclare que Novaestrat a obtenu illégalement les données gouvernementales ; le dirigeant est arrêté."
+        },
+        {
+          "date": "2019-09-18",
+          "event": "L'Assemblée nationale de l'Équateur accélère les travaux sur une loi de protection des données personnelles en réponse à l'affaire."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2019-09-16T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:01.651Z",
+  "updatedAt": "2026-11-30T20:59:00.058Z"
 }

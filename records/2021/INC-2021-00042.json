@@ -1,160 +1,125 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2021-00042",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2021-00042",
   "state": "published",
-  "lang": "en",
-  "title": "MobiKwik data breach",
-  "summary": "An 8.2TB trove tied to Indian fintech MobiKwik — reportedly covering up to 99 million users with KYC documents, Aadhaar and card details — was advertised for sale on a dark-web forum, in a breach the company repeatedly denied.",
-  "dates": {
-    "disclosed": "2021-03-29",
-    "occurred": "2021-02-26",
-    "confirmed": null,
-    "published": "2021-03-29T12:00:00.000Z",
-    "updated": "2026-11-28T17:40:25.995Z"
+  "source": {
+    "key": "cb:mobikwik-2021",
+    "hash": "ae86f5f4a0fe5555e44df6d3d49827e08f6c5919a23bfff5d21d11692a38210b"
   },
-  "claim": null,
+  "disclosedOn": "2021-03-29",
+  "occurredOn": "2021-02-26",
   "classification": {
-    "vector": "unknown",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "disputed",
-    "actorType": "criminal",
-    "responseStatus": "unknown"
+    "impact": "data-theft",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 0.5,
-    "base": 1.2,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "D",
-    "supplemental": {
-      "AC": "U",
-      "CN": "V"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:1/OB:L/OS:U/SB:U/SS:U/H:P-PRI1/AS:D/AC:U/CN:V"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00751",
-    "name": "MobiKwik",
-    "slug": "mobikwik",
-    "sectors": [
-      "finance"
-    ],
-    "naics": [
-      "52"
-    ],
-    "countries": [
-      "IN"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-01299",
-      "name": "Jordandaven",
-      "slug": "jordandaven",
-      "attribution": {
-        "basis": "self-claimed",
-        "certainty": "stated"
-      }
-    }
+  "sectors": [
+    "finance"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "countries": [
+    "IN"
+  ],
+  "tags": [
+    "data-breach",
+    "fintech",
+    "kyc",
+    "aadhaar",
+    "dark-web"
+  ],
+  "figures": {
     "recordsAffected": 99000000,
     "peopleAffected": 99000000,
-    "countBasis": "claimed",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "basis": "claimed"
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "victim": {
+    "name": "MobiKwik",
+    "hq": {
+      "lat": 28.4595,
+      "lng": 77.0266,
+      "city": "Gurugram, Haryana, India"
+    }
+  },
+  "actorNames": [
+    "Jordandaven"
+  ],
+  "parties": [
     {
-      "date": "2021-02-26",
-      "event": "Security researcher Rajshekhar Rajaharia first reports that MobiKwik data appears to be available on the dark web."
+      "role": "victim",
+      "ref": "ORG-00751",
+      "name": "MobiKwik"
     },
     {
-      "date": "2021-03-04",
-      "event": "MobiKwik publicly denies any breach, attributing the claims to attempts to malign the company."
-    },
-    {
-      "date": "2021-03-29",
-      "event": "A dark-web listing offers 8.2TB of MobiKwik data covering up to 99 million users, including KYC documents and card details."
-    },
-    {
-      "date": "2021-03-30",
-      "event": "Researchers and journalists verify sample records against real users; MobiKwik again denies a breach and threatens legal action against the researcher."
-    },
-    {
-      "date": "2021-04-02",
-      "event": "India's CERT-In and the RBI direct MobiKwik to commission an independent forensic audit; the dark-web listing is withdrawn."
+      "role": "actor",
+      "ref": "ACT-01299",
+      "name": "Jordandaven",
+      "basis": "self-claimed"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "mobikwik-2021"
+  },
   "references": [
     "https://techcrunch.com/2021/03/30/mobikwik-investigating-data-breach-after-100m-user-records-found-online/",
     "https://thehackernews.com/2021/03/mobikwik-suffers-major-breach-kyc-data.html",
     "https://www.bankinfosecurity.com/blogs/mobikwik-data-breach-denial-be-nimble-but-so-quick-p-3010",
     "https://www.infosecurity-magazine.com/news/forensic-audit-of-mobikwik-ordered/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "mobikwik-2021"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "MobiKwik data breach",
+      "summary": "An 8.2TB trove tied to Indian fintech MobiKwik — reportedly covering up to 99 million users with KYC documents, Aadhaar and card details — was advertised for sale on a dark-web forum, in a breach the company repeatedly denied.",
+      "body": "In late **March 2021**, a dark-web forum advertised **8.2 terabytes** of data tied to the Indian fintech **MobiKwik**, reportedly covering as many as **99 million users**. The listing — and MobiKwik's repeated, combative denials — made it one of the most contentious data-exposure episodes in India's payments sector.\n\n## What happened\n\nSecurity researcher **Rajshekhar Rajaharia** first flagged in **February 2021** that MobiKwik customer data appeared to be circulating on the dark web. MobiKwik denied the claims. On **29 March 2021**, a forum seller using the handle **Jordandaven** posted a listing offering **8.2TB** of MobiKwik data, claiming it included a database of around **36 million files** with the **Know Your Customer (KYC)** records of roughly **3.5 million people**.\n\nThe advertised dataset reportedly included **names, phone numbers, email addresses, hashed passwords, addresses, KYC documents, Aadhaar card images, and partial payment-card details**. Independent researchers and journalists matched sample records against real MobiKwik users, lending credibility to the claim.\n\n## The denial\n\nMobiKwik responded not by investigating publicly but by **denying any breach had occurred**, asserting it was fully compliant with data-security laws and suggesting that users may have exposed their own data elsewhere. The company also threatened legal action against the researcher who had raised the alarm — a response widely criticised by the security community as shooting the messenger.\n\n## Regulatory response\n\n- India's **CERT-In** and the **Reserve Bank of India** directed MobiKwik to commission an **independent forensic audit**.\n- The dark-web listing was subsequently **withdrawn**, leaving the exact scope publicly unconfirmed.\n- MobiKwik never published the audit findings, and the precise number of affected users remains **disputed** — estimates range from the 3.5 million KYC records the seller claimed to the headline figure of up to 99 million accounts.\n\n## Why it matters\n\nThe MobiKwik episode became a case study in **how not to handle a breach disclosure**. The combination of credible third-party verification, regulatory intervention, and corporate denial highlighted the gap in India's pre-DPDP-Act accountability framework: at the time there was no statutory breach-notification mandate compelling a fintech to confirm an incident or notify affected users. It remains a frequently cited example of the reputational damage that follows reflexive denial over transparency.",
+      "timeline": [
+        {
+          "date": "2021-02-26",
+          "event": "Security researcher Rajshekhar Rajaharia first reports that MobiKwik data appears to be available on the dark web."
+        },
+        {
+          "date": "2021-03-04",
+          "event": "MobiKwik publicly denies any breach, attributing the claims to attempts to malign the company."
+        },
+        {
+          "date": "2021-03-29",
+          "event": "A dark-web listing offers 8.2TB of MobiKwik data covering up to 99 million users, including KYC documents and card details."
+        },
+        {
+          "date": "2021-03-30",
+          "event": "Researchers and journalists verify sample records against real users; MobiKwik again denies a breach and threatens legal action against the researcher."
+        },
+        {
+          "date": "2021-04-02",
+          "event": "India's CERT-In and the RBI direct MobiKwik to commission an independent forensic audit; the dark-web listing is withdrawn."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Violation de données MobiKwik",
+      "summary": "Un trésor de 8,2 To lié à la fintech indienne MobiKwik — couvrant prétendument jusqu'à 99 millions d'utilisateurs avec documents KYC, données Aadhaar et de cartes — a été mis en vente sur un forum du dark web, dans une violation que l'entreprise a répétée niée.",
+      "body": "Fin **mars 2021**, un forum du dark web a mis en vente **8,2 téraoctets** de données liées à la fintech indienne **MobiKwik**, couvrant prétendument jusqu'à **99 millions d'utilisateurs**. L'annonce — et les démentis répétés et combatifs de MobiKwik — en ont fait l'un des épisodes d'exposition de données les plus controversés du secteur des paiements en Inde.\n\n## Ce qui s'est passé\n\nLe chercheur en sécurité **Rajshekhar Rajaharia** a signalé pour la première fois en **février 2021** que des données de clients MobiKwik semblaient circuler sur le dark web. MobiKwik a nié ces allégations. Le **29 mars 2021**, un vendeur du forum utilisant le pseudonyme **Jordandaven** a publié une annonce proposant **8,2 To** de données MobiKwik, affirmant qu'elle comprenait une base d'environ **36 millions de fichiers** avec les enregistrements **Know Your Customer (KYC)** d'environ **3,5 millions de personnes**.\n\nLe jeu de données annoncé comprenait prétendument **noms, numéros de téléphone, adresses e-mail, mots de passe hachés, adresses, documents KYC, images de cartes Aadhaar et données partielles de cartes de paiement**. Des chercheurs et journalistes indépendants ont fait correspondre des échantillons avec de véritables utilisateurs MobiKwik, donnant du crédit à l'affirmation.\n\n## Le démenti\n\nMobiKwik a réagi non pas en enquêtant publiquement mais en **niant toute violation**, affirmant être pleinement conforme aux lois sur la sécurité des données et suggérant que les utilisateurs avaient peut-être exposé leurs propres données ailleurs. L'entreprise a également menacé de poursuites le chercheur qui avait donné l'alerte — une réaction largement critiquée par la communauté de la sécurité comme « tirer sur le messager ».\n\n## Réponse réglementaire\n\n- Le **CERT-In** indien et la **Reserve Bank of India** ont ordonné à MobiKwik de commander un **audit forensique indépendant**.\n- L'annonce du dark web a ensuite été **retirée**, laissant l'ampleur exacte non confirmée publiquement.\n- MobiKwik n'a jamais publié les conclusions de l'audit, et le nombre précis d'utilisateurs affectés reste **contesté** — les estimations vont des 3,5 millions d'enregistrements KYC revendiqués par le vendeur au chiffre annoncé de jusqu'à 99 millions de comptes.\n\n## Pourquoi c'est important\n\nL'épisode MobiKwik est devenu un cas d'école sur **la manière de ne pas gérer la divulgation d'une violation**. La combinaison d'une vérification crédible par des tiers, d'une intervention réglementaire et d'un démenti d'entreprise a mis en évidence la faille du cadre de responsabilité indien avant la loi DPDP : à l'époque, aucune obligation légale de notification des violations ne contraignait une fintech à confirmer un incident ou à notifier les utilisateurs affectés. Il demeure un exemple fréquemment cité des dommages réputationnels qui suivent un démenti réflexe préféré à la transparence.",
+      "timeline": [
+        {
+          "date": "2021-02-26",
+          "event": "Le chercheur en sécurité Rajshekhar Rajaharia signale pour la première fois que des données MobiKwik semblent disponibles sur le dark web."
+        },
+        {
+          "date": "2021-03-04",
+          "event": "MobiKwik nie publiquement toute violation, attribuant les allégations à des tentatives de dénigrer l'entreprise."
+        },
+        {
+          "date": "2021-03-29",
+          "event": "Une annonce sur le dark web propose 8,2 To de données MobiKwik couvrant jusqu'à 99 millions d'utilisateurs, dont des documents KYC et des données de cartes."
+        },
+        {
+          "date": "2021-03-30",
+          "event": "Des chercheurs et journalistes vérifient des échantillons d'enregistrements auprès d'utilisateurs réels ; MobiKwik nie de nouveau toute violation et menace de poursuites le chercheur."
+        },
+        {
+          "date": "2021-04-02",
+          "event": "Le CERT-In indien et la RBI ordonnent à MobiKwik de commander un audit forensique indépendant ; l'annonce du dark web est retirée."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2021-03-29T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:06.241Z",
+  "updatedAt": "2026-11-28T17:40:25.995Z"
 }

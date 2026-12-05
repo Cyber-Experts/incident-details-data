@@ -1,214 +1,118 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2021-03853",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2021-03853",
   "state": "published",
-  "lang": "en",
-  "title": "U.S. Department of Homeland Security: employee email accounts accessed in the SolarWinds campaign",
-  "summary": "The U.S. Department of Homeland Security, parent of the cybersecurity agency CISA, said in March 2021 that the SolarWinds intruders had accessed a small number of its employees' email accounts, and that it no longer saw indicators of compromise on its networks. DHS gave no count of the accounts. The United States attributed the campaign to Russia's foreign intelligence service (SVR) in April 2021.",
-  "dates": {
-    "disclosed": "2021-03-29",
-    "occurred": null,
-    "confirmed": "2021-03-29",
-    "published": "2026-12-02T18:45:47.357Z",
-    "updated": "2026-12-02T18:45:47.357Z"
+  "indexable": true,
+  "source": {
+    "key": "id:2021-03-29-us-department-of-homeland-security",
+    "hash": "d5259203d2cf4d44e50da192229f6b098ab4d2afbb8bcb62e6eadd729ec1c606"
   },
-  "claim": null,
+  "eventKey": "solarwinds-2020",
+  "disclosedOn": "2021-03-29",
+  "confirmedOn": "2021-03-29",
   "classification": {
-    "vector": "supply-chain",
+    "confidence": "confirmed",
     "impact": "data-theft",
+    "vector": "supply-chain",
     "motive": "espionage",
+    "actorType": "state",
     "causes": [
       "ICE-402"
-    ],
-    "confidence": "confirmed",
-    "actorType": "state",
-    "responseStatus": "unknown"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 5.9,
-    "base": 5.9,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 0.6,
-      "society": 5.6
-    },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "PRI",
-        "severity": 1
-      },
-      {
-        "party": "society",
-        "kind": "SEC",
-        "severity": 3
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "A",
-      "SP": "C"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:N/PS:0/OB:L/OS:1/SB:H/SS:3/H:O-PRI1+S-SEC3/AS:C/AC:A/SP:C"
-  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "US"
+  ],
+  "stateAttributions": [
+    {
+      "by": "US",
+      "basis": "government-attribution",
+      "source": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2021/04/15/fact-sheet-imposing-costs-for-harmful-foreign-activities-by-the-russian-government/",
+      "country": "RU",
+      "certainty": "stated"
+    }
+  ],
   "harm": {
-    "data": "exposed",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
+    "data": "exposed"
   },
+  "rated": "PB:N/PS:0/OB:L/OS:1/SB:H/SS:3/H:O-PRI1+S-SEC3",
   "victim": {
-    "id": "ORG-03357",
-    "name": "U.S. Department of Homeland Security",
-    "slug": "u-s-department-of-homeland-security",
-    "sectors": [
-      "public-administration"
-    ],
-    "naics": [
-      "92"
-    ],
-    "countries": [
-      "US"
-    ],
-    "sameEvent": [
-      "INC-2020-00112",
-      "INC-2020-02015",
-      "INC-2020-02016",
-      "INC-2020-02017",
-      "INC-2020-02018",
-      "INC-2020-02019",
-      "INC-2021-03846",
-      "INC-2021-03847",
-      "INC-2021-03848",
-      "INC-2021-03849"
-    ],
-    "stateAttributions": [
-      {
-        "by": "US",
-        "basis": "government-attribution",
-        "source": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2021/04/15/fact-sheet-imposing-costs-for-harmful-foreign-activities-by-the-russian-government/",
-        "country": "RU",
-        "certainty": "stated"
-      }
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "name": "U.S. Department of Homeland Security"
   },
-  "actors": [
+  "actorNames": [
+    "APT29"
+  ],
+  "parties": [
     {
-      "id": "ACT-00087",
+      "role": "victim",
+      "ref": "ORG-03357",
+      "name": "U.S. Department of Homeland Security"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00087",
       "name": "APT29",
-      "slug": "apt29",
-      "aliases": [
-        "Group 100",
-        "COZY BEAR",
-        "The Dukes",
-        "Minidionis",
-        "SeaDuke",
-        "YTTRIUM",
-        "IRON HEMLOCK",
-        "Grizzly Steppe",
-        "ATK7",
-        "Cloaked Ursa",
-        "TA421",
-        "Blue Kitsune",
-        "ITG11",
-        "BlueBravo",
-        "Nobelium",
-        "UAC-0029",
-        "Midnight Blizzard",
-        "UNC2452",
-        "DarkHalo",
-        "StellarParticle",
-        "Solar Phoenix"
-      ],
-      "externalIds": {
-        "misp": "b2056ff0-00b9-482e-b11c-c771daa5f28a",
-        "mitre": "G0016",
-        "malpedia": "APT29"
-      },
-      "attribution": {
-        "basis": "government-attribution",
-        "certainty": "stated",
-        "source": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2021/04/15/fact-sheet-imposing-costs-for-harmful-foreign-activities-by-the-russian-government/"
-      }
-    }
-  ],
-  "individuals": [],
-  "malware": [
-    {
-      "name": "SUNBURST",
-      "slug": "sunburst",
-      "externalIds": {
-        "mitre": "S0559"
-      }
-    }
-  ],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [
-      "INC-2020-00112"
-    ],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2020-12-13",
-      "event": "CISA, part of DHS, orders federal agencies to disconnect SolarWinds Orion."
+      "basis": "government-attribution",
+      "source": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2021/04/15/fact-sheet-imposing-costs-for-harmful-foreign-activities-by-the-russian-government/"
     },
     {
-      "date": "2021-03-29",
-      "event": "DHS confirms that a small number of employee email accounts were accessed."
-    },
+      "role": "malware",
+      "ref": "malware/sunburst",
+      "name": "SUNBURST"
+    }
+  ],
+  "links": [
     {
-      "date": "2021-04-15",
-      "event": "The United States names the SVR as the author of the campaign."
+      "type": "downstream-of",
+      "to": "INC-2020-00112",
+      "source": "https://fedscoop.com/dhs-email-accounts-accessed-solarwinds/",
+      "createdAt": "2026-12-02T18:45:47.362Z"
     }
   ],
   "references": [
     "https://fedscoop.com/dhs-email-accounts-accessed-solarwinds/"
   ],
-  "crosswalk": {},
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Espionage"
+  "texts": {
+    "en": {
+      "title": "U.S. Department of Homeland Security: employee email accounts accessed in the SolarWinds campaign",
+      "summary": "The U.S. Department of Homeland Security, parent of the cybersecurity agency CISA, said in March 2021 that the SolarWinds intruders had accessed a small number of its employees' email accounts, and that it no longer saw indicators of compromise on its networks. DHS gave no count of the accounts. The United States attributed the campaign to Russia's foreign intelligence service (SVR) in April 2021.",
+      "timeline": [
+        {
+          "date": "2020-12-13",
+          "event": "CISA, part of DHS, orders federal agencies to disconnect SolarWinds Orion."
+        },
+        {
+          "date": "2021-03-29",
+          "event": "DHS confirms that a small number of employee email accounts were accessed."
+        },
+        {
+          "date": "2021-04-15",
+          "event": "The United States names the SVR as the author of the campaign."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Département de la Sécurité intérieure des États-Unis : des messageries d’agents consultées lors de la campagne SolarWinds",
+      "summary": "Le département de la Sécurité intérieure des États-Unis (DHS), dont dépend l’agence de cybersécurité CISA, a indiqué en mars 2021 que les auteurs de l’attaque SolarWinds avaient accédé à un petit nombre de comptes de messagerie de ses agents et qu’il ne relevait plus d’indicateurs de compromission sur ses réseaux. Le DHS n’a pas donné le nombre de comptes concernés. Les États-Unis ont attribué la campagne au service de renseignement extérieur russe (SVR) en avril 2021.",
+      "timeline": [
+        {
+          "date": "2020-12-13",
+          "event": "La CISA, rattachée au DHS, ordonne aux agences fédérales de déconnecter SolarWinds Orion."
+        },
+        {
+          "date": "2021-03-29",
+          "event": "Le DHS confirme l’accès à un petit nombre de comptes de messagerie d’agents."
+        },
+        {
+          "date": "2021-04-15",
+          "event": "Les États-Unis désignent le SVR comme auteur de la campagne."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-12-02T18:45:47.357Z",
+  "createdAt": "2026-12-02T18:45:47.357Z",
+  "updatedAt": "2026-12-02T18:45:47.357Z"
 }

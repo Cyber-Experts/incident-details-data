@@ -1,206 +1,184 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2022-00080",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2022-00080",
   "state": "published",
-  "lang": "en",
-  "title": "Medibank ransomware (REvil-affiliated)",
-  "summary": "Russian-speaking attackers exfiltrated full health-claim records on 9.7 million current and former Medibank customers, then released them in tranches on the dark web after the Australian insurer refused to pay.",
-  "dates": {
-    "disclosed": "2022-10-13",
-    "occurred": "2022-08-12",
-    "confirmed": null,
-    "published": "2022-10-13T12:00:00.000Z",
-    "updated": "2026-11-30T00:47:15.386Z"
+  "source": {
+    "key": "cb:medibank-2022",
+    "hash": "759d7038267ef3719616f0daecf6022da520e63e6693d836fd6ee759e15b137c"
   },
-  "claim": null,
+  "disclosedOn": "2022-10-13",
+  "occurredOn": "2022-08-12",
   "classification": {
-    "vector": "credential-abuse",
-    "impact": "extortion",
-    "motive": "financial",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "criminal",
-    "responseStatus": "contained"
+    "impact": "extortion",
+    "vector": "credential-abuse",
+    "motive": "financial",
+    "responseStatus": "contained",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 5.6,
-    "base": 5.6,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 4.9,
-      "organisations": 1.4,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      },
-      {
-        "party": "people",
-        "kind": "MIN",
-        "severity": 3
-      },
-      {
-        "party": "organisations",
-        "kind": "PRO",
-        "severity": 2
-      },
-      {
-        "party": "organisations",
-        "kind": "TRU",
-        "severity": 2
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U",
-      "CO": "8"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:H/PS:3/OB:L/OS:2/SB:N/SS:0/H:P-PRI3+P-MIN3+O-PRO2+O-TRU2/AS:C/AC:U/CO:8"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "special",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00904",
-    "name": "Medibank Private",
-    "slug": "medibank-private",
-    "sectors": [
-      "healthcare",
-      "finance"
-    ],
-    "naics": [
-      "62",
-      "52"
-    ],
-    "countries": [
-      "AU"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-01309",
-      "name": "BlogXX",
-      "slug": "blogxx"
-    },
-    {
-      "id": "ACT-00072",
-      "name": "REvil",
-      "slug": "revil",
-      "aliases": [
-        "Sodinokibi"
-      ]
-    }
+  "sectors": [
+    "healthcare",
+    "finance"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "countries": [
+    "AU"
+  ],
+  "tags": [
+    "ransomware",
+    "healthcare",
+    "australia",
+    "medibank",
+    "revil",
+    "russia"
+  ],
+  "figures": {
     "recordsAffected": 9700000,
     "peopleAffected": 9700000,
-    "countBasis": "stated",
     "lossUsd": 250000000,
-    "ransomDemandedUsd": 9700000,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "ransomDemandedUsd": 9700000
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:H/PS:3/OB:L/OS:2/SB:N/SS:0/H:P-PRI3+P-MIN3+O-PRO2+O-TRU2",
+  "victim": {
+    "name": "Medibank Private",
+    "hq": {
+      "lat": -37.8136,
+      "lng": 144.9631,
+      "city": "Melbourne, Victoria"
+    }
+  },
+  "actorNames": [
+    "REvil",
+    "BlogXX"
+  ],
+  "parties": [
     {
-      "date": "2022-08-12",
-      "event": "An attacker purchases stolen credentials of a Medibank contractor on a Russian-language criminal forum. The credentials grant VPN access without requiring multi-factor authentication."
+      "role": "victim",
+      "ref": "ORG-00904",
+      "name": "Medibank Private"
     },
     {
-      "date": "2022-08-23",
-      "event": "Attackers establish persistence on Medibank's network and begin reconnaissance."
+      "role": "actor",
+      "ref": "ACT-00072",
+      "name": "REvil"
     },
     {
-      "date": "2022-10-12",
-      "event": "Approximately 200 GB of customer data exfiltrated, including detailed health-claim records and Medicare numbers."
-    },
-    {
-      "date": "2022-10-13",
-      "event": "Medibank detects anomalous activity and engages incident response."
-    },
-    {
-      "date": "2022-10-19",
-      "event": "Medibank publicly discloses the breach. Initial scope underestimated."
-    },
-    {
-      "date": "2022-10-26",
-      "event": "Attackers post sample data on a Russian-language forum and demand $9.7M ransom ($1 per affected customer)."
-    },
-    {
-      "date": "2022-11-07",
-      "event": "Medibank CEO David Koczkar publicly announces the company will not pay the ransom."
-    },
-    {
-      "date": "2022-11-09",
-      "event": "Attackers release tranches of stolen data on the dark web in stages: 'good-list', 'naughty-list' (categorising customers by perceived sensitivity of their medical history), then full database dumps."
-    },
-    {
-      "date": "2022-11-12",
-      "event": "Australian Federal Police publicly attribute the attack to Russian-based criminals."
-    },
-    {
-      "date": "2023-01-26",
-      "event": "Australian government imposes Magnitsky-style cyber sanctions on a named individual — Aleksandr Ermakov — for the Medibank attack. First-ever Australian cyber sanctions."
-    },
-    {
-      "date": "2024-06-05",
-      "event": "Australian Information Commissioner files civil penalty proceedings against Medibank."
+      "role": "actor",
+      "ref": "ACT-01309",
+      "name": "BlogXX"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "medibank-2022"
+  },
   "references": [
     "https://www.medibank.com.au/health-insurance/about/2022-cyber-event/",
     "https://www.afp.gov.au/news-media/media-releases/afp-confirms-medibank-private-attackers-russia",
     "https://www.oaic.gov.au/news/media-centre/medibank-cyber-data-breach-civil-penalty-proceedings"
   ],
-  "crosswalk": {
-    "cyberbreaches": "medibank-2022"
-  },
-  "veris": {
-    "action": [
-      "hacking",
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "Medibank ransomware (REvil-affiliated)",
+      "summary": "Russian-speaking attackers exfiltrated full health-claim records on 9.7 million current and former Medibank customers, then released them in tranches on the dark web after the Australian insurer refused to pay.",
+      "body": "In October 2022, Russian-speaking attackers exfiltrated **full health-claim records on 9.7 million current and former customers** of **Medibank Private**, Australia's largest health insurer. The Australian government's response — including the **first-ever Australian cyber sanctions against a named individual** — and Medibank's refusal to pay the ransom shaped subsequent national policy on ransomware response.\n\n## What happened\n\nThe intrusion began with **stolen credentials**. In **August 2022**, an attacker purchased on a Russian-language criminal forum the credentials of a **Medibank IT contractor** with VPN access to the corporate network. The credentials had been harvested by an **infostealer** months earlier — a common origin for the credential market that fuels modern ransomware operations.\n\nCritically, **Medibank's VPN did not require multi-factor authentication** for the affected contractor account. The stolen username + password was sufficient. The attacker:\n\n- **Logged into the VPN** on **23 August 2022**.\n- **Established persistence** and conducted internal reconnaissance over the next seven weeks.\n- **Exfiltrated approximately 200 GB of data** in the days leading up to **12 October**, including full health-claim records, Medicare numbers, addresses, dates of birth, and detailed medical histories.\n\nMedibank detected anomalous activity on **13 October** and engaged incident response. The intrusion was contained within days, but the data had already left.\n\n## Refusal to pay, then leaks\n\nThe attackers initially demanded **$9.7 million in bitcoin** — a deliberately symbolic \"$1 per affected customer\" framing intended to maximise public pressure.\n\nMedibank's CEO **David Koczkar** publicly announced on **7 November 2022** that **the company would not pay**, citing Australian government guidance that paying ransoms funds further criminal activity and provides no guarantee of data deletion. Australia's Prime Minister and Home Affairs Minister publicly supported the refusal.\n\nThe attackers responded by **releasing the data in tranches** on a dark-web forum:\n\n- **9 November**: a \"good-list\" of customers with mainstream health histories.\n- **10 November**: a \"naughty-list\" categorising customers by perceived sensitivity — including **abortion records, drug and alcohol treatment, mental health histories, HIV status**. The selective release was a clear attempt to maximise reputational harm.\n- **17 November to 1 December**: full database dumps, including the most sensitive medical categorisation.\n\nThe data remains in circulation on the dark web. Australian government guidance to affected customers acknowledged that the data could **never be fully recovered or contained**.\n\n## Government response\n\nThe Australian response set significant precedents:\n\n- **First Australian cyber sanctions** in January 2023 against **Aleksandr Ermakov**, a Russian national identified by Australian intelligence as a participant in the Medibank attack. The sanction was issued under Australia's Autonomous Sanctions Act and aligned with U.K. and U.S. sanctions on Ermakov for separate ransomware activity.\n- **Mandatory ransomware reporting**: subsequent legislation introduced mandatory reporting requirements for ransomware payments and incidents by larger organisations.\n- **Critical infrastructure expansion**: Medibank's classification under the SOCI Act (Security of Critical Infrastructure) was clarified to include large healthcare operators.\n\n## Impact\n\n- **9.7 million customers** had medical history data exposed permanently.\n- **Direct remediation, customer support, and legal costs**: ~$80 million.\n- **Estimated business impact** (subscriber churn, brand damage): $150M+.\n- **Civil penalty proceedings** filed by the Australian Information Commissioner in June 2024 remain open; the maximum penalty available is the greater of AUD $50M, 30% of turnover, or three times benefit obtained — reformed limits passed in response to Medibank itself.\n\n## Why it matters\n\nMedibank is the **canonical case for ransomware against a healthcare operator that refused to pay and accepted the leak as a cost**. It established:\n\n- That **government and industry alignment behind refusal** is achievable at the national level, given political support.\n- That **selective categorisation of leaked data** (the \"naughty-list\" tactic) is now an established pressure technique — attackers no longer just publish; they curate the publication for maximum harm.\n- That **infostealer-harvested credentials + no-MFA VPN access** is a primary entry vector for healthcare ransomware. Medibank's post-incident remediation included MFA on every external-facing system as the headline change.\n- That **breach data is permanent** — once it's on the dark web, no policy intervention recovers it. Medibank's customers will continue to face downstream identity and insurance-fraud risk for years.",
+      "timeline": [
+        {
+          "date": "2022-08-12",
+          "event": "An attacker purchases stolen credentials of a Medibank contractor on a Russian-language criminal forum. The credentials grant VPN access without requiring multi-factor authentication."
+        },
+        {
+          "date": "2022-08-23",
+          "event": "Attackers establish persistence on Medibank's network and begin reconnaissance."
+        },
+        {
+          "date": "2022-10-12",
+          "event": "Approximately 200 GB of customer data exfiltrated, including detailed health-claim records and Medicare numbers."
+        },
+        {
+          "date": "2022-10-13",
+          "event": "Medibank detects anomalous activity and engages incident response."
+        },
+        {
+          "date": "2022-10-19",
+          "event": "Medibank publicly discloses the breach. Initial scope underestimated."
+        },
+        {
+          "date": "2022-10-26",
+          "event": "Attackers post sample data on a Russian-language forum and demand $9.7M ransom ($1 per affected customer)."
+        },
+        {
+          "date": "2022-11-07",
+          "event": "Medibank CEO David Koczkar publicly announces the company will not pay the ransom."
+        },
+        {
+          "date": "2022-11-09",
+          "event": "Attackers release tranches of stolen data on the dark web in stages: 'good-list', 'naughty-list' (categorising customers by perceived sensitivity of their medical history), then full database dumps."
+        },
+        {
+          "date": "2022-11-12",
+          "event": "Australian Federal Police publicly attribute the attack to Russian-based criminals."
+        },
+        {
+          "date": "2023-01-26",
+          "event": "Australian government imposes Magnitsky-style cyber sanctions on a named individual — Aleksandr Ermakov — for the Medibank attack. First-ever Australian cyber sanctions."
+        },
+        {
+          "date": "2024-06-05",
+          "event": "Australian Information Commissioner files civil penalty proceedings against Medibank."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Rançongiciel Medibank (affilié à REvil)",
+      "summary": "Des attaquants russophones ont exfiltré l'intégralité des dossiers de remboursement de santé de 9,7 millions de clients actuels et anciens de Medibank, puis les ont diffusés par tranches sur le dark web après le refus de l'assureur australien de payer.",
+      "body": "En octobre 2022, des attaquants russophones ont exfiltré l'**intégralité des dossiers de remboursement de santé de 9,7 millions de clients actuels et anciens** de **Medibank Private**, le plus grand assureur santé d'Australie. La réponse du gouvernement australien — y compris les **premières cybersanctions australiennes jamais prononcées contre un individu nommément désigné** — et le refus de Medibank de payer la rançon ont façonné la politique nationale ultérieure en matière de réponse aux rançongiciels.\n\n## Ce qui s'est passé\n\nL'intrusion a commencé par des **identifiants volés**. En **août 2022**, un attaquant a acheté sur un forum criminel russophone les identifiants d'un **sous-traitant informatique de Medibank** disposant d'un accès VPN au réseau de l'entreprise. Les identifiants avaient été collectés par un **infostealer** des mois plus tôt — une origine courante pour le marché des identifiants qui alimente les opérations modernes de rançongiciel.\n\nDe manière critique, **le VPN de Medibank n'exigeait pas d'authentification multifacteur** pour le compte du sous-traitant affecté. Le nom d'utilisateur et le mot de passe volés suffisaient. L'attaquant a :\n\n- **S'est connecté au VPN** le **23 août 2022**.\n- **Établi une persistance** et mené une reconnaissance interne au cours des sept semaines suivantes.\n- **Exfiltré environ 200 Go de données** dans les jours précédant le **12 octobre**, dont l'intégralité des dossiers de remboursement de santé, des numéros Medicare, des adresses, des dates de naissance et des antécédents médicaux détaillés.\n\nMedibank a détecté une activité anormale le **13 octobre** et a engagé une réponse à incident. L'intrusion a été contenue en quelques jours, mais les données avaient déjà quitté l'environnement.\n\n## Refus de payer, puis fuites\n\nLes attaquants ont d'abord exigé **9,7 millions de dollars en bitcoin** — une formulation délibérément symbolique de « 1 $ par client affecté » destinée à maximiser la pression publique.\n\nLe PDG de Medibank **David Koczkar** a annoncé publiquement le **7 novembre 2022** que **l'entreprise ne paierait pas**, invoquant les recommandations du gouvernement australien selon lesquelles payer des rançons finance de nouvelles activités criminelles et n'offre aucune garantie de suppression des données. Le Premier ministre australien et le ministre de l'Intérieur ont publiquement soutenu ce refus.\n\nLes attaquants ont répondu en **diffusant les données par tranches** sur un forum du dark web :\n\n- **9 novembre** : une « good-list » de clients aux antécédents de santé courants.\n- **10 novembre** : une « naughty-list » catégorisant les clients selon leur sensibilité perçue — y compris des **dossiers d'avortement, de traitement de la toxicomanie et de l'alcoolisme, d'antécédents de santé mentale, de statut VIH**. Cette diffusion sélective était une tentative manifeste de maximiser le préjudice réputationnel.\n- **17 novembre au 1er décembre** : copies complètes de la base de données, y compris la catégorisation médicale la plus sensible.\n\nLes données restent en circulation sur le dark web. Les recommandations du gouvernement australien aux clients affectés ont reconnu que les données ne pourraient **jamais être entièrement récupérées ou contenues**.\n\n## Réponse du gouvernement\n\nLa réponse australienne a établi des précédents importants :\n\n- **Premières cybersanctions australiennes** en janvier 2023 contre **Aleksandr Ermakov**, un ressortissant russe identifié par le renseignement australien comme participant à l'attaque contre Medibank. La sanction a été prononcée en vertu de l'Autonomous Sanctions Act australien et alignée sur les sanctions britanniques et américaines contre Ermakov pour une activité de rançongiciel distincte.\n- **Déclaration obligatoire des rançongiciels** : une législation ultérieure a introduit des obligations de déclaration pour les paiements et incidents de rançongiciel par les grandes organisations.\n- **Extension du périmètre des infrastructures critiques** : la classification de Medibank au titre du SOCI Act (Security of Critical Infrastructure) a été clarifiée pour inclure les grands opérateurs de santé.\n\n## Impact\n\n- **9,7 millions de clients** ont vu leurs données d'antécédents médicaux exposées de manière permanente.\n- **Coûts directs de remédiation, de support client et juridiques** : environ 80 millions de dollars.\n- **Impact commercial estimé** (attrition des abonnés, dommage à la marque) : plus de 150 M$.\n- **Procédure de sanction civile** engagée par le Commissaire australien à l'information en juin 2024, toujours en cours ; la sanction maximale possible est le montant le plus élevé entre 50 M$ AUD, 30 % du chiffre d'affaires ou trois fois le bénéfice obtenu — des plafonds réformés adoptés en réponse à Medibank elle-même.\n\n## Pourquoi c'est important\n\nMedibank est le **cas emblématique du rançongiciel contre un opérateur de santé qui a refusé de payer et accepté la fuite comme un coût à assumer**. Il a établi :\n\n- Qu'un **alignement du gouvernement et de l'industrie derrière le refus** est réalisable à l'échelle nationale, à condition d'un soutien politique.\n- Que la **catégorisation sélective des données divulguées** (la tactique de la « naughty-list ») est désormais une technique de pression établie — les attaquants ne se contentent plus de publier ; ils organisent la publication pour un préjudice maximal.\n- Que les **identifiants collectés par infostealer + un accès VPN sans MFA** constituent un vecteur d'entrée majeur pour les rançongiciels visant la santé. La remédiation post-incident de Medibank a inclus la MFA sur chaque système exposé à l'extérieur comme changement phare.\n- Que les **données issues d'une violation sont permanentes** — une fois sur le dark web, aucune intervention politique ne permet de les récupérer. Les clients de Medibank continueront de faire face à un risque de fraude à l'identité et à l'assurance en aval pendant des années.",
+      "timeline": [
+        {
+          "date": "2022-08-12",
+          "event": "Un attaquant achète des identifiants volés d'un sous-traitant de Medibank sur un forum criminel russophone. Les identifiants accordent un accès VPN sans nécessiter d'authentification multifacteur."
+        },
+        {
+          "date": "2022-08-23",
+          "event": "Les attaquants établissent une persistance sur le réseau de Medibank et commencent la reconnaissance."
+        },
+        {
+          "date": "2022-10-12",
+          "event": "Environ 200 Go de données clients exfiltrés, dont des dossiers détaillés de remboursement de santé et des numéros Medicare."
+        },
+        {
+          "date": "2022-10-13",
+          "event": "Medibank détecte une activité anormale et engage une réponse à incident."
+        },
+        {
+          "date": "2022-10-19",
+          "event": "Medibank révèle publiquement la violation. La portée initiale est sous-estimée."
+        },
+        {
+          "date": "2022-10-26",
+          "event": "Les attaquants publient un échantillon de données sur un forum russophone et exigent une rançon de 9,7 M$ (1 $ par client affecté)."
+        },
+        {
+          "date": "2022-11-07",
+          "event": "Le PDG de Medibank, David Koczkar, annonce publiquement que l'entreprise ne paiera pas la rançon."
+        },
+        {
+          "date": "2022-11-09",
+          "event": "Les attaquants diffusent par étapes des tranches de données volées sur le dark web : « good-list », « naughty-list » (catégorisant les clients selon la sensibilité perçue de leurs antécédents médicaux), puis des copies complètes de la base de données."
+        },
+        {
+          "date": "2022-11-12",
+          "event": "La Police fédérale australienne attribue publiquement l'attaque à des criminels basés en Russie."
+        },
+        {
+          "date": "2023-01-26",
+          "event": "Le gouvernement australien impose des cybersanctions de type Magnitsky à un individu nommément désigné — Aleksandr Ermakov — pour l'attaque contre Medibank. Premières cybersanctions australiennes jamais prononcées."
+        },
+        {
+          "date": "2024-06-05",
+          "event": "Le Commissaire australien à l'information engage une procédure de sanction civile contre Medibank."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2022-10-13T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:09.975Z",
+  "updatedAt": "2026-11-30T00:47:15.386Z"
 }

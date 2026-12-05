@@ -1,134 +1,80 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00802",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00802",
   "state": "published",
-  "lang": "en",
-  "title": "mSecure password manager breach prompts mass password-reset warning",
-  "summary": "mSeven Software urged mSecure password manager users to reset their passwords and two-factor authentication after a reported theft of an encrypted cloud database.",
-  "dates": {
-    "disclosed": "2026-11-03",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2026-11-03T12:00:00.000Z",
-    "updated": "2026-11-30T21:01:04.128Z"
+  "source": {
+    "key": "cb:msecure-2026-11-03",
+    "hash": "c4af370e3bdf52e4d22e0a106058466adcb9e559ee75eecb2a65b7b144566484"
   },
-  "claim": null,
+  "disclosedOn": "2026-11-03",
   "classification": {
-    "vector": "unknown",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "impact": "data-theft",
     "responseStatus": "contained"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.1,
-    "base": 1.2,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:1/OB:L/OS:U/SB:N/SS:0/H:P-PRI1/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "credentials",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-03533",
-    "name": "mSeven Software",
-    "slug": "mseven-software",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2026-11-03",
-      "event": "mSeven Software emails customers a security notice about suspicious activity in the mSecure application and advises password, two-factor and passkey resets."
-    },
-    {
-      "date": "2026-11-04",
-      "event": "Customer-shared support replies indicate an attacker stole an encrypted database from mSecure Cloud."
-    }
+  "sectors": [
+    "information"
   ],
-  "references": [
-    "https://www.bleepingcomputer.com/news/security/msecure-password-manager-hack-prompts-password-reset-warnings/"
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "technology",
+    "password-manager",
+    "data-breach",
+    "credentials",
+    "msecure",
+    "zero-knowledge"
+  ],
+  "rated": "PB:U/PS:1/OB:L/OS:U/SB:N/SS:0/H:P-PRI1",
+  "victim": {
+    "name": "mSeven Software"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-03533",
+      "name": "mSeven Software"
+    }
   ],
   "crosswalk": {
     "cyberbreaches": "msecure-2026-11-03"
   },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "references": [
+    "https://www.bleepingcomputer.com/news/security/msecure-password-manager-hack-prompts-password-reset-warnings/"
+  ],
+  "texts": {
+    "en": {
+      "title": "mSecure password manager breach prompts mass password-reset warning",
+      "summary": "mSeven Software urged mSecure password manager users to reset their passwords and two-factor authentication after a reported theft of an encrypted cloud database.",
+      "body": "On **3 November 2026**, **mSeven Software** — the maker of the **mSecure** password manager — began warning customers to change their master passwords and reconfigure their security settings after what the company described as suspicious activity involving the application. mSecure stores passwords, passkeys and financial records in encrypted vaults that sync across devices, and the company markets the product on an AES-256, \"zero-knowledge\" design in which it cannot read the decrypted contents of a user's vault.\n\n## What mSeven disclosed\n\nIn a notice sent to customers, mSeven said it had identified \"suspicious activity associated with the mSecure password management application,\" launched an investigation, mitigated the issue and brought in outside cybersecurity experts. The company urged users to change their passwords, reset or re-enroll two-factor authentication, and remove and re-add any passkeys. The official notice did not say when the intrusion occurred, which systems were affected, or whether customer data had been taken.\n\n## What may have been exposed\n\nAccording to support replies that customers shared publicly, mSeven told affected users that an attacker had stolen an encrypted database from mSecure Cloud, and that the issue affected only accounts that synced with the cloud service. The company reportedly said it had found no evidence that the attacker accessed the confidential information held inside the encrypted database. mSeven has not publicly quantified how many users were affected, and no threat actor has been named.\n\n## Why it matters\n\nBecause the stolen material is described as an encrypted vault, its security rests on the strength of each user's master password. A sufficiently weak or reused master password can be attacked offline once an encrypted vault is in an adversary's hands — the same dynamic that turned the 2022 LastPass breach into a long tail of follow-on account compromises and cryptocurrency thefts. That is why mSeven's guidance centres on rotating credentials rather than simply trusting the encryption: users who change the passwords stored in their vaults, and especially those protecting cryptocurrency wallets and financial accounts, blunt the value of any copy an attacker may hold. Some customers criticised the company for not explaining publicly how the breach happened, and mSeven had not responded to press questions at the time of reporting.",
+      "timeline": [
+        {
+          "date": "2026-11-03",
+          "event": "mSeven Software emails customers a security notice about suspicious activity in the mSecure application and advises password, two-factor and passkey resets."
+        },
+        {
+          "date": "2026-11-04",
+          "event": "Customer-shared support replies indicate an attacker stole an encrypted database from mSecure Cloud."
+        }
+      ]
+    },
+    "fr": {
+      "title": "La compromission du gestionnaire de mots de passe mSecure déclenche une alerte générale de réinitialisation",
+      "summary": "mSeven Software a exhorté les utilisateurs de mSecure à réinitialiser mots de passe et double authentification après le vol signalé d'une base de données chiffrée dans le cloud.",
+      "body": "Le **3 novembre 2026**, **mSeven Software** — l'éditeur du gestionnaire de mots de passe **mSecure** — a commencé à prévenir ses clients de changer leur mot de passe maître et de reconfigurer leurs paramètres de sécurité après ce que l'entreprise a qualifié d'activité suspecte concernant l'application. mSecure conserve mots de passe, clés d'accès et données financières dans des coffres-forts chiffrés synchronisés entre appareils, et l'entreprise commercialise le produit sur une conception AES-256 « zero-knowledge » dans laquelle elle ne peut pas lire le contenu déchiffré du coffre d'un utilisateur.\n\n## Ce que mSeven a révélé\n\nDans un avis adressé à ses clients, mSeven a indiqué avoir identifié « une activité suspecte associée à l'application de gestion de mots de passe mSecure », lancé une enquête, maîtrisé l'incident et fait appel à des experts externes en cybersécurité. L'entreprise a exhorté les utilisateurs à changer leur mot de passe, à réinitialiser ou réenregistrer la double authentification, et à retirer puis réajouter toute clé d'accès. L'avis officiel ne précisait pas quand l'intrusion avait eu lieu, quels systèmes avaient été touchés, ni si des données clients avaient été dérobées.\n\n## Ce qui a pu être exposé\n\nSelon des réponses du support partagées publiquement par des clients, mSeven a indiqué aux utilisateurs concernés qu'un attaquant avait dérobé une base de données chiffrée de mSecure Cloud, et que le problème ne touchait que les comptes synchronisés avec le service cloud. L'entreprise aurait déclaré n'avoir trouvé aucune preuve que l'attaquant ait accédé aux informations confidentielles contenues dans la base de données chiffrée. mSeven n'a pas quantifié publiquement le nombre d'utilisateurs concernés, et aucun acteur malveillant n'a été nommé.\n\n## Pourquoi c'est important\n\nComme le matériel dérobé est décrit comme un coffre chiffré, sa sécurité repose sur la robustesse du mot de passe maître de chaque utilisateur. Un mot de passe maître suffisamment faible ou réutilisé peut être attaqué hors ligne une fois qu'un coffre chiffré se trouve entre les mains d'un adversaire — la même dynamique qui a transformé la compromission de LastPass en 2022 en une longue série de compromissions de comptes et de vols de cryptomonnaies. C'est pourquoi les consignes de mSeven mettent l'accent sur le renouvellement des identifiants plutôt que sur la seule confiance dans le chiffrement : les utilisateurs qui changent les mots de passe stockés dans leur coffre, et surtout ceux protégeant des portefeuilles de cryptomonnaies et des comptes financiers, réduisent la valeur de toute copie qu'un attaquant pourrait détenir. Certains clients ont reproché à l'entreprise de ne pas avoir expliqué publiquement comment la compromission s'était produite, et mSeven n'avait pas répondu aux questions de la presse au moment de la publication.",
+      "timeline": [
+        {
+          "date": "2026-11-03",
+          "event": "mSeven Software envoie à ses clients un avis de sécurité concernant une activité suspecte dans l'application mSecure et recommande de réinitialiser mots de passe, double authentification et clés d'accès."
+        },
+        {
+          "date": "2026-11-04",
+          "event": "Des réponses du support partagées par des clients indiquent qu'un attaquant a dérobé une base de données chiffrée de mSecure Cloud."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-11-03T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:26.188Z",
+  "updatedAt": "2026-11-30T21:01:04.128Z"
 }

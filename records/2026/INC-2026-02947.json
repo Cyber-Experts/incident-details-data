@@ -1,146 +1,89 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-02947",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-02947",
   "state": "published",
-  "lang": "en",
-  "title": "Decathlon: French online customers' order and delivery data taken at an outside provider",
-  "summary": "Decathlon confirmed that data of customers who ordered on decathlon.fr was accessed on 22 November 2026 at an outside service provider it did not name, not in its own customer account database. Names, contact and delivery details and order information were exposed; Decathlon said no bank data or passwords were involved, and that it would email the customers concerned and notify the CNIL. Have I Been Pwned lists 137,535 email addresses from the data, which was published online.",
-  "dates": {
-    "disclosed": "2026-11-23",
-    "occurred": "2026-11-22",
-    "confirmed": null,
-    "published": "2026-11-30T21:01:09.326Z",
-    "updated": "2026-11-30T21:01:09.327Z"
+  "indexable": true,
+  "source": {
+    "key": "id:2026-11-23-decathlon",
+    "hash": "50ac7640233d4cc9ce77bde428680798d34bdcda995d22e114e3c2366f3112c5"
   },
-  "claim": null,
+  "disclosedOn": "2026-11-23",
+  "occurredOn": "2026-11-22",
   "classification": {
-    "vector": "unknown",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "unknown",
-    "responseStatus": "unknown"
+    "impact": "data-theft"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 3.6,
-    "base": 3.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 3.2,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 2
-      },
-      {
-        "party": "organisations",
-        "kind": "TRU",
-        "severity": 1
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:H/PS:2/OB:L/OS:1/SB:N/SS:0/H:P-PRI2+O-TRU1/AS:C/AC:U"
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "figures": {
+    "recordsAffected": 137535
   },
   "harm": {
     "data": "published",
-    "sensitivity": "basic",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
+    "sensitivity": "basic"
   },
+  "rated": "PB:H/PS:2/OB:L/OS:1/SB:N/SS:0/H:P-PRI2+O-TRU1",
   "victim": {
-    "id": "ORG-19109",
-    "name": "Decathlon",
-    "slug": "decathlon",
-    "sectors": [
-      "retail"
-    ],
-    "naics": [
-      "44-45"
-    ],
-    "countries": [
-      "FR"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "name": "Decathlon"
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": 137535,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "parties": [
     {
-      "date": "2026-11-22",
-      "event": "Malicious access to Decathlon customer data at an outside provider."
-    },
-    {
-      "date": "2026-11-23",
-      "event": "The data is published online."
-    },
-    {
-      "date": "2026-11-29",
-      "event": "Have I Been Pwned adds 137,535 email addresses."
+      "role": "victim",
+      "ref": "ORG-19109",
+      "name": "Decathlon"
     }
   ],
+  "crosswalk": {
+    "hibp": "Decathlon"
+  },
   "references": [
     "https://www.presse-citron.net/fuite-de-donnees-confirmee-chez-decathlon-etes-vous-concerne-par-cette-cyberattaque/",
     "https://aa.com.tr/en/europe/french-sports-retailer-decathlon-hit-by-cyberattack-data-of-more-than-130-000-customers-exposed/4135964",
     "https://cybersecuritynews.com/decathlon-data-breach",
     "https://haveibeenpwned.com/PwnedWebsites#Decathlon"
   ],
-  "crosswalk": {
-    "hibp": "Decathlon"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Decathlon: French online customers' order and delivery data taken at an outside provider",
+      "summary": "Decathlon confirmed that data of customers who ordered on decathlon.fr was accessed on 22 November 2026 at an outside service provider it did not name, not in its own customer account database. Names, contact and delivery details and order information were exposed; Decathlon said no bank data or passwords were involved, and that it would email the customers concerned and notify the CNIL. Have I Been Pwned lists 137,535 email addresses from the data, which was published online.",
+      "timeline": [
+        {
+          "date": "2026-11-22",
+          "event": "Malicious access to Decathlon customer data at an outside provider."
+        },
+        {
+          "date": "2026-11-23",
+          "event": "The data is published online."
+        },
+        {
+          "date": "2026-11-29",
+          "event": "Have I Been Pwned adds 137,535 email addresses."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Decathlon : données de commande et de livraison de clients français dérobées chez un prestataire",
+      "summary": "Decathlon a confirmé que des données de clients ayant commandé sur decathlon.fr avaient fait l’objet d’un accès malveillant le 22 novembre 2026 chez un prestataire externe qu’il n’a pas nommé, et non dans sa propre base de comptes clients. Noms, coordonnées, informations de livraison et de commande ont été exposés ; Decathlon a indiqué qu’aucune donnée bancaire ni aucun mot de passe n’étaient concernés et qu’il écrirait aux clients concernés et informerait la CNIL. Have I Been Pwned recense 137 535 adresses e-mail issues de ces données, publiées en ligne.",
+      "timeline": [
+        {
+          "date": "2026-11-22",
+          "event": "Accès malveillant à des données de clients de Decathlon chez un prestataire externe."
+        },
+        {
+          "date": "2026-11-23",
+          "event": "Les données sont publiées en ligne."
+        },
+        {
+          "date": "2026-11-29",
+          "event": "Have I Been Pwned ajoute 137 535 adresses e-mail."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-11-30T21:01:09.326Z",
+  "createdAt": "2026-11-30T21:01:09.327Z",
+  "updatedAt": "2026-11-30T21:01:09.327Z"
 }

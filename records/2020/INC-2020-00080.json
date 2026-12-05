@@ -1,176 +1,59 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2020-00080",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2020-00080",
   "state": "published",
-  "lang": "en",
-  "title": "Storting (Norwegian Parliament) email breach",
-  "summary": "Russia-linked APT28 (Fancy Bear) brute-forced and accessed email accounts of Norwegian members of parliament and staff in August 2020, exfiltrating data in an operation Norway publicly attributed to the GRU.",
-  "dates": {
-    "disclosed": "2020-09-01",
-    "occurred": "2020-08-24",
-    "confirmed": null,
-    "published": "2020-09-01T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:03.614Z"
+  "source": {
+    "key": "cb:storting-2020",
+    "hash": "f8064a2f825540a344a67304c55d3884cb39e15bb7d7dc82aa2cde71c436c347"
   },
-  "claim": null,
+  "disclosedOn": "2020-09-01",
+  "occurredOn": "2020-08-24",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "data-theft",
     "motive": "espionage",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "state",
-    "responseStatus": "resolved"
+    "responseStatus": "resolved",
+    "actorType": "state"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.1,
-    "base": 1.2,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:1/OB:L/OS:U/SB:U/SS:U/H:P-PRI1/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "NO"
+  ],
+  "tags": [
+    "credential-attack",
+    "apt28",
+    "fancy-bear",
+    "russia-attribution",
+    "espionage",
+    "email-compromise"
+  ],
   "victim": {
-    "id": "ORG-00670",
     "name": "Storting",
-    "slug": "storting",
-    "sectors": [
-      "public-administration"
-    ],
-    "naics": [
-      "92"
-    ],
-    "countries": [
-      "NO"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 59.9127,
+      "lng": 10.7406,
+      "city": "Oslo"
+    }
   },
-  "actors": [
+  "actorNames": [
+    "APT28"
+  ],
+  "parties": [
     {
-      "id": "ACT-00024",
-      "name": "APT28",
-      "slug": "apt28",
-      "aliases": [
-        "Pawn Storm",
-        "FANCY BEAR",
-        "Sednit",
-        "SNAKEMACKEREL",
-        "Tsar Team",
-        "TG-4127",
-        "STRONTIUM",
-        "Swallowtail",
-        "IRON TWILIGHT",
-        "Group 74",
-        "SIG40",
-        "Grizzly Steppe",
-        "ATK5",
-        "Fighting Ursa",
-        "ITG05",
-        "Blue Athena",
-        "TA422",
-        "T-APT-12",
-        "APT-C-20",
-        "UAC-0028",
-        "UAC-0001",
-        "FROZENLAKE",
-        "Sofacy",
-        "Forest Blizzard",
-        "BlueDelta",
-        "GruesomeLarch",
-        "APT 28",
-        "TsarTeam",
-        "Group-4127",
-        "Grey-Cloud",
-        "ATG2",
-        "Z-Lom Team",
-        "CrisisFour",
-        "HELLFIRE"
-      ],
-      "externalIds": {
-        "misp": "5b4ee3ea-eee3-4c8e-8323-85ae32658754",
-        "mitre": "G0007",
-        "malpedia": "APT28"
-      }
+      "role": "victim",
+      "ref": "ORG-00670",
+      "name": "Storting"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00024",
+      "name": "APT28"
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "storting-2020"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2020-08-24",
-      "event": "Attackers brute-force and gain access to a limited number of email accounts belonging to Storting representatives and employees."
-    },
-    {
-      "date": "2020-09-01",
-      "event": "The Storting publicly discloses that its email system was breached and that data was extracted from affected accounts."
-    },
-    {
-      "date": "2020-10-13",
-      "event": "Norway's Minister of Foreign Affairs Ine Eriksen Søreide publicly attributes the attack to Russia."
-    },
-    {
-      "date": "2020-12-08",
-      "event": "The Norwegian Police Security Service (PST) concludes the operation was likely carried out by APT28 (Fancy Bear), linked to the GRU."
-    },
-    {
-      "date": "2021-03",
-      "event": "The Storting is hit by a separate intrusion exploiting Microsoft Exchange ProxyLogon flaws, which it states is unrelated to the 2020 APT28 breach."
-    }
-  ],
   "references": [
     "https://www.regjeringen.no/en/aktuelt/datainnbruddet-i-stortinget/id2770135",
     "https://www.securityweek.com/norway-accuses-russian-hackers-parliament-attack/",
@@ -178,20 +61,63 @@
     "https://www.infosecurity-magazine.com/news/norwegian-parliament-attack-fancy/",
     "https://www.bankinfosecurity.com/norway-says-russia-linked-apt28-hacked-parliament-a-15561"
   ],
-  "crosswalk": {
-    "cyberbreaches": "storting-2020"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Espionage"
+  "texts": {
+    "en": {
+      "title": "Storting (Norwegian Parliament) email breach",
+      "summary": "Russia-linked APT28 (Fancy Bear) brute-forced and accessed email accounts of Norwegian members of parliament and staff in August 2020, exfiltrating data in an operation Norway publicly attributed to the GRU.",
+      "body": "In **August 2020**, the **Storting** — Norway's national parliament — suffered an intrusion into its email system that Norwegian authorities would later attribute to **APT28 (Fancy Bear)**, a unit of Russia's military intelligence service, the **GRU**. The breach became one of the most consequential state-attributed cyber operations against a Western legislature, prompting a rare public naming of Russia by the Norwegian government.\n\n## What happened\n\nOn **24 August 2020**, attackers brute-forced their way into a limited number of email accounts belonging to elected representatives and Storting employees. Brute-forcing — systematically guessing passwords against accounts that lacked sufficient protection — gave the intruders direct access to the contents of those mailboxes. Investigators later confirmed that **data was stolen from each of the compromised accounts**, though the parliament did not publish a precise count of affected individuals or volume of exfiltrated material.\n\nThe Storting disclosed the incident on **1 September 2020**, describing it as a \"significant\" attack. Director Marianne Andreassen said the full scope was still being assessed.\n\n## Attribution\n\nNorway moved unusually quickly to attribution. On **13 October 2020**, Foreign Minister **Ine Eriksen Søreide** stated that the attack was the work of Russia, calling it \"a very serious incident affecting our most important democratic institution.\" Russia's Foreign Ministry dismissed the accusation as a \"planned provocation.\"\n\nIn **December 2020**, the **Norwegian Police Security Service (PST)** concluded its investigation, assessing that the operation was **likely conducted by APT28 / Fancy Bear**, linked to the GRU's 85th Main Special Service Centre (GTsSS) — the same unit indicted by the U.S. for operations against the 2016 election and the World Anti-Doping Agency. PST noted the Storting intrusion was part of a **larger campaign** running nationally and internationally since at least 2019.\n\n## Impact\n\n- Email accounts of an undisclosed number of MPs and staff were accessed, with data exfiltrated from each.\n- The breach forced a parliament-wide credential reset and a hardening of authentication, including accelerated multi-factor adoption.\n- It became a defining test case for Norway's policy of **public political attribution** of state-sponsored cyber operations.\n\n## Why it matters\n\nThe Storting breach showed that even small, well-resourced democracies are persistent targets for foreign intelligence services seeking insight into political deliberations. Norway's decision to **name Russia publicly** — and to back it with a formal PST attribution — marked a shift toward deterrence-by-disclosure among Nordic states. The incident also exposed how **weak password policies and missing multi-factor authentication** on a legislative email system can hand a hostile intelligence service the keys to a nation's political correspondence.",
+      "timeline": [
+        {
+          "date": "2020-08-24",
+          "event": "Attackers brute-force and gain access to a limited number of email accounts belonging to Storting representatives and employees."
+        },
+        {
+          "date": "2020-09-01",
+          "event": "The Storting publicly discloses that its email system was breached and that data was extracted from affected accounts."
+        },
+        {
+          "date": "2020-10-13",
+          "event": "Norway's Minister of Foreign Affairs Ine Eriksen Søreide publicly attributes the attack to Russia."
+        },
+        {
+          "date": "2020-12-08",
+          "event": "The Norwegian Police Security Service (PST) concludes the operation was likely carried out by APT28 (Fancy Bear), linked to the GRU."
+        },
+        {
+          "date": "2021-03",
+          "event": "The Storting is hit by a separate intrusion exploiting Microsoft Exchange ProxyLogon flaws, which it states is unrelated to the 2020 APT28 breach."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Violation des e-mails du Storting (Parlement norvégien)",
+      "summary": "Le groupe APT28 (Fancy Bear), lié à la Russie, a forcé et accédé aux comptes de messagerie de parlementaires et d'employés norvégiens en août 2020, exfiltrant des données dans une opération que la Norvège a publiquement attribuée au GRU.",
+      "body": "En **août 2020**, le **Storting** — le parlement national de Norvège — a subi une intrusion dans son système de messagerie que les autorités norvégiennes attribueront plus tard à **APT28 (Fancy Bear)**, une unité du service de renseignement militaire russe, le **GRU**. Cette violation est devenue l'une des opérations cyber attribuées à un État les plus marquantes contre une assemblée législative occidentale, conduisant à une rare désignation publique de la Russie par le gouvernement norvégien.\n\n## Ce qui s'est passé\n\nLe **24 août 2020**, les attaquants se sont introduits par force brute dans un nombre limité de comptes de messagerie appartenant à des représentants élus et à des employés du Storting. La force brute — qui consiste à deviner systématiquement des mots de passe sur des comptes insuffisamment protégés — a donné aux intrus un accès direct au contenu de ces boîtes aux lettres. Les enquêteurs ont confirmé par la suite que **des données avaient été dérobées dans chacun des comptes compromis**, bien que le parlement n'ait pas publié de décompte précis des personnes affectées ni du volume de données exfiltrées.\n\nLe Storting a révélé l'incident le **1er septembre 2020**, le décrivant comme une attaque « importante ». La directrice Marianne Andreassen a indiqué que l'ampleur totale restait à évaluer.\n\n## Attribution\n\nLa Norvège a procédé inhabituellement vite à l'attribution. Le **13 octobre 2020**, la ministre des Affaires étrangères **Ine Eriksen Søreide** a déclaré que l'attaque était l'œuvre de la Russie, la qualifiant d'« incident très grave touchant notre institution démocratique la plus importante ». Le ministère russe des Affaires étrangères a rejeté l'accusation, la qualifiant de « provocation planifiée ».\n\nEn **décembre 2020**, le **Service de sécurité de la police norvégienne (PST)** a conclu son enquête, estimant que l'opération avait **probablement été menée par APT28 / Fancy Bear**, lié au 85e Centre principal de services spéciaux (GTsSS) du GRU — la même unité inculpée par les États-Unis pour des opérations contre l'élection de 2016 et l'Agence mondiale antidopage. Le PST a noté que l'intrusion du Storting faisait partie d'une **campagne plus vaste** menée à l'échelle nationale et internationale depuis au moins 2019.\n\n## Impact\n\n- Les comptes de messagerie d'un nombre non divulgué de députés et d'employés ont été consultés, des données ayant été exfiltrées de chacun.\n- La violation a contraint à une réinitialisation des identifiants à l'échelle du parlement et à un renforcement de l'authentification, notamment une adoption accélérée de l'authentification multifacteur.\n- Elle est devenue un cas d'école déterminant pour la politique norvégienne d'**attribution politique publique** des opérations cyber commanditées par des États.\n\n## Pourquoi c'est important\n\nLa violation du Storting a montré que même les démocraties petites et bien dotées sont des cibles persistantes pour les services de renseignement étrangers cherchant à éclairer les délibérations politiques. La décision de la Norvège de **désigner publiquement la Russie** — et de l'étayer par une attribution formelle du PST — a marqué une évolution vers la dissuasion par la divulgation parmi les États nordiques. L'incident a aussi révélé comment des **politiques de mots de passe faibles et l'absence d'authentification multifacteur** sur un système de messagerie législatif peuvent livrer à un service de renseignement hostile les clés de la correspondance politique d'une nation.",
+      "timeline": [
+        {
+          "date": "2020-08-24",
+          "event": "Les attaquants forcent par force brute et accèdent à un nombre limité de comptes de messagerie appartenant à des représentants et employés du Storting."
+        },
+        {
+          "date": "2020-09-01",
+          "event": "Le Storting révèle publiquement que son système de messagerie a été compromis et que des données ont été extraites des comptes affectés."
+        },
+        {
+          "date": "2020-10-13",
+          "event": "La ministre norvégienne des Affaires étrangères Ine Eriksen Søreide attribue publiquement l'attaque à la Russie."
+        },
+        {
+          "date": "2020-12-08",
+          "event": "Le Service de sécurité de la police norvégienne (PST) conclut que l'opération a probablement été menée par APT28 (Fancy Bear), lié au GRU."
+        },
+        {
+          "date": "2021-03",
+          "event": "Le Storting est touché par une intrusion distincte exploitant les failles ProxyLogon de Microsoft Exchange, qu'il déclare sans lien avec la violation APT28 de 2020."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2020-09-01T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:03.683Z",
+  "updatedAt": "2026-11-30T20:59:03.614Z"
 }

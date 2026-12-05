@@ -1,140 +1,61 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2021-00087",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2021-00087",
   "state": "published",
-  "lang": "en",
-  "title": "AT&T data breach (2021)",
-  "summary": "A dataset dating to August 2021 — names, addresses, phone numbers, and encrypted SSNs and dates of birth — resurfaced in March 2024 and was leaked for free, with AT&T eventually confirming ~73 million current and former customers were affected.",
-  "dates": {
-    "disclosed": "2021-08-20",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2021-08-20T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:08.216Z"
+  "source": {
+    "key": "cb:at-t-2021-hibp",
+    "hash": "004cc2e9afb02342b4d7a35f6b359c9f08983ff70a938456778bc4b9859d83c1"
   },
-  "claim": null,
+  "disclosedOn": "2021-08-20",
   "classification": {
-    "vector": "unknown",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "unknown",
+    "impact": "data-theft",
     "responseStatus": "resolved"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 4.2,
-    "base": 4.2,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 3.8,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 2
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:V/PS:2/OB:L/OS:U/SB:N/SS:0/H:P-PRI2/AS:C/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "financial",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00792",
-    "name": "AT&T",
-    "slug": "at-and-t",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00173",
-      "name": "ShinyHunters",
-      "slug": "shinyhunters",
-      "externalIds": {
-        "misp": "d4fd0a30-15d4-4dfd-bf98-beff5fe34c33",
-        "mitre": "G1057",
-        "malpedia": "ShinyHunters"
-      }
-    }
+  "sectors": [
+    "information"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "data-breach",
+    "hibp",
+    "telecom",
+    "ssn-exposure",
+    "shinyhunters"
+  ],
+  "figures": {
     "recordsAffected": 73000000,
-    "peopleAffected": 73000000,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "peopleAffected": 73000000
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:V/PS:2/OB:L/OS:U/SB:N/SS:0/H:P-PRI2",
+  "victim": {
+    "name": "AT&T",
+    "hq": {
+      "lat": 32.7767,
+      "lng": -96.797,
+      "city": "Dallas, United States"
+    }
+  },
+  "actorNames": [
+    "ShinyHunters"
+  ],
+  "parties": [
     {
-      "date": "2021-08-20",
-      "event": "ShinyHunters advertises a trove of roughly 70 million AT&T records on RaidForums; AT&T says it finds no indication its systems were compromised."
+      "role": "victim",
+      "ref": "ORG-00792",
+      "name": "AT&T"
     },
     {
-      "date": "2024-03-17",
-      "event": "A threat actor re-releases the full dataset for free on a cybercrime forum, attributing it to the 2021 ShinyHunters breach."
-    },
-    {
-      "date": "2024-03-30",
-      "event": "AT&T publicly confirms the data is genuine and impacts roughly 73 million current and former account holders."
-    },
-    {
-      "date": "2024-03-30",
-      "event": "AT&T resets passcodes for affected active accounts and begins notifying impacted customers."
-    },
-    {
-      "date": "2024-04",
-      "event": "Have I Been Pwned indexes the dataset; decrypted SSNs and dates of birth are confirmed within the leaked files."
+      "role": "actor",
+      "ref": "ACT-00173",
+      "name": "ShinyHunters"
     }
   ],
+  "crosswalk": {
+    "hibp": "AllegedATT",
+    "cyberbreaches": "at-t-2021-hibp"
+  },
   "references": [
     "https://haveibeenpwned.com/PwnedWebsites#AT&T",
     "https://www.cnn.com/2024/03/30/tech/att-data-leak/index.html",
@@ -142,21 +63,61 @@
     "https://www.security.org/identity-theft/breach/att/",
     "https://haveibeenpwned.com/PwnedWebsites#AllegedATT"
   ],
-  "crosswalk": {
-    "hibp": "AllegedATT",
-    "cyberbreaches": "at-t-2021-hibp"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "AT&T data breach (2021)",
+      "summary": "A dataset dating to August 2021 — names, addresses, phone numbers, and encrypted SSNs and dates of birth — resurfaced in March 2024 and was leaked for free, with AT&T eventually confirming ~73 million current and former customers were affected.",
+      "timeline": [
+        {
+          "date": "2021-08-20",
+          "event": "ShinyHunters advertises a trove of roughly 70 million AT&T records on RaidForums; AT&T says it finds no indication its systems were compromised."
+        },
+        {
+          "date": "2024-03-17",
+          "event": "A threat actor re-releases the full dataset for free on a cybercrime forum, attributing it to the 2021 ShinyHunters breach."
+        },
+        {
+          "date": "2024-03-30",
+          "event": "AT&T publicly confirms the data is genuine and impacts roughly 73 million current and former account holders."
+        },
+        {
+          "date": "2024-03-30",
+          "event": "AT&T resets passcodes for affected active accounts and begins notifying impacted customers."
+        },
+        {
+          "date": "2024-04",
+          "event": "Have I Been Pwned indexes the dataset; decrypted SSNs and dates of birth are confirmed within the leaked files."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Fuite de données AT&T (2021)",
+      "summary": "Un jeu de données datant d'août 2021 — noms, adresses, numéros de téléphone, et numéros de sécurité sociale et dates de naissance chiffrés — a refait surface en mars 2024 et a été diffusé gratuitement, AT&T confirmant finalement que près de 73 millions de clients actuels et anciens étaient concernés.",
+      "timeline": [
+        {
+          "date": "2021-08-20",
+          "event": "ShinyHunters met en vente un lot d'environ 70 millions d'enregistrements AT&T sur RaidForums ; AT&T affirme ne trouver aucune indication d'une compromission de ses systèmes."
+        },
+        {
+          "date": "2024-03-17",
+          "event": "Un acteur malveillant rediffuse gratuitement l'intégralité du jeu de données sur un forum cybercriminel, l'attribuant à la fuite ShinyHunters de 2021."
+        },
+        {
+          "date": "2024-03-30",
+          "event": "AT&T confirme publiquement l'authenticité des données et indique que près de 73 millions de clients actuels et anciens sont concernés."
+        },
+        {
+          "date": "2024-03-30",
+          "event": "AT&T réinitialise les codes d'accès des comptes actifs concernés et commence à notifier les clients touchés."
+        },
+        {
+          "date": "2024-04",
+          "event": "Have I Been Pwned indexe le jeu de données ; des numéros de sécurité sociale et dates de naissance déchiffrés sont confirmés dans les fichiers divulgués."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2021-08-20T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:07.454Z",
+  "updatedAt": "2026-11-30T20:59:08.216Z"
 }

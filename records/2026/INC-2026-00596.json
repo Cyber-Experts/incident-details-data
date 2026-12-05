@@ -1,121 +1,51 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00596",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00596",
   "state": "published",
-  "lang": "en",
-  "title": "Mastra npm scope hijacked: 144 AI-framework packages backdoored (easy-day-js)",
-  "summary": "A hijacked contributor account was used to republish 144 packages in the popular @mastra AI-agent npm scope with a malicious typosquatted dependency, easy-day-js, that pulled down a cross-platform remote-access trojan and cryptocurrency stealer onto any developer machine or build system that installed them.",
-  "dates": {
-    "disclosed": "2026-06-17",
-    "occurred": "2026-06-16",
-    "confirmed": null,
-    "published": "2026-06-17T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:55.771Z"
+  "source": {
+    "key": "cb:mastra-npm-supply-chain-2026-06-17",
+    "hash": "68078e7475d7098b10c200afbf969e192d997d213b98a9737cf246407540dc57"
   },
-  "claim": null,
+  "disclosedOn": "2026-06-17",
+  "occurredOn": "2026-06-16",
   "classification": {
-    "vector": "supply-chain",
-    "impact": "unknown",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "vector": "supply-chain",
     "responseStatus": "contained"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.3,
-    "base": 1.4,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 1.4,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "SEC",
-        "severity": 2
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:L/OS:2/SB:N/SS:0/H:O-SEC2/AS:R/AC:U"
-  },
-  "harm": {
-    "data": null,
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "supply-chain",
+    "npm",
+    "typosquatting",
+    "ai",
+    "mastra",
+    "remote-access-trojan",
+    "crypto-stealer"
+  ],
+  "rated": "PB:U/PS:U/OB:L/OS:2/SB:N/SS:0/H:O-SEC2",
   "victim": {
-    "id": "ORG-03331",
     "name": "Mastra",
-    "slug": "mastra",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 37.7749,
+      "lng": -122.4194,
+      "city": "San Francisco, United States"
+    }
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "parties": [
     {
-      "date": "2026-06-16",
-      "event": "An npm account named 'sergey2016' publishes 'easy-day-js' — a typosquat of the legitimate dayjs date library — at around 07:05 UTC as a clean, fully functional copy."
-    },
-    {
-      "date": "2026-06-17",
-      "event": "At about 01:01 UTC the attacker pushes a malicious update to easy-day-js, then between roughly 01:12 and 02:39 UTC uses the hijacked '@mastra' contributor account 'ehindero' to automatically republish 142 packages across the scope, each with easy-day-js injected as a dependency."
-    },
-    {
-      "date": "2026-06-17",
-      "event": "Security vendors and GitHub disclose the compromise; affected versions are pulled and developers are advised to roll back to pre-incident releases and rotate all credentials."
+      "role": "victim",
+      "ref": "ORG-03331",
+      "name": "Mastra"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "mastra-npm-supply-chain-2026-06-17"
+  },
   "references": [
     "https://orca.security/resources/blog/mastra-npm-supply-chain-attack/",
     "https://thehackernews.com/2026/06/144-mastra-npm-packages-compromised-via.html",
@@ -124,18 +54,47 @@
     "https://cloudsmith.com/blog/inside-the-mastra-npm-supply-chain-attack",
     "https://www.scworld.com/brief/mastra-npm-packages-compromised-in-easy-day-js-supply-chain-attack"
   ],
-  "crosswalk": {
-    "cyberbreaches": "mastra-npm-supply-chain-2026-06-17"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Mastra npm scope hijacked: 144 AI-framework packages backdoored (easy-day-js)",
+      "summary": "A hijacked contributor account was used to republish 144 packages in the popular @mastra AI-agent npm scope with a malicious typosquatted dependency, easy-day-js, that pulled down a cross-platform remote-access trojan and cryptocurrency stealer onto any developer machine or build system that installed them.",
+      "body": "On **17 June 2026**, the **@mastra npm scope** — the package namespace of **Mastra**, a widely used open-source TypeScript framework for building AI agents and AI-powered applications maintained by San Francisco startup Kepler Software (founded by the team behind Gatsby) — was hijacked in a software supply-chain attack tracked as **easy-day-js**. An attacker used a forgotten, still-privileged contributor account to republish **144 packages** under the scope, each carrying a single malicious dependency that delivered a remote-access trojan and cryptocurrency stealer to anyone who installed them.\n\n## How it happened\n\nThe campaign hinged on two things: a **typosquatted package** and a **dormant account with publishing rights**. On 16 June 2026, an npm user called **sergey2016** published **easy-day-js**, a near-copy of the popular `dayjs` library, as clean code. Early on 17 June (around 01:01 UTC) that package was quietly updated with malicious logic. Minutes later, between roughly **01:12 and 02:39 UTC**, the attacker abused a hijacked **@mastra** contributor account (**ehindero**) whose publishing access to the scope had never been revoked, running an **automated 88-minute campaign** that republished **142 packages** across the namespace — each with `easy-day-js` added to its dependency list.\n\n## The payload\n\nPulling in `easy-day-js` triggered the download and execution of a **cross-platform remote-access trojan** with **cryptocurrency-stealing** functionality. Because the malicious dependency rode inside trusted `@mastra/*` packages — which together see **more than 1.1 million weekly downloads** — any **developer workstation, CI runner, or build system** that installed an affected version after 16 June 2026 should be treated as potentially compromised.\n\n## Why it matters\n\nThe incident is a textbook supply-chain failure: a **single over-privileged, forgotten contributor account** was enough to weaponise an entire popular namespace, and a **typosquatted transitive dependency** hid the payload in plain sight. Responders and GitHub urged developers to **roll back to pre-incident package versions** and **rotate every secret** that may have been exposed on affected machines — npm and GitHub tokens, cloud-provider keys, LLM API keys, CI/CD secrets, SSH keys, and database credentials — and to move any cryptocurrency funds to fresh wallets generated on clean devices. It is also a pointed reminder that the booming AI-tooling ecosystem is now squarely in the sights of supply-chain attackers.",
+      "timeline": [
+        {
+          "date": "2026-06-16",
+          "event": "An npm account named 'sergey2016' publishes 'easy-day-js' — a typosquat of the legitimate dayjs date library — at around 07:05 UTC as a clean, fully functional copy."
+        },
+        {
+          "date": "2026-06-17",
+          "event": "At about 01:01 UTC the attacker pushes a malicious update to easy-day-js, then between roughly 01:12 and 02:39 UTC uses the hijacked '@mastra' contributor account 'ehindero' to automatically republish 142 packages across the scope, each with easy-day-js injected as a dependency."
+        },
+        {
+          "date": "2026-06-17",
+          "event": "Security vendors and GitHub disclose the compromise; affected versions are pulled and developers are advised to roll back to pre-incident releases and rotate all credentials."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Détournement du scope npm Mastra : 144 paquets du framework d'IA piégés (easy-day-js)",
+      "summary": "Un compte de contributeur détourné a servi à republier 144 paquets du populaire scope npm @mastra (agents d'IA) avec une dépendance malveillante typosquattée, easy-day-js, qui téléchargeait un cheval de Troie d'accès à distance multiplateforme et un voleur de cryptomonnaies sur toute machine de développeur ou système de build qui les installait.",
+      "body": "Le **17 juin 2026**, le **scope npm @mastra** — l'espace de noms de paquets de **Mastra**, un framework open source TypeScript très utilisé pour construire des agents d'IA et des applications dopées à l'IA, maintenu par la startup san-franciscaine Kepler Software (fondée par l'équipe à l'origine de Gatsby) — a été détourné lors d'une attaque sur la chaîne d'approvisionnement logicielle suivie sous le nom **easy-day-js**. Un attaquant a utilisé un compte de contributeur oublié mais toujours privilégié pour republier **144 paquets** du scope, chacun embarquant une unique dépendance malveillante qui livrait un cheval de Troie d'accès à distance et un voleur de cryptomonnaies à quiconque les installait.\n\n## Déroulement\n\nLa campagne reposait sur deux éléments : un **paquet typosquatté** et un **compte dormant disposant de droits de publication**. Le 16 juin 2026, un utilisateur npm nommé **sergey2016** a publié **easy-day-js**, une quasi-copie de la populaire bibliothèque `dayjs`, sous forme de code propre. Tôt le 17 juin (vers 01:01 UTC), ce paquet a été discrètement mis à jour avec une logique malveillante. Quelques minutes plus tard, entre environ **01:12 et 02:39 UTC**, l'attaquant a détourné un compte de contributeur **@mastra** (**ehindero**) dont l'accès en publication au scope n'avait jamais été révoqué, lançant une **campagne automatisée de 88 minutes** qui a republié **142 paquets** de l'espace de noms — chacun avec `easy-day-js` ajouté à sa liste de dépendances.\n\n## La charge utile\n\nL'installation d'`easy-day-js` déclenchait le téléchargement et l'exécution d'un **cheval de Troie d'accès à distance multiplateforme** doté d'une fonction de **vol de cryptomonnaies**. Parce que la dépendance malveillante circulait à l'intérieur de paquets `@mastra/*` de confiance — qui totalisent **plus de 1,1 million de téléchargements hebdomadaires** — tout **poste de développeur, exécuteur de CI ou système de build** ayant installé une version concernée après le 16 juin 2026 doit être considéré comme potentiellement compromis.\n\n## Pourquoi c'est important\n\nL'incident est un cas d'école de défaillance de la chaîne d'approvisionnement : un **unique compte de contributeur oublié et surprivilégié** a suffi à militariser tout un espace de noms populaire, et une **dépendance transitive typosquattée** a dissimulé la charge utile au grand jour. Les intervenants et GitHub ont exhorté les développeurs à **revenir aux versions antérieures à l'incident** et à **renouveler tous les secrets** susceptibles d'avoir été exposés sur les machines concernées — jetons npm et GitHub, clés de fournisseurs cloud, clés d'API de LLM, secrets de CI/CD, clés SSH et identifiants de bases de données — et à transférer tous les fonds en cryptomonnaie vers de nouveaux portefeuilles générés sur des appareils sains. C'est aussi un rappel cinglant que l'écosystème florissant de l'outillage d'IA est désormais clairement dans la ligne de mire des attaquants de la chaîne d'approvisionnement.",
+      "timeline": [
+        {
+          "date": "2026-06-16",
+          "event": "Un compte npm nommé « sergey2016 » publie « easy-day-js » — un typosquat de la bibliothèque de dates légitime dayjs — vers 07:05 UTC, sous la forme d'une copie propre et pleinement fonctionnelle."
+        },
+        {
+          "date": "2026-06-17",
+          "event": "Vers 01:01 UTC, l'attaquant pousse une mise à jour malveillante d'easy-day-js, puis entre environ 01:12 et 02:39 UTC utilise le compte de contributeur détourné « ehindero » du scope @mastra pour republier automatiquement 142 paquets, chacun avec easy-day-js injecté comme dépendance."
+        },
+        {
+          "date": "2026-06-17",
+          "event": "Des éditeurs de sécurité et GitHub révèlent la compromission ; les versions concernées sont retirées et il est conseillé aux développeurs de revenir aux versions antérieures à l'incident et de renouveler tous leurs identifiants."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-06-17T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:20.790Z",
+  "updatedAt": "2026-11-30T21:00:55.771Z"
 }

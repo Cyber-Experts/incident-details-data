@@ -1,167 +1,72 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2023-07113",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2023-07113",
   "state": "published",
-  "lang": "en",
-  "title": "comdirect: account-switching customers' data taken at service provider Majorel",
-  "summary": "Commerzbank said only its comdirect brand was affected by the data leak at Majorel, the provider of the Kontowechsel24 account-switching portal breached through MOVEit Transfer; Commerzbank-brand customers were not affected. Press reports say the names and IBANs of customers who used the account-switching service were taken. No number of affected customers was given.",
-  "dates": {
-    "disclosed": "2023-07-11",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2026-12-02T18:45:49.566Z",
-    "updated": "2026-12-02T18:45:49.566Z"
+  "indexable": true,
+  "source": {
+    "key": "id:2023-07-11-comdirect",
+    "hash": "be8d032200c6ce6552cd04d8502b7b7e15194a5ae2453334885c89b7082c3011"
   },
-  "claim": null,
+  "eventKey": "moveit-2023",
+  "disclosedOn": "2023-07-11",
   "classification": {
-    "vector": "supply-chain",
+    "confidence": "confirmed",
     "impact": "data-theft",
+    "vector": "supply-chain",
     "motive": "financial",
+    "actorType": "criminal",
     "causes": [
       "ICE-401"
-    ],
-    "confidence": "confirmed",
-    "actorType": "criminal",
-    "responseStatus": "unknown"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.9,
-    "base": 1.9,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 1.4,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 2
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "O",
-      "SP": "C"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:2/OB:L/OS:U/SB:U/SS:U/H:P-PRI2/AS:C/AC:O/SP:C"
-  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "DE"
+  ],
   "harm": {
     "data": "stolen",
-    "sensitivity": "financial",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
+    "sensitivity": "financial"
   },
   "victim": {
-    "id": "ORG-48238",
-    "name": "comdirect",
-    "slug": "comdirect",
-    "sectors": [
-      "finance"
-    ],
-    "naics": [
-      "52"
-    ],
-    "countries": [
-      "DE"
-    ],
-    "sameEvent": [
-      "INC-2023-00039",
-      "INC-2023-07092",
-      "INC-2023-07093",
-      "INC-2023-07094",
-      "INC-2023-07095",
-      "INC-2023-07096",
-      "INC-2023-07097",
-      "INC-2023-07098",
-      "INC-2023-07099",
-      "INC-2023-07100",
-      "INC-2023-07101",
-      "INC-2023-07102",
-      "INC-2023-07103",
-      "INC-2023-07104",
-      "INC-2023-07105",
-      "INC-2023-07106",
-      "INC-2023-07107",
-      "INC-2023-07108",
-      "INC-2023-07109",
-      "INC-2023-07110",
-      "INC-2023-07111",
-      "INC-2023-07112",
-      "INC-2023-07114",
-      "INC-2023-07115",
-      "INC-2023-07116",
-      "INC-2023-07117",
-      "INC-2023-07118"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "name": "comdirect"
   },
-  "actors": [
+  "actorNames": [
+    "Clop"
+  ],
+  "parties": [
     {
-      "id": "ACT-00070",
-      "name": "Clop",
-      "slug": "clop",
-      "aliases": [
-        "Cl0p"
-      ]
+      "role": "victim",
+      "ref": "ORG-48238",
+      "name": "comdirect"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00070",
+      "name": "Clop"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/moveit-transfer",
+      "name": "MOVEit Transfer"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-48235",
+      "name": "Majorel"
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [
+  "links": [
     {
-      "name": "MOVEit Transfer",
-      "slug": "moveit-transfer"
+      "type": "downstream-of",
+      "to": "INC-2023-00039",
+      "source": "https://www.t-online.de/digital/aktuelles/id_100206476/hackerangriff-auf-banken-daten-von-tausenden-bankkunden-betroffen.html",
+      "createdAt": "2026-12-02T18:45:49.570Z"
     }
   ],
-  "campaigns": [],
-  "thirdParties": [
+  "cves": [
     {
-      "id": "ORG-48235",
-      "name": "Majorel",
-      "slug": "majorel"
-    }
-  ],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [
-      "INC-2023-00039"
-    ],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [
-    "CVE-2023-34362"
-  ],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2023-07-11",
-      "event": "Commerzbank confirms that comdirect customers are affected by the Majorel leak."
+      "id": "CVE-2023-34362"
     }
   ],
   "references": [
@@ -169,18 +74,29 @@
     "https://www.bleepingcomputer.com/news/security/deutsche-bank-confirms-provider-breach-exposed-customer-data/",
     "https://www.giga.de/news/gefahr-fuer-mehr-kunden-als-gedacht-deutsche-bank-und-ing-betroffen/"
   ],
-  "crosswalk": {},
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "comdirect: account-switching customers' data taken at service provider Majorel",
+      "summary": "Commerzbank said only its comdirect brand was affected by the data leak at Majorel, the provider of the Kontowechsel24 account-switching portal breached through MOVEit Transfer; Commerzbank-brand customers were not affected. Press reports say the names and IBANs of customers who used the account-switching service were taken. No number of affected customers was given.",
+      "timeline": [
+        {
+          "date": "2023-07-11",
+          "event": "Commerzbank confirms that comdirect customers are affected by the Majorel leak."
+        }
+      ]
+    },
+    "fr": {
+      "title": "comdirect : des données de clients du service de changement de compte dérobées chez le prestataire Majorel",
+      "summary": "Commerzbank a indiqué que seule sa marque comdirect était touchée par la fuite de données chez Majorel, prestataire du portail de changement de compte Kontowechsel24 compromis via MOVEit Transfer ; les clients de la marque Commerzbank ne sont pas concernés. Selon la presse, les noms et IBAN de clients ayant utilisé ce service ont été dérobés. Aucun nombre de clients touchés n’a été communiqué.",
+      "timeline": [
+        {
+          "date": "2023-07-11",
+          "event": "Commerzbank confirme que des clients de comdirect sont touchés par la fuite chez Majorel."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-12-02T18:45:49.566Z",
+  "createdAt": "2026-12-02T18:45:49.566Z",
+  "updatedAt": "2026-12-02T18:45:49.566Z"
 }

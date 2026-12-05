@@ -1,135 +1,60 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2022-00018",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2022-00018",
   "state": "published",
-  "lang": "en",
-  "title": "Rompetrol Hive ransomware attack",
-  "summary": "The Hive ransomware gang hit Rompetrol, operator of Romania's largest oil refinery Petromidia, demanding a $2 million ransom and knocking out the Fill&Go payment service and corporate websites while refinery operations continued.",
-  "dates": {
-    "disclosed": "2022-03-06",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2022-03-06T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:10.273Z"
+  "source": {
+    "key": "cb:rompetrol-2022",
+    "hash": "4c6862a1c7a96f91ad5487777fbc0fb6ff7224b0d8453ae26f93aefc7ad1b20b"
   },
-  "claim": null,
+  "disclosedOn": "2022-03-06",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "criminal",
-    "responseStatus": "resolved"
+    "responseStatus": "resolved",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.1,
-    "base": 1.2,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:1/OB:L/OS:U/SB:U/SS:U/H:P-PRI1/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
+  "sectors": [
+    "utilities"
+  ],
+  "countries": [
+    "RO"
+  ],
+  "tags": [
+    "ransomware",
+    "hive",
+    "energy",
+    "critical-infrastructure",
+    "romania"
+  ],
+  "figures": {
+    "ransomDemandedUsd": 2000000
   },
   "victim": {
-    "id": "ORG-00843",
     "name": "Rompetrol",
-    "slug": "rompetrol",
-    "sectors": [
-      "utilities"
-    ],
-    "naics": [
-      "22"
-    ],
-    "countries": [
-      "RO"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 44.3186,
+      "lng": 28.6383,
+      "city": "Navodari"
+    }
   },
-  "actors": [
+  "actorNames": [
+    "Hive"
+  ],
+  "parties": [
     {
-      "id": "ACT-00129",
-      "name": "Hive",
-      "slug": "hive"
+      "role": "victim",
+      "ref": "ORG-00843",
+      "name": "Rompetrol"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00129",
+      "name": "Hive"
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "rompetrol-2022"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": 2000000,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2022-03-06",
-      "event": "Around 21:00 local time, Rompetrol detects a cyberattack affecting most of its IT services."
-    },
-    {
-      "date": "2022-03-07",
-      "event": "The company confirms a 'complex cyberattack' and temporarily suspends its websites and the Fill&Go fuel-payment service."
-    },
-    {
-      "date": "2022-03-07",
-      "event": "The Hive ransomware gang is identified as responsible, demanding $2 million for a decryptor and to prevent a data leak."
-    },
-    {
-      "date": "2022-03-08",
-      "event": "Hive lists Rompetrol on its dark-web negotiation site, indicating data exfiltration; the Petromidia refinery keeps operating."
-    },
-    {
-      "date": "2022-03-14",
-      "event": "Rompetrol progressively restores IT services; gas stations had continued operating on cash and card payments throughout."
-    }
-  ],
   "references": [
     "https://www.bleepingcomputer.com/news/security/rompetrol-gas-station-network-hit-by-hive-ransomware/",
     "https://therecord.media/hive-ransomware-gang-targets-romanian-oil-firm-in-its-latest-cyberattack",
@@ -137,21 +62,63 @@
     "https://cybernews.com/news/romanian-gas-giant-hacked-and-held-to-ransom/",
     "https://heimdalsecurity.com/blog/hive-ransomware-gang-impacts-rompetrol-gas-station-network/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "rompetrol-2022"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "Rompetrol Hive ransomware attack",
+      "summary": "The Hive ransomware gang hit Rompetrol, operator of Romania's largest oil refinery Petromidia, demanding a $2 million ransom and knocking out the Fill&Go payment service and corporate websites while refinery operations continued.",
+      "body": "On the evening of **6 March 2022**, **Rompetrol** — the Romanian arm of Kazakh state oil major **KMG International** and operator of **Petromidia Navodari**, Romania's largest oil refinery — was hit by a ransomware attack. The **Hive** ransomware gang claimed responsibility and demanded a **$2 million** ransom, in one of the most significant strikes against Romanian critical energy infrastructure.\n\n## What happened\n\nThe attack was detected around **21:00 local time** and quickly knocked out **most of Rompetrol's IT services**. The company's corporate websites (both KMG and Rompetrol) went offline, and the **Fill&Go** automated fuel-payment service — used by both fleet customers and individual drivers at filling stations — became unavailable.\n\nRompetrol publicly described the incident as a **\"complex cyberattack.\"** Investigators identified the **Hive** ransomware-as-a-service operation, which demanded **$2 million** in exchange for a decryptor and a promise not to publish stolen data. Hive subsequently **listed the Rompetrol.org domain on its dark-web negotiation portal**, indicating that data exfiltration had occurred before encryption.\n\n## Impact\n\n- **IT and digital services** were widely disrupted: websites, the Fill&Go service, and internal systems.\n- **Gas stations continued operating** throughout, accepting cash and card payments manually.\n- The attackers reportedly reached the internal IT network of the **Petromidia refinery**, but **refinery production continued** — the company stated operations were not affected.\n- Petromidia processes more than **five million tonnes** of crude annually, supplying a large share of Romania's fuel.\n\n## Response\n\nRompetrol isolated affected systems and worked to restore services over the following days while declining to confirm whether any ransom was paid; there is no public evidence of payment. The separation between **IT (business systems)** and **OT (refinery process control)** was the decisive factor that kept the refinery running even as corporate IT was crippled — a key resilience lesson for energy operators.\n\n## Why it matters\n\nThe Rompetrol attack is a landmark **national energy-sector** case for two reasons. First, it demonstrated that **ransomware can reach the heart of critical fuel infrastructure** while still being contained to business IT if OT segmentation holds. Second, coming weeks after Russia's invasion of Ukraine, it sharpened concern across South-East Europe about the exposure of **energy operators** to financially-motivated and potentially state-adjacent threat groups. Hive itself was later dismantled in a January 2023 FBI-led international operation, but the Rompetrol case remains a reference point for protecting refineries and fuel-distribution networks against extortion.",
+      "timeline": [
+        {
+          "date": "2022-03-06",
+          "event": "Around 21:00 local time, Rompetrol detects a cyberattack affecting most of its IT services."
+        },
+        {
+          "date": "2022-03-07",
+          "event": "The company confirms a 'complex cyberattack' and temporarily suspends its websites and the Fill&Go fuel-payment service."
+        },
+        {
+          "date": "2022-03-07",
+          "event": "The Hive ransomware gang is identified as responsible, demanding $2 million for a decryptor and to prevent a data leak."
+        },
+        {
+          "date": "2022-03-08",
+          "event": "Hive lists Rompetrol on its dark-web negotiation site, indicating data exfiltration; the Petromidia refinery keeps operating."
+        },
+        {
+          "date": "2022-03-14",
+          "event": "Rompetrol progressively restores IT services; gas stations had continued operating on cash and card payments throughout."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel Hive contre Rompetrol",
+      "summary": "Le gang de rançongiciels Hive a frappé Rompetrol, exploitant de la plus grande raffinerie de Roumanie Petromidia, exigeant une rançon de 2 millions de dollars et paralysant le service de paiement Fill&Go et les sites web, tandis que la raffinerie poursuivait sa production.",
+      "body": "Le soir du **6 mars 2022**, **Rompetrol** — la filiale roumaine du grand pétrolier d'État kazakh **KMG International** et exploitant de **Petromidia Navodari**, la plus grande raffinerie de Roumanie — a été frappée par une attaque par rançongiciel. Le gang **Hive** a revendiqué l'attaque et exigé une rançon de **2 millions de dollars**, dans l'une des frappes les plus marquantes contre l'infrastructure énergétique critique roumaine.\n\n## Ce qui s'est passé\n\nL'attaque a été détectée vers **21h00 heure locale** et a rapidement mis hors service **la plupart des services informatiques de Rompetrol**. Les sites web de l'entreprise (KMG et Rompetrol) sont devenus inaccessibles, et le service automatisé de paiement de carburant **Fill&Go** — utilisé par les flottes comme par les particuliers dans les stations-service — est devenu indisponible.\n\nRompetrol a publiquement qualifié l'incident de **« cyberattaque complexe »**. Les enquêteurs ont identifié l'opération de rançongiciel-as-a-service **Hive**, qui a exigé **2 millions de dollars** en échange d'un déchiffreur et de la promesse de ne pas publier les données volées. Hive a ensuite **inscrit le domaine Rompetrol.org sur son portail de négociation du dark web**, indiquant qu'une exfiltration de données avait eu lieu avant le chiffrement.\n\n## Impact\n\n- Les **services informatiques et numériques** ont été largement perturbés : sites web, service Fill&Go et systèmes internes.\n- Les **stations-service ont continué de fonctionner** tout du long, acceptant manuellement les paiements en espèces et par carte.\n- Les attaquants auraient atteint le réseau informatique interne de la **raffinerie de Petromidia**, mais la **production de la raffinerie s'est poursuivie** — l'entreprise a déclaré que les opérations n'avaient pas été affectées.\n- Petromidia traite plus de **cinq millions de tonnes** de brut par an, fournissant une part importante du carburant roumain.\n\n## Réponse\n\nRompetrol a isolé les systèmes touchés et a travaillé à restaurer les services dans les jours suivants, sans confirmer si une rançon avait été payée ; aucune preuve publique de paiement n'existe. La séparation entre **l'informatique de gestion (IT)** et **les systèmes de contrôle des procédés de la raffinerie (OT)** a été le facteur décisif qui a permis à la raffinerie de continuer à fonctionner alors même que l'informatique d'entreprise était paralysée — une leçon de résilience majeure pour les exploitants énergétiques.\n\n## Pourquoi c'est important\n\nL'attaque de Rompetrol est un cas emblématique du **secteur énergétique national** pour deux raisons. D'abord, elle a démontré qu'un **rançongiciel peut atteindre le cœur d'une infrastructure de carburant critique** tout en restant confiné à l'informatique de gestion si la segmentation OT tient. Ensuite, survenant quelques semaines après l'invasion russe de l'Ukraine, elle a aiguisé l'inquiétude dans toute l'Europe du Sud-Est quant à l'exposition des **exploitants énergétiques** à des groupes motivés par l'argent et potentiellement proches d'États. Hive a lui-même été démantelé en janvier 2023 lors d'une opération internationale menée par le FBI, mais le cas Rompetrol reste une référence pour la protection des raffineries et des réseaux de distribution de carburant contre l'extorsion.",
+      "timeline": [
+        {
+          "date": "2022-03-06",
+          "event": "Vers 21h00 heure locale, Rompetrol détecte une cyberattaque affectant la plupart de ses services informatiques."
+        },
+        {
+          "date": "2022-03-07",
+          "event": "L'entreprise confirme une « cyberattaque complexe » et suspend temporairement ses sites web et le service de paiement de carburant Fill&Go."
+        },
+        {
+          "date": "2022-03-07",
+          "event": "Le gang de rançongiciels Hive est identifié comme responsable, exigeant 2 millions de dollars pour un déchiffreur et pour éviter une fuite de données."
+        },
+        {
+          "date": "2022-03-08",
+          "event": "Hive inscrit Rompetrol sur son site de négociation du dark web, signe d'une exfiltration de données ; la raffinerie de Petromidia continue de fonctionner."
+        },
+        {
+          "date": "2022-03-14",
+          "event": "Rompetrol restaure progressivement ses services informatiques ; les stations-service avaient continué de fonctionner en espèces et par carte tout au long de l'incident."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2022-03-06T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:08.569Z",
+  "updatedAt": "2026-11-30T20:59:10.273Z"
 }

@@ -1,172 +1,65 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00265",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00265",
   "state": "published",
-  "lang": "en",
-  "title": "LA Metro (LACMTA) Iran-linked breach (2026)",
-  "summary": "Iran-linked hackers breached Los Angeles' transit agency LA Metro in March 2026, stealing at least 700 GB of internal data and disrupting passenger-information and TAP fare systems.",
-  "dates": {
-    "disclosed": "2026-03-16",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2026-03-16T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:43.809Z"
+  "source": {
+    "key": "cb:la-metro-lacmta-2026-03-16",
+    "hash": "6ac6e0791e57628742927bae6b8662ed80439780444fb1fc175b35d2764f61ea"
   },
-  "claim": null,
+  "disclosedOn": "2026-03-16",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "data-theft",
     "motive": "espionage",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "state",
-    "responseStatus": "contained"
+    "responseStatus": "contained",
+    "actorType": "state"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 3.5,
-    "base": 3.9,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 2.1,
-      "society": 1.8
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "FUN",
-        "severity": 1
-      },
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 3
-      },
-      {
-        "party": "organisations",
-        "kind": "PRI",
-        "severity": 1
-      },
-      {
-        "party": "society",
-        "kind": "FUN",
-        "severity": 2
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:1/OB:L/OS:3/SB:L/SS:2/H:P-FUN1+O-FUN3+O-PRI1+S-FUN2/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": "internal",
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "transportation",
+    "public-administration"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "espionage",
+    "transport",
+    "iran",
+    "black-shadow",
+    "critical-infrastructure"
+  ],
+  "rated": "PB:U/PS:1/OB:L/OS:3/SB:L/SS:2/H:P-FUN1+O-FUN3+O-PRI1+S-FUN2",
   "victim": {
-    "id": "ORG-03017",
     "name": "Los Angeles County Metropolitan Transportation Authority",
-    "slug": "los-angeles-county-metropolitan-transportation-authority",
-    "sectors": [
-      "transportation",
-      "public-administration"
-    ],
-    "naics": [
-      "48-49",
-      "92"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 34.0563,
+      "lng": -118.234,
+      "city": "Los Angeles, California"
+    }
   },
-  "actors": [
+  "actorNames": [
+    "Pink Sandstorm",
+    "Ababil of Minab"
+  ],
+  "parties": [
     {
-      "id": "ACT-00224",
-      "name": "Ababil of Minab",
-      "slug": "ababil-of-minab",
-      "externalIds": {
-        "misp": "74015ecc-3eaa-468b-9841-927773259f94",
-        "malpedia": "Ababil of Minab"
-      }
+      "role": "victim",
+      "ref": "ORG-03017",
+      "name": "Los Angeles County Metropolitan Transportation Authority"
     },
     {
-      "id": "ACT-00225",
-      "name": "Pink Sandstorm",
-      "slug": "pink-sandstorm",
-      "aliases": [
-        "AMERICIUM",
-        "BlackShadow",
-        "DEV-0022",
-        "Agrius",
-        "Agonizing Serpens",
-        "UNC2428",
-        "Black Shadow",
-        "SPECTRAL KITTEN"
-      ],
-      "externalIds": {
-        "misp": "0876c327-c82a-45f7-82fa-267c312ceb05",
-        "mitre": "G1030",
-        "malpedia": "Pink Sandstorm"
-      }
+      "role": "actor",
+      "ref": "ACT-00224",
+      "name": "Ababil of Minab"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00225",
+      "name": "Pink Sandstorm"
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "la-metro-lacmta-2026-03-16"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2026-03-16",
-      "event": "Intrusion at the LACMTA network is detected; parts of Los Angeles' public-transport systems are forced offline."
-    },
-    {
-      "date": "2026-03",
-      "event": "Customer-facing services — including real-time arrival displays and TAP card reloading — are disrupted, while trains and buses keep running. A persona calling itself 'Ababil of Minab' claims to have stolen and then deleted data."
-    },
-    {
-      "date": "2026-05-26",
-      "event": "Reporting links the breach to Iranian operators after at least 700 GB of stolen emails, backups, and internal files are found inadvertently exposed online."
-    },
-    {
-      "date": "2026-06-03",
-      "event": "Israeli security firm Gambit attributes the operation to Black Shadow — a group the Israel National Cyber Directorate ties to Iran's Ministry of Intelligence and Security — dismissing 'Ababil of Minab' as a front."
-    }
-  ],
   "references": [
     "https://techcrunch.com/2026/05/26/iranian-hackers-blamed-for-breach-of-los-angeles-transit-system-that-took-weeks-to-recover/",
     "https://www.nbcnews.com/tech/security/iranian-hackers-responsible-los-angeles-transit-system-breach-israeli-rcna346881",
@@ -175,20 +68,55 @@
     "https://industrialcyber.co/industrial-cyber-attacks/gambit-links-iran-linked-black-shadow-group-to-destructive-cyber-campaign-targeting-us-middle-east-organizations/",
     "https://thenextweb.com/news/iran-hackers-la-metro-breach-gambit-security"
   ],
-  "crosswalk": {
-    "cyberbreaches": "la-metro-lacmta-2026-03-16"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Espionage"
+  "texts": {
+    "en": {
+      "title": "LA Metro (LACMTA) Iran-linked breach (2026)",
+      "summary": "Iran-linked hackers breached Los Angeles' transit agency LA Metro in March 2026, stealing at least 700 GB of internal data and disrupting passenger-information and TAP fare systems.",
+      "body": "In mid-**March 2026**, the **Los Angeles County Metropolitan Transportation Authority** (LA Metro) — the public agency that operates rail and bus service across Los Angeles County — was hit by an intrusion that forced parts of its network offline and took weeks to fully recover. A pro-Iran persona calling itself \"Ababil of Minab\" claimed responsibility, asserting it had stolen and then deleted data from the agency's systems. Israeli researchers have since tied the operation to Iran's Ministry of Intelligence and Security.\n\n## What happened\n\nThe breach disrupted several customer-facing systems, including real-time arrival information displays and TAP card reloading, although trains and buses continued operating normally throughout. Researchers later reported that the attackers reached operational displays inside the agency's environment, and that at least **700 GB** of emails, backups, and internal files were exfiltrated — material that was subsequently found inadvertently exposed online.\n\nIn late May and early June 2026, the Israeli cybersecurity firm **Gambit** published forensic analysis concluding that \"Ababil of Minab\" was unlikely to be a genuine standalone hacktivist crew. Instead, Gambit said infrastructure and tradecraft tied the intrusion to **Black Shadow**, a group the Israel National Cyber Directorate has attributed to Iran's **Ministry of Intelligence and Security (MOIS)**. Gambit linked the same actor to a broader campaign against transit and other organizations in the United States and the Middle East.\n\n## Why it matters\n\nThe incident underscores how pro-Iran operators have increasingly targeted U.S. critical infrastructure, blending hacktivist-style claims with state-directed activity. Los Angeles is a host city for the 2026 FIFA World Cup, raising the stakes for the resilience of its transit network. While trains and buses kept moving, the disruption to passenger-information and fare systems — combined with the exfiltration of hundreds of gigabytes of internal data — illustrates how a transit agency's back-office and customer-facing IT can be degraded without touching the trains themselves.",
+      "timeline": [
+        {
+          "date": "2026-03-16",
+          "event": "Intrusion at the LACMTA network is detected; parts of Los Angeles' public-transport systems are forced offline."
+        },
+        {
+          "date": "2026-03",
+          "event": "Customer-facing services — including real-time arrival displays and TAP card reloading — are disrupted, while trains and buses keep running. A persona calling itself 'Ababil of Minab' claims to have stolen and then deleted data."
+        },
+        {
+          "date": "2026-05-26",
+          "event": "Reporting links the breach to Iranian operators after at least 700 GB of stolen emails, backups, and internal files are found inadvertently exposed online."
+        },
+        {
+          "date": "2026-06-03",
+          "event": "Israeli security firm Gambit attributes the operation to Black Shadow — a group the Israel National Cyber Directorate ties to Iran's Ministry of Intelligence and Security — dismissing 'Ababil of Minab' as a front."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Cyberattaque liée à l'Iran contre LA Metro (LACMTA) (2026)",
+      "summary": "Des pirates liés à l'Iran ont compromis l'agence de transport LA Metro en mars 2026, dérobant au moins 700 Go de données internes et perturbant l'information voyageurs et la billettique TAP.",
+      "body": "À la mi-**mars 2026**, la **Los Angeles County Metropolitan Transportation Authority** (LA Metro) — l'agence publique qui exploite les services ferroviaires et de bus du comté de Los Angeles — a été victime d'une intrusion qui a mis une partie de son réseau hors ligne et dont la remise en état a pris plusieurs semaines. Une entité pro-iranienne se faisant appeler « Ababil of Minab » a revendiqué l'attaque, affirmant avoir volé puis supprimé des données des systèmes de l'agence. Des chercheurs israéliens ont depuis relié l'opération au ministère iranien du Renseignement et de la Sécurité.\n\n## Ce qui s'est passé\n\nLa compromission a perturbé plusieurs systèmes destinés aux usagers, dont l'affichage des horaires en temps réel et le rechargement des cartes TAP, même si trains et bus ont continué de fonctionner normalement. Les chercheurs ont indiqué par la suite que les attaquants avaient atteint des afficheurs opérationnels au sein de l'environnement de l'agence, et qu'au moins **700 Go** d'e-mails, de sauvegardes et de fichiers internes avaient été exfiltrés — des données ensuite retrouvées exposées en ligne par inadvertance.\n\nFin mai et début juin 2026, la société israélienne de cybersécurité **Gambit** a publié une analyse forensique concluant qu'« Ababil of Minab » n'était vraisemblablement pas un véritable collectif hacktiviste autonome. Gambit a estimé que l'infrastructure et les méthodes employées reliaient l'intrusion à **Black Shadow**, un groupe que la Direction nationale israélienne de la cybersécurité attribue au **ministère iranien du Renseignement et de la Sécurité (MOIS)**. Gambit a rattaché ce même acteur à une campagne plus large visant des réseaux de transport et d'autres organisations aux États-Unis et au Moyen-Orient.\n\n## Pourquoi c'est important\n\nL'incident illustre la manière dont des opérateurs pro-iraniens ciblent de plus en plus les infrastructures critiques américaines, mêlant des revendications de style hacktiviste à une activité dirigée par un État. Los Angeles est l'une des villes hôtes de la Coupe du monde de la FIFA 2026, ce qui renforce l'enjeu de résilience de son réseau de transport. Si trains et bus ont continué de rouler, la perturbation des systèmes d'information voyageurs et de billettique — conjuguée à l'exfiltration de centaines de gigaoctets de données internes — montre comment l'informatique de back-office et de relation usager d'une agence de transport peut être dégradée sans jamais toucher aux trains eux-mêmes.",
+      "timeline": [
+        {
+          "date": "2026-03-16",
+          "event": "L'intrusion dans le réseau de la LACMTA est détectée ; une partie des systèmes de transport public de Los Angeles est mise hors ligne."
+        },
+        {
+          "date": "2026-03",
+          "event": "Des services destinés aux voyageurs — dont l'affichage des horaires en temps réel et le rechargement des cartes TAP — sont perturbés, tandis que trains et bus continuent de circuler. Une entité se présentant comme « Ababil of Minab » affirme avoir volé puis supprimé des données."
+        },
+        {
+          "date": "2026-05-26",
+          "event": "Des articles relient la compromission à des opérateurs iraniens après la découverte en ligne d'au moins 700 Go d'e-mails, de sauvegardes et de fichiers internes exposés par inadvertance."
+        },
+        {
+          "date": "2026-06-03",
+          "event": "La société de sécurité israélienne Gambit attribue l'opération à Black Shadow — groupe que la Direction nationale israélienne de la cybersécurité relie au ministère iranien du Renseignement et de la Sécurité — qualifiant « Ababil of Minab » de façade."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-03-16T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:11.568Z",
+  "updatedAt": "2026-11-30T21:00:43.809Z"
 }

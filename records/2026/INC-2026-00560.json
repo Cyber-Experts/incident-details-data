@@ -1,177 +1,113 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00560",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00560",
   "state": "published",
-  "lang": "en",
-  "title": "Charter Communications (Spectrum) confirms breach after ShinyHunters vishing and extortion",
-  "summary": "U.S. cable and broadband provider Charter Communications confirmed a data breach after ShinyHunters threatened to leak customer records it said it exported from Charter's Salesforce environment following a voice-phishing attack on an employee's Microsoft Entra account.",
-  "dates": {
-    "disclosed": "2026-05-23",
-    "occurred": "2026-04-01",
-    "confirmed": null,
-    "published": "2026-05-26T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:54.254Z"
+  "source": {
+    "key": "cb:charter-communications-2026-05-26",
+    "hash": "647b8fa8c271c427a4a82f57e4c6057b479af43ba7029fa5bf2c5b211ec9b5e9"
   },
-  "claim": null,
+  "eventKey": "chain:rl-scattered-lapsus-hunters-salesforce",
+  "disclosedOn": "2026-05-23",
+  "occurredOn": "2026-04-01",
   "classification": {
-    "vector": "social-engineering",
+    "confidence": "confirmed",
     "impact": "data-theft",
-    "motive": "unknown",
+    "vector": "social-engineering",
+    "responseStatus": "contained",
     "causes": [
       "ICE-403"
-    ],
-    "confidence": "confirmed",
-    "actorType": "unknown",
-    "responseStatus": "contained"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 4.1,
-    "base": 4.1,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 3.2,
-      "organisations": 1.4,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 2
-      },
-      {
-        "party": "organisations",
-        "kind": "PRI",
-        "severity": 2
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "O",
-      "SP": "C"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:H/PS:2/OB:L/OS:2/SB:N/SS:0/H:P-PRI2+O-PRI2/AS:C/AC:O/SP:C"
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "vishing",
+    "salesforce",
+    "microsoft-entra",
+    "extortion",
+    "shinyhunters",
+    "spectrum"
+  ],
+  "figures": {
+    "recordsAffected": 4851517
   },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "rated": "PB:H/PS:2/OB:L/OS:2/SB:N/SS:0/H:P-PRI2+O-PRI2",
   "victim": {
-    "id": "ORG-03297",
-    "name": "Charter Communications",
-    "slug": "charter-communications",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "sameEvent": [
-      "INC-2025-01502",
-      "INC-2025-01520",
-      "INC-2025-01529",
-      "INC-2025-05891",
-      "INC-2026-00304",
-      "INC-2026-00358",
-      "INC-2026-00378",
-      "INC-2026-00407",
-      "INC-2026-00571",
-      "INC-2026-00654",
-      "INC-2026-00684"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "name": "Charter Communications"
   },
-  "actors": [
-    {
-      "id": "ACT-00173",
-      "name": "ShinyHunters",
-      "slug": "shinyhunters",
-      "externalIds": {
-        "misp": "d4fd0a30-15d4-4dfd-bf98-beff5fe34c33",
-        "mitre": "G1057",
-        "malpedia": "ShinyHunters"
-      }
-    }
+  "actorNames": [
+    "ShinyHunters"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [
+  "parties": [
     {
-      "id": "ORG-03660",
-      "name": "Salesforce",
-      "slug": "salesforce"
-    }
-  ],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [
-      "INC-2025-05891"
-    ],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": 4851517,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2026-04-01",
-      "event": "According to ShinyHunters, the group breaches Charter by voice-phishing an employee and taking over their Microsoft Entra account."
+      "role": "victim",
+      "ref": "ORG-03297",
+      "name": "Charter Communications"
     },
     {
-      "date": "2026-05-26",
-      "event": "Charter confirms the data breach after ShinyHunters threatens to leak the stolen data unless a ransom is paid."
+      "role": "actor",
+      "ref": "ACT-00173",
+      "name": "ShinyHunters"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-03660",
+      "name": "Salesforce",
+      "enriched": true
     }
   ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2025-05891",
+      "createdAt": "2026-12-01T13:51:22.286Z"
+    }
+  ],
+  "crosswalk": {
+    "cyberbreaches": "charter-communications-2026-05-26"
+  },
   "references": [
     "https://www.bleepingcomputer.com/news/security/charter-confirms-data-breach-after-shinyhunters-extortion-threat/",
     "https://www.privacyguides.org/news/2026/05/29/data-breach-roundup-may-22-28-2026/",
     "https://haveibeenpwned.com/PwnedWebsites#Charter",
     "https://charter.com"
   ],
-  "crosswalk": {
-    "cyberbreaches": "charter-communications-2026-05-26"
-  },
-  "veris": {
-    "action": [
-      "social"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Charter Communications (Spectrum) confirms breach after ShinyHunters vishing and extortion",
+      "summary": "U.S. cable and broadband provider Charter Communications confirmed a data breach after ShinyHunters threatened to leak customer records it said it exported from Charter's Salesforce environment following a voice-phishing attack on an employee's Microsoft Entra account.",
+      "body": "On **26 May 2026**, **Charter Communications**, the company behind the **Spectrum** cable, broadband and mobile brand, confirmed a data breach after the extortion group **ShinyHunters** threatened to publish stolen data unless it was paid.\n\n## What happened\n\nShinyHunters said it breached Charter on **1 April 2026** through a **voice-phishing (vishing)** call that compromised an employee's **Microsoft Entra** account. The group said it used that access to reach Charter's **Salesforce** instance and export large volumes of consumer and business customer records.\n\nThe group claimed around **40 million records**, including names, email and postal addresses, phone numbers, phone type, plan information, some customer proprietary network information (CPNI) and support ticket data. Charter disputed the most sensitive part of that claim, telling authorities that **no sensitive personal information or CPNI was exfiltrated**.\n\n## Scale\n\nWhen the data was leaked, Have I Been Pwned loaded **4,851,517 unique email addresses**, far fewer than the group's headline figure. The gap between the attacker's record count and the unique individuals behind it is a recurring feature of ShinyHunters leaks, which count raw CRM rows rather than people.\n\n## Why it matters\n\nThe Charter breach is part of the 2026 ShinyHunters campaign against SaaS customer databases, which relied on convincing phone calls to employees rather than software flaws. Once a single SSO identity was taken over, the attacker could pull customer data directly from a cloud CRM, bypassing the provider's core network defenses entirely.",
+      "timeline": [
+        {
+          "date": "2026-04-01",
+          "event": "According to ShinyHunters, the group breaches Charter by voice-phishing an employee and taking over their Microsoft Entra account."
+        },
+        {
+          "date": "2026-05-26",
+          "event": "Charter confirms the data breach after ShinyHunters threatens to leak the stolen data unless a ransom is paid."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Charter Communications (Spectrum) confirme une violation après un vishing et une extorsion de ShinyHunters",
+      "summary": "Le câblo-opérateur et fournisseur d'accès américain Charter Communications a confirmé une violation de données après que ShinyHunters a menacé de divulguer des fichiers clients qu'il disait avoir extraits de l'environnement Salesforce de Charter, à la suite d'un hameçonnage vocal visant le compte Microsoft Entra d'un employé.",
+      "body": "Le **26 mai 2026**, **Charter Communications**, l'entreprise derrière la marque de télévision par câble, d'internet et de téléphonie mobile **Spectrum**, a confirmé une violation de données après que le groupe d'extorsion **ShinyHunters** a menacé de publier les données volées en l'absence de paiement.\n\n## Ce qui s'est passé\n\nShinyHunters affirme avoir pénétré chez Charter le **1er avril 2026** grâce à un appel d'**hameçonnage vocal (vishing)** qui a permis de compromettre le compte **Microsoft Entra** d'un employé. Le groupe dit s'être servi de cet accès pour atteindre l'instance **Salesforce** de Charter et en exporter de grands volumes de fiches clients, particuliers comme entreprises.\n\nLe groupe revendique environ **40 millions d'enregistrements**, comprenant noms, adresses électroniques et postales, numéros de téléphone, type de téléphone, informations d'abonnement, certaines données réseau propriétaires des clients (CPNI) et des tickets de support. Charter a contesté la partie la plus sensible de cette revendication, indiquant aux autorités qu'**aucune donnée personnelle sensible ni donnée CPNI n'avait été exfiltrée**.\n\n## Ampleur\n\nAprès la fuite, Have I Been Pwned a intégré **4 851 517 adresses e-mail uniques**, bien moins que le chiffre mis en avant par le groupe. L'écart entre le nombre d'enregistrements annoncé par l'attaquant et le nombre réel de personnes est une constante des fuites de ShinyHunters, qui comptent des lignes brutes de CRM plutôt que des individus.\n\n## Pourquoi c'est important\n\nLa violation de Charter s'inscrit dans la campagne menée en 2026 par ShinyHunters contre les bases clients hébergées en SaaS, qui reposait sur des appels convaincants passés aux employés plutôt que sur des failles logicielles. Une fois une seule identité SSO usurpée, l'attaquant pouvait extraire les données clients directement depuis un CRM cloud, en contournant entièrement les défenses du réseau principal de l'opérateur.",
+      "timeline": [
+        {
+          "date": "2026-04-01",
+          "event": "Selon ShinyHunters, le groupe pénètre chez Charter en piégeant un employé par hameçonnage vocal et en prenant le contrôle de son compte Microsoft Entra."
+        },
+        {
+          "date": "2026-05-26",
+          "event": "Charter confirme la violation de données après que ShinyHunters a menacé de divulguer les données volées faute de paiement d'une rançon."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-05-26T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:20.249Z",
+  "updatedAt": "2026-11-30T21:00:54.254Z"
 }

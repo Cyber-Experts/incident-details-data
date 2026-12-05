@@ -1,148 +1,94 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00774",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00774",
   "state": "published",
-  "lang": "en",
-  "title": "Zeabur to wind down after breach exposes 3.2 million environment-variable records",
-  "summary": "Developer platform Zeabur said an attacker reused leaked internal credentials to breach its shared cluster, exposing data for 321,810 accounts, and announced it would shut down by year's end.",
-  "dates": {
-    "disclosed": "2026-10-20",
-    "occurred": "2026-08-01",
-    "confirmed": null,
-    "published": "2026-10-20T12:00:00.000Z",
-    "updated": "2026-11-30T21:01:03.106Z"
+  "source": {
+    "key": "cb:zeabur-2026-10-20",
+    "hash": "7079a98dd20b57388475e6efe40759762be52bafa14d8e88449e0f63a5660f59"
   },
-  "claim": null,
+  "disclosedOn": "2026-10-20",
+  "occurredOn": "2026-08-01",
   "classification": {
-    "vector": "unknown",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "impact": "data-theft",
     "responseStatus": "contained"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 4.7,
-    "base": 5.2,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 3.2,
-      "organisations": 3,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 2
-      },
-      {
-        "party": "organisations",
-        "kind": "SEC",
-        "severity": 2
-      },
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 4
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:H/PS:2/OB:L/OS:4/SB:N/SS:0/H:P-PRI2+O-SEC2+O-FUN4/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "credentials",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-03505",
-    "name": "Zeabur",
-    "slug": "zeabur",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": 3200000,
-    "peopleAffected": 321810,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2026-08",
-      "event": "A first breach exploits a flaw in a customer's NextChat application; attackers move laterally and steal AWS credentials and production database data."
-    },
-    {
-      "date": "2026-10-14",
-      "event": "An attacker reuses leaked internal credentials to break into Zeabur's shared cluster across nine regions."
-    },
-    {
-      "date": "2026-10-20",
-      "event": "Zeabur discloses the second breach and announces it will shut the platform down by the end of 2026."
-    }
+  "sectors": [
+    "information"
   ],
-  "references": [
-    "https://www.bleepingcomputer.com/news/security/zeabur-shutting-down-after-second-security-breach-in-two-months/"
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "technology",
+    "data-breach",
+    "zeabur",
+    "cloud",
+    "paas",
+    "credential-theft",
+    "united-states"
+  ],
+  "figures": {
+    "recordsAffected": 3200000,
+    "peopleAffected": 321810
+  },
+  "rated": "PB:H/PS:2/OB:L/OS:4/SB:N/SS:0/H:P-PRI2+O-SEC2+O-FUN4",
+  "victim": {
+    "name": "Zeabur"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-03505",
+      "name": "Zeabur"
+    }
   ],
   "crosswalk": {
     "cyberbreaches": "zeabur-2026-10-20"
   },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "references": [
+    "https://www.bleepingcomputer.com/news/security/zeabur-shutting-down-after-second-security-breach-in-two-months/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Zeabur to wind down after breach exposes 3.2 million environment-variable records",
+      "summary": "Developer platform Zeabur said an attacker reused leaked internal credentials to breach its shared cluster, exposing data for 321,810 accounts, and announced it would shut down by year's end.",
+      "body": "On **20 October 2026**, **Zeabur** — a developer hosting platform that builds, deploys and runs applications connected from a GitHub repository, handling databases, HTTPS and infrastructure on a user's behalf — disclosed that an attacker had used **leaked internal credentials** to break into the shared cluster underpinning its service, and said it would wind the company down by the end of the year. It was the platform's second security breach in two months.\n\nZeabur said the attacker used stolen administrator credentials and cloud access keys to reach shared hosting infrastructure, some dedicated servers, and the production database, affecting shared clusters across **nine regions**. The intrusion exposed more than **3.2 million environment-variable records** and information for **321,810 accounts**. The company confirmed root sign-ins on **101 Google Cloud servers** by 92 distinct users, said the attackers had added SSH keys to 50 servers, and found that 16 customer disk copies had been attached to the intruders' own virtual machines.\n\n## How the attacker got in\n\nBy Zeabur's own account, the compromise was rooted in weak credential hygiene. The internal credentials were stored in plaintext and were likely obtained during an earlier breach in **August 2026**, when attackers exploited a flaw in a customer's NextChat application, moved through poorly isolated internal systems, and stole AWS credentials and production database access. Administrator credentials were not fully rotated after that incident, administrator portals remained reachable from the public internet, and the company acknowledged that \"the admin tokens had no expiry, had not been rotated since they were created in January 2024.\"\n\n## Shutdown and remediation\n\nRather than rebuild, Zeabur announced it would close. It said renewals would be disabled and running services on shared clusters paused on **1 December 2026**, and that all dedicated servers and shared clusters would expire and shut down by **31 December 2026**, with some additional time possible for data migration. The company urged users to rotate any exposed credentials, revoke active sessions, and rebuild servers that may have been compromised. Variables that customers had moved onto their own servers after the August incident were not exposed in the latest platform database breach, though any host the attackers reached could still leak them.",
+      "timeline": [
+        {
+          "date": "2026-08",
+          "event": "A first breach exploits a flaw in a customer's NextChat application; attackers move laterally and steal AWS credentials and production database data."
+        },
+        {
+          "date": "2026-10-14",
+          "event": "An attacker reuses leaked internal credentials to break into Zeabur's shared cluster across nine regions."
+        },
+        {
+          "date": "2026-10-20",
+          "event": "Zeabur discloses the second breach and announces it will shut the platform down by the end of 2026."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Zeabur cessera son activité après une fuite exposant 3,2 millions d'enregistrements de variables d'environnement",
+      "summary": "La plateforme pour développeurs Zeabur a subi une intrusion via des identifiants internes divulgués, exposant les données de 321 810 comptes, et a annoncé sa fermeture d'ici la fin 2026.",
+      "body": "Le **20 octobre 2026**, **Zeabur** — une plateforme d'hébergement pour développeurs qui compile, déploie et exécute des applications connectées depuis un dépôt GitHub, en prenant en charge les bases de données, le HTTPS et l'infrastructure pour le compte de l'utilisateur — a révélé qu'un attaquant avait utilisé des **identifiants internes divulgués** pour pénétrer dans le cluster partagé qui sous-tend son service, et a annoncé qu'elle cesserait son activité d'ici la fin de l'année. Il s'agissait de la deuxième intrusion subie par la plateforme en deux mois.\n\nZeabur a indiqué que l'attaquant avait utilisé des identifiants d'administrateur et des clés d'accès cloud dérobés pour atteindre l'infrastructure d'hébergement partagée, certains serveurs dédiés et la base de données de production, touchant des clusters partagés répartis sur **neuf régions**. L'intrusion a exposé plus de **3,2 millions d'enregistrements de variables d'environnement** et les informations de **321 810 comptes**. L'entreprise a confirmé des connexions root sur **101 serveurs Google Cloud** par 92 utilisateurs distincts, a précisé que les attaquants avaient ajouté des clés SSH à 50 serveurs, et a constaté que 16 copies de disques de clients avaient été rattachées aux machines virtuelles des intrus.\n\n## Comment l'attaquant est entré\n\nDe l'aveu même de Zeabur, la compromission tenait à une mauvaise hygiène des identifiants. Les identifiants internes étaient stockés en clair et avaient vraisemblablement été obtenus lors d'une intrusion antérieure, en **août 2026**, lorsque des attaquants avaient exploité une faille dans l'application NextChat d'un client, s'étaient déplacés à travers des systèmes internes mal cloisonnés et avaient dérobé des identifiants AWS ainsi qu'un accès à la base de production. Les identifiants d'administrateur n'avaient pas été entièrement renouvelés après cet incident, les portails d'administration restaient accessibles depuis l'internet public, et l'entreprise a reconnu que « les jetons d'administrateur n'avaient aucune expiration et n'avaient pas été renouvelés depuis leur création en janvier 2024 ».\n\n## Fermeture et remédiation\n\nPlutôt que de tout reconstruire, Zeabur a annoncé sa fermeture. L'entreprise a indiqué que les renouvellements seraient désactivés et les services actifs sur les clusters partagés suspendus le **1er décembre 2026**, et que tous les serveurs dédiés et clusters partagés expireraient et seraient arrêtés d'ici le **31 décembre 2026**, un délai supplémentaire restant possible pour la migration des données. L'entreprise a exhorté ses utilisateurs à renouveler tout identifiant exposé, à révoquer les sessions actives et à reconstruire les serveurs susceptibles d'avoir été compromis. Les variables que les clients avaient déplacées vers leurs propres serveurs après l'incident d'août n'ont pas été exposées lors de cette dernière fuite de la base de la plateforme, même si tout hôte atteint par les attaquants pouvait encore les divulguer.",
+      "timeline": [
+        {
+          "date": "2026-08",
+          "event": "Une première intrusion exploite une faille dans l'application NextChat d'un client ; les attaquants se déplacent latéralement et dérobent des identifiants AWS ainsi que des données de la base de production."
+        },
+        {
+          "date": "2026-10-14",
+          "event": "Un attaquant réutilise des identifiants internes divulgués pour pénétrer dans le cluster partagé de Zeabur, réparti sur neuf régions."
+        },
+        {
+          "date": "2026-10-20",
+          "event": "Zeabur divulgue la seconde intrusion et annonce la fermeture de la plateforme d'ici la fin 2026."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-10-20T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:25.172Z",
+  "updatedAt": "2026-11-30T21:01:03.106Z"
 }

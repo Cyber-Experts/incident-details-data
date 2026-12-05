@@ -1,164 +1,127 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2025-01545",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2025-01545",
   "state": "published",
-  "lang": "en",
-  "title": "Asahi Group Holdings Qilin ransomware (2025)",
-  "summary": "Qilin ransomware operators encrypted servers across Asahi's Japanese data centres, halting ordering, shipment, and production at 30 factories, leaking 27 GB of internal data, and exposing personal information of approximately 1.5 million customers, employees, and contacts.",
-  "dates": {
-    "disclosed": "2025-09-29",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2025-09-29T12:00:00.000Z",
-    "updated": "2026-11-28T01:37:28.224Z"
+  "source": {
+    "key": "cb:asahi-group-2025",
+    "hash": "f7871e1da72c05d24a627feed65a16b1f9179dfd43c49bf7d79bbd7c94c9c343"
   },
-  "claim": null,
+  "disclosedOn": "2025-09-29",
   "classification": {
-    "vector": "unknown",
+    "confidence": "confirmed",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "confirmed",
-    "actorType": "criminal",
-    "responseStatus": "contained"
+    "responseStatus": "contained",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 3.2,
-    "base": 3.2,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 1.4,
-      "organisations": 2.1,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      },
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 3
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U",
-      "CO": "7"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:H/PS:1/OB:L/OS:3/SB:N/SS:0/H:P-PRI1+O-FUN3/AS:C/AC:U/CO:7"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "basic",
-    "secrets": "internal",
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-02672",
-    "name": "Asahi Group Holdings",
-    "slug": "asahi-group-holdings",
-    "sectors": [
-      "manufacturing",
-      "retail"
-    ],
-    "naics": [
-      "31-33",
-      "44-45"
-    ],
-    "countries": [
-      "JP"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00222",
-      "name": "Qilin",
-      "slug": "qilin"
-    }
+  "sectors": [
+    "manufacturing",
+    "retail"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "countries": [
+    "JP"
+  ],
+  "tags": [
+    "ransomware",
+    "manufacturing",
+    "beverage",
+    "qilin",
+    "japan"
+  ],
+  "figures": {
     "recordsAffected": 1500000,
     "peopleAffected": 1500000,
-    "countBasis": "stated",
-    "lossUsd": 31400000,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "lossUsd": 31400000
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:H/PS:1/OB:L/OS:3/SB:N/SS:0/H:P-PRI1+O-FUN3",
+  "victim": {
+    "name": "Asahi Group Holdings",
+    "hq": {
+      "lat": 35.706,
+      "lng": 139.8013,
+      "city": "Sumida, Tokyo, Japan"
+    }
+  },
+  "actorNames": [
+    "Qilin"
+  ],
+  "parties": [
     {
-      "date": "2025-09-29",
-      "event": "Asahi reports a 'system failure caused by a cyberattack' that paralyses ordering and shipping of beer across Japan."
+      "role": "victim",
+      "ref": "ORG-02672",
+      "name": "Asahi Group Holdings"
     },
     {
-      "date": "2025-10-06",
-      "event": "Beer production resumes in part of Japan; distribution problems and shortages persist nationwide."
-    },
-    {
-      "date": "2025-10",
-      "event": "Asahi's domestic beverage and food divisions report a 10–40% sales decline versus the previous year."
-    },
-    {
-      "date": "2025-11",
-      "event": "Qilin ransomware group claims responsibility on its leak site, asserting it exfiltrated approximately 27 GB of internal data."
-    },
-    {
-      "date": "2026-01",
-      "event": "Asahi confirms personal information of approximately 1.5 million customers, employees, and external contacts was compromised; announces a major cybersecurity overhaul."
+      "role": "actor",
+      "ref": "ACT-00222",
+      "name": "Qilin"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "asahi-group-2025"
+  },
   "references": [
     "https://www.infosecurity-magazine.com/news/asahi-15-million-customers/",
     "https://www.bitdefender.com/en-us/blog/hotforsecurity/asahi-cyber-attack-spirals-into-massive-data-breach-impacting-almost-2-million-people",
     "https://cyberinsider.com/asahi-says-qilin-ransomware-attack-exposed-data-of-1-5-million-people/",
     "https://www.foodingredientsfirst.com/news/asahi-cyberattack-food-ransomware-crisis.html"
   ],
-  "crosswalk": {
-    "cyberbreaches": "asahi-group-2025"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "Asahi Group Holdings Qilin ransomware (2025)",
+      "summary": "Qilin ransomware operators encrypted servers across Asahi's Japanese data centres, halting ordering, shipment, and production at 30 factories, leaking 27 GB of internal data, and exposing personal information of approximately 1.5 million customers, employees, and contacts.",
+      "body": "In late September 2025, **Asahi Group Holdings** — the Japanese brewing and food giant behind Asahi Super Dry, Peroni, and Pilsner Urquell — disclosed a \"system failure caused by a cyberattack\" that halted ordering and shipment of beer across Japan. The attackers, the **Qilin** ransomware crew, had encrypted servers across Asahi's domestic data centres.\n\n## What happened\n\nThe intrusion paralysed the central systems that route orders from Asahi's distributors, schedule shipments, and coordinate production planning across **30 Japanese factories**. With ordering and dispatch offline, even fully-stocked breweries could not get product onto trucks. The shortage spread to convenience stores, izakayas, and supermarkets nationwide within days.\n\nAsahi managed to bring beer production back up partially within a week using manual workarounds, but distribution remained severely degraded for the rest of October. Qilin later claimed on its leak site that it had exfiltrated **roughly 27 GB** of internal data, and Asahi subsequently confirmed that personal information of approximately **1.5 million customers, employees, and external contacts** was compromised.\n\n## Impact\n\n- **30 Japanese factories** affected; ordering and shipping paralysed for over a week.\n- Estimated lost revenue: **¥5 billion (~$31.4 million USD)**.\n- Domestic beverage and food sales **down 10–40%** year-on-year in October 2025.\n- **~1.5 million** people had personal information exposed.\n- Triggered an across-the-board cybersecurity programme overhaul announced by Asahi management.\n\n## Why it matters\n\nJapan's largest brewer was knocked offline not because brewing itself depends on the internet, but because **everything between brewing and the shelf does**. Order entry, dispatch routing, and ERP-integrated logistics are the soft underbelly of consumer-goods manufacturing — and Qilin demonstrated, very publicly, that you do not need to attack a control system to halt a factory.",
+      "timeline": [
+        {
+          "date": "2025-09-29",
+          "event": "Asahi reports a 'system failure caused by a cyberattack' that paralyses ordering and shipping of beer across Japan."
+        },
+        {
+          "date": "2025-10-06",
+          "event": "Beer production resumes in part of Japan; distribution problems and shortages persist nationwide."
+        },
+        {
+          "date": "2025-10",
+          "event": "Asahi's domestic beverage and food divisions report a 10–40% sales decline versus the previous year."
+        },
+        {
+          "date": "2025-11",
+          "event": "Qilin ransomware group claims responsibility on its leak site, asserting it exfiltrated approximately 27 GB of internal data."
+        },
+        {
+          "date": "2026-01",
+          "event": "Asahi confirms personal information of approximately 1.5 million customers, employees, and external contacts was compromised; announces a major cybersecurity overhaul."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Rançongiciel Qilin chez Asahi Group Holdings (2025)",
+      "summary": "Les opérateurs du rançongiciel Qilin ont chiffré des serveurs dans les centres de données japonais d'Asahi, paralysant les commandes, les expéditions et la production dans 30 usines, exfiltrant 27 Go de données internes et exposant les informations personnelles d'environ 1,5 million de clients, employés et contacts.",
+      "body": "Fin septembre 2025, **Asahi Group Holdings** — le géant japonais de la brasserie et de l'agroalimentaire derrière Asahi Super Dry, Peroni et Pilsner Urquell — a révélé une « défaillance système causée par une cyberattaque » qui a interrompu les commandes et les expéditions de bière dans tout le Japon. Les attaquants, le groupe de rançongiciel **Qilin**, avaient chiffré des serveurs dans les centres de données domestiques d'Asahi.\n\n## Ce qui s'est passé\n\nL'intrusion a paralysé les systèmes centraux qui acheminent les commandes des distributeurs d'Asahi, planifient les expéditions et coordonnent la planification de production dans **30 usines japonaises**. Avec les commandes et l'expédition hors ligne, même les brasseries pleinement approvisionnées ne pouvaient pas charger leurs produits dans les camions. La pénurie s'est propagée en quelques jours aux supérettes, izakayas et supermarchés à travers le pays.\n\nAsahi a réussi à relancer partiellement la production de bière en une semaine grâce à des solutions de contournement manuelles, mais la distribution est restée fortement dégradée pendant tout le mois d'octobre. Qilin a ensuite affirmé sur son site de fuite avoir exfiltré **environ 27 Go** de données internes, et Asahi a par la suite confirmé la compromission des informations personnelles d'environ **1,5 million de clients, employés et contacts externes**.\n\n## Impact\n\n- **30 usines japonaises** touchées ; commandes et expéditions paralysées pendant plus d'une semaine.\n- Perte de chiffre d'affaires estimée : **5 milliards de yens (~31,4 millions de dollars)**.\n- Ventes de boissons et d'alimentation domestiques **en baisse de 10 à 40 %** en glissement annuel en octobre 2025.\n- **~1,5 million** de personnes dont les informations personnelles ont été exposées.\n- A déclenché une refonte globale du programme de cybersécurité annoncée par la direction d'Asahi.\n\n## Pourquoi c'est important\n\nLe plus grand brasseur du Japon a été mis hors ligne non pas parce que le brassage lui-même dépend d'internet, mais parce que **tout ce qui se passe entre le brassage et le rayon en dépend**. La saisie des commandes, le routage des expéditions et la logistique intégrée à l'ERP constituent le ventre mou de l'industrie des biens de grande consommation — et Qilin a démontré, très publiquement, qu'il n'est pas nécessaire d'attaquer un système de contrôle pour mettre une usine à l'arrêt.",
+      "timeline": [
+        {
+          "date": "2025-09-29",
+          "event": "Asahi signale une « défaillance système causée par une cyberattaque » qui paralyse les commandes et les expéditions de bière dans tout le Japon."
+        },
+        {
+          "date": "2025-10-06",
+          "event": "La production de bière reprend partiellement dans certaines régions du Japon ; les problèmes de distribution et les pénuries persistent à l'échelle nationale."
+        },
+        {
+          "date": "2025-10",
+          "event": "Les divisions boissons et alimentation domestiques d'Asahi enregistrent une baisse des ventes de 10 à 40 % par rapport à l'année précédente."
+        },
+        {
+          "date": "2025-11",
+          "event": "Le groupe de rançongiciel Qilin revendique l'attaque sur son site de fuite, affirmant avoir exfiltré environ 27 Go de données internes."
+        },
+        {
+          "date": "2026-01",
+          "event": "Asahi confirme la compromission des informations personnelles d'environ 1,5 million de clients, employés et contacts externes ; annonce une refonte majeure de sa cybersécurité."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2025-09-29T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:59.089Z",
+  "updatedAt": "2026-11-28T01:37:28.224Z"
 }

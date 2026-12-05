@@ -1,201 +1,164 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2023-00004",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2023-00004",
   "state": "published",
-  "lang": "en",
-  "title": "Royal Mail LockBit ransomware",
-  "summary": "LockBit affiliates encrypted Royal Mail's international export systems, halting all overseas postal services from the U.K. for six weeks. Royal Mail publicly refused the £65.7M ransom demand; LockBit progressively leaked exfiltrated data.",
-  "dates": {
-    "disclosed": "2023-01-10",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2023-01-10T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:13.514Z"
+  "source": {
+    "key": "cb:royal-mail-lockbit-2023",
+    "hash": "1b7c443abed021058285c5b5a57ab4276f858affb7e670e029c7937d88d931e4"
   },
-  "claim": null,
+  "disclosedOn": "2023-01-10",
   "classification": {
-    "vector": "unknown",
+    "confidence": "confirmed",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "confirmed",
-    "actorType": "criminal",
-    "responseStatus": "contained"
+    "responseStatus": "contained",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 6.5,
-    "base": 6.5,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 2.1,
-      "society": 5.6
-    },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 3
-      },
-      {
-        "party": "organisations",
-        "kind": "PRO",
-        "severity": 1
-      },
-      {
-        "party": "organisations",
-        "kind": "PRI",
-        "severity": 1
-      },
-      {
-        "party": "society",
-        "kind": "FUN",
-        "severity": 3
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U",
-      "CO": "7"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:L/OS:3/SB:H/SS:3/H:O-FUN3+O-PRO1+O-PRI1+S-FUN3/AS:C/AC:U/CO:7"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00926",
-    "name": "Royal Mail International",
-    "slug": "royal-mail-international",
-    "sectors": [
-      "transportation",
-      "information"
-    ],
-    "naics": [
-      "48-49",
-      "51"
-    ],
-    "countries": [
-      "GB"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00135",
-      "name": "LockBit",
-      "slug": "lockbit",
-      "aliases": [
-        "LockBit 2.0",
-        "LockBit 3.0",
-        "LockBit Black",
-        "LockBit Green"
-      ]
-    }
+  "sectors": [
+    "transportation",
+    "information"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [
-    {
-      "name": "LockBit ransomware-as-a-service franchise",
-      "slug": "lockbit-ransomware-as-a-service-franchise"
-    }
+  "countries": [
+    "GB"
   ],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
+  "tags": [
+    "ransomware",
+    "lockbit",
+    "uk",
+    "royal-mail",
+    "indicted"
+  ],
+  "figures": {
     "lossUsd": 60000000,
     "ransomDemandedUsd": 80000000,
-    "ransomPaidUsd": null,
     "downtimeHours": 1008
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:U/PS:U/OB:L/OS:3/SB:H/SS:3/H:O-FUN3+O-PRO1+O-PRI1+S-FUN3",
+  "victim": {
+    "name": "Royal Mail International",
+    "hq": {
+      "lat": 51.523,
+      "lng": -0.1132,
+      "city": "London, England"
+    }
+  },
+  "actorNames": [
+    "LockBit"
+  ],
+  "parties": [
     {
-      "date": "2023-01-10",
-      "event": "Royal Mail discovers ransomware encryption on Distribution and Mailing International (DMI) infrastructure. International export and tracking systems go offline."
+      "role": "victim",
+      "ref": "ORG-00926",
+      "name": "Royal Mail International"
     },
     {
-      "date": "2023-01-11",
-      "event": "Royal Mail publicly acknowledges a 'cyber incident' affecting international export only; domestic mail unaffected. All overseas-bound packages and tracked items are paused."
+      "role": "actor",
+      "ref": "ACT-00135",
+      "name": "LockBit"
     },
     {
-      "date": "2023-01-12",
-      "event": "Initial public confusion about attribution; LockBitSupp denies LockBit involvement on Twitter, later attributing the attack to a 'rogue affiliate' using leaked LockBit builder code."
-    },
-    {
-      "date": "2023-01-23",
-      "event": "LockBit chat logs leak, confirming LockBit affiliates were responsible. The negotiator from Royal Mail's side is observed pushing back on a ransom demand of $80M."
-    },
-    {
-      "date": "2023-02-02",
-      "event": "Royal Mail formally refuses to pay the ransom (final demand at this point: $80M / £65.7M)."
-    },
-    {
-      "date": "2023-02-23",
-      "event": "LockBit begins publishing exfiltrated Royal Mail data on its leak site."
-    },
-    {
-      "date": "2023-02-24",
-      "event": "Royal Mail restores international tracked services after six weeks of disruption."
-    },
-    {
-      "date": "2024-02-19",
-      "event": "U.K. NCA-led Operation Cronos seizes LockBit infrastructure."
-    },
-    {
-      "date": "2024-05-07",
-      "event": "Operation Cronos unmasks Dmitry Khoroshev as LockBitSupp. NCA, FBI, and AFP file sanctions and indictment."
+      "role": "campaign",
+      "ref": "campaign/lockbit-ransomware-as-a-service-franchise",
+      "name": "LockBit ransomware-as-a-service franchise"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "royal-mail-lockbit-2023"
+  },
   "references": [
     "https://www.royalmail.com/cyber-incident",
     "https://www.bbc.com/news/business-64259003",
     "https://www.bleepingcomputer.com/news/security/royal-mail-confirms-ransomware-attack-by-lockbit-after-leaked-chats/",
     "https://www.parliament.uk/business/news/2023/january/royal-mail-cyber-attack/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "royal-mail-lockbit-2023"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "Royal Mail LockBit ransomware",
+      "summary": "LockBit affiliates encrypted Royal Mail's international export systems, halting all overseas postal services from the U.K. for six weeks. Royal Mail publicly refused the £65.7M ransom demand; LockBit progressively leaked exfiltrated data.",
+      "body": "On **10 January 2023**, **Royal Mail International** — the U.K. national postal operator's overseas-bound mail and parcel service — discovered that **LockBit** ransomware had encrypted the systems responsible for export processing. Within hours, the U.K.'s entire international postal capability was offline. The disruption lasted **six weeks**; Royal Mail **publicly refused the £65.7M ransom demand**, and LockBit responded by leaking the data it had exfiltrated.\n\nThe incident became the most-watched U.K. ransomware incident of 2023, contributing to the operational pressure that culminated in [Operation Cronos](/en/attacker/dmitry-khoroshev) the following year.\n\n## What happened\n\nLockBit affiliates accessed Royal Mail's **Distribution and Mailing International (DMI)** infrastructure — the segment handling overseas parcels, tracked international services, and export documentation. The intrusion vector has not been publicly detailed; the encryption event of **10 January** was the first indicator visible to Royal Mail.\n\nThe blast radius was unusually well-contained to one operational segment:\n\n- **International export**: parcels, letters, tracked items — all halted.\n- **Track and trace**: customers could not see status of in-flight overseas mail.\n- **Domestic U.K. mail**: unaffected. The internal Royal Mail network had been segmented from DMI, which limited the spread.\n\nRoyal Mail's public communications initially called the event a \"**cyber incident**\" rather than ransomware. The DMI service offered customers refunds for paused parcels and asked them to stop submitting overseas mail. The disruption affected:\n\n- **U.K. exporters** of physical goods (small and mid-sized businesses dependent on Royal Mail International for cross-border shipping).\n- **Individuals shipping internationally**.\n- **U.K. expatriates and overseas residents** awaiting U.K.-origin mail.\n\n## Refusal and leak\n\nBy **late January**, public negotiating logs leaked onto Twitter and security press channels — apparently as part of LockBit's own pressure campaign. The logs showed LockBit demanding **$80 million** for the decryptor and non-publication, with the negotiator from Royal Mail responding with substantive pushback:\n\n> \"Under no circumstances will we pay you the absurd amount of money you have demanded.\"\n> — Royal Mail negotiator, per leaked LockBit chat logs\n\nOn **2 February 2023**, Royal Mail formally confirmed it would not pay. LockBit responded:\n\n- Publishing **proof-of-life sample data** on its leak site.\n- Then, beginning **23 February**, publishing **the full exfiltrated dataset** — operational documents, internal emails, technical specifications, employee details.\n\nRoyal Mail restored international tracked services on **24 February 2023** — the day after LockBit began publishing the bulk data. The dataset has been publicly available on dark-web sources since.\n\n## The LockBitSupp evasion\n\nIn the days after the attack, **LockBitSupp** — later identified as [Dmitry Khoroshev](/en/attacker/dmitry-khoroshev) — engaged in an unusual public exchange on Twitter, **denying that LockBit was responsible** for the Royal Mail attack and attributing it to a \"rogue affiliate\" who had stolen the LockBit builder code. The disavowal was widely interpreted as a face-saving response after the operation had attacked a politically sensitive U.K. target — LockBit's nominal operating rules prohibited attacks on critical infrastructure, which Royal Mail arguably represented.\n\nThe leaked chat logs subsequently confirmed that LockBit's mainline affiliate program had run the attack. LockBitSupp's claimed dissociation was, per security analyst consensus, **reputation management**.\n\n## Impact\n\n- **Six weeks of international postal disruption** in the U.K.\n- **~£10 million in direct revenue loss** and operational impact, per Royal Mail's annual report.\n- **~£40-60 million total cost** including remediation, customer refunds, and brand impact.\n- **Operational pressure on LockBit**: the U.K. NCA's Operation Cronos build-up began in earnest in the months following Royal Mail, with the Royal Mail attack cited internally as a motivating factor for the dedicated multi-agency effort.\n\n## Why it matters\n\nRoyal Mail / LockBit is the **canonical case for ransomware against critical postal infrastructure**. It established:\n\n- That **public refusal to pay** by a U.K. quasi-public body is operationally viable, given strong leadership support and the option to accept the leak as a sunk cost.\n- That **LockBit's \"no critical infrastructure\" rule** was unenforceable against its own affiliate program. The disavowal demonstrated that the central operation could not stop affiliates from attacking politically sensitive targets even when doing so created brand risk for LockBit.\n- That **dark-web leak data is permanent** — Royal Mail's internal documents continue to circulate.\n- That **segmentation works**: the breach was confined to DMI because Royal Mail had separated international processing from domestic. This is the most-actionable lesson; many large enterprises lack equivalent segmentation between operational segments.\n\nThe eventual [Operation Cronos](/en/attacker/dmitry-khoroshev) takedown of LockBit infrastructure in February 2024 was driven in significant part by U.K. concerns about LockBit's continuing operational impact on U.K. organisations — Royal Mail being the most-cited example.",
+      "timeline": [
+        {
+          "date": "2023-01-10",
+          "event": "Royal Mail discovers ransomware encryption on Distribution and Mailing International (DMI) infrastructure. International export and tracking systems go offline."
+        },
+        {
+          "date": "2023-01-11",
+          "event": "Royal Mail publicly acknowledges a 'cyber incident' affecting international export only; domestic mail unaffected. All overseas-bound packages and tracked items are paused."
+        },
+        {
+          "date": "2023-01-12",
+          "event": "Initial public confusion about attribution; LockBitSupp denies LockBit involvement on Twitter, later attributing the attack to a 'rogue affiliate' using leaked LockBit builder code."
+        },
+        {
+          "date": "2023-01-23",
+          "event": "LockBit chat logs leak, confirming LockBit affiliates were responsible. The negotiator from Royal Mail's side is observed pushing back on a ransom demand of $80M."
+        },
+        {
+          "date": "2023-02-02",
+          "event": "Royal Mail formally refuses to pay the ransom (final demand at this point: $80M / £65.7M)."
+        },
+        {
+          "date": "2023-02-23",
+          "event": "LockBit begins publishing exfiltrated Royal Mail data on its leak site."
+        },
+        {
+          "date": "2023-02-24",
+          "event": "Royal Mail restores international tracked services after six weeks of disruption."
+        },
+        {
+          "date": "2024-02-19",
+          "event": "U.K. NCA-led Operation Cronos seizes LockBit infrastructure."
+        },
+        {
+          "date": "2024-05-07",
+          "event": "Operation Cronos unmasks Dmitry Khoroshev as LockBitSupp. NCA, FBI, and AFP file sanctions and indictment."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Rançongiciel LockBit contre Royal Mail",
+      "summary": "Des affiliés de LockBit ont chiffré les systèmes d'exportation internationale de Royal Mail, paralysant tous les services postaux vers l'étranger depuis le Royaume-Uni pendant six semaines. Royal Mail a publiquement refusé la demande de rançon de 65,7 M£ ; LockBit a divulgué progressivement les données exfiltrées.",
+      "body": "Le **10 janvier 2023**, **Royal Mail International** — le service de courrier et de colis à destination de l'étranger de l'opérateur postal national britannique — a découvert que le rançongiciel **LockBit** avait chiffré les systèmes responsables du traitement des exportations. En quelques heures, l'ensemble de la capacité postale internationale du Royaume-Uni était hors ligne. La perturbation a duré **six semaines** ; Royal Mail a **publiquement refusé la demande de rançon de 65,7 M£**, et LockBit a répliqué en divulguant les données qu'il avait exfiltrées.\n\nL'incident est devenu l'affaire de rançongiciel la plus suivie du Royaume-Uni en 2023, contribuant à la pression opérationnelle qui a culminé avec [l'opération Cronos](/fr/attacker/dmitry-khoroshev) l'année suivante.\n\n## Ce qui s'est passé\n\nLes affiliés de LockBit ont accédé à l'infrastructure **Distribution and Mailing International (DMI)** de Royal Mail — le segment gérant les colis à destination de l'étranger, les services internationaux suivis et la documentation d'exportation. Le vecteur d'intrusion n'a pas été détaillé publiquement ; l'événement de chiffrement du **10 janvier** a été le premier indicateur visible par Royal Mail.\n\nLe rayon de l'explosion a été exceptionnellement bien circonscrit à un seul segment opérationnel :\n\n- **Exportation internationale** : colis, lettres, envois suivis — tous à l'arrêt.\n- **Suivi et traçabilité** : les clients ne pouvaient plus voir le statut du courrier en transit vers l'étranger.\n- **Courrier national britannique** : épargné. Le réseau interne de Royal Mail avait été segmenté de DMI, ce qui a limité la propagation.\n\nLes communications publiques de Royal Mail ont d'abord qualifié l'événement d'« **incident cyber** » plutôt que de rançongiciel. Le service DMI a proposé aux clients des remboursements pour les colis suspendus et leur a demandé de cesser de soumettre du courrier vers l'étranger. La perturbation a affecté :\n\n- **Les exportateurs britanniques** de biens physiques (petites et moyennes entreprises dépendant de Royal Mail International pour l'expédition transfrontalière).\n- **Les particuliers expédiant à l'international**.\n- **Les expatriés britanniques et résidents à l'étranger** attendant du courrier en provenance du Royaume-Uni.\n\n## Refus et fuite\n\nVers la **fin janvier**, des journaux de négociation publics ont fuité sur Twitter et dans les canaux de la presse spécialisée en sécurité — apparemment dans le cadre de la propre campagne de pression de LockBit. Les journaux montraient LockBit exigeant **80 millions de dollars** pour le déchiffreur et la non-publication, le négociateur de Royal Mail répondant par un refus ferme et argumenté :\n\n> « En aucun cas nous ne vous paierons la somme d'argent absurde que vous avez exigée. »\n> — Négociateur de Royal Mail, selon les journaux de discussion divulgués de LockBit\n\nLe **2 février 2023**, Royal Mail a formellement confirmé qu'il ne paierait pas. LockBit a réagi en :\n\n- Publiant des **échantillons de données « preuve de vie »** sur son site de fuite.\n- Puis, à partir du **23 février**, en publiant **l'intégralité du jeu de données exfiltré** — documents opérationnels, courriels internes, spécifications techniques, informations sur les employés.\n\nRoyal Mail a rétabli les services internationaux suivis le **24 février 2023** — le lendemain du début de la publication massive des données par LockBit. Le jeu de données est disponible publiquement sur des sources du dark web depuis lors.\n\n## L'esquive de LockBitSupp\n\nDans les jours suivant l'attaque, **LockBitSupp** — identifié plus tard comme [Dmitry Khoroshev](/fr/attacker/dmitry-khoroshev) — s'est livré à un échange public inhabituel sur Twitter, **niant que LockBit était responsable** de l'attaque contre Royal Mail et l'attribuant à un « affilié dissident » qui aurait volé le code du constructeur LockBit. Ce désaveu a été largement interprété comme une réponse visant à sauver la face après que l'opération eut attaqué une cible britannique politiquement sensible — les règles d'exploitation nominales de LockBit interdisaient les attaques contre les infrastructures critiques, ce que Royal Mail représentait sans doute.\n\nLes journaux de discussion divulgués ont ensuite confirmé que le programme d'affiliation principal de LockBit avait mené l'attaque. La dissociation revendiquée par LockBitSupp relevait, selon le consensus des analystes en sécurité, de la **gestion de réputation**.\n\n## Impact\n\n- **Six semaines de perturbation postale internationale** au Royaume-Uni.\n- **~10 millions de livres de pertes directes de revenus** et d'impact opérationnel, selon le rapport annuel de Royal Mail.\n- **~40 à 60 millions de livres de coût total** incluant remédiation, remboursements clients et atteinte à l'image de marque.\n- **Pression opérationnelle sur LockBit** : la montée en puissance de l'opération Cronos de la NCA britannique a véritablement débuté dans les mois suivant Royal Mail, l'attaque contre Royal Mail étant citée en interne comme un facteur motivant l'effort multi-agences dédié.\n\n## Pourquoi c'est important\n\nRoyal Mail / LockBit est le **cas canonique du rançongiciel contre une infrastructure postale critique**. Il a établi :\n\n- Que le **refus public de payer** par un organisme quasi public britannique est viable opérationnellement, à condition d'un soutien fort de la direction et de la possibilité d'accepter la fuite comme un coût irrécupérable.\n- Que la **règle « pas d'infrastructure critique » de LockBit** était inapplicable à son propre programme d'affiliation. Le désaveu a démontré que l'opération centrale ne pouvait empêcher ses affiliés d'attaquer des cibles politiquement sensibles, même lorsque cela créait un risque pour l'image de LockBit.\n- Que les **données divulguées sur le dark web sont permanentes** — les documents internes de Royal Mail continuent de circuler.\n- Que la **segmentation fonctionne** : la violation a été confinée à DMI parce que Royal Mail avait séparé le traitement international du traitement national. C'est la leçon la plus actionnable ; de nombreuses grandes entreprises ne disposent pas d'une segmentation équivalente entre leurs segments opérationnels.\n\nLe démantèlement de l'infrastructure de LockBit par [l'opération Cronos](/fr/attacker/dmitry-khoroshev) en février 2024 a été motivé en grande partie par les préoccupations britanniques quant à l'impact opérationnel continu de LockBit sur les organisations britanniques — Royal Mail étant l'exemple le plus cité.",
+      "timeline": [
+        {
+          "date": "2023-01-10",
+          "event": "Royal Mail découvre un chiffrement par rançongiciel sur l'infrastructure Distribution and Mailing International (DMI). Les systèmes d'exportation internationale et de suivi tombent hors ligne."
+        },
+        {
+          "date": "2023-01-11",
+          "event": "Royal Mail reconnaît publiquement un « incident cyber » affectant uniquement l'exportation internationale ; le courrier national est épargné. Tous les colis et envois suivis à destination de l'étranger sont suspendus."
+        },
+        {
+          "date": "2023-01-12",
+          "event": "Confusion initiale sur l'attribution ; LockBitSupp nie l'implication de LockBit sur Twitter, attribuant ensuite l'attaque à un « affilié dissident » utilisant le code source divulgué du constructeur LockBit."
+        },
+        {
+          "date": "2023-01-23",
+          "event": "Les journaux de discussion de LockBit fuitent, confirmant que des affiliés de LockBit étaient responsables. Le négociateur du côté de Royal Mail est observé en train de repousser une demande de rançon de 80 M$."
+        },
+        {
+          "date": "2023-02-02",
+          "event": "Royal Mail refuse formellement de payer la rançon (demande finale à ce stade : 80 M$ / 65,7 M£)."
+        },
+        {
+          "date": "2023-02-23",
+          "event": "LockBit commence à publier les données exfiltrées de Royal Mail sur son site de fuite."
+        },
+        {
+          "date": "2023-02-24",
+          "event": "Royal Mail rétablit les services internationaux suivis après six semaines de perturbation."
+        },
+        {
+          "date": "2024-02-19",
+          "event": "L'opération Cronos, menée par la NCA britannique, saisit l'infrastructure de LockBit."
+        },
+        {
+          "date": "2024-05-07",
+          "event": "L'opération Cronos démasque Dmitry Khoroshev comme étant LockBitSupp. La NCA, le FBI et l'AFP déposent sanctions et acte d'accusation."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2023-01-10T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:10.488Z",
+  "updatedAt": "2026-11-30T20:59:13.514Z"
 }

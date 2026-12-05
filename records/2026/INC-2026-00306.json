@@ -1,150 +1,75 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00306",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00306",
   "state": "published",
-  "lang": "en",
-  "title": "Leak at La Mine Bleue (via Vivaticket)",
-  "summary": "On 31 March 2026, French tourist attraction La Mine Bleue notified customers that their personal data — names, postal code/country, email and purchase history — was exposed in the ransomware breach of its ticketing provider Vivaticket; no banking data was affected.",
-  "dates": {
-    "disclosed": "2026-03-31",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2026-03-31T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:45.287Z"
+  "source": {
+    "key": "cb:la-mine-bleue-2026-03-31-blf",
+    "hash": "0a8bb7aeada54efca753ec6cd0c4c5b4af175b989221f68b10cff12ca1fec853"
   },
-  "claim": null,
+  "eventKey": "chain:vivaticket",
+  "disclosedOn": "2026-03-31",
   "classification": {
-    "vector": "supply-chain",
+    "confidence": "confirmed",
     "impact": "extortion",
-    "motive": "unknown",
+    "vector": "supply-chain",
+    "responseStatus": "contained",
     "causes": [
       "ICE-401"
-    ],
-    "confidence": "confirmed",
-    "actorType": "unknown",
-    "responseStatus": "contained"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.4,
-    "base": 1.4,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 0.9,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      },
-      {
-        "party": "organisations",
-        "kind": "TRU",
-        "severity": 1
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "O",
-      "SP": "C"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:1/OB:M/OS:1/SB:N/SS:0/H:P-PRI1+O-TRU1/AS:C/AC:O/SP:C"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "basic",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "unknown"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "rated": "PB:U/PS:1/OB:M/OS:1/SB:N/SS:0/H:P-PRI1+O-TRU1",
   "victim": {
-    "id": "ORG-03055",
     "name": "La Mine Bleue",
-    "slug": "la-mine-bleue",
-    "sectors": [
-      "unknown"
-    ],
-    "naics": [],
-    "countries": [
-      "FR"
-    ],
-    "sameEvent": [
-      "INC-2026-00226",
-      "INC-2026-00227",
-      "INC-2026-00231",
-      "INC-2026-00255",
-      "INC-2026-00269"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 47.7134,
+      "lng": -0.9559,
+      "city": "La Mine Bleue, Route de la Gatelière"
+    }
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [
+  "parties": [
     {
-      "id": "ORG-03007",
+      "role": "victim",
+      "ref": "ORG-03055",
+      "name": "La Mine Bleue"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-03007",
       "name": "Vivaticket",
-      "slug": "vivaticket"
+      "enriched": true
     }
   ],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [
-      "INC-2026-00255"
-    ],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-00255",
+      "createdAt": "2026-11-28T01:46:06.880Z"
+    }
+  ],
+  "crosswalk": {
+    "cyberbreaches": "la-mine-bleue-2026-03-31-blf"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [],
   "references": [
     "https://www.usine-digitale.fr/cybersecurite/vivaticket-touche-par-une-cyberattaque-les-systemes-de-billetterie-de-3500-organisations-exposes.Q4C5WKTCUNASFH46BXOMEP6UBQ.html",
     "https://www.cpomagazine.com/cyber-security/ransomware-attack-on-vivaticket-disrupts-online-bookings-at-european-museums-and-monuments/",
     "https://cybernews.com/cybercrime/ransomware-attack-on-vivaticket-disrupts-louvre-and-major-european-museums/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "la-mine-bleue-2026-03-31-blf"
-  },
-  "veris": {
-    "action": [
-      "hacking",
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Leak at La Mine Bleue (via Vivaticket)",
+      "summary": "On 31 March 2026, French tourist attraction La Mine Bleue notified customers that their personal data — names, postal code/country, email and purchase history — was exposed in the ransomware breach of its ticketing provider Vivaticket; no banking data was affected."
+    },
+    "fr": {
+      "title": "Fuite chez La Mine Bleue (via Vivaticket)",
+      "summary": "Le 31 mars 2026, le site touristique La Mine Bleue a informé ses clients que leurs données personnelles — nom, code postal/pays, e-mail et historique d'achats — avaient été exposées lors de la cyberattaque par rançongiciel de son prestataire de billetterie Vivaticket ; aucune donnée bancaire n'est concernée."
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-03-31T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:12.853Z",
+  "updatedAt": "2026-11-30T21:00:45.287Z"
 }

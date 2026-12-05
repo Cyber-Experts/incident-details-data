@@ -1,147 +1,114 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00772",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00772",
   "state": "published",
-  "lang": "en",
-  "title": "Browsers block eMudhra certificates after weak keys made them forgeable",
-  "summary": "Mozilla, Google, and Apple blocked eight eMudhra intermediate certificates after researchers found their private keys were weak enough to recover almost instantly, letting anyone forge trusted certificates.",
-  "dates": {
-    "disclosed": "2026-10-20",
-    "occurred": "2025-04-01",
-    "confirmed": null,
-    "published": "2026-10-20T12:00:00.000Z",
-    "updated": "2026-11-30T21:01:03.019Z"
+  "source": {
+    "key": "cb:emudhra-2026-10-20",
+    "hash": "094c3e1398deadf16df7ca4fc5c76160bc48cb502f060be03fe7bf375e5a437c"
   },
-  "claim": null,
+  "disclosedOn": "2026-10-20",
+  "occurredOn": "2025-04-01",
   "classification": {
-    "vector": "supply-chain",
-    "impact": "unknown",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "vector": "supply-chain",
     "responseStatus": "contained"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.3,
-    "base": 1.4,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 1.4,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "SEC",
-        "severity": 2
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:N/PS:0/OB:L/OS:2/SB:N/SS:0/H:O-SEC2/AS:R/AC:U"
-  },
-  "harm": {
-    "data": null,
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "IN"
+  ],
+  "tags": [
+    "technology",
+    "supply-chain",
+    "emudhra",
+    "certificate-authority",
+    "pki",
+    "tls",
+    "india"
+  ],
+  "rated": "PB:N/PS:0/OB:L/OS:2/SB:N/SS:0/H:O-SEC2",
   "victim": {
-    "id": "ORG-03506",
     "name": "eMudhra",
-    "slug": "emudhra",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "IN"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 12.9716,
+      "lng": 77.5946,
+      "city": "Bengaluru"
+    }
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [
+  "parties": [
     {
+      "role": "victim",
+      "ref": "ORG-03506",
+      "name": "eMudhra"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/go-standard-library-crypto-x509",
       "name": "Go standard library crypto/x509",
-      "slug": "go-standard-library-crypto-x509"
+      "enriched": true
     }
   ],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [
-    "CVE-2026-111943"
-  ],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "cves": [
     {
-      "date": "2025-04",
-      "event": "eMudhra generates eight intermediate certificates whose P-384 private keys are far weaker than intended, the result of a flawed key-generation script."
-    },
-    {
-      "date": "2026-10-17",
-      "event": "A researcher discovers the weakness while scanning public certificate data; Mozilla and Google Chrome block the affected certificates the same day."
-    },
-    {
-      "date": "2026-10-19",
-      "event": "Apple adds protections against the certificates."
-    },
-    {
-      "date": "2026-10-20",
-      "event": "Mozilla ships Firefox 158.0.1 and ESR updates; eMudhra revokes the eight certificates and stops issuing under its G3 root."
+      "id": "CVE-2026-111943"
     }
-  ],
-  "references": [
-    "https://www.bleepingcomputer.com/news/security/mozilla-google-apple-block-compromised-emudhra-ca-certificates/"
   ],
   "crosswalk": {
     "cyberbreaches": "emudhra-2026-10-20"
   },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "references": [
+    "https://www.bleepingcomputer.com/news/security/mozilla-google-apple-block-compromised-emudhra-ca-certificates/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Browsers block eMudhra certificates after weak keys made them forgeable",
+      "summary": "Mozilla, Google, and Apple blocked eight eMudhra intermediate certificates after researchers found their private keys were weak enough to recover almost instantly, letting anyone forge trusted certificates.",
+      "body": "On **20 October 2026**, major browser makers moved to block eight intermediate certificates issued by **eMudhra** — an Indian certificate authority (CA) trusted by web browsers to vouch for the identity of websites — after researchers determined their **private keys were catastrophically weak**. All eight used P-384 keys generated in April 2025 whose secret values were smaller than 256, meaning anyone could recover a key by testing at most 256 possibilities \"almost instantly.\" A researcher published one of the recovered keys, for the \"EM OV TLS CA - G3C\" certificate, on GitHub, and BleepingComputer confirmed it matched a revoked certificate.\n\nBecause a certificate authority's intermediate certificates sit near the root of the web's trust chain, a recoverable key lets an attacker **forge trusted certificates for legitimate websites** and intercept otherwise-encrypted traffic without triggering browser warnings. The flaw is tracked as **CVE-2026-111943**.\n\n## How the weak keys were created\n\neMudhra attributed the problem to an error in the script used to generate the certificates, which produced a second set of weaker keys that were mistakenly selected for signing because their labels resembled those of the properly generated keys. Some of the resulting certificates were submitted to Sectigo for cross-signing, extending their reach. The company said most of the affected intermediates were never used in production and that it found no evidence they had issued certificates to end users — though researchers noted the keys could, in principle, have been recovered and abused at any point since April 2025.\n\n## Ecosystem response\n\nMozilla blocked the certificates through Firefox's OneCRL revocation system on **17 October 2026**, without requiring a browser update or restart, and shipped Firefox 158.0.1 and ESR updates on 20 October for configurations that had missed the earlier revocation. Google Chrome blocked six TLS-authorized intermediates the same day the flaw surfaced, and Apple added protections on 19 October. eMudhra revoked all eight certificates and halted issuance under its G3 root. The Go team released versions 1.27.3 and 1.26.10, and distributions including Ubuntu, Arch Linux, Alpine, NSS, and Python's certifi shipped patches, while Debian, FreeBSD, Node.js, and Bun were still pending at disclosure. Mozilla warned that software relying on its own certificate store or skipping revocation checks — such as the macOS built-in `curl` — could keep trusting the certificates until updated.",
+      "timeline": [
+        {
+          "date": "2025-04",
+          "event": "eMudhra generates eight intermediate certificates whose P-384 private keys are far weaker than intended, the result of a flawed key-generation script."
+        },
+        {
+          "date": "2026-10-17",
+          "event": "A researcher discovers the weakness while scanning public certificate data; Mozilla and Google Chrome block the affected certificates the same day."
+        },
+        {
+          "date": "2026-10-19",
+          "event": "Apple adds protections against the certificates."
+        },
+        {
+          "date": "2026-10-20",
+          "event": "Mozilla ships Firefox 158.0.1 and ESR updates; eMudhra revokes the eight certificates and stops issuing under its G3 root."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Les navigateurs bloquent des certificats eMudhra dont les clés faibles les rendaient falsifiables",
+      "summary": "Mozilla, Google et Apple ont bloqué huit certificats intermédiaires d'eMudhra après la découverte par des chercheurs de clés privées suffisamment faibles pour être retrouvées presque instantanément, permettant à quiconque de falsifier des certificats de confiance.",
+      "body": "Le **20 octobre 2026**, les principaux éditeurs de navigateurs ont entrepris de bloquer huit certificats intermédiaires émis par **eMudhra** — une autorité de certification (AC) indienne à laquelle les navigateurs font confiance pour attester de l'identité des sites web — après que des chercheurs ont établi que leurs **clés privées étaient catastrophiquement faibles**. Les huit utilisaient des clés P-384 générées en avril 2025 dont les valeurs secrètes étaient inférieures à 256, de sorte que n'importe qui pouvait retrouver une clé en testant au plus 256 possibilités, « presque instantanément ». Un chercheur a publié sur GitHub l'une des clés retrouvées, celle du certificat « EM OV TLS CA - G3C », et BleepingComputer a confirmé qu'elle correspondait à un certificat révoqué.\n\nComme les certificats intermédiaires d'une autorité de certification se situent près de la racine de la chaîne de confiance du web, une clé récupérable permet à un attaquant de **falsifier des certificats de confiance pour des sites web légitimes** et d'intercepter un trafic normalement chiffré sans déclencher d'alerte du navigateur. La faille est répertoriée sous la référence **CVE-2026-111943**.\n\n## Comment les clés faibles ont été créées\n\neMudhra a attribué le problème à une erreur dans le script utilisé pour générer les certificats, qui a produit un second jeu de clés plus faibles, sélectionnées par erreur pour la signature parce que leurs étiquettes ressemblaient à celles des clés correctement générées. Certains des certificats ainsi obtenus ont été soumis à Sectigo pour une certification croisée, étendant leur portée. L'entreprise a indiqué que la plupart des intermédiaires concernés n'avaient jamais été utilisés en production et qu'elle n'avait trouvé aucune preuve qu'ils aient émis des certificats à des utilisateurs finaux — même si les chercheurs ont relevé que les clés auraient pu, en principe, être retrouvées et détournées à tout moment depuis avril 2025.\n\n## Réponse de l'écosystème\n\nMozilla a bloqué les certificats via le système de révocation OneCRL de Firefox le **17 octobre 2026**, sans nécessiter de mise à jour ni de redémarrage du navigateur, et a publié le 20 octobre Firefox 158.0.1 ainsi que des mises à jour ESR pour les configurations ayant manqué la révocation initiale. Google Chrome a bloqué six intermédiaires autorisés pour le TLS le jour même où la faille a été révélée, et Apple a ajouté des protections le 19 octobre. eMudhra a révoqué les huit certificats et cessé toute émission sous sa racine G3. L'équipe de Go a publié les versions 1.27.3 et 1.26.10, et des distributions comme Ubuntu, Arch Linux, Alpine, NSS et le paquet certifi de Python ont diffusé des correctifs, tandis que Debian, FreeBSD, Node.js et Bun restaient en attente au moment de la divulgation. Mozilla a averti que les logiciels s'appuyant sur leur propre magasin de certificats ou n'effectuant pas de vérification de révocation — comme le `curl` intégré de macOS — pouvaient continuer à faire confiance à ces certificats jusqu'à leur mise à jour.",
+      "timeline": [
+        {
+          "date": "2025-04",
+          "event": "eMudhra génère huit certificats intermédiaires dont les clés privées P-384 sont bien plus faibles que prévu, en raison d'un script de génération de clés défectueux."
+        },
+        {
+          "date": "2026-10-17",
+          "event": "Un chercheur découvre la faiblesse en analysant des données de certificats publiques ; Mozilla et Google Chrome bloquent les certificats concernés le jour même."
+        },
+        {
+          "date": "2026-10-19",
+          "event": "Apple ajoute des protections contre ces certificats."
+        },
+        {
+          "date": "2026-10-20",
+          "event": "Mozilla publie Firefox 158.0.1 et des mises à jour ESR ; eMudhra révoque les huit certificats et cesse d'émettre sous sa racine G3."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-10-20T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:25.139Z",
+  "updatedAt": "2026-11-30T21:01:03.019Z"
 }

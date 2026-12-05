@@ -1,160 +1,132 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2022-00038",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2022-00038",
   "state": "published",
-  "lang": "en",
-  "title": "CCSS Hive ransomware attack",
-  "summary": "The Hive ransomware group crippled Costa Rica's national public-health insurer, the CCSS, encrypting more than 800 servers, forcing hospitals back to paper, and cancelling tens of thousands of medical appointments.",
-  "dates": {
-    "disclosed": "2022-05-31",
-    "occurred": "2022-04-17",
-    "confirmed": null,
-    "published": "2022-05-31T12:00:00.000Z",
-    "updated": "2026-11-28T04:20:47.612Z"
+  "source": {
+    "key": "cb:ccss-costa-rica-2022",
+    "hash": "e333dd1e5191c4f6632895c97a5937a9a09c5ff037b20b6ec587d3fc8e7d4677"
   },
-  "claim": null,
+  "disclosedOn": "2022-05-31",
+  "occurredOn": "2022-04-17",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "criminal",
-    "responseStatus": "resolved"
+    "responseStatus": "resolved",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2.3,
-    "base": 2.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 2.1,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:3/OB:L/OS:U/SB:U/SS:U/H:P-PRI3/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "special",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "CR"
+  ],
+  "tags": [
+    "ransomware",
+    "hive",
+    "healthcare",
+    "national-health-system",
+    "costa-rica"
+  ],
+  "figures": {
+    "ransomDemandedUsd": 5000000
   },
   "victim": {
-    "id": "ORG-00863",
     "name": "Caja Costarricense de Seguro Social",
-    "slug": "caja-costarricense-de-seguro-social",
-    "sectors": [
-      "healthcare"
-    ],
-    "naics": [
-      "62"
-    ],
-    "countries": [
-      "CR"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 9.9333,
+      "lng": -84.0833,
+      "city": "San José"
+    }
   },
-  "actors": [
+  "actorNames": [
+    "Hive"
+  ],
+  "parties": [
     {
-      "id": "ACT-00129",
-      "name": "Hive",
-      "slug": "hive"
+      "role": "victim",
+      "ref": "ORG-00863",
+      "name": "Caja Costarricense de Seguro Social"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00129",
+      "name": "Hive"
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "ccss-costa-rica-2022"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": 5000000,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2022-04-17",
-      "event": "An earlier wave of Conti ransomware hits Costa Rica's Finance Ministry and other agencies, prompting a national state of emergency in May."
-    },
-    {
-      "date": "2022-05-31",
-      "event": "At around 02:00, the CCSS detects anomalous traffic and shuts down critical systems; Hive ransom notes print from networked printers."
-    },
-    {
-      "date": "2022-06-01",
-      "event": "The CCSS confirms more than 800 servers and around 9,000 workstations were affected, far beyond initial estimates of ~30 servers."
-    },
-    {
-      "date": "2022-06-02",
-      "event": "The Hive group demands roughly $5 million in bitcoin to restore systems; the CCSS refuses to pay."
-    },
-    {
-      "date": "2022-06",
-      "event": "Hospitals and clinics revert to paper records; tens of thousands of appointments are cancelled while EDUS and EDAC stay offline."
-    },
-    {
-      "date": "2022-07",
-      "event": "The CCSS gradually restores the EDUS digital health record and other systems over the following weeks."
-    }
-  ],
   "references": [
     "https://www.welivesecurity.com/la-es/2022/06/01/ransomware-hive-ataca-ccss-costa-rica/",
     "https://en.wikipedia.org/wiki/2022_Costa_Rican_ransomware_attack",
     "https://qcostarica.com/hacking-of-the-ccss-hospitals-cant-turn-on-computers/",
     "https://delfino.cr/2022/05/hive-ransomware-group-el-grupo-de-cibercriminales-que-ataco-la-ccss-y-tiene-predileccion-por-instituciones-de-salud"
   ],
-  "crosswalk": {
-    "cyberbreaches": "ccss-costa-rica-2022"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "CCSS Hive ransomware attack",
+      "summary": "The Hive ransomware group crippled Costa Rica's national public-health insurer, the CCSS, encrypting more than 800 servers, forcing hospitals back to paper, and cancelling tens of thousands of medical appointments.",
+      "body": "On **31 May 2022**, the **Caja Costarricense de Seguro Social (CCSS)** — the institution that runs Costa Rica's entire public health system and social-security collection — was struck by the **Hive** ransomware group. Coming just weeks after the Conti attacks that had already pushed the country into a national state of emergency, the CCSS intrusion turned a financial and administrative crisis into a **public-health emergency**.\n\n## What happened\n\nIn the early hours of 31 May, CCSS technicians detected \"anomalous information flows\" on the network. As a precaution they shut down critical infrastructure, but it was already too late: networked printers across hospitals began spitting out **Hive ransom notes** and pages of garbled characters, the classic signature of an active encryption event.\n\nInitial reports suggested around **30 servers** were hit. Within a day, officials revised that dramatically upward — **more than 800 servers and roughly 9,000 end-user computers** had been compromised, making the institution's planned one-week recovery impossible.\n\n## Impact\n\nThe CCSS deliberately took its flagship systems offline to contain the spread, including the **Expediente Digital Único en Salud (EDUS)** — the unified national electronic health record — and its **EDAC** backup. With EDUS unavailable, clinicians across the country could not pull up patient histories, prescriptions, or lab results.\n\n- Hospitals and clinics reverted to **pen-and-paper** workflows, with the vast majority of facilities running contingency plans.\n- The first day alone saw roughly **4,871 missed appointments** across some 80 health establishments; thousands more were cancelled over the following days.\n- Pharmacy dispensing, lab processing, and the **SICERE** social-security collection system were all disrupted.\n\nOn 2 June, Hive demanded approximately **$5 million in bitcoin**. Consistent with the government's stance during the Conti episode, the CCSS **refused to pay** and rebuilt from backups.\n\n## Attribution\n\n**Hive** was a prolific ransomware-as-a-service operation with a documented preference for **healthcare** targets. The group leased its malware to affiliates who carried out intrusions and split the proceeds. Hive's infrastructure was later seized in a coordinated **FBI-led international takedown in January 2023**, after the Bureau had quietly infiltrated the gang and distributed decryption keys to victims.\n\n## Why it matters\n\nThe CCSS attack is a textbook example of how ransomware against a **single national institution** can endanger lives at scale. Unlike the Conti attack, which mainly paralysed tax and customs systems, Hive struck the backbone of a country's healthcare delivery. It hardened Costa Rica's resolve to **never pay**, accelerated investment in national cyber-defence, and became a reference case for the systemic risk that under-protected public-health IT poses across Latin America.",
+      "timeline": [
+        {
+          "date": "2022-04-17",
+          "event": "An earlier wave of Conti ransomware hits Costa Rica's Finance Ministry and other agencies, prompting a national state of emergency in May."
+        },
+        {
+          "date": "2022-05-31",
+          "event": "At around 02:00, the CCSS detects anomalous traffic and shuts down critical systems; Hive ransom notes print from networked printers."
+        },
+        {
+          "date": "2022-06-01",
+          "event": "The CCSS confirms more than 800 servers and around 9,000 workstations were affected, far beyond initial estimates of ~30 servers."
+        },
+        {
+          "date": "2022-06-02",
+          "event": "The Hive group demands roughly $5 million in bitcoin to restore systems; the CCSS refuses to pay."
+        },
+        {
+          "date": "2022-06",
+          "event": "Hospitals and clinics revert to paper records; tens of thousands of appointments are cancelled while EDUS and EDAC stay offline."
+        },
+        {
+          "date": "2022-07",
+          "event": "The CCSS gradually restores the EDUS digital health record and other systems over the following weeks."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel Hive contre la CCSS",
+      "summary": "Le groupe de rançongiciel Hive a paralysé l'assureur public de santé du Costa Rica, la CCSS, en chiffrant plus de 800 serveurs, forçant les hôpitaux à revenir au papier et entraînant l'annulation de dizaines de milliers de rendez-vous médicaux.",
+      "body": "Le **31 mai 2022**, la **Caja Costarricense de Seguro Social (CCSS)** — l'institution qui gère l'ensemble du système de santé publique et la collecte des cotisations sociales du Costa Rica — a été frappée par le groupe de rançongiciel **Hive**. Survenant quelques semaines seulement après les attaques de Conti qui avaient déjà plongé le pays dans un état d'urgence national, l'intrusion contre la CCSS a transformé une crise financière et administrative en **urgence de santé publique**.\n\n## Ce qui s'est passé\n\nAux premières heures du 31 mai, les techniciens de la CCSS détectent des « flux d'information anormaux » sur le réseau. Par précaution, ils coupent l'infrastructure critique, mais il est déjà trop tard : les imprimantes en réseau des hôpitaux se mettent à cracher des **notes de rançon Hive** et des pages de caractères illisibles, la signature classique d'un chiffrement en cours.\n\nLes premiers rapports évoquent environ **30 serveurs** touchés. En un jour, les responsables révisent drastiquement ce chiffre à la hausse : **plus de 800 serveurs et environ 9 000 ordinateurs d'utilisateurs** ont été compromis, rendant impossible la reprise en une semaine qui avait été prévue.\n\n## Impact\n\nLa CCSS a délibérément mis hors ligne ses systèmes phares pour contenir la propagation, dont l'**Expediente Digital Único en Salud (EDUS)** — le dossier de santé électronique national unifié — et sa sauvegarde **EDAC**. Sans EDUS, les cliniciens de tout le pays ne pouvaient plus consulter les antécédents des patients, les ordonnances ni les résultats de laboratoire.\n\n- Hôpitaux et cliniques sont revenus aux processus **papier**, la grande majorité des établissements appliquant des plans de continuité.\n- Le premier jour seul a vu environ **4 871 rendez-vous manqués** dans quelque 80 établissements de santé ; des milliers d'autres ont été annulés les jours suivants.\n- La dispensation en pharmacie, le traitement des laboratoires et le système de collecte des cotisations **SICERE** ont tous été perturbés.\n\nLe 2 juin, Hive a réclamé environ **5 millions de dollars en bitcoin**. Conformément à la position du gouvernement durant l'épisode Conti, la CCSS a **refusé de payer** et a reconstruit à partir de ses sauvegardes.\n\n## Attribution\n\n**Hive** était une opération de rançongiciel-as-a-service prolifique, avec une préférence documentée pour les cibles du secteur de la **santé**. Le groupe louait son maliciel à des affiliés qui menaient les intrusions et partageaient les gains. L'infrastructure de Hive a finalement été saisie lors d'un **démantèlement international coordonné par le FBI en janvier 2023**, après que le Bureau eut discrètement infiltré le gang et distribué des clés de déchiffrement aux victimes.\n\n## Pourquoi c'est important\n\nL'attaque contre la CCSS est un exemple typique de la manière dont un rançongiciel visant une **seule institution nationale** peut mettre des vies en danger à grande échelle. Contrairement à l'attaque Conti, qui avait surtout paralysé les systèmes fiscaux et douaniers, Hive a frappé l'épine dorsale de la prestation de soins d'un pays. L'épisode a renforcé la détermination du Costa Rica à **ne jamais payer**, accéléré les investissements dans la cyberdéfense nationale et est devenu un cas de référence du risque systémique que représente une informatique de santé publique sous-protégée à travers l'Amérique latine.",
+      "timeline": [
+        {
+          "date": "2022-04-17",
+          "event": "Une première vague du rançongiciel Conti frappe le ministère des Finances et d'autres administrations, conduisant à un état d'urgence national en mai."
+        },
+        {
+          "date": "2022-05-31",
+          "event": "Vers 02h00, la CCSS détecte un trafic anormal et coupe ses systèmes critiques ; des notes de rançon Hive s'impriment sur les imprimantes en réseau."
+        },
+        {
+          "date": "2022-06-01",
+          "event": "La CCSS confirme que plus de 800 serveurs et environ 9 000 postes de travail ont été touchés, bien au-delà des premières estimations d'environ 30 serveurs."
+        },
+        {
+          "date": "2022-06-02",
+          "event": "Le groupe Hive réclame environ 5 millions de dollars en bitcoin pour restaurer les systèmes ; la CCSS refuse de payer."
+        },
+        {
+          "date": "2022-06",
+          "event": "Hôpitaux et cliniques reviennent aux dossiers papier ; des dizaines de milliers de rendez-vous sont annulés pendant que l'EDUS et l'EDAC restent hors ligne."
+        },
+        {
+          "date": "2022-07",
+          "event": "La CCSS rétablit progressivement le dossier de santé numérique EDUS et les autres systèmes au cours des semaines suivantes."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2022-05-31T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:08.885Z",
+  "updatedAt": "2026-11-28T04:20:47.612Z"
 }

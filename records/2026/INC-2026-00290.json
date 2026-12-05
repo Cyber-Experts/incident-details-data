@@ -1,131 +1,61 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00290",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00290",
   "state": "published",
-  "lang": "en",
-  "title": "CareCloud AWS environment breach exposes 3.7 million patients' records",
-  "summary": "Healthcare IT company CareCloud disclosed that an unauthorized party accessed one of its AWS environments and stole data on 3,756,469 people, including Social Security numbers, financial details and medical information.",
-  "dates": {
-    "disclosed": "2026-03-27",
-    "occurred": "2026-03-10",
-    "confirmed": "2026-07-24",
-    "published": "2026-03-27T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:44.675Z"
+  "source": {
+    "key": "cb:carecloud-2026-03-27",
+    "hash": "18b5d2515ef1b697290aa323c8ac753d67c03f207ddbe339596a0d04ee47089a"
   },
-  "claim": null,
+  "disclosedOn": "2026-03-27",
+  "occurredOn": "2026-03-10",
+  "confirmedOn": "2026-07-24",
+  "claim": {
+    "victimResponse": "confirmed",
+    "responseOn": "2026-07-24",
+    "responseSource": "https://data.wa.gov/Consumer-Protection/Data-Breach-Notifications-Affecting-Washington-Res/sb4j-ca4h",
+    "responseNote": "breach notice filed with the Washington State Attorney General by CareCloud, Inc. (breach dated 2026-03-16, unauthorized access); the register does not name a group",
+    "checkedOn": "2026-11-28"
+  },
   "classification": {
-    "vector": "unknown",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "unknown",
-    "responseStatus": "unknown"
+    "impact": "data-theft"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 5.2,
-    "base": 5.2,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 4.9,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:H/PS:3/OB:L/OS:U/SB:N/SS:0/H:P-PRI3/AS:C/AC:U"
+  "sectors": [
+    "healthcare",
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "data-breach",
+    "healthcare",
+    "aws",
+    "cloud",
+    "phi",
+    "carecloud"
+  ],
+  "figures": {
+    "peopleAffected": 3756469
   },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "special",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "rated": "PB:H/PS:3/OB:L/OS:U/SB:N/SS:0/H:P-PRI3",
   "victim": {
-    "id": "ORG-03039",
     "name": "CareCloud, Inc.",
-    "slug": "carecloud-inc",
-    "sectors": [
-      "healthcare",
-      "information"
-    ],
-    "naics": [
-      "62",
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 40.5007,
+      "lng": -74.4885,
+      "city": "Somerset, New Jersey"
+    }
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": 3756469,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "parties": [
     {
-      "date": "2026-03-10",
-      "event": "An unauthorized third party gains access to one of CareCloud's AWS environments; activity continues until 16 March."
-    },
-    {
-      "date": "2026-03-27",
-      "event": "CareCloud discloses the incident in a Form 8-K filing with the U.S. Securities and Exchange Commission."
-    },
-    {
-      "date": "2026-07-25",
-      "event": "CareCloud begins mailing notification letters and offers 12 to 24 months of IDX identity protection."
-    },
-    {
-      "date": "2026-07-30",
-      "event": "State attorney general filings show at least 345,000 people notified so far."
-    },
-    {
-      "date": "2026-08-19",
-      "event": "A filing with the HHS Office for Civil Rights raises the total to 3,756,469 affected individuals."
+      "role": "victim",
+      "ref": "ORG-03039",
+      "name": "CareCloud, Inc."
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "carecloud-2026-03-27"
+  },
   "references": [
     "https://www.bleepingcomputer.com/news/security/healthtech-firm-carecloud-data-breach-impacts-37-million-patients/",
     "https://techcrunch.com/2026/08/19/carecloud-confirms-3-7m-patients-had-their-medical-records-stolen-in-data-breach/",
@@ -133,20 +63,63 @@
     "https://oag.ca.gov/privacy/databreach/list",
     "https://data.wa.gov/Consumer-Protection/Data-Breach-Notifications-Affecting-Washington-Res/sb4j-ca4h"
   ],
-  "crosswalk": {
-    "cyberbreaches": "carecloud-2026-03-27"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "CareCloud AWS environment breach exposes 3.7 million patients' records",
+      "summary": "Healthcare IT company CareCloud disclosed that an unauthorized party accessed one of its AWS environments and stole data on 3,756,469 people, including Social Security numbers, financial details and medical information.",
+      "body": "On **27 March 2026**, **CareCloud** (a publicly traded U.S. provider of electronic health records, medical billing, practice management and revenue-cycle software) disclosed in an SEC filing that an unauthorized third party had accessed **one of its Amazon Web Services environments** between **10 and 16 March 2026** and claimed to have exfiltrated data from databases hosted there.\n\nThe full scale only emerged months later. CareCloud began mailing notification letters on **25 July 2026**, and by the end of July state attorney general filings in New Hampshire, Massachusetts, Texas, Maine and California counted at least 345,000 people. On **19 August 2026**, a report to the U.S. Department of Health and Human Services put the total at **3,756,469 individuals**, making it one of the largest U.S. health data breaches of the year.\n\n## What was exposed\n\nAccording to the notification letters, the stolen data includes names, postal addresses, **Social Security numbers**, passport and driver's license numbers, bank account and payment card details, and **medical and health information**. CareCloud is offering affected people 12 to 24 months of identity protection through IDX.\n\nNo ransomware or extortion group has publicly claimed the attack, and CareCloud has not said how the intruders obtained access to the AWS environment or whether a ransom was demanded.\n\n## Why it matters\n\nCareCloud stores and processes records on behalf of tens of thousands of healthcare providers, so a single compromised cloud environment translated into exposure for millions of patients who never dealt with the company directly. The five-month gap between the initial SEC disclosure and the final HHS count is typical of breaches at healthcare service providers, where the vendor has to reconcile data across many client practices before it can say who was affected.",
+      "timeline": [
+        {
+          "date": "2026-03-10",
+          "event": "An unauthorized third party gains access to one of CareCloud's AWS environments; activity continues until 16 March."
+        },
+        {
+          "date": "2026-03-27",
+          "event": "CareCloud discloses the incident in a Form 8-K filing with the U.S. Securities and Exchange Commission."
+        },
+        {
+          "date": "2026-07-25",
+          "event": "CareCloud begins mailing notification letters and offers 12 to 24 months of IDX identity protection."
+        },
+        {
+          "date": "2026-07-30",
+          "event": "State attorney general filings show at least 345,000 people notified so far."
+        },
+        {
+          "date": "2026-08-19",
+          "event": "A filing with the HHS Office for Civil Rights raises the total to 3,756,469 affected individuals."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Violation d'un environnement AWS de CareCloud : les dossiers de 3,7 millions de patients exposés",
+      "summary": "L'éditeur de logiciels de santé CareCloud a révélé qu'un tiers non autorisé avait accédé à l'un de ses environnements AWS et dérobé des données concernant 3 756 469 personnes, dont des numéros de sécurité sociale, des informations financières et des données médicales.",
+      "body": "Le **27 mars 2026**, **CareCloud** (éditeur américain coté en bourse de logiciels de dossiers médicaux électroniques, de facturation médicale, de gestion de cabinet et de cycle de revenus) a révélé dans un dépôt auprès de la SEC qu'un tiers non autorisé avait accédé à **l'un de ses environnements Amazon Web Services** entre le **10 et le 16 mars 2026** et affirmait avoir exfiltré des données de bases hébergées dans cet environnement.\n\nL'ampleur réelle n'est apparue que des mois plus tard. CareCloud a commencé à envoyer des lettres de notification le **25 juillet 2026** et, fin juillet, les déclarations auprès des procureurs généraux du New Hampshire, du Massachusetts, du Texas, du Maine et de la Californie recensaient au moins 345 000 personnes. Le **19 août 2026**, une déclaration auprès du ministère américain de la Santé (HHS) a porté le total à **3 756 469 personnes**, ce qui en fait l'une des plus importantes violations de données de santé de l'année aux États-Unis.\n\n## Données exposées\n\nSelon les lettres de notification, les données dérobées comprennent les noms, adresses postales, **numéros de sécurité sociale**, numéros de passeport et de permis de conduire, coordonnées bancaires et de cartes de paiement, ainsi que des **informations médicales et de santé**. CareCloud propose aux personnes concernées 12 à 24 mois de protection d'identité via IDX.\n\nAucun groupe de rançongiciel ou d'extorsion n'a revendiqué publiquement l'attaque, et CareCloud n'a pas précisé comment les intrus ont obtenu l'accès à l'environnement AWS ni si une rançon a été exigée.\n\n## Pourquoi c'est important\n\nCareCloud stocke et traite des dossiers pour le compte de dizaines de milliers de prestataires de santé : un seul environnement cloud compromis s'est ainsi traduit par l'exposition de millions de patients qui n'avaient jamais eu affaire directement à l'entreprise. L'écart de cinq mois entre la première déclaration à la SEC et le décompte final du HHS est typique des violations chez les prestataires de services de santé, où le fournisseur doit rapprocher les données de nombreux cabinets clients avant de pouvoir identifier les personnes concernées.",
+      "timeline": [
+        {
+          "date": "2026-03-10",
+          "event": "Un tiers non autorisé accède à l'un des environnements AWS de CareCloud ; l'activité se poursuit jusqu'au 16 mars."
+        },
+        {
+          "date": "2026-03-27",
+          "event": "CareCloud révèle l'incident dans un formulaire 8-K déposé auprès de la Securities and Exchange Commission américaine."
+        },
+        {
+          "date": "2026-07-25",
+          "event": "CareCloud commence à envoyer les lettres de notification et propose 12 à 24 mois de protection d'identité IDX."
+        },
+        {
+          "date": "2026-07-30",
+          "event": "Les déclarations auprès des procureurs généraux des États font état d'au moins 345 000 personnes notifiées."
+        },
+        {
+          "date": "2026-08-19",
+          "event": "Une déclaration auprès de l'Office for Civil Rights du HHS porte le total à 3 756 469 personnes concernées."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-03-27T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:12.402Z",
+  "updatedAt": "2026-11-30T21:00:44.675Z"
 }

@@ -1,123 +1,63 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00610",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00610",
   "state": "published",
-  "lang": "en",
-  "title": "Phishing breach at healthtech firm Xsolis exposes 1.4 million people",
-  "summary": "Xsolis, a US healthcare AI vendor, disclosed that a January phishing attack exposed the personal and protected health information of nearly 1.4 million people.",
-  "dates": {
-    "disclosed": "2026-06-23",
-    "occurred": "2026-01-20",
-    "confirmed": "2026-06-19",
-    "published": "2026-06-23T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:56.336Z"
+  "source": {
+    "key": "cb:xsolis-2026-06-23",
+    "hash": "be300a911b345227194df2d8c240a0460c1cc3a2f9bd80c864f3cf75249b0c96"
   },
-  "claim": null,
+  "disclosedOn": "2026-06-23",
+  "occurredOn": "2026-01-20",
+  "confirmedOn": "2026-06-19",
+  "claim": {
+    "victimResponse": "confirmed",
+    "responseOn": "2026-06-19",
+    "responseSource": "https://data.wa.gov/Consumer-Protection/Data-Breach-Notifications-Affecting-Washington-Res/sb4j-ca4h",
+    "responseNote": "breach notice filed with the Washington State Attorney General by Xsolis, Inc. (breach dated 2026-01-22, unauthorized access); the register does not name a group",
+    "checkedOn": "2026-11-28"
+  },
   "classification": {
-    "vector": "phishing",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "unknown",
+    "impact": "data-theft",
+    "vector": "phishing",
     "responseStatus": "contained"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 5.2,
-    "base": 5.2,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 4.9,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:H/PS:3/OB:L/OS:U/SB:N/SS:0/H:P-PRI3/AS:C/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "special",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-03346",
-    "name": "Xsolis",
-    "slug": "xsolis",
-    "sectors": [
-      "healthcare",
-      "information"
-    ],
-    "naics": [
-      "62",
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "sectors": [
+    "healthcare",
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "phishing",
+    "data-breach",
+    "healthcare",
+    "business-associate",
+    "protected-health-information"
+  ],
+  "figures": {
     "recordsAffected": 1396519,
-    "peopleAffected": 1396519,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "peopleAffected": 1396519
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:H/PS:3/OB:L/OS:U/SB:N/SS:0/H:P-PRI3",
+  "victim": {
+    "name": "Xsolis",
+    "hq": {
+      "lat": 35.9251,
+      "lng": -86.8689,
+      "city": "Franklin, Tennessee"
+    }
+  },
+  "parties": [
     {
-      "date": "2026-01-20",
-      "event": "A targeted phishing attack gives an unauthorized actor access to part of the Xsolis environment."
-    },
-    {
-      "date": "2026-01-22",
-      "event": "Xsolis detects the unauthorized activity, contains it and isolates affected hosts and accounts."
-    },
-    {
-      "date": "2026-06-23",
-      "event": "Xsolis publicly discloses the breach as it is added to the federal HHS breach portal, listing 1,396,519 affected individuals."
+      "role": "victim",
+      "ref": "ORG-03346",
+      "name": "Xsolis"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "xsolis-2026-06-23"
+  },
   "references": [
     "https://www.bleepingcomputer.com/news/security/healthtech-firm-xolis-suffers-data-breach-impacting-14-million-people/",
     "https://www.securityweek.com/xsolis-data-breach-affects-1-4-million-individuals/",
@@ -126,20 +66,47 @@
     "https://oag.ca.gov/privacy/databreach/list",
     "https://data.wa.gov/Consumer-Protection/Data-Breach-Notifications-Affecting-Washington-Res/sb4j-ca4h"
   ],
-  "crosswalk": {
-    "cyberbreaches": "xsolis-2026-06-23"
-  },
-  "veris": {
-    "action": [
-      "social"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Phishing breach at healthtech firm Xsolis exposes 1.4 million people",
+      "summary": "Xsolis, a US healthcare AI vendor, disclosed that a January phishing attack exposed the personal and protected health information of nearly 1.4 million people.",
+      "body": "On **23 June 2026**, **Xsolis** — a US-based healthcare technology company whose AI-driven software is used by hospitals and health insurers for utilization management, medical-necessity review and revenue-cycle decisions — disclosed a data breach affecting nearly **1.4 million** people. As a HIPAA business associate that handles data on behalf of more than 600 health organizations, the breach makes Xsolis one of the larger business-associate incidents reported so far in 2026.\n\n## What happened\n\nAccording to Xsolis, the incident stemmed from a **targeted phishing attack** that began on **20 January 2026** and gave an unauthorized actor access to a limited portion of its environment. The company said it detected the activity on **22 January 2026**, interrupted and contained it, ended the unauthorized access, and isolated the affected hosts and user accounts before bringing in outside cybersecurity experts.\n\nThe breach was added to the **US Department of Health and Human Services** breach portal, where the number of affected individuals was listed as **1,396,519**. No ransomware was reported deployed, and no threat actor had publicly claimed responsibility at the time of disclosure.\n\n## Impact\n\nXsolis said the attacker accessed files containing personal and **protected health information** that the company had received from its clients. The exposed data included **names, dates of birth, addresses, Social Security numbers, health-insurance information** and **medical-treatment information**. The company stated it was **not aware of any actual or attempted misuse** of the information as of its notice and said it was notifying affected individuals.\n\n## Why it matters\n\nThe breach is another reminder that a single successful phishing email against a healthcare vendor can expose the sensitive records of well over a million patients who never directly interacted with that company. Business associates sit on large pools of protected health information aggregated from many providers, making them attractive targets and amplifying the blast radius of even a contained intrusion. Durable identifiers such as Social Security numbers and medical histories cannot simply be reset, leaving affected patients exposed to fraud and identity theft long after remediation.",
+      "timeline": [
+        {
+          "date": "2026-01-20",
+          "event": "A targeted phishing attack gives an unauthorized actor access to part of the Xsolis environment."
+        },
+        {
+          "date": "2026-01-22",
+          "event": "Xsolis detects the unauthorized activity, contains it and isolates affected hosts and accounts."
+        },
+        {
+          "date": "2026-06-23",
+          "event": "Xsolis publicly discloses the breach as it is added to the federal HHS breach portal, listing 1,396,519 affected individuals."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Une attaque par hameçonnage chez la healthtech Xsolis expose 1,4 million de personnes",
+      "summary": "Xsolis, éditeur américain de logiciels d'IA pour la santé, a révélé qu'une attaque par hameçonnage en janvier avait exposé les données personnelles et de santé de près de 1,4 million de personnes.",
+      "body": "Le **23 juin 2026**, **Xsolis** — une entreprise américaine de technologies de santé dont les logiciels d'IA sont utilisés par des hôpitaux et des assureurs pour la gestion de l'utilisation, l'examen de la nécessité médicale et les décisions liées au cycle de facturation — a révélé une fuite de données touchant près de **1,4 million** de personnes. En tant que « business associate » au sens de la loi HIPAA, qui traite des données pour le compte de plus de 600 organisations de santé, Xsolis figure parmi les plus importants incidents de ce type signalés jusqu'ici en 2026.\n\n## Ce qui s'est passé\n\nSelon Xsolis, l'incident provient d'une **attaque ciblée par hameçonnage** débutée le **20 janvier 2026**, qui a donné à un acteur non autorisé l'accès à une partie limitée de son environnement. L'entreprise indique avoir détecté l'activité le **22 janvier 2026**, l'avoir interrompue et contenue, mis fin à l'accès non autorisé et isolé les hôtes et comptes utilisateurs concernés avant de faire appel à des experts externes en cybersécurité.\n\nLa fuite a été ajoutée au portail des violations du **département américain de la Santé (HHS)**, où le nombre de personnes concernées est indiqué comme étant de **1 396 519**. Aucun rançongiciel n'aurait été déployé, et aucun acteur malveillant n'avait revendiqué publiquement l'attaque au moment de la divulgation.\n\n## Impact\n\nXsolis a précisé que l'attaquant avait accédé à des fichiers contenant des informations personnelles et des **informations de santé protégées** que l'entreprise avait reçues de ses clients. Les données exposées comprenaient des **noms, dates de naissance, adresses, numéros de sécurité sociale, informations d'assurance maladie** et **informations de traitement médical**. L'entreprise a déclaré n'avoir **connaissance d'aucune utilisation abusive avérée ou tentée** des informations au moment de sa notification et indiqué qu'elle informait les personnes concernées.\n\n## Pourquoi c'est important\n\nCette fuite rappelle qu'un seul courriel d'hameçonnage réussi contre un prestataire de santé peut exposer les dossiers sensibles de bien plus d'un million de patients qui n'ont jamais interagi directement avec cette entreprise. Les « business associates » concentrent de vastes ensembles d'informations de santé protégées agrégées auprès de nombreux prestataires, ce qui en fait des cibles attractives et amplifie la portée même d'une intrusion contenue. Des identifiants durables comme les numéros de sécurité sociale et les antécédents médicaux ne peuvent pas être simplement réinitialisés, exposant les patients concernés à la fraude et à l'usurpation d'identité bien après la remédiation.",
+      "timeline": [
+        {
+          "date": "2026-01-20",
+          "event": "Une attaque ciblée par hameçonnage donne à un acteur non autorisé l'accès à une partie de l'environnement de Xsolis."
+        },
+        {
+          "date": "2026-01-22",
+          "event": "Xsolis détecte l'activité non autorisée, la contient et isole les hôtes et comptes affectés."
+        },
+        {
+          "date": "2026-06-23",
+          "event": "Xsolis divulgue publiquement la fuite alors qu'elle est ajoutée au portail fédéral du HHS, recensant 1 396 519 personnes concernées."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-06-23T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:20.985Z",
+  "updatedAt": "2026-11-30T21:00:56.336Z"
 }

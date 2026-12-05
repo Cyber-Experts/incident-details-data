@@ -1,135 +1,60 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2024-00126",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2024-00126",
   "state": "published",
-  "lang": "en",
-  "title": "Electrica Group Lynx ransomware attack",
-  "summary": "The Lynx ransomware gang breached Electrica Group, one of Romania's largest electricity suppliers serving 3.8 million users, disrupting customer-facing services while SCADA and other critical grid systems were isolated and kept running.",
-  "dates": {
-    "disclosed": "2024-12-09",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2024-12-09T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:21.892Z"
+  "source": {
+    "key": "cb:electrica-2024",
+    "hash": "5c49bf5886c211e47aa313e043198521e2f65976be5c7c4e9fef03e3550d7f94"
   },
-  "claim": null,
+  "disclosedOn": "2024-12-09",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "criminal",
-    "responseStatus": "resolved"
+    "responseStatus": "resolved",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.7,
-    "base": 1.9,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 1.4,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:H/PS:1/OB:L/OS:U/SB:U/SS:U/H:P-PRI1/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
+  "sectors": [
+    "utilities"
+  ],
+  "countries": [
+    "RO"
+  ],
+  "tags": [
+    "ransomware",
+    "lynx",
+    "energy",
+    "critical-infrastructure",
+    "romania"
+  ],
+  "figures": {
+    "peopleAffected": 3800000
   },
   "victim": {
-    "id": "ORG-01125",
     "name": "Electrica Group",
-    "slug": "electrica-group",
-    "sectors": [
-      "utilities"
-    ],
-    "naics": [
-      "22"
-    ],
-    "countries": [
-      "RO"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 44.4268,
+      "lng": 26.1025,
+      "city": "Bucharest"
+    }
   },
-  "actors": [
+  "actorNames": [
+    "Lynx"
+  ],
+  "parties": [
     {
-      "id": "ACT-00187",
-      "name": "Lynx",
-      "slug": "lynx"
+      "role": "victim",
+      "ref": "ORG-01125",
+      "name": "Electrica Group"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00187",
+      "name": "Lynx"
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "electrica-2024"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": 3800000,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2024-12-09",
-      "event": "Electrica Group publicly announces it is the target of an ongoing cyberattack and notifies authorities."
-    },
-    {
-      "date": "2024-12-09",
-      "event": "The company implements protective measures, isolating systems and causing temporary disruption to customer-facing services."
-    },
-    {
-      "date": "2024-12-09",
-      "event": "Romania's Energy Minister Sebastian Burduja states that Electrica's SCADA and other critical systems were isolated and unaffected."
-    },
-    {
-      "date": "2024-12-10",
-      "event": "Romania's National Cyber Security Directorate (DNSC) attributes the attack to the Lynx ransomware gang."
-    },
-    {
-      "date": "2024-12-12",
-      "event": "Electrica continues recovery; the company assures the 3.8 million users it serves that electricity supply and metering remain secure."
-    }
-  ],
   "references": [
     "https://www.bleepingcomputer.com/news/security/lynx-ransomware-behind-electrica-energy-supplier-cyberattack/",
     "https://www.bleepingcomputer.com/news/security/romanian-energy-supplier-electrica-hit-by-ransomware-attack/",
@@ -137,21 +62,63 @@
     "https://www.romania-insider.com/romanian-electrica-cyberattack-december-2024",
     "https://www.scworld.com/brief/electrica-group-impacted-by-ongoing-ransomware-attack"
   ],
-  "crosswalk": {
-    "cyberbreaches": "electrica-2024"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "Electrica Group Lynx ransomware attack",
+      "summary": "The Lynx ransomware gang breached Electrica Group, one of Romania's largest electricity suppliers serving 3.8 million users, disrupting customer-facing services while SCADA and other critical grid systems were isolated and kept running.",
+      "body": "On **9 December 2024**, **Electrica Group** — one of Romania's largest electricity distribution and supply companies, serving more than **3.8 million users** across Muntenia and Transylvania — disclosed that it was the target of an ongoing **ransomware** attack. Romania's National Cyber Security Directorate (DNSC) later attributed the intrusion to the **Lynx** ransomware gang, making it one of the highest-profile attacks on the country's power sector.\n\n## What happened\n\nElectrica announced on **9 December 2024** that it was facing a cyberattack and immediately implemented **protective measures**, deliberately isolating parts of its infrastructure. Those defensive shutdowns caused **temporary disruption to customer-facing services** — call centres, online portals and customer interactions — rather than damage from the malware itself.\n\nCrucially, Romania's **Energy Minister Sebastian Burduja** confirmed that the company's **SCADA systems and other critical grid-control infrastructure were isolated and unaffected**, so electricity supply and distribution continued normally. The DNSC identified the **Lynx** ransomware operation, a group whose encryptor is believed to be based on the leaked **INC Ransom** source code and which has claimed victims across the energy, oil and gas sectors.\n\n## Impact\n\n- **Customer-facing services** were temporarily disrupted as systems were isolated for protection.\n- **Critical operational technology (SCADA)** and the electricity grid were **not affected**; supply and metering continued.\n- The company serves **3.8 million users**, so the potential blast radius was very large even though grid operations were preserved.\n- Electrica, a listed company, publicly reassured customers and investors that no critical service had been compromised.\n\n## Response\n\nElectrica worked with the **DNSC**, national authorities and external specialists to investigate and recover. The company emphasised that the **separation between business IT and operational technology** prevented the ransomware from reaching grid-control systems — the same OT-segmentation lesson seen in other energy-sector incidents. There was no public confirmation of a ransom demand being paid.\n\n## Why it matters\n\nComing alongside a broader wave of attacks on Romanian institutions in late 2024 (including an annulled presidential election marred by cyber concerns), the Electrica incident underscored that **electricity suppliers are prime ransomware targets** and that defending **critical national infrastructure** depends on rigorous IT/OT separation. It reinforced the value of **proactive isolation** — accepting customer-service downtime to protect grid stability — and added urgency to Romania's implementation of the **NIS2 Directive** for essential service operators.",
+      "timeline": [
+        {
+          "date": "2024-12-09",
+          "event": "Electrica Group publicly announces it is the target of an ongoing cyberattack and notifies authorities."
+        },
+        {
+          "date": "2024-12-09",
+          "event": "The company implements protective measures, isolating systems and causing temporary disruption to customer-facing services."
+        },
+        {
+          "date": "2024-12-09",
+          "event": "Romania's Energy Minister Sebastian Burduja states that Electrica's SCADA and other critical systems were isolated and unaffected."
+        },
+        {
+          "date": "2024-12-10",
+          "event": "Romania's National Cyber Security Directorate (DNSC) attributes the attack to the Lynx ransomware gang."
+        },
+        {
+          "date": "2024-12-12",
+          "event": "Electrica continues recovery; the company assures the 3.8 million users it serves that electricity supply and metering remain secure."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel Lynx contre Electrica Group",
+      "summary": "Le gang de rançongiciels Lynx a compromis Electrica Group, l'un des plus grands fournisseurs d'électricité de Roumanie desservant 3,8 millions d'utilisateurs, perturbant les services clients tandis que les systèmes SCADA et autres systèmes critiques du réseau étaient isolés et maintenus en service.",
+      "body": "Le **9 décembre 2024**, **Electrica Group** — l'une des plus grandes entreprises roumaines de distribution et de fourniture d'électricité, desservant plus de **3,8 millions d'utilisateurs** en Munténie et en Transylvanie — a révélé être la cible d'une attaque par **rançongiciel** en cours. La Direction nationale de la cybersécurité (DNSC) de Roumanie a ensuite attribué l'intrusion au gang de rançongiciels **Lynx**, ce qui en fait l'une des attaques les plus médiatisées contre le secteur électrique du pays.\n\n## Ce qui s'est passé\n\nElectrica a annoncé le **9 décembre 2024** qu'elle faisait face à une cyberattaque et a immédiatement mis en œuvre des **mesures de protection**, isolant délibérément des parties de son infrastructure. Ces arrêts défensifs ont provoqué une **perturbation temporaire des services clients** — centres d'appels, portails en ligne et interactions clients — plutôt que des dommages dus au logiciel malveillant lui-même.\n\nÉlément crucial, le **ministre roumain de l'Énergie Sebastian Burduja** a confirmé que les **systèmes SCADA et autres infrastructures critiques de contrôle du réseau étaient isolés et non affectés**, de sorte que la fourniture et la distribution d'électricité se sont poursuivies normalement. La DNSC a identifié l'opération de rançongiciel **Lynx**, un groupe dont le chiffreur serait basé sur le code source divulgué d'**INC Ransom** et qui a revendiqué des victimes dans les secteurs de l'énergie, du pétrole et du gaz.\n\n## Impact\n\n- Les **services clients** ont été temporairement perturbés à mesure que les systèmes étaient isolés par protection.\n- La **technologie opérationnelle critique (SCADA)** et le réseau électrique n'ont **pas été affectés** ; la fourniture et le comptage ont continué.\n- L'entreprise dessert **3,8 millions d'utilisateurs**, de sorte que le périmètre d'impact potentiel était très vaste même si les opérations du réseau ont été préservées.\n- Electrica, société cotée, a publiquement rassuré clients et investisseurs sur l'absence de compromission de tout service critique.\n\n## Réponse\n\nElectrica a travaillé avec la **DNSC**, les autorités nationales et des spécialistes externes pour enquêter et se rétablir. L'entreprise a souligné que la **séparation entre l'informatique de gestion et la technologie opérationnelle** avait empêché le rançongiciel d'atteindre les systèmes de contrôle du réseau — la même leçon de segmentation OT observée dans d'autres incidents du secteur énergétique. Aucun paiement de rançon n'a été confirmé publiquement.\n\n## Pourquoi c'est important\n\nSurvenant en parallèle d'une vague plus large d'attaques contre des institutions roumaines fin 2024 (dont une élection présidentielle annulée entachée de préoccupations cyber), l'incident Electrica a souligné que les **fournisseurs d'électricité sont des cibles privilégiées des rançongiciels** et que la défense des **infrastructures nationales critiques** dépend d'une séparation rigoureuse IT/OT. Il a renforcé la valeur de l'**isolement proactif** — accepter une interruption du service client pour protéger la stabilité du réseau — et a ajouté de l'urgence à la mise en œuvre par la Roumanie de la **directive NIS2** pour les opérateurs de services essentiels.",
+      "timeline": [
+        {
+          "date": "2024-12-09",
+          "event": "Electrica Group annonce publiquement être la cible d'une cyberattaque en cours et alerte les autorités."
+        },
+        {
+          "date": "2024-12-09",
+          "event": "L'entreprise met en œuvre des mesures de protection, isolant des systèmes et provoquant une perturbation temporaire des services clients."
+        },
+        {
+          "date": "2024-12-09",
+          "event": "Le ministre roumain de l'Énergie Sebastian Burduja déclare que les systèmes SCADA et autres systèmes critiques d'Electrica étaient isolés et non affectés."
+        },
+        {
+          "date": "2024-12-10",
+          "event": "La Direction nationale de la cybersécurité (DNSC) de Roumanie attribue l'attaque au gang de rançongiciels Lynx."
+        },
+        {
+          "date": "2024-12-12",
+          "event": "Electrica poursuit sa reprise ; l'entreprise assure aux 3,8 millions d'utilisateurs qu'elle dessert que la fourniture d'électricité et le comptage restent sécurisés."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2024-12-09T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:15.400Z",
+  "updatedAt": "2026-11-30T20:59:21.892Z"
 }

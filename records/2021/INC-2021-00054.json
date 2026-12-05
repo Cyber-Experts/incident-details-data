@@ -1,0 +1,144 @@
+{
+  "id": "INC-2021-00054",
+  "state": "withdrawn",
+  "mergedInto": "INC-2021-00053",
+  "source": {
+    "key": "cb:hse-ireland-conti-2021"
+  },
+  "disclosedOn": "2021-05-14",
+  "occurredOn": "2021-03-18",
+  "classification": {
+    "confidence": "reported",
+    "impact": "extortion",
+    "motive": "financial",
+    "responseStatus": "contained",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "healthcare",
+    "public-administration"
+  ],
+  "countries": [
+    "IE"
+  ],
+  "tags": [
+    "ransomware",
+    "conti",
+    "wizard-spider",
+    "healthcare",
+    "national-shutdown",
+    "phi",
+    "ireland",
+    "no-pay"
+  ],
+  "figures": {
+    "lossUsd": 110000000,
+    "ransomDemandedUsd": 19999000
+  },
+  "victim": {
+    "name": "Health Service Executive (HSE) of Ireland",
+    "hq": {
+      "lat": 53.3498,
+      "lng": -6.2603,
+      "city": "Dublin, Ireland"
+    }
+  },
+  "actorNames": [
+    "Conti",
+    "WIZARD SPIDER"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-00760",
+      "name": "Health Service Executive (HSE) of Ireland"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00100",
+      "name": "Conti"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00101",
+      "name": "WIZARD SPIDER"
+    }
+  ],
+  "crosswalk": {
+    "cyberbreaches": "hse-ireland-conti-2021"
+  },
+  "references": [
+    "https://en.wikipedia.org/wiki/Health_Service_Executive_ransomware_attack",
+    "https://krebsonsecurity.com/2021/12/inside-irelands-public-healthcare-ransomware-scare/",
+    "https://www.cpomagazine.com/cyber-security/irish-healthcare-system-requires-more-than-100-million-to-recover-from-the-conti-ransomware-attack/",
+    "https://www.hhs.gov/sites/default/files/lessons-learned-hse-attack.pdf",
+    "https://www.paubox.com/blog/conti-ransomware-attack-irelands-healthcare-system-cost-100m"
+  ],
+  "texts": {
+    "en": {
+      "title": "HSE Ireland Conti ransomware national healthcare shutdown (2021)",
+      "summary": "Conti operators tricked an HSE user into downloading a booby-trapped Excel attachment; the resulting ransomware forced the Health Service Executive to shut down all of Ireland's healthcare IT systems and exfiltrated 700 GB including COVID-19 vaccination PHI. Recovery cost exceeded €100 million.",
+      "body": "On **14 May 2021**, the **Health Service Executive (HSE)** — Ireland's national public-health service — was hit by **Conti ransomware**. To stop the spread, the HSE shut down **all of its IT systems, nationwide**. Hospitals reverted to paper. Appointments were cancelled across the country. It is the largest known ransomware attack against a public-health system anywhere in the world.\n\n## What happened\n\nThe intrusion began on **18 March 2021** with a textbook phishing attack: a Microsoft Excel attachment delivered to one user, opened, and executed. **Conti**, operated by the Russian-linked **Wizard Spider** group, established quiet access and dwelled in the network for two months before detonating its ransomware payload on **14 May**.\n\nThe HSE's response was to **disconnect its entire IT estate**. Faced with the alternative — letting the ransomware spread to systems supporting cancer treatment, emergency departments, and maternity care — the HSE chose the operational catastrophe of going dark. Hospital workers reverted to **pen and paper** for prescriptions, lab requests, and patient tracking. The National Maternity Hospital warned of \"significant disruption\". COVID-19 vaccination rollouts continued, but with the systems running them severely degraded.\n\nConti exfiltrated approximately **700 GB** of data, including public-health information for thousands of people who had received a COVID-19 vaccine. The group demanded **$19,999,000** in ransom. The HSE refused to pay. A few days later, Conti — facing global public outrage at attacking a healthcare system during the pandemic — **released a free decryption tool**. But it kept the stolen data and threatened to sell or publish it.\n\nIreland's High Court issued injunctions blocking publication of the stolen records. Recovery dragged for months and was projected to cost **at least €100 million** for IT change, partner support, and vendor work — with the broader impact (lost healthcare capacity, IT overhaul) substantially higher.\n\n## Impact\n\n- **All HSE IT systems** shut down nationally; healthcare delivery degraded for weeks.\n- **~700 GB** of data exfiltrated, including COVID-19 vaccine PHI.\n- HSE **refused to pay** the $19,999,000 ransom.\n- Conti released a free decryptor under public pressure but retained stolen data.\n- Recovery cost **at least €100 million**; later projected higher.\n\n## Why it matters\n\nThe HSE attack is the canonical reference for **why national health services are uniquely exposed to ransomware**: thin IT budgets, fragmented architectures, weak segmentation, life-and-death operational dependencies, and high media salience that creates leverage for the attacker. The Irish PWC post-incident review — published openly — has been studied by every major Western health service since.",
+      "timeline": [
+        {
+          "date": "2021-03-18",
+          "event": "A user at an HSE site downloads a booby-trapped Microsoft Excel attachment from a phishing email; Conti operators establish initial access."
+        },
+        {
+          "date": "2021-05-14",
+          "event": "Conti detonates ransomware across HSE networks. The HSE shuts down all of Ireland's healthcare IT systems nationwide. Hospitals revert to paper-and-pen; appointments are cancelled across the country."
+        },
+        {
+          "date": "2021-05-20",
+          "event": "Conti releases a free decryptor for the HSE — apparently after the publicity of attacking a national health service became too damaging — but threatens to sell or publish the 700 GB of exfiltrated data unless $19.999M is paid."
+        },
+        {
+          "date": "2021-05-21",
+          "event": "HSE refuses to pay; Ireland's High Court issues injunctions blocking publication of the stolen data."
+        },
+        {
+          "date": "2021-06",
+          "event": "HSE Director General publicly estimates recovery costs could exceed €100 million; the broader cost (lost capacity, IT overhaul) is later projected at far more."
+        },
+        {
+          "date": "2021-12",
+          "event": "PWC's independent post-incident review identifies systemic underfunding of HSE cybersecurity, lack of MFA on critical accounts, and weak segmentation as enabling factors."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Rançongiciel Conti contre HSE Irlande — arrêt national du système de santé (2021)",
+      "summary": "Les opérateurs de Conti ont piégé un utilisateur du HSE pour qu'il télécharge une pièce jointe Excel malveillante ; le rançongiciel qui en a résulté a contraint le Health Service Executive à arrêter tous les systèmes informatiques de santé en Irlande et a exfiltré 700 Go de données, dont des informations médicales sur la vaccination COVID-19. Le coût de la remise en état a dépassé 100 millions d'euros.",
+      "body": "Le **14 mai 2021**, le **Health Service Executive (HSE)** — le service de santé publique national d'Irlande — a été frappé par le rançongiciel **Conti**. Pour stopper la propagation, le HSE a arrêté **l'ensemble de son parc informatique, à l'échelle nationale**. Les hôpitaux sont revenus au papier. Les rendez-vous ont été annulés dans tout le pays. Il s'agit de la plus grande attaque par rançongiciel connue contre un système de santé publique dans le monde.\n\n## Ce qui s'est passé\n\nL'intrusion a commencé le **18 mars 2021** par une attaque d'hameçonnage classique : une pièce jointe Microsoft Excel envoyée à un utilisateur, ouverte et exécutée. **Conti**, opéré par le groupe **Wizard Spider** lié à la Russie, a établi un accès discret et est resté dans le réseau pendant deux mois avant de déclencher sa charge utile de rançongiciel le **14 mai**.\n\nLa réponse du HSE a été de **déconnecter l'intégralité de son parc informatique**. Face à l'alternative — laisser le rançongiciel se propager aux systèmes prenant en charge le traitement du cancer, les urgences et les soins de maternité — le HSE a choisi la catastrophe opérationnelle de tout couper. Les personnels hospitaliers sont revenus au **papier et au stylo** pour les ordonnances, les demandes de laboratoire et le suivi des patients. La maternité nationale a averti d'une « perturbation importante ». Les campagnes de vaccination COVID-19 se sont poursuivies, mais avec des systèmes gravement dégradés.\n\nConti a exfiltré environ **700 Go** de données, dont des informations de santé publique relatives à des milliers de personnes ayant reçu un vaccin contre la COVID-19. Le groupe a exigé **19 999 000 $** de rançon. Le HSE a refusé de payer. Quelques jours plus tard, Conti — face à l'indignation mondiale provoquée par l'attaque d'un système de santé en pleine pandémie — a **publié un outil de déchiffrement gratuit**. Mais le groupe a conservé les données volées et a menacé de les vendre ou de les publier.\n\nLa Haute Cour d'Irlande a émis des injonctions bloquant la publication des dossiers volés. La remise en état s'est étalée sur plusieurs mois et a été estimée à **au moins 100 millions d'euros** pour la transformation informatique, le soutien partenaires et les travaux de prestataires — l'impact global (capacité de soins perdue, refonte informatique) étant nettement plus élevé.\n\n## Impact\n\n- **Tous les systèmes informatiques du HSE** arrêtés à l'échelle nationale ; prestation de soins dégradée pendant des semaines.\n- **~700 Go** de données exfiltrées, dont des PHI sur la vaccination COVID-19.\n- Le HSE **a refusé de payer** la rançon de 19 999 000 $.\n- Conti a publié un déchiffreur gratuit sous la pression publique mais a conservé les données volées.\n- Coût de remise en état **d'au moins 100 millions d'euros** ; estimations ultérieures plus élevées.\n\n## Pourquoi cela compte\n\nL'attaque du HSE est la référence canonique pour **comprendre pourquoi les services de santé nationaux sont particulièrement exposés aux rançongiciels** : budgets informatiques minces, architectures fragmentées, segmentation faible, dépendances opérationnelles vitales et forte exposition médiatique qui crée un levier pour l'attaquant. Le bilan post-incident irlandais réalisé par PWC — publié ouvertement — a été étudié par tous les grands services de santé occidentaux depuis.",
+      "timeline": [
+        {
+          "date": "2021-03-18",
+          "event": "Un utilisateur d'un site du HSE télécharge une pièce jointe Microsoft Excel piégée provenant d'un courriel d'hameçonnage ; les opérateurs de Conti établissent un accès initial."
+        },
+        {
+          "date": "2021-05-14",
+          "event": "Conti déclenche le rançongiciel à travers les réseaux du HSE. Le HSE arrête tous les systèmes informatiques de santé en Irlande. Les hôpitaux reviennent au papier-crayon ; les rendez-vous sont annulés à l'échelle du pays."
+        },
+        {
+          "date": "2021-05-20",
+          "event": "Conti publie un déchiffreur gratuit pour le HSE — apparemment après que la publicité d'une attaque contre un service de santé national est devenue trop dommageable — mais menace de vendre ou publier les 700 Go de données exfiltrées sauf paiement de 19,999 M$."
+        },
+        {
+          "date": "2021-05-21",
+          "event": "Le HSE refuse de payer ; la Haute Cour d'Irlande émet des injonctions bloquant la publication des données volées."
+        },
+        {
+          "date": "2021-06",
+          "event": "Le directeur général du HSE estime publiquement que les coûts de remise en état pourraient dépasser 100 millions d'euros ; le coût global (capacité perdue, refonte informatique) sera plus tard projeté à un montant bien supérieur."
+        },
+        {
+          "date": "2021-12",
+          "event": "Le bilan post-incident indépendant de PWC identifie comme facteurs aggravants un sous-financement systémique de la cybersécurité du HSE, l'absence de MFA sur les comptes critiques et une segmentation faible."
+        }
+      ]
+    }
+  },
+  "publishedAt": "2021-05-14T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:06.523Z",
+  "updatedAt": "2026-11-28T03:30:58.144Z"
+}

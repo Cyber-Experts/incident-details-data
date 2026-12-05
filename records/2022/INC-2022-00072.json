@@ -1,177 +1,136 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2022-00072",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2022-00072",
   "state": "published",
-  "lang": "en",
-  "title": "Rockstar Games GTA VI leak (Lapsus$)",
-  "summary": "A teenage Lapsus$ member breached Rockstar Games' internal Slack and developer systems via social engineering, then leaked roughly 90 in-development clips of the unreleased Grand Theft Auto VI — one of the largest leaks in video-game history.",
-  "dates": {
-    "disclosed": "2022-09-18",
-    "occurred": "2022-09-15",
-    "confirmed": null,
-    "published": "2022-09-18T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:12.352Z"
+  "source": {
+    "key": "cb:rockstar-gta-2022",
+    "hash": "35ebc6728d6ad03f861c068721c561ec575cb2c07701bb001aa2b896027ccf73"
   },
-  "claim": null,
+  "disclosedOn": "2022-09-18",
+  "occurredOn": "2022-09-15",
   "classification": {
-    "vector": "social-engineering",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "impact": "data-theft",
+    "vector": "social-engineering",
     "responseStatus": "resolved"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.1,
-    "base": 1.2,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U",
-      "CO": "6"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:1/OB:L/OS:U/SB:U/SS:U/H:P-PRI1/AS:R/AC:U/CO:6"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "social-engineering",
+    "lapsus",
+    "data-leak",
+    "gaming",
+    "insider-threat-style-access"
+  ],
+  "figures": {
+    "lossUsd": 5000000
   },
   "victim": {
-    "id": "ORG-00896",
     "name": "Rockstar Games",
-    "slug": "rockstar-games",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 40.7411,
+      "lng": -74.0061,
+      "city": "New York, New York"
+    }
   },
-  "actors": [
+  "actorNames": [
+    "LAPSUS"
+  ],
+  "parties": [
     {
-      "id": "ACT-00122",
-      "name": "LAPSUS",
-      "slug": "lapsus",
-      "aliases": [
-        "LAPSUS$",
-        "DEV-0537",
-        "SLIPPY SPIDER",
-        "Strawberry Tempest",
-        "UNC3661"
-      ],
-      "externalIds": {
-        "misp": "d9e5be22-1a04-4956-af6c-37af02330980",
-        "mitre": "G1004",
-        "malpedia": "LAPSUS"
-      }
+      "role": "victim",
+      "ref": "ORG-00896",
+      "name": "Rockstar Games"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00122",
+      "name": "LAPSUS"
+    },
+    {
+      "role": "campaign",
+      "ref": "campaign/lapsus-2022-extortion-spree",
+      "name": "lapsus-2022-extortion-spree"
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [
-    {
-      "name": "lapsus-2022-extortion-spree",
-      "slug": "lapsus-2022-extortion-spree"
-    }
-  ],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "rockstar-gta-2022"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": 5000000,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2022-09-15",
-      "event": "Around the same week, Lapsus$ member Arion Kurtaj breaches Uber via social-engineering / MFA fatigue, demonstrating the group's active extortion spree."
-    },
-    {
-      "date": "2022-09-18",
-      "event": "A new GTAForums user, \"teapotuberhacker\", posts roughly 90 video clips and source/test footage of the unreleased Grand Theft Auto VI, claiming access to Rockstar's internal Slack and game source code."
-    },
-    {
-      "date": "2022-09-19",
-      "event": "Rockstar Games confirms a \"network intrusion\" in which an unauthorized third party accessed and downloaded confidential information including early development footage of the next Grand Theft Auto."
-    },
-    {
-      "date": "2022-09-23",
-      "event": "City of London Police, supported by the UK National Cyber Crime Unit, arrest a 17-year-old in Oxfordshire on suspicion of hacking."
-    },
-    {
-      "date": "2023-08",
-      "event": "A London jury finds Kurtaj responsible for the Rockstar, Uber, Nvidia and Revolut intrusions; he was deemed unfit to stand trial due to severe autism, so the jury ruled on the facts."
-    },
-    {
-      "date": "2023-12-21",
-      "event": "Kurtaj is sentenced to an indefinite hospital order, to remain in a secure hospital until clinicians judge he is no longer a danger to the public."
-    }
-  ],
   "references": [
     "https://www.bbc.com/news/technology-67663128",
     "https://www.engadget.com/gta-vi-hacker-arrested-report-uber-uk-lapsus-151958335.html",
     "https://kotaku.com/gta-vi-6-hacker-leak-uber-lapsus-rockstar-teapot-1849569292",
     "https://www.cbsnews.com/news/grand-theft-auto-leak-teen-hacker-hospitalized/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "rockstar-gta-2022"
-  },
-  "veris": {
-    "action": [
-      "social"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Rockstar Games GTA VI leak (Lapsus$)",
+      "summary": "A teenage Lapsus$ member breached Rockstar Games' internal Slack and developer systems via social engineering, then leaked roughly 90 in-development clips of the unreleased Grand Theft Auto VI — one of the largest leaks in video-game history.",
+      "body": "On **18 September 2022**, a forum user calling themselves **\"teapotuberhacker\"** posted roughly **90 video clips** of the unreleased **Grand Theft Auto VI** to GTAForums, alongside claims of access to Rockstar Games' internal source code and Slack workspace. It was one of the **largest unauthorized leaks in video-game history**, and it was carried out not through a sophisticated exploit chain but through **social engineering** by a teenage member of the extortion group **Lapsus$**.\n\n## What happened\n\nThe same actor — later identified as **Arion Kurtaj** — had days earlier breached **Uber** using MFA-fatigue and social-engineering techniques characteristic of Lapsus$. Against Rockstar, the intruder obtained access to internal communications (Slack) and development systems, then exfiltrated early build footage of the in-development GTA VI.\n\nRockstar confirmed the intrusion on **19 September 2022**, describing it as a \"network intrusion in which an unauthorized third party illegally accessed and downloaded confidential information from our systems.\" The company stressed that it did **not anticipate any disruption** to its live services or long-term development of the game.\n\nRemarkably, court evidence later established that Kurtaj carried out part of the Rockstar attack **while on bail** for earlier offences — with his laptop confiscated — using an **Amazon Fire TV Stick, a hotel television, and a mobile phone**. He breached the company's internal messaging system and issued a 24-hour ultimatum demanding contact or he would release source code and assets.\n\n## Impact\n\n- **~90 clips** and associated assets of the unreleased GTA VI were leaked publicly, spreading rapidly across social media before takedowns.\n- Rockstar told the court the incident cost the company approximately **US$5 million** plus substantial staff time in remediation.\n- No customer data breach or financial-records compromise was reported; the damage was confidential intellectual property and reputational.\n- Rockstar locked down social-media comments and worked with platforms to remove the leaked material; GTA VI development continued, with the game's first official trailer released in December 2023.\n\n## Attribution\n\nThe leak was the work of **Lapsus$**, a loosely-organized group of mostly teenage actors responsible in 2021–2022 for intrusions at Nvidia, Microsoft, Samsung, Okta, BT/EE, Revolut and Uber. **Arion Kurtaj**, a teenager from Oxfordshire, England, was arrested on **23 September 2022**. In **August 2023** a London jury found him responsible for the Rockstar, Uber, Nvidia and Revolut intrusions; because he was deemed unfit to stand trial due to severe autism, the jury ruled on the facts of the case rather than returning a conventional verdict. On **21 December 2023** he received an **indefinite hospital order**.\n\n## Why it matters\n\nThe Rockstar leak is a defining case study in **human-factor security**. No zero-day was required: the breach hinged on social engineering, abuse of internal collaboration tools, and weaknesses in identity and access controls. It underscored that **MFA-fatigue, help-desk manipulation, and over-trusting internal Slack/Teams environments** are sufficient to penetrate even well-resourced technology firms — the same playbook Lapsus$ used against Okta and Uber in the same period. For the games industry specifically, it forced a hard look at how pre-release intellectual property is segmented, monitored, and protected inside developer environments.",
+      "timeline": [
+        {
+          "date": "2022-09-15",
+          "event": "Around the same week, Lapsus$ member Arion Kurtaj breaches Uber via social-engineering / MFA fatigue, demonstrating the group's active extortion spree."
+        },
+        {
+          "date": "2022-09-18",
+          "event": "A new GTAForums user, \"teapotuberhacker\", posts roughly 90 video clips and source/test footage of the unreleased Grand Theft Auto VI, claiming access to Rockstar's internal Slack and game source code."
+        },
+        {
+          "date": "2022-09-19",
+          "event": "Rockstar Games confirms a \"network intrusion\" in which an unauthorized third party accessed and downloaded confidential information including early development footage of the next Grand Theft Auto."
+        },
+        {
+          "date": "2022-09-23",
+          "event": "City of London Police, supported by the UK National Cyber Crime Unit, arrest a 17-year-old in Oxfordshire on suspicion of hacking."
+        },
+        {
+          "date": "2023-08",
+          "event": "A London jury finds Kurtaj responsible for the Rockstar, Uber, Nvidia and Revolut intrusions; he was deemed unfit to stand trial due to severe autism, so the jury ruled on the facts."
+        },
+        {
+          "date": "2023-12-21",
+          "event": "Kurtaj is sentenced to an indefinite hospital order, to remain in a secure hospital until clinicians judge he is no longer a danger to the public."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Fuite de GTA VI chez Rockstar Games (Lapsus$)",
+      "summary": "Un membre adolescent de Lapsus$ a compromis le Slack interne et les systèmes de développement de Rockstar Games par ingénierie sociale, puis a divulgué environ 90 séquences en cours de développement du jeu inédit Grand Theft Auto VI — l'une des plus grandes fuites de l'histoire du jeu vidéo.",
+      "body": "Le **18 septembre 2022**, un utilisateur de forum se faisant appeler **« teapotuberhacker »** a publié environ **90 séquences vidéo** du jeu inédit **Grand Theft Auto VI** sur GTAForums, accompagnées d'affirmations d'accès au code source interne et à l'espace de travail Slack de Rockstar Games. Il s'agissait de l'une des **plus grandes fuites non autorisées de l'histoire du jeu vidéo**, réalisée non pas au moyen d'une chaîne d'exploitation sophistiquée mais par **ingénierie sociale** opérée par un membre adolescent du groupe d'extorsion **Lapsus$**.\n\n## Ce qui s'est passé\n\nLe même acteur — identifié plus tard comme **Arion Kurtaj** — avait quelques jours plus tôt compromis **Uber** au moyen de techniques de fatigue MFA et d'ingénierie sociale caractéristiques de Lapsus$. Contre Rockstar, l'intrus a obtenu l'accès aux communications internes (Slack) et aux systèmes de développement, puis a exfiltré des séquences de build préliminaires du GTA VI en cours de développement.\n\nRockstar a confirmé l'intrusion le **19 septembre 2022**, la décrivant comme une « intrusion réseau au cours de laquelle un tiers non autorisé a illégalement accédé à des informations confidentielles de nos systèmes et les a téléchargées ». L'entreprise a souligné qu'elle **n'anticipait aucune perturbation** de ses services en ligne ni du développement à long terme du jeu.\n\nFait remarquable, des éléments de preuve présentés au procès ont établi par la suite que Kurtaj a mené une partie de l'attaque contre Rockstar **alors qu'il était en liberté sous caution** pour des infractions antérieures — son ordinateur portable confisqué — à l'aide d'une **clé Amazon Fire TV, d'un téléviseur d'hôtel et d'un téléphone portable**. Il a compromis le système de messagerie interne de l'entreprise et a lancé un ultimatum de 24 heures, exigeant un contact faute de quoi il publierait le code source et les ressources.\n\n## Impact\n\n- **~90 séquences** et ressources associées du GTA VI inédit ont été divulguées publiquement, se propageant rapidement sur les réseaux sociaux avant les retraits.\n- Rockstar a indiqué au tribunal que l'incident avait coûté à l'entreprise environ **5 millions de dollars US**, plus un temps considérable de personnel consacré à la remédiation.\n- Aucune violation de données clients ni compromission de registres financiers n'a été signalée ; le préjudice portait sur la propriété intellectuelle confidentielle et la réputation.\n- Rockstar a verrouillé les commentaires sur les réseaux sociaux et a collaboré avec les plateformes pour retirer le matériel divulgué ; le développement de GTA VI s'est poursuivi, la première bande-annonce officielle du jeu étant diffusée en décembre 2023.\n\n## Attribution\n\nLa fuite est l'œuvre de **Lapsus$**, un groupe peu structuré composé principalement d'acteurs adolescents responsables en 2021–2022 d'intrusions chez Nvidia, Microsoft, Samsung, Okta, BT/EE, Revolut et Uber. **Arion Kurtaj**, un adolescent de l'Oxfordshire en Angleterre, a été arrêté le **23 septembre 2022**. En **août 2023**, un jury londonien l'a jugé responsable des intrusions chez Rockstar, Uber, Nvidia et Revolut ; déclaré inapte à être jugé en raison d'un autisme sévère, le jury s'est prononcé sur les faits de l'affaire plutôt que de rendre un verdict classique. Le **21 décembre 2023**, il a fait l'objet d'une **mesure d'hospitalisation indéterminée**.\n\n## Pourquoi c'est important\n\nLa fuite de Rockstar constitue une étude de cas déterminante en matière de **sécurité du facteur humain**. Aucune faille zero-day n'a été nécessaire : la compromission reposait sur l'ingénierie sociale, l'abus d'outils de collaboration internes et des faiblesses des contrôles d'identité et d'accès. Elle a souligné que la **fatigue MFA, la manipulation du support technique et la confiance excessive accordée aux environnements Slack/Teams internes** suffisent à pénétrer des entreprises technologiques pourtant bien dotées — le même mode opératoire que Lapsus$ a employé contre Okta et Uber à la même période. Pour le secteur du jeu vidéo en particulier, elle a imposé une réflexion approfondie sur la manière dont la propriété intellectuelle préalable à la sortie est segmentée, surveillée et protégée au sein des environnements de développement.",
+      "timeline": [
+        {
+          "date": "2022-09-15",
+          "event": "À peu près la même semaine, le membre de Lapsus$ Arion Kurtaj compromet Uber par ingénierie sociale / fatigue MFA, illustrant la campagne d'extorsion active du groupe."
+        },
+        {
+          "date": "2022-09-18",
+          "event": "Un nouvel utilisateur de GTAForums, « teapotuberhacker », publie environ 90 séquences vidéo et images de test du jeu inédit Grand Theft Auto VI, affirmant avoir accédé au Slack interne et au code source du jeu de Rockstar."
+        },
+        {
+          "date": "2022-09-19",
+          "event": "Rockstar Games confirme une « intrusion réseau » au cours de laquelle un tiers non autorisé a accédé à des informations confidentielles, dont des séquences de développement préliminaires du prochain Grand Theft Auto, et les a téléchargées."
+        },
+        {
+          "date": "2022-09-23",
+          "event": "La police de la City de Londres, appuyée par la National Cyber Crime Unit britannique, arrête un jeune de 17 ans dans l'Oxfordshire pour suspicion de piratage."
+        },
+        {
+          "date": "2023-08",
+          "event": "Un jury londonien juge Kurtaj responsable des intrusions chez Rockstar, Uber, Nvidia et Revolut ; déclaré inapte à être jugé en raison d'un autisme sévère, le jury s'est prononcé sur les faits."
+        },
+        {
+          "date": "2023-12-21",
+          "event": "Kurtaj est condamné à une mesure d'hospitalisation indéterminée, devant rester dans un établissement sécurisé jusqu'à ce que les cliniciens estiment qu'il ne représente plus un danger pour le public."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2022-09-18T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:09.892Z",
+  "updatedAt": "2026-11-30T20:59:12.352Z"
 }

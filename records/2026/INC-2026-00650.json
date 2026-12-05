@@ -1,153 +1,68 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00650",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00650",
   "state": "published",
-  "lang": "en",
-  "title": "Sysco data breach (Qilin and ShinyHunters extortion claims)",
-  "summary": "Foodservice distributor Sysco notified individuals that an unauthorized party obtained files containing personal information after an April 2026 intrusion, following separate extortion claims by the Qilin ransomware gang and by ShinyHunters, which said it stole more than 61 million Salesforce records.",
-  "dates": {
-    "disclosed": "2026-07-22",
-    "occurred": "2026-04-23",
-    "confirmed": null,
-    "published": "2026-07-22T12:00:00.000Z",
-    "updated": "2026-11-28T10:13:39.370Z"
+  "source": {
+    "key": "cb:sysco-2026-07-22",
+    "hash": "57ed0ab57f18e389c794fec981dbfd5d7c0089f2e1e38a4492ee69452dd18cfe"
   },
-  "claim": null,
+  "disclosedOn": "2026-07-22",
+  "occurredOn": "2026-04-23",
   "classification": {
-    "vector": "unknown",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "unknown",
+    "impact": "data-theft",
     "responseStatus": "contained"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 3.6,
-    "base": 3.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 3.2,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 2
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:H/PS:2/OB:L/OS:U/SB:N/SS:0/H:P-PRI2/AS:C/AC:U"
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "data-breach",
+    "salesforce",
+    "extortion",
+    "qilin",
+    "shinyhunters",
+    "sysco"
+  ],
+  "figures": {
+    "recordsAffected": 2691852
   },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "basic",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "rated": "PB:H/PS:2/OB:L/OS:U/SB:N/SS:0/H:P-PRI2",
   "victim": {
-    "id": "ORG-03386",
     "name": "Sysco Corporation",
-    "slug": "sysco-corporation",
-    "sectors": [
-      "retail"
-    ],
-    "naics": [
-      "44-45"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 29.7604,
+      "lng": -95.3698,
+      "city": "Houston, Texas"
+    }
   },
-  "actors": [
+  "actorNames": [
+    "Qilin",
+    "ShinyHunters"
+  ],
+  "parties": [
     {
-      "id": "ACT-00222",
-      "name": "Qilin",
-      "slug": "qilin"
+      "role": "victim",
+      "ref": "ORG-03386",
+      "name": "Sysco Corporation"
     },
     {
-      "id": "ACT-00173",
-      "name": "ShinyHunters",
-      "slug": "shinyhunters",
-      "externalIds": {
-        "misp": "d4fd0a30-15d4-4dfd-bf98-beff5fe34c33",
-        "mitre": "G1057",
-        "malpedia": "ShinyHunters"
-      }
+      "role": "actor",
+      "ref": "ACT-00173",
+      "name": "ShinyHunters"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00222",
+      "name": "Qilin"
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "hibp": "Sysco",
+    "cyberbreaches": "sysco-2026-07-22"
   },
-  "impact": {
-    "recordsAffected": 2691852,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2026-04-23",
-      "event": "Sysco becomes aware of unauthorized activity in parts of its environment and begins an investigation."
-    },
-    {
-      "date": "2026-05-05",
-      "event": "Sysco learns that the unauthorized third party may have obtained certain files from its environment."
-    },
-    {
-      "date": "2026-05-06",
-      "event": "The Qilin ransomware gang lists Sysco on its data-leak site and threatens to publish stolen data."
-    },
-    {
-      "date": "2026-06-15",
-      "event": "ShinyHunters claims to have stolen more than 61 million Salesforce records from Sysco and sets a payment deadline of 18 June."
-    },
-    {
-      "date": "2026-06-25",
-      "event": "Sysco's review determines that the affected files contained personal information."
-    },
-    {
-      "date": "2026-06-28",
-      "event": "Have I Been Pwned adds 2,691,852 email addresses from the data ShinyHunters published."
-    },
-    {
-      "date": "2026-07-22",
-      "event": "Sysco mails notification letters to affected individuals and offers 24 months of credit monitoring."
-    }
-  ],
   "references": [
     "https://www.mass.gov/doc/2026-1239-sysco-corporation/download",
     "https://www.claimdepot.com/data-breach/sysco-2026",
@@ -156,21 +71,79 @@
     "https://www.dexpose.io/qilin-ransomware-group-targets-sysco/",
     "https://haveibeenpwned.com/PwnedWebsites#Sysco"
   ],
-  "crosswalk": {
-    "hibp": "Sysco",
-    "cyberbreaches": "sysco-2026-07-22"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Sysco data breach (Qilin and ShinyHunters extortion claims)",
+      "summary": "Foodservice distributor Sysco notified individuals that an unauthorized party obtained files containing personal information after an April 2026 intrusion, following separate extortion claims by the Qilin ransomware gang and by ShinyHunters, which said it stole more than 61 million Salesforce records.",
+      "body": "On **22 July 2026**, **Sysco Corporation**, the largest foodservice distributor in the United States, began mailing breach notification letters to individuals whose personal information was in files taken from its systems. According to the notice, Sysco became aware of **unauthorized activity in parts of its environment on 23 April 2026**, learned on **5 May** that the intruder may have obtained files, and confirmed on **25 June** that those files included personal information such as **names and Social Security numbers**. The company reported the breach to state regulators including the Massachusetts and Vermont attorneys general and offered affected people 24 months of identity protection through Experian IdentityWorks.\n\n## Two extortion claims\n\nThe breach drew two separate public extortion claims before Sysco's notification. On **6 May 2026**, the **Qilin** ransomware gang listed Sysco on its leak site and threatened to publish stolen data unless the company made contact. In mid-June, the extortion group **ShinyHunters** claimed to have stolen **more than 61 million Salesforce records** from Sysco, covering customer data, employee data and other internal corporate information, and gave the company until **18 June** to pay.\n\nWhen the deadline passed, ShinyHunters published data that breach index **Have I Been Pwned** catalogued as **2,691,852 unique email addresses** belonging to staff and customers, alongside names, phone numbers, physical addresses, job titles, employer details and customer feedback. Sysco has not publicly attributed the intrusion to either group, and it is not established whether the Qilin listing and the Salesforce data come from the same compromise.\n\n## Why it matters\n\nSysco supplies restaurants, hospitals, schools and hotels across North America, so its CRM holds contact and account details for a very large commercial customer base. The incident fits the 2026 ShinyHunters campaign against Salesforce environments, where the headline record counts reflect database rows rather than unique people, and it shows how a single victim can face overlapping extortion attempts from unrelated criminal groups.",
+      "timeline": [
+        {
+          "date": "2026-04-23",
+          "event": "Sysco becomes aware of unauthorized activity in parts of its environment and begins an investigation."
+        },
+        {
+          "date": "2026-05-05",
+          "event": "Sysco learns that the unauthorized third party may have obtained certain files from its environment."
+        },
+        {
+          "date": "2026-05-06",
+          "event": "The Qilin ransomware gang lists Sysco on its data-leak site and threatens to publish stolen data."
+        },
+        {
+          "date": "2026-06-15",
+          "event": "ShinyHunters claims to have stolen more than 61 million Salesforce records from Sysco and sets a payment deadline of 18 June."
+        },
+        {
+          "date": "2026-06-25",
+          "event": "Sysco's review determines that the affected files contained personal information."
+        },
+        {
+          "date": "2026-06-28",
+          "event": "Have I Been Pwned adds 2,691,852 email addresses from the data ShinyHunters published."
+        },
+        {
+          "date": "2026-07-22",
+          "event": "Sysco mails notification letters to affected individuals and offers 24 months of credit monitoring."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Violation de données chez Sysco (revendications d'extorsion de Qilin et ShinyHunters)",
+      "summary": "Le distributeur alimentaire Sysco a informé des personnes qu'un tiers non autorisé avait obtenu des fichiers contenant des données personnelles à la suite d'une intrusion en avril 2026, après des revendications d'extorsion distinctes du gang de rançongiciel Qilin et de ShinyHunters, qui affirmait avoir volé plus de 61 millions d'enregistrements Salesforce.",
+      "body": "Le **22 juillet 2026**, **Sysco Corporation**, premier distributeur de produits alimentaires pour la restauration aux États-Unis, a commencé à envoyer des lettres de notification aux personnes dont les données personnelles figuraient dans des fichiers dérobés sur ses systèmes. Selon cet avis, Sysco a constaté une **activité non autorisée dans certaines parties de son environnement le 23 avril 2026**, a appris le **5 mai** que l'intrus avait pu obtenir des fichiers, puis a confirmé le **25 juin** que ces fichiers contenaient des données personnelles comme des **noms et des numéros de sécurité sociale**. L'entreprise a signalé la violation aux régulateurs de plusieurs États, dont les procureurs généraux du Massachusetts et du Vermont, et a proposé aux personnes concernées 24 mois de protection d'identité via Experian IdentityWorks.\n\n## Deux revendications d'extorsion\n\nAvant la notification de Sysco, la violation avait fait l'objet de deux revendications d'extorsion publiques distinctes. Le **6 mai 2026**, le gang de rançongiciel **Qilin** a inscrit Sysco sur son site de fuite et menacé de publier les données volées si l'entreprise ne prenait pas contact. À la mi-juin, le groupe d'extorsion **ShinyHunters** a affirmé avoir volé **plus de 61 millions d'enregistrements Salesforce** chez Sysco, couvrant des données clients, des données de salariés et d'autres informations internes, et a donné à l'entreprise jusqu'au **18 juin** pour payer.\n\nL'échéance passée, ShinyHunters a publié des données que l'index de fuites **Have I Been Pwned** a recensées sous la forme de **2 691 852 adresses e-mail uniques** appartenant à des salariés et à des clients, accompagnées de noms, numéros de téléphone, adresses postales, intitulés de poste, informations sur l'employeur et retours clients. Sysco n'a attribué publiquement l'intrusion à aucun des deux groupes, et il n'est pas établi que l'annonce de Qilin et les données Salesforce proviennent de la même compromission.\n\n## Pourquoi c'est important\n\nSysco approvisionne restaurants, hôpitaux, écoles et hôtels dans toute l'Amérique du Nord, si bien que son CRM contient les coordonnées et les informations de compte d'une très large clientèle professionnelle. L'incident s'inscrit dans la campagne menée en 2026 par ShinyHunters contre des environnements Salesforce, où les volumes annoncés correspondent à des lignes de base de données plutôt qu'à des personnes uniques, et montre qu'une même victime peut subir des tentatives d'extorsion qui se chevauchent de la part de groupes criminels sans lien entre eux.",
+      "timeline": [
+        {
+          "date": "2026-04-23",
+          "event": "Sysco constate une activité non autorisée dans certaines parties de son environnement et ouvre une enquête."
+        },
+        {
+          "date": "2026-05-05",
+          "event": "Sysco apprend que le tiers non autorisé a pu obtenir certains fichiers de son environnement."
+        },
+        {
+          "date": "2026-05-06",
+          "event": "Le gang de rançongiciel Qilin inscrit Sysco sur son site de fuite et menace de publier les données volées."
+        },
+        {
+          "date": "2026-06-15",
+          "event": "ShinyHunters affirme avoir volé plus de 61 millions d'enregistrements Salesforce chez Sysco et fixe un ultimatum de paiement au 18 juin."
+        },
+        {
+          "date": "2026-06-25",
+          "event": "L'analyse de Sysco établit que les fichiers concernés contenaient des données personnelles."
+        },
+        {
+          "date": "2026-06-28",
+          "event": "Have I Been Pwned ajoute 2 691 852 adresses e-mail issues des données publiées par ShinyHunters."
+        },
+        {
+          "date": "2026-07-22",
+          "event": "Sysco envoie des lettres de notification aux personnes concernées et propose 24 mois de surveillance de crédit."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-07-22T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:21.607Z",
+  "updatedAt": "2026-11-28T10:13:39.370Z"
 }

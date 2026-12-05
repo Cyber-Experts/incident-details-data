@@ -1,163 +1,67 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2024-07817",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2024-07817",
   "state": "published",
-  "lang": "en",
-  "title": "King's College Hospital: pathology and blood testing disrupted by the ransomware attack on Synnovis",
-  "summary": "King's College Hospital NHS Foundation Trust lost normal pathology and blood testing services after the ransomware attack on its pathology provider Synnovis on 3 June 2024; some operations and procedures were delayed while emergency departments stayed open, and the trust said its systems were operating normally again by 11 October 2024. Together with Guy's and St Thomas', it postponed 10,152 acute outpatient appointments and 1,710 elective procedures. In June 2025 the trust said a patient who died unexpectedly during the attack had waited a long time for a blood test result because of it, one of several contributing factors. In November 2025 it was reviewing Synnovis's notice of the data affected.",
-  "dates": {
-    "disclosed": "2024-06-04",
-    "occurred": "2024-06-03",
-    "confirmed": null,
-    "published": "2026-12-02T18:45:50.370Z",
-    "updated": "2026-12-02T18:45:50.370Z"
+  "indexable": true,
+  "source": {
+    "key": "id:2024-06-04-kings-college-hospital",
+    "hash": "aee25be1f73128c35761eb67facd5ce82c75dfee0189c4d720109271febc5c66"
   },
+  "eventKey": "synnovis-2024",
+  "disclosedOn": "2024-06-04",
+  "occurredOn": "2024-06-03",
   "claim": {
-    "claimedOn": "2024-06-04",
-    "victimResponse": null,
-    "responseOn": null,
-    "responseSource": null,
-    "checkedOn": null,
-    "checkMethod": null
+    "claimedOn": "2024-06-04"
   },
   "classification": {
-    "vector": "supply-chain",
+    "confidence": "confirmed",
     "impact": "disruption",
+    "vector": "supply-chain",
     "motive": "financial",
+    "responseStatus": "resolved",
+    "actorType": "criminal",
     "causes": [
       "ICE-401"
-    ],
-    "confidence": "confirmed",
-    "actorType": "criminal",
-    "responseStatus": "resolved"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 6.8,
-    "base": 6.8,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 3,
-      "organisations": 2.1,
-      "society": 4.2
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "LIF",
-        "severity": 4
-      },
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 3
-      },
-      {
-        "party": "society",
-        "kind": "FUN",
-        "severity": 3
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "O"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:L/PS:4/OB:L/OS:3/SB:M/SS:3/H:P-LIF4+O-FUN3+S-FUN3/AS:C/AC:O"
-  },
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "GB"
+  ],
+  "tags": [
+    "ransomware"
+  ],
   "harm": {
-    "data": null,
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": true,
     "safety": "death",
+    "disrupted": true,
     "service": "degraded",
-    "reach": "regional",
-    "downstreamOrgs": null
+    "reach": "regional"
   },
+  "rated": "PB:L/PS:4/OB:L/OS:3/SB:M/SS:3/H:P-LIF4+O-FUN3+S-FUN3",
   "victim": {
-    "id": "ORG-48244",
-    "name": "King's College Hospital NHS Foundation Trust",
-    "slug": "king-s-college-hospital-nhs-foundation-trust",
-    "sectors": [
-      "healthcare"
-    ],
-    "naics": [
-      "62"
-    ],
-    "countries": [
-      "GB"
-    ],
-    "sameEvent": [
-      "INC-2024-07816",
-      "INC-2024-07818"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "name": "King's College Hospital NHS Foundation Trust"
   },
-  "actors": [
+  "actorNames": [
+    "Qilin"
+  ],
+  "parties": [
     {
-      "id": "ACT-00222",
+      "role": "victim",
+      "ref": "ORG-48244",
+      "name": "King's College Hospital NHS Foundation Trust"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00222",
       "name": "Qilin",
-      "slug": "qilin",
-      "attribution": {
-        "basis": "self-claimed",
-        "certainty": "stated",
-        "source": "https://www.securityweek.com/synnovis-confirms-patient-information-stolen-in-disruptive-ransomware-attack/"
-      }
-    }
-  ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [
-    {
-      "id": "ORG-42637",
-      "name": "Synnovis",
-      "slug": "synnovis"
-    }
-  ],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2024-06-03",
-      "event": "Ransomware attack on Synnovis; the trust's pathology and blood testing are disrupted."
+      "basis": "self-claimed",
+      "source": "https://www.securityweek.com/synnovis-confirms-patient-information-stolen-in-disruptive-ransomware-attack/"
     },
     {
-      "date": "2024-10-11",
-      "event": "The trust says its systems are operating normally again."
-    },
-    {
-      "date": "2025-06-25",
-      "event": "The trust links a patient's death in part to the attack."
-    },
-    {
-      "date": "2025-11-10",
-      "event": "The trust reviews Synnovis's notice of the data affected."
+      "role": "third-party",
+      "ref": "ORG-42637",
+      "name": "Synnovis"
     }
   ],
   "references": [
@@ -167,18 +71,53 @@
     "https://www.bankinfosecurity.com/nhs-most-patient-services-online-following-synnovis-attack-a-26480",
     "https://securityaffairs.com/164142/cyber-crime/ransomware-attack-synnovis-london-hospitals.html"
   ],
-  "crosswalk": {},
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "availability"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "King's College Hospital: pathology and blood testing disrupted by the ransomware attack on Synnovis",
+      "summary": "King's College Hospital NHS Foundation Trust lost normal pathology and blood testing services after the ransomware attack on its pathology provider Synnovis on 3 June 2024; some operations and procedures were delayed while emergency departments stayed open, and the trust said its systems were operating normally again by 11 October 2024. Together with Guy's and St Thomas', it postponed 10,152 acute outpatient appointments and 1,710 elective procedures. In June 2025 the trust said a patient who died unexpectedly during the attack had waited a long time for a blood test result because of it, one of several contributing factors. In November 2025 it was reviewing Synnovis's notice of the data affected.",
+      "timeline": [
+        {
+          "date": "2024-06-03",
+          "event": "Ransomware attack on Synnovis; the trust's pathology and blood testing are disrupted."
+        },
+        {
+          "date": "2024-10-11",
+          "event": "The trust says its systems are operating normally again."
+        },
+        {
+          "date": "2025-06-25",
+          "event": "The trust links a patient's death in part to the attack."
+        },
+        {
+          "date": "2025-11-10",
+          "event": "The trust reviews Synnovis's notice of the data affected."
+        }
+      ]
+    },
+    "fr": {
+      "title": "King's College Hospital : biologie médicale et analyses sanguines perturbées par l'attaque par rançongiciel contre Synnovis",
+      "summary": "Le King's College Hospital NHS Foundation Trust a perdu le fonctionnement normal de ses services de biologie et d'analyses sanguines après l'attaque par rançongiciel du 3 juin 2024 contre son prestataire Synnovis ; certaines opérations et interventions ont été retardées, les urgences restant ouvertes, et le trust a indiqué que ses systèmes fonctionnaient de nouveau normalement le 11 octobre 2024. Avec Guy's and St Thomas', il a reporté 10 152 consultations externes et 1 710 interventions programmées. En juin 2025, le trust a indiqué qu'un patient décédé de manière inattendue pendant l'attaque avait longtemps attendu un résultat d'analyse sanguine à cause d'elle, l'un des facteurs ayant contribué au décès. En novembre 2025, il examinait la notification de Synnovis sur les données concernées.",
+      "timeline": [
+        {
+          "date": "2024-06-03",
+          "event": "Attaque par rançongiciel contre Synnovis ; la biologie et les analyses sanguines du trust sont perturbées."
+        },
+        {
+          "date": "2024-10-11",
+          "event": "Le trust indique que ses systèmes fonctionnent de nouveau normalement."
+        },
+        {
+          "date": "2025-06-25",
+          "event": "Le trust relie en partie le décès d'un patient à l'attaque."
+        },
+        {
+          "date": "2025-11-10",
+          "event": "Le trust examine la notification de Synnovis sur les données concernées."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-12-02T18:45:50.370Z",
+  "createdAt": "2026-12-02T18:45:50.370Z",
+  "updatedAt": "2026-12-02T18:45:50.370Z"
 }

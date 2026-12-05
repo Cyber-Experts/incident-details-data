@@ -1,161 +1,124 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2020-00077",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2020-00077",
   "state": "published",
-  "lang": "en",
-  "title": "Dirección Nacional de Migraciones Netwalker ransomware attack",
-  "summary": "Netwalker ransomware encrypted the systems of Argentina's national immigration agency, halting all border crossings for about four hours and prompting a $4 million ransom demand that the government refused to pay.",
-  "dates": {
-    "disclosed": "2020-08-27",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2020-08-27T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:03.494Z"
+  "source": {
+    "key": "cb:migraciones-2020",
+    "hash": "0fc49c25be3ca64ae2831aaf8cdd2d13f58751ff64872290fd1b01b0467b9105"
   },
-  "claim": null,
+  "disclosedOn": "2020-08-27",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "criminal",
-    "responseStatus": "resolved"
+    "responseStatus": "resolved",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.1,
-    "base": 1.2,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      },
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:1/OB:L/OS:1/SB:U/SS:U/H:P-PRI1+O-FUN1/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00667",
-    "name": "Dirección Nacional de Migraciones",
-    "slug": "direccion-nacional-de-migraciones",
-    "sectors": [
-      "public-administration"
-    ],
-    "naics": [
-      "92"
-    ],
-    "countries": [
-      "AR"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-01297",
-      "name": "NetWalker",
-      "slug": "netwalker"
-    }
+  "sectors": [
+    "public-administration"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
+  "countries": [
+    "AR"
+  ],
+  "tags": [
+    "ransomware",
+    "netwalker",
+    "government",
+    "critical-infrastructure",
+    "border-control"
+  ],
+  "figures": {
     "ransomDemandedUsd": 4000000,
-    "ransomPaidUsd": null,
     "downtimeHours": 4
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "victim": {
+    "name": "Dirección Nacional de Migraciones",
+    "hq": {
+      "lat": -34.5895,
+      "lng": -58.368,
+      "city": "Buenos Aires"
+    }
+  },
+  "actorNames": [
+    "NetWalker"
+  ],
+  "parties": [
     {
-      "date": "2020-08-27",
-      "event": "Around 7 AM, immigration offices report being unable to access systems; Netwalker ransomware has encrypted Windows servers and workstations."
+      "role": "victim",
+      "ref": "ORG-00667",
+      "name": "Dirección Nacional de Migraciones"
     },
     {
-      "date": "2020-08-27",
-      "event": "To contain the spread, Migraciones shuts down networks at checkpoints, suspending all border crossings for roughly four hours."
-    },
-    {
-      "date": "2020-08-28",
-      "event": "Attackers demand a $2 million ransom via a dark-web portal, threatening to double it if unpaid."
-    },
-    {
-      "date": "2020-09-03",
-      "event": "After seven days, the ransom demand rises to $4 million (about 355 bitcoins). Argentina states it will not negotiate."
-    },
-    {
-      "date": "2020-09-04",
-      "event": "With the deadline passed and no payment, the operators leak roughly 1.8 GB of stolen internal documents."
+      "role": "actor",
+      "ref": "ACT-01297",
+      "name": "NetWalker"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "migraciones-2020"
+  },
   "references": [
     "https://www.bleepingcomputer.com/news/security/netwalker-ransomware-hits-argentinian-government-demands-4-million/",
     "https://securityaffairs.com/107987/malware/netwalker-ransomware-argentina-immigration-agency.html",
     "https://www.lanacion.com.ar/tecnologia/migraciones-como-fue-ataque-del-ransomware-netwalker-nid2446451/",
     "https://www.infobae.com/tecno/2020/09/05/quienes-estan-detras-del-hackeo-a-migraciones-y-como-funciona-netwalker-el-software-malicioso-utilizado/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "migraciones-2020"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "Dirección Nacional de Migraciones Netwalker ransomware attack",
+      "summary": "Netwalker ransomware encrypted the systems of Argentina's national immigration agency, halting all border crossings for about four hours and prompting a $4 million ransom demand that the government refused to pay.",
+      "body": "On **27 August 2020**, **Netwalker** ransomware struck Argentina's **Dirección Nacional de Migraciones**, the national immigration agency — one of the first ransomware incidents to directly disrupt a country's **border-control operations**.\n\n## What happened\n\nAround 7 AM, immigration offices across Argentina began reporting that they could not access their systems. The **Netwalker** (also known as Mailto) ransomware had encrypted Windows servers and workstations, targeting Active Directory SYSVOL, System Center DPM, and Microsoft Office files across shared directories and user machines.\n\nThe agency's **Sistema Integral de Captura Migratoria (SICaM)** — the system that processes entries and exits at international checkpoints — was particularly affected. To stop the malware spreading, Migraciones **shut down the computer networks** at its offices and border posts, suspending **all border crossings into and out of Argentina for roughly four hours** until servers could be restored from backups.\n\n## The ransom\n\nThe Netwalker operators left a ransom note demanding **$2 million** in cryptocurrency, posted to a dark-web payment portal that displayed samples of stolen data. The note warned that the amount would increase if not paid within seven days. When the deadline passed, the demand rose to **$4 million — approximately 355 bitcoins**.\n\nThe Argentine government, through the Ministry of Interior, stated firmly that it **would not negotiate** with the attackers and expressed little concern about ransom-based data recovery, relying instead on restoration from backups. After payment was refused, the operators leaked roughly **1.8 GB of internal documents** as retaliation.\n\n## Impact\n\n- **All Argentine border crossings were suspended for about four hours**, an unprecedented operational impact from ransomware on national infrastructure.\n- Stolen and partially leaked data included internal administrative documents; reporting also referenced records tied to repatriations during the COVID-19 pandemic.\n- Operations were restored from backups; no ransom was paid.\n\n## Why it matters\n\nThe Migraciones attack was a landmark demonstration that **ransomware could halt a sovereign function** — the ability to control who enters and leaves a country — not merely encrypt corporate files. **Netwalker** operated as a ransomware-as-a-service affiliate program and was among the most prolific extortion operations of 2020, targeting hospitals, universities, and governments worldwide before a coordinated international law-enforcement action in January 2021 seized its infrastructure and charged a key affiliate. Argentina's decision to refuse payment and restore from backups became a reference point for public-sector ransomware response in Latin America, while the four-hour border closure underscored how thin the operational margins of critical government systems can be.",
+      "timeline": [
+        {
+          "date": "2020-08-27",
+          "event": "Around 7 AM, immigration offices report being unable to access systems; Netwalker ransomware has encrypted Windows servers and workstations."
+        },
+        {
+          "date": "2020-08-27",
+          "event": "To contain the spread, Migraciones shuts down networks at checkpoints, suspending all border crossings for roughly four hours."
+        },
+        {
+          "date": "2020-08-28",
+          "event": "Attackers demand a $2 million ransom via a dark-web portal, threatening to double it if unpaid."
+        },
+        {
+          "date": "2020-09-03",
+          "event": "After seven days, the ransom demand rises to $4 million (about 355 bitcoins). Argentina states it will not negotiate."
+        },
+        {
+          "date": "2020-09-04",
+          "event": "With the deadline passed and no payment, the operators leak roughly 1.8 GB of stolen internal documents."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel Netwalker contre la Dirección Nacional de Migraciones",
+      "summary": "Le rançongiciel Netwalker a chiffré les systèmes de l'agence nationale d'immigration argentine, interrompant tous les passages frontaliers pendant environ quatre heures et entraînant une demande de rançon de 4 millions de dollars que le gouvernement a refusé de payer.",
+      "body": "Le **27 août 2020**, le rançongiciel **Netwalker** a frappé la **Dirección Nacional de Migraciones** argentine, l'agence nationale d'immigration — l'un des premiers incidents de rançongiciel à perturber directement les **opérations de contrôle frontalier** d'un pays.\n\n## Ce qui s'est passé\n\nVers 7 h, les bureaux d'immigration de toute l'Argentine ont commencé à signaler qu'ils ne pouvaient plus accéder à leurs systèmes. Le rançongiciel **Netwalker** (également appelé Mailto) avait chiffré les serveurs et postes de travail Windows, ciblant les fichiers Active Directory SYSVOL, System Center DPM et Microsoft Office sur les répertoires partagés et les machines des utilisateurs.\n\nLe **Sistema Integral de Captura Migratoria (SICaM)** de l'agence — le système qui traite les entrées et sorties aux points de contrôle internationaux — a été particulièrement touché. Pour empêcher la propagation du logiciel malveillant, Migraciones a **coupé les réseaux informatiques** de ses bureaux et postes frontaliers, suspendant **tous les passages frontaliers à l'entrée et à la sortie de l'Argentine pendant environ quatre heures**, le temps de restaurer les serveurs à partir des sauvegardes.\n\n## La rançon\n\nLes opérateurs de Netwalker ont laissé une note de rançon exigeant **2 millions de dollars** en cryptomonnaie, publiée sur un portail de paiement du dark web affichant des échantillons des données volées. La note avertissait que le montant augmenterait s'il n'était pas payé sous sept jours. Le délai passé, la demande est montée à **4 millions de dollars — soit environ 355 bitcoins**.\n\nLe gouvernement argentin, par l'intermédiaire du ministère de l'Intérieur, a fermement déclaré qu'il **ne négocierait pas** avec les attaquants et a exprimé peu d'inquiétude quant à une récupération de données par rançon, comptant plutôt sur la restauration à partir des sauvegardes. Après le refus de paiement, les opérateurs ont divulgué environ **1,8 Go de documents internes** en représailles.\n\n## Conséquences\n\n- **Tous les passages frontaliers argentins ont été suspendus pendant environ quatre heures**, un impact opérationnel sans précédent d'un rançongiciel sur une infrastructure nationale.\n- Les données volées et partiellement divulguées comprenaient des documents administratifs internes ; certains comptes rendus évoquaient aussi des dossiers liés aux rapatriements durant la pandémie de COVID-19.\n- Les opérations ont été restaurées à partir des sauvegardes ; aucune rançon n'a été payée.\n\n## Pourquoi c'est important\n\nL'attaque contre Migraciones a constitué une démonstration marquante qu'un **rançongiciel pouvait paralyser une fonction souveraine** — la capacité de contrôler qui entre et sort d'un pays — et pas seulement chiffrer des fichiers d'entreprise. **Netwalker** fonctionnait comme un programme d'affiliation de rançongiciel-as-a-service et figurait parmi les opérations d'extorsion les plus prolifiques de 2020, ciblant hôpitaux, universités et gouvernements dans le monde entier, avant qu'une action coordonnée des forces de l'ordre internationales, en janvier 2021, ne saisisse son infrastructure et n'inculpe un affilié clé. La décision de l'Argentine de refuser le paiement et de restaurer à partir des sauvegardes est devenue une référence pour la réponse du secteur public aux rançongiciels en Amérique latine, tandis que la fermeture frontalière de quatre heures a souligné la fragilité des marges opérationnelles des systèmes gouvernementaux critiques.",
+      "timeline": [
+        {
+          "date": "2020-08-27",
+          "event": "Vers 7 h, les bureaux d'immigration signalent l'impossibilité d'accéder aux systèmes ; le rançongiciel Netwalker a chiffré les serveurs et postes Windows."
+        },
+        {
+          "date": "2020-08-27",
+          "event": "Pour contenir la propagation, Migraciones coupe les réseaux aux points de contrôle, suspendant tous les passages frontaliers pendant environ quatre heures."
+        },
+        {
+          "date": "2020-08-28",
+          "event": "Les attaquants exigent une rançon de 2 millions de dollars via un portail du dark web, menaçant de la doubler en cas de non-paiement."
+        },
+        {
+          "date": "2020-09-03",
+          "event": "Après sept jours, la demande de rançon passe à 4 millions de dollars (environ 355 bitcoins). L'Argentine déclare qu'elle ne négociera pas."
+        },
+        {
+          "date": "2020-09-04",
+          "event": "Le délai dépassé et sans paiement, les opérateurs divulguent environ 1,8 Go de documents internes volés."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2020-08-27T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:03.637Z",
+  "updatedAt": "2026-11-30T20:59:03.494Z"
 }

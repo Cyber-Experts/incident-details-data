@@ -1,172 +1,73 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2018-00064",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2018-00064",
   "state": "published",
-  "lang": "en",
-  "title": "British Airways Magecart card-skimming",
-  "summary": "Magecart operators injected card-skimming JavaScript into British Airways' payment page, stealing card details on 380,000 transactions over 15 days. UK ICO initially proposed a £183.4M GDPR fine — later reduced to £20M after Covid-impact mitigation arguments.",
-  "dates": {
-    "disclosed": "2018-09-06",
-    "occurred": "2018-08-21",
-    "confirmed": "2018-11-21",
-    "published": "2018-09-06T12:00:00.000Z",
-    "updated": "2026-11-30T20:58:56.352Z"
+  "source": {
+    "key": "cb:british-airways-magecart-2018",
+    "hash": "d91c916ba46b0f72e260f8314ff7980b540830d05e59dcb9c2090e4818f4df9d"
   },
-  "claim": null,
+  "disclosedOn": "2018-09-06",
+  "occurredOn": "2018-08-21",
+  "confirmedOn": "2018-11-21",
+  "claim": {
+    "victimResponse": "confirmed",
+    "responseOn": "2018-11-21",
+    "responseSource": "https://oag.ca.gov/privacy/databreach/list",
+    "checkedOn": "2026-11-28"
+  },
   "classification": {
-    "vector": "supply-chain",
-    "impact": "unknown",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "criminal",
-    "responseStatus": "resolved"
+    "vector": "supply-chain",
+    "responseStatus": "resolved",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 3.6,
-    "base": 3.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 3.2,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 2
-      },
-      {
-        "party": "organisations",
-        "kind": "PRO",
-        "severity": 1
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U",
-      "CO": "7"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:H/PS:2/OB:L/OS:1/SB:N/SS:0/H:P-PRI2+O-PRO1/AS:C/AC:U/CO:7"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00471",
-    "name": "British Airways",
-    "slug": "british-airways",
-    "sectors": [
-      "transportation",
-      "retail"
-    ],
-    "naics": [
-      "48-49",
-      "44-45"
-    ],
-    "countries": [
-      "GB"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00549",
-      "name": "FIN6",
-      "slug": "fin6",
-      "aliases": [
-        "SKELETON SPIDER",
-        "ITG08",
-        "MageCart Group 6",
-        "White Giant",
-        "GOLD FRANKLIN",
-        "ATK88",
-        "Camouflage Tempest",
-        "TA4557",
-        "Storm-0538",
-        "TAAL"
-      ],
-      "externalIds": {
-        "misp": "647894f6-1723-4cba-aba4-0ef0966d5302",
-        "mitre": "G0037",
-        "malpedia": "FIN6"
-      },
-      "attribution": {
-        "basis": "vendor-report",
-        "certainty": "stated"
-      }
-    }
+  "sectors": [
+    "transportation",
+    "retail"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "countries": [
+    "GB"
+  ],
+  "tags": [
+    "magecart",
+    "card-skimming",
+    "british-airways",
+    "uk",
+    "supply-chain",
+    "gdpr"
+  ],
+  "figures": {
     "recordsAffected": 429000,
     "peopleAffected": 429000,
-    "countBasis": "stated",
-    "lossUsd": 35000000,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "lossUsd": 35000000
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:H/PS:2/OB:L/OS:1/SB:N/SS:0/H:P-PRI2+O-PRO1",
+  "victim": {
+    "name": "British Airways",
+    "hq": {
+      "lat": 51.47,
+      "lng": -0.4847,
+      "city": "Harmondsworth, London"
+    }
+  },
+  "actorNames": [
+    "FIN6"
+  ],
+  "parties": [
     {
-      "date": "2018-08-21",
-      "event": "Magecart operators inject malicious JavaScript into British Airways' baggage-claim information script — a third-party JavaScript loaded on the BA payment page. The script captures card data entered into the payment form and exfiltrates it to a typosquat domain (baways.com)."
+      "role": "victim",
+      "ref": "ORG-00471",
+      "name": "British Airways"
     },
     {
-      "date": "2018-08-21",
-      "event": "Card-skimming runs for 15 days. Approximately 380,000 transactions captured. The BA mobile app, which loaded the same compromised JavaScript, is also affected."
-    },
-    {
-      "date": "2018-09-05",
-      "event": "British Airways detects the malicious script during routine security review. The compromised script is removed."
-    },
-    {
-      "date": "2018-09-06",
-      "event": "British Airways publicly discloses the breach via a statement from CEO Alex Cruz. Customers notified directly."
-    },
-    {
-      "date": "2019-07-08",
-      "event": "UK ICO announces intent to fine British Airways £183.4 million — at the time the largest GDPR penalty proposed by any EU regulator."
-    },
-    {
-      "date": "2020-10-16",
-      "event": "ICO final penalty: £20 million. Reduction cites BA's COVID-19 financial position, voluntary remediation, and BA's failure to challenge the underlying findings (rather than the quantum)."
-    },
-    {
-      "date": "2022-07-22",
-      "event": "BA and the ICO close a separate class action with a confidential per-claimant settlement covering most affected customers."
+      "role": "actor",
+      "ref": "ACT-00549",
+      "name": "FIN6",
+      "basis": "vendor-report"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "british-airways-magecart-2018"
+  },
   "references": [
     "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2020/10/ico-fines-british-airways-20m-for-data-breach-affecting-more-than-400-000-customers/",
     "https://www.riskiq.com/blog/labs/magecart-british-airways-breach/",
@@ -174,18 +75,79 @@
     "https://oag.ca.gov/privacy/databreach/list",
     "https://data.wa.gov/Consumer-Protection/Data-Breach-Notifications-Affecting-Washington-Res/sb4j-ca4h"
   ],
-  "crosswalk": {
-    "cyberbreaches": "british-airways-magecart-2018"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "British Airways Magecart card-skimming",
+      "summary": "Magecart operators injected card-skimming JavaScript into British Airways' payment page, stealing card details on 380,000 transactions over 15 days. UK ICO initially proposed a £183.4M GDPR fine — later reduced to £20M after Covid-impact mitigation arguments.",
+      "body": "On **6 September 2018**, **British Airways** publicly disclosed that **Magecart** card-skimming operators had captured payment-card data from approximately **380,000 customer transactions** over a 15-day window. The malicious JavaScript had been injected into a third-party script that BA loaded on its payment page — a textbook case of the **Magecart supply-chain technique** that has now affected hundreds of e-commerce operators worldwide.\n\nThe case became significant for the **UK ICO's initial proposal of a £183.4 million fine** under GDPR — at the time the largest proposed European data-protection penalty — though the final penalty was eventually reduced to £20 million amid COVID-19 mitigation arguments.\n\n## What happened\n\nBritish Airways' payment pages loaded a JavaScript file called `Modernizr` from a third-party CDN. On or around **21 August 2018**, Magecart operators compromised the third-party script and injected approximately 22 lines of malicious JavaScript that:\n\n- Captured **card data, expiration dates, CVVs, and cardholder names** entered into BA's payment form.\n- Exfiltrated the captured data to a **typosquatted attacker-controlled domain** (`baways.com` — visually similar to `ba.com`).\n- Operated **only on the payment page**, leaving other BA pages untouched and reducing detection signal.\n\nThe same compromised script was loaded by **BA's mobile app**, extending the skimming to mobile transactions as well.\n\nThe card-skimming ran for **15 days** before British Airways detected it during a routine security review and removed the malicious script. By then, approximately **380,000 transactions** had been captured. BA subsequently revised its scope to include **429,000 unique customers** with card data exposed.\n\n## The Magecart pattern\n\nThe British Airways operation was one of the highest-profile examples of the **Magecart technique** — supply-chain compromise of third-party JavaScript libraries loaded by major e-commerce operators. The same technique affected:\n\n- **Ticketmaster UK** (June 2018) via a compromised chat-widget script\n- **Newegg** (September 2018) via direct site compromise\n- **Macy's** (October 2019)\n- **British Airways** (this incident)\n- Hundreds of smaller e-commerce operators\n\nThe Magecart ecosystem encompasses **multiple distinct criminal groups** (designated Magecart Group 1 through Group ~12 by RiskIQ) sharing common toolkits and tactics. The British Airways operation was attributed to **Magecart Group 6** based on toolkit signatures.\n\n## ICO penalty and reduction\n\nIn **July 2019**, the UK Information Commissioner's Office announced an intent to fine British Airways **£183.4 million** under GDPR — approximately 1.5% of BA's 2017 global turnover, and **at the time the largest GDPR penalty proposed by any EU regulator**.\n\nThe proposal was politically significant because it demonstrated the ICO's intent to use GDPR's headline penalties (up to 4% of global turnover) rather than the much smaller penalties available under pre-GDPR UK law (a maximum £500,000 under the Data Protection Act 1998 — the cap that constrained the [TalkTalk 2015](/en/incidents/talktalk-2015) penalty).\n\nIn **October 2020**, the ICO issued a final penalty of **£20 million** — approximately 11% of the original proposal. The reduction cited:\n\n- BA's **COVID-19 financial position** during 2020.\n- BA's **voluntary remediation** and cooperation.\n- BA's **failure to challenge the underlying ICO findings** (rather than the quantum), simplifying the proceedings.\n\nThe reduction was widely criticised as setting a permissive precedent. Subsequent GDPR enforcement has trended back toward the higher end of the available penalty range.\n\n## Impact\n\n- **429,000 customers** with payment-card data exposed.\n- **Card reissuance** for affected cards, mostly absorbed by card-issuing banks via chargeback recovery.\n- **£20M ICO penalty** + class-action settlement (confidential per-claimant amounts).\n- **BA's brand impact** was modest by the standards of breaches at this scale — partly because BA's customer-facing response was rapid and clear.\n\n## Why it matters\n\nBritish Airways / Magecart is the **canonical European case for third-party JavaScript supply-chain risk in e-commerce**. It established:\n\n- That **inline payment forms loading third-party JavaScript** are exposed to skimming attacks at supply-chain scale. The mitigating control — **iframe-based payment forms** that load card-entry fields from a payment-processor's domain rather than from the merchant's domain — has since become PCI-DSS recommended practice partly because of British Airways.\n- That **the ICO would use GDPR's headline penalties** for major breaches, at least directionally. The £183.4M initial proposal signalled enforcement intent even if the final penalty was significantly reduced.\n- That **third-party CDN-loaded scripts** are an under-monitored attack surface. Most major e-commerce operators load dozens of third-party scripts on their payment pages; the British Airways case made the supply-chain exposure of those scripts a board-level concern.\n\nThe British Airways operation, combined with **Ticketmaster (2018)**, **Newegg (2018)**, and the broader Magecart campaign, has been the most-cited motivator for the rapid adoption of **client-side security tools** (CSP, SRI, runtime JavaScript monitoring) in e-commerce.",
+      "timeline": [
+        {
+          "date": "2018-08-21",
+          "event": "Magecart operators inject malicious JavaScript into British Airways' baggage-claim information script — a third-party JavaScript loaded on the BA payment page. The script captures card data entered into the payment form and exfiltrates it to a typosquat domain (baways.com)."
+        },
+        {
+          "date": "2018-08-21",
+          "event": "Card-skimming runs for 15 days. Approximately 380,000 transactions captured. The BA mobile app, which loaded the same compromised JavaScript, is also affected."
+        },
+        {
+          "date": "2018-09-05",
+          "event": "British Airways detects the malicious script during routine security review. The compromised script is removed."
+        },
+        {
+          "date": "2018-09-06",
+          "event": "British Airways publicly discloses the breach via a statement from CEO Alex Cruz. Customers notified directly."
+        },
+        {
+          "date": "2019-07-08",
+          "event": "UK ICO announces intent to fine British Airways £183.4 million — at the time the largest GDPR penalty proposed by any EU regulator."
+        },
+        {
+          "date": "2020-10-16",
+          "event": "ICO final penalty: £20 million. Reduction cites BA's COVID-19 financial position, voluntary remediation, and BA's failure to challenge the underlying findings (rather than the quantum)."
+        },
+        {
+          "date": "2022-07-22",
+          "event": "BA and the ICO close a separate class action with a confidential per-claimant settlement covering most affected customers."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Vol de données de cartes Magecart chez British Airways",
+      "summary": "Les opérateurs de Magecart ont injecté un JavaScript de vol de données de cartes dans la page de paiement de British Airways, dérobant les détails de cartes sur 380 000 transactions en 15 jours. L'ICO britannique a d'abord proposé une amende RGPD de 183,4 M£ — ramenée ensuite à 20 M£ après des arguments d'atténuation liés à l'impact du Covid.",
+      "body": "Le **6 septembre 2018**, **British Airways** a divulgué publiquement que des opérateurs de vol de données de cartes **Magecart** avaient capturé des données de cartes de paiement sur environ **380 000 transactions de clients** sur une fenêtre de 15 jours. Le JavaScript malveillant avait été injecté dans un script tiers que BA chargeait sur sa page de paiement — un cas d'école de la **technique de chaîne d'approvisionnement Magecart** qui a désormais touché des centaines d'acteurs du e-commerce dans le monde.\n\nCette affaire a pris de l'importance en raison de la **proposition initiale de l'ICO britannique d'une amende de 183,4 millions de livres** au titre du RGPD — à l'époque la plus importante sanction européenne en matière de protection des données jamais proposée — bien que la sanction finale ait été ramenée à 20 millions de livres dans un contexte d'arguments d'atténuation liés au COVID-19.\n\n## Ce qui s'est passé\n\nLes pages de paiement de British Airways chargeaient un fichier JavaScript appelé `Modernizr` depuis un CDN tiers. Aux alentours du **21 août 2018**, les opérateurs de Magecart ont compromis le script tiers et injecté environ 22 lignes de JavaScript malveillant qui :\n\n- Capturaient les **données de carte, dates d'expiration, CVV et noms des titulaires** saisis dans le formulaire de paiement de BA.\n- Exfiltraient les données capturées vers un **domaine typosquatté contrôlé par l'attaquant** (`baways.com` — visuellement proche de `ba.com`).\n- Ne s'activaient **que sur la page de paiement**, laissant les autres pages de BA intactes et réduisant le signal de détection.\n\nLe même script compromis était chargé par l'**application mobile de BA**, étendant le vol de données aux transactions mobiles également.\n\nLe vol de données de cartes a duré **15 jours** avant que British Airways ne le détecte lors d'un examen de sécurité de routine et ne retire le script malveillant. À ce moment-là, environ **380 000 transactions** avaient été capturées. BA a ensuite révisé son périmètre pour inclure **429 000 clients uniques** dont les données de carte avaient été exposées.\n\n## Le modèle Magecart\n\nL'opération contre British Airways a été l'un des exemples les plus médiatisés de la **technique Magecart** — la compromission de la chaîne d'approvisionnement de bibliothèques JavaScript tierces chargées par de grands acteurs du e-commerce. La même technique a touché :\n\n- **Ticketmaster UK** (juin 2018) via un script de widget de chat compromis\n- **Newegg** (septembre 2018) via une compromission directe du site\n- **Macy's** (octobre 2019)\n- **British Airways** (cet incident)\n- Des centaines d'acteurs du e-commerce plus petits\n\nL'écosystème Magecart englobe **plusieurs groupes criminels distincts** (désignés Magecart Group 1 à Group ~12 par RiskIQ) partageant des boîtes à outils et des tactiques communes. L'opération contre British Airways a été attribuée à **Magecart Group 6** sur la base des signatures de la boîte à outils.\n\n## Sanction de l'ICO et réduction\n\nEn **juillet 2019**, l'Information Commissioner's Office britannique a annoncé son intention d'infliger à British Airways une amende de **183,4 millions de livres** au titre du RGPD — soit environ 1,5 % du chiffre d'affaires mondial de BA en 2017, et **à l'époque la plus importante sanction RGPD proposée par un régulateur de l'UE**.\n\nCette proposition était politiquement significative car elle démontrait l'intention de l'ICO d'utiliser les sanctions phares du RGPD (jusqu'à 4 % du chiffre d'affaires mondial) plutôt que les sanctions bien plus faibles disponibles au titre du droit britannique antérieur au RGPD (un maximum de 500 000 livres au titre du Data Protection Act 1998 — le plafond qui avait limité la sanction de [TalkTalk 2015](/fr/incidents/talktalk-2015)).\n\nEn **octobre 2020**, l'ICO a prononcé une sanction finale de **20 millions de livres** — soit environ 11 % de la proposition initiale. La réduction invoquait :\n\n- La **situation financière de BA liée au COVID-19** durant 2020.\n- La **remédiation volontaire** et la coopération de BA.\n- L'**absence de contestation par BA des constatations sous-jacentes de l'ICO** (plutôt que du montant), simplifiant la procédure.\n\nLa réduction a été largement critiquée comme créant un précédent permissif. L'application ultérieure du RGPD a eu tendance à revenir vers le haut de la fourchette de sanctions disponible.\n\n## Impact\n\n- **429 000 clients** dont les données de cartes de paiement ont été exposées.\n- **Réémission de cartes** pour les cartes touchées, principalement absorbée par les banques émettrices via la récupération par rétrofacturation.\n- **Sanction de l'ICO de 20 M£** + règlement d'action collective (montants confidentiels par demandeur).\n- L'**impact sur la marque de BA** a été modeste au regard des standards des violations de cette ampleur — en partie parce que la réponse de BA vis-à-vis de ses clients a été rapide et claire.\n\n## Pourquoi c'est important\n\nBritish Airways / Magecart est le **cas canonique européen du risque lié à la chaîne d'approvisionnement du JavaScript tiers dans le e-commerce**. Il a établi :\n\n- Que les **formulaires de paiement intégrés chargeant du JavaScript tiers** sont exposés à des attaques de vol de données à l'échelle de la chaîne d'approvisionnement. Le contrôle d'atténuation — les **formulaires de paiement basés sur des iframes** qui chargent les champs de saisie de carte depuis le domaine d'un prestataire de paiement plutôt que depuis le domaine du marchand — est depuis devenu une pratique recommandée par PCI-DSS, en partie à cause de British Airways.\n- Que **l'ICO utiliserait les sanctions phares du RGPD** pour les violations majeures, au moins sur le principe. La proposition initiale de 183,4 M£ signalait une intention répressive, même si la sanction finale a été nettement réduite.\n- Que les **scripts tiers chargés depuis des CDN** constituent une surface d'attaque insuffisamment surveillée. La plupart des grands acteurs du e-commerce chargent des dizaines de scripts tiers sur leurs pages de paiement ; l'affaire British Airways a fait de l'exposition de ces scripts au niveau de la chaîne d'approvisionnement une préoccupation au niveau du conseil d'administration.\n\nL'opération contre British Airways, combinée à **Ticketmaster (2018)**, **Newegg (2018)** et à la campagne Magecart plus large, a été le facteur le plus cité pour motiver l'adoption rapide d'**outils de sécurité côté client** (CSP, SRI, surveillance JavaScript à l'exécution) dans le e-commerce.",
+      "timeline": [
+        {
+          "date": "2018-08-21",
+          "event": "Les opérateurs de Magecart injectent un JavaScript malveillant dans le script d'information sur la livraison des bagages de British Airways — un JavaScript tiers chargé sur la page de paiement de BA. Le script capture les données de carte saisies dans le formulaire de paiement et les exfiltre vers un domaine typosquatté (baways.com)."
+        },
+        {
+          "date": "2018-08-21",
+          "event": "Le vol de données de cartes se poursuit pendant 15 jours. Environ 380 000 transactions sont capturées. L'application mobile de BA, qui chargeait le même JavaScript compromis, est également touchée."
+        },
+        {
+          "date": "2018-09-05",
+          "event": "British Airways détecte le script malveillant lors d'un examen de sécurité de routine. Le script compromis est retiré."
+        },
+        {
+          "date": "2018-09-06",
+          "event": "British Airways divulgue publiquement la violation via une déclaration du PDG Alex Cruz. Les clients sont notifiés directement."
+        },
+        {
+          "date": "2019-07-08",
+          "event": "L'ICO britannique annonce son intention d'infliger à British Airways une amende de 183,4 millions de livres — à l'époque la plus importante sanction RGPD proposée par un régulateur de l'UE."
+        },
+        {
+          "date": "2020-10-16",
+          "event": "Sanction finale de l'ICO : 20 millions de livres. La réduction invoque la situation financière de BA liée au COVID-19, sa remédiation volontaire et l'absence de contestation par BA des constatations sous-jacentes (plutôt que du montant)."
+        },
+        {
+          "date": "2022-07-22",
+          "event": "BA et l'ICO clôturent une action collective distincte par un règlement confidentiel par demandeur couvrant la plupart des clients touchés."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2018-09-06T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:25:59.979Z",
+  "updatedAt": "2026-11-30T20:58:56.352Z"
 }

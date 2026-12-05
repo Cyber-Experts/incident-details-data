@@ -1,139 +1,88 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-02948",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-02948",
   "state": "published",
-  "lang": "en",
-  "title": "Todoist: attacker with stolen credentials takes data of about 6% of customers",
-  "summary": "Doist, the maker of the Todoist task app, said an attacker used stolen credentials to reach its version control system and production systems around 22–23 November 2026. Email addresses, password hashes (salted SHA1, an older scheme) and account creation dates of about 6% of customers were taken, and for a very small share of users API and Slack integration tokens. Todoist found no change to its application code, reset passwords and credentials, and emailed the customers concerned.",
-  "dates": {
-    "disclosed": "2026-11-24",
-    "occurred": "2026-11-22",
-    "confirmed": "2026-11-24",
-    "published": "2026-11-30T21:01:09.360Z",
-    "updated": "2026-11-30T21:01:09.361Z"
+  "indexable": true,
+  "source": {
+    "key": "id:2026-11-24-doist",
+    "hash": "2d6fe32ca34c5f9322cc81a13c630353b57dccea85558bcbc6266e70f71671af"
   },
-  "claim": null,
+  "disclosedOn": "2026-11-24",
+  "occurredOn": "2026-11-22",
+  "confirmedOn": "2026-11-24",
   "classification": {
-    "vector": "credential-abuse",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "unknown",
-    "responseStatus": "unknown"
+    "impact": "data-theft",
+    "vector": "credential-abuse"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.9,
-    "base": 1.9,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 1.4,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 2
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:2/OB:L/OS:U/SB:N/SS:0/H:P-PRI2/AS:C/AC:U"
-  },
+  "sectors": [
+    "information"
+  ],
   "harm": {
     "data": "stolen",
-    "sensitivity": "credentials",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
+    "sensitivity": "credentials"
   },
+  "rated": "PB:U/PS:2/OB:L/OS:U/SB:N/SS:0/H:P-PRI2",
   "victim": {
-    "id": "ORG-19110",
-    "name": "Doist",
-    "slug": "doist",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [],
-    "annualRevenueUsd": null,
-    "employees": null
+    "name": "Doist"
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "parties": [
     {
-      "date": "2026-11-22",
-      "event": "Unauthorised access begins, using stolen credentials (Todoist's page dates the access to 23 November)."
-    },
-    {
-      "date": "2026-11-24",
-      "event": "Todoist publishes its incident notice."
-    },
-    {
-      "date": "2026-11-25",
-      "event": "Todoist finishes emailing the affected customers."
-    },
-    {
-      "date": "2026-11-26",
-      "event": "Customers whose passwords were reset as a precaution are emailed."
+      "role": "victim",
+      "ref": "ORG-19110",
+      "name": "Doist"
     }
   ],
   "references": [
     "https://www.todoist.com/help/todoist/get-started/security-incident-in-november-2026-cG0EIACNU",
     "https://techcrunch.com/2026/11/25/todoist-confirms-6-of-customers-details-were-stolen-in-data-breach/"
   ],
-  "crosswalk": {},
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Todoist: attacker with stolen credentials takes data of about 6% of customers",
+      "summary": "Doist, the maker of the Todoist task app, said an attacker used stolen credentials to reach its version control system and production systems around 22–23 November 2026. Email addresses, password hashes (salted SHA1, an older scheme) and account creation dates of about 6% of customers were taken, and for a very small share of users API and Slack integration tokens. Todoist found no change to its application code, reset passwords and credentials, and emailed the customers concerned.",
+      "timeline": [
+        {
+          "date": "2026-11-22",
+          "event": "Unauthorised access begins, using stolen credentials (Todoist's page dates the access to 23 November)."
+        },
+        {
+          "date": "2026-11-24",
+          "event": "Todoist publishes its incident notice."
+        },
+        {
+          "date": "2026-11-25",
+          "event": "Todoist finishes emailing the affected customers."
+        },
+        {
+          "date": "2026-11-26",
+          "event": "Customers whose passwords were reset as a precaution are emailed."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Todoist : un attaquant muni d’identifiants volés dérobe les données d’environ 6 % des clients",
+      "summary": "Doist, l’éditeur de l’application Todoist, a indiqué qu’un attaquant avait utilisé des identifiants volés pour accéder à son système de gestion de versions et à ses systèmes de production vers les 22 et 23 novembre 2026. Les adresses e-mail, les empreintes de mots de passe (SHA1 salé, un ancien procédé) et les dates de création de compte d’environ 6 % des clients ont été dérobées, ainsi que, pour une très petite part des utilisateurs, des jetons d’API et d’intégration Slack. Todoist n’a constaté aucune modification de son code, a réinitialisé mots de passe et accès et a écrit aux clients concernés.",
+      "timeline": [
+        {
+          "date": "2026-11-22",
+          "event": "Début de l’accès non autorisé, avec des identifiants volés (la page de Todoist le date du 23 novembre)."
+        },
+        {
+          "date": "2026-11-24",
+          "event": "Todoist publie son avis d’incident."
+        },
+        {
+          "date": "2026-11-25",
+          "event": "Todoist achève d’écrire aux clients concernés."
+        },
+        {
+          "date": "2026-11-26",
+          "event": "Les clients dont le mot de passe a été réinitialisé par précaution reçoivent un e-mail."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-11-30T21:01:09.360Z",
+  "createdAt": "2026-11-30T21:01:09.361Z",
+  "updatedAt": "2026-11-30T21:01:09.361Z"
 }

@@ -1,170 +1,104 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2024-07815",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2024-07815",
   "state": "published",
-  "lang": "en",
-  "title": "Banco Santander: customer data from Spain, Chile and Uruguay and staff data accessed in a database at an outside provider",
-  "summary": "Banco Santander said on 14 May 2024 that a Santander database hosted by a third-party provider had been accessed without authorisation, and that information on customers of Santander Chile, Spain and Uruguay and on all current and some former group employees had been accessed; customers in its other markets were not affected. The bank said the database held no transaction data and no credentials allowing transactions, such as online banking details and passwords, and that its operations and systems were not affected; it blocked the compromised access, added fraud controls and informed regulators and law enforcement. The breach was later linked in reporting to the campaign against Snowflake customer accounts. Mandiant attributes the campaign against Snowflake customer accounts to UNC5537, a financially motivated actor that logged in with credentials stolen by infostealer malware to accounts without multi-factor authentication, then sold the data or extorted the victims; it found no breach of Snowflake's own environment.",
-  "dates": {
-    "disclosed": "2024-05-14",
-    "occurred": null,
-    "confirmed": "2024-05-14",
-    "published": "2026-12-02T18:45:50.149Z",
-    "updated": "2026-12-02T18:45:50.149Z"
+  "indexable": true,
+  "source": {
+    "key": "id:2024-05-14-banco-santander",
+    "hash": "d556b61f2af866fc0429127390bdef8d5501ad205d627c39cd810ee870adb3ee"
   },
-  "claim": null,
+  "eventKey": "chain:snowflake-shinyhunters-2024",
+  "disclosedOn": "2024-05-14",
+  "confirmedOn": "2024-05-14",
   "classification": {
-    "vector": "credential-abuse",
+    "confidence": "confirmed",
     "impact": "data-theft",
+    "vector": "credential-abuse",
     "motive": "financial",
+    "actorType": "criminal",
     "causes": [
       "ICE-403"
-    ],
-    "confidence": "confirmed",
-    "actorType": "criminal",
-    "responseStatus": "unknown"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.2,
-    "base": 1.2,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "O",
-      "SP": "C"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:1/OB:L/OS:U/SB:U/SS:U/H:P-PRI1/AS:C/AC:O/SP:C"
-  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "ES",
+    "CL",
+    "UY"
+  ],
   "harm": {
-    "data": "exposed",
-    "sensitivity": "credentials",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
+    "data": "exposed"
   },
   "victim": {
-    "id": "ORG-48242",
-    "name": "Banco Santander",
-    "slug": "banco-santander",
-    "sectors": [
-      "finance"
-    ],
-    "naics": [
-      "52"
-    ],
-    "countries": [
-      "ES",
-      "CL",
-      "UY"
-    ],
-    "sameEvent": [
-      "INC-2024-00029",
-      "INC-2024-00044",
-      "INC-2024-00048",
-      "INC-2024-00067",
-      "INC-2024-07819",
-      "INC-2024-07820",
-      "INC-2024-07821"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "name": "Banco Santander"
   },
-  "actors": [
-    {
-      "id": "ACT-00174",
-      "name": "UNC5537",
-      "slug": "unc5537",
-      "externalIds": {
-        "misp": "b8c6da46-4c9a-4075-b9f3-3b5ef7bd3534",
-        "malpedia": "UNC5537"
-      },
-      "attribution": {
-        "basis": "vendor-report",
-        "certainty": "suspected",
-        "source": "https://cloud.google.com/blog/topics/threat-intelligence/unc5537-snowflake-data-theft-extortion"
-      }
-    }
+  "actorNames": [
+    "UNC5537"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [
+  "parties": [
     {
-      "id": "ORG-03658",
-      "name": "Snowflake",
-      "slug": "snowflake"
-    }
-  ],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [
-      "INC-2024-00044"
-    ],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2024-05-14",
-      "event": "Santander discloses unauthorised access to a database hosted by a third-party provider."
+      "role": "victim",
+      "ref": "ORG-48242",
+      "name": "Banco Santander"
     },
     {
-      "date": "2024-06-10",
-      "event": "Mandiant publishes its report on UNC5537 and the Snowflake customer accounts."
+      "role": "actor",
+      "ref": "ACT-00174",
+      "name": "UNC5537",
+      "certainty": "suspected",
+      "basis": "vendor-report",
+      "source": "https://cloud.google.com/blog/topics/threat-intelligence/unc5537-snowflake-data-theft-extortion"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-03658",
+      "name": "Snowflake"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2024-00044",
+      "source": "https://www.bleepingcomputer.com/news/security/pure-storage-confirms-data-breach-after-snowflake-account-hack/",
+      "createdAt": "2026-12-02T18:45:50.153Z"
     }
   ],
   "references": [
     "https://www.santander.com/en/stories/statement",
     "https://www.bleepingcomputer.com/news/security/pure-storage-confirms-data-breach-after-snowflake-account-hack/"
   ],
-  "crosswalk": {},
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "Banco Santander: customer data from Spain, Chile and Uruguay and staff data accessed in a database at an outside provider",
+      "summary": "Banco Santander said on 14 May 2024 that a Santander database hosted by a third-party provider had been accessed without authorisation, and that information on customers of Santander Chile, Spain and Uruguay and on all current and some former group employees had been accessed; customers in its other markets were not affected. The bank said the database held no transaction data and no credentials allowing transactions, such as online banking details and passwords, and that its operations and systems were not affected; it blocked the compromised access, added fraud controls and informed regulators and law enforcement. The breach was later linked in reporting to the campaign against Snowflake customer accounts. Mandiant attributes the campaign against Snowflake customer accounts to UNC5537, a financially motivated actor that logged in with credentials stolen by infostealer malware to accounts without multi-factor authentication, then sold the data or extorted the victims; it found no breach of Snowflake's own environment.",
+      "timeline": [
+        {
+          "date": "2024-05-14",
+          "event": "Santander discloses unauthorised access to a database hosted by a third-party provider."
+        },
+        {
+          "date": "2024-06-10",
+          "event": "Mandiant publishes its report on UNC5537 and the Snowflake customer accounts."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Banco Santander : des données de clients d’Espagne, du Chili et d’Uruguay et de salariés consultées dans une base hébergée chez un prestataire",
+      "summary": "Banco Santander a annoncé le 14 mai 2024 qu’une base de données du groupe hébergée par un prestataire externe avait fait l’objet d’un accès non autorisé, et que des informations sur des clients de Santander Chili, Espagne et Uruguay ainsi que sur tous les salariés actuels et une partie des anciens salariés du groupe avaient été consultées ; les clients des autres marchés n’étaient pas concernés. La banque a précisé que la base ne contenait ni données de transactions ni identifiants permettant d’en effectuer, et que ses opérations et systèmes n’étaient pas touchés ; elle a bloqué l’accès compromis et informé les régulateurs et la police. La presse a ensuite rattaché l’intrusion à la campagne contre les comptes clients de Snowflake. Mandiant attribue la campagne contre les comptes clients de Snowflake à UNC5537, un acteur à visée lucrative qui se connectait, avec des identifiants volés par des logiciels espions de type infostealer, à des comptes dépourvus d’authentification multifacteur, puis revendait les données ou faisait chanter les victimes ; il n’a relevé aucune intrusion dans l’environnement propre de Snowflake.",
+      "timeline": [
+        {
+          "date": "2024-05-14",
+          "event": "Santander annonce un accès non autorisé à une base hébergée par un prestataire externe."
+        },
+        {
+          "date": "2024-06-10",
+          "event": "Mandiant publie son rapport sur UNC5537 et les comptes clients de Snowflake."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-12-02T18:45:50.149Z",
+  "createdAt": "2026-12-02T18:45:50.149Z",
+  "updatedAt": "2026-12-02T18:45:50.149Z"
 }

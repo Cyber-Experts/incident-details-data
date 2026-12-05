@@ -1,149 +1,116 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2016-00050",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2016-00050",
   "state": "published",
-  "lang": "en",
-  "title": "JTB Corporation data breach",
-  "summary": "A spear-phishing email carrying PlugX malware breached Japan's largest travel agency JTB, exposing personal data — including thousands of passport numbers — for up to 7.93 million customers.",
-  "dates": {
-    "disclosed": "2016-06-14",
-    "occurred": "2016-03-15",
-    "confirmed": null,
-    "published": "2016-06-14T12:00:00.000Z",
-    "updated": "2026-11-30T20:58:47.589Z"
+  "source": {
+    "key": "cb:jtb-2016",
+    "hash": "5da427cbf0e8daff239d29241e749a1a3d77abe3a020922ecd74ee3e240c9a59"
   },
-  "claim": null,
+  "disclosedOn": "2016-06-14",
+  "occurredOn": "2016-03-15",
   "classification": {
-    "vector": "social-engineering",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "impact": "data-theft",
+    "vector": "social-engineering",
     "responseStatus": "resolved"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 4.7,
-    "base": 5.2,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 4.9,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:H/PS:3/OB:L/OS:U/SB:U/SS:U/H:P-PRI3/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "financial",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
+  "sectors": [
+    "accommodation-food"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "tags": [
+    "social-engineering",
+    "phishing",
+    "plugx",
+    "passport-data",
+    "japan"
+  ],
+  "figures": {
+    "recordsAffected": 7930000,
+    "peopleAffected": 7930000
   },
   "victim": {
-    "id": "ORG-00276",
     "name": "JTB Corporation",
-    "slug": "jtb-corporation",
-    "sectors": [
-      "accommodation-food"
-    ],
-    "naics": [
-      "72"
-    ],
-    "countries": [
-      "JP"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 35.6716,
+      "lng": 139.7636,
+      "city": "Tokyo, Japan"
+    }
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": 7930000,
-    "peopleAffected": 7930000,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "parties": [
     {
-      "date": "2016-03-15",
-      "event": "A JTB group employee opens a malicious email attachment disguised as an airline booking confirmation, installing PlugX malware."
-    },
-    {
-      "date": "2016-03-19",
-      "event": "Unusual outbound communication is detected, but the breach is not fully understood at this point."
-    },
-    {
-      "date": "2016-05-13",
-      "event": "JTB confirms that customer data was exfiltrated from a compromised internal server."
-    },
-    {
-      "date": "2016-06-14",
-      "event": "JTB publicly discloses the breach, warning that data on up to 7.93 million customers may have been stolen."
-    },
-    {
-      "date": "2016-06-16",
-      "event": "Reports note more than 4,300 valid passport numbers among the exposed records, raising identity-fraud concerns."
+      "role": "victim",
+      "ref": "ORG-00276",
+      "name": "JTB Corporation"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "jtb-2016"
+  },
   "references": [
     "https://www.theregister.com/2016/06/15/japan_travel_agency_fears_leak_of_793_million_records_passport_deets/",
     "https://blogs.blackberry.com/en/2016/06/cylanceprotect-vs-plugx",
     "http://blog.nsfocusglobal.com/threats/jtb-breach-leaks-7-93-million-customer-related-records/",
     "https://www.japantimes.co.jp/news/2016/06/16/national/jtb-hack-underscores-need-revamp-cybersecurity-japan/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "jtb-2016"
-  },
-  "veris": {
-    "action": [
-      "social"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "JTB Corporation data breach",
+      "summary": "A spear-phishing email carrying PlugX malware breached Japan's largest travel agency JTB, exposing personal data — including thousands of passport numbers — for up to 7.93 million customers.",
+      "body": "On **14 June 2016**, **JTB Corporation** — Japan's largest travel agency — disclosed a data breach that may have exposed the personal information of up to **7.93 million customers**. The intrusion began with a single malicious email and is one of the most-cited examples of **targeted malware (PlugX)** against a Japanese enterprise.\n\n## What happened\n\nIn **March 2016**, an employee at a JTB group company opened an email attachment disguised as an **airline e-ticket / booking confirmation**. The attachment installed **PlugX**, a remote-access trojan long associated with espionage-style targeted attacks. Once executed, the malware spread through the network and gave the attackers access to an internal server holding customer data.\n\nThe malicious activity was active for weeks before its full extent was understood. JTB confirmed internally on **13 May 2016** that data had been exfiltrated, and disclosed the incident publicly the following month.\n\n## Impact\n\n- Personal data for up to **7.93 million customers** may have been compromised.\n- Exposed fields included **names, postal addresses, email addresses, and passport details**.\n- Among the records were **more than 4,300 valid passport numbers** — making the breach especially dangerous for identity fraud, since passport data is durable and hard to change.\n- JTB set up dedicated support lines and worked with police; no confirmed criminal misuse of the data was reported in the immediate aftermath.\n\n## Why it matters\n\nThe JTB breach underscored that **PlugX-style targeted attacks** — historically associated with state-linked espionage — were being turned against ordinary commercial databases holding valuable identity documents. It exposed gaps in **employee security awareness** and **email-attachment handling** at one of Japan's most prominent companies, and it amplified a national conversation, already sharpened by the 2015 Japan Pension Service breach, about the country's readiness for sophisticated intrusions. The presence of passport numbers made it a milestone case for **travel-sector data protection**, reinforcing that customer identity documents demand network segmentation, encryption, and strict access control rather than storage on general-purpose servers reachable from a single phished workstation.",
+      "timeline": [
+        {
+          "date": "2016-03-15",
+          "event": "A JTB group employee opens a malicious email attachment disguised as an airline booking confirmation, installing PlugX malware."
+        },
+        {
+          "date": "2016-03-19",
+          "event": "Unusual outbound communication is detected, but the breach is not fully understood at this point."
+        },
+        {
+          "date": "2016-05-13",
+          "event": "JTB confirms that customer data was exfiltrated from a compromised internal server."
+        },
+        {
+          "date": "2016-06-14",
+          "event": "JTB publicly discloses the breach, warning that data on up to 7.93 million customers may have been stolen."
+        },
+        {
+          "date": "2016-06-16",
+          "event": "Reports note more than 4,300 valid passport numbers among the exposed records, raising identity-fraud concerns."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Violation de données de JTB Corporation",
+      "summary": "Un e-mail de harponnage porteur du logiciel malveillant PlugX a compromis JTB, la plus grande agence de voyages du Japon, exposant les données personnelles — dont des milliers de numéros de passeport — de jusqu'à 7,93 millions de clients.",
+      "body": "Le **14 juin 2016**, **JTB Corporation** — la plus grande agence de voyages du Japon — a révélé une violation de données susceptible d'avoir exposé les informations personnelles de jusqu'à **7,93 millions de clients**. L'intrusion a commencé par un seul e-mail malveillant et constitue l'un des exemples les plus cités d'**attaque par logiciel malveillant ciblé (PlugX)** contre une entreprise japonaise.\n\n## Ce qui s'est passé\n\nEn **mars 2016**, un employé d'une société du groupe JTB a ouvert une pièce jointe d'e-mail déguisée en **billet électronique / confirmation de réservation aérienne**. La pièce jointe a installé **PlugX**, un cheval de Troie d'accès à distance depuis longtemps associé à des attaques ciblées de type espionnage. Une fois exécuté, le logiciel malveillant s'est propagé dans le réseau et a donné aux attaquants l'accès à un serveur interne contenant des données clients.\n\nL'activité malveillante a été active pendant des semaines avant que son ampleur ne soit pleinement comprise. JTB a confirmé en interne le **13 mai 2016** que des données avaient été exfiltrées, et a divulgué l'incident publiquement le mois suivant.\n\n## Impact\n\n- Les données personnelles de jusqu'à **7,93 millions de clients** pourraient avoir été compromises.\n- Les champs exposés comprenaient **noms, adresses postales, adresses e-mail et informations de passeport**.\n- Parmi les enregistrements figuraient **plus de 4 300 numéros de passeport valides** — rendant la violation particulièrement dangereuse pour la fraude à l'identité, puisque les données de passeport sont durables et difficiles à modifier.\n- JTB a mis en place des lignes d'assistance dédiées et a collaboré avec la police ; aucun usage criminel confirmé des données n'a été rapporté dans l'immédiat.\n\n## Pourquoi c'est important\n\nLa violation de JTB a souligné que les **attaques ciblées de type PlugX** — historiquement associées à l'espionnage lié à des États — étaient désormais dirigées contre des bases de données commerciales ordinaires contenant de précieux documents d'identité. Elle a révélé des lacunes dans la **sensibilisation à la sécurité des employés** et la **gestion des pièces jointes** au sein de l'une des entreprises les plus en vue du Japon, et a amplifié un débat national, déjà aiguisé par la violation du Service des retraites du Japon de 2015, sur la préparation du pays face aux intrusions sophistiquées. La présence de numéros de passeport en a fait un cas marquant pour la **protection des données du secteur du voyage**, rappelant que les documents d'identité des clients exigent une segmentation réseau, du chiffrement et un contrôle d'accès strict plutôt qu'un stockage sur des serveurs à usage général accessibles depuis un seul poste piégé par hameçonnage.",
+      "timeline": [
+        {
+          "date": "2016-03-15",
+          "event": "Un employé du groupe JTB ouvre une pièce jointe malveillante déguisée en confirmation de réservation aérienne, installant le logiciel malveillant PlugX."
+        },
+        {
+          "date": "2016-03-19",
+          "event": "Une communication sortante inhabituelle est détectée, mais la violation n'est pas pleinement comprise à ce stade."
+        },
+        {
+          "date": "2016-05-13",
+          "event": "JTB confirme que des données clients ont été exfiltrées d'un serveur interne compromis."
+        },
+        {
+          "date": "2016-06-14",
+          "event": "JTB divulgue publiquement la violation, avertissant que les données de jusqu'à 7,93 millions de clients pourraient avoir été dérobées."
+        },
+        {
+          "date": "2016-06-16",
+          "event": "Des rapports relèvent plus de 4 300 numéros de passeport valides parmi les enregistrements exposés, suscitant des inquiétudes de fraude à l'identité."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2016-06-14T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:25:57.493Z",
+  "updatedAt": "2026-11-30T20:58:47.589Z"
 }

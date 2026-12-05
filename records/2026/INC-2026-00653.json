@@ -1,178 +1,97 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00653",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00653",
   "state": "published",
-  "lang": "en",
-  "title": "Ransomware attack forces South Carolina health system AnMed to close dozens of facilities (2026)",
-  "summary": "AnMed, a nonprofit health system in upstate South Carolina, said a malware attack forced it to close more than 80 facilities, with the ransomware group The Gentlemen linked to the incident.",
-  "dates": {
-    "disclosed": "2026-07-26",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2026-07-26T12:00:00.000Z",
-    "updated": "2026-11-30T03:08:50.102Z"
+  "source": {
+    "key": "cb:anmed-2026-07-26",
+    "hash": "7b00974aa463e970103f1fbf08602d02296d62d961f5d36cc48b2b580b08ee6b"
   },
-  "claim": null,
+  "disclosedOn": "2026-07-26",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "criminal",
-    "responseStatus": "ongoing"
+    "responseStatus": "ongoing",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 5.8,
-    "base": 6.4,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 2.1,
-      "organisations": 2.1,
-      "society": 4.2
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      },
-      {
-        "party": "people",
-        "kind": "FUN",
-        "severity": 2
-      },
-      {
-        "party": "people",
-        "kind": "LIF",
-        "severity": 2
-      },
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 3
-      },
-      {
-        "party": "organisations",
-        "kind": "SEC",
-        "severity": 2
-      },
-      {
-        "party": "society",
-        "kind": "FUN",
-        "severity": 3
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:3/OB:L/OS:3/SB:M/SS:3/H:P-PRI3+P-FUN2+P-LIF2+O-FUN3+O-SEC2+S-FUN3/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "special",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "healthcare",
+    "hospital",
+    "the-gentlemen",
+    "service-disruption",
+    "data-theft"
+  ],
+  "rated": "PB:U/PS:3/OB:L/OS:3/SB:M/SS:3/H:P-PRI3+P-FUN2+P-LIF2+O-FUN3+O-SEC2+S-FUN3",
   "victim": {
-    "id": "ORG-03389",
     "name": "AnMed",
-    "slug": "anmed",
-    "sectors": [
-      "healthcare"
-    ],
-    "naics": [
-      "62"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00237",
-      "name": "The Gentlemen",
-      "slug": "the-gentlemen",
-      "aliases": [
-        "GOLD SHERWOOD",
-        "Storm-2697"
-      ],
-      "externalIds": {
-        "misp": "1c047671-227b-466f-9929-37df40abd485",
-        "mitre": "G1058",
-        "malpedia": "The Gentlemen"
-      }
+    "hq": {
+      "lat": 34.5034,
+      "lng": -82.6501,
+      "city": "Anderson, South Carolina"
     }
+  },
+  "actorNames": [
+    "The Gentlemen"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "parties": [
     {
-      "date": "2026-07-26",
-      "event": "AnMed confirms a cybersecurity disruption involving malware that affects its phone systems, internet access, and network."
+      "role": "victim",
+      "ref": "ORG-03389",
+      "name": "AnMed"
     },
     {
-      "date": "2026-07-27",
-      "event": "AnMed closes 83 medical-group offices and its imaging services as it works to contain the attack; the ransomware group The Gentlemen is later linked to the incident."
+      "role": "actor",
+      "ref": "ACT-00237",
+      "name": "The Gentlemen"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "anmed-2026-07-26"
+  },
   "references": [
     "https://www.hipaajournal.com/anmed-closes-almost-80-facilities-while-it-grapples-with-cyberattack/",
     "https://therecord.media/ransomware-group-hijacks-hospital-facebook-amid-cyberattack-response",
     "https://www.healthcaredive.com/news/anmed-facilities-remain-closed-week-after-cyberattack/827160/",
     "https://www.bankinfosecurity.com/malware-attack-forces-anmed-to-close-care-facilities-a-32336"
   ],
-  "crosswalk": {
-    "cyberbreaches": "anmed-2026-07-26"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "Ransomware attack forces South Carolina health system AnMed to close dozens of facilities (2026)",
+      "summary": "AnMed, a nonprofit health system in upstate South Carolina, said a malware attack forced it to close more than 80 facilities, with the ransomware group The Gentlemen linked to the incident.",
+      "body": "On **26 July 2026**, **AnMed** — a nonprofit health system serving patients across upstate South Carolina and northeast Georgia — confirmed it had suffered \"a cybersecurity disruption involving malware.\" The attack knocked out phone systems, internet access, and much of the organisation's network, and forced AnMed to close more than **80** of its facilities, including 83 AnMed Medical Group offices and its imaging services, the following day.\n\n## Impact on care\n\nHospital operations were significantly disrupted while AnMed worked to isolate affected systems and stand up manual workarounds. The closures of outpatient offices and imaging services pushed appointments and diagnostics off schedule for a health system that is a major provider in its region, illustrating how a single ransomware event can ripple across dozens of community care sites at once. Some facilities remained shut more than a week after the intrusion as recovery work continued.\n\n## Attribution and data theft\n\nAlthough AnMed initially declined to name the perpetrators, the ransomware-as-a-service group **The Gentlemen** was linked to the attack; the group is understood to draw affiliates and operators from other established ransomware crews. In an aggressive extortion tactic, the actors hijacked the hospital system's Facebook page during its response. The group claimed to have exfiltrated a large volume of data — reported at several terabytes — including highly sensitive health records. AnMed's leadership later confirmed that patient health information had been compromised.\n\n## Why it matters\n\nHealthcare remains one of the most heavily targeted sectors for ransomware precisely because downtime translates directly into patient-care disruption, giving attackers leverage. The AnMed case combines that operational pressure with a reputational assault — the hijacking of an official social-media channel — and the theft of some of the most sensitive categories of personal data, underscoring why regional health systems continue to be prime targets.",
+      "timeline": [
+        {
+          "date": "2026-07-26",
+          "event": "AnMed confirms a cybersecurity disruption involving malware that affects its phone systems, internet access, and network."
+        },
+        {
+          "date": "2026-07-27",
+          "event": "AnMed closes 83 medical-group offices and its imaging services as it works to contain the attack; the ransomware group The Gentlemen is later linked to the incident."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Une attaque par rançongiciel force le système de santé sud-carolinien AnMed à fermer des dizaines de sites (2026)",
+      "summary": "AnMed, système de santé du nord de la Caroline du Sud, a indiqué qu'une attaque par logiciel malveillant l'a contraint à fermer plus de 80 sites, le groupe The Gentlemen y étant lié.",
+      "body": "Le **26 juillet 2026**, **AnMed** — un système de santé à but non lucratif desservant des patients dans le nord de la Caroline du Sud et le nord-est de la Géorgie — a confirmé avoir subi « une perturbation de cybersécurité impliquant un logiciel malveillant ». L'attaque a mis hors service les systèmes téléphoniques, l'accès Internet et une grande partie du réseau de l'organisation, et a contraint AnMed à fermer plus de **80** de ses sites le lendemain, dont 83 cabinets du groupe médical AnMed et ses services d'imagerie.\n\n## Impact sur les soins\n\nLes opérations hospitalières ont été fortement perturbées pendant qu'AnMed s'efforçait d'isoler les systèmes touchés et de mettre en place des procédures manuelles de contournement. La fermeture des cabinets ambulatoires et des services d'imagerie a désorganisé les rendez-vous et les examens diagnostiques d'un système de santé qui est un acteur majeur de sa région, illustrant comment un seul événement de rançongiciel peut se propager simultanément à des dizaines de sites de soins de proximité. Certains sites sont restés fermés plus d'une semaine après l'intrusion, le temps que se poursuivent les travaux de rétablissement.\n\n## Attribution et vol de données\n\nBien qu'AnMed ait d'abord refusé de nommer les auteurs, le groupe de rançongiciel-as-a-service **The Gentlemen** a été associé à l'attaque ; ce groupe recruterait des affiliés et des opérateurs issus d'autres équipes de rançongiciel établies. Recourant à une tactique d'extorsion agressive, les acteurs ont détourné la page Facebook du système hospitalier pendant sa réponse à l'incident. Le groupe a affirmé avoir exfiltré un important volume de données — évalué à plusieurs téraoctets — comprenant des dossiers de santé extrêmement sensibles. La direction d'AnMed a confirmé par la suite que des informations de santé de patients avaient été compromises.\n\n## Pourquoi c'est important\n\nLa santé demeure l'un des secteurs les plus ciblés par les rançongiciels, précisément parce que les interruptions se traduisent directement par une perturbation des soins aux patients, ce qui donne un levier aux attaquants. Le cas AnMed conjugue cette pression opérationnelle à une agression réputationnelle — le détournement d'un canal officiel de médias sociaux — et au vol de certaines des catégories de données personnelles les plus sensibles, soulignant pourquoi les systèmes de santé régionaux restent des cibles de choix.",
+      "timeline": [
+        {
+          "date": "2026-07-26",
+          "event": "AnMed confirme une perturbation de cybersécurité impliquant un logiciel malveillant qui touche ses systèmes téléphoniques, son accès Internet et son réseau."
+        },
+        {
+          "date": "2026-07-27",
+          "event": "AnMed ferme 83 cabinets de son groupe médical ainsi que ses services d'imagerie le temps de contenir l'attaque ; le groupe de rançongiciel The Gentlemen est ensuite associé à l'incident."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-07-26T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:21.653Z",
+  "updatedAt": "2026-11-30T03:08:50.102Z"
 }

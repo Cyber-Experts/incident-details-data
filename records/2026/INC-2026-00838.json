@@ -1,140 +1,88 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00838",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00838",
   "state": "published",
-  "lang": "en",
-  "title": "Radware breach exposes Cloud WAF customers' details and log-export cloud keys",
-  "summary": "Attackers abused an internal Radware Cloud WAF management API that was reachable from the internet without authentication, accessing customer contact details and, for a subset of customers, the cloud credentials used to export logs to their own storage.",
-  "dates": {
-    "disclosed": "2026-11-24",
-    "occurred": "2026-11-19",
-    "confirmed": null,
-    "published": "2026-11-24T12:00:00.000Z",
-    "updated": "2026-11-30T21:01:05.609Z"
+  "source": {
+    "key": "cb:radware-2026-11-24",
+    "hash": "f178c99d9d9222051c4f98762d1488d5b984d0a0ef57adfdd39aa9a3f164b189"
   },
-  "claim": null,
+  "disclosedOn": "2026-11-24",
+  "occurredOn": "2026-11-19",
   "classification": {
-    "vector": "unknown",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "impact": "data-theft",
     "responseStatus": "contained"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.7,
-    "base": 1.9,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 1.4,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      },
-      {
-        "party": "organisations",
-        "kind": "PRI",
-        "severity": 2
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:1/OB:L/OS:2/SB:N/SS:0/H:P-PRI1+O-PRI2/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "credentials",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-03565",
-    "name": "Radware",
-    "slug": "radware",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "IL"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2026-11-19",
-      "event": "An attacker accesses an internal Radware Cloud WAF management API that is exposed to the internet without authentication."
-    },
-    {
-      "date": "2026-11-24",
-      "event": "BleepingComputer reports the breach after Radware notifies affected customers and tells them to rotate log-export credentials."
-    }
+  "sectors": [
+    "information"
   ],
-  "references": [
-    "https://www.bleepingcomputer.com/news/security/radware-discloses-breach-exposing-customer-cloud-access-keys/",
-    "https://thetechhacker.com/news/radware-breach-cloud-access-keys-what-customers-should-do/"
+  "countries": [
+    "IL"
+  ],
+  "tags": [
+    "technology",
+    "cloud",
+    "waf",
+    "api-security",
+    "credentials",
+    "data-breach",
+    "israel"
+  ],
+  "rated": "PB:U/PS:1/OB:L/OS:2/SB:N/SS:0/H:P-PRI1+O-PRI2",
+  "victim": {
+    "name": "Radware",
+    "hq": {
+      "lat": 32.0853,
+      "lng": 34.7818,
+      "city": "Tel Aviv, Israel"
+    }
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-03565",
+      "name": "Radware"
+    }
   ],
   "crosswalk": {
     "cyberbreaches": "radware-2026-11-24"
   },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "references": [
+    "https://www.bleepingcomputer.com/news/security/radware-discloses-breach-exposing-customer-cloud-access-keys/",
+    "https://thetechhacker.com/news/radware-breach-cloud-access-keys-what-customers-should-do/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Radware breach exposes Cloud WAF customers' details and log-export cloud keys",
+      "summary": "Attackers abused an internal Radware Cloud WAF management API that was reachable from the internet without authentication, accessing customer contact details and, for a subset of customers, the cloud credentials used to export logs to their own storage.",
+      "body": "On **24 November 2026**, it emerged that **Radware**, an Israeli application-security and DDoS-protection vendor, had suffered a breach that exposed customer account details and cloud access keys. According to Radware's root-cause analysis, which a source shared with BleepingComputer, an attacker reached an internal Cloud WAF management API on 19 November 2026. The analysis said the API was \"reachable from the Public Internet without requiring authentication.\" Radware detected the intrusion about ten hours after the first access.\n\nRadware said customer contact details may have been accessed. For a subset of customers, the exposed data also included the credentials its AppSec (WAF and bot-management) service uses to export logs to customer-managed storage: AWS S3, Azure Blob Storage or SFTP. The company said WAF traffic inspection, certificates, end-user data, customer application traffic, and its cloud DDoS services and data were not exposed. It also said it found no evidence that security policies had been changed. Radware has not said how many of its more than 12,500 enterprise and carrier customers were affected.\n\n## Response\n\nRadware blocked the attacker's IP address, cut off access to the internal API, and revoked and replaced all internal account credentials. It advised affected customers to rotate their log-export credentials and to review their cloud-storage access logs for unexpected activity since at least 19 November. Some customers reported AWS alerts about an unfamiliar IP address trying to access their log-export buckets. Radware said it was still investigating whether any exposed keys had been misused. When the breach was first reported, the company had not issued a public statement or filed a breach report with the US SEC, and no threat actor had been identified.",
+      "timeline": [
+        {
+          "date": "2026-11-19",
+          "event": "An attacker accesses an internal Radware Cloud WAF management API that is exposed to the internet without authentication."
+        },
+        {
+          "date": "2026-11-24",
+          "event": "BleepingComputer reports the breach after Radware notifies affected customers and tells them to rotate log-export credentials."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Une intrusion chez Radware expose les coordonnées de clients Cloud WAF et des clés cloud d'export de journaux",
+      "summary": "Des attaquants ont exploité une API interne de gestion du Cloud WAF de Radware, accessible depuis Internet sans authentification, pour accéder aux coordonnées de clients et, pour une partie d'entre eux, aux identifiants cloud servant à exporter les journaux vers leur propre stockage.",
+      "body": "Le **24 novembre 2026**, on a appris que **Radware**, éditeur israélien de solutions de sécurité applicative et de protection anti-DDoS, avait subi une intrusion exposant des données de comptes clients et des clés d'accès cloud. Selon l'analyse des causes de Radware, transmise à BleepingComputer par une source, un attaquant a atteint une API interne de gestion du Cloud WAF le 19 novembre 2026. L'analyse précise que cette API était « accessible depuis l'Internet public sans authentification ». Radware a détecté l'intrusion environ dix heures après le premier accès.\n\nD'après Radware, les coordonnées de clients ont pu être consultées. Pour une partie des clients, les données exposées comprenaient aussi les identifiants que son service AppSec (WAF et gestion des bots) utilise pour exporter les journaux vers un stockage géré par le client : AWS S3, Azure Blob Storage ou SFTP. L'entreprise affirme que l'inspection du trafic WAF, les certificats, les données des utilisateurs finaux, le trafic applicatif des clients ainsi que ses services et données anti-DDoS cloud n'ont pas été exposés. Elle dit aussi n'avoir trouvé aucune trace de modification des politiques de sécurité. Radware n'a pas précisé combien de ses plus de 12 500 clients entreprises et opérateurs étaient concernés.\n\n## Réponse\n\nRadware a bloqué l'adresse IP de l'attaquant, coupé l'accès à l'API interne, puis révoqué et remplacé l'ensemble des identifiants de comptes internes. Elle a conseillé aux clients concernés de renouveler leurs identifiants d'export de journaux et d'examiner les journaux d'accès de leur stockage cloud à la recherche d'activité inhabituelle depuis au moins le 19 novembre. Certains clients ont signalé des alertes AWS concernant une adresse IP inconnue qui tentait d'accéder à leurs compartiments d'export de journaux. Radware a indiqué qu'elle cherchait encore à déterminer si des clés exposées avaient été utilisées de manière abusive. Au moment des premières révélations, l'entreprise n'avait publié aucune déclaration ni déposé de déclaration d'incident auprès de la SEC américaine, et aucun acteur malveillant n'avait été identifié.",
+      "timeline": [
+        {
+          "date": "2026-11-19",
+          "event": "Un attaquant accède à une API interne de gestion du Cloud WAF de Radware, exposée sur Internet sans authentification."
+        },
+        {
+          "date": "2026-11-24",
+          "event": "BleepingComputer révèle l'intrusion après que Radware a prévenu les clients concernés et leur a demandé de renouveler leurs identifiants d'export de journaux."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-11-24T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:27.549Z",
+  "updatedAt": "2026-11-30T21:01:05.609Z"
 }

@@ -1,170 +1,130 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00765",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00765",
   "state": "published",
-  "lang": "en",
-  "title": "China-linked Armory Castle exploits a BeyondTrust Remote Support zero-day",
-  "summary": "BeyondTrust warned that a China-nexus espionage group exploited a critical zero-day in its Remote Support appliances to gain root control and pivot into downstream customer systems.",
-  "dates": {
-    "disclosed": "2026-10-16",
-    "occurred": "2026-08-29",
-    "confirmed": null,
-    "published": "2026-10-16T12:00:00.000Z",
-    "updated": "2026-11-30T21:01:02.686Z"
+  "source": {
+    "key": "cb:beyondtrust-remote-support-2026-10-16",
+    "hash": "9624ffb80540af214fefcb75c26d6e2faedb02bac2440b66c5654a5ad0fa034a"
   },
-  "claim": null,
+  "disclosedOn": "2026-10-16",
+  "occurredOn": "2026-08-29",
   "classification": {
-    "vector": "zero-day",
-    "impact": "unknown",
-    "motive": "espionage",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "state",
-    "responseStatus": "contained"
+    "vector": "zero-day",
+    "motive": "espionage",
+    "responseStatus": "contained",
+    "actorType": "state"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2,
-    "base": 2,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 2,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "SEC",
-        "severity": 2
-      },
-      {
-        "party": "organisations",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:M/OS:2/SB:U/SS:U/H:O-SEC2+O-PRI1/AS:C/AC:U"
-  },
-  "harm": {
-    "data": null,
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "technology",
+    "zero-day",
+    "beyondtrust",
+    "remote-support",
+    "espionage",
+    "china",
+    "armory-castle",
+    "unc5221",
+    "cisa-kev",
+    "united-states"
+  ],
+  "rated": "PB:U/PS:U/OB:M/OS:2/SB:U/SS:U/H:O-SEC2+O-PRI1",
   "victim": {
-    "id": "ORG-03497",
     "name": "BeyondTrust",
-    "slug": "beyondtrust",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-01170",
-      "name": "UTA0178",
-      "slug": "uta0178",
-      "aliases": [
-        "UNC5221",
-        "Red Dev 61",
-        "Armory Castle"
-      ],
-      "externalIds": {
-        "misp": "f288f686-b5b3-4c86-9960-5f8fb18709a3",
-        "malpedia": "UTA0178"
-      }
+    "hq": {
+      "lat": 34.0289,
+      "lng": -84.1986,
+      "city": "Johns Creek"
     }
+  },
+  "actorNames": [
+    "UTA0178"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [
+  "parties": [
     {
+      "role": "victim",
+      "ref": "ORG-03497",
+      "name": "BeyondTrust"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01170",
+      "name": "UTA0178"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/beyondtrust-remote-support",
       "name": "BeyondTrust Remote Support",
-      "slug": "beyondtrust-remote-support"
+      "enriched": true
     }
   ],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [
-    "CVE-2026-102764"
-  ],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "cves": [
     {
-      "date": "2026-08-29",
-      "event": "Armory Castle exploits the flaw as a zero-day against a single self-hosted Remote Support appliance, according to BeyondTrust's timeline."
-    },
-    {
-      "date": "2026-10-09",
-      "event": "BeyondTrust pushes patches to all Remote Support SaaS customers."
-    },
-    {
-      "date": "2026-10-16",
-      "event": "BeyondTrust issues advisory BT26-05; CISA publishes an advisory and adds CVE-2026-102764 to its Known Exploited Vulnerabilities catalog."
-    },
-    {
-      "date": "2026-10-19",
-      "event": "Deadline for U.S. Federal Civilian Executive Branch agencies to apply the fix."
+      "id": "CVE-2026-102764"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "beyondtrust-remote-support-2026-10-16"
+  },
   "references": [
     "https://thehackernews.com/2026/10/china-linked-hackers-exploited.html",
     "https://beyondtrust.com/blog/entry/bt26-05",
     "https://www.csoonline.com/article/4236421/beyondtrust-zero-day-tied-to-chinese-spies-puts-remote-support-users-on-alert.html",
     "https://www.cybersecuritydive.com/news/china-espionage-beyondtrust-zero-day-hacker/833240/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "beyondtrust-remote-support-2026-10-16"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [],
-    "actor": {
-      "variety": "external",
-      "motive": "Espionage"
+  "texts": {
+    "en": {
+      "title": "China-linked Armory Castle exploits a BeyondTrust Remote Support zero-day",
+      "summary": "BeyondTrust warned that a China-nexus espionage group exploited a critical zero-day in its Remote Support appliances to gain root control and pivot into downstream customer systems.",
+      "body": "On **16 October 2026**, **BeyondTrust** — the Johns Creek, Georgia vendor of privileged-access and remote-support software — disclosed that a suspected China-nexus espionage group had exploited a previously unknown zero-day in its **Remote Support** appliances. Tracked as **CVE-2026-102764** and rated **9.3** on the CVSS 4.0 scale, the flaw is an \"improper origin validation\" weakness in an internal messaging component that did not adequately validate the origin of messages, letting a remote attacker perform file operations on an affected appliance. The same day, the U.S. Cybersecurity and Infrastructure Security Agency (CISA) published an advisory and added the bug to its Known Exploited Vulnerabilities catalog.\n\nAccording to BeyondTrust's timeline, the group — which Google and Mandiant track as **Armory Castle** (also known as UNC5221 or Warp Panda) — first exploited the flaw as a zero-day against a **single self-hosted appliance on 29 August 2026**. The vendor began investigating after exploitation of another security-device provider became public in late September, then pushed patches to all Remote Support **SaaS** customers on 9 October. Self-hosted customers running versions **24.3.1 through 26.2.3** must manually apply the BT26-05-RS patch, while older installations must first upgrade.\n\n## What the attackers did\n\nGoogle Threat Intelligence Group and Mandiant described a deep, hands-on-keyboard intrusion once the appliance was breached. The attackers copied `/bin/sh` to a system binary and set SUID permissions to gain **root control**, attempted to harvest secrets from the appliance's credential store using the `bt-secrets` CLI, and abused configuration templates for passwordless root access. They then used stolen administrator credentials to launch remote sessions into **downstream customer systems** and exfiltrate documents, deployed a PHP web shell called **SAWFLY** and a SOCKS5 proxy called **BARECLAW**, and deleted system, web-server, and application logs to frustrate detection. To blend in, they routed traffic through commercial VPN exit nodes and compromised home and small-office routers.\n\n## A recurring pattern\n\nThe incident continues a run of state-linked exploitation of internet-facing security and remote-access appliances, which concentrate privileged credentials and trusted connectivity and so make high-value footholds. BeyondTrust said it was withholding deeper technical detail until customers had time to patch, and it did not disclose how many appliances were ultimately targeted.",
+      "timeline": [
+        {
+          "date": "2026-08-29",
+          "event": "Armory Castle exploits the flaw as a zero-day against a single self-hosted Remote Support appliance, according to BeyondTrust's timeline."
+        },
+        {
+          "date": "2026-10-09",
+          "event": "BeyondTrust pushes patches to all Remote Support SaaS customers."
+        },
+        {
+          "date": "2026-10-16",
+          "event": "BeyondTrust issues advisory BT26-05; CISA publishes an advisory and adds CVE-2026-102764 to its Known Exploited Vulnerabilities catalog."
+        },
+        {
+          "date": "2026-10-19",
+          "event": "Deadline for U.S. Federal Civilian Executive Branch agencies to apply the fix."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Le groupe chinois Armory Castle exploite une faille zero-day dans BeyondTrust Remote Support",
+      "summary": "Un groupe d'espionnage lié à la Chine a exploité une faille zero-day critique dans les boîtiers BeyondTrust Remote Support pour en prendre le contrôle root et pivoter vers les systèmes clients.",
+      "body": "Le **16 octobre 2026**, **BeyondTrust** — l'éditeur de Johns Creek, en Géorgie, de logiciels d'accès à privilèges et d'assistance à distance — a révélé qu'un groupe d'espionnage présumé lié à la Chine avait exploité une faille zero-day jusqu'alors inconnue dans ses boîtiers **Remote Support**. Référencée **CVE-2026-102764** et notée **9,3** sur l'échelle CVSS 4.0, la faille est une faiblesse de « validation d'origine incorrecte » dans un composant de messagerie interne qui ne validait pas suffisamment l'origine des messages, permettant à un attaquant distant d'effectuer des opérations sur les fichiers d'un boîtier affecté. Le même jour, l'agence américaine de cybersécurité CISA a publié un avis et ajouté la faille à son catalogue des vulnérabilités activement exploitées.\n\nSelon la chronologie de BeyondTrust, le groupe — que Google et Mandiant suivent sous le nom d'**Armory Castle** (également connu sous UNC5221 ou Warp Panda) — a d'abord exploité la faille en zero-day contre un **unique boîtier auto-hébergé le 29 août 2026**. L'éditeur a lancé son enquête après que l'exploitation d'un autre fournisseur d'équipements de sécurité est devenue publique fin septembre, puis a déployé des correctifs pour tous les clients Remote Support en **SaaS** le 9 octobre. Les clients auto-hébergés sous les versions **24.3.1 à 26.2.3** doivent appliquer manuellement le correctif BT26-05-RS, tandis que les installations plus anciennes doivent d'abord être mises à niveau.\n\n## Ce qu'ont fait les attaquants\n\nGoogle Threat Intelligence Group et Mandiant ont décrit une intrusion manuelle et approfondie une fois le boîtier compromis. Les attaquants ont copié `/bin/sh` vers un binaire système et attribué des permissions SUID pour obtenir le **contrôle root**, tenté d'extraire des secrets du magasin d'identifiants du boîtier à l'aide de l'outil `bt-secrets`, et détourné des modèles de configuration pour un accès root sans mot de passe. Ils ont ensuite utilisé des identifiants d'administrateur dérobés pour lancer des sessions distantes vers les **systèmes clients en aval** et exfiltrer des documents, déployé un webshell PHP baptisé **SAWFLY** et un proxy SOCKS5 nommé **BARECLAW**, et supprimé les journaux système, serveur web et applicatifs pour entraver la détection. Pour se fondre dans le trafic, ils ont acheminé leurs communications via des nœuds de sortie VPN commerciaux et des routeurs domestiques et de petites entreprises compromis.\n\n## Un schéma récurrent\n\nL'incident s'inscrit dans une série d'exploitations, par des acteurs étatiques, d'équipements de sécurité et d'accès distant exposés sur Internet, qui concentrent identifiants à privilèges et connectivité de confiance et constituent donc des points d'ancrage de grande valeur. BeyondTrust a indiqué qu'il retenait les détails techniques les plus poussés le temps que ses clients appliquent le correctif, et n'a pas précisé combien de boîtiers avaient finalement été visés.",
+      "timeline": [
+        {
+          "date": "2026-08-29",
+          "event": "Armory Castle exploite la faille en zero-day contre un unique boîtier Remote Support auto-hébergé, selon la chronologie de BeyondTrust."
+        },
+        {
+          "date": "2026-10-09",
+          "event": "BeyondTrust déploie des correctifs pour tous les clients Remote Support en mode SaaS."
+        },
+        {
+          "date": "2026-10-16",
+          "event": "BeyondTrust publie l'avis BT26-05 ; la CISA publie un avis et ajoute CVE-2026-102764 à son catalogue des vulnérabilités activement exploitées."
+        },
+        {
+          "date": "2026-10-19",
+          "event": "Date limite pour que les agences fédérales civiles américaines appliquent le correctif."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-10-16T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:24.857Z",
+  "updatedAt": "2026-11-30T21:01:02.686Z"
 }

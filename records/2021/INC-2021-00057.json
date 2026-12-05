@@ -1,163 +1,133 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2021-00057",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2021-00057",
   "state": "published",
-  "lang": "en",
-  "title": "Air India SITA passenger data breach",
-  "summary": "A supply-chain compromise of aviation IT provider SITA exposed roughly 4.5 million Air India passengers' names, passport details, ticket data, frequent-flyer numbers, and payment card information collected over nearly a decade of bookings.",
-  "dates": {
-    "disclosed": "2021-05-21",
-    "occurred": "2021-02-25",
-    "confirmed": null,
-    "published": "2021-05-21T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:07.040Z"
+  "source": {
+    "key": "cb:air-india-2021",
+    "hash": "3309313e9e4af68d41564b615f384714f50ed2b30f4b59afa2b7211eeaa5c26f"
   },
-  "claim": null,
+  "eventKey": "chain:origin-sita",
+  "disclosedOn": "2021-05-21",
+  "occurredOn": "2021-02-25",
   "classification": {
-    "vector": "supply-chain",
+    "confidence": "reported",
     "impact": "data-theft",
-    "motive": "unknown",
+    "vector": "supply-chain",
+    "responseStatus": "resolved",
     "causes": [
       "ICE-401"
-    ],
-    "confidence": "reported",
-    "actorType": "unknown",
-    "responseStatus": "resolved"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 4.7,
-    "base": 5.2,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 4.9,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "O",
-      "SP": "C"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:H/PS:3/OB:L/OS:U/SB:U/SS:U/H:P-PRI3/AS:R/AC:O/SP:C"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "financial",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
+  "sectors": [
+    "transportation"
+  ],
+  "countries": [
+    "IN"
+  ],
+  "tags": [
+    "supply-chain",
+    "aviation",
+    "passport-data",
+    "sita",
+    "star-alliance"
+  ],
+  "figures": {
+    "recordsAffected": 4500000,
+    "peopleAffected": 4500000
   },
   "victim": {
-    "id": "ORG-00763",
     "name": "Air India",
-    "slug": "air-india",
-    "sectors": [
-      "transportation"
-    ],
-    "naics": [
-      "48-49"
-    ],
-    "countries": [
-      "IN"
-    ],
-    "sameEvent": [
-      "INC-2021-00127"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 28.5562,
+      "lng": 77.1,
+      "city": "New Delhi, India"
+    }
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [
+  "parties": [
     {
-      "id": "ORG-03656",
+      "role": "victim",
+      "ref": "ORG-00763",
+      "name": "Air India"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-03656",
       "name": "SITA",
-      "slug": "sita"
+      "enriched": true
     }
   ],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [
-      "INC-2021-00127"
-    ],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": 4500000,
-    "peopleAffected": 4500000,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "links": [
     {
-      "date": "2021-02-25",
-      "event": "SITA, the Geneva-based aviation IT provider, first detects unauthorized access to its Passenger Service System (PSS) infrastructure."
-    },
-    {
-      "date": "2021-03-04",
-      "event": "SITA publicly discloses the breach of its PSS, affecting multiple Star Alliance and OneWorld carriers worldwide."
-    },
-    {
-      "date": "2021-03-25",
-      "event": "SITA provides Air India with the identity of the affected data subjects; a second batch follows on 5 April."
-    },
-    {
-      "date": "2021-05-21",
-      "event": "Air India publicly notifies customers that roughly 4.5 million passenger records were compromised in the SITA incident."
-    },
-    {
-      "date": "2021-05-24",
-      "event": "Air India issues an updated disclosure confirming the data spanned bookings between 26 August 2011 and 3 February 2021."
+      "type": "downstream-of",
+      "to": "INC-2021-00127",
+      "createdAt": "2026-11-28T09:47:20.945Z"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "air-india-2021"
+  },
   "references": [
     "https://therecord.media/air-india-says-data-breach-impacts-4-5-million-former-passengers",
     "https://techcrunch.com/2021/05/23/air-india-passenger-data-breach-reveals-sita-hack-worse-than-first-thought",
     "https://securityaffairs.com/118162/data-breach/air-india-data-breach.html",
     "https://www.bbc.com/news/world-asia-india-57210118"
   ],
-  "crosswalk": {
-    "cyberbreaches": "air-india-2021"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Air India SITA passenger data breach",
+      "summary": "A supply-chain compromise of aviation IT provider SITA exposed roughly 4.5 million Air India passengers' names, passport details, ticket data, frequent-flyer numbers, and payment card information collected over nearly a decade of bookings.",
+      "body": "On **21 May 2021**, **Air India** notified its customers that a breach of its passenger-services IT provider had exposed personal data for approximately **4.5 million passengers** worldwide. The intrusion did not occur in Air India's own systems — it was a **supply-chain compromise** of **SITA**, the Geneva-based company whose Passenger Service System (PSS) underpins reservations for much of the global airline industry.\n\n## What happened\n\nSITA detected unauthorized access to its **Passenger Service System** infrastructure on **25 February 2021** and disclosed the incident publicly on **4 March 2021**. Because SITA's PSS is shared across the **Star Alliance** and **OneWorld** ecosystems, the breach cascaded to at least ten carriers, including Singapore Airlines, Malaysia Airlines, Cathay Pacific, Finnair, Jeju Air, Lufthansa, Air New Zealand, Scandinavian Airlines, and Polish Airlines.\n\nAir India, a Star Alliance member, was among the most heavily affected. SITA delivered the list of impacted Air India data subjects on **25 March** and **5 April 2021**, after which the airline investigated and disclosed the scope to the public in May.\n\n## Impact\n\n- Roughly **4.5 million passengers** had data exposed.\n- The compromised records covered bookings made between **26 August 2011 and 3 February 2021** — nearly ten years of customer history.\n- Exposed fields included **names, dates of birth, contact information, passport details, ticket information, Star Alliance and Air India frequent-flyer data, and payment card data**.\n- Crucially, **CVV/CVC card-verification values and account passwords were not stored** in the affected system and were not exposed.\n\nAir India advised affected travellers to change the password on its portal and to be alert for fraud. It also reset the passwords of its frequent-flyer programme members as a precaution.\n\n## Why it matters\n\nThe SITA breach is a textbook illustration of **concentration risk in shared aviation IT**. Because a single vendor processes reservations for dozens of the world's largest airlines, one compromise simultaneously exposed passengers across multiple continents and alliances. For India specifically, it remains one of the largest exposures of citizens' **passport-linked travel data**, occurring as the country debated its Personal Data Protection framework. The incident reinforced that an organisation's data-protection posture is only as strong as that of the third parties to which it outsources core processing — a lesson that drove tighter vendor-risk and breach-notification expectations across the aviation sector.",
+      "timeline": [
+        {
+          "date": "2021-02-25",
+          "event": "SITA, the Geneva-based aviation IT provider, first detects unauthorized access to its Passenger Service System (PSS) infrastructure."
+        },
+        {
+          "date": "2021-03-04",
+          "event": "SITA publicly discloses the breach of its PSS, affecting multiple Star Alliance and OneWorld carriers worldwide."
+        },
+        {
+          "date": "2021-03-25",
+          "event": "SITA provides Air India with the identity of the affected data subjects; a second batch follows on 5 April."
+        },
+        {
+          "date": "2021-05-21",
+          "event": "Air India publicly notifies customers that roughly 4.5 million passenger records were compromised in the SITA incident."
+        },
+        {
+          "date": "2021-05-24",
+          "event": "Air India issues an updated disclosure confirming the data spanned bookings between 26 August 2011 and 3 February 2021."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Violation de données des passagers d'Air India via SITA",
+      "summary": "Une compromission de la chaîne d'approvisionnement du fournisseur informatique aéronautique SITA a exposé les données d'environ 4,5 millions de passagers d'Air India : noms, informations de passeport, données de billetterie, numéros de fidélité et informations de cartes de paiement collectées sur près d'une décennie de réservations.",
+      "body": "Le **21 mai 2021**, **Air India** a notifié à ses clients qu'une compromission de son fournisseur informatique de services aux passagers avait exposé les données personnelles d'environ **4,5 millions de passagers** dans le monde. L'intrusion ne s'est pas produite dans les systèmes propres d'Air India : il s'agissait d'une **compromission de la chaîne d'approvisionnement** de **SITA**, l'entreprise basée à Genève dont le système de services aux passagers (PSS) sous-tend les réservations d'une grande partie de l'industrie aérienne mondiale.\n\n## Ce qui s'est passé\n\nSITA a détecté un accès non autorisé à son infrastructure **Passenger Service System** le **25 février 2021** et a divulgué l'incident publiquement le **4 mars 2021**. Comme le PSS de SITA est partagé entre les écosystèmes **Star Alliance** et **OneWorld**, la compromission s'est propagée à au moins dix transporteurs, dont Singapore Airlines, Malaysia Airlines, Cathay Pacific, Finnair, Jeju Air, Lufthansa, Air New Zealand, Scandinavian Airlines et Polish Airlines.\n\nAir India, membre de Star Alliance, figurait parmi les plus durement touchés. SITA a transmis la liste des personnes concernées les **25 mars** et **5 avril 2021**, après quoi la compagnie a enquêté et divulgué l'ampleur au public en mai.\n\n## Impact\n\n- Environ **4,5 millions de passagers** ont vu leurs données exposées.\n- Les enregistrements compromis couvraient les réservations effectuées entre le **26 août 2011 et le 3 février 2021** — soit près de dix ans d'historique client.\n- Les champs exposés comprenaient **noms, dates de naissance, coordonnées, informations de passeport, données de billetterie, données de fidélité Star Alliance et Air India, ainsi que les informations de cartes de paiement**.\n- Fait crucial, les **codes de vérification de carte (CVV/CVC) et les mots de passe de compte n'étaient pas stockés** dans le système concerné et n'ont pas été exposés.\n\nAir India a conseillé aux voyageurs affectés de modifier le mot de passe de son portail et de rester vigilants face à la fraude. Elle a également réinitialisé par précaution les mots de passe des membres de son programme de fidélité.\n\n## Pourquoi c'est important\n\nLa compromission de SITA illustre parfaitement le **risque de concentration dans l'informatique aéronautique partagée**. Parce qu'un seul fournisseur traite les réservations de dizaines des plus grandes compagnies aériennes du monde, une seule compromission a exposé simultanément des passagers sur plusieurs continents et alliances. Pour l'Inde en particulier, elle demeure l'une des plus importantes expositions de **données de voyage liées aux passeports** des citoyens, survenue alors que le pays débattait de son cadre de protection des données personnelles. L'incident a confirmé que la posture de protection des données d'une organisation ne vaut que celle des tiers auxquels elle externalise ses traitements essentiels — une leçon qui a renforcé les attentes en matière de gestion des risques fournisseurs et de notification des violations dans le secteur aéronautique.",
+      "timeline": [
+        {
+          "date": "2021-02-25",
+          "event": "SITA, le fournisseur informatique aéronautique basé à Genève, détecte pour la première fois un accès non autorisé à son infrastructure de système de services aux passagers (PSS)."
+        },
+        {
+          "date": "2021-03-04",
+          "event": "SITA divulgue publiquement la compromission de son PSS, affectant plusieurs transporteurs Star Alliance et OneWorld dans le monde."
+        },
+        {
+          "date": "2021-03-25",
+          "event": "SITA fournit à Air India l'identité des personnes concernées ; un second lot suit le 5 avril."
+        },
+        {
+          "date": "2021-05-21",
+          "event": "Air India notifie publiquement ses clients qu'environ 4,5 millions d'enregistrements de passagers ont été compromis lors de l'incident SITA."
+        },
+        {
+          "date": "2021-05-24",
+          "event": "Air India publie une divulgation actualisée confirmant que les données couvraient les réservations effectuées entre le 26 août 2011 et le 3 février 2021."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2021-05-21T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:06.554Z",
+  "updatedAt": "2026-11-30T20:59:07.040Z"
 }

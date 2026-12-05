@@ -1,139 +1,60 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2024-00002",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2024-00002",
   "state": "published",
-  "lang": "en",
-  "title": "Schneider Electric Sustainability Business Cactus ransomware (2024)",
-  "summary": "Cactus ransomware operators hit Schneider Electric's Sustainability Business division, taking the Resource Advisor consulting platform offline and exfiltrating approximately 1.5 TB of data — including passport scans and signed NDAs from customers like Hilton, PepsiCo, and Walmart.",
-  "dates": {
-    "disclosed": "2024-01-17",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2024-01-17T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:16.657Z"
+  "source": {
+    "key": "cb:schneider-electric-cactus-2024",
+    "hash": "f3dda76e06b26dc3a642cde3ab3a708e4aa5dbac25cec836f6d92acdca091be5"
   },
-  "claim": null,
+  "disclosedOn": "2024-01-17",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "criminal",
-    "responseStatus": "contained"
+    "responseStatus": "contained",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2.9,
-    "base": 3.2,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 2.1,
-      "organisations": 1.4,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      },
-      {
-        "party": "organisations",
-        "kind": "PRI",
-        "severity": 2
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:3/OB:L/OS:2/SB:U/SS:U/H:P-PRI3+O-PRI2/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "financial",
-    "secrets": "confidential",
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "information",
+    "utilities"
+  ],
+  "countries": [
+    "FR",
+    "US"
+  ],
+  "tags": [
+    "ransomware",
+    "cactus",
+    "saas",
+    "sustainability",
+    "vpn-exploit",
+    "qlik-sense"
+  ],
   "victim": {
-    "id": "ORG-01005",
     "name": "Schneider Electric — Sustainability Business division",
-    "slug": "schneider-electric-sustainability-business-division",
-    "sectors": [
-      "information",
-      "utilities"
-    ],
-    "naics": [
-      "51",
-      "22"
-    ],
-    "countries": [
-      "FR",
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 48.7958,
+      "lng": 2.2517,
+      "city": "Rueil-Malmaison, France"
+    }
   },
-  "actors": [
+  "actorNames": [
+    "Cactus"
+  ],
+  "parties": [
     {
-      "id": "ACT-00165",
-      "name": "Cactus",
-      "slug": "cactus"
+      "role": "victim",
+      "ref": "ORG-01005",
+      "name": "Schneider Electric — Sustainability Business division"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00165",
+      "name": "Cactus"
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "schneider-electric-cactus-2024"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2024-01-17",
-      "event": "Cactus ransomware operators detonate inside Schneider Electric's Sustainability Business division, taking the Resource Advisor platform and division-specific systems offline."
-    },
-    {
-      "date": "2024-01-29",
-      "event": "Cactus posts a sample on its leak site: 25 MB of stolen material including images of U.S. citizens' passports and scans of NDA documents."
-    },
-    {
-      "date": "2024-01-31",
-      "event": "Schneider Electric restores access to Sustainability Business division business platforms."
-    },
-    {
-      "date": "2024-02",
-      "event": "Cactus claims to have exfiltrated approximately 1.5 TB of corporate data from the division. Schneider Electric confirms data was accessed; no safety-critical or industrial-control systems affected."
-    }
-  ],
   "references": [
     "https://www.bleepingcomputer.com/news/security/energy-giant-schneider-electric-hit-by-cactus-ransomware-attack/",
     "https://www.itpro.com/security/ransomware/schneider-electric-confirms-data-was-stolen-in-cactus-ransomware-attack",
@@ -141,21 +62,55 @@
     "https://www.infosecurity-magazine.com/news/schneider-electric-data-ransomware/",
     "https://industrialcyber.co/threat-landscape/schneider-electric-faces-ransomware-attack-in-sustainability-business-cactus-group-involved/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "schneider-electric-cactus-2024"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "Schneider Electric Sustainability Business Cactus ransomware (2024)",
+      "summary": "Cactus ransomware operators hit Schneider Electric's Sustainability Business division, taking the Resource Advisor consulting platform offline and exfiltrating approximately 1.5 TB of data — including passport scans and signed NDAs from customers like Hilton, PepsiCo, and Walmart.",
+      "body": "On **17 January 2024**, the French industrial giant **Schneider Electric** disclosed that its **Sustainability Business** division — the consulting and software arm that helps large enterprises track and report on emissions and resource use — had been hit by **Cactus ransomware**. Customers of the division include Hilton, PepsiCo, and Walmart.\n\n## What happened\n\nCactus first appeared in March 2023 and quickly grew into one of the most prolific Ransomware-as-a-Service operations. Its standard playbook: exploit known vulnerabilities in **VPN appliances** and **Qlik Sense** business-analytics deployments, supplement with phishing and stolen credentials, then deploy double-extortion ransomware.\n\nThe breach was confined to the Sustainability Business division and its **Resource Advisor** platform; Schneider Electric stated that **no safety-critical industrial-control systems** were affected. That distinction matters: Schneider is one of the largest manufacturers of industrial automation hardware in the world, and a compromise of the OT side would have been an order of magnitude more serious.\n\nCactus claimed to have exfiltrated approximately **1.5 TB** of corporate data and posted a **25 MB sample** to its leak site that included **images of U.S. citizens' passports and scans of non-disclosure-agreement documents**. Schneider Electric restored business-platform access on **31 January 2024**, two weeks after the attack.\n\n## Impact\n\n- Sustainability Business division **Resource Advisor** offline for approximately two weeks.\n- Approximately **1.5 TB** of corporate data claimed exfiltrated by Cactus.\n- Sample data included passport scans and NDAs.\n- No OT / industrial-control systems publicly affected.\n- Customers including Hilton, PepsiCo, and Walmart had data implicated.\n\n## Why it matters\n\nCactus's targeting of an ESG-consulting division highlights how **consulting-arm data** — emissions records, supplier disclosures, signed NDAs — has become a separate, high-value extortion target distinct from the parent's core operations. Schneider Electric's clear segmentation between IT and OT meant the blast radius stayed in IT, which is the *minimum* outcome any industrial conglomerate should now plan for.",
+      "timeline": [
+        {
+          "date": "2024-01-17",
+          "event": "Cactus ransomware operators detonate inside Schneider Electric's Sustainability Business division, taking the Resource Advisor platform and division-specific systems offline."
+        },
+        {
+          "date": "2024-01-29",
+          "event": "Cactus posts a sample on its leak site: 25 MB of stolen material including images of U.S. citizens' passports and scans of NDA documents."
+        },
+        {
+          "date": "2024-01-31",
+          "event": "Schneider Electric restores access to Sustainability Business division business platforms."
+        },
+        {
+          "date": "2024-02",
+          "event": "Cactus claims to have exfiltrated approximately 1.5 TB of corporate data from the division. Schneider Electric confirms data was accessed; no safety-critical or industrial-control systems affected."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Rançongiciel Cactus contre Schneider Electric Sustainability Business (2024)",
+      "summary": "Les opérateurs du rançongiciel Cactus ont frappé la division Sustainability Business de Schneider Electric, mettant hors ligne la plateforme de conseil Resource Advisor et exfiltrant environ 1,5 To de données — dont des scans de passeports et des NDA signés de clients tels que Hilton, PepsiCo et Walmart.",
+      "body": "Le **17 janvier 2024**, le géant industriel français **Schneider Electric** a divulgué que sa division **Sustainability Business** — la branche conseil et logiciel qui aide les grandes entreprises à suivre et déclarer leurs émissions et leur consommation de ressources — avait été frappée par le rançongiciel **Cactus**. Les clients de la division incluent Hilton, PepsiCo et Walmart.\n\n## Ce qui s'est passé\n\nCactus est apparu pour la première fois en mars 2023 et a rapidement grandi pour devenir l'une des opérations Ransomware-as-a-Service les plus prolifiques. Son schéma standard : exploiter des vulnérabilités connues dans les **équipements VPN** et les déploiements d'analytique métier **Qlik Sense**, compléter par de l'hameçonnage et des identifiants volés, puis déployer un rançongiciel à double extorsion.\n\nLa brèche s'est limitée à la division Sustainability Business et à sa plateforme **Resource Advisor** ; Schneider Electric a déclaré qu'**aucun système de contrôle industriel critique pour la sécurité** n'avait été touché. Cette distinction compte : Schneider est l'un des plus grands fabricants mondiaux de matériel d'automatisation industrielle, et une compromission côté OT aurait été d'un ordre de grandeur plus grave.\n\nCactus a revendiqué avoir exfiltré environ **1,5 To** de données d'entreprise et a publié un **échantillon de 25 Mo** sur son site de fuite qui comprenait des **images de passeports de citoyens américains et des scans d'accords de confidentialité**. Schneider Electric a rétabli l'accès aux plateformes métier le **31 janvier 2024**, deux semaines après l'attaque.\n\n## Impact\n\n- **Resource Advisor** de la division Sustainability Business hors ligne pendant environ deux semaines.\n- Environ **1,5 To** de données d'entreprise revendiqués comme exfiltrés par Cactus.\n- L'échantillon de données comprenait des scans de passeports et des NDA.\n- Aucun système OT / de contrôle industriel publiquement touché.\n- Des clients tels que Hilton, PepsiCo et Walmart ont vu leurs données impliquées.\n\n## Pourquoi cela compte\n\nLe ciblage par Cactus d'une division de conseil ESG met en lumière la manière dont **les données des branches conseil** — registres d'émissions, déclarations de fournisseurs, NDA signés — sont devenues une cible d'extorsion à part entière de haute valeur, distincte des opérations cœur de la maison mère. La séparation nette de Schneider Electric entre IT et OT a permis de cantonner le rayon d'impact à l'IT, ce qui est désormais le résultat *minimum* qu'un conglomérat industriel devrait planifier.",
+      "timeline": [
+        {
+          "date": "2024-01-17",
+          "event": "Les opérateurs du rançongiciel Cactus déclenchent leur charge à l'intérieur de la division Sustainability Business de Schneider Electric, mettant hors ligne la plateforme Resource Advisor et des systèmes spécifiques à la division."
+        },
+        {
+          "date": "2024-01-29",
+          "event": "Cactus publie un échantillon sur son site de fuite : 25 Mo de matériel dérobé, incluant des images de passeports de citoyens américains et des scans de documents NDA."
+        },
+        {
+          "date": "2024-01-31",
+          "event": "Schneider Electric rétablit l'accès aux plateformes métier de la division Sustainability Business."
+        },
+        {
+          "date": "2024-02",
+          "event": "Cactus revendique l'exfiltration d'environ 1,5 To de données d'entreprise de la division. Schneider Electric confirme que des données ont été accédées ; aucun système critique pour la sécurité ou de contrôle industriel n'est touché."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2024-01-17T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:12.110Z",
+  "updatedAt": "2026-11-30T20:59:16.657Z"
 }

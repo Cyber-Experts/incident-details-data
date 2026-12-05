@@ -1,163 +1,124 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2016-00106",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2016-00106",
   "state": "published",
-  "lang": "en",
-  "title": "Deutsche Telekom Mirai router outage",
-  "summary": "A botched Mirai botnet campaign targeting a router exploit crashed roughly 900,000 Deutsche Telekom routers, knocking German customers offline for internet, phone, and TV over two days in November 2016.",
-  "dates": {
-    "disclosed": "2016-11-27",
-    "occurred": "2016-11-08",
-    "confirmed": null,
-    "published": "2016-11-27T12:00:00.000Z",
-    "updated": "2026-11-30T20:58:50.105Z"
+  "source": {
+    "key": "cb:deutsche-telekom-2016",
+    "hash": "360bb6c41e05bb990260eddab05b88f41c86fff6bcb5ffcd3525a0f12697c6be"
   },
-  "claim": null,
+  "disclosedOn": "2016-11-27",
+  "occurredOn": "2016-11-08",
   "classification": {
-    "vector": "unknown",
-    "impact": "disruption",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "impact": "disruption",
     "responseStatus": "resolved"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 5.6,
-    "base": 6.2,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 3.2,
-      "organisations": 1.4,
-      "society": 3.6
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "FUN",
-        "severity": 2
-      },
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 2
-      },
-      {
-        "party": "society",
-        "kind": "FUN",
-        "severity": 2
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:H/PS:2/OB:L/OS:2/SB:H/SS:2/H:P-FUN2+O-FUN2+S-FUN2/AS:R/AC:U"
-  },
-  "harm": {
-    "data": null,
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": true,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00330",
-    "name": "Deutsche Telekom",
-    "slug": "deutsche-telekom",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "DE"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "DE"
+  ],
+  "tags": [
+    "mirai",
+    "botnet",
+    "iot",
+    "router-exploit",
+    "outage"
+  ],
+  "figures": {
     "peopleAffected": 900000,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
     "downtimeHours": 48
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:H/PS:2/OB:L/OS:2/SB:H/SS:2/H:P-FUN2+O-FUN2+S-FUN2",
+  "victim": {
+    "name": "Deutsche Telekom",
+    "hq": {
+      "lat": 50.716,
+      "lng": 7.129,
+      "city": "Bonn, Germany"
+    }
+  },
+  "parties": [
     {
-      "date": "2016-11-08",
-      "event": "An exploit targeting the TR-064 protocol on Eir D1000-class routers is made public, opening the door to remote infection."
-    },
-    {
-      "date": "2016-11-27",
-      "event": "A new Mirai variant begins mass-probing port 7547; around 17:00 local time roughly 900,000 Deutsche Telekom routers start failing."
-    },
-    {
-      "date": "2016-11-28",
-      "event": "Outages continue into Monday morning, disrupting internet, telephony, and TV for affected customers."
-    },
-    {
-      "date": "2016-11-28",
-      "event": "Deutsche Telekom rolls out a firmware update that installs automatically after infected routers are rebooted."
-    },
-    {
-      "date": "2017-02-22",
-      "event": "Suspect Daniel Kaye ('BestBuy') is arrested at Luton Airport, UK, in connection with the campaign."
-    },
-    {
-      "date": "2017-07-21",
-      "event": "A German court convicts Kaye, handing him a suspended sentence over the botnet attack."
+      "role": "victim",
+      "ref": "ORG-00330",
+      "name": "Deutsche Telekom"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "deutsche-telekom-2016"
+  },
   "references": [
     "https://krebsonsecurity.com/2016/11/new-mirai-worm-knocks-900k-germans-offline/",
     "https://news.sophos.com/en-us/2016/11/29/deutsche-telkom-outage-mirai-botnet-goes-double-rogue/",
     "https://www.bankinfosecurity.com/mirai-botnet-knocks-out-deutsche-telekom-routers-a-9565",
     "https://www.flashpoint.io/blog/new-mirai-variant-involved-latest-deutsche-telekom-outage/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "deutsche-telekom-2016"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "availability"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Deutsche Telekom Mirai router outage",
+      "summary": "A botched Mirai botnet campaign targeting a router exploit crashed roughly 900,000 Deutsche Telekom routers, knocking German customers offline for internet, phone, and TV over two days in November 2016.",
+      "body": "On the evening of **27 November 2016**, roughly **900,000 of Deutsche Telekom's 20 million routers** began crashing, cutting **internet, telephone, and television** service for German customers in a disruption that spilled into the following day. The cause was a **botched Mirai botnet campaign**.\n\n## What happened\n\nEarlier that month, on **8 November 2016**, an exploit targeting the **TR-064 remote-management protocol** (over port 7547) on **Eir D1000-class routers** was published. A new variant of the **Mirai** IoT botnet quickly weaponised it, mass-scanning the internet to enrol vulnerable home routers into the botnet.\n\nWhen this variant probed Deutsche Telekom's **Speedport** routers (models W 921V, W 723V Type B, and W 921 Fiber), the devices did not actually become infected — they **crashed instead**. A flaw in the attack code meant the exploit attempt locked up the routers rather than recruiting them, paradoxically **preventing infection but causing a mass outage**. About 900,000 customers lost connectivity.\n\n## Impact\n\n- Around **900,000 fixed-line customers** lost internet, VoIP telephony, and IPTV service.\n- Outages began around **17:00 on Sunday 27 November** and continued into **Monday morning**, roughly two days of intermittent disruption.\n- Deutsche Telekom responded by pushing a **firmware update** that installed automatically once affected routers were power-cycled, restoring service.\n\n## Attribution\n\nThe campaign was traced to a botnet operator using the handle **\"BestBuy,\"** later identified as British national **Daniel Kaye**. He was arrested at **Luton Airport** in February 2017 and convicted by a German court in July 2017, receiving a suspended sentence. Kaye had reportedly been building a botnet for hire and did not intend to take down Deutsche Telekom specifically — the outage was collateral damage from a broken exploit.\n\n## Why it matters\n\nThe Deutsche Telekom outage was an early, vivid demonstration of how **insecure consumer IoT and CPE devices** can be conscripted at national scale — and how even a **failed infection attempt** can cause large-scale collateral disruption to critical telecom services. Coming weeks after Mirai's record-breaking DDoS attacks on Dyn and Krebs on Security, it cemented Mirai as the defining IoT-botnet threat of the era and accelerated regulatory and ISP attention to **router security, remote-management interfaces, and default-credential hardening**.",
+      "timeline": [
+        {
+          "date": "2016-11-08",
+          "event": "An exploit targeting the TR-064 protocol on Eir D1000-class routers is made public, opening the door to remote infection."
+        },
+        {
+          "date": "2016-11-27",
+          "event": "A new Mirai variant begins mass-probing port 7547; around 17:00 local time roughly 900,000 Deutsche Telekom routers start failing."
+        },
+        {
+          "date": "2016-11-28",
+          "event": "Outages continue into Monday morning, disrupting internet, telephony, and TV for affected customers."
+        },
+        {
+          "date": "2016-11-28",
+          "event": "Deutsche Telekom rolls out a firmware update that installs automatically after infected routers are rebooted."
+        },
+        {
+          "date": "2017-02-22",
+          "event": "Suspect Daniel Kaye ('BestBuy') is arrested at Luton Airport, UK, in connection with the campaign."
+        },
+        {
+          "date": "2017-07-21",
+          "event": "A German court convicts Kaye, handing him a suspended sentence over the botnet attack."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Panne des routeurs Deutsche Telekom liée à Mirai",
+      "summary": "Une campagne ratée du botnet Mirai visant une faille de routeur a fait planter environ 900 000 routeurs Deutsche Telekom, privant les clients allemands d'internet, de téléphone et de télévision pendant deux jours en novembre 2016.",
+      "body": "Le soir du **27 novembre 2016**, environ **900 000 des 20 millions de routeurs de Deutsche Telekom** ont commencé à planter, coupant les services **internet, téléphonique et de télévision** des clients allemands dans une perturbation qui s'est étendue au lendemain. La cause : une **campagne ratée du botnet Mirai**.\n\n## Ce qui s'est passé\n\nPlus tôt ce mois-là, le **8 novembre 2016**, un exploit visant le **protocole de gestion à distance TR-064** (via le port 7547) des **routeurs de classe Eir D1000** a été publié. Une nouvelle variante du botnet IoT **Mirai** l'a rapidement militarisé, scannant massivement internet pour enrôler les routeurs domestiques vulnérables dans le botnet.\n\nLorsque cette variante a sondé les routeurs **Speedport** de Deutsche Telekom (modèles W 921V, W 723V Type B et W 921 Fiber), les appareils n'ont pas réellement été infectés — ils ont **planté à la place**. Une faille dans le code de l'attaque faisait que la tentative d'exploit bloquait les routeurs au lieu de les recruter, **empêchant paradoxalement l'infection mais provoquant une panne massive**. Environ 900 000 clients ont perdu leur connectivité.\n\n## Impact\n\n- Environ **900 000 clients fixes** ont perdu internet, la téléphonie VoIP et l'IPTV.\n- Les pannes ont commencé vers **17h00 le dimanche 27 novembre** et se sont poursuivies jusqu'au **lundi matin**, soit environ deux jours de perturbation intermittente.\n- Deutsche Telekom a réagi en diffusant une **mise à jour du firmware** qui s'installait automatiquement après un redémarrage des routeurs touchés, rétablissant le service.\n\n## Attribution\n\nLa campagne a été attribuée à un opérateur de botnet utilisant le pseudonyme **« BestBuy »**, identifié par la suite comme le ressortissant britannique **Daniel Kaye**. Il a été arrêté à l'**aéroport de Luton** en février 2017 et condamné par un tribunal allemand en juillet 2017 à une peine avec sursis. Kaye aurait construit un botnet à louer et n'aurait pas eu l'intention de viser spécifiquement Deutsche Telekom — la panne fut un dommage collatéral d'un exploit défectueux.\n\n## Pourquoi c'est important\n\nLa panne de Deutsche Telekom a été une démonstration précoce et frappante de la façon dont des **objets connectés et équipements grand public non sécurisés** peuvent être enrôlés à l'échelle nationale — et de la manière dont même une **tentative d'infection ratée** peut provoquer une perturbation collatérale massive de services télécoms critiques. Survenant quelques semaines après les attaques DDoS record de Mirai contre Dyn et Krebs on Security, elle a consacré Mirai comme la menace de botnet IoT emblématique de l'époque et accéléré l'attention des régulateurs et des FAI sur la **sécurité des routeurs, les interfaces de gestion à distance et le durcissement des identifiants par défaut**.",
+      "timeline": [
+        {
+          "date": "2016-11-08",
+          "event": "Un exploit visant le protocole TR-064 des routeurs de classe Eir D1000 est rendu public, ouvrant la voie à une infection à distance."
+        },
+        {
+          "date": "2016-11-27",
+          "event": "Une nouvelle variante de Mirai commence à sonder massivement le port 7547 ; vers 17h00 heure locale, environ 900 000 routeurs Deutsche Telekom commencent à défaillir."
+        },
+        {
+          "date": "2016-11-28",
+          "event": "Les pannes se poursuivent jusqu'au lundi matin, perturbant internet, la téléphonie et la télévision des clients touchés."
+        },
+        {
+          "date": "2016-11-28",
+          "event": "Deutsche Telekom déploie une mise à jour du firmware qui s'installe automatiquement après le redémarrage des routeurs infectés."
+        },
+        {
+          "date": "2017-02-22",
+          "event": "Le suspect Daniel Kaye (« BestBuy ») est arrêté à l'aéroport de Luton, au Royaume-Uni, en lien avec la campagne."
+        },
+        {
+          "date": "2017-07-21",
+          "event": "Un tribunal allemand condamne Kaye à une peine avec sursis pour l'attaque du botnet."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2016-11-27T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:25:58.310Z",
+  "updatedAt": "2026-11-30T20:58:50.105Z"
 }

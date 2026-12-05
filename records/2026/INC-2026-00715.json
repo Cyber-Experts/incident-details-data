@@ -1,145 +1,93 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00715",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00715",
   "state": "published",
-  "lang": "en",
-  "title": "Gyazo breach exposes 23.6 million user records and 490 million image metadata records",
-  "summary": "Helpfeel's image-sharing service Gyazo disclosed that an attacker exploited a flaw in its image-upload server to run commands and reach its database, exposing about 23.6 million user records and roughly 490 million image metadata records.",
-  "dates": {
-    "disclosed": "2026-09-11",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2026-09-11T12:00:00.000Z",
-    "updated": "2026-11-30T21:01:00.752Z"
+  "source": {
+    "key": "cb:gyazo-2026-09-11",
+    "hash": "994acf0d2cbc4f01ee844565bf1756f62fb94e03ed045cd53e395c256d264650"
   },
-  "claim": null,
+  "disclosedOn": "2026-09-11",
   "classification": {
-    "vector": "vulnerability-exploit",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "unknown",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit",
     "responseStatus": "contained"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 4.7,
-    "base": 4.7,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 3.8,
-      "organisations": 1.4,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 2
-      },
-      {
-        "party": "organisations",
-        "kind": "SEC",
-        "severity": 2
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:V/PS:2/OB:L/OS:2/SB:N/SS:0/H:P-PRI2+O-SEC2/AS:C/AC:U"
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "tags": [
+    "data-breach",
+    "vulnerability-exploit",
+    "image-sharing",
+    "japan",
+    "metadata-exposure"
+  ],
+  "figures": {
+    "recordsAffected": 23620000
   },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "rated": "PB:V/PS:2/OB:L/OS:2/SB:N/SS:0/H:P-PRI2+O-SEC2",
   "victim": {
-    "id": "ORG-03449",
-    "name": "Gyazo",
-    "slug": "gyazo",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "JP"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "name": "Gyazo"
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": 23620000,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "parties": [
     {
-      "date": "2026-09-11",
-      "event": "Helpfeel notices suspicious activity on the evening of September 11 (Japan time) after an attacker exploits a vulnerability in Gyazo's image-upload server."
-    },
-    {
-      "date": "2026-09-12",
-      "event": "By the early hours of September 12, Helpfeel blocks the identified access routes, cuts the attacker's connections and fixes the vulnerability the same day."
-    },
-    {
-      "date": "2026-09-15",
-      "event": "Helpfeel reports the incident to Japan's Personal Information Protection Commission and urges all users to change their passwords."
+      "role": "victim",
+      "ref": "ORG-03449",
+      "name": "Gyazo"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "gyazo-2026-09-11"
+  },
   "references": [
     "https://thehackernews.com/2026/09/gyazo-breach-exposes-2362-million-user.html",
     "https://cyberinsider.com/gyazo-data-breach-exposed-23-6-million-user-records-and-490m-image-metadata/",
     "https://www.infosecurity-magazine.com/news/experts-gyazos-breach-490-million/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "gyazo-2026-09-11"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Gyazo breach exposes 23.6 million user records and 490 million image metadata records",
+      "summary": "Helpfeel's image-sharing service Gyazo disclosed that an attacker exploited a flaw in its image-upload server to run commands and reach its database, exposing about 23.6 million user records and roughly 490 million image metadata records.",
+      "body": "On **11 September 2026**, **Helpfeel**, the Japanese company behind the popular screenshot and image-sharing service **Gyazo**, detected suspicious activity on its systems. An attacker had exploited a **vulnerability in Gyazo's image-upload server**, used it to run arbitrary commands on Helpfeel's infrastructure, and reached the Gyazo database. Helpfeel said it noticed the intrusion on the evening of 11 September (Japan time) and, by the early hours of 12 September, had blocked the identified access routes, severed the attacker's connections and patched the flaw the same day.\n\nThe company assessed that roughly **23.62 million user records** were exposed, including email addresses and password hashes, alongside approximately **490 million image metadata records** — mostly for images uploaded in January 2019 or earlier. The exposed metadata included the image identifiers that make up Gyazo image links, login session IDs, integration tokens, OCR-extracted text, and information related to private images.\n\n## Session tokens and private-image data raise the stakes\n\nSecurity researchers noted that the breach was unusually serious not only for its scale but for the **type** of data involved: exposed session IDs and integration tokens can enable account takeover and access to connected services, while the OCR text and identifiers tied to private images could reveal sensitive content that users never intended to make public.\n\nHelpfeel urged every Gyazo user to change their password — and to change it on any other service where they reused it — and reported the incident to **Japan's Personal Information Protection Commission** on 15 September. Because the company detected the intrusion quickly, cut off access and patched the underlying vulnerability within a day, the incident was assessed as **contained**, though the exposure of hundreds of millions of metadata records left a long tail of risk.",
+      "timeline": [
+        {
+          "date": "2026-09-11",
+          "event": "Helpfeel notices suspicious activity on the evening of September 11 (Japan time) after an attacker exploits a vulnerability in Gyazo's image-upload server."
+        },
+        {
+          "date": "2026-09-12",
+          "event": "By the early hours of September 12, Helpfeel blocks the identified access routes, cuts the attacker's connections and fixes the vulnerability the same day."
+        },
+        {
+          "date": "2026-09-15",
+          "event": "Helpfeel reports the incident to Japan's Personal Information Protection Commission and urges all users to change their passwords."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Une fuite chez Gyazo expose 23,6 millions de comptes et 490 millions de métadonnées d'images",
+      "summary": "Le service de partage d'images Gyazo, exploité par Helpfeel, a révélé qu'un attaquant avait exploité une faille de son serveur de téléversement d'images pour exécuter des commandes et atteindre sa base de données, exposant environ 23,6 millions de comptes utilisateurs et près de 490 millions de métadonnées d'images.",
+      "body": "Le **11 septembre 2026**, **Helpfeel**, l'entreprise japonaise à l'origine du populaire service de capture d'écran et de partage d'images **Gyazo**, a détecté une activité suspecte sur ses systèmes. Un attaquant avait exploité une **vulnérabilité du serveur de téléversement d'images de Gyazo**, s'en était servi pour exécuter des commandes arbitraires sur l'infrastructure de Helpfeel et avait atteint la base de données de Gyazo. Helpfeel a indiqué avoir remarqué l'intrusion le soir du 11 septembre (heure du Japon) et, au petit matin du 12 septembre, avoir bloqué les voies d'accès identifiées, coupé les connexions de l'attaquant et corrigé la faille le jour même.\n\nL'entreprise a estimé qu'environ **23,62 millions de comptes utilisateurs** avaient été exposés, comprenant des adresses électroniques et des empreintes de mots de passe, aux côtés d'environ **490 millions de métadonnées d'images** — principalement pour des images téléversées en janvier 2019 ou avant. Les métadonnées exposées comprenaient les identifiants d'images qui composent les liens Gyazo, des identifiants de session, des jetons d'intégration, du texte extrait par OCR et des informations relatives à des images privées.\n\n## Les jetons de session et les données d'images privées aggravent le risque\n\nDes chercheurs en sécurité ont souligné que la fuite était particulièrement grave non seulement par son ampleur mais par la **nature** des données concernées : l'exposition d'identifiants de session et de jetons d'intégration peut permettre la prise de contrôle de comptes et l'accès à des services connectés, tandis que le texte OCR et les identifiants liés à des images privées pourraient révéler des contenus sensibles que les utilisateurs n'avaient jamais eu l'intention de rendre publics.\n\nHelpfeel a exhorté chaque utilisateur de Gyazo à changer son mot de passe — et à le modifier sur tout autre service où il l'aurait réutilisé — et a signalé l'incident à la **Commission de protection des informations personnelles du Japon** le 15 septembre. L'entreprise ayant détecté l'intrusion rapidement, coupé l'accès et corrigé la vulnérabilité sous-jacente en une journée, l'incident a été évalué comme **contenu**, même si l'exposition de centaines de millions de métadonnées laissait subsister un risque durable.",
+      "timeline": [
+        {
+          "date": "2026-09-11",
+          "event": "Helpfeel repère une activité suspecte le soir du 11 septembre (heure du Japon) après qu'un attaquant a exploité une vulnérabilité du serveur de téléversement d'images de Gyazo."
+        },
+        {
+          "date": "2026-09-12",
+          "event": "Au petit matin du 12 septembre, Helpfeel bloque les voies d'accès identifiées, coupe les connexions de l'attaquant et corrige la vulnérabilité le jour même."
+        },
+        {
+          "date": "2026-09-15",
+          "event": "Helpfeel signale l'incident à la Commission de protection des informations personnelles du Japon et invite tous les utilisateurs à changer leur mot de passe."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-09-11T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:23.108Z",
+  "updatedAt": "2026-11-30T21:01:00.752Z"
 }

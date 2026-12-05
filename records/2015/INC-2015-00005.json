@@ -1,208 +1,177 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2015-00005",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2015-00005",
   "state": "published",
-  "lang": "en",
-  "title": "Anthem Inc. data breach",
-  "summary": "Chinese state-attributed actors exfiltrated personal data on 78.8 million current and former Anthem health insurance customers — at the time the largest healthcare-sector breach in U.S. history.",
-  "dates": {
-    "disclosed": "2015-02-04",
-    "occurred": "2014-04-01",
-    "confirmed": "2015-02-13",
-    "published": "2015-02-04T12:00:00.000Z",
-    "updated": "2026-11-30T00:47:15.427Z"
+  "source": {
+    "key": "cb:anthem-2015",
+    "hash": "cbb05c85ba16985da65a6fb5f8f959770834c4eb504df0eefe0463c7108ef86f"
   },
-  "claim": null,
+  "disclosedOn": "2015-02-04",
+  "occurredOn": "2014-04-01",
+  "confirmedOn": "2015-02-13",
+  "claim": {
+    "victimResponse": "confirmed",
+    "responseOn": "2015-02-13",
+    "responseSource": "https://oag.ca.gov/privacy/databreach/list",
+    "checkedOn": "2026-11-28"
+  },
   "classification": {
-    "vector": "credential-abuse",
-    "impact": "data-theft",
-    "motive": "espionage",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "state",
-    "responseStatus": "resolved"
+    "impact": "data-theft",
+    "vector": "credential-abuse",
+    "motive": "espionage",
+    "responseStatus": "resolved",
+    "actorType": "state"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 6.2,
-    "base": 6.2,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 6,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      },
-      {
-        "party": "organisations",
-        "kind": "PRO",
-        "severity": 1
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U",
-      "CO": "8"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:V/PS:3/OB:L/OS:1/SB:N/SS:0/H:P-PRI3+O-PRO1/AS:C/AC:U/CO:8"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "special",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00150",
-    "name": "Anthem Inc.",
-    "slug": "anthem-inc",
-    "sectors": [
-      "healthcare",
-      "finance"
-    ],
-    "naics": [
-      "62",
-      "52"
-    ],
-    "countries": [
-      "US"
-    ],
-    "stateAttributions": [
-      {
-        "country": "CN",
-        "certainty": "stated"
-      }
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
+  "sectors": [
+    "healthcare",
+    "finance"
+  ],
+  "countries": [
+    "US"
+  ],
+  "stateAttributions": [
     {
-      "id": "ACT-00305",
-      "name": "APT19",
-      "slug": "apt19",
-      "aliases": [
-        "DEEP PANDA",
-        "Codoso",
-        "WebMasters",
-        "KungFu Kittens",
-        "Black Vine",
-        "TEMP.Avengers",
-        "Group 13",
-        "PinkPanther",
-        "Shell Crew",
-        "BRONZE FIRESTONE",
-        "Pupa",
-        "Sunshop Group",
-        "Checkered Typhoon"
-      ],
-      "externalIds": {
-        "misp": "066d25c1-71bd-4bd4-8ca7-edbba00063f4",
-        "mitre": "G0009",
-        "malpedia": "APT19"
-      }
+      "country": "CN",
+      "certainty": "stated"
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [
-    {
-      "name": "Chinese 'Big Four' PII collection campaign",
-      "slug": "chinese-big-four-pii-collection-campaign"
-    }
+  "tags": [
+    "espionage",
+    "state-sponsored",
+    "china",
+    "healthcare",
+    "anthem",
+    "indicted"
   ],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "figures": {
     "recordsAffected": 78800000,
     "peopleAffected": 78800000,
-    "countBasis": "stated",
-    "lossUsd": 260000000,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "lossUsd": 260000000
   },
-  "vulnerabilities": [
-    "CVE-2014-3566"
+  "rated": "PB:V/PS:3/OB:L/OS:1/SB:N/SS:0/H:P-PRI3+O-PRO1",
+  "victim": {
+    "name": "Anthem Inc.",
+    "hq": {
+      "lat": 39.7684,
+      "lng": -86.1581,
+      "city": "Indianapolis, Indiana"
+    }
+  },
+  "actorNames": [
+    "APT19"
   ],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "parties": [
     {
-      "date": "2014-04",
-      "event": "Initial intrusion via spearphishing of an Anthem subsidiary IT administrator. Stolen credentials grant access to Anthem's enterprise data warehouse."
+      "role": "victim",
+      "ref": "ORG-00150",
+      "name": "Anthem Inc."
     },
     {
-      "date": "2014-12-10",
-      "event": "Operators begin bulk queries against Anthem's enterprise data warehouse, exfiltrating customer PII at high rate."
+      "role": "actor",
+      "ref": "ACT-00305",
+      "name": "APT19"
     },
     {
-      "date": "2015-01-27",
-      "event": "Anthem database administrator notices unusual queries running under their own credentials and reports the activity."
-    },
-    {
-      "date": "2015-02-04",
-      "event": "Anthem publicly discloses the breach affecting 78.8 million current and former members."
-    },
-    {
-      "date": "2015-02-27",
-      "event": "FireEye / Mandiant publicly attributes the operation to Chinese state actors (cluster Black Vine)."
-    },
-    {
-      "date": "2017-06-23",
-      "event": "Anthem settles class action for $115 million — largest U.S. data-breach class settlement at the time."
-    },
-    {
-      "date": "2018-10-15",
-      "event": "Anthem agrees to $16M HHS Office for Civil Rights HIPAA settlement — largest HIPAA penalty in U.S. history."
-    },
-    {
-      "date": "2019-05-09",
-      "event": "U.S. DOJ indicts Fujie Wang and a co-conspirator (named only as 'John Doe') for the Anthem intrusion plus three other corporate breaches between 2014 and 2015."
+      "role": "campaign",
+      "ref": "campaign/chinese-big-four-pii-collection-campaign",
+      "name": "Chinese 'Big Four' PII collection campaign"
     }
   ],
+  "cves": [
+    {
+      "id": "CVE-2014-3566"
+    }
+  ],
+  "crosswalk": {
+    "cyberbreaches": "anthem-2015"
+  },
   "references": [
     "https://www.justice.gov/opa/pr/member-sophisticated-china-based-hacking-group-indicted-series-computer-intrusions-including",
     "https://oag.ca.gov/system/files/attachments/press_releases/AVC%20Anthem%20Final.pdf",
     "https://www.ftc.gov/news-events/news/press-releases/2018/10/anthem-pay-115-million-largest-data-breach-settlement-history",
     "https://oag.ca.gov/privacy/databreach/list"
   ],
-  "crosswalk": {
-    "cyberbreaches": "anthem-2015"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Espionage"
+  "texts": {
+    "en": {
+      "title": "Anthem Inc. data breach",
+      "summary": "Chinese state-attributed actors exfiltrated personal data on 78.8 million current and former Anthem health insurance customers — at the time the largest healthcare-sector breach in U.S. history.",
+      "body": "On **4 February 2015**, **Anthem Inc.** — at the time the second-largest U.S. health insurer — publicly disclosed that attackers had stolen personal information on **78.8 million current and former members**. It was, at the time, the **largest healthcare-sector breach in U.S. history**, and the most-cited example of **Chinese state cyber-collection against U.S. personal-records-rich infrastructure** during the 2014–2018 campaign that also targeted [OPM](/en/incidents/opm-2015), [Marriott/Starwood](/en/incidents/marriott-starwood-2018), and [Equifax](/en/incidents/equifax-2017).\n\n## What happened\n\nThe intrusion began with **spearphishing** of an IT administrator at an Anthem subsidiary in **April 2014**. The stolen credentials gave the attackers entry to Anthem's corporate network, where they spent months establishing persistence, mapping the environment, and ultimately gaining access to the **enterprise data warehouse** that consolidated member data across Anthem's regional plans.\n\nBeginning around **10 December 2014**, the operators ran **bulk queries** against the data warehouse, extracting member records in chunks. The query pattern was sufficiently unusual that an Anthem database administrator noticed on **27 January 2015** that queries were running under their own credentials when they were not actively logged in — and reported the activity. Anthem disclosed the breach publicly **eight days later**.\n\nThe exfiltrated data included **names, dates of birth, Social Security numbers, addresses, email addresses, employment information, and income data** for roughly **78.8 million** people. Crucially, **no medical records or financial payment data** were in the affected database — but the breadth of PII was sufficient for identity-theft, social-engineering, and (per the U.S. government attribution) **counter-intelligence** purposes.\n\n## Impact\n\n- **78.8 million people** had PII exposed.\n- **$115 million class action settlement** in 2017 — the largest U.S. data-breach class settlement at the time.\n- **$16 million HHS Office for Civil Rights HIPAA settlement** in 2018 — the largest HIPAA penalty in U.S. history.\n- **$39.5 million multi-state attorneys general settlement** in 2020.\n- **Total disclosed cost**: ~$260 million before insurance.\n\n## Attribution\n\nMandiant and Symantec independently attributed the operation to **Chinese state actors** within weeks of disclosure. The actor cluster — named **Black Vine** by Symantec and overlapping with **Deep Panda** in CrowdStrike's taxonomy — has been linked to multiple U.S. healthcare and aerospace intrusions including:\n\n- **Anthem (2015)** — 78.8M records\n- **Premera Blue Cross (2014, disclosed 2015)** — 11M records\n- **CareFirst BlueCross BlueShield (2014, disclosed 2015)** — 1.1M records\n- **VAE Inc. (defence contractor)**\n- **United Airlines (2015)**\n\nIn **May 2019**, the U.S. DOJ unsealed an indictment naming **Fujie Wang** and an unnamed co-conspirator for the Anthem intrusion specifically, along with three other corporate breaches between 2014 and 2015. The indictment alleged that the attackers worked from China; Wang has not been arrested or extradited.\n\nThe intelligence-collection thesis — that this was a Chinese state effort to build personal dossiers on U.S. persons via healthcare, government, hotel, and credit-bureau records — has hardened over time as the same actor cluster's pattern of targeting has accumulated.\n\n## Why it matters\n\nAnthem is part of the **\"big four\" Chinese collection campaign** — Anthem (healthcare), OPM (government clearance), Marriott / Starwood (travel), and Equifax (credit history). Together these four datasets describe a comprehensive U.S. population: where they have lived, where they have travelled, who they work for, what their financial history looks like, and what their medical conditions are.\n\nThe strategic value of the combined dataset for foreign-intelligence targeting is the central security policy lesson. No U.S. policy intervention since has been able to recover the stolen data, and the strategic disadvantage is permanent.\n\nThe Anthem case also catalysed:\n\n- **HIPAA enforcement expansion** by the HHS Office for Civil Rights, with significantly higher per-violation penalty ceilings and more aggressive investigations.\n- **Tighter state attorney general activity** on healthcare breaches, with multi-state coordinated settlements becoming the norm rather than the exception.\n- **Healthcare sector adoption of MFA and segmentation** for administrative and warehouse-query infrastructure, where previously these had been considered internal trust zones.",
+      "timeline": [
+        {
+          "date": "2014-04",
+          "event": "Initial intrusion via spearphishing of an Anthem subsidiary IT administrator. Stolen credentials grant access to Anthem's enterprise data warehouse."
+        },
+        {
+          "date": "2014-12-10",
+          "event": "Operators begin bulk queries against Anthem's enterprise data warehouse, exfiltrating customer PII at high rate."
+        },
+        {
+          "date": "2015-01-27",
+          "event": "Anthem database administrator notices unusual queries running under their own credentials and reports the activity."
+        },
+        {
+          "date": "2015-02-04",
+          "event": "Anthem publicly discloses the breach affecting 78.8 million current and former members."
+        },
+        {
+          "date": "2015-02-27",
+          "event": "FireEye / Mandiant publicly attributes the operation to Chinese state actors (cluster Black Vine)."
+        },
+        {
+          "date": "2017-06-23",
+          "event": "Anthem settles class action for $115 million — largest U.S. data-breach class settlement at the time."
+        },
+        {
+          "date": "2018-10-15",
+          "event": "Anthem agrees to $16M HHS Office for Civil Rights HIPAA settlement — largest HIPAA penalty in U.S. history."
+        },
+        {
+          "date": "2019-05-09",
+          "event": "U.S. DOJ indicts Fujie Wang and a co-conspirator (named only as 'John Doe') for the Anthem intrusion plus three other corporate breaches between 2014 and 2015."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Violation de données Anthem Inc.",
+      "summary": "Des acteurs attribués à l'État chinois ont exfiltré les données personnelles de 78,8 millions de clients actuels et anciens de l'assureur santé Anthem — à l'époque la plus grande violation du secteur de la santé de l'histoire des États-Unis.",
+      "body": "Le **4 février 2015**, **Anthem Inc.** — à l'époque le deuxième plus grand assureur santé américain — a divulgué publiquement que des attaquants avaient volé les informations personnelles de **78,8 millions de membres actuels et anciens**. Il s'agissait, à l'époque, de la **plus grande violation du secteur de la santé de l'histoire des États-Unis**, et de l'exemple le plus cité de **collecte cyber étatique chinoise contre des infrastructures américaines riches en données personnelles** durant la campagne 2014-2018 qui a également visé l'[OPM](/fr/incidents/opm-2015), [Marriott/Starwood](/fr/incidents/marriott-starwood-2018) et [Equifax](/fr/incidents/equifax-2017).\n\n## Ce qui s'est passé\n\nL'intrusion a commencé par un **spearphishing** d'un administrateur informatique d'une filiale d'Anthem en **avril 2014**. Les identifiants volés ont donné aux attaquants un accès au réseau d'entreprise d'Anthem, où ils ont passé des mois à établir une persistance, à cartographier l'environnement et finalement à obtenir l'accès à l'**entrepôt de données d'entreprise** qui consolidait les données des membres à travers les régimes régionaux d'Anthem.\n\nÀ partir d'environ le **10 décembre 2014**, les opérateurs ont exécuté des **requêtes en masse** contre l'entrepôt de données, extrayant les dossiers des membres par lots. Le schéma des requêtes était suffisamment inhabituel pour qu'un administrateur de base de données d'Anthem remarque le **27 janvier 2015** que des requêtes s'exécutaient sous ses propres identifiants alors qu'il n'était pas activement connecté — et signale l'activité. Anthem a divulgué publiquement la violation **huit jours plus tard**.\n\nLes données exfiltrées comprenaient des **noms, dates de naissance, numéros de sécurité sociale, adresses, adresses e-mail, informations professionnelles et données de revenus** pour environ **78,8 millions** de personnes. Point crucial, **aucun dossier médical ni aucune donnée de paiement financier** ne figuraient dans la base de données affectée — mais l'ampleur des données personnelles était suffisante à des fins d'usurpation d'identité, d'ingénierie sociale et (selon l'attribution du gouvernement américain) de **contre-espionnage**.\n\n## Impact\n\n- **78,8 millions de personnes** ont vu leurs données personnelles exposées.\n- **Règlement de recours collectif de 115 millions de dollars** en 2017 — le plus grand règlement de recours collectif pour violation de données aux États-Unis à l'époque.\n- **Règlement HIPAA de 16 millions de dollars avec l'Office for Civil Rights du HHS** en 2018 — la plus grande sanction HIPAA de l'histoire des États-Unis.\n- **Règlement de 39,5 millions de dollars avec les procureurs généraux multi-États** en 2020.\n- **Coût total divulgué** : environ 260 millions de dollars avant assurance.\n\n## Attribution\n\nMandiant et Symantec ont attribué indépendamment l'opération à des **acteurs étatiques chinois** dans les semaines suivant la divulgation. Le cluster d'acteurs — nommé **Black Vine** par Symantec et recoupant **Deep Panda** dans la taxonomie de CrowdStrike — a été lié à de multiples intrusions dans les secteurs américains de la santé et de l'aérospatiale, notamment :\n\n- **Anthem (2015)** — 78,8 M de dossiers\n- **Premera Blue Cross (2014, divulguée en 2015)** — 11 M de dossiers\n- **CareFirst BlueCross BlueShield (2014, divulguée en 2015)** — 1,1 M de dossiers\n- **VAE Inc. (sous-traitant de défense)**\n- **United Airlines (2015)**\n\nEn **mai 2019**, le DOJ américain a rendu public un acte d'accusation nommant **Fujie Wang** et un complice non identifié pour l'intrusion chez Anthem spécifiquement, ainsi que trois autres violations d'entreprises entre 2014 et 2015. L'acte d'accusation alléguait que les attaquants opéraient depuis la Chine ; Wang n'a pas été arrêté ni extradé.\n\nLa thèse de la collecte de renseignement — selon laquelle il s'agissait d'un effort de l'État chinois pour constituer des dossiers personnels sur des personnes américaines via des dossiers de santé, gouvernementaux, hôteliers et de bureaux de crédit — s'est consolidée au fil du temps à mesure que le schéma de ciblage du même cluster d'acteurs s'est accumulé.\n\n## Pourquoi c'est important\n\nAnthem fait partie de la **campagne de collecte chinoise des « big four »** — Anthem (santé), OPM (habilitations gouvernementales), Marriott / Starwood (voyages) et Equifax (historique de crédit). Ensemble, ces quatre jeux de données décrivent une population américaine complète : où les gens ont vécu, où ils ont voyagé, pour qui ils travaillent, à quoi ressemble leur historique financier et quelles sont leurs conditions médicales.\n\nLa valeur stratégique du jeu de données combiné pour le ciblage du renseignement étranger constitue la leçon centrale de politique de sécurité. Aucune intervention politique américaine depuis n'a permis de récupérer les données volées, et le désavantage stratégique est permanent.\n\nL'affaire Anthem a également catalysé :\n\n- **L'expansion de l'application de la loi HIPAA** par l'Office for Civil Rights du HHS, avec des plafonds de sanction par infraction nettement plus élevés et des enquêtes plus agressives.\n- **Une activité accrue des procureurs généraux des États** sur les violations dans la santé, les règlements coordonnés multi-États devenant la norme plutôt que l'exception.\n- **L'adoption par le secteur de la santé de la MFA et de la segmentation** pour les infrastructures administratives et de requêtes sur entrepôts, là où elles avaient auparavant été considérées comme des zones de confiance interne.",
+      "timeline": [
+        {
+          "date": "2014-04",
+          "event": "Intrusion initiale via spearphishing d'un administrateur informatique d'une filiale d'Anthem. Les identifiants volés donnent accès à l'entrepôt de données d'entreprise d'Anthem."
+        },
+        {
+          "date": "2014-12-10",
+          "event": "Les opérateurs commencent des requêtes en masse contre l'entrepôt de données d'entreprise d'Anthem, exfiltrant les données personnelles des clients à un rythme élevé."
+        },
+        {
+          "date": "2015-01-27",
+          "event": "Un administrateur de base de données d'Anthem remarque des requêtes inhabituelles exécutées sous ses propres identifiants et signale l'activité."
+        },
+        {
+          "date": "2015-02-04",
+          "event": "Anthem divulgue publiquement la violation touchant 78,8 millions de membres actuels et anciens."
+        },
+        {
+          "date": "2015-02-27",
+          "event": "FireEye / Mandiant attribue publiquement l'opération à des acteurs étatiques chinois (cluster Black Vine)."
+        },
+        {
+          "date": "2017-06-23",
+          "event": "Anthem règle un recours collectif pour 115 millions de dollars — le plus grand règlement de recours collectif pour violation de données aux États-Unis à l'époque."
+        },
+        {
+          "date": "2018-10-15",
+          "event": "Anthem accepte un règlement HIPAA de 16 M$ avec l'Office for Civil Rights du HHS — la plus grande sanction HIPAA de l'histoire des États-Unis."
+        },
+        {
+          "date": "2019-05-09",
+          "event": "Le DOJ américain inculpe Fujie Wang et un complice (désigné uniquement comme « John Doe ») pour l'intrusion chez Anthem ainsi que trois autres violations d'entreprises entre 2014 et 2015."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2015-02-04T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:25:55.946Z",
+  "updatedAt": "2026-11-30T00:47:15.427Z"
 }

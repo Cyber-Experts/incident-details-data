@@ -1,155 +1,117 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00701",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00701",
   "state": "published",
-  "lang": "en",
-  "title": "Aesto Health AWS environment breach (9.5 million patients)",
-  "summary": "Healthcare data migration and archiving vendor Aesto Health reported that an intruder accessed part of its Amazon Web Services environment in December 2025, exposing the medical and identity data of 9,540,683 patients across dozens of provider clients.",
-  "dates": {
-    "disclosed": "2026-09-01",
-    "occurred": "2025-12-02",
-    "confirmed": null,
-    "published": "2026-09-01T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:59.881Z"
+  "source": {
+    "key": "cb:aesto-health-2026-09-01",
+    "hash": "e9fda79e8e353563076dba297cf1ca60416abda0d08e7f99d8a27d29dfd655ed"
   },
-  "claim": null,
+  "disclosedOn": "2026-09-01",
+  "occurredOn": "2025-12-02",
   "classification": {
-    "vector": "unknown",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "impact": "data-theft",
     "responseStatus": "contained"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 5,
-    "base": 5.5,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 4.9,
-      "organisations": 1.2,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      },
-      {
-        "party": "organisations",
-        "kind": "TRU",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:H/PS:3/OB:H/OS:1/SB:N/SS:0/H:P-PRI3+O-TRU1/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "special",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-03434",
-    "name": "Aesto Health",
-    "slug": "aesto-health",
-    "sectors": [
-      "healthcare",
-      "information"
-    ],
-    "naics": [
-      "62",
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "sectors": [
+    "healthcare",
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "data-breach",
+    "healthcare",
+    "third-party",
+    "aws",
+    "cloud",
+    "aesto-health"
+  ],
+  "figures": {
     "recordsAffected": 9540683,
-    "peopleAffected": 9540683,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "peopleAffected": 9540683
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:H/PS:3/OB:H/OS:1/SB:N/SS:0/H:P-PRI3+O-TRU1",
+  "victim": {
+    "name": "Aesto Health",
+    "hq": {
+      "lat": 33.5186,
+      "lng": -86.8104,
+      "city": "Birmingham, Alabama"
+    }
+  },
+  "parties": [
     {
-      "date": "2025-12-02",
-      "event": "An unauthorized third party begins accessing part of Aesto Health's AWS environment."
-    },
-    {
-      "date": "2025-12-18",
-      "event": "Aesto Health detects the unauthorized activity and contains it."
-    },
-    {
-      "date": "2026-06-26",
-      "event": "Aesto Health begins notifying its covered-entity healthcare clients."
-    },
-    {
-      "date": "2026-08-14",
-      "event": "The breach is reported to the HHS Office for Civil Rights."
-    },
-    {
-      "date": "2026-09-01",
-      "event": "The HHS breach portal entry showing 9,540,683 affected individuals is widely reported."
+      "role": "victim",
+      "ref": "ORG-03434",
+      "name": "Aesto Health"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "aesto-health-2026-09-01"
+  },
   "references": [
     "https://www.hipaajournal.com/aesto-health-data-breach/",
     "https://www.securityweek.com/9-5-million-impacted-by-aesto-health-data-breach/",
     "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/aesto-health-data-breach-hits-9-5-million-patients-what-to-know/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "aesto-health-2026-09-01"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Aesto Health AWS environment breach (9.5 million patients)",
+      "summary": "Healthcare data migration and archiving vendor Aesto Health reported that an intruder accessed part of its Amazon Web Services environment in December 2025, exposing the medical and identity data of 9,540,683 patients across dozens of provider clients.",
+      "body": "On **1 September 2026**, the scale of a breach at **Aesto Health** became public when the incident appeared on the U.S. Department of Health and Human Services breach portal with **9,540,683 affected individuals**, making it one of the largest healthcare data breaches disclosed in 2026. Aesto, based in Birmingham, Alabama, provides data migration, legacy data archiving and electronic health record (EHR) exchange services to medical practices and health systems.\n\nThe company said an unauthorized third party accessed a portion of its **Amazon Web Services (AWS) environment** between **2 and 18 December 2025**, when the activity was identified. Because Aesto holds archived and migrated records on behalf of its customers, the patients affected belonged to at least **39 healthcare provider clients** rather than to Aesto itself.\n\n## What was exposed\n\nThe data varied by individual but included full names, Social Security numbers, partial dates of birth, driver's license and state ID numbers, taxpayer identification numbers, financial account numbers, health records, medical histories, claims and billing information, and health insurance details. State filings recorded tens of thousands of residents in South Carolina and Washington among those affected. No threat actor publicly claimed the attack, and Aesto said it had no evidence of identity theft or fraud linked to the incident.\n\n## Why it matters\n\nArchiving and migration vendors concentrate data from many providers, often including records of former patients that the originating practices no longer actively manage. The six-month gap between detection and the start of client notification, followed by a further delay before individual letters, illustrates how long patients can remain unaware that a vendor several steps removed from their care has lost their data.",
+      "timeline": [
+        {
+          "date": "2025-12-02",
+          "event": "An unauthorized third party begins accessing part of Aesto Health's AWS environment."
+        },
+        {
+          "date": "2025-12-18",
+          "event": "Aesto Health detects the unauthorized activity and contains it."
+        },
+        {
+          "date": "2026-06-26",
+          "event": "Aesto Health begins notifying its covered-entity healthcare clients."
+        },
+        {
+          "date": "2026-08-14",
+          "event": "The breach is reported to the HHS Office for Civil Rights."
+        },
+        {
+          "date": "2026-09-01",
+          "event": "The HHS breach portal entry showing 9,540,683 affected individuals is widely reported."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Violation de l'environnement AWS d'Aesto Health (9,5 millions de patients)",
+      "summary": "Aesto Health, prestataire de migration et d'archivage de données de santé, a signalé qu'un intrus avait accédé à une partie de son environnement Amazon Web Services en décembre 2025, exposant les données médicales et d'identité de 9 540 683 patients répartis chez des dizaines d'établissements clients.",
+      "body": "Le **1er septembre 2026**, l'ampleur d'une violation chez **Aesto Health** est devenue publique lorsque l'incident est apparu sur le portail des violations du département américain de la Santé (HHS) avec **9 540 683 personnes concernées**, ce qui en fait l'une des plus importantes violations de données de santé révélées en 2026. Aesto, basée à Birmingham (Alabama), fournit des services de migration de données, d'archivage de données historiques et d'échange de dossiers médicaux électroniques (DME) aux cabinets médicaux et aux systèmes de santé.\n\nL'entreprise a indiqué qu'un tiers non autorisé avait accédé à une partie de son **environnement Amazon Web Services (AWS)** entre le **2 et le 18 décembre 2025**, date à laquelle l'activité a été identifiée. Comme Aesto conserve des dossiers archivés et migrés pour le compte de ses clients, les patients concernés relevaient d'au moins **39 établissements de santé clients** et non d'Aesto elle-même.\n\n## Données exposées\n\nLes données variaient selon les personnes mais comprenaient les noms complets, numéros de sécurité sociale, dates de naissance partielles, numéros de permis de conduire et de carte d'identité d'État, numéros d'identification fiscale, numéros de comptes financiers, dossiers médicaux, antécédents médicaux, informations de facturation et de remboursement, ainsi que des informations d'assurance maladie. Des déclarations auprès des États ont recensé des dizaines de milliers de résidents de Caroline du Sud et de l'État de Washington parmi les victimes. Aucun acteur malveillant n'a revendiqué publiquement l'attaque, et Aesto a déclaré n'avoir aucune preuve d'usurpation d'identité ou de fraude liée à l'incident.\n\n## Pourquoi c'est important\n\nLes prestataires d'archivage et de migration concentrent les données de nombreux établissements, y compris souvent des dossiers d'anciens patients que les cabinets d'origine ne gèrent plus activement. L'écart de six mois entre la détection et le début de la notification des clients, suivi d'un nouveau délai avant l'envoi des lettres individuelles, montre combien de temps des patients peuvent ignorer qu'un prestataire très éloigné de leur prise en charge a perdu leurs données.",
+      "timeline": [
+        {
+          "date": "2025-12-02",
+          "event": "Un tiers non autorisé commence à accéder à une partie de l'environnement AWS d'Aesto Health."
+        },
+        {
+          "date": "2025-12-18",
+          "event": "Aesto Health détecte l'activité non autorisée et la circonscrit."
+        },
+        {
+          "date": "2026-06-26",
+          "event": "Aesto Health commence à notifier ses établissements de santé clients."
+        },
+        {
+          "date": "2026-08-14",
+          "event": "La violation est déclarée à l'Office for Civil Rights du HHS."
+        },
+        {
+          "date": "2026-09-01",
+          "event": "L'entrée du portail du HHS faisant état de 9 540 683 personnes concernées est largement relayée."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-09-01T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:22.634Z",
+  "updatedAt": "2026-11-30T21:00:59.881Z"
 }

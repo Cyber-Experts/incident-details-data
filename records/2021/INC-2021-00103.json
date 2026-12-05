@@ -1,0 +1,124 @@
+{
+  "id": "INC-2021-00103",
+  "state": "withdrawn",
+  "mergedInto": "INC-2021-00101",
+  "source": {
+    "key": "cb:renaper-2021",
+    "hash": "eae798ff6b7f61f735981618ab35233bb9a5a0f7f393c6a024f2c89f79208239"
+  },
+  "disclosedOn": "2021-10-13",
+  "occurredOn": "2021-09-01",
+  "classification": {
+    "confidence": "reported",
+    "impact": "data-theft",
+    "responseStatus": "resolved"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "AR"
+  ],
+  "tags": [
+    "data-breach",
+    "national-id",
+    "government",
+    "pii",
+    "vpn-compromise"
+  ],
+  "figures": {
+    "recordsAffected": 45000000,
+    "peopleAffected": 45000000
+  },
+  "victim": {
+    "name": "Registro Nacional de las Personas",
+    "hq": {
+      "lat": -34.6037,
+      "lng": -58.3816,
+      "city": "Buenos Aires"
+    }
+  },
+  "actorNames": [
+    "@AnibalLeaks"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-00807",
+      "name": "Registro Nacional de las Personas"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01305",
+      "name": "@AnibalLeaks"
+    }
+  ],
+  "crosswalk": {
+    "cyberbreaches": "renaper-2021"
+  },
+  "references": [
+    "https://therecord.media/hacker-steals-government-id-database-for-argentinas-entire-population",
+    "https://www.bleepingcomputer.com/news/security/hacker-steals-data-of-45-million-from-argentinas-national-id-database/",
+    "https://www.upguard.com/news/argentinian-government-database-breach",
+    "https://adc.org.ar/en/2021/11/08/adc-requests-renaper-to-explain-huge-data-breach/"
+  ],
+  "texts": {
+    "en": {
+      "title": "RENAPER national ID database breach",
+      "summary": "A hacker accessed Argentina's RENAPER national identity registry through a stolen government VPN credential, obtaining ID-card data and photographs on the country's entire population of roughly 45 million citizens.",
+      "body": "In **October 2021**, an anonymous actor demonstrated they had obtained the complete identity records of **Argentina's entire population — roughly 45 million people** — held by **RENAPER (Registro Nacional de las Personas)**, the agency that issues every national ID card (DNI) in the country.\n\n## What happened\n\nThe breach surfaced publicly when a freshly created Twitter account, **@AnibalLeaks**, began posting the official ID-card photographs and personal details of **44 well-known Argentines**, including President **Alberto Fernández**, football stars **Lionel Messi** and **Sergio Agüero**, and numerous journalists and politicians. The hacker then advertised a service on a hacking forum offering to look up the personal data of any Argentine citizen for a fee.\n\nArgentina's **Ministry of Interior** acknowledged unauthorized access but disputed that a bulk \"breach\" had occurred. Its security team traced the activity to a **VPN account assigned to the Ministry of Health** that had been used to query RENAPER for the exact 19 photographs published on Twitter \"in the exact moment\" they appeared. Authorities opened an investigation into **eight government employees** suspected of involvement. The hacker contradicted the official narrative, claiming to hold a full copy of the RENAPER dataset.\n\n## Impact\n\n- Exposed records included **full names, home addresses, dates of birth, gender, ID issuance and expiry dates, labor identification codes (CUIL), trámite numbers, citizen numbers, and government photo IDs**.\n- Because RENAPER is the authoritative source for Argentine identity, the data is effectively permanent — citizens cannot change their DNI number, date of birth, or biometric photo.\n- The hacker threatened to release the records of **1 to 2 million people** and to continue selling lookups to interested buyers.\n\n## Why it matters\n\nThe RENAPER incident is a textbook example of how a **single over-privileged credential** can expose an entire nation. The compromised account was not a sophisticated zero-day but a legitimate inter-agency VPN login that could query the country's most sensitive registry without rate limiting, anomaly detection, or per-record authorization.\n\nCivil-rights organization **Asociación por los Derechos Civiles (ADC)** filed a formal request demanding RENAPER explain how the access controls failed and why no alerting caught the bulk queries. The case intensified debate over Argentina's aging **Personal Data Protection Law (25.326)** and the absence of meaningful breach-notification and minimization requirements for state-held biometric data. For a registry that underpins voting, banking, and welfare, the breach showed that centralizing a population's identity without commensurate access governance creates a single point of catastrophic failure.",
+      "timeline": [
+        {
+          "date": "2021-09",
+          "event": "An attacker uses a stolen VPN credential assigned to the Ministry of Health to query the RENAPER database."
+        },
+        {
+          "date": "2021-10-10",
+          "event": "A newly created Twitter account, @AnibalLeaks, posts ID photos and personal data of 44 Argentine celebrities, including President Alberto Fernández, Lionel Messi, and Sergio Agüero."
+        },
+        {
+          "date": "2021-10-13",
+          "event": "Argentina's Ministry of Interior confirms unauthorized access traced to a compromised VPN account and opens an investigation into eight government employees."
+        },
+        {
+          "date": "2021-10-18",
+          "event": "The hacker advertises a database lookup service on a hacking forum and threatens to publish data on 1-2 million people."
+        },
+        {
+          "date": "2021-11-08",
+          "event": "Civil-rights group ADC formally requests RENAPER explain the breach and account for data-protection failures."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Violation de la base d'identité nationale RENAPER",
+      "summary": "Un pirate a accédé au registre national d'identité argentin RENAPER au moyen d'un identifiant VPN gouvernemental volé, obtenant les données de carte d'identité et les photographies de l'ensemble de la population du pays, soit environ 45 millions de citoyens.",
+      "body": "En **octobre 2021**, un acteur anonyme a démontré qu'il avait obtenu les dossiers d'identité complets de **l'ensemble de la population argentine — soit environ 45 millions de personnes** — détenus par le **RENAPER (Registro Nacional de las Personas)**, l'organisme qui délivre chaque carte d'identité nationale (DNI) du pays.\n\n## Ce qui s'est passé\n\nLa violation a été révélée publiquement lorsqu'un compte Twitter fraîchement créé, **@AnibalLeaks**, a commencé à publier les photographies officielles de cartes d'identité et les coordonnées personnelles de **44 Argentins célèbres**, dont le président **Alberto Fernández**, les stars du football **Lionel Messi** et **Sergio Agüero**, ainsi que de nombreux journalistes et responsables politiques. Le pirate a ensuite proposé sur un forum de piratage un service permettant de consulter, moyennant rétribution, les données personnelles de n'importe quel citoyen argentin.\n\nLe **ministère de l'Intérieur** argentin a reconnu un accès non autorisé tout en contestant qu'une violation « massive » ait eu lieu. Son équipe de sécurité a relié l'activité à un **compte VPN attribué au ministère de la Santé**, utilisé pour interroger RENAPER au sujet des 19 photographies exactes publiées sur Twitter « au moment précis » de leur parution. Les autorités ont ouvert une enquête sur **huit employés du gouvernement** soupçonnés d'implication. Le pirate a contredit la version officielle, affirmant détenir une copie complète du jeu de données RENAPER.\n\n## Conséquences\n\n- Les dossiers exposés comprenaient **les noms complets, adresses du domicile, dates de naissance, sexe, dates d'émission et d'expiration des pièces d'identité, codes d'identification du travail (CUIL), numéros de trámite, numéros de citoyen et photos d'identité officielles**.\n- RENAPER étant la source faisant autorité pour l'identité argentine, les données sont de fait permanentes : les citoyens ne peuvent changer ni leur numéro de DNI, ni leur date de naissance, ni leur photo biométrique.\n- Le pirate a menacé de divulguer les dossiers de **1 à 2 millions de personnes** et de continuer à vendre des consultations aux acheteurs intéressés.\n\n## Pourquoi c'est important\n\nL'incident RENAPER illustre parfaitement comment un **identifiant unique surdimensionné en privilèges** peut exposer une nation entière. Le compte compromis n'était pas une faille « zero-day » sophistiquée mais un identifiant VPN inter-agences légitime, capable d'interroger le registre le plus sensible du pays sans limitation de débit, sans détection d'anomalie, ni autorisation au niveau de chaque enregistrement.\n\nL'organisation de défense des droits civils **Asociación por los Derechos Civiles (ADC)** a déposé une demande officielle exigeant que RENAPER explique la défaillance des contrôles d'accès et l'absence d'alerte face aux requêtes en masse. L'affaire a intensifié le débat sur la vieillissante **loi argentine sur la protection des données personnelles (25.326)** et l'absence d'obligations sérieuses de notification et de minimisation pour les données biométriques détenues par l'État. Pour un registre qui sous-tend le vote, la banque et l'aide sociale, la violation a montré que centraliser l'identité d'une population sans gouvernance d'accès proportionnée crée un point de défaillance catastrophique unique.",
+      "timeline": [
+        {
+          "date": "2021-09",
+          "event": "Un attaquant utilise un identifiant VPN volé attribué au ministère de la Santé pour interroger la base de données RENAPER."
+        },
+        {
+          "date": "2021-10-10",
+          "event": "Un compte Twitter nouvellement créé, @AnibalLeaks, publie les photos d'identité et les données personnelles de 44 célébrités argentines, dont le président Alberto Fernández, Lionel Messi et Sergio Agüero."
+        },
+        {
+          "date": "2021-10-13",
+          "event": "Le ministère de l'Intérieur argentin confirme un accès non autorisé attribué à un compte VPN compromis et ouvre une enquête sur huit employés du gouvernement."
+        },
+        {
+          "date": "2021-10-18",
+          "event": "Le pirate met en vente un service de consultation de la base de données sur un forum de piratage et menace de publier les données de 1 à 2 millions de personnes."
+        },
+        {
+          "date": "2021-11-08",
+          "event": "L'association de défense des droits civils ADC demande officiellement à RENAPER de s'expliquer sur la violation et les manquements en matière de protection des données."
+        }
+      ]
+    }
+  },
+  "publishedAt": "2021-10-13T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:07.864Z",
+  "updatedAt": "2026-11-28T10:02:28.241Z"
+}

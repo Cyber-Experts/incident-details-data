@@ -1,142 +1,97 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00686",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00686",
   "state": "published",
-  "lang": "en",
-  "title": "ClarityCheck facial-image data exposure",
-  "summary": "Security researcher Jeremiah Fowler found that ClarityCheck, a US-registered face-search and reverse-lookup service, had left roughly 450 GB of images — more than 9 million files, including photos of children — in an unsecured, publicly accessible Amazon S3 bucket, alongside a second database of emails and phone numbers.",
-  "dates": {
-    "disclosed": "2026-08-20",
-    "occurred": "2026-07-01",
-    "confirmed": null,
-    "published": "2026-08-20T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:59.286Z"
+  "source": {
+    "key": "cb:claritycheck-2026-08-20",
+    "hash": "56fb7494a6db1b39027d4df5f2c4bba4880005007f29bbd6c9c13a3e38d84831"
   },
-  "claim": null,
+  "disclosedOn": "2026-08-20",
+  "occurredOn": "2026-07-01",
   "classification": {
-    "vector": "misconfiguration",
+    "confidence": "reported",
     "impact": "data-theft",
-    "motive": "unknown",
+    "vector": "misconfiguration",
+    "responseStatus": "resolved",
     "causes": [
       "ICE-501"
-    ],
-    "confidence": "reported",
-    "actorType": "unknown",
-    "responseStatus": "resolved"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 3.2,
-    "base": 3.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 3.2,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 2
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "T"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:H/PS:2/OB:L/OS:U/SB:N/SS:0/H:P-PRI2/AS:R/AC:T"
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "data-exposure",
+    "misconfiguration",
+    "privacy",
+    "facial-recognition",
+    "s3-bucket"
+  ],
+  "figures": {
+    "recordsAffected": 9000000
   },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "special",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "rated": "PB:H/PS:2/OB:L/OS:U/SB:N/SS:0/H:P-PRI2",
   "victim": {
-    "id": "ORG-03421",
-    "name": "ClarityCheck",
-    "slug": "claritycheck",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "name": "ClarityCheck"
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": 9000000,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "parties": [
     {
-      "date": "2026 (prio",
-      "event": "Researcher Jeremiah Fowler repeatedly attempts to alert ClarityCheck to the exposed data, receiving no response."
-    },
-    {
-      "date": "2026-07",
-      "event": "Access is finally locked down after a journalist's inquiry to the company."
-    },
-    {
-      "date": "2026-08-20",
-      "event": "The exposure is publicly reported, detailing roughly 450 GB and more than 9 million image files left in an unsecured S3 bucket."
+      "role": "victim",
+      "ref": "ORG-03421",
+      "name": "ClarityCheck"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "claritycheck-2026-08-20"
+  },
   "references": [
     "https://www.malwarebytes.com/blog/privacy/2026/08/9-million-images-of-peoples-faces-exposed-by-reverse-lookup-service",
     "https://tech.yahoo.com/cybersecurity/articles/claritycheck-called-face-search-private-173040872.html",
     "https://yro.slashdot.org/story/26/08/20/173219/reverse-lookup-service-exposed-millions-of-photos-of-peoples-faces"
   ],
-  "crosswalk": {
-    "cyberbreaches": "claritycheck-2026-08-20"
-  },
-  "veris": {
-    "action": [
-      "error"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "ClarityCheck facial-image data exposure",
+      "summary": "Security researcher Jeremiah Fowler found that ClarityCheck, a US-registered face-search and reverse-lookup service, had left roughly 450 GB of images — more than 9 million files, including photos of children — in an unsecured, publicly accessible Amazon S3 bucket, alongside a second database of emails and phone numbers.",
+      "body": "On **20 August 2026**, security researcher **Jeremiah Fowler** publicly reported that **ClarityCheck** — a US-registered **face-search and reverse-lookup service** that marketed itself as \"private and secure\" — had left an unsecured trove of images in a publicly accessible **Amazon S3 bucket**. The exposed store held roughly **450 GB of images**, comprising more than **9 million image files**, including photographs of adults, teenagers and children.\n\nThe images sat in an S3 bucket whose contents could be reached by anyone online through a URL that appeared in the company's own publicly available website code, with files organized in folders named \"faces\" and \"profiles.\" A **second misconfigured database** additionally exposed **email addresses and phone numbers**. No attacker or ransom was involved — this was a misconfiguration that left sensitive biometric-adjacent data open to the public internet.\n\n## What happened\n\nAccording to Fowler, he spent months attempting to notify ClarityCheck about both the exposed image bucket and the second database, and received no response until a **journalist intervened**; the company finally locked down access following that inquiry in July. The data is secured now, but Fowler noted it had reportedly been exposed for months, and it is not possible to confirm whether any malicious actors accessed it during that window.\n\nBecause the service is a reverse face-search tool, the exposed images are precisely the kind of data that enables identification and tracking of individuals from a single photo — a privacy harm distinct from, and in some ways graver than, a conventional credential leak. The presence of images of minors sharpened the concern.\n\n## Impact\n\n- Roughly **450 GB** of images — **more than 9 million files**, including photos of children — were left in an unsecured, publicly accessible S3 bucket.\n- A second misconfigured database exposed **email addresses and phone numbers**.\n- The data was reportedly exposed for months; access was secured only after a journalist's inquiry, and it is unknown whether malicious actors accessed it.\n\n## Why it matters\n\nThe ClarityCheck exposure is a stark reminder that **cloud misconfiguration** remains one of the most common and consequential causes of sensitive-data leaks — no exploit required, just a bucket left open. When the data in question is **facial imagery tied to a reverse-lookup service**, the privacy stakes are especially high: such images can be used to identify and profile people who never consented to being in the database. The case also underscores the value of **coordinated vulnerability disclosure** and the frequency with which researchers are ignored until press attention forces a response.",
+      "timeline": [
+        {
+          "date": "2026 (prio",
+          "event": "Researcher Jeremiah Fowler repeatedly attempts to alert ClarityCheck to the exposed data, receiving no response."
+        },
+        {
+          "date": "2026-07",
+          "event": "Access is finally locked down after a journalist's inquiry to the company."
+        },
+        {
+          "date": "2026-08-20",
+          "event": "The exposure is publicly reported, detailing roughly 450 GB and more than 9 million image files left in an unsecured S3 bucket."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Exposition d'images faciales de ClarityCheck",
+      "summary": "Le chercheur en sécurité Jeremiah Fowler a découvert que ClarityCheck, un service américain de recherche faciale et de recherche inversée, avait laissé environ 450 Go d'images — plus de 9 millions de fichiers, dont des photos d'enfants — dans un compartiment Amazon S3 non sécurisé et accessible au public, aux côtés d'une seconde base de données d'e-mails et de numéros de téléphone.",
+      "body": "Le **20 août 2026**, le chercheur en sécurité **Jeremiah Fowler** a rapporté publiquement que **ClarityCheck** — un **service américain de recherche faciale et de recherche inversée** qui se présentait comme « privé et sécurisé » — avait laissé un trésor d'images non sécurisé dans un **compartiment Amazon S3 accessible au public**. Le stockage exposé contenait environ **450 Go d'images**, comprenant plus de **9 millions de fichiers image**, dont des photographies d'adultes, d'adolescents et d'enfants.\n\nLes images se trouvaient dans un compartiment S3 dont le contenu était accessible à quiconque en ligne via une URL figurant dans le code du site web public de l'entreprise, les fichiers étant organisés dans des dossiers nommés « faces » et « profiles ». Une **seconde base de données mal configurée** exposait en outre des **adresses e-mail et des numéros de téléphone**. Aucun attaquant ni rançon n'étaient impliqués — il s'agissait d'une erreur de configuration ayant laissé des données proches du biométrique ouvertes à l'Internet public.\n\n## Ce qui s'est passé\n\nSelon Fowler, il a passé des mois à tenter d'alerter ClarityCheck sur le compartiment d'images exposé et sur la seconde base de données, sans obtenir de réponse jusqu'à ce qu'un **journaliste intervienne** ; l'entreprise a finalement verrouillé l'accès à la suite de cette sollicitation en juillet. Les données sont désormais sécurisées, mais Fowler a noté qu'elles auraient été exposées pendant des mois, et il n'est pas possible de confirmer si des acteurs malveillants y ont accédé durant cette période.\n\nParce que le service est un outil de recherche faciale inversée, les images exposées sont précisément le type de données qui permet d'identifier et de suivre des individus à partir d'une seule photo — un préjudice à la vie privée distinct, et à certains égards plus grave, qu'une fuite classique d'identifiants. La présence d'images de mineurs a aggravé l'inquiétude.\n\n## Impact\n\n- Environ **450 Go** d'images — **plus de 9 millions de fichiers**, dont des photos d'enfants — ont été laissés dans un compartiment S3 non sécurisé et accessible au public.\n- Une seconde base de données mal configurée exposait des **adresses e-mail et des numéros de téléphone**.\n- Les données auraient été exposées pendant des mois ; l'accès n'a été sécurisé qu'après la sollicitation d'un journaliste, et l'on ignore si des acteurs malveillants y ont accédé.\n\n## Pourquoi c'est important\n\nL'exposition de ClarityCheck rappelle brutalement que la **mauvaise configuration du cloud** demeure l'une des causes les plus fréquentes et lourdes de conséquences de fuites de données sensibles — aucun exploit nécessaire, juste un compartiment laissé ouvert. Lorsque les données concernées sont des **images faciales liées à un service de recherche inversée**, les enjeux de vie privée sont particulièrement élevés : de telles images peuvent servir à identifier et profiler des personnes qui n'ont jamais consenti à figurer dans la base. Le cas souligne aussi la valeur de la **divulgation coordonnée des vulnérabilités** et la fréquence avec laquelle les chercheurs sont ignorés jusqu'à ce que l'attention de la presse force une réponse.",
+      "timeline": [
+        {
+          "date": "2026 (mois",
+          "event": "Le chercheur Jeremiah Fowler tente à plusieurs reprises d'alerter ClarityCheck sur les données exposées, sans obtenir de réponse."
+        },
+        {
+          "date": "2026-07",
+          "event": "L'accès est finalement verrouillé après la sollicitation d'un journaliste auprès de l'entreprise."
+        },
+        {
+          "date": "2026-08-20",
+          "event": "L'exposition est rapportée publiquement, détaillant environ 450 Go et plus de 9 millions de fichiers image laissés dans un compartiment S3 non sécurisé."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-08-20T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:22.198Z",
+  "updatedAt": "2026-11-30T21:00:59.286Z"
 }

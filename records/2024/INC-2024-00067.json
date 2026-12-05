@@ -1,203 +1,166 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2024-00067",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2024-00067",
   "state": "published",
-  "lang": "en",
-  "title": "AT&T Snowflake call-records breach",
-  "summary": "AT&T disclosed that attackers used credentials stolen by infostealers to authenticate into its Snowflake cloud-data-warehouse tenant — which lacked MFA — and exfiltrated call and text metadata covering nearly all 110 million AT&T wireless customers.",
-  "dates": {
-    "disclosed": "2024-07-12",
-    "occurred": "2024-04-14",
-    "confirmed": null,
-    "published": "2024-07-12T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:19.353Z"
+  "source": {
+    "key": "cb:att-snowflake-2024",
+    "hash": "44916bd36aba88a810aee819ccaf75e8633dabcd3e4936d45550c48e017bd896"
   },
-  "claim": null,
+  "eventKey": "chain:snowflake-shinyhunters-2024",
+  "disclosedOn": "2024-07-12",
+  "occurredOn": "2024-04-14",
   "classification": {
-    "vector": "credential-abuse",
+    "confidence": "confirmed",
     "impact": "data-theft",
-    "motive": "unknown",
+    "vector": "credential-abuse",
+    "responseStatus": "resolved",
     "causes": [
       "ICE-403"
-    ],
-    "confidence": "confirmed",
-    "actorType": "unknown",
-    "responseStatus": "resolved"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 5.2,
-    "base": 5.2,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 4.5,
-      "organisations": 1.4,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 2
-      },
-      {
-        "party": "organisations",
-        "kind": "SEC",
-        "severity": 2
-      },
-      {
-        "party": "organisations",
-        "kind": "PRO",
-        "severity": 1
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "O",
-      "CO": "8",
-      "RN": "P",
-      "SP": "C"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:X/PS:2/OB:L/OS:2/SB:N/SS:0/H:P-PRI2+O-SEC2+O-PRO1/AS:C/AC:O/CO:8/RN:P/SP:C"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "credentials",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-01067",
-    "name": "AT&T Communications",
-    "slug": "at-and-t-communications",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "sameEvent": [
-      "INC-2024-00029",
-      "INC-2024-00044",
-      "INC-2024-00048",
-      "INC-2024-07815",
-      "INC-2024-07819",
-      "INC-2024-07820",
-      "INC-2024-07821"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00174",
-      "name": "UNC5537",
-      "slug": "unc5537",
-      "externalIds": {
-        "misp": "b8c6da46-4c9a-4075-b9f3-3b5ef7bd3534",
-        "malpedia": "UNC5537"
-      }
-    }
+  "sectors": [
+    "information"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [
-    {
-      "name": "Snowflake cohort credential-stuffing campaign (2024)",
-      "slug": "snowflake-cohort-credential-stuffing-campaign-2024"
-    }
+  "countries": [
+    "US"
   ],
-  "thirdParties": [
-    {
-      "id": "ORG-03658",
-      "name": "Snowflake",
-      "slug": "snowflake"
-    }
+  "tags": [
+    "data-breach",
+    "telecom",
+    "snowflake",
+    "att",
+    "credential-stuffing",
+    "infostealer"
   ],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [
-      "INC-2024-00044"
-    ],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "figures": {
     "recordsAffected": 110000000,
     "peopleAffected": 110000000,
-    "countBasis": "stated",
     "lossUsd": 200000000,
     "ransomDemandedUsd": 1000000,
-    "ransomPaidUsd": 370000,
-    "downtimeHours": null
+    "ransomPaidUsd": 370000
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:X/PS:2/OB:L/OS:2/SB:N/SS:0/H:P-PRI2+O-SEC2+O-PRO1",
+  "victim": {
+    "name": "AT&T Communications",
+    "hq": {
+      "lat": 32.7767,
+      "lng": -96.797,
+      "city": "Dallas, Texas"
+    }
+  },
+  "actorNames": [
+    "UNC5537"
+  ],
+  "parties": [
     {
-      "date": "2024-04-14",
-      "event": "Operators authenticate to AT&T's Snowflake tenant using credentials harvested by infostealer malware from a developer or contractor's workstation. AT&T's Snowflake tenant does not require MFA."
+      "role": "victim",
+      "ref": "ORG-01067",
+      "name": "AT&T Communications"
     },
     {
-      "date": "2024-04-14",
-      "event": "Operators exfiltrate call detail records for nearly all AT&T wireless customers covering 1 May 2022 to 31 October 2022, plus a single day of records from 2 January 2023. Approximately 110 million customers' metadata captured."
+      "role": "actor",
+      "ref": "ACT-00174",
+      "name": "UNC5537"
     },
     {
-      "date": "2024-05-19",
-      "event": "AT&T detects unusual outbound traffic from the Snowflake environment and engages incident response."
+      "role": "third-party",
+      "ref": "ORG-03658",
+      "name": "Snowflake",
+      "enriched": true
     },
     {
-      "date": "2024-06-04",
-      "event": "Snowflake publicly discloses that 'a limited number of Snowflake customers' have been compromised via stolen credentials. The cohort is later revealed to be ~165 organisations including AT&T, Ticketmaster, Santander, Advance Auto Parts."
-    },
-    {
-      "date": "2024-07-12",
-      "event": "AT&T publicly discloses its breach. AT&T also confirms that it paid the attackers ~$370,000 in cryptocurrency for assurance of data deletion — a payment that did not prevent subsequent partial public sample releases."
-    },
-    {
-      "date": "2024-10-30",
-      "event": "U.S. and Canadian law enforcement arrest Connor Moucka (Canadian national) in Kitchener, Ontario, on a U.S. warrant for the Snowflake-related extortion campaign."
-    },
-    {
-      "date": "2024-11-04",
-      "event": "U.S. DOJ unseals indictment against Moucka and a co-conspirator John Binns (already in Turkey, previously implicated in the 2021 T-Mobile breach)."
+      "role": "campaign",
+      "ref": "campaign/snowflake-cohort-credential-stuffing-campaign-2024",
+      "name": "Snowflake cohort credential-stuffing campaign (2024)"
     }
   ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2024-00044",
+      "createdAt": "2026-11-28T04:17:10.561Z"
+    }
+  ],
+  "crosswalk": {
+    "cyberbreaches": "att-snowflake-2024"
+  },
   "references": [
     "https://about.att.com/story/2024/addressing-illegal-download.html",
     "https://services.google.com/fh/files/misc/uncovering-unc5537.pdf",
     "https://www.justice.gov/usao-wdwa/pr/canadian-charged-fraud-and-extortion-scheme-targeting-three-billion-records-many-major"
   ],
-  "crosswalk": {
-    "cyberbreaches": "att-snowflake-2024"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "AT&T Snowflake call-records breach",
+      "summary": "AT&T disclosed that attackers used credentials stolen by infostealers to authenticate into its Snowflake cloud-data-warehouse tenant — which lacked MFA — and exfiltrated call and text metadata covering nearly all 110 million AT&T wireless customers.",
+      "body": "On **12 July 2024**, **AT&T** publicly disclosed that attackers had exfiltrated **call detail records covering nearly all of its 110 million wireless customers** from its **Snowflake cloud-data-warehouse tenant**. The exfiltration was part of a larger campaign — designated **UNC5537** by Mandiant — that compromised **approximately 165 Snowflake customer tenants** using **credentials harvested by infostealer malware** months earlier.\n\nThe campaign is the canonical case for **cloud-tenant credential-stuffing at scale**, and a major driver of the post-2024 industry shift toward **mandatory MFA on cloud data warehouses**.\n\n## The Snowflake cohort\n\nThe broader campaign — running approximately April through July 2024 — targeted Snowflake tenants whose customers had:\n\n- **Snowflake credentials harvested by infostealer malware** months or years earlier, sold on credential markets.\n- **No multi-factor authentication** required on the Snowflake tenant.\n- **Significant volumes of structured data** worth exfiltrating.\n\nConfirmed Snowflake-cohort victims include:\n\n- **AT&T** (this incident; call and text metadata)\n- **Ticketmaster (Live Nation)** — ~560M customer records\n- **Santander Bank** — staff and customer records across multiple regions\n- **Advance Auto Parts** — ~2.3M employee records\n- **Pure Storage**, **Neiman Marcus**, **LendingTree**, and approximately 160 additional organisations\n\nThe Snowflake platform itself was **not compromised**. The vulnerability was in **per-customer authentication policy**: each Snowflake customer was responsible for enabling MFA, and many had not. Snowflake's response to the campaign — partly under regulatory pressure — was to begin **requiring MFA by default** for new accounts and to provide tooling for existing customers to enforce it.\n\n## AT&T-specific scope\n\nAT&T's exfiltrated data covered:\n\n- **Call and text metadata** (which numbers called/texted which numbers, when, and for how long) for **all AT&T wireless customers** between **1 May 2022 and 31 October 2022**, plus a single additional day on **2 January 2023**.\n- Approximately **110 million customers** affected — virtually every AT&T mobile subscriber during the affected period.\n- **No content** of calls or messages was exposed.\n- **Cell-site location data** for many records included approximate location at the time of each call.\n\nThe combination of metadata, location, and connection graph is significant for **social-network analysis**: while no single record's content was exposed, the aggregate dataset enables comprehensive mapping of who-talks-to-whom across the U.S. AT&T customer base over the six-month period.\n\n## The payment\n\nIn an unusual disclosure, AT&T publicly confirmed that it had **paid the attackers approximately $370,000 in cryptocurrency** for assurance that the stolen data would be deleted. The payment was made via an intermediary; AT&T's framing was that the payment was for **deletion assurance**, not \"ransom.\"\n\nThe payment did not fully prevent subsequent release: **partial samples** of the dataset circulated on criminal forums in the weeks after AT&T's disclosure, demonstrating again that **payment provides no enforceable guarantee** of data destruction.\n\n## Attribution and indictments\n\nIn **October 2024**, U.S. and Canadian authorities arrested **Connor Moucka** — a 26-year-old Canadian national in Kitchener, Ontario — on a U.S. extradition warrant for the Snowflake-cohort extortion campaign. In **November 2024**, the DOJ unsealed an indictment against Moucka and a co-conspirator: **John Binns**, the 24-year-old American who had previously claimed responsibility for the [2021 T-Mobile breach](/en/incidents/tmobile-2021) and was already in Turkey.\n\nThe indictment charged Moucka and Binns with extortion, computer fraud, and wire fraud against 10 named victim organisations (with AT&T identified anonymously as one of the larger victims).\n\nMoucka remained in Canadian custody pending extradition as of late 2024. Binns remained in Turkey beyond reach.\n\n## Impact\n\n- **~110 million customers**' call and text metadata exposed.\n- **Direct cost to AT&T**: ~$200M including remediation, customer notification, and the $370K extortion payment.\n- **FCC continues investigation**; AT&T already under the 2024 consent decree from the [2021 T-Mobile-era breaches](/en/incidents/tmobile-2021) and its own subsequent incidents.\n- **Snowflake industry impact**: Snowflake announced mandatory MFA defaults for new accounts; major regulated-industry customers accelerated MFA migration on existing tenants.\n\n## Why it matters\n\nAT&T / Snowflake is the **canonical case for cloud-tenant credential-stuffing in 2024** and the most consequential demonstration that **the cloud provider's security alone is insufficient** when customer-side controls are missing. It established:\n\n- That **infostealer-harvested credentials** are a primary vector for cloud-tenant compromise. The credentials AT&T's attackers used had been harvested by routine infostealer malware months earlier and sold through ordinary criminal markets — no targeted state operation was needed.\n- That **shared-responsibility cloud security models** can fail at the customer-controls layer in ways the provider cannot prevent. Snowflake's platform was secure; ~165 of its customers' MFA configurations were not.\n- That **call metadata is a strategic-intelligence-grade dataset** at telecom scale. The AT&T exposure is functionally a six-month social-network snapshot of a substantial fraction of U.S. mobile users.\n- That **post-payment release** is a continuing pattern. AT&T's payment did not prevent samples from circulating; the disclosure once again pointed to the lack of enforceable deletion in extortion-payment scenarios.",
+      "timeline": [
+        {
+          "date": "2024-04-14",
+          "event": "Operators authenticate to AT&T's Snowflake tenant using credentials harvested by infostealer malware from a developer or contractor's workstation. AT&T's Snowflake tenant does not require MFA."
+        },
+        {
+          "date": "2024-04-14",
+          "event": "Operators exfiltrate call detail records for nearly all AT&T wireless customers covering 1 May 2022 to 31 October 2022, plus a single day of records from 2 January 2023. Approximately 110 million customers' metadata captured."
+        },
+        {
+          "date": "2024-05-19",
+          "event": "AT&T detects unusual outbound traffic from the Snowflake environment and engages incident response."
+        },
+        {
+          "date": "2024-06-04",
+          "event": "Snowflake publicly discloses that 'a limited number of Snowflake customers' have been compromised via stolen credentials. The cohort is later revealed to be ~165 organisations including AT&T, Ticketmaster, Santander, Advance Auto Parts."
+        },
+        {
+          "date": "2024-07-12",
+          "event": "AT&T publicly discloses its breach. AT&T also confirms that it paid the attackers ~$370,000 in cryptocurrency for assurance of data deletion — a payment that did not prevent subsequent partial public sample releases."
+        },
+        {
+          "date": "2024-10-30",
+          "event": "U.S. and Canadian law enforcement arrest Connor Moucka (Canadian national) in Kitchener, Ontario, on a U.S. warrant for the Snowflake-related extortion campaign."
+        },
+        {
+          "date": "2024-11-04",
+          "event": "U.S. DOJ unseals indictment against Moucka and a co-conspirator John Binns (already in Turkey, previously implicated in the 2021 T-Mobile breach)."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Violation des relevés d'appels AT&T via Snowflake",
+      "summary": "AT&T a révélé que des attaquants avaient utilisé des identifiants volés par des infostealers pour s'authentifier auprès de son locataire d'entrepôt de données cloud Snowflake — dépourvu de MFA — et exfiltrer les métadonnées d'appels et de SMS couvrant la quasi-totalité de ses 110 millions de clients mobiles.",
+      "body": "Le **12 juillet 2024**, **AT&T** a divulgué publiquement que des attaquants avaient exfiltré les **relevés détaillés d'appels couvrant la quasi-totalité de ses 110 millions de clients mobiles** depuis son **locataire d'entrepôt de données cloud Snowflake**. L'exfiltration faisait partie d'une campagne plus vaste — désignée **UNC5537** par Mandiant — qui a compromis **environ 165 locataires clients de Snowflake** à l'aide d'**identifiants collectés par des logiciels infostealers** des mois auparavant.\n\nCette campagne est le cas emblématique du **credential stuffing à grande échelle sur des locataires cloud**, et un moteur majeur du basculement de l'industrie, après 2024, vers la **MFA obligatoire sur les entrepôts de données cloud**.\n\n## La cohorte Snowflake\n\nLa campagne plus large — qui s'est déroulée approximativement d'avril à juillet 2024 — visait les locataires Snowflake dont les clients présentaient :\n\n- Des **identifiants Snowflake collectés par des logiciels infostealers** des mois ou des années auparavant, vendus sur des marchés d'identifiants.\n- **Aucune authentification multifacteur** exigée sur le locataire Snowflake.\n- Des **volumes importants de données structurées** dignes d'être exfiltrées.\n\nParmi les victimes confirmées de la cohorte Snowflake figurent :\n\n- **AT&T** (cet incident ; métadonnées d'appels et de SMS)\n- **Ticketmaster (Live Nation)** — environ 560 M de dossiers clients\n- **Santander Bank** — dossiers du personnel et des clients dans plusieurs régions\n- **Advance Auto Parts** — environ 2,3 M de dossiers d'employés\n- **Pure Storage**, **Neiman Marcus**, **LendingTree**, et environ 160 organisations supplémentaires\n\nLa plateforme Snowflake elle-même n'a **pas été compromise**. La vulnérabilité résidait dans la **politique d'authentification propre à chaque client** : chaque client Snowflake était responsable de l'activation de la MFA, et beaucoup ne l'avaient pas fait. La réponse de Snowflake à la campagne — en partie sous la pression réglementaire — a été de commencer à **exiger la MFA par défaut** pour les nouveaux comptes et de fournir des outils permettant aux clients existants de l'imposer.\n\n## Périmètre spécifique à AT&T\n\nLes données exfiltrées d'AT&T couvraient :\n\n- Les **métadonnées d'appels et de SMS** (quels numéros ont appelé/envoyé des SMS à quels numéros, quand et pendant combien de temps) pour **l'ensemble des clients mobiles d'AT&T** entre le **1er mai 2022 et le 31 octobre 2022**, plus une seule journée supplémentaire le **2 janvier 2023**.\n- Environ **110 millions de clients** affectés — pratiquement chaque abonné mobile d'AT&T durant la période concernée.\n- **Aucun contenu** des appels ou des messages n'a été exposé.\n- Des **données de localisation cellulaire** pour de nombreux relevés incluaient la localisation approximative au moment de chaque appel.\n\nLa combinaison de métadonnées, de localisation et de graphe de connexion est significative pour l'**analyse de réseaux sociaux** : bien qu'aucun contenu de relevé individuel n'ait été exposé, le jeu de données agrégé permet une cartographie complète du qui-parle-à-qui à travers la base de clients américains d'AT&T sur la période de six mois.\n\n## Le paiement\n\nDans une divulgation inhabituelle, AT&T a confirmé publiquement avoir **payé aux attaquants environ 370 000 $ en cryptomonnaie** en échange de l'assurance que les données volées seraient supprimées. Le paiement a été effectué via un intermédiaire ; AT&T a présenté ce paiement comme étant destiné à l'**assurance de suppression** et non comme une « rançon ».\n\nLe paiement n'a pas totalement empêché la diffusion : des **échantillons partiels** du jeu de données ont circulé sur des forums criminels dans les semaines suivant la divulgation d'AT&T, démontrant une fois de plus que le **paiement n'offre aucune garantie exécutoire** de destruction des données.\n\n## Attribution et inculpations\n\nEn **octobre 2024**, les autorités américaines et canadiennes ont arrêté **Connor Moucka** — un ressortissant canadien de 26 ans à Kitchener, en Ontario — sur la base d'un mandat d'extradition américain pour la campagne d'extorsion de la cohorte Snowflake. En **novembre 2024**, le DOJ a rendu public un acte d'accusation contre Moucka et un complice : **John Binns**, l'Américain de 24 ans qui avait précédemment revendiqué la responsabilité de la [violation de T-Mobile en 2021](/fr/incidents/tmobile-2021) et se trouvait déjà en Turquie.\n\nL'acte d'accusation a inculpé Moucka et Binns d'extorsion, de fraude informatique et de fraude électronique contre 10 organisations victimes nommées (AT&T étant identifiée de manière anonyme comme l'une des plus importantes victimes).\n\nMoucka est resté en détention au Canada en attendant son extradition à la fin de l'année 2024. Binns est resté en Turquie, hors de portée.\n\n## Impact\n\n- Les métadonnées d'appels et de SMS d'**environ 110 millions de clients** exposées.\n- **Coût direct pour AT&T** : environ 200 M$ incluant la remédiation, la notification des clients et le paiement d'extorsion de 370 000 $.\n- La **FCC poursuit son enquête** ; AT&T est déjà sous le coup du décret de consentement de 2024 issu des [violations de l'ère T-Mobile en 2021](/fr/incidents/tmobile-2021) et de ses propres incidents ultérieurs.\n- **Impact sectoriel Snowflake** : Snowflake a annoncé la MFA obligatoire par défaut pour les nouveaux comptes ; les grands clients des secteurs réglementés ont accéléré la migration vers la MFA sur les locataires existants.\n\n## Pourquoi c'est important\n\nAT&T / Snowflake est le **cas emblématique du credential stuffing sur locataires cloud en 2024** et la démonstration la plus marquante que **la sécurité du fournisseur cloud à elle seule est insuffisante** lorsque les contrôles côté client sont absents. Il a établi :\n\n- Que les **identifiants collectés par infostealers** constituent un vecteur majeur de compromission de locataires cloud. Les identifiants utilisés par les attaquants d'AT&T avaient été collectés par des logiciels infostealers ordinaires des mois auparavant et vendus sur des marchés criminels classiques — aucune opération étatique ciblée n'a été nécessaire.\n- Que les **modèles de sécurité cloud à responsabilité partagée** peuvent échouer au niveau des contrôles côté client d'une manière que le fournisseur ne peut empêcher. La plateforme de Snowflake était sécurisée ; les configurations MFA d'environ 165 de ses clients ne l'étaient pas.\n- Que les **métadonnées d'appels constituent un jeu de données de niveau renseignement stratégique** à l'échelle des télécoms. L'exposition d'AT&T est fonctionnellement un instantané de six mois du réseau social d'une fraction substantielle des utilisateurs mobiles américains.\n- Que la **diffusion après paiement** est un schéma persistant. Le paiement d'AT&T n'a pas empêché la circulation d'échantillons ; la divulgation a une fois de plus mis en évidence l'absence de suppression exécutoire dans les scénarios de paiement d'extorsion.",
+      "timeline": [
+        {
+          "date": "2024-04-14",
+          "event": "Les opérateurs s'authentifient auprès du locataire Snowflake d'AT&T en utilisant des identifiants collectés par un logiciel infostealer sur le poste de travail d'un développeur ou d'un sous-traitant. Le locataire Snowflake d'AT&T n'exige pas de MFA."
+        },
+        {
+          "date": "2024-04-14",
+          "event": "Les opérateurs exfiltrent les relevés détaillés d'appels de la quasi-totalité des clients mobiles d'AT&T couvrant la période du 1er mai 2022 au 31 octobre 2022, plus une seule journée de relevés du 2 janvier 2023. Les métadonnées d'environ 110 millions de clients sont capturées."
+        },
+        {
+          "date": "2024-05-19",
+          "event": "AT&T détecte un trafic sortant inhabituel depuis l'environnement Snowflake et engage une réponse à incident."
+        },
+        {
+          "date": "2024-06-04",
+          "event": "Snowflake divulgue publiquement qu'« un nombre limité de clients Snowflake » ont été compromis via des identifiants volés. La cohorte se révélera plus tard être composée d'environ 165 organisations, dont AT&T, Ticketmaster, Santander, Advance Auto Parts."
+        },
+        {
+          "date": "2024-07-12",
+          "event": "AT&T divulgue publiquement sa violation. AT&T confirme également avoir payé aux attaquants environ 370 000 $ en cryptomonnaie en échange de l'assurance de la suppression des données — un paiement qui n'a pas empêché des diffusions publiques partielles ultérieures d'échantillons."
+        },
+        {
+          "date": "2024-10-30",
+          "event": "Les forces de l'ordre américaines et canadiennes arrêtent Connor Moucka (ressortissant canadien) à Kitchener, en Ontario, sur la base d'un mandat américain pour la campagne d'extorsion liée à Snowflake."
+        },
+        {
+          "date": "2024-11-04",
+          "event": "Le DOJ américain rend public un acte d'accusation contre Moucka et un complice, John Binns (déjà en Turquie, précédemment impliqué dans la violation de T-Mobile en 2021)."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2024-07-12T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:13.600Z",
+  "updatedAt": "2026-11-30T20:59:19.353Z"
 }

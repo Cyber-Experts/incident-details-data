@@ -1,134 +1,66 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00561",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00561",
   "state": "published",
-  "lang": "en",
-  "title": "Carnival Corporation confirms social-engineering breach affecting nearly 6 million people",
-  "summary": "The world's largest cruise operator began notifying almost 6 million people that an attacker who socially engineered an employee had copied names, contact details, dates of birth and passport and driver's license numbers, weeks after ShinyHunters leaked data it claimed to have stolen.",
-  "dates": {
-    "disclosed": "2026-04-18",
-    "occurred": "2026-04-14",
-    "confirmed": "2026-05-27",
-    "published": "2026-05-27T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:54.299Z"
+  "source": {
+    "key": "cb:carnival-corporation-2026-05-27",
+    "hash": "d98154f70cf50ef6e7ae1dca6447c1ce168324cfdce79f2e8e9e56a73b6cdcbe"
   },
-  "claim": null,
+  "disclosedOn": "2026-04-18",
+  "occurredOn": "2026-04-14",
+  "confirmedOn": "2026-05-27",
+  "claim": {
+    "victimResponse": "confirmed",
+    "responseOn": "2026-05-27",
+    "responseSource": "https://oag.ca.gov/privacy/databreach/list",
+    "checkedOn": "2026-11-28"
+  },
   "classification": {
-    "vector": "social-engineering",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "unknown",
+    "impact": "data-theft",
+    "vector": "social-engineering",
     "responseStatus": "contained"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 5.2,
-    "base": 5.2,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 4.9,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:H/PS:3/OB:L/OS:U/SB:N/SS:0/H:P-PRI3/AS:C/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "financial",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-03298",
-    "name": "Carnival Corporation",
-    "slug": "carnival-corporation",
-    "sectors": [
-      "accommodation-food",
-      "transportation"
-    ],
-    "naics": [
-      "72",
-      "48-49"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00173",
-      "name": "ShinyHunters",
-      "slug": "shinyhunters",
-      "externalIds": {
-        "misp": "d4fd0a30-15d4-4dfd-bf98-beff5fe34c33",
-        "mitre": "G1057",
-        "malpedia": "ShinyHunters"
-      }
-    }
+  "sectors": [
+    "accommodation-food",
+    "transportation"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "data-breach",
+    "social-engineering",
+    "cruise",
+    "travel",
+    "shinyhunters",
+    "carnival"
+  ],
+  "figures": {
     "recordsAffected": 7531359,
-    "peopleAffected": 5995277,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "peopleAffected": 5995277
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:H/PS:3/OB:L/OS:U/SB:N/SS:0/H:P-PRI3",
+  "victim": {
+    "name": "Carnival Corporation"
+  },
+  "actorNames": [
+    "ShinyHunters"
+  ],
+  "parties": [
     {
-      "date": "2026-04-14",
-      "event": "Carnival identifies that an attacker socially engineered an employee into granting access to part of its IT systems."
+      "role": "victim",
+      "ref": "ORG-03298",
+      "name": "Carnival Corporation"
     },
     {
-      "date": "2026-04-22",
-      "event": "Using a compromised account, the attacker accesses a limited portion of Carnival's systems and copies personal data before being blocked."
-    },
-    {
-      "date": "2026-05-27",
-      "event": "Carnival sends breach notification letters and reports 5,995,277 affected people to the Maine Attorney General."
+      "role": "actor",
+      "ref": "ACT-00173",
+      "name": "ShinyHunters"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "carnival-corporation-2026-05-27"
+  },
   "references": [
     "https://www.securityweek.com/carnival-data-breach-exposed-6-million-people/",
     "https://www.malwarebytes.com/blog/data-breaches/2026/05/carnival-confirms-data-breach-impacting-nearly-6-million",
@@ -138,20 +70,47 @@
     "https://data.wa.gov/Consumer-Protection/Data-Breach-Notifications-Affecting-Washington-Res/sb4j-ca4h",
     "https://haveibeenpwned.com/PwnedWebsites#Carnival"
   ],
-  "crosswalk": {
-    "cyberbreaches": "carnival-corporation-2026-05-27"
-  },
-  "veris": {
-    "action": [
-      "social"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Carnival Corporation confirms social-engineering breach affecting nearly 6 million people",
+      "summary": "The world's largest cruise operator began notifying almost 6 million people that an attacker who socially engineered an employee had copied names, contact details, dates of birth and passport and driver's license numbers, weeks after ShinyHunters leaked data it claimed to have stolen.",
+      "body": "On **27 May 2026**, **Carnival Corporation**, the world's largest cruise company, began notifying customers of a cybersecurity incident and told the **Maine Attorney General** that **5,995,277 people** were affected. Carnival had already disclosed data breaches in 2019, 2020 and 2021.\n\n## What happened\n\nAccording to Carnival's notice, an attacker used **social engineering** to trick an employee into granting access to part of the company's IT environment; Carnival identified the activity on **14 April 2026**. By **22 April**, the intruder had used a compromised account to reach a \"limited portion\" of Carnival's systems and copy personal data before being cut off.\n\nThe extortion group **ShinyHunters** claimed the attack, said it had taken **8.7 million records**, and published the data in late April after Carnival did not pay. Breach-notification service Have I Been Pwned later linked about 7.5 million accounts in the leak to the **Holland America Mariner Society** loyalty program.\n\n## What was exposed\n\nThe affected information may include names, postal and email addresses, phone numbers, dates of birth, gender, geographic location, loyalty program details and **government-issued ID numbers such as driver's license and passport numbers**. Carnival offered affected U.S. customers 24 months of free credit monitoring.\n\n## Why it matters\n\nThe incident follows the 2026 ShinyHunters pattern of phone- or chat-based social engineering against employees rather than technical exploits. For a cruise operator, the inclusion of passport numbers and travel loyalty data makes the stolen records especially useful for targeted phishing and identity fraud aimed at frequent travelers.",
+      "timeline": [
+        {
+          "date": "2026-04-14",
+          "event": "Carnival identifies that an attacker socially engineered an employee into granting access to part of its IT systems."
+        },
+        {
+          "date": "2026-04-22",
+          "event": "Using a compromised account, the attacker accesses a limited portion of Carnival's systems and copies personal data before being blocked."
+        },
+        {
+          "date": "2026-05-27",
+          "event": "Carnival sends breach notification letters and reports 5,995,277 affected people to the Maine Attorney General."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Carnival Corporation confirme une violation par ingénierie sociale touchant près de 6 millions de personnes",
+      "summary": "Le premier opérateur de croisières au monde a commencé à informer près de 6 millions de personnes qu'un attaquant ayant manipulé un employé avait copié noms, coordonnées, dates de naissance et numéros de passeport et de permis de conduire, quelques semaines après la publication par ShinyHunters de données qu'il disait avoir volées.",
+      "body": "Le **27 mai 2026**, **Carnival Corporation**, premier groupe de croisières au monde, a commencé à notifier ses clients d'un incident de cybersécurité et a déclaré au **procureur général du Maine** que **5 995 277 personnes** étaient concernées. Carnival avait déjà signalé des violations de données en 2019, 2020 et 2021.\n\n## Ce qui s'est passé\n\nSelon la notification de Carnival, un attaquant a eu recours à l'**ingénierie sociale** pour amener un employé à lui ouvrir l'accès à une partie de l'environnement informatique ; Carnival a repéré l'activité le **14 avril 2026**. Le **22 avril**, l'intrus avait utilisé un compte compromis pour atteindre une « partie limitée » des systèmes et copier des données personnelles avant d'être coupé.\n\nLe groupe d'extorsion **ShinyHunters** a revendiqué l'attaque, affirmé avoir dérobé **8,7 millions d'enregistrements** et publié les données fin avril, Carnival n'ayant pas payé. Le service Have I Been Pwned a ensuite rattaché environ 7,5 millions de comptes de la fuite au programme de fidélité **Holland America Mariner Society**.\n\n## Données exposées\n\nLes informations concernées peuvent inclure noms, adresses postales et électroniques, numéros de téléphone, dates de naissance, genre, localisation géographique, données du programme de fidélité et **numéros de pièces d'identité officielles comme le permis de conduire et le passeport**. Carnival a proposé aux clients américains concernés 24 mois de surveillance de crédit gratuite.\n\n## Pourquoi c'est important\n\nL'incident suit le schéma ShinyHunters de 2026 : une manipulation d'employés par téléphone ou messagerie plutôt qu'une exploitation technique. Pour un croisiériste, la présence de numéros de passeport et de données de fidélité voyage rend ces fichiers particulièrement utiles pour l'hameçonnage ciblé et l'usurpation d'identité visant les voyageurs fréquents.",
+      "timeline": [
+        {
+          "date": "2026-04-14",
+          "event": "Carnival constate qu'un attaquant a manipulé un employé pour obtenir l'accès à une partie de ses systèmes informatiques."
+        },
+        {
+          "date": "2026-04-22",
+          "event": "À l'aide d'un compte compromis, l'attaquant accède à une partie limitée des systèmes de Carnival et copie des données personnelles avant d'être bloqué."
+        },
+        {
+          "date": "2026-05-27",
+          "event": "Carnival envoie les lettres de notification et déclare 5 995 277 personnes concernées auprès du procureur général du Maine."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-05-27T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:20.261Z",
+  "updatedAt": "2026-11-30T21:00:54.299Z"
 }

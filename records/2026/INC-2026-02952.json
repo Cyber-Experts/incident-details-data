@@ -1,142 +1,49 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-02952",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-02952",
   "state": "published",
-  "lang": "en",
-  "title": "CHU de Bordeaux: about 30 GB of data taken, part from patient records",
-  "summary": "Bordeaux University Hospital said an intrusion detected on 23 November 2026 led to about 30 GB of data being accessed and taken: about 2 GB from its electronic patient records and the rest administrative, contractual and legal documents. It had not yet determined which people were affected and said they would be told individually. The group Scarlettgroup claimed the attack on 22 November; its own, larger figures for the data are unverified.",
-  "dates": {
-    "disclosed": "2026-11-29",
-    "occurred": null,
-    "confirmed": "2026-11-29",
-    "published": "2026-11-30T21:01:09.910Z",
-    "updated": "2026-11-30T21:01:09.910Z"
+  "indexable": true,
+  "source": {
+    "key": "id:2026-11-29-chu-de-bordeaux",
+    "hash": "a042c2c4b82f310b423c2ff88c01d7de789a3f140b1f60d251c180da6f2dce0a"
   },
+  "disclosedOn": "2026-11-29",
+  "confirmedOn": "2026-11-29",
   "claim": {
-    "claimedOn": "2026-11-22",
-    "victimResponse": null,
-    "responseOn": null,
-    "responseSource": null,
-    "checkedOn": null,
-    "checkMethod": null
+    "claimedOn": "2026-11-22"
   },
   "classification": {
-    "vector": "unknown",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "unknown",
-    "responseStatus": "unknown"
+    "impact": "data-theft"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 3.2,
-    "base": 3.2,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 2.1,
-      "organisations": 1.4,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      },
-      {
-        "party": "organisations",
-        "kind": "PRI",
-        "severity": 2
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:3/OB:L/OS:2/SB:N/SS:0/H:P-PRI3+O-PRI2/AS:C/AC:U"
-  },
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "FR"
+  ],
   "harm": {
     "data": "stolen",
-    "sensitivity": "special",
-    "secrets": "confidential",
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
+    "sensitivity": "special"
   },
+  "rated": "PB:U/PS:3/OB:L/OS:2/SB:N/SS:0/H:P-PRI3+O-PRI2",
   "victim": {
-    "id": "ORG-19129",
-    "name": "CHU de Bordeaux",
-    "slug": "chu-de-bordeaux",
-    "sectors": [
-      "healthcare"
-    ],
-    "naics": [
-      "62"
-    ],
-    "countries": [
-      "FR"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "name": "CHU de Bordeaux"
   },
-  "actors": [
-    {
-      "id": "ACT-01326",
-      "name": "Scarlettgroup",
-      "slug": "scarlettgroup",
-      "attribution": {
-        "basis": "self-claimed",
-        "certainty": "stated",
-        "source": "https://frenchbreaches.com/alertes/chu-de-bordeaux-rw_WTJoMUxXSnZjbVJsWVhWNExtWnlRRk5qWVhKc1pYUjBaM0p2ZFhB"
-      }
-    }
+  "actorNames": [
+    "Scarlettgroup"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "parties": [
     {
-      "date": "2026-11-22",
-      "event": "Scarlettgroup claims the attack on its leak site."
+      "role": "victim",
+      "ref": "ORG-19129",
+      "name": "CHU de Bordeaux"
     },
     {
-      "date": "2026-11-23",
-      "event": "The hospital detects the intrusion and activates a crisis unit."
-    },
-    {
-      "date": "2026-11-29",
-      "event": "The hospital states that about 30 GB were accessed and taken, about 2 GB of them from patient records; it has filed a complaint and notified the regulator."
+      "role": "actor",
+      "ref": "ACT-01326",
+      "name": "Scarlettgroup",
+      "basis": "self-claimed",
+      "source": "https://frenchbreaches.com/alertes/chu-de-bordeaux-rw_WTJoMUxXSnZjbVJsWVhWNExtWnlRRk5qWVhKc1pYUjBaM0p2ZFhB"
     }
   ],
   "references": [
@@ -144,18 +51,45 @@
     "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-au-chu-de-bordeaux-30-go-de-donnees-voles",
     "https://rue89bordeaux.com/2026/11/cyberattaque-au-chu-de-bordeaux-des-donnees-de-patients-ont-ete-exfiltrees/"
   ],
-  "crosswalk": {},
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "CHU de Bordeaux: about 30 GB of data taken, part from patient records",
+      "summary": "Bordeaux University Hospital said an intrusion detected on 23 November 2026 led to about 30 GB of data being accessed and taken: about 2 GB from its electronic patient records and the rest administrative, contractual and legal documents. It had not yet determined which people were affected and said they would be told individually. The group Scarlettgroup claimed the attack on 22 November; its own, larger figures for the data are unverified.",
+      "timeline": [
+        {
+          "date": "2026-11-22",
+          "event": "Scarlettgroup claims the attack on its leak site."
+        },
+        {
+          "date": "2026-11-23",
+          "event": "The hospital detects the intrusion and activates a crisis unit."
+        },
+        {
+          "date": "2026-11-29",
+          "event": "The hospital states that about 30 GB were accessed and taken, about 2 GB of them from patient records; it has filed a complaint and notified the regulator."
+        }
+      ]
+    },
+    "fr": {
+      "title": "CHU de Bordeaux : environ 30 Go de données dérobées, dont une partie du dossier patient",
+      "summary": "Le CHU de Bordeaux a indiqué qu’une intrusion détectée le 23 novembre 2026 avait permis de consulter et d’exfiltrer environ 30 Go de données : environ 2 Go issus du dossier patient informatisé, le reste étant des documents administratifs, contractuels et juridiques. Il n’avait pas encore établi quelles personnes étaient concernées et a annoncé qu’elles seraient informées individuellement. Le groupe Scarlettgroup a revendiqué l’attaque le 22 novembre ; ses propres chiffres, plus élevés, ne sont pas vérifiés.",
+      "timeline": [
+        {
+          "date": "2026-11-22",
+          "event": "Scarlettgroup revendique l’attaque sur son site de fuite."
+        },
+        {
+          "date": "2026-11-23",
+          "event": "Le CHU détecte l’intrusion et active une cellule de crise."
+        },
+        {
+          "date": "2026-11-29",
+          "event": "Le CHU indique qu’environ 30 Go ont été consultés et exfiltrés, dont environ 2 Go du dossier patient ; plainte déposée et déclaration réglementaire faite."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-11-30T21:01:09.910Z",
+  "createdAt": "2026-11-30T21:01:09.910Z",
+  "updatedAt": "2026-11-30T21:01:09.910Z"
 }

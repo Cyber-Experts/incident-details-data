@@ -1,161 +1,115 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00821",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00821",
   "state": "published",
-  "lang": "en",
-  "title": "Uber discloses driver data breach after AI vendor Fireworks AI was compromised (2026)",
-  "summary": "Uber began notifying thousands of drivers that their personal and driver's-license details were stolen after its AI vendor Fireworks AI was breached.",
-  "dates": {
-    "disclosed": "2026-11-13",
-    "occurred": "2026-10-24",
-    "confirmed": null,
-    "published": "2026-11-13T12:00:00.000Z",
-    "updated": "2026-11-30T21:01:04.880Z"
+  "source": {
+    "key": "cb:uber-2026-11-13",
+    "hash": "dbcb81e039a9cf8a6aa120b74abd74beda61dbbb006daf320954398b62a4d922"
   },
-  "claim": null,
+  "eventKey": "chain:origin-fireworks-ai",
+  "disclosedOn": "2026-11-13",
+  "occurredOn": "2026-10-24",
   "classification": {
-    "vector": "supply-chain",
+    "confidence": "confirmed",
     "impact": "data-theft",
-    "motive": "unknown",
+    "vector": "supply-chain",
+    "responseStatus": "contained",
     "causes": [
       "ICE-401"
-    ],
-    "confidence": "confirmed",
-    "actorType": "unknown",
-    "responseStatus": "contained"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 3.9,
-    "base": 3.9,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 3.5,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      },
-      {
-        "party": "organisations",
-        "kind": "TRU",
-        "severity": 1
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "O",
-      "SP": "C"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:M/PS:3/OB:L/OS:1/SB:N/SS:0/H:P-PRI3+O-TRU1/AS:C/AC:O/SP:C"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "financial",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "information",
+    "transportation"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "ride-hailing",
+    "supply-chain",
+    "data-breach",
+    "third-party",
+    "driver-data",
+    "united-states",
+    "ai-vendor"
+  ],
+  "rated": "PB:M/PS:3/OB:L/OS:1/SB:N/SS:0/H:P-PRI3+O-TRU1",
   "victim": {
-    "id": "ORG-03551",
     "name": "Uber",
-    "slug": "uber",
-    "sectors": [
-      "information",
-      "transportation"
-    ],
-    "naics": [
-      "51",
-      "48-49"
-    ],
-    "countries": [
-      "US"
-    ],
-    "sameEvent": [
-      "INC-2026-00818",
-      "INC-2026-00866"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 37.7749,
+      "lng": -122.4194,
+      "city": "San Francisco"
+    }
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [
+  "parties": [
     {
-      "id": "ORG-03676",
+      "role": "victim",
+      "ref": "ORG-03551",
+      "name": "Uber"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-03676",
       "name": "Fireworks AI",
-      "slug": "fireworks-ai"
+      "enriched": true
     }
   ],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [
-      "INC-2026-00866"
-    ],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "links": [
     {
-      "date": "2026-10-24",
-      "event": "An unauthorised workload runs on Fireworks AI infrastructure, compromising customer data; Fireworks contains the incident the same day."
-    },
-    {
-      "date": "2026-10-09",
-      "event": "Uber is notified that attackers broke into the vendor and used stolen internal credentials to access data the provider held on Uber's behalf."
-    },
-    {
-      "date": "2026-11-13",
-      "event": "Uber begins notifying drivers and files breach notices with several US state attorneys general."
+      "type": "downstream-of",
+      "to": "INC-2026-00866",
+      "createdAt": "2026-11-28T09:47:20.633Z"
     }
-  ],
-  "references": [
-    "https://techcrunch.com/2026/11/13/uber-confirms-hackers-stole-thousands-of-drivers-license-information-in-data-breach/",
-    "https://www.securityweek.com/notion-customer-data-compromised-in-fireworks-ai-hack/"
   ],
   "crosswalk": {
     "cyberbreaches": "uber-2026-11-13"
   },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "references": [
+    "https://techcrunch.com/2026/11/13/uber-confirms-hackers-stole-thousands-of-drivers-license-information-in-data-breach/",
+    "https://www.securityweek.com/notion-customer-data-compromised-in-fireworks-ai-hack/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Uber discloses driver data breach after AI vendor Fireworks AI was compromised (2026)",
+      "summary": "Uber began notifying thousands of drivers that their personal and driver's-license details were stolen after its AI vendor Fireworks AI was breached.",
+      "body": "On **13 November 2026**, **Uber** — the San Francisco-based ride-hailing and delivery company — began notifying thousands of drivers that their personal and driver's-license information had been stolen in a breach at one of its technology providers. Uber said it was informed on 9 October 2026 that attackers had broken into the vendor and used stolen internal credentials to reach data the provider held on Uber's behalf. The company characterised the event as \"a security incident impacting one of our third-party vendors\" and deferred further questions to that provider.\n\n## The third-party vendor\n\nThe provider was **Fireworks AI**, a platform that gives developers access to open-source AI models and that had access to some Uber data. Fireworks confirmed a security issue involving unauthorised access that affected customer data, which it attributed to a financially motivated group seeking to resell stolen tokens used to access large language models. The same Fireworks compromise — part of a wider wave of attacks on AI developer platforms in October 2026 — also exposed data belonging to other Fireworks customers, including Notion, whose AI chat transcripts were accessed.\n\n## What was exposed\n\nUber said the stolen data included drivers' personal information and driver's-license details. The company has not given a company-wide total, but state breach filings offer a partial picture: roughly **2,567 individuals in Massachusetts**, **3,430 in South Carolina** and **1,873 in Rhode Island**, with additional filings in Illinois and California and the overall figure expected to rise as more notices are submitted.\n\n## Why it matters\n\nThe incident is the second data breach disclosed by Uber in 2026, following a summer extortion claim against its Uber Freight unit. More broadly, it illustrates how a single compromised AI vendor can cascade into exposures across many of its downstream enterprise customers at once. For affected drivers, stolen driver's-license numbers raise a lasting risk of identity theft and targeted fraud, so they should watch for suspicious account activity and phishing that references their Uber relationship.",
+      "timeline": [
+        {
+          "date": "2026-10-24",
+          "event": "An unauthorised workload runs on Fireworks AI infrastructure, compromising customer data; Fireworks contains the incident the same day."
+        },
+        {
+          "date": "2026-10-09",
+          "event": "Uber is notified that attackers broke into the vendor and used stolen internal credentials to access data the provider held on Uber's behalf."
+        },
+        {
+          "date": "2026-11-13",
+          "event": "Uber begins notifying drivers and files breach notices with several US state attorneys general."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Uber révèle une fuite de données de chauffeurs après la compromission de son prestataire d'IA Fireworks AI (2026)",
+      "summary": "Uber a commencé à notifier des milliers de chauffeurs du vol de leurs données personnelles et de permis de conduire après la compromission de son prestataire d'IA Fireworks AI.",
+      "body": "Le **13 novembre 2026**, **Uber** — l'entreprise de VTC et de livraison basée à San Francisco — a commencé à notifier des milliers de chauffeurs du vol de leurs informations personnelles et de leurs données de permis de conduire, à la suite d'une intrusion chez l'un de ses prestataires technologiques. Uber a indiqué avoir été informé le 9 octobre 2026 que des attaquants avaient pénétré ce fournisseur et utilisé des identifiants internes dérobés pour accéder aux données qu'il hébergeait pour le compte d'Uber. L'entreprise a qualifié l'événement d'« incident de sécurité touchant l'un de nos prestataires tiers » et a renvoyé les questions complémentaires vers ce fournisseur.\n\n## Le prestataire tiers\n\nLe fournisseur était **Fireworks AI**, une plateforme qui donne aux développeurs accès à des modèles d'IA open source et qui disposait d'un accès à certaines données d'Uber. Fireworks a confirmé un incident de sécurité impliquant un accès non autorisé ayant touché des données clients, qu'il a attribué à un groupe motivé par l'appât du gain cherchant à revendre des jetons dérobés servant à accéder à de grands modèles de langage. Cette même compromission de Fireworks — qui s'inscrit dans une vague plus large d'attaques contre des plateformes de développement d'IA en octobre 2026 — a également exposé les données d'autres clients de Fireworks, dont Notion, dont les transcriptions de conversations avec l'IA ont été consultées.\n\n## Ce qui a été exposé\n\nUber a indiqué que les données dérobées comprenaient les informations personnelles des chauffeurs et des détails de leur permis de conduire. L'entreprise n'a pas communiqué de total à l'échelle de la société, mais les déclarations déposées auprès des États offrent un aperçu partiel : environ **2 567 personnes dans le Massachusetts**, **3 430 en Caroline du Sud** et **1 873 au Rhode Island**, auxquelles s'ajoutent des dépôts dans l'Illinois et en Californie, le chiffre global étant appelé à augmenter à mesure que d'autres notifications sont déposées.\n\n## Pourquoi c'est important\n\nIl s'agit de la deuxième fuite de données révélée par Uber en 2026, après une revendication d'extorsion visant cet été sa filiale Uber Freight. Plus largement, l'incident illustre comment la compromission d'un seul prestataire d'IA peut se propager en expositions simultanées chez nombre de ses clients en aval. Pour les chauffeurs concernés, le vol de numéros de permis de conduire fait peser un risque durable d'usurpation d'identité et de fraude ciblée ; ils devraient surveiller toute activité suspecte sur leurs comptes et se méfier des tentatives d'hameçonnage faisant référence à leur relation avec Uber.",
+      "timeline": [
+        {
+          "date": "2026-10-24",
+          "event": "Une charge de travail non autorisée s'exécute sur l'infrastructure de Fireworks AI et compromet des données clients ; Fireworks contient l'incident le jour même."
+        },
+        {
+          "date": "2026-10-09",
+          "event": "Uber est informé que des attaquants ont pénétré le prestataire et utilisé des identifiants internes dérobés pour accéder aux données hébergées pour son compte."
+        },
+        {
+          "date": "2026-11-13",
+          "event": "Uber commence à notifier les chauffeurs et dépose des déclarations de violation auprès de plusieurs procureurs généraux américains."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-11-13T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:26.873Z",
+  "updatedAt": "2026-11-30T21:01:04.880Z"
 }

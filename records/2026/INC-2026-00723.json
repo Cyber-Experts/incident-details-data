@@ -1,152 +1,105 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00723",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00723",
   "state": "published",
-  "lang": "en",
-  "title": "BigCommerce merchant stores hit via compromised Ribon apps",
-  "summary": "Ecommerce platform BigCommerce warned merchants that attackers had compromised credentials for the third-party Ribon and Ribon 1.5 apps, used them to inject malicious scripts into storefronts and accessed shopper names, emails, phone numbers and shipping addresses.",
-  "dates": {
-    "disclosed": "2026-09-21",
-    "occurred": "2026-09-13",
-    "confirmed": null,
-    "published": "2026-09-21T12:00:00.000Z",
-    "updated": "2026-11-30T21:01:01.097Z"
+  "source": {
+    "key": "cb:bigcommerce-ribon-apps-2026-09-21",
+    "hash": "f6616c658042ad22418adafdd89a31db83ae35782dd4a7151add908f8739e964"
   },
-  "claim": null,
+  "disclosedOn": "2026-09-21",
+  "occurredOn": "2026-09-13",
   "classification": {
+    "confidence": "confirmed",
     "vector": "supply-chain",
-    "impact": "unknown",
-    "motive": "unknown",
+    "responseStatus": "contained",
     "causes": [
       "ICE-403"
-    ],
-    "confidence": "confirmed",
-    "actorType": "unknown",
-    "responseStatus": "contained"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2.5,
-    "base": 2.5,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 2,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      },
-      {
-        "party": "organisations",
-        "kind": "SEC",
-        "severity": 2
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "O"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:1/OB:M/OS:2/SB:N/SS:0/H:P-PRI1+O-SEC2/AS:C/AC:O"
-  },
-  "harm": {
-    "data": "exposed",
-    "sensitivity": "credentials",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "retail",
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "supply-chain",
+    "ecommerce",
+    "third-party-app",
+    "script-injection",
+    "bigcommerce",
+    "ribon"
+  ],
+  "rated": "PB:U/PS:1/OB:M/OS:2/SB:N/SS:0/H:P-PRI1+O-SEC2",
   "victim": {
-    "id": "ORG-03456",
     "name": "BigCommerce merchants",
-    "slug": "bigcommerce-merchants",
-    "sectors": [
-      "retail",
-      "information"
-    ],
-    "naics": [
-      "44-45",
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 30.2672,
+      "lng": -97.7431,
+      "city": "Austin, Texas"
+    }
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [
+  "parties": [
     {
-      "id": "ORG-03677",
+      "role": "victim",
+      "ref": "ORG-03456",
+      "name": "BigCommerce merchants"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-03677",
       "name": "Ribon",
-      "slug": "ribon"
+      "enriched": true
     }
-  ],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2026-09-13",
-      "event": "Unauthorized access to shopper data through the compromised Ribon apps begins."
-    },
-    {
-      "date": "2026-09-17",
-      "event": "BigCommerce confirms the compromise, uninstalls the apps from affected stores and notifies merchants."
-    },
-    {
-      "date": "2026-09-21",
-      "event": "The incident is publicly reported as merchants, including Master of Malt, notify their customers."
-    }
-  ],
-  "references": [
-    "https://www.bleepingcomputer.com/news/security/bigcommerce-alerts-merchants-of-data-breach-linked-to-ribon-apps/",
-    "https://www.privacyguides.org/news/2026/09/25/data-breach-roundup-sep-18-24-2026/"
   ],
   "crosswalk": {
     "cyberbreaches": "bigcommerce-ribon-apps-2026-09-21"
   },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "references": [
+    "https://www.bleepingcomputer.com/news/security/bigcommerce-alerts-merchants-of-data-breach-linked-to-ribon-apps/",
+    "https://www.privacyguides.org/news/2026/09/25/data-breach-roundup-sep-18-24-2026/"
+  ],
+  "texts": {
+    "en": {
+      "title": "BigCommerce merchant stores hit via compromised Ribon apps",
+      "summary": "Ecommerce platform BigCommerce warned merchants that attackers had compromised credentials for the third-party Ribon and Ribon 1.5 apps, used them to inject malicious scripts into storefronts and accessed shopper names, emails, phone numbers and shipping addresses.",
+      "body": "On **21 September 2026**, it emerged that ecommerce platform **BigCommerce** had alerted multiple merchants to data breaches caused by a compromise of the third-party **Ribon** and **Ribon 1.5** applications, shopping-experience optimization tools operated by Be A Part Of, a Fastr company. Attackers obtained the credentials those apps used to connect to merchant stores and used them to **inject malicious scripts into storefronts** and access shopper data between **13 and 17 September 2026**.\n\nBigCommerce said it confirmed the compromise on **17 September**, uninstalled the applications from affected stores to cut off the attackers' access, notified the merchants directly and shared log data with the app developer's investigation. The company stressed that its own platform was not breached.\n\n## What was exposed\n\nAffected shoppers' full names, email addresses, phone numbers and shipping addresses were exposed. BigCommerce said passwords and payment card data are stored separately and were not affected. UK online spirits retailer **Master of Malt** was among the merchants that notified customers, and a law firm reported that several other retailers were sending notices; the total number of affected stores and shoppers was not disclosed.\n\n## Why it matters\n\nMarketplace apps installed on hosted ecommerce stores typically hold persistent API credentials and the ability to add scripts to checkout and product pages. A single compromised app vendor can therefore reach many independent merchants at once, in a pattern similar to earlier Magecart-style supply-chain attacks.",
+      "timeline": [
+        {
+          "date": "2026-09-13",
+          "event": "Unauthorized access to shopper data through the compromised Ribon apps begins."
+        },
+        {
+          "date": "2026-09-17",
+          "event": "BigCommerce confirms the compromise, uninstalls the apps from affected stores and notifies merchants."
+        },
+        {
+          "date": "2026-09-21",
+          "event": "The incident is publicly reported as merchants, including Master of Malt, notify their customers."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Boutiques de marchands BigCommerce touchées via les applications Ribon compromises",
+      "summary": "La plateforme de commerce en ligne BigCommerce a averti des marchands que des attaquants avaient compromis les identifiants des applications tierces Ribon et Ribon 1.5, les avaient utilisés pour injecter des scripts malveillants dans des boutiques et avaient accédé aux noms, e-mails, numéros de téléphone et adresses de livraison des acheteurs.",
+      "body": "Le **21 septembre 2026**, on a appris que la plateforme de commerce en ligne **BigCommerce** avait alerté plusieurs marchands de violations de données causées par la compromission des applications tierces **Ribon** et **Ribon 1.5**, des outils d'optimisation de l'expérience d'achat exploités par Be A Part Of, une société du groupe Fastr. Les attaquants ont obtenu les identifiants utilisés par ces applications pour se connecter aux boutiques et s'en sont servis pour **injecter des scripts malveillants dans les vitrines en ligne** et accéder aux données des acheteurs entre le **13 et le 17 septembre 2026**.\n\nBigCommerce a indiqué avoir confirmé la compromission le **17 septembre**, désinstallé les applications des boutiques concernées pour couper l'accès des attaquants, prévenu directement les marchands et partagé des journaux avec l'enquête du développeur de l'application. L'entreprise a souligné que sa propre plateforme n'avait pas été compromise.\n\n## Données exposées\n\nLes noms complets, adresses e-mail, numéros de téléphone et adresses de livraison des acheteurs concernés ont été exposés. BigCommerce a précisé que les mots de passe et les données de cartes bancaires sont stockés séparément et n'ont pas été touchés. Le détaillant britannique de spiritueux en ligne **Master of Malt** figure parmi les marchands ayant prévenu leurs clients, et un cabinet d'avocats a indiqué que plusieurs autres détaillants envoyaient des notifications ; le nombre total de boutiques et d'acheteurs concernés n'a pas été communiqué.\n\n## Pourquoi c'est important\n\nLes applications de marketplace installées sur des boutiques hébergées disposent généralement d'identifiants d'API permanents et de la capacité d'ajouter des scripts aux pages produits et de paiement. Un seul éditeur d'application compromis peut ainsi atteindre simultanément de nombreux marchands indépendants, selon un schéma comparable aux attaques de chaîne d'approvisionnement de type Magecart.",
+      "timeline": [
+        {
+          "date": "2026-09-13",
+          "event": "Début de l'accès non autorisé aux données des acheteurs via les applications Ribon compromises."
+        },
+        {
+          "date": "2026-09-17",
+          "event": "BigCommerce confirme la compromission, désinstalle les applications des boutiques concernées et prévient les marchands."
+        },
+        {
+          "date": "2026-09-21",
+          "event": "L'incident est rendu public alors que des marchands, dont Master of Malt, informent leurs clients."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-09-21T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:23.282Z",
+  "updatedAt": "2026-11-30T21:01:01.097Z"
 }

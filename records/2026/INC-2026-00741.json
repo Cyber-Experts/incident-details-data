@@ -1,142 +1,97 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00741",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00741",
   "state": "published",
-  "lang": "en",
-  "title": "Frontline Education breach exposes school district employee data",
-  "summary": "US K-12 software vendor Frontline Education began notifying school districts that a flaw in a third-party product let attackers access employee data, including Social Security numbers.",
-  "dates": {
-    "disclosed": "2026-10-01",
-    "occurred": "2026-08-14",
-    "confirmed": "2026-10-26",
-    "published": "2026-10-01T12:00:00.000Z",
-    "updated": "2026-11-30T21:01:01.813Z"
+  "source": {
+    "key": "cb:frontline-education-2026-10-01",
+    "hash": "7abd5387da5a0d24da8356ddccd98a12bc244a90d21d1c8fe77e5003229404f0"
   },
-  "claim": null,
+  "disclosedOn": "2026-10-01",
+  "occurredOn": "2026-08-14",
+  "confirmedOn": "2026-10-26",
+  "claim": {
+    "victimResponse": "confirmed",
+    "responseOn": "2026-10-26",
+    "responseSource": "https://oag.ca.gov/privacy/databreach/list",
+    "checkedOn": "2026-11-28"
+  },
   "classification": {
-    "vector": "supply-chain",
-    "impact": "unknown",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "unknown",
+    "vector": "supply-chain",
     "responseStatus": "contained"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 4.1,
-    "base": 4.1,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 3.5,
-      "organisations": 0.9,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      },
-      {
-        "party": "organisations",
-        "kind": "TRU",
-        "severity": 1
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:M/PS:3/OB:M/OS:1/SB:N/SS:0/H:P-PRI3+O-TRU1/AS:C/AC:U"
-  },
-  "harm": {
-    "data": "exposed",
-    "sensitivity": "financial",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "education",
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "data-breach",
+    "supply-chain",
+    "education",
+    "k-12",
+    "social-security-numbers",
+    "united-states"
+  ],
+  "rated": "PB:M/PS:3/OB:M/OS:1/SB:N/SS:0/H:P-PRI3+O-TRU1",
   "victim": {
-    "id": "ORG-03473",
     "name": "Frontline Education",
-    "slug": "frontline-education",
-    "sectors": [
-      "education",
-      "information"
-    ],
-    "naics": [
-      "61",
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 40.0362,
+      "lng": -75.5138,
+      "city": "Malvern, Pennsylvania"
+    }
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "parties": [
     {
-      "date": "2026-08-14",
-      "event": "Frontline Education's security team identifies a vulnerability in a third-party software product that allowed unauthorized access to part of its environment."
-    },
-    {
-      "date": "2026-10-01",
-      "event": "School districts begin receiving breach notifications; Frontline notifies affected individuals unless districts opt out by 16 October."
+      "role": "victim",
+      "ref": "ORG-03473",
+      "name": "Frontline Education"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "frontline-education-2026-10-01"
+  },
   "references": [
     "https://www.bleepingcomputer.com/news/security/frontline-education-data-breach-impacts-school-district-employees/",
     "https://www.scworld.com/brief/frontline-education-data-breach-exposes-employee-social-security-numbers",
     "https://oag.ca.gov/privacy/databreach/list",
     "https://data.wa.gov/Consumer-Protection/Data-Breach-Notifications-Affecting-Washington-Res/sb4j-ca4h"
   ],
-  "crosswalk": {
-    "cyberbreaches": "frontline-education-2026-10-01"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Frontline Education breach exposes school district employee data",
+      "summary": "US K-12 software vendor Frontline Education began notifying school districts that a flaw in a third-party product let attackers access employee data, including Social Security numbers.",
+      "body": "On **1 October 2026**, **Frontline Education** — a Malvern, Pennsylvania edtech vendor that provides administration and human-capital software to more than 7,500 K-12 school districts — began notifying its customers of a data breach that exposed personal information belonging to school district employees. The notifications, sent from a CyberScout-managed address, told districts that a third party had gained unauthorized access to part of Frontline's environment.\n\nThe company said its security team **identified the underlying vulnerability on 14 August 2026** in a **third-party software product** it uses, which allowed the intrusion. Frontline has not disclosed which third-party application was involved, when attackers first gained access, or how many districts and individuals were ultimately affected — though at least one district reported roughly **1,210 impacted employees**, suggesting the aggregate figure across thousands of client districts could be substantially larger.\n\n## What was exposed\n\nThe compromised employee information includes **Social Security numbers, email addresses and physical addresses**. Because the breach stemmed from a flaw in software Frontline relies on rather than a direct compromise of its own applications, it fits the pattern of a **supply-chain** incident — the same class of exposure that has repeatedly turned a single vendor weakness into breaches rippling across its customer base. With Social Security numbers in the mix, affected school staff face an elevated risk of identity theft and tax fraud, and districts must weigh notification obligations under a patchwork of state breach-disclosure laws.\n\nThe incident underscores how deeply K-12 districts depend on a handful of specialised education-technology vendors, whose central systems aggregate sensitive data on staff and students alike. A weakness anywhere in that software supply chain can expose records across thousands of districts at once, making edtech platforms an increasingly attractive target.\n\n## Response\n\nFrontline said it investigated with the help of an independent cybersecurity firm, remediated the vulnerability, contacted law enforcement and reinforced its security controls. The company is offering affected adults **two years of complimentary credit monitoring and identity-theft protection through TransUnion**, and is providing cyber-monitoring services for affected minors. Districts were given until **16 October** to opt out of having Frontline handle individual notifications directly.",
+      "timeline": [
+        {
+          "date": "2026-08-14",
+          "event": "Frontline Education's security team identifies a vulnerability in a third-party software product that allowed unauthorized access to part of its environment."
+        },
+        {
+          "date": "2026-10-01",
+          "event": "School districts begin receiving breach notifications; Frontline notifies affected individuals unless districts opt out by 16 October."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Une fuite chez Frontline Education expose des données d'employés de districts scolaires",
+      "summary": "L'éditeur américain de logiciels K-12 Frontline Education a prévenu des districts scolaires qu'une faille logicielle tierce avait exposé des données d'employés, dont des numéros de sécurité sociale.",
+      "body": "Le **1er octobre 2026**, **Frontline Education** — un éditeur de logiciels éducatifs établi à Malvern, en Pennsylvanie, qui fournit des solutions d'administration et de gestion des ressources humaines à plus de 7 500 districts scolaires K-12 — a commencé à notifier ses clients d'une fuite de données ayant exposé des informations personnelles appartenant à des employés de districts scolaires. Les notifications, envoyées depuis une adresse gérée par CyberScout, indiquaient aux districts qu'un tiers avait obtenu un accès non autorisé à une partie de l'environnement de Frontline.\n\nL'entreprise a indiqué que son équipe de sécurité avait **identifié la vulnérabilité sous-jacente le 14 août 2026** dans un **logiciel tiers** qu'elle utilise, ce qui a permis l'intrusion. Frontline n'a pas précisé quelle application tierce était en cause, à quel moment les attaquants ont obtenu l'accès pour la première fois, ni combien de districts et de personnes ont finalement été touchés — même si au moins un district a fait état d'environ **1 210 employés concernés**, ce qui laisse penser que le total cumulé sur des milliers de districts clients pourrait être bien plus élevé.\n\n## Données exposées\n\nLes informations compromises des employés comprennent les **numéros de sécurité sociale, les adresses e-mail et les adresses postales**. Comme la fuite découle d'une faille dans un logiciel dont dépend Frontline plutôt que d'une compromission directe de ses propres applications, elle correspond au schéma d'un incident de **chaîne d'approvisionnement** — la même catégorie d'exposition qui a maintes fois transformé une seule faiblesse chez un fournisseur en violations se répercutant sur l'ensemble de sa clientèle.\n\n## Réponse\n\nFrontline a déclaré avoir enquêté avec l'aide d'une société de cybersécurité indépendante, corrigé la vulnérabilité, contacté les forces de l'ordre et renforcé ses contrôles de sécurité. L'entreprise offre aux adultes concernés **deux ans de surveillance gratuite du crédit et de protection contre l'usurpation d'identité via TransUnion**, et fournit des services de cybersurveillance pour les mineurs touchés. Les districts avaient jusqu'au **16 octobre** pour refuser que Frontline prenne en charge directement les notifications individuelles.",
+      "timeline": [
+        {
+          "date": "2026-08-14",
+          "event": "L'équipe de sécurité de Frontline Education identifie une vulnérabilité dans un logiciel tiers ayant permis un accès non autorisé à une partie de son environnement."
+        },
+        {
+          "date": "2026-10-01",
+          "event": "Les districts scolaires commencent à recevoir les notifications de violation ; Frontline notifie les personnes concernées sauf si les districts s'y opposent avant le 16 octobre."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-10-01T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:24.044Z",
+  "updatedAt": "2026-11-30T21:01:01.813Z"
 }

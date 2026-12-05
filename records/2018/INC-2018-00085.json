@@ -1,145 +1,108 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2018-00085",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2018-00085",
   "state": "published",
-  "lang": "en",
-  "title": "Quora data breach",
-  "summary": "The question-and-answer platform Quora disclosed that an unauthorized third party had accessed the data of approximately 100 million users, including names, email addresses, salted-and-hashed passwords, and imported contact and demographic data.",
-  "dates": {
-    "disclosed": "2018-12-03",
-    "occurred": "2018-11-30",
-    "confirmed": null,
-    "published": "2018-12-03T12:00:00.000Z",
-    "updated": "2026-11-30T20:58:57.200Z"
+  "source": {
+    "key": "cb:quora-2018",
+    "hash": "781ef00d989074b8bcbc5f65bb994682192260828221aa392626875d73cb0030"
   },
-  "claim": null,
+  "disclosedOn": "2018-12-03",
+  "occurredOn": "2018-11-30",
   "classification": {
-    "vector": "unknown",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "unknown",
+    "impact": "data-theft",
     "responseStatus": "contained"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 4.8,
-    "base": 4.8,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 4.5,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 2
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:X/PS:2/OB:L/OS:U/SB:N/SS:0/H:P-PRI2/AS:C/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "credentials",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00492",
-    "name": "Quora",
-    "slug": "quora",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "data-breach",
+    "quora",
+    "credential-exposure",
+    "password-hash",
+    "q-and-a-platform"
+  ],
+  "figures": {
     "recordsAffected": 100000000,
-    "peopleAffected": 100000000,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "peopleAffected": 100000000
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:X/PS:2/OB:L/OS:U/SB:N/SS:0/H:P-PRI2",
+  "victim": {
+    "name": "Quora",
+    "hq": {
+      "lat": 37.4419,
+      "lng": -122.143,
+      "city": "Mountain View, California"
+    }
+  },
+  "parties": [
     {
-      "date": "2018-11-30",
-      "event": "Quora discovers that data held by the company had been accessed by an unauthorized third party."
-    },
-    {
-      "date": "2018-12-03",
-      "event": "CEO Adam D'Angelo publicly discloses the breach, estimating roughly 100 million users affected."
-    },
-    {
-      "date": "2018-12-03",
-      "event": "Quora logs out all affected users, invalidates passwords where applicable, and revokes access tokens from linked networks."
-    },
-    {
-      "date": "2018-12-04",
-      "event": "Quora begins notifying affected users by email and retains a digital-forensics firm to investigate."
+      "role": "victim",
+      "ref": "ORG-00492",
+      "name": "Quora"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "quora-2018"
+  },
   "references": [
     "https://www.helpnetsecurity.com/2018/12/04/quora-data-breach/",
     "https://www.washingtonpost.com/business/2018/12/04/quora-discloses-data-breach-affecting-million-users/",
     "https://www.cbsnews.com/news/quora-data-breach-exposes-100-million-users-personal-info-2018-12-04/",
     "https://www.npr.org/2018/12/04/673144745/100-million-quora-users-affected-by-malicious-data-breach"
   ],
-  "crosswalk": {
-    "cyberbreaches": "quora-2018"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Quora data breach",
+      "summary": "The question-and-answer platform Quora disclosed that an unauthorized third party had accessed the data of approximately 100 million users, including names, email addresses, salted-and-hashed passwords, and imported contact and demographic data.",
+      "body": "On **3 December 2018**, the question-and-answer platform **Quora** disclosed that an unauthorized third party had gained access to its systems and compromised data belonging to approximately **100 million users**. The breach, discovered three days earlier, was one of the larger consumer-data incidents of the year.\n\n## What happened\n\nQuora detected the intrusion on **30 November 2018**, when it discovered that \"some user data was compromised by a third party who gained unauthorized access to one of our systems,\" in the words of CEO **Adam D'Angelo**. The company did not publicly detail the exact attack vector but characterized the access as malicious.\n\nUpon discovery, Quora launched an investigation with the help of a leading digital-forensics firm, notified law enforcement, and began the process of notifying affected users. As a precaution, the company **logged out all potentially affected users** and **invalidated passwords** for accounts that used password authentication.\n\n## What was exposed\n\nThe compromised data fell into three categories:\n\n- **Account information** — names, email addresses, passwords (hashed with a per-user salt), and data imported from linked networks where users had authorized it, such as contacts, demographic information, and interests.\n- **Public content and actions** — questions, answers, comments, and upvotes already visible on the platform.\n- **Non-public content and actions** — answer requests, downvotes, and direct messages (a feature used by a limited number of users).\n\nCrucially, **anonymously posted questions and answers were not affected**, because Quora does not store the identities of users who post anonymous content. The company also noted it does not collect sensitive financial data such as credit-card or Social Security numbers, reducing the direct identity-theft risk.\n\n## Impact\n\n- Approximately **100 million users** had account data exposed.\n- Because passwords were **salted and hashed**, the immediate credential-cracking risk was lower than in plaintext breaches — but reused passwords remained a concern, and Quora urged users to change credentials on any other site where they had reused them.\n- Quora invalidated access tokens for linked third-party accounts (such as Google and Facebook logins) as a containment measure.\n\n## Why it matters\n\nThe Quora breach is a textbook example of **proportionate breach response**: rapid disclosure within days of discovery, mass session invalidation, transparent categorization of what data was and was not affected, and clear guidance on password reuse. Its salted-and-hashed password storage meaningfully limited downstream harm — a contrast to contemporary breaches that exposed plaintext or weakly hashed credentials. The incident reinforced that even platforms holding \"non-sensitive\" data (no payment or government identifiers) remain attractive targets, since reused credentials and linked-account tokens carry value across the wider web.",
+      "timeline": [
+        {
+          "date": "2018-11-30",
+          "event": "Quora discovers that data held by the company had been accessed by an unauthorized third party."
+        },
+        {
+          "date": "2018-12-03",
+          "event": "CEO Adam D'Angelo publicly discloses the breach, estimating roughly 100 million users affected."
+        },
+        {
+          "date": "2018-12-03",
+          "event": "Quora logs out all affected users, invalidates passwords where applicable, and revokes access tokens from linked networks."
+        },
+        {
+          "date": "2018-12-04",
+          "event": "Quora begins notifying affected users by email and retains a digital-forensics firm to investigate."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Violation de données Quora",
+      "summary": "La plateforme de questions-réponses Quora a révélé qu'un tiers non autorisé avait accédé aux données d'environ 100 millions d'utilisateurs, dont les noms, adresses e-mail, mots de passe salés et hachés, ainsi que des contacts et données démographiques importés.",
+      "body": "Le **3 décembre 2018**, la plateforme de questions-réponses **Quora** a révélé qu'un tiers non autorisé avait accédé à ses systèmes et compromis les données d'environ **100 millions d'utilisateurs**. Cette violation, découverte trois jours plus tôt, a constitué l'un des incidents de données grand public les plus importants de l'année.\n\n## Ce qui s'est passé\n\nQuora a détecté l'intrusion le **30 novembre 2018**, lorsqu'elle a découvert que « certaines données d'utilisateurs avaient été compromises par un tiers ayant obtenu un accès non autorisé à l'un de nos systèmes », selon les termes du PDG **Adam D'Angelo**. L'entreprise n'a pas détaillé publiquement le vecteur d'attaque exact mais a qualifié cet accès de malveillant.\n\nDès la découverte, Quora a lancé une enquête avec l'aide d'une grande société d'investigation numérique, a alerté les forces de l'ordre et a entamé la notification des utilisateurs concernés. Par précaution, l'entreprise a **déconnecté tous les utilisateurs potentiellement concernés** et **invalidé les mots de passe** des comptes utilisant une authentification par mot de passe.\n\n## Ce qui a été exposé\n\nLes données compromises se répartissaient en trois catégories :\n\n- **Informations de compte** — noms, adresses e-mail, mots de passe (hachés avec un sel propre à chaque utilisateur) et données importées depuis des réseaux liés lorsque les utilisateurs l'avaient autorisé, telles que contacts, informations démographiques et centres d'intérêt.\n- **Contenus et actions publics** — questions, réponses, commentaires et votes positifs déjà visibles sur la plateforme.\n- **Contenus et actions non publics** — demandes de réponses, votes négatifs et messages directs (une fonctionnalité utilisée par un nombre limité d'utilisateurs).\n\nÉlément crucial, les **questions et réponses publiées de manière anonyme n'ont pas été affectées**, car Quora ne conserve pas l'identité des utilisateurs qui publient du contenu anonyme. L'entreprise a également précisé qu'elle ne collecte pas de données financières sensibles telles que les numéros de carte bancaire ou de sécurité sociale, réduisant ainsi le risque direct d'usurpation d'identité.\n\n## Impact\n\n- Environ **100 millions d'utilisateurs** ont vu leurs données de compte exposées.\n- Les mots de passe étant **salés et hachés**, le risque immédiat de craquage des identifiants était plus faible que dans les violations en clair — mais la réutilisation des mots de passe restait préoccupante, et Quora a invité les utilisateurs à changer leurs identifiants sur tout autre site où ils les avaient réutilisés.\n- Quora a invalidé les jetons d'accès des comptes tiers liés (comme les connexions Google et Facebook) à titre de mesure de confinement.\n\n## Pourquoi c'est important\n\nLa violation Quora est un exemple type de **réponse proportionnée à un incident** : divulgation rapide quelques jours après la découverte, invalidation massive des sessions, catégorisation transparente des données affectées ou non, et conseils clairs sur la réutilisation des mots de passe. Son stockage des mots de passe salés et hachés a sensiblement limité les dommages en aval — contrairement aux violations contemporaines ayant exposé des identifiants en clair ou faiblement hachés. L'incident a rappelé que même les plateformes détenant des données « non sensibles » (sans identifiants de paiement ou gouvernementaux) demeurent des cibles attrayantes, puisque les identifiants réutilisés et les jetons de comptes liés conservent de la valeur sur l'ensemble du web.",
+      "timeline": [
+        {
+          "date": "2018-11-30",
+          "event": "Quora découvre que des données détenues par l'entreprise ont été consultées par un tiers non autorisé."
+        },
+        {
+          "date": "2018-12-03",
+          "event": "Le PDG Adam D'Angelo révèle publiquement la violation, estimant qu'environ 100 millions d'utilisateurs sont concernés."
+        },
+        {
+          "date": "2018-12-03",
+          "event": "Quora déconnecte tous les utilisateurs concernés, invalide les mots de passe le cas échéant et révoque les jetons d'accès des réseaux liés."
+        },
+        {
+          "date": "2018-12-04",
+          "event": "Quora commence à notifier les utilisateurs concernés par e-mail et mandate une société d'investigation numérique pour enquêter."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2018-12-03T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:00.277Z",
+  "updatedAt": "2026-11-30T20:58:57.200Z"
 }

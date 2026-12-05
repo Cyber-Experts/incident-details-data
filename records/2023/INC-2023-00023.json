@@ -1,137 +1,73 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2023-00023",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2023-00023",
   "state": "published",
-  "lang": "en",
-  "title": "3CX supply-chain attack (DPRK)",
-  "summary": "North Korea-linked actors trojanized the 3CXDesktopApp softphone client, distributing the SmoothOperator malware through a legitimately-signed update to a customer base of over 600,000 organizations — the first documented cascading software supply-chain compromise, itself enabled by a prior breach of trading software X_TRADER.",
-  "dates": {
-    "disclosed": "2023-03-29",
-    "occurred": "2022-01-01",
-    "confirmed": null,
-    "published": "2023-03-29T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:14.129Z"
+  "source": {
+    "key": "cb:3cx-2023",
+    "hash": "f62703acfc830e9119cd66b8bcd847d0458b2ee8c97ee97468af84e755aa4a1c"
   },
-  "claim": null,
+  "disclosedOn": "2023-03-29",
+  "occurredOn": "2022-01-01",
   "classification": {
-    "vector": "supply-chain",
-    "impact": "unknown",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "unknown",
+    "vector": "supply-chain",
     "responseStatus": "resolved"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2,
-    "base": 2,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 2,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 1
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:X/OS:1/SB:N/SS:0/H:O-FUN1/AS:C/AC:U"
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "supply-chain",
+    "lazarus",
+    "north-korea",
+    "smoothoperator",
+    "softphone",
+    "code-signing"
+  ],
+  "figures": {
+    "peopleAffected": 600000
   },
-  "harm": {
-    "data": "exposed",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "rated": "PB:U/PS:U/OB:X/OS:1/SB:N/SS:0/H:O-FUN1",
   "victim": {
-    "id": "ORG-00945",
     "name": "3CX",
-    "slug": "3cx",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 25.7907,
+      "lng": -80.13,
+      "city": "Manalapan, Florida"
+    }
   },
-  "actors": [
+  "actorNames": [
+    "Lazarus Group",
+    "UNC4736"
+  ],
+  "parties": [
     {
-      "id": "ACT-00022",
-      "name": "Lazarus Group",
-      "slug": "lazarus-group",
-      "aliases": [
-        "APT38",
-        "Hidden Cobra",
-        "Zinc",
-        "TraderTraitor",
-        "Stardust Chollima"
-      ],
-      "externalIds": {
-        "mitre": "G0082"
-      }
+      "role": "victim",
+      "ref": "ORG-00945",
+      "name": "3CX"
     },
     {
-      "id": "ACT-01136",
-      "name": "UNC4736",
-      "slug": "unc4736",
-      "externalIds": {
-        "misp": "afe5526e-e5e4-4b05-bc69-2bfb6785fc7e",
-        "mitre": "G1049",
-        "malpedia": "UNC4736"
-      }
-    }
-  ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [
+      "role": "actor",
+      "ref": "ACT-00022",
+      "name": "Lazarus Group"
+    },
     {
-      "name": "smoothoperator",
-      "slug": "smoothoperator"
+      "role": "actor",
+      "ref": "ACT-01136",
+      "name": "UNC4736"
+    },
+    {
+      "role": "campaign",
+      "ref": "campaign/smoothoperator",
+      "name": "smoothoperator"
     }
   ],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": 600000,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [
-    "CVE-2023-29059"
+  "cves": [
+    {
+      "id": "CVE-2023-29059"
+    }
   ],
   "techniques": [
     "T1027",
@@ -157,56 +93,89 @@
     "T1620",
     "T1678"
   ],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2022",
-      "event": "A 3CX employee installs the trojanized X_TRADER application (from Trading Technologies) on a personal computer; it deploys the VEILEDSIGNAL backdoor, giving UNC4736 a foothold and the employee's credentials."
-    },
-    {
-      "date": "2023-03-03",
-      "event": "A trojanized 3CXDesktopApp sample is digitally signed with a legitimate 3CX certificate issued by Sectigo — three weeks before public discovery."
-    },
-    {
-      "date": "2023-03-22",
-      "event": "SentinelOne observes a surge in behavioral detections of trojanized 3CXDesktopApp installers, later dubbed 'SmoothOperator'."
-    },
-    {
-      "date": "2023-03-29",
-      "event": "CrowdStrike Falcon OverWatch reports malicious activity from the legitimately-signed 3CXDesktopApp binary; 3CX confirms the compromise and the incident becomes public."
-    },
-    {
-      "date": "2023-03-30",
-      "event": "CISA publishes an alert on the supply-chain attack against 3CXDesktopApp; 3CX urges customers to uninstall the desktop app and use the PWA client."
-    },
-    {
-      "date": "2023-04-11",
-      "event": "3CX publishes Mandiant's interim findings attributing the intrusion to UNC4736, a cluster linked to North Korea's Lazarus Group."
-    },
-    {
-      "date": "2023-04-20",
-      "event": "Mandiant identifies the initial vector as a prior supply-chain compromise of Trading Technologies' X_TRADER software — the first publicly documented cascading software supply-chain attack."
-    }
-  ],
+  "crosswalk": {
+    "mitre-attack": "C0057",
+    "cyberbreaches": "3cx-2023"
+  },
   "references": [
     "https://www.cisa.gov/news-events/alerts/2023/03/30/supply-chain-attack-against-3cxdesktopapp",
     "https://www.bleepingcomputer.com/news/security/hackers-compromise-3cx-desktop-app-in-a-supply-chain-attack/",
     "https://www.3cx.com/blog/news/mandiant-security-update2/",
     "https://www.bleepingcomputer.com/news/security/3cx-hack-caused-by-trading-software-supply-chain-attack/"
   ],
-  "crosswalk": {
-    "mitre-attack": "C0057",
-    "cyberbreaches": "3cx-2023"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "3CX supply-chain attack (DPRK)",
+      "summary": "North Korea-linked actors trojanized the 3CXDesktopApp softphone client, distributing the SmoothOperator malware through a legitimately-signed update to a customer base of over 600,000 organizations — the first documented cascading software supply-chain compromise, itself enabled by a prior breach of trading software X_TRADER.",
+      "body": "On **29 March 2023**, security vendors CrowdStrike and SentinelOne disclosed that the **3CXDesktopApp** — a softphone client from the VoIP vendor **3CX**, used by a customer base the company puts at over **600,000 organizations** — had been **trojanized at the source** and was distributing malware through a **legitimately code-signed update**. The campaign, dubbed **SmoothOperator**, was attributed to **North Korea's Lazarus Group** and became the first publicly documented **cascading software supply-chain compromise**.\n\n## What happened\n\nAttackers compromised 3CX's build environment and embedded malicious code in the Windows and macOS versions of the 3CXDesktopApp. Because the trojanized installers were **signed with 3CX's own legitimate certificate** (issued by Sectigo, timestamped by DigiCert), they passed normal trust checks. Affected Windows versions included **18.12.407 and 18.12.416**; several macOS builds (18.11.1213, 18.12.402, 18.12.407, 18.12.416) were also infected.\n\nWhen run, the malware unpacked a multi-stage chain: it beaconed to attacker infrastructure, downloaded **ICO files hosting base64-encoded payloads from GitHub**, and ultimately delivered an **information-stealing DLL**. In a smaller number of cases, Kaspersky observed a second-stage backdoor named **Gopuram** deployed onto victims, with a notable concentration among **cryptocurrency firms** — consistent with Lazarus's financial-theft mandate.\n\n## The cascading supply chain\n\nIn April 2023, **Mandiant** — engaged by 3CX — traced the **initial intrusion vector** to a separate supply-chain compromise. In 2022, a 3CX employee had installed a trojanized copy of **X_TRADER**, a futures-trading application from **Trading Technologies**, on a personal computer. That installer carried the **VEILEDSIGNAL** backdoor, which gave the threat actor — tracked as **UNC4736** — access to the employee's machine and credentials. The attacker then pivoted into 3CX's corporate network via VPN, moved laterally, and reached **both the Windows and macOS build environments**.\n\nThis made 3CX the **first publicly documented \"cascading\" software supply-chain attack**: one trojanized software product (X_TRADER) used to compromise the build pipeline of a second software product (3CXDesktopApp), which in turn was distributed to 3CX's downstream customers.\n\n## Impact\n\n- 3CX's softphone client is used across a customer base the company cites at **over 600,000 organizations**, with millions of daily users — the potential blast radius of the trojanized update.\n- The number of organizations that received second-stage payloads was far smaller and skewed toward **cryptocurrency and financial-trading firms**.\n- 3CX urged customers to uninstall the desktop app, switch to the browser-based **PWA client**, and rebuild affected systems; it rebuilt its software pipeline and engaged Mandiant for remediation.\n- **CVE-2023-29059** was assigned to the embedded malicious code (CWE-506).\n\n## Attribution\n\nMandiant attributed the intrusion to **UNC4736**, a cluster with strong overlaps to **North Korea's Lazarus Group** (a.k.a. Hidden Cobra), itself associated with the DPRK Reconnaissance General Bureau and the **Operation AppleJeus** cryptocurrency-theft campaigns. The targeting of crypto firms and the use of trading-software lures are consistent with Lazarus's long-running financial-theft operations on behalf of the North Korean state.\n\n## Why it matters\n\n3CX crystallized the threat of **build-system compromise and abused code-signing**: defenders' trust in a vendor's signature became the attack vector. It also introduced the **cascading** supply-chain pattern — a compromise propagating from one software supplier to another and then to end customers — which collapses the assumption that vetting your direct vendor is sufficient. The incident accelerated industry adoption of **software bills of materials (SBOMs)**, build-pipeline integrity controls, and reproducible-build practices, and it reinforced that **even signed, trusted updates require behavioral monitoring** at the endpoint.",
+      "timeline": [
+        {
+          "date": "2022",
+          "event": "A 3CX employee installs the trojanized X_TRADER application (from Trading Technologies) on a personal computer; it deploys the VEILEDSIGNAL backdoor, giving UNC4736 a foothold and the employee's credentials."
+        },
+        {
+          "date": "2023-03-03",
+          "event": "A trojanized 3CXDesktopApp sample is digitally signed with a legitimate 3CX certificate issued by Sectigo — three weeks before public discovery."
+        },
+        {
+          "date": "2023-03-22",
+          "event": "SentinelOne observes a surge in behavioral detections of trojanized 3CXDesktopApp installers, later dubbed 'SmoothOperator'."
+        },
+        {
+          "date": "2023-03-29",
+          "event": "CrowdStrike Falcon OverWatch reports malicious activity from the legitimately-signed 3CXDesktopApp binary; 3CX confirms the compromise and the incident becomes public."
+        },
+        {
+          "date": "2023-03-30",
+          "event": "CISA publishes an alert on the supply-chain attack against 3CXDesktopApp; 3CX urges customers to uninstall the desktop app and use the PWA client."
+        },
+        {
+          "date": "2023-04-11",
+          "event": "3CX publishes Mandiant's interim findings attributing the intrusion to UNC4736, a cluster linked to North Korea's Lazarus Group."
+        },
+        {
+          "date": "2023-04-20",
+          "event": "Mandiant identifies the initial vector as a prior supply-chain compromise of Trading Technologies' X_TRADER software — the first publicly documented cascading software supply-chain attack."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Attaque de la chaîne d'approvisionnement 3CX (RPDC)",
+      "summary": "Des acteurs liés à la Corée du Nord ont trojanisé le client softphone 3CXDesktopApp, diffusant le maliciel SmoothOperator via une mise à jour signée légitimement à une base de plus de 600 000 organisations clientes — la première compromission en cascade documentée de la chaîne d'approvisionnement logicielle, elle-même rendue possible par une compromission antérieure du logiciel de trading X_TRADER.",
+      "body": "Le **29 mars 2023**, les éditeurs de sécurité CrowdStrike et SentinelOne ont révélé que le **3CXDesktopApp** — un client softphone de l'éditeur VoIP **3CX**, utilisé par une base de clients que l'entreprise évalue à plus de **600 000 organisations** — avait été **trojanisé à la source** et diffusait du maliciel via une **mise à jour signée légitimement**. La campagne, baptisée **SmoothOperator**, a été attribuée au **groupe Lazarus nord-coréen** et est devenue la première **compromission en cascade de la chaîne d'approvisionnement logicielle** documentée publiquement.\n\n## Ce qui s'est passé\n\nLes attaquants ont compromis l'environnement de build de 3CX et intégré du code malveillant dans les versions Windows et macOS de 3CXDesktopApp. Comme les installateurs trojanisés étaient **signés avec le propre certificat légitime de 3CX** (émis par Sectigo, horodaté par DigiCert), ils passaient les contrôles de confiance habituels. Les versions Windows affectées incluaient les **18.12.407 et 18.12.416** ; plusieurs builds macOS (18.11.1213, 18.12.402, 18.12.407, 18.12.416) étaient également infectés.\n\nÀ l'exécution, le maliciel déployait une chaîne en plusieurs étapes : il émettait des balises vers l'infrastructure des attaquants, téléchargeait des **fichiers ICO hébergeant des charges utiles encodées en base64 depuis GitHub**, puis livrait finalement une **DLL de vol d'informations**. Dans un nombre plus restreint de cas, Kaspersky a observé une porte dérobée de deuxième étape nommée **Gopuram** déployée sur des victimes, avec une concentration notable parmi les **entreprises de cryptomonnaie** — conforme au mandat de vol financier de Lazarus.\n\n## La chaîne d'approvisionnement en cascade\n\nEn avril 2023, **Mandiant** — mandaté par 3CX — a retracé le **vecteur d'intrusion initial** jusqu'à une compromission distincte de la chaîne d'approvisionnement. En 2022, un employé de 3CX avait installé une copie trojanisée de **X_TRADER**, une application de trading de contrats à terme de **Trading Technologies**, sur un ordinateur personnel. Cet installateur portait la porte dérobée **VEILEDSIGNAL**, qui a donné à l'acteur malveillant — suivi sous le nom d'**UNC4736** — l'accès à la machine et aux identifiants de l'employé. L'attaquant a ensuite pivoté vers le réseau d'entreprise de 3CX via VPN, s'est déplacé latéralement et a atteint **les environnements de build Windows et macOS**.\n\n3CX est ainsi devenue la **première attaque « en cascade » de la chaîne d'approvisionnement logicielle documentée publiquement** : un produit logiciel trojanisé (X_TRADER) utilisé pour compromettre le pipeline de build d'un second produit logiciel (3CXDesktopApp), lui-même distribué aux clients en aval de 3CX.\n\n## Impact\n\n- Le client softphone de 3CX est utilisé par une base de clients que l'entreprise évalue à **plus de 600 000 organisations**, avec des millions d'utilisateurs quotidiens — le rayon d'impact potentiel de la mise à jour trojanisée.\n- Le nombre d'organisations ayant reçu des charges utiles de deuxième étape était bien plus faible et orienté vers les **entreprises de cryptomonnaie et de trading financier**.\n- 3CX a exhorté les clients à désinstaller l'application de bureau, à basculer vers le **client PWA** basé sur le navigateur et à reconstruire les systèmes affectés ; elle a reconstruit son pipeline logiciel et mandaté Mandiant pour la remédiation.\n- **CVE-2023-29059** a été attribuée au code malveillant intégré (CWE-506).\n\n## Attribution\n\nMandiant a attribué l'intrusion à **UNC4736**, un cluster présentant de fortes corrélations avec le **groupe Lazarus nord-coréen** (alias Hidden Cobra), lui-même associé au Bureau général de reconnaissance de la RPDC et aux campagnes de vol de cryptomonnaie **Operation AppleJeus**. Le ciblage des entreprises crypto et l'usage de leurres de logiciels de trading sont conformes aux opérations de vol financier de longue date de Lazarus pour le compte de l'État nord-coréen.\n\n## Pourquoi c'est important\n\n3CX a cristallisé la menace de la **compromission des systèmes de build et de l'abus de la signature de code** : la confiance des défenseurs dans la signature d'un éditeur est devenue le vecteur d'attaque. L'incident a aussi introduit le schéma de chaîne d'approvisionnement **en cascade** — une compromission se propageant d'un fournisseur logiciel à un autre, puis aux clients finaux — qui invalide l'hypothèse selon laquelle vérifier son fournisseur direct suffit. L'incident a accéléré l'adoption par l'industrie des **nomenclatures logicielles (SBOM)**, des contrôles d'intégrité des pipelines de build et des pratiques de builds reproductibles, et a confirmé que **même les mises à jour signées et de confiance nécessitent une surveillance comportementale** au niveau du terminal.",
+      "timeline": [
+        {
+          "date": "2022",
+          "event": "Un employé de 3CX installe l'application X_TRADER trojanisée (de Trading Technologies) sur un ordinateur personnel ; elle déploie la porte dérobée VEILEDSIGNAL, donnant à UNC4736 un point d'ancrage et les identifiants de l'employé."
+        },
+        {
+          "date": "2023-03-03",
+          "event": "Un échantillon trojanisé de 3CXDesktopApp est signé numériquement avec un certificat 3CX légitime émis par Sectigo — trois semaines avant la découverte publique."
+        },
+        {
+          "date": "2023-03-22",
+          "event": "SentinelOne observe une hausse des détections comportementales d'installateurs trojanisés de 3CXDesktopApp, plus tard baptisés « SmoothOperator »."
+        },
+        {
+          "date": "2023-03-29",
+          "event": "CrowdStrike Falcon OverWatch signale une activité malveillante provenant du binaire 3CXDesktopApp signé légitimement ; 3CX confirme la compromission et l'incident devient public."
+        },
+        {
+          "date": "2023-03-30",
+          "event": "La CISA publie une alerte sur l'attaque de la chaîne d'approvisionnement visant 3CXDesktopApp ; 3CX exhorte les clients à désinstaller l'application de bureau et à utiliser le client PWA."
+        },
+        {
+          "date": "2023-04-11",
+          "event": "3CX publie les conclusions intermédiaires de Mandiant attribuant l'intrusion à UNC4736, un cluster lié au groupe Lazarus nord-coréen."
+        },
+        {
+          "date": "2023-04-20",
+          "event": "Mandiant identifie le vecteur initial comme une compromission antérieure de la chaîne d'approvisionnement du logiciel X_TRADER de Trading Technologies — la première attaque en cascade de la chaîne d'approvisionnement logicielle documentée publiquement."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2023-03-29T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:10.752Z",
+  "updatedAt": "2026-11-30T20:59:14.129Z"
 }

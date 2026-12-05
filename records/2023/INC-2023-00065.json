@@ -1,161 +1,149 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2023-00065",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2023-00065",
   "state": "published",
-  "lang": "en",
-  "title": "23andMe credential-stuffing breach",
-  "summary": "Attackers used credentials reused from prior breaches to access 23andMe accounts, then leveraged the 'DNA Relatives' feature to scrape ancestry and genetic profile data on 6.9 million users from compromised relatives' connections.",
-  "dates": {
-    "disclosed": "2023-10-06",
-    "occurred": "2023-10-01",
-    "confirmed": null,
-    "published": "2023-10-06T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:15.895Z"
+  "source": {
+    "key": "cb:23andme-2023",
+    "hash": "3a8a85fa831522df7049c69089aa3cabe265c879a0d2ec7a9f0ba5e88e5f705a"
   },
-  "claim": null,
+  "disclosedOn": "2023-10-06",
+  "occurredOn": "2023-10-01",
   "classification": {
-    "vector": "credential-abuse",
-    "impact": "unknown",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "criminal",
-    "responseStatus": "resolved"
+    "vector": "credential-abuse",
+    "responseStatus": "resolved",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 0.6,
-    "base": 0.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U",
-      "CO": "7"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:L/OS:U/SB:U/SS:U/AS:C/AC:U/CO:7"
-  },
-  "harm": {
-    "data": null,
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00987",
-    "name": "23andMe Holding Co.",
-    "slug": "23andme-holding-co",
-    "sectors": [
-      "healthcare",
-      "information"
-    ],
-    "naics": [
-      "62",
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-01311",
-      "name": "Golem",
-      "slug": "golem"
-    }
+  "sectors": [
+    "healthcare",
+    "information"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "data-breach",
+    "credential-stuffing",
+    "23andme",
+    "dna",
+    "genetic-data"
+  ],
+  "figures": {
     "recordsAffected": 6900000,
     "peopleAffected": 6900000,
-    "countBasis": "stated",
-    "lossUsd": 50000000,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "lossUsd": 50000000
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "victim": {
+    "name": "23andMe Holding Co.",
+    "hq": {
+      "lat": 37.4419,
+      "lng": -122.143,
+      "city": "Sunnyvale, California"
+    }
+  },
+  "actorNames": [
+    "Golem"
+  ],
+  "parties": [
     {
-      "date": "2023-04 (a",
-      "event": "Attackers begin testing credential pairs from prior breaches against 23andMe accounts. Approximately 14,000 accounts are directly compromised over the following months."
+      "role": "victim",
+      "ref": "ORG-00987",
+      "name": "23andMe Holding Co."
     },
     {
-      "date": "2023-08 (a",
-      "event": "Attackers begin systematically scraping ancestry profile data via the 'DNA Relatives' feature — which allows users to view profile information for genetic matches. Each compromised account exposes information about dozens to thousands of relatives' profiles."
-    },
-    {
-      "date": "2023-10-01",
-      "event": "User-forum persona 'Golem' offers a sample of '~1 million Ashkenazi Jewish 23andMe profiles' for sale, then expands to 'all 23andMe data'. The dataset includes names, profile photos, ethnicity estimates, and ancestry information."
-    },
-    {
-      "date": "2023-10-06",
-      "event": "23andMe publicly confirms unauthorised access via credential stuffing. Initial scope: 14,000 directly compromised accounts."
-    },
-    {
-      "date": "2023-12-04",
-      "event": "23andMe revises scope: 6.9 million users had profile data exposed via the DNA Relatives feature — roughly half of 23andMe's customer base."
-    },
-    {
-      "date": "2024-09-12",
-      "event": "23andMe agrees to a $30M class action settlement covering U.S. users."
-    },
-    {
-      "date": "2025-03-23",
-      "event": "23andMe files for Chapter 11 bankruptcy protection. The breach is cited as a contributing factor to subsequent customer loss and litigation costs."
-    },
-    {
-      "date": "2025-06-09",
-      "event": "UK ICO and Canadian Privacy Commissioner jointly find 23andMe's data protection inadequate and order remediation."
+      "role": "actor",
+      "ref": "ACT-01311",
+      "name": "Golem"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "23andme-2023"
+  },
   "references": [
     "https://blog.23andme.com/articles/addressing-data-security-concerns",
     "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2025/06/joint-investigation-into-23andme-finds-genetic-data-was-not-adequately-protected/",
     "https://www.justice.gov/usao-ndca/pr/23andme-agrees-pay-30-million-resolve-class-action"
   ],
-  "crosswalk": {
-    "cyberbreaches": "23andme-2023"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "23andMe credential-stuffing breach",
+      "summary": "Attackers used credentials reused from prior breaches to access 23andMe accounts, then leveraged the 'DNA Relatives' feature to scrape ancestry and genetic profile data on 6.9 million users from compromised relatives' connections.",
+      "body": "On **6 October 2023**, **23andMe** — the U.S. consumer-genetic-testing company — publicly confirmed that attackers had compromised customer accounts via **credential stuffing** using credentials reused from prior breaches. The directly compromised account count was small (~14,000), but the attackers leveraged 23andMe's **DNA Relatives** social feature to scrape ancestry and profile data on a much larger population: **6.9 million users**, approximately **half of 23andMe's total customer base**.\n\nThe incident became the canonical case for **credential-reuse cascades through social-graph features** and contributed to 23andMe's eventual **March 2025 bankruptcy filing**.\n\n## What happened\n\n23andMe is a direct-to-consumer genetic-testing service. Users submit a saliva sample, receive ancestry and (historically) health-risk reports, and can opt into a feature called **DNA Relatives** that connects them with other 23andMe users who share genetic material — biological relatives the user may or may not have known about.\n\nThe DNA Relatives feature, in its 2023 configuration, allowed users to view substantial profile information for their genetic matches by default: **names, profile photos, ancestry composition, ethnicity estimates, and shared geographic information**. This was an opt-in feature, but most users had opted in to maximise the genealogy-discovery value.\n\nThe attackers' approach:\n\n1. **Credential stuffing**: tested credential pairs from prior breaches (LinkedIn 2012, Adobe 2013, others) against 23andMe accounts. Approximately **14,000 accounts** were directly compromised over months.\n2. **Leveraged DNA Relatives**: for each compromised account, scraped profile information for all the account's genetic matches — typically dozens to thousands of relatives' profiles per compromised account.\n3. **Aggregated**: across the 14,000 compromised accounts, profile data on approximately **6.9 million unique 23andMe users** was captured — roughly half of 23andMe's total customer base.\n\nCrucially, the attackers did not exfiltrate **raw genetic sequence data** — that data is not accessible through the DNA Relatives feature. But the **ancestry and ethnicity composition data** for each relative was visible, and was captured at scale.\n\n## The \"Ashkenazi Jewish\" sample\n\nOn **1 October 2023**, a user on a criminal forum using the persona **Golem** offered a sample dataset of approximately **1 million 23andMe profiles tagged with Ashkenazi Jewish ancestry** for sale. The selective ethnic targeting was widely interpreted as deliberate antisemitic targeting. Subsequent listings expanded to additional ethnic populations and finally to the full dataset.\n\nThe deliberate ethnic targeting was a **distinguishing feature** of this breach versus typical data-theft incidents. The attackers' selective release pattern — focusing on Ashkenazi Jewish and Chinese-ancestry samples first — drew specific media attention and added a **discrimination-and-harassment dimension** to the harm.\n\n## Genetic data scope\n\nImportant nuance: **raw genetic sequence data** was not exfiltrated. The exposed data was:\n\n- **Profile information**: names, photos, locations, dates of birth.\n- **Ancestry composition**: e.g., \"32% Northwestern European, 24% Eastern European, 18% Ashkenazi Jewish\".\n- **Display-name and self-reported ethnicity**.\n- **Shared family-name suggestions** that 23andMe's algorithm provides.\n\nWhile not raw DNA, the **ancestry composition and ethnicity data is genetic-derived** and is treated as sensitive personal information under most data-protection frameworks. The exfiltration is therefore a **genetic-data breach** in regulatory terms, even though the underlying DNA sequences are not in the dataset.\n\n## Impact\n\n- **6.9 million users** had profile and ancestry data exposed — approximately half of 23andMe's customer base.\n- **Direct cost to 23andMe**: ~$30M class-action settlement + ~$20M direct remediation + significant customer-loss impact.\n- **23andMe Chapter 11 bankruptcy filing** in March 2025 cited the breach and its litigation aftermath among contributing factors, though 23andMe's pre-existing financial pressures were the primary driver.\n- **UK ICO and Canadian Privacy Commissioner joint finding** in June 2025 that 23andMe's data protection was inadequate, with remediation orders.\n- **No specific U.S. enforcement action** as of late 2024.\n\n## Why it matters\n\n23andMe is the **canonical case for credential-stuffing cascades through social-graph features**. It established:\n\n- That **credential stuffing remains a primary attack vector** despite years of warnings about password reuse. The 14,000 compromised accounts were users whose credentials had appeared in prior breaches and not been rotated.\n- That **social-graph features amplify breach impact** dramatically. The direct compromise count (14,000) understated the breach scope by a factor of nearly 500x because each compromised account exposed information about hundreds of others.\n- That **genetic-derived data** — even without raw DNA sequences — is sensitive personal information requiring elevated protection.\n- That **default opt-in to data-sharing features** is now treated by regulators as a privacy-design failure. The DNA Relatives default settings — which most users had retained — exposed information about people who had no individual choice in the matter (their relatives' settings determined their own exposure).\n- That **direct-to-consumer genetic testing companies' viability** is now structurally tied to their cybersecurity posture in ways the original 2010s business model did not anticipate. 23andMe's bankruptcy followed multiple compounding pressures, but the post-breach customer-loss cohort was significant.\n\nThe case has also catalysed regulatory attention on **consumer genetic-testing data**: U.S. state laws specifically targeting DTC genetic data have proliferated post-23andMe, and the FTC has taken multiple enforcement actions against genetic-testing operators for inadequate security.",
+      "timeline": [
+        {
+          "date": "2023-04 (a",
+          "event": "Attackers begin testing credential pairs from prior breaches against 23andMe accounts. Approximately 14,000 accounts are directly compromised over the following months."
+        },
+        {
+          "date": "2023-08 (a",
+          "event": "Attackers begin systematically scraping ancestry profile data via the 'DNA Relatives' feature — which allows users to view profile information for genetic matches. Each compromised account exposes information about dozens to thousands of relatives' profiles."
+        },
+        {
+          "date": "2023-10-01",
+          "event": "User-forum persona 'Golem' offers a sample of '~1 million Ashkenazi Jewish 23andMe profiles' for sale, then expands to 'all 23andMe data'. The dataset includes names, profile photos, ethnicity estimates, and ancestry information."
+        },
+        {
+          "date": "2023-10-06",
+          "event": "23andMe publicly confirms unauthorised access via credential stuffing. Initial scope: 14,000 directly compromised accounts."
+        },
+        {
+          "date": "2023-12-04",
+          "event": "23andMe revises scope: 6.9 million users had profile data exposed via the DNA Relatives feature — roughly half of 23andMe's customer base."
+        },
+        {
+          "date": "2024-09-12",
+          "event": "23andMe agrees to a $30M class action settlement covering U.S. users."
+        },
+        {
+          "date": "2025-03-23",
+          "event": "23andMe files for Chapter 11 bankruptcy protection. The breach is cited as a contributing factor to subsequent customer loss and litigation costs."
+        },
+        {
+          "date": "2025-06-09",
+          "event": "UK ICO and Canadian Privacy Commissioner jointly find 23andMe's data protection inadequate and order remediation."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Violation de données 23andMe par credential stuffing",
+      "summary": "Des attaquants ont utilisé des identifiants réutilisés issus de fuites antérieures pour accéder à des comptes 23andMe, puis ont exploité la fonctionnalité « DNA Relatives » pour collecter des données de généalogie et de profils génétiques de 6,9 millions d'utilisateurs à partir des connexions de proches compromis.",
+      "body": "Le **6 octobre 2023**, **23andMe** — l'entreprise américaine de tests génétiques grand public — a confirmé publiquement que des attaquants avaient compromis des comptes clients par **credential stuffing**, en utilisant des identifiants réutilisés issus de fuites antérieures. Le nombre de comptes directement compromis était faible (environ 14 000), mais les attaquants ont exploité la fonctionnalité sociale **DNA Relatives** de 23andMe pour collecter des données de généalogie et de profils sur une population bien plus large : **6,9 millions d'utilisateurs**, soit environ **la moitié de la base clients totale de 23andMe**.\n\nL'incident est devenu le cas emblématique des **cascades de réutilisation d'identifiants à travers les fonctionnalités de graphe social** et a contribué au dépôt de bilan de 23andMe en **mars 2025**.\n\n## Ce qui s'est passé\n\n23andMe est un service de tests génétiques en accès direct au consommateur. Les utilisateurs soumettent un échantillon de salive, reçoivent des rapports de généalogie et (historiquement) de risques de santé, et peuvent activer une fonctionnalité appelée **DNA Relatives** qui les met en relation avec d'autres utilisateurs de 23andMe partageant du matériel génétique — des proches biologiques que l'utilisateur connaissait ou non.\n\nLa fonctionnalité DNA Relatives, dans sa configuration de 2023, permettait par défaut aux utilisateurs de consulter une quantité substantielle d'informations de profil de leurs correspondances génétiques : **noms, photos de profil, composition généalogique, estimations d'origines ethniques et informations géographiques partagées**. Il s'agissait d'une fonctionnalité optionnelle, mais la plupart des utilisateurs l'avaient activée pour maximiser la valeur de découverte généalogique.\n\nL'approche des attaquants :\n\n1. **Credential stuffing** : test de paires d'identifiants issues de fuites antérieures (LinkedIn 2012, Adobe 2013, et d'autres) contre des comptes 23andMe. Environ **14 000 comptes** ont été directement compromis sur plusieurs mois.\n2. **Exploitation de DNA Relatives** : pour chaque compte compromis, collecte des informations de profil de toutes les correspondances génétiques du compte — généralement des dizaines à des milliers de profils de proches par compte compromis.\n3. **Agrégation** : à travers les 14 000 comptes compromis, des données de profil concernant environ **6,9 millions d'utilisateurs uniques de 23andMe** ont été capturées — soit environ la moitié de la base clients totale de 23andMe.\n\nPoint crucial, les attaquants n'ont pas exfiltré les **données brutes de séquences génétiques** — ces données ne sont pas accessibles via la fonctionnalité DNA Relatives. Mais les **données de composition généalogique et ethnique** de chaque proche étaient visibles et ont été capturées à grande échelle.\n\n## L'échantillon « Juifs ashkénazes »\n\nLe **1er octobre 2023**, un utilisateur d'un forum criminel utilisant le persona **Golem** a proposé à la vente un jeu de données échantillon d'environ **1 million de profils 23andMe étiquetés comme étant d'origine juive ashkénaze**. Ce ciblage ethnique sélectif a été largement interprété comme un ciblage antisémite délibéré. Les annonces ultérieures se sont étendues à d'autres populations ethniques, puis enfin au jeu de données complet.\n\nLe ciblage ethnique délibéré constituait une **caractéristique distinctive** de cette violation par rapport aux incidents de vol de données typiques. Le schéma de diffusion sélective des attaquants — se concentrant d'abord sur les échantillons d'origine juive ashkénaze et chinoise — a attiré une attention médiatique particulière et a ajouté une **dimension de discrimination et de harcèlement** au préjudice.\n\n## Périmètre des données génétiques\n\nNuance importante : les **données brutes de séquences génétiques** n'ont pas été exfiltrées. Les données exposées étaient :\n\n- **Informations de profil** : noms, photos, lieux, dates de naissance.\n- **Composition généalogique** : par exemple, « 32 % d'Europe du Nord-Ouest, 24 % d'Europe de l'Est, 18 % de Juifs ashkénazes ».\n- **Nom d'affichage et origine ethnique auto-déclarée**.\n- **Suggestions de noms de famille partagés** fournies par l'algorithme de 23andMe.\n\nBien qu'il ne s'agisse pas d'ADN brut, les **données de composition généalogique et ethnique sont dérivées de données génétiques** et sont traitées comme des informations personnelles sensibles dans la plupart des cadres de protection des données. L'exfiltration constitue donc une **violation de données génétiques** au sens réglementaire, même si les séquences d'ADN sous-jacentes ne figurent pas dans le jeu de données.\n\n## Impact\n\n- **6,9 millions d'utilisateurs** ont vu leurs données de profil et de généalogie exposées — soit environ la moitié de la base clients de 23andMe.\n- **Coût direct pour 23andMe** : environ 30 M$ de règlement de recours collectif + environ 20 M$ de remédiation directe + un impact significatif lié à la perte de clients.\n- Le **dépôt de bilan de 23andMe au titre du chapitre 11** en mars 2025 a cité la violation et ses suites judiciaires parmi les facteurs contributifs, bien que les pressions financières préexistantes de 23andMe en aient été le moteur principal.\n- La **conclusion conjointe de l'ICO britannique et du Commissaire à la protection de la vie privée du Canada** en juin 2025 selon laquelle la protection des données de 23andMe était inadéquate, assortie d'ordonnances de remédiation.\n- **Aucune action coercitive spécifique aux États-Unis** à la fin de l'année 2024.\n\n## Pourquoi c'est important\n\n23andMe est le **cas emblématique des cascades de credential stuffing à travers les fonctionnalités de graphe social**. Il a établi :\n\n- Que le **credential stuffing demeure un vecteur d'attaque majeur** malgré des années d'avertissements sur la réutilisation de mots de passe. Les 14 000 comptes compromis appartenaient à des utilisateurs dont les identifiants étaient apparus dans des fuites antérieures et n'avaient pas été renouvelés.\n- Que les **fonctionnalités de graphe social amplifient considérablement l'impact d'une violation**. Le nombre de comptes directement compromis (14 000) sous-estimait le périmètre de la violation d'un facteur de près de 500, car chaque compte compromis exposait des informations sur des centaines d'autres.\n- Que les **données dérivées de données génétiques** — même sans séquences d'ADN brutes — constituent des informations personnelles sensibles nécessitant une protection renforcée.\n- Que **l'activation par défaut des fonctionnalités de partage de données** est désormais considérée par les régulateurs comme une défaillance de conception en matière de confidentialité. Les paramètres par défaut de DNA Relatives — que la plupart des utilisateurs avaient conservés — exposaient des informations sur des personnes qui n'avaient aucun choix individuel en la matière (les paramètres de leurs proches déterminaient leur propre exposition).\n- Que la **viabilité des entreprises de tests génétiques grand public** est désormais structurellement liée à leur posture de cybersécurité, d'une manière que le modèle économique d'origine des années 2010 n'avait pas anticipée. La faillite de 23andMe a découlé de multiples pressions cumulées, mais la cohorte de clients perdus après la violation a été importante.\n\nLe cas a également catalysé l'attention réglementaire sur les **données de tests génétiques grand public** : les lois des États américains visant spécifiquement les données génétiques en accès direct au consommateur se sont multipliées après l'affaire 23andMe, et la FTC a engagé plusieurs actions coercitives contre des opérateurs de tests génétiques pour sécurité inadéquate.",
+      "timeline": [
+        {
+          "date": "2023-04 (a",
+          "event": "Les attaquants commencent à tester des paires d'identifiants issues de fuites antérieures contre des comptes 23andMe. Environ 14 000 comptes sont directement compromis au cours des mois suivants."
+        },
+        {
+          "date": "2023-08 (a",
+          "event": "Les attaquants commencent à collecter systématiquement les données de profils de généalogie via la fonctionnalité « DNA Relatives » — qui permet aux utilisateurs de consulter les informations de profil des correspondances génétiques. Chaque compte compromis expose des informations sur des dizaines à des milliers de profils de proches."
+        },
+        {
+          "date": "2023-10-01",
+          "event": "Le persona de forum « Golem » propose à la vente un échantillon d'« environ 1 million de profils 23andMe de Juifs ashkénazes », puis l'étend à « toutes les données 23andMe ». Le jeu de données comprend des noms, des photos de profil, des estimations d'origines ethniques et des informations de généalogie."
+        },
+        {
+          "date": "2023-10-06",
+          "event": "23andMe confirme publiquement un accès non autorisé par credential stuffing. Périmètre initial : 14 000 comptes directement compromis."
+        },
+        {
+          "date": "2023-12-04",
+          "event": "23andMe révise le périmètre : 6,9 millions d'utilisateurs ont vu leurs données de profil exposées via la fonctionnalité DNA Relatives — environ la moitié de la base clients de 23andMe."
+        },
+        {
+          "date": "2024-09-12",
+          "event": "23andMe accepte un règlement de recours collectif de 30 M$ couvrant les utilisateurs américains."
+        },
+        {
+          "date": "2025-03-23",
+          "event": "23andMe se place sous la protection du chapitre 11 de la loi sur les faillites. La violation est citée comme un facteur contributif à la perte ultérieure de clients et aux coûts de contentieux."
+        },
+        {
+          "date": "2025-06-09",
+          "event": "L'ICO britannique et le Commissaire à la protection de la vie privée du Canada concluent conjointement que la protection des données de 23andMe est inadéquate et ordonnent des mesures correctives."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2023-10-06T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:11.766Z",
+  "updatedAt": "2026-11-30T20:59:15.895Z"
 }

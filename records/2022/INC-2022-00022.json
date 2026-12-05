@@ -1,133 +1,58 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2022-00022",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2022-00022",
   "state": "published",
-  "lang": "en",
-  "title": "TransUnion South Africa breach (South Africa, 2022)",
-  "summary": "Threat actor N4ughtySecTU breached TransUnion South Africa using a client account secured with the password 'Password', then demanded a $15 million ransom. TransUnion confirmed millions of consumers' personal data were compromised.",
-  "dates": {
-    "disclosed": "2022-03-16",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2022-03-16T12:00:00.000Z",
-    "updated": "2026-11-28T01:36:36.968Z"
+  "source": {
+    "key": "cb:transunion-south-africa-2022",
+    "hash": "5524d49867d7d50a6a265f3adeb416a54e2e867efa7b5162d1618e0766e936e7"
   },
-  "claim": null,
+  "disclosedOn": "2022-03-16",
   "classification": {
-    "vector": "credential-abuse",
-    "impact": "unknown",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "unknown",
-    "responseStatus": "unknown"
+    "vector": "credential-abuse"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 0.6,
-    "base": 0.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:L/OS:U/SB:U/SS:U/AS:C/AC:U"
-  },
-  "harm": {
-    "data": null,
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "ZA"
+  ],
+  "tags": [
+    "credential-attack",
+    "credit-bureau",
+    "extortion",
+    "weak-password",
+    "n4ughtysectu",
+    "south-africa"
+  ],
+  "figures": {
+    "ransomDemandedUsd": 15000000
   },
   "victim": {
-    "id": "ORG-00847",
     "name": "TransUnion South Africa",
-    "slug": "transunion-south-africa",
-    "sectors": [
-      "finance"
-    ],
-    "naics": [
-      "52"
-    ],
-    "countries": [
-      "ZA"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": -26.1076,
+      "lng": 28.0567,
+      "city": "Johannesburg, South Africa"
+    }
   },
-  "actors": [
+  "actorNames": [
+    "N4ughtysecTU"
+  ],
+  "parties": [
     {
-      "id": "ACT-00127",
-      "name": "N4ughtysecTU",
-      "slug": "n4ughtysectu",
-      "externalIds": {
-        "misp": "43236d8e-27ee-40f1-ad15-a2ad23738a76",
-        "malpedia": "N4ughtysecTU"
-      }
+      "role": "victim",
+      "ref": "ORG-00847",
+      "name": "TransUnion South Africa"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00127",
+      "name": "N4ughtysecTU"
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "transunion-south-africa-2022"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": 15000000,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2022-03-16",
-      "event": "Attackers access a TransUnion South Africa server using the stolen credentials of an authorised client whose password was reportedly 'Password'."
-    },
-    {
-      "date": "2022-03-17",
-      "event": "The group N4ughtySecTU claims to have stolen 4 terabytes of data covering 54 million people and demands a $15 million ransom."
-    },
-    {
-      "date": "2022-03-18",
-      "event": "TransUnion confirms a security incident, says it engaged external forensic experts, and refuses to pay the extortion demand."
-    },
-    {
-      "date": "2022-03-25",
-      "event": "TransUnion clarifies that some of the criminals' claimed records were unrelated to it, while confirming a smaller set of its own consumer and business data was compromised."
-    },
-    {
-      "date": "2022-05",
-      "event": "South Africa's Information Regulator engages TransUnion over the incident as part of POPIA oversight."
-    }
-  ],
   "references": [
     "https://www.dailymaverick.co.za/article/2022-03-19-transunion-union-data-breach-leaves-54-million-south-africans-exposed/",
     "https://cyberscoop.com/south-africa-transunion-data-breach/",
@@ -135,18 +60,63 @@
     "https://www.bleepingcomputer.com/news/security/hackers-claim-to-breach-transunion-south-africa-with-password-password/",
     "https://www.securityweek.com/transunion-confirms-data-breach-south-africa-business/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "transunion-south-africa-2022"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "TransUnion South Africa breach (South Africa, 2022)",
+      "summary": "Threat actor N4ughtySecTU breached TransUnion South Africa using a client account secured with the password 'Password', then demanded a $15 million ransom. TransUnion confirmed millions of consumers' personal data were compromised.",
+      "body": "In **March 2022**, **TransUnion South Africa** — one of the country's major credit bureaus — was breached by a group calling itself **N4ughtySecTU**, which then demanded a **$15 million ransom**. The attack became infamous for its absurdly simple entry point: a client account allegedly protected by the password **\"Password.\"**\n\n## What happened\n\nThe attackers gained access using the **stolen credentials of an authorised TransUnion client**. According to the group, the compromised account was secured with the password **\"Password\"** — a trivially guessable credential on an account with access to bureau data. There was no need for a sophisticated exploit; basic **credential abuse** was enough.\n\nN4ughtySecTU claimed to have exfiltrated **4 terabytes of data** covering **54 million people** and numerous businesses, and demanded **$15 million** to refrain from publishing it. TransUnion **refused to pay**. The company engaged external forensic specialists and emphasised that it found no evidence the incident extended beyond its South African business.\n\n## Impact\n\n- TransUnion confirmed that **personal information of consumers and businesses** was compromised, including identity and contact details.\n- The headline **\"54 million records\"** figure was disputed: TransUnion stated that a large portion of the criminals' claimed data was **unrelated to it** or derived from older, separate breaches, while confirming a smaller set of its own records was genuinely affected.\n- The breach reinforced public alarm in South Africa, coming barely a year after the **Experian** disclosure and amid heightened **POPIA** enforcement attention.\n\n## Why it matters\n\nThe TransUnion South Africa case is a stark lesson in **credential hygiene and third-party access**. A national credit bureau — custodian of identity and credit data for tens of millions — was reportedly breached through a single account with a **default-grade password and no effective multi-factor protection**. It underscored two systemic risks: the **concentration of sensitive population data** in a handful of bureaus, and the danger of granting **standing client access** without enforcing strong authentication. Together with Experian, it cemented South African credit bureaus as repeat, high-value targets and accelerated regulatory pressure for stronger access controls.",
+      "timeline": [
+        {
+          "date": "2022-03-16",
+          "event": "Attackers access a TransUnion South Africa server using the stolen credentials of an authorised client whose password was reportedly 'Password'."
+        },
+        {
+          "date": "2022-03-17",
+          "event": "The group N4ughtySecTU claims to have stolen 4 terabytes of data covering 54 million people and demands a $15 million ransom."
+        },
+        {
+          "date": "2022-03-18",
+          "event": "TransUnion confirms a security incident, says it engaged external forensic experts, and refuses to pay the extortion demand."
+        },
+        {
+          "date": "2022-03-25",
+          "event": "TransUnion clarifies that some of the criminals' claimed records were unrelated to it, while confirming a smaller set of its own consumer and business data was compromised."
+        },
+        {
+          "date": "2022-05",
+          "event": "South Africa's Information Regulator engages TransUnion over the incident as part of POPIA oversight."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Violation TransUnion Afrique du Sud (Afrique du Sud, 2022)",
+      "summary": "L'acteur malveillant N4ughtySecTU a compromis TransUnion Afrique du Sud via un compte client protégé par le mot de passe « Password », puis a exigé une rançon de 15 millions de dollars. TransUnion a confirmé que les données personnelles de millions de consommateurs avaient été compromises.",
+      "body": "En **mars 2022**, **TransUnion South Africa** — l'un des principaux bureaux de crédit du pays — a été compromis par un groupe se faisant appeler **N4ughtySecTU**, qui a ensuite exigé une **rançon de 15 millions de dollars**. L'attaque est devenue tristement célèbre pour son point d'entrée d'une simplicité absurde : un compte client prétendument protégé par le mot de passe **« Password »**.\n\n## Ce qui s'est passé\n\nLes attaquants ont obtenu l'accès à l'aide des **identifiants volés d'un client TransUnion autorisé**. Selon le groupe, le compte compromis était protégé par le mot de passe **« Password »** — un identifiant trivialement devinable sur un compte ayant accès aux données du bureau. Aucun exploit sophistiqué n'était nécessaire ; un simple **abus d'identifiants** a suffi.\n\nN4ughtySecTU a affirmé avoir exfiltré **4 téraoctets de données** concernant **54 millions de personnes** et de nombreuses entreprises, et a exigé **15 millions de dollars** pour s'abstenir de les publier. TransUnion a **refusé de payer**. L'entreprise a mobilisé des spécialistes en criminalistique externes et a souligné n'avoir trouvé aucune preuve que l'incident dépassait son activité sud-africaine.\n\n## Impact\n\n- TransUnion a confirmé que des **informations personnelles de consommateurs et d'entreprises** avaient été compromises, notamment des données d'identité et de contact.\n- Le chiffre affiché de **« 54 millions d'enregistrements »** a été contesté : TransUnion a déclaré qu'une grande partie des données revendiquées par les criminels lui était **étrangère** ou provenait de violations plus anciennes et distinctes, tout en confirmant qu'un ensemble plus restreint de ses propres enregistrements était réellement touché.\n- La violation a renforcé l'inquiétude du public en Afrique du Sud, survenant à peine un an après la divulgation d'**Experian** et dans un contexte d'attention accrue à l'application du **POPIA**.\n\n## Pourquoi c'est important\n\nLe cas TransUnion Afrique du Sud est une leçon saisissante sur l'**hygiène des identifiants et l'accès des tiers**. Un bureau de crédit national — dépositaire des données d'identité et de crédit de dizaines de millions de personnes — aurait été compromis via un seul compte doté d'un **mot de passe de niveau par défaut et sans protection multifacteur efficace**. Il a mis en évidence deux risques systémiques : la **concentration de données sensibles de population** entre quelques bureaux, et le danger d'accorder un **accès client permanent** sans imposer d'authentification forte. Avec Experian, il a confirmé les bureaux de crédit sud-africains comme cibles récurrentes de grande valeur et accéléré la pression réglementaire en faveur de contrôles d'accès renforcés.",
+      "timeline": [
+        {
+          "date": "2022-03-16",
+          "event": "Les attaquants accèdent à un serveur de TransUnion Afrique du Sud avec les identifiants volés d'un client autorisé dont le mot de passe était, selon les rapports, « Password »."
+        },
+        {
+          "date": "2022-03-17",
+          "event": "Le groupe N4ughtySecTU affirme avoir volé 4 téraoctets de données concernant 54 millions de personnes et exige une rançon de 15 millions de dollars."
+        },
+        {
+          "date": "2022-03-18",
+          "event": "TransUnion confirme un incident de sécurité, indique avoir mobilisé des experts en criminalistique externes et refuse de payer la demande d'extorsion."
+        },
+        {
+          "date": "2022-03-25",
+          "event": "TransUnion précise qu'une partie des enregistrements revendiqués par les criminels lui était étrangère, tout en confirmant qu'un ensemble plus restreint de ses propres données de consommateurs et d'entreprises avait été compromis."
+        },
+        {
+          "date": "2022-05",
+          "event": "L'Information Regulator d'Afrique du Sud engage des échanges avec TransUnion au sujet de l'incident dans le cadre de la surveillance POPIA."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2022-03-16T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:08.605Z",
+  "updatedAt": "2026-11-28T01:36:36.968Z"
 }

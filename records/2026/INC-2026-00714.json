@@ -1,147 +1,100 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00714",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00714",
   "state": "published",
-  "lang": "en",
-  "title": "Florida DMV confirms breach of DAVID driver database via compromised law-enforcement account",
-  "summary": "Florida's Department of Highway Safety and Motor Vehicles confirmed that attackers used a compromised law-enforcement account to breach its DAVID driver database, as the ShinyHunters extortion group claimed to have stolen more than 200,000 driver records.",
-  "dates": {
-    "disclosed": "2026-09-11",
-    "occurred": "2026-09-04",
-    "confirmed": null,
-    "published": "2026-09-11T12:00:00.000Z",
-    "updated": "2026-11-30T21:01:00.705Z"
+  "source": {
+    "key": "cb:florida-flhsmv-david-2026-09-11",
+    "hash": "b521eba26a3ca89a7675f8ee9ec5f348588cf75e0d9c80a9570a5b03ebcf9fc9"
   },
-  "claim": null,
+  "disclosedOn": "2026-09-11",
+  "occurredOn": "2026-09-04",
   "classification": {
-    "vector": "credential-abuse",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "unknown",
+    "impact": "data-theft",
+    "vector": "credential-abuse",
     "responseStatus": "contained"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.9,
-    "base": 1.9,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 1.4,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 2
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:2/OB:L/OS:U/SB:N/SS:0/H:P-PRI2/AS:C/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-03448",
-    "name": "Florida Department of Highway Safety and Motor Vehicles",
-    "slug": "florida-department-of-highway-safety-and-motor-vehicles",
-    "sectors": [
-      "public-administration"
-    ],
-    "naics": [
-      "92"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00173",
-      "name": "ShinyHunters",
-      "slug": "shinyhunters",
-      "externalIds": {
-        "misp": "d4fd0a30-15d4-4dfd-bf98-beff5fe34c33",
-        "mitre": "G1057",
-        "malpedia": "ShinyHunters"
-      }
-    }
+  "sectors": [
+    "public-administration"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "data-breach",
+    "government",
+    "credential-compromise",
+    "extortion",
+    "law-enforcement-data"
+  ],
+  "figures": {
     "recordsAffected": 200000,
-    "peopleAffected": null,
-    "countBasis": "claimed",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "basis": "claimed"
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:U/PS:2/OB:L/OS:U/SB:N/SS:0/H:P-PRI2",
+  "victim": {
+    "name": "Florida Department of Highway Safety and Motor Vehicles",
+    "hq": {
+      "lat": 30.4383,
+      "lng": -84.2807,
+      "city": "Tallahassee, Florida"
+    }
+  },
+  "actorNames": [
+    "ShinyHunters"
+  ],
+  "parties": [
     {
-      "date": "2026-09-04",
-      "event": "FLHSMV first learns of the intrusion and traces it to a single compromised account belonging to a Plant City Police Department user."
+      "role": "victim",
+      "ref": "ORG-03448",
+      "name": "Florida Department of Highway Safety and Motor Vehicles"
     },
     {
-      "date": "2026-09-11",
-      "event": "FLHSMV publicly confirms the breach; ShinyHunters claims to have stolen more than 200,000 records and threatens to release the data."
+      "role": "actor",
+      "ref": "ACT-00173",
+      "name": "ShinyHunters"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "florida-flhsmv-david-2026-09-11"
+  },
   "references": [
     "https://www.bleepingcomputer.com/news/security/shinyhunters-hackers-claim-breach-of-florida-david-dmv-database/",
     "https://www.nbcnews.com/tech/security/florida-dmv-says-was-hacked-shortly-major-drivers-license-breach-rcna597207",
     "https://www.foxnews.com/tech/dmv-breach-confirmed-hackers-claim-200000-records-stolen"
   ],
-  "crosswalk": {
-    "cyberbreaches": "florida-flhsmv-david-2026-09-11"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Florida DMV confirms breach of DAVID driver database via compromised law-enforcement account",
+      "summary": "Florida's Department of Highway Safety and Motor Vehicles confirmed that attackers used a compromised law-enforcement account to breach its DAVID driver database, as the ShinyHunters extortion group claimed to have stolen more than 200,000 driver records.",
+      "body": "On **11 September 2026**, **Florida's Department of Highway Safety and Motor Vehicles (FLHSMV)** publicly confirmed that its **DAVID** system — the Driver and Vehicle Information Database used by law enforcement across the state — had been breached. The agency said it first learned of the intrusion on **4 September** and traced it to a single **compromised account belonging to a Plant City Police Department user**, rather than a flaw in the database platform itself.\n\nThe **ShinyHunters** extortion group claimed responsibility, saying it had stolen more than **200,000 records** about Florida drivers and threatening to release the data. According to the group, it exploited a password-reset weakness to take over multiple accounts within the system, including accounts belonging to DMV employees and, it claimed, an FBI agent. DAVID holds highly sensitive information — addresses, Social Security numbers, dates of birth, driver's license IDs, issuance and expiration dates, registered vehicles, license transactions, insurance details and parking permits.\n\n## A credential-misuse breach, not a platform hack\n\nFLHSMV framed the incident as **misuse of legitimate credentials** rather than a compromise of DAVID's underlying software, and said it moved to secure the affected account after detecting the intrusion. The breach echoed a wider pattern of ShinyHunters campaigns in this period that leaned on password-reset and credential weaknesses rather than novel exploits.\n\nBecause the agency identified and locked down the single compromised access route and characterised the exposure as limited to records reachable through that account, the incident was assessed as **contained**, even as the extortion threat to publish the stolen driver data remained outstanding.",
+      "timeline": [
+        {
+          "date": "2026-09-04",
+          "event": "FLHSMV first learns of the intrusion and traces it to a single compromised account belonging to a Plant City Police Department user."
+        },
+        {
+          "date": "2026-09-11",
+          "event": "FLHSMV publicly confirms the breach; ShinyHunters claims to have stolen more than 200,000 records and threatens to release the data."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Le DMV de Floride confirme une intrusion dans la base de conducteurs DAVID via un compte de police compromis",
+      "summary": "Le Department of Highway Safety and Motor Vehicles de Floride a confirmé que des attaquants avaient utilisé un compte des forces de l'ordre compromis pour pénétrer sa base de conducteurs DAVID, tandis que le groupe d'extorsion ShinyHunters affirmait avoir dérobé plus de 200 000 dossiers de conducteurs.",
+      "body": "Le **11 septembre 2026**, le **Department of Highway Safety and Motor Vehicles (FLHSMV) de Floride** a confirmé publiquement que son système **DAVID** — la base d'informations sur les conducteurs et les véhicules utilisée par les forces de l'ordre de tout l'État — avait été compromis. L'agence a indiqué avoir eu connaissance de l'intrusion pour la première fois le **4 septembre** et l'avoir reliée à un unique **compte compromis appartenant à un utilisateur du service de police de Plant City**, plutôt qu'à une faille de la plateforme de base de données elle-même.\n\nLe groupe d'extorsion **ShinyHunters** a revendiqué l'attaque, affirmant avoir dérobé plus de **200 000 dossiers** de conducteurs floridiens et menaçant de diffuser les données. Selon le groupe, il aurait exploité une faiblesse de réinitialisation de mot de passe pour prendre le contrôle de plusieurs comptes au sein du système, dont des comptes d'employés du DMV et, selon lui, celui d'un agent du FBI. DAVID contient des informations très sensibles — adresses, numéros de sécurité sociale, dates de naissance, identifiants de permis de conduire, dates d'émission et d'expiration, véhicules immatriculés, transactions de permis, détails d'assurance et permis de stationnement.\n\n## Une intrusion par usage abusif d'identifiants, non un piratage de la plateforme\n\nLe FLHSMV a présenté l'incident comme un **usage abusif d'identifiants légitimes** plutôt qu'une compromission du logiciel sous-jacent de DAVID, et a déclaré avoir agi pour sécuriser le compte concerné après avoir détecté l'intrusion. Cette intrusion faisait écho à une tendance plus large des campagnes de ShinyHunters à cette période, qui s'appuyaient sur des faiblesses de réinitialisation de mot de passe et d'identifiants plutôt que sur des exploits inédits.\n\nL'agence ayant identifié et verrouillé l'unique voie d'accès compromise et qualifié l'exposition de limitée aux dossiers accessibles via ce compte, l'incident a été évalué comme **contenu**, même si la menace d'extorsion visant à publier les données volées des conducteurs restait en suspens.",
+      "timeline": [
+        {
+          "date": "2026-09-04",
+          "event": "Le FLHSMV a connaissance de l'intrusion pour la première fois et la relie à un unique compte compromis appartenant à un utilisateur du service de police de Plant City."
+        },
+        {
+          "date": "2026-09-11",
+          "event": "Le FLHSMV confirme publiquement l'intrusion ; ShinyHunters affirme avoir dérobé plus de 200 000 dossiers et menace de diffuser les données."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-09-11T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:23.073Z",
+  "updatedAt": "2026-11-30T21:01:00.705Z"
 }

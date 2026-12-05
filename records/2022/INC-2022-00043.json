@@ -1,157 +1,58 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2022-00043",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2022-00043",
   "state": "published",
-  "lang": "en",
-  "title": "Iranian steel plants cyber-sabotage",
-  "summary": "Predatory Sparrow compromised industrial control systems at three major Iranian steelmakers, halting production and — in CCTV footage the group released — causing a machine at Khouzestan Steel to spew molten metal and fire across the factory floor.",
-  "dates": {
-    "disclosed": "2022-06-27",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2022-06-27T12:00:00.000Z",
-    "updated": "2026-11-28T06:51:45.351Z"
+  "source": {
+    "key": "cb:iran-steel-plants-2022",
+    "hash": "b3b92eda603f134168676eb3eac9b834b39403c72d513c0c722cff4c6caad19c"
   },
-  "claim": null,
+  "eventKey": "cb:iran-steel-plants-2022",
+  "disclosedOn": "2022-06-27",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "destruction",
     "motive": "sabotage",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "unknown",
     "responseStatus": "ongoing"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2.3,
-    "base": 2.5,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 1.4,
-      "organisations": 1.4,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "LIF",
-        "severity": 2
-      },
-      {
-        "party": "organisations",
-        "kind": "SEC",
-        "severity": 2
-      },
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:L/PS:2/OB:L/OS:2/SB:N/SS:0/H:P-LIF2+O-SEC2+O-FUN1/AS:R/AC:U"
-  },
-  "harm": {
-    "data": null,
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": "destroyed",
-    "disrupted": true,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "countries": [
+    "IR"
+  ],
+  "tags": [
+    "sabotage",
+    "predatory-sparrow",
+    "ics",
+    "manufacturing",
+    "physical-damage"
+  ],
+  "rated": "PB:L/PS:2/OB:L/OS:2/SB:N/SS:0/H:P-LIF2+O-SEC2+O-FUN1",
   "victim": {
-    "id": "ORG-03726",
     "name": "Khouzestan Steel",
-    "slug": "khouzestan-steel",
-    "sectors": [
-      "manufacturing"
-    ],
-    "naics": [
-      "31-33"
-    ],
-    "countries": [
-      "IR"
-    ],
-    "sameEvent": [
-      "INC-2022-00100",
-      "INC-2022-00101"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 31.3183,
+      "lng": 48.6706,
+      "city": "Ahvaz, Khuzestan"
+    }
   },
-  "actors": [
+  "actorNames": [
+    "Predatory Sparrow"
+  ],
+  "parties": [
     {
-      "id": "ACT-00118",
-      "name": "Predatory Sparrow",
-      "slug": "predatory-sparrow",
-      "aliases": [
-        "Indra",
-        "Gonjeshke Darande"
-      ],
-      "externalIds": {
-        "misp": "e665ac2f-87b4-4c2e-bef7-78bf0a8af87b",
-        "malpedia": "Predatory Sparrow"
-      }
+      "role": "victim",
+      "ref": "ORG-03726",
+      "name": "Khouzestan Steel"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00118",
+      "name": "Predatory Sparrow"
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "iran-steel-plants-2022"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2022-06-27",
-      "event": "Between roughly midnight and 6am, Predatory Sparrow compromises industrial control systems at three Iranian steelmakers."
-    },
-    {
-      "date": "2022-06-27",
-      "event": "A production machine at Khouzestan Steel malfunctions, spilling molten steel and igniting a fire; CCTV later released by the group dates the event to 03:08–03:28."
-    },
-    {
-      "date": "2022-06-27",
-      "event": "Khouzestan Steel's production line grinds to a halt; the company says it suspended operations and blames a 'technical problem'."
-    },
-    {
-      "date": "2022-06-27",
-      "event": "Predatory Sparrow publicly claims the attack on Mobarakeh, Khouzestan and Hormozgan steel companies and releases CCTV footage of the molten-metal incident."
-    },
-    {
-      "date": "2022-07",
-      "event": "The group publishes tens of thousands of internal emails it says show the companies' links to Iran's military and Revolutionary Guard."
-    }
-  ],
   "references": [
     "https://en.wikipedia.org/wiki/Predatory_Sparrow",
     "https://www.iranintl.com/en/202206274256",
@@ -159,21 +60,63 @@
     "https://iranwire.com/en/technology/105278-hacking-group-predatory-sparrow-takes-down-steel-plants-in-iran/",
     "https://www.verdict.co.uk/cyberattacks-predatory-sparrow-iran/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "iran-steel-plants-2022"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "integrity"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Grudge"
+  "texts": {
+    "en": {
+      "title": "Iranian steel plants cyber-sabotage",
+      "summary": "Predatory Sparrow compromised industrial control systems at three major Iranian steelmakers, halting production and — in CCTV footage the group released — causing a machine at Khouzestan Steel to spew molten metal and fire across the factory floor.",
+      "body": "In the early hours of **27 June 2022**, the hacktivist group **Predatory Sparrow** (Gonjeshke Darande) compromised the **industrial control systems** of three of Iran's largest steel producers — and, in a rare instance of a cyberattack causing visible **physical damage**, released CCTV footage of a machine spewing molten steel and fire across a factory floor.\n\n## What happened\n\nThe group said it struck **Mobarakeh Steel Company** (Isfahan province), **Khouzestan Steel Company** (near Ahvaz in the southwest), and **Hormozgan Steel Company** (south). The intrusions occurred between roughly **midnight and 6 a.m.**, when the factory floor was largely empty. At **Khouzestan Steel**, a production machine malfunctioned, causing a **vat of molten steel to spill** and ignite a fire. Predatory Sparrow released surveillance video timestamped between **03:08 and 03:28** showing the incident and claimed it had taken pains to ensure no workers were endangered — though *Wired* later reported staff narrowly avoided being hit by the molten metal.\n\nKhouzestan Steel acknowledged that its production line had **ground to a halt**, attributing the stoppage to a \"technical problem\" and an electricity-supply issue while it investigated.\n\n## Impact\n\n- Production at **Khouzestan Steel** was temporarily halted; the other two plants reported disruption.\n- The attack produced **physical, kinetic damage** via cyber means — placing it alongside Stuxnet and the 2014 German steel-mill incident in the small set of confirmed cyber-physical sabotage events.\n- Predatory Sparrow subsequently **leaked tens of thousands of internal emails** it claimed demonstrated the steelmakers' ties to Iran's military and Islamic Revolutionary Guard Corps, framing the operation as a response to \"aggression.\"\n\n## Attribution\n\n**Predatory Sparrow** claimed responsibility directly, consistent with its earlier 2021 operations against Iran's [railways](/en/iran-railways-meteorexpress-2021) and [fuel-distribution network](/en/iran-fuel-stations-2021). The group is widely assessed by analysts and Western officials to be linked to **Israel**, though no government has formally claimed it. Legal scholars at the **NATO CCDCOE** analyzed the operation as a case study in whether such ICS sabotage crosses the threshold of a prohibited use of force under international law.\n\n## Why it matters\n\nThe steel-plant attack is one of the very few cyber operations to cause **demonstrable physical destruction of heavy industrial equipment**, captured on video. It marked an escalation from the disruption-and-embarrassment playbook of the railway and fuel attacks toward **deliberate, recorded kinetic effects** — while the careful timing to avoid casualties signaled an attacker managing the line between sabotage and a strike that could kill, and the international-law debate it triggered continues to shape norms around cyber-physical warfare.",
+      "timeline": [
+        {
+          "date": "2022-06-27",
+          "event": "Between roughly midnight and 6am, Predatory Sparrow compromises industrial control systems at three Iranian steelmakers."
+        },
+        {
+          "date": "2022-06-27",
+          "event": "A production machine at Khouzestan Steel malfunctions, spilling molten steel and igniting a fire; CCTV later released by the group dates the event to 03:08–03:28."
+        },
+        {
+          "date": "2022-06-27",
+          "event": "Khouzestan Steel's production line grinds to a halt; the company says it suspended operations and blames a 'technical problem'."
+        },
+        {
+          "date": "2022-06-27",
+          "event": "Predatory Sparrow publicly claims the attack on Mobarakeh, Khouzestan and Hormozgan steel companies and releases CCTV footage of the molten-metal incident."
+        },
+        {
+          "date": "2022-07",
+          "event": "The group publishes tens of thousands of internal emails it says show the companies' links to Iran's military and Revolutionary Guard."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Cyber-sabotage des aciéries iraniennes",
+      "summary": "Predatory Sparrow a compromis les systèmes de contrôle industriel de trois grands sidérurgistes iraniens, interrompant la production et — dans les images de vidéosurveillance diffusées par le groupe — provoquant à Khouzestan Steel le déversement de métal en fusion et un incendie sur le sol de l'usine.",
+      "body": "Aux premières heures du **27 juin 2022**, le groupe hacktiviste **Predatory Sparrow** (Gonjeshke Darande) a compromis les **systèmes de contrôle industriel** de trois des plus grands producteurs d'acier d'Iran — et, dans un rare cas de cyberattaque causant des **dégâts physiques** visibles, a diffusé des images de vidéosurveillance d'une machine déversant de l'acier en fusion et du feu sur le sol d'une usine.\n\n## Ce qui s'est passé\n\nLe groupe a déclaré avoir frappé **Mobarakeh Steel Company** (province d'Ispahan), **Khouzestan Steel Company** (près d'Ahvaz, dans le sud-ouest) et **Hormozgan Steel Company** (sud). Les intrusions se sont produites entre environ **minuit et 6 h**, alors que le sol de l'usine était en grande partie vide. À **Khouzestan Steel**, une machine de production est tombée en panne, provoquant le **déversement d'une cuve d'acier en fusion** et un incendie. Predatory Sparrow a diffusé une vidéo de surveillance horodatée entre **03 h 08 et 03 h 28** montrant l'incident et a affirmé avoir pris soin de ne mettre aucun ouvrier en danger — bien que *Wired* ait rapporté par la suite que des employés avaient évité de justesse d'être touchés par le métal en fusion.\n\nKhouzestan Steel a reconnu que sa ligne de production s'était **arrêtée**, attribuant l'arrêt à un « problème technique » et à un problème d'alimentation électrique pendant son enquête.\n\n## Conséquences\n\n- La production de **Khouzestan Steel** a été temporairement interrompue ; les deux autres usines ont signalé des perturbations.\n- L'attaque a produit des **dégâts physiques cinétiques** par voie cybernétique — la plaçant aux côtés de Stuxnet et de l'incident de l'aciérie allemande de 2014 dans l'ensemble restreint des cas confirmés de cyber-sabotage physique.\n- Predatory Sparrow a ensuite **divulgué des dizaines de milliers de courriels internes** qui, selon lui, démontraient les liens des sidérurgistes avec l'armée iranienne et le Corps des Gardiens de la révolution islamique, présentant l'opération comme une réponse à une « agression ».\n\n## Attribution\n\n**Predatory Sparrow** a revendiqué directement la responsabilité, dans la continuité de ses opérations de 2021 contre les [chemins de fer](/fr/iran-railways-meteorexpress-2021) et le [réseau de distribution de carburant](/fr/iran-fuel-stations-2021) de l'Iran. Le groupe est largement évalué par les analystes et des responsables occidentaux comme lié à **Israël**, bien qu'aucun gouvernement ne l'ait formellement revendiqué. Des juristes du **CCDCOE de l'OTAN** ont analysé l'opération comme une étude de cas sur la question de savoir si un tel sabotage de SCI franchit le seuil d'un emploi de la force prohibé en droit international.\n\n## Pourquoi c'est important\n\nL'attaque des aciéries est l'une des très rares opérations cyber à avoir causé une **destruction physique démontrable d'équipements industriels lourds**, filmée. Elle a marqué une escalade, passant du registre de perturbation et d'embarras des attaques ferroviaire et carburant vers des **effets cinétiques délibérés et enregistrés** — tandis que le minutage soigneux pour éviter des victimes signalait un attaquant maîtrisant la frontière entre sabotage et frappe potentiellement mortelle, et le débat de droit international qu'elle a déclenché continue de façonner les normes de la guerre cyber-physique.",
+      "timeline": [
+        {
+          "date": "2022-06-27",
+          "event": "Entre environ minuit et 6 h, Predatory Sparrow compromet les systèmes de contrôle industriel de trois sidérurgistes iraniens."
+        },
+        {
+          "date": "2022-06-27",
+          "event": "Une machine de production à Khouzestan Steel tombe en panne, déversant de l'acier en fusion et déclenchant un incendie ; la vidéosurveillance diffusée ensuite par le groupe date l'événement de 03 h 08 à 03 h 28."
+        },
+        {
+          "date": "2022-06-27",
+          "event": "La ligne de production de Khouzestan Steel s'arrête ; l'entreprise déclare avoir suspendu ses opérations et impute un « problème technique »."
+        },
+        {
+          "date": "2022-06-27",
+          "event": "Predatory Sparrow revendique publiquement l'attaque contre les aciéries Mobarakeh, Khouzestan et Hormozgan et diffuse les images de vidéosurveillance de l'incident du métal en fusion."
+        },
+        {
+          "date": "2022-07",
+          "event": "Le groupe publie des dizaines de milliers de courriels internes qui, selon lui, montrent les liens des entreprises avec l'armée iranienne et les Gardiens de la révolution."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2022-06-27T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:08.930Z",
+  "updatedAt": "2026-11-28T06:51:45.351Z"
 }

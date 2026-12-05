@@ -1,159 +1,121 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2023-00047",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2023-00047",
   "state": "published",
-  "lang": "en",
-  "title": "eCitizen Anonymous Sudan DDoS attack",
-  "summary": "The pro-Russian hacktivist group Anonymous Sudan flooded Kenya's eCitizen government portal with DDoS traffic, knocking out access to roughly 5,000 public services and disrupting M-Pesa, electricity tokens and visa processing for days.",
-  "dates": {
-    "disclosed": "2023-07-23",
-    "occurred": "2023-06-01",
-    "confirmed": null,
-    "published": "2023-07-23T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:15.094Z"
+  "source": {
+    "key": "cb:ecitizen-kenya-2023",
+    "hash": "25622bdabf29fb403d15640152ea0fe300b46f07a041f7171b9d917357bc5417"
   },
-  "claim": null,
+  "disclosedOn": "2023-07-23",
+  "occurredOn": "2023-06-01",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "disruption",
     "motive": "hacktivism",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "hacktivist",
-    "responseStatus": "resolved"
+    "responseStatus": "resolved",
+    "actorType": "hacktivist"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 0.5,
-    "base": 0.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:L/OS:1/SB:U/SS:U/H:O-FUN1/AS:R/AC:U"
-  },
-  "harm": {
-    "data": null,
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": true,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "KE"
+  ],
+  "tags": [
+    "ddos",
+    "hacktivism",
+    "anonymous-sudan",
+    "government-portal",
+    "kenya"
+  ],
   "victim": {
-    "id": "ORG-00969",
     "name": "eCitizen",
-    "slug": "ecitizen",
-    "sectors": [
-      "public-administration"
-    ],
-    "naics": [
-      "92"
-    ],
-    "countries": [
-      "KE"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": -1.2864,
+      "lng": 36.8172,
+      "city": "Nairobi"
+    }
   },
-  "actors": [
+  "actorNames": [
+    "Anonymous Sudan"
+  ],
+  "parties": [
     {
-      "id": "ACT-00155",
-      "name": "Anonymous Sudan",
-      "slug": "anonymous-sudan",
-      "externalIds": {
-        "misp": "8ca38564-5515-45f5-9f3b-a4091546e10b",
-        "malpedia": "Anonymous Sudan"
-      }
+      "role": "victim",
+      "ref": "ORG-00969",
+      "name": "eCitizen"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00155",
+      "name": "Anonymous Sudan"
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "ecitizen-kenya-2023"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2023-06",
-      "event": "Kenya migrates roughly 5,000 government services onto a single eCitizen payment gateway, concentrating access in one platform."
-    },
-    {
-      "date": "2023-07-23",
-      "event": "Anonymous Sudan begins a sustained DDoS barrage against eCitizen and other Kenyan online services."
-    },
-    {
-      "date": "2023-07-26",
-      "event": "M-Pesa, Kenya Power token purchases, rail ticketing and visa services suffer intermittent outages as the attack intensifies."
-    },
-    {
-      "date": "2023-07-27",
-      "event": "ICT Cabinet Secretary Eliud Owalo acknowledges the attack, says no data was lost, and reports source IPs are being blocked."
-    },
-    {
-      "date": "2023-07-28",
-      "event": "Anonymous Sudan threatens to escalate after Friday prayers; the government deploys emergency visa-on-arrival procedures."
-    }
-  ],
   "references": [
     "https://www.techmonitor.ai/technology/cybersecurity/anonymous-sudan-kenya-ddos-cyberattack-ecitizen",
     "https://techcabal.com/2023/07/27/pro-sudan-hackers-attack-digital-services-in-kenya/",
     "https://www.theeastafrican.co.ke/tea/news/east-africa/services-unavailable-as-kenya-grappled-with-cyberattack-4318812",
     "https://cipit.strathmore.edu/kenyas-digital-infrastructure-under-threat-a-look-at-anonymous-sudans-thwarted-cyberattack-attempt-and-its-implications-for-kenyas-digital-systems/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "ecitizen-kenya-2023"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "availability"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Ideology"
+  "texts": {
+    "en": {
+      "title": "eCitizen Anonymous Sudan DDoS attack",
+      "summary": "The pro-Russian hacktivist group Anonymous Sudan flooded Kenya's eCitizen government portal with DDoS traffic, knocking out access to roughly 5,000 public services and disrupting M-Pesa, electricity tokens and visa processing for days.",
+      "body": "Beginning on **23 July 2023**, the pro-Russian hacktivist group **Anonymous Sudan** launched a sustained **distributed denial-of-service (DDoS)** campaign against **eCitizen**, the unified portal through which the Kenyan government had just consolidated roughly **5,000 public services**. Within days, ordinary Kenyans found they could not pay for electricity, move money, or apply for travel documents.\n\n## What happened\n\nWeeks earlier, Kenya had routed thousands of government services — and their payments — through a **single eCitizen gateway**. That consolidation made the portal enormously convenient and a **single point of failure**. Anonymous Sudan exploited exactly that, flooding the platform with what ICT Cabinet Secretary **Eliud Owalo** described as \"extraordinary requests\" designed to overwhelm and clog the system.\n\nThe attack rippled far beyond eCitizen. Affected services reportedly included:\n\n- **M-Pesa**, the mobile-money backbone operated by Safaricom, with bank-to-wallet transfers and USSD transactions failing intermittently.\n- **Kenya Power** electricity-token purchases, leaving households unable to top up prepaid meters.\n- **Visa and immigration** processing, prompting emergency **visa-on-arrival** measures.\n- Rail ticketing, business registration, university and hospital websites, and major media outlets.\n\n## Government response\n\nKenyan technical teams **blocked the offending source IP addresses**, though intermittent disruption persisted for several days. Owalo publicly confirmed that **no data was accessed or stolen** — consistent with a DDoS, which floods availability rather than breaching confidentiality. The government framed the incident as a resilience failure to be hardened rather than a data breach.\n\n## Attribution and motive\n\n**Anonymous Sudan** claimed the campaign was retaliation for Kenyan statements it said cast doubt on the **sovereignty of Sudan's government**, amid Nairobi's mediation role in the Sudanese civil war. Security researchers widely assess that, despite its name and stated cause, the group operates as a **pro-Russian** outfit with ties to broader Kremlin-aligned hacktivist networks, specialising in disruptive, low-sophistication DDoS attacks against Western allies and their partners.\n\n## Why it matters\n\nThe eCitizen attack is a cautionary tale about **digital-government centralisation**. Funnelling 5,000 services and their payment rails through one portal delivered efficiency but created a target whose disruption cascaded across finance, energy, transport and immigration simultaneously. It pushed Kenya — and other rapidly-digitising African states — to invest in **DDoS mitigation, traffic scrubbing and redundancy** for critical-information infrastructure, and it showcased how a relatively unsophisticated hacktivist group can paralyse a nation's daily life by attacking availability alone.",
+      "timeline": [
+        {
+          "date": "2023-06",
+          "event": "Kenya migrates roughly 5,000 government services onto a single eCitizen payment gateway, concentrating access in one platform."
+        },
+        {
+          "date": "2023-07-23",
+          "event": "Anonymous Sudan begins a sustained DDoS barrage against eCitizen and other Kenyan online services."
+        },
+        {
+          "date": "2023-07-26",
+          "event": "M-Pesa, Kenya Power token purchases, rail ticketing and visa services suffer intermittent outages as the attack intensifies."
+        },
+        {
+          "date": "2023-07-27",
+          "event": "ICT Cabinet Secretary Eliud Owalo acknowledges the attack, says no data was lost, and reports source IPs are being blocked."
+        },
+        {
+          "date": "2023-07-28",
+          "event": "Anonymous Sudan threatens to escalate after Friday prayers; the government deploys emergency visa-on-arrival procedures."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Attaque DDoS d'Anonymous Sudan contre eCitizen",
+      "summary": "Le groupe hacktiviste pro-russe Anonymous Sudan a submergé le portail gouvernemental kényan eCitizen sous un trafic DDoS, coupant l'accès à environ 5 000 services publics et perturbant M-Pesa, les jetons d'électricité et le traitement des visas pendant plusieurs jours.",
+      "body": "À partir du **23 juillet 2023**, le groupe hacktiviste pro-russe **Anonymous Sudan** a lancé une campagne soutenue de **déni de service distribué (DDoS)** contre **eCitizen**, le portail unifié à travers lequel le gouvernement kényan venait de regrouper environ **5 000 services publics**. En quelques jours, des Kényans ordinaires se sont retrouvés incapables de payer leur électricité, de transférer de l'argent ou de demander des documents de voyage.\n\n## Ce qui s'est passé\n\nQuelques semaines plus tôt, le Kenya avait fait transiter des milliers de services gouvernementaux — et leurs paiements — par une **passerelle eCitizen unique**. Cette consolidation rendait le portail extrêmement pratique et en faisait un **point unique de défaillance**. Anonymous Sudan a exploité précisément cela, inondant la plateforme de ce que le ministre des TIC **Eliud Owalo** a décrit comme des « requêtes extraordinaires » destinées à submerger et engorger le système.\n\nL'attaque s'est propagée bien au-delà d'eCitizen. Les services touchés comprenaient, selon les rapports :\n\n- **M-Pesa**, l'épine dorsale de l'argent mobile exploitée par Safaricom, avec des transferts banque-vers-portefeuille et des transactions USSD défaillants par intermittence.\n- L'achat de **jetons d'électricité Kenya Power**, empêchant les ménages de recharger leurs compteurs prépayés.\n- Le traitement des **visas et de l'immigration**, déclenchant des mesures d'urgence de **visa à l'arrivée**.\n- La billetterie ferroviaire, l'enregistrement des entreprises, des sites universitaires et hospitaliers, ainsi que de grands médias.\n\n## Réponse du gouvernement\n\nLes équipes techniques kényanes ont **bloqué les adresses IP sources** incriminées, même si des perturbations intermittentes ont persisté plusieurs jours. Owalo a publiquement confirmé qu'**aucune donnée n'avait été consultée ou volée** — cohérent avec un DDoS, qui submerge la disponibilité plutôt que de violer la confidentialité. Le gouvernement a présenté l'incident comme une défaillance de résilience à corriger, et non comme une fuite de données.\n\n## Attribution et motif\n\n**Anonymous Sudan** a affirmé que la campagne était une représaille à des déclarations kényanes qui, selon lui, mettaient en doute la **souveraineté du gouvernement du Soudan**, dans le contexte du rôle de médiation de Nairobi dans la guerre civile soudanaise. Les chercheurs en sécurité estiment largement que, malgré son nom et sa cause affichée, le groupe opère comme une structure **pro-russe** liée à des réseaux hacktivistes plus larges alignés sur le Kremlin, spécialisée dans des attaques DDoS perturbatrices et peu sophistiquées contre les alliés occidentaux et leurs partenaires.\n\n## Pourquoi c'est important\n\nL'attaque contre eCitizen est une mise en garde sur la **centralisation du gouvernement numérique**. Faire transiter 5 000 services et leurs canaux de paiement par un seul portail a apporté de l'efficacité, mais a créé une cible dont la perturbation s'est répercutée simultanément sur la finance, l'énergie, les transports et l'immigration. Cela a poussé le Kenya — et d'autres États africains en numérisation rapide — à investir dans l'**atténuation des DDoS, le filtrage du trafic et la redondance** des infrastructures d'information critiques, et a montré comment un groupe hacktiviste relativement peu sophistiqué peut paralyser la vie quotidienne d'une nation en s'attaquant à la seule disponibilité.",
+      "timeline": [
+        {
+          "date": "2023-06",
+          "event": "Le Kenya migre environ 5 000 services gouvernementaux vers une passerelle de paiement eCitizen unique, concentrant l'accès dans une seule plateforme."
+        },
+        {
+          "date": "2023-07-23",
+          "event": "Anonymous Sudan lance un barrage DDoS soutenu contre eCitizen et d'autres services en ligne kényans."
+        },
+        {
+          "date": "2023-07-26",
+          "event": "M-Pesa, l'achat de jetons Kenya Power, la billetterie ferroviaire et les services de visa subissent des coupures intermittentes à mesure que l'attaque s'intensifie."
+        },
+        {
+          "date": "2023-07-27",
+          "event": "Le ministre des TIC Eliud Owalo reconnaît l'attaque, affirme qu'aucune donnée n'a été perdue et indique que les adresses IP sources sont bloquées."
+        },
+        {
+          "date": "2023-07-28",
+          "event": "Anonymous Sudan menace d'intensifier après la prière du vendredi ; le gouvernement déploie des procédures d'urgence de visa à l'arrivée."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2023-07-23T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:11.309Z",
+  "updatedAt": "2026-11-30T20:59:15.094Z"
 }

@@ -1,152 +1,102 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00520",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00520",
   "state": "published",
-  "lang": "en",
-  "title": "Cisco Catalyst SD-WAN Controller authentication bypass exploited as a zero-day (CVE-2026-20182)",
-  "summary": "Cisco disclosed a maximum-severity authentication bypass in Catalyst SD-WAN Controller and Manager that was already being exploited by the UAT-8616 cluster to gain administrative access, prompting CISA to give federal agencies three days to patch.",
-  "dates": {
-    "disclosed": "2026-05-14",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2026-05-14T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:52.825Z"
+  "source": {
+    "key": "cb:cisco-sd-wan-controller-cve-2026-20182-2026-05-14",
+    "hash": "616cd11216b393fd8de863cb23a662e0d9a4b6deaa1161c8691e3fd99b63a972"
   },
-  "claim": null,
+  "disclosedOn": "2026-05-14",
   "classification": {
-    "vector": "zero-day",
-    "impact": "unknown",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "unknown",
+    "vector": "zero-day",
     "responseStatus": "ongoing"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.4,
-    "base": 1.4,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 1.4,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "SEC",
-        "severity": 2
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:U/OS:2/SB:U/SS:U/H:O-SEC2/AS:C/AC:U"
-  },
-  "harm": {
-    "data": null,
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "zero-day",
+    "cisco",
+    "sd-wan",
+    "authentication-bypass",
+    "cisa-kev",
+    "network-edge"
+  ],
+  "rated": "PB:U/PS:U/OB:U/OS:2/SB:U/SS:U/H:O-SEC2",
   "victim": {
-    "id": "ORG-03258",
-    "name": "Cisco Catalyst SD-WAN Controller and Manager",
-    "slug": "cisco-catalyst-sd-wan-controller-and-manager",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "name": "Cisco Catalyst SD-WAN Controller and Manager"
   },
-  "actors": [
-    {
-      "id": "ACT-00233",
-      "name": "UAT-8616",
-      "slug": "uat-8616",
-      "externalIds": {
-        "misp": "c368d31a-8fd1-4d51-8fc4-9ea597bfe5b5",
-        "malpedia": "UAT-8616"
-      }
-    }
+  "actorNames": [
+    "UAT-8616"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [
+  "parties": [
     {
-      "name": "Cisco Catalyst SD-WAN",
-      "slug": "cisco-catalyst-sd-wan"
-    }
-  ],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [
-    "CVE-2026-20182"
-  ],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2026-05-14",
-      "event": "Cisco discloses CVE-2026-20182 with confirmed in-the-wild exploitation; CISA adds it to the Known Exploited Vulnerabilities catalog."
+      "role": "victim",
+      "ref": "ORG-03258",
+      "name": "Cisco Catalyst SD-WAN Controller and Manager"
     },
     {
-      "date": "2026-05-17",
-      "event": "Deadline set by CISA for U.S. federal civilian agencies to remediate the flaw."
+      "role": "actor",
+      "ref": "ACT-00233",
+      "name": "UAT-8616"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/cisco-catalyst-sd-wan",
+      "name": "Cisco Catalyst SD-WAN",
+      "enriched": true
     }
   ],
+  "cves": [
+    {
+      "id": "CVE-2026-20182"
+    }
+  ],
+  "crosswalk": {
+    "cyberbreaches": "cisco-sd-wan-controller-cve-2026-20182-2026-05-14"
+  },
   "references": [
     "https://thehackernews.com/2026/05/cisa-adds-cisco-sd-wan-cve-2026-20182.html",
     "https://www.theregister.com/patches/2026/05/15/cisco-discloses-yet-another-sd-wan-make-me-admin-0-day/5241071",
     "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-critical-sd-wan-flaw-exploited-in-zero-day-attacks/",
     "https://www.tenable.com/blog/faq-about-the-continued-exploitation-of-cisco-catalyst-sd-wan-vulnerabilities-uat-8616"
   ],
-  "crosswalk": {
-    "cyberbreaches": "cisco-sd-wan-controller-cve-2026-20182-2026-05-14"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Cisco Catalyst SD-WAN Controller authentication bypass exploited as a zero-day (CVE-2026-20182)",
+      "summary": "Cisco disclosed a maximum-severity authentication bypass in Catalyst SD-WAN Controller and Manager that was already being exploited by the UAT-8616 cluster to gain administrative access, prompting CISA to give federal agencies three days to patch.",
+      "body": "On **14 May 2026**, **Cisco** disclosed **CVE-2026-20182**, a **CVSS 10.0** authentication bypass in **Catalyst SD-WAN Controller** and **Catalyst SD-WAN Manager** (formerly vSmart and vManage), and confirmed it had already been exploited as a zero-day. The same day, **CISA** added the flaw to its Known Exploited Vulnerabilities catalog and gave U.S. federal civilian agencies until **17 May**, just three days, to remediate.\n\n## The vulnerability\n\nThe flaw lies in the **peering authentication** mechanism used when SD-WAN components establish control connections. By sending crafted requests, an unauthenticated remote attacker can bypass authentication and obtain **administrative privileges** on the controller. From there, an attacker can issue arbitrary NETCONF commands to change configuration, intercept traffic, alter firewall rules or take networks down. All deployment types are affected, including on-premises, Cloud-Pro, Cisco-managed cloud and FedRAMP environments, regardless of configuration. Cisco released patches for every supported release and said there are no workarounds. The bug was found by Rapid7 researchers Stephen Fewer and Jonah Burgess.\n\n## Exploitation\n\nCisco attributed the exploitation with high confidence to **UAT-8616**, the same threat cluster behind the exploitation of the earlier SD-WAN flaw **CVE-2026-20127** in February 2026. After gaining access, the attackers tried to **add SSH keys, modify NETCONF configurations and escalate to root**. Researchers also tracked at least ten distinct clusters exploiting related SD-WAN flaws since March 2026 to drop web shells and command-and-control frameworks such as Godzilla, Behinder and Sliver.\n\n## Why it matters\n\nSD-WAN controllers sit at the heart of enterprise and government wide-area networks, so administrative access to one gives an attacker leverage over every connected branch. CVE-2026-20182 was one in a long series of Cisco SD-WAN zero-days exploited during 2026, showing that network management planes have become a favored target for persistent intrusion.",
+      "timeline": [
+        {
+          "date": "2026-05-14",
+          "event": "Cisco discloses CVE-2026-20182 with confirmed in-the-wild exploitation; CISA adds it to the Known Exploited Vulnerabilities catalog."
+        },
+        {
+          "date": "2026-05-17",
+          "event": "Deadline set by CISA for U.S. federal civilian agencies to remediate the flaw."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Contournement d'authentification de Cisco Catalyst SD-WAN Controller exploité comme zero-day (CVE-2026-20182)",
+      "summary": "Cisco a divulgué un contournement d'authentification de gravité maximale dans Catalyst SD-WAN Controller et Manager, déjà exploité par le groupe UAT-8616 pour obtenir un accès administrateur, conduisant la CISA à accorder trois jours aux agences fédérales pour corriger.",
+      "body": "Le **14 mai 2026**, **Cisco** a divulgué **CVE-2026-20182**, un contournement d'authentification noté **10,0 sur l'échelle CVSS** dans **Catalyst SD-WAN Controller** et **Catalyst SD-WAN Manager** (anciennement vSmart et vManage), et confirmé qu'il avait déjà été exploité comme zero-day. Le même jour, la **CISA** a ajouté la faille à son catalogue des vulnérabilités exploitées et donné aux agences fédérales civiles américaines jusqu'au **17 mai**, soit trois jours seulement, pour y remédier.\n\n## La vulnérabilité\n\nLa faille réside dans le mécanisme d'**authentification d'appairage** utilisé lorsque les composants SD-WAN établissent leurs connexions de contrôle. En envoyant des requêtes forgées, un attaquant distant non authentifié peut contourner l'authentification et obtenir des **privilèges d'administrateur** sur le contrôleur. Il peut ensuite émettre des commandes NETCONF arbitraires pour modifier la configuration, intercepter du trafic, altérer des règles de pare-feu ou mettre des réseaux hors service. Tous les types de déploiement sont concernés, y compris sur site, Cloud-Pro, cloud géré par Cisco et environnements FedRAMP, quelle que soit la configuration. Cisco a publié des correctifs pour toutes les versions prises en charge et indiqué qu'il n'existe aucune solution de contournement. La faille a été découverte par les chercheurs de Rapid7 Stephen Fewer et Jonah Burgess.\n\n## Exploitation\n\nCisco a attribué l'exploitation avec un haut niveau de confiance à **UAT-8616**, le même groupe que celui ayant exploité la précédente faille SD-WAN **CVE-2026-20127** en février 2026. Après avoir obtenu l'accès, les attaquants ont tenté d'**ajouter des clés SSH, de modifier des configurations NETCONF et d'obtenir les privilèges root**. Des chercheurs ont par ailleurs recensé au moins dix groupes distincts exploitant des failles SD-WAN apparentées depuis mars 2026 pour déposer des web shells et des frameworks de commande et contrôle comme Godzilla, Behinder et Sliver.\n\n## Pourquoi c'est important\n\nLes contrôleurs SD-WAN sont au cœur des réseaux étendus des entreprises et des administrations : un accès administrateur à l'un d'eux donne à l'attaquant la main sur toutes les agences qui y sont reliées. CVE-2026-20182 s'inscrit dans une longue série de zero-days Cisco SD-WAN exploités en 2026, signe que les plans de gestion réseau sont devenus une cible privilégiée pour des intrusions persistantes.",
+      "timeline": [
+        {
+          "date": "2026-05-14",
+          "event": "Cisco divulgue CVE-2026-20182 et confirme son exploitation active ; la CISA l'ajoute à son catalogue des vulnérabilités exploitées (KEV)."
+        },
+        {
+          "date": "2026-05-17",
+          "event": "Date limite fixée par la CISA aux agences fédérales civiles américaines pour corriger la faille."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-05-14T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:19.745Z",
+  "updatedAt": "2026-11-30T21:00:52.825Z"
 }

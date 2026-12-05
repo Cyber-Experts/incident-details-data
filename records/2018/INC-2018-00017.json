@@ -1,177 +1,151 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2018-00017",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2018-00017",
   "state": "published",
-  "lang": "en",
-  "title": "Facebook–Cambridge Analytica data scandal",
-  "summary": "Political consultancy Cambridge Analytica improperly obtained the personal data of up to 87 million Facebook users via a personality-quiz app, exploiting Facebook's permissive third-party API to harvest friend networks and build voter-targeting profiles. The scandal triggered a record $5 billion FTC penalty.",
-  "dates": {
-    "disclosed": "2018-03-17",
-    "occurred": "2015-12-11",
-    "confirmed": null,
-    "published": "2018-03-17T12:00:00.000Z",
-    "updated": "2026-11-30T20:58:54.233Z"
+  "source": {
+    "key": "cb:cambridge-analytica-2018",
+    "hash": "8ffee072b39622b34a4817beb9c8410bd76cfed9c50c50ad8fb2f0cd7c51248c"
   },
-  "claim": null,
+  "disclosedOn": "2018-03-17",
+  "occurredOn": "2015-12-11",
   "classification": {
-    "vector": "social-engineering",
-    "impact": "unknown",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "vector": "social-engineering",
     "responseStatus": "resolved"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 5.9,
-    "base": 6.6,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 3.8,
-      "organisations": 1.4,
-      "society": 3.6
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 2
-      },
-      {
-        "party": "organisations",
-        "kind": "PRO",
-        "severity": 2
-      },
-      {
-        "party": "society",
-        "kind": "TRU",
-        "severity": 2
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U",
-      "CO": "9"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:V/PS:2/OB:L/OS:2/SB:H/SS:2/H:P-PRI2+O-PRO2+S-TRU2/AS:R/AC:U/CO:9"
-  },
-  "harm": {
-    "data": null,
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00424",
-    "name": "Facebook",
-    "slug": "facebook",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "US",
-      "GB"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-01294",
-      "name": "Cambridge Analytica",
-      "slug": "cambridge-analytica"
-    }
+  "sectors": [
+    "information"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "countries": [
+    "US",
+    "GB"
+  ],
+  "tags": [
+    "data-harvesting",
+    "privacy",
+    "facebook",
+    "cambridge-analytica",
+    "ftc-settlement",
+    "political-targeting"
+  ],
+  "figures": {
     "recordsAffected": 87000000,
     "peopleAffected": 87000000,
-    "countBasis": "stated",
-    "lossUsd": 5000000000,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "lossUsd": 5000000000
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:V/PS:2/OB:L/OS:2/SB:H/SS:2/H:P-PRI2+O-PRO2+S-TRU2",
+  "victim": {
+    "name": "Facebook",
+    "hq": {
+      "lat": 37.4848,
+      "lng": -122.1484,
+      "city": "Menlo Park, California"
+    }
+  },
+  "actorNames": [
+    "Cambridge Analytica"
+  ],
+  "parties": [
     {
-      "date": "2013-2014",
-      "event": "Researcher Aleksandr Kogan builds the 'thisisyourdigitallife' personality-quiz app, which collects data not only from the ~270,000 people who install it but from their entire friend networks via Facebook's Graph API."
+      "role": "victim",
+      "ref": "ORG-00424",
+      "name": "Facebook"
     },
     {
-      "date": "2014-2015",
-      "event": "Kogan's company Global Science Research passes the harvested dataset to Cambridge Analytica / SCL Group, which uses it to build psychographic voter-targeting models."
-    },
-    {
-      "date": "2015-12-11",
-      "event": "The Guardian first reports that Cambridge Analytica used Facebook-derived data for Ted Cruz's presidential primary campaign. Facebook says it will require the data be deleted."
-    },
-    {
-      "date": "2018-03-17",
-      "event": "The Guardian and The New York Times publish whistleblower Christopher Wylie's account, revealing the scale of the harvesting and that the data was never fully deleted."
-    },
-    {
-      "date": "2018-03-21",
-      "event": "Mark Zuckerberg publicly acknowledges the 'breach of trust' and announces audits and API restrictions."
-    },
-    {
-      "date": "2018-04-04",
-      "event": "Facebook revises its estimate of affected users upward to as many as 87 million."
-    },
-    {
-      "date": "2018-04-10",
-      "event": "Zuckerberg testifies before the U.S. Congress over two days."
-    },
-    {
-      "date": "2019-07-24",
-      "event": "The FTC announces a $5 billion penalty and sweeping 20-year privacy order against Facebook — the largest privacy fine in U.S. history at the time."
+      "role": "actor",
+      "ref": "ACT-01294",
+      "name": "Cambridge Analytica"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "cambridge-analytica-2018"
+  },
   "references": [
     "https://www.ftc.gov/news-events/news/press-releases/2019/07/ftc-imposes-5-billion-penalty-sweeping-new-privacy-restrictions-facebook",
     "https://www.theguardian.com/news/2018/mar/17/cambridge-analytica-facebook-influence-us-election",
     "https://www.washingtonpost.com/business/2021/04/03/facebook-data-leak-insider/",
     "https://www.npr.org/2018/12/04/673144745/100-million-quora-users-affected-by-malicious-data-breach"
   ],
-  "crosswalk": {
-    "cyberbreaches": "cambridge-analytica-2018"
-  },
-  "veris": {
-    "action": [
-      "social"
-    ],
-    "attribute": [],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Facebook–Cambridge Analytica data scandal",
+      "summary": "Political consultancy Cambridge Analytica improperly obtained the personal data of up to 87 million Facebook users via a personality-quiz app, exploiting Facebook's permissive third-party API to harvest friend networks and build voter-targeting profiles. The scandal triggered a record $5 billion FTC penalty.",
+      "body": "On **17 March 2018**, *The Guardian* and *The New York Times* published the account of whistleblower **Christopher Wylie**, revealing that the political consultancy **Cambridge Analytica** had obtained the personal data of tens of millions of **Facebook** users without their consent and used it to build psychographic voter-targeting models. The disclosure became the defining **data-privacy scandal of the social-media era** and led to a record **$5 billion** penalty against Facebook.\n\n## What happened\n\nThe data was not extracted through a hack. It was harvested through Facebook's own platform design. Around **2013–2014**, Cambridge University researcher **Aleksandr Kogan** built a personality-quiz app called **\"thisisyourdigitallife\"** and distributed it via Facebook. Roughly **270,000 people** installed the app and consented to share their data.\n\nThe critical flaw lay in Facebook's **Graph API**, which at the time allowed an app not only to read the installing user's data but also data about **all of that user's friends** — without the friends' knowledge or consent. Through this friend-network multiplier, Kogan's app collected information on **up to 87 million people**, the overwhelming majority of whom never installed anything.\n\nKogan's company, **Global Science Research**, passed the dataset to **Cambridge Analytica** (a subsidiary of SCL Group), which used it to develop psychographic profiles intended to micro-target voters during the 2016 U.S. presidential primaries and general election, as well as other political campaigns.\n\n## Impact\n\n- Up to **87 million Facebook users** had their data harvested, including names, locations, email addresses, page \"likes,\" and inferred psychological traits.\n- Facebook's market value fell by roughly **$100 billion** in the weeks after the story broke amid a #DeleteFacebook movement.\n- The **U.S. Federal Trade Commission** imposed a **$5 billion** penalty in July 2019 — the largest the agency had ever levied for a privacy violation — along with a 20-year order overhauling Facebook's privacy governance and creating an independent board-level privacy committee.\n- The U.K. Information Commissioner's Office fined Facebook **£500,000** (the maximum under pre-GDPR law).\n- **Cambridge Analytica** and SCL Group filed for insolvency in May 2018.\n\n## Why it matters\n\nThe scandal reframed personal data as a **systemic platform-governance problem** rather than a series of isolated breaches. It exposed how permissive third-party API design — granting apps access to non-consenting users' data through friend graphs — could be weaponized at population scale. The fallout accelerated global privacy regulation (the EU's GDPR took effect two months later), prompted Facebook to lock down its developer APIs, and established the precedent that platforms can be held financially accountable for how third parties exploit their data-sharing architecture.\n\nIt remains the canonical case study in **consent, secondary data use, and political micro-targeting**, cited in virtually every modern data-protection curriculum.",
+      "timeline": [
+        {
+          "date": "2013-2014",
+          "event": "Researcher Aleksandr Kogan builds the 'thisisyourdigitallife' personality-quiz app, which collects data not only from the ~270,000 people who install it but from their entire friend networks via Facebook's Graph API."
+        },
+        {
+          "date": "2014-2015",
+          "event": "Kogan's company Global Science Research passes the harvested dataset to Cambridge Analytica / SCL Group, which uses it to build psychographic voter-targeting models."
+        },
+        {
+          "date": "2015-12-11",
+          "event": "The Guardian first reports that Cambridge Analytica used Facebook-derived data for Ted Cruz's presidential primary campaign. Facebook says it will require the data be deleted."
+        },
+        {
+          "date": "2018-03-17",
+          "event": "The Guardian and The New York Times publish whistleblower Christopher Wylie's account, revealing the scale of the harvesting and that the data was never fully deleted."
+        },
+        {
+          "date": "2018-03-21",
+          "event": "Mark Zuckerberg publicly acknowledges the 'breach of trust' and announces audits and API restrictions."
+        },
+        {
+          "date": "2018-04-04",
+          "event": "Facebook revises its estimate of affected users upward to as many as 87 million."
+        },
+        {
+          "date": "2018-04-10",
+          "event": "Zuckerberg testifies before the U.S. Congress over two days."
+        },
+        {
+          "date": "2019-07-24",
+          "event": "The FTC announces a $5 billion penalty and sweeping 20-year privacy order against Facebook — the largest privacy fine in U.S. history at the time."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Scandale des données Facebook–Cambridge Analytica",
+      "summary": "Le cabinet de conseil politique Cambridge Analytica a obtenu de manière abusive les données personnelles de jusqu'à 87 millions d'utilisateurs Facebook via une application de quiz de personnalité, exploitant l'API tierce permissive de Facebook pour collecter les réseaux d'amis et bâtir des profils de ciblage électoral. Le scandale a entraîné une amende record de 5 milliards de dollars de la FTC.",
+      "body": "Le **17 mars 2018**, *The Guardian* et *The New York Times* ont publié le témoignage du lanceur d'alerte **Christopher Wylie**, révélant que le cabinet de conseil politique **Cambridge Analytica** avait obtenu les données personnelles de dizaines de millions d'utilisateurs de **Facebook** sans leur consentement et les avait utilisées pour bâtir des modèles psychographiques de ciblage électoral. Cette révélation est devenue le **scandale de confidentialité des données emblématique de l'ère des réseaux sociaux** et a donné lieu à une amende record de **5 milliards de dollars** contre Facebook.\n\n## Ce qui s'est passé\n\nLes données n'ont pas été extraites par un piratage. Elles ont été collectées via la conception même de la plateforme Facebook. Vers **2013-2014**, le chercheur de l'université de Cambridge **Aleksandr Kogan** a développé une application de quiz de personnalité baptisée **« thisisyourdigitallife »** et l'a diffusée via Facebook. Environ **270 000 personnes** ont installé l'application et consenti à partager leurs données.\n\nLa faille critique résidait dans l'**API Graph** de Facebook, qui permettait alors à une application non seulement de lire les données de l'utilisateur installant l'application, mais aussi celles de **tous les amis de cet utilisateur** — à l'insu de ces amis et sans leur consentement. Grâce à ce multiplicateur de réseau d'amis, l'application de Kogan a collecté des informations sur **jusqu'à 87 millions de personnes**, dont l'immense majorité n'avait jamais rien installé.\n\nLa société de Kogan, **Global Science Research**, a transmis le jeu de données à **Cambridge Analytica** (filiale de SCL Group), qui s'en est servi pour élaborer des profils psychographiques destinés au micro-ciblage des électeurs lors des primaires et de l'élection présidentielle américaine de 2016, ainsi que d'autres campagnes politiques.\n\n## Impact\n\n- Jusqu'à **87 millions d'utilisateurs Facebook** ont vu leurs données collectées, notamment leurs noms, localisations, adresses e-mail, « j'aime » de pages et traits psychologiques inférés.\n- La valeur boursière de Facebook a chuté d'environ **100 milliards de dollars** dans les semaines suivant l'éclatement de l'affaire, sur fond de mouvement #DeleteFacebook.\n- La **Federal Trade Commission** américaine a infligé une amende de **5 milliards de dollars** en juillet 2019 — la plus lourde jamais prononcée par l'agence pour une violation de la confidentialité — assortie d'une ordonnance de 20 ans réorganisant la gouvernance de la confidentialité chez Facebook et créant un comité de confidentialité indépendant au niveau du conseil d'administration.\n- L'Information Commissioner's Office britannique a infligé à Facebook une amende de **500 000 £** (le maximum prévu par la loi antérieure au RGPD).\n- **Cambridge Analytica** et SCL Group ont déposé le bilan en mai 2018.\n\n## Pourquoi c'est important\n\nLe scandale a recadré la question des données personnelles comme un **problème systémique de gouvernance des plateformes** plutôt qu'une série de violations isolées. Il a mis en lumière comment une conception permissive des API tierces — accordant aux applications l'accès aux données d'utilisateurs non consentants via les graphes d'amis — pouvait être instrumentalisée à l'échelle d'une population. Les retombées ont accéléré la régulation mondiale de la confidentialité (le RGPD de l'UE est entré en vigueur deux mois plus tard), poussé Facebook à verrouiller ses API destinées aux développeurs et établi le précédent selon lequel les plateformes peuvent être tenues financièrement responsables de la manière dont des tiers exploitent leur architecture de partage de données.\n\nIl demeure l'étude de cas canonique en matière de **consentement, d'usage secondaire des données et de micro-ciblage politique**, citée dans pratiquement tous les programmes modernes de protection des données.",
+      "timeline": [
+        {
+          "date": "2013-2014",
+          "event": "Le chercheur Aleksandr Kogan développe l'application de quiz de personnalité « thisisyourdigitallife », qui collecte des données non seulement auprès des ~270 000 personnes qui l'installent mais aussi de l'ensemble de leurs réseaux d'amis via l'API Graph de Facebook."
+        },
+        {
+          "date": "2014-2015",
+          "event": "La société de Kogan, Global Science Research, transmet le jeu de données collecté à Cambridge Analytica / SCL Group, qui s'en sert pour bâtir des modèles psychographiques de ciblage électoral."
+        },
+        {
+          "date": "2015-12-11",
+          "event": "The Guardian révèle pour la première fois que Cambridge Analytica a utilisé des données issues de Facebook pour la campagne des primaires présidentielles de Ted Cruz. Facebook annonce qu'il exigera la suppression des données."
+        },
+        {
+          "date": "2018-03-17",
+          "event": "The Guardian et The New York Times publient le témoignage du lanceur d'alerte Christopher Wylie, révélant l'ampleur de la collecte et que les données n'ont jamais été entièrement supprimées."
+        },
+        {
+          "date": "2018-03-21",
+          "event": "Mark Zuckerberg reconnaît publiquement la « rupture de confiance » et annonce des audits et des restrictions d'API."
+        },
+        {
+          "date": "2018-04-04",
+          "event": "Facebook révise à la hausse son estimation des utilisateurs concernés, jusqu'à 87 millions."
+        },
+        {
+          "date": "2018-04-10",
+          "event": "Zuckerberg témoigne devant le Congrès américain pendant deux jours."
+        },
+        {
+          "date": "2019-07-24",
+          "event": "La FTC annonce une amende de 5 milliards de dollars et une ordonnance de confidentialité de 20 ans contre Facebook — la plus lourde amende de confidentialité de l'histoire des États-Unis à l'époque."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2018-03-17T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:25:59.381Z",
+  "updatedAt": "2026-11-30T20:58:54.233Z"
 }

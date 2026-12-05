@@ -1,169 +1,119 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00342",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00342",
   "state": "published",
-  "lang": "en",
-  "title": "Ransomware attack on Signature Healthcare forces Brockton Hospital to divert ambulances",
-  "summary": "A cyberattack on Massachusetts provider Signature Healthcare took Brockton Hospital's electronic systems offline, forcing ambulance diversions, cancelled chemotherapy and weeks of paper-based downtime procedures; the Anubis ransomware group claimed to have stolen 2TB of data.",
-  "dates": {
-    "disclosed": "2026-04-07",
-    "occurred": "2026-04-06",
-    "confirmed": null,
-    "published": "2026-04-07T12:00:00.000Z",
-    "updated": "2026-11-28T20:29:57.913Z"
+  "source": {
+    "key": "cb:signature-healthcare-brockton-hospital-2026-04-07",
+    "hash": "afc74884132168af1882644fdd9fe6854cb87f832ac1bb6623eb67287b7393ff"
   },
-  "claim": null,
+  "disclosedOn": "2026-04-07",
+  "occurredOn": "2026-04-06",
   "classification": {
-    "vector": "unknown",
+    "confidence": "confirmed",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "confirmed",
-    "actorType": "criminal",
-    "responseStatus": "contained"
+    "responseStatus": "contained",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 4.4,
-    "base": 4.4,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 1.4,
-      "organisations": 2.1,
-      "society": 1.8
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "LIF",
-        "severity": 2
-      },
-      {
-        "party": "people",
-        "kind": "FUN",
-        "severity": 2
-      },
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 3
-      },
-      {
-        "party": "society",
-        "kind": "FUN",
-        "severity": 2
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:2/OB:L/OS:3/SB:L/SS:2/H:P-LIF2+P-FUN2+O-FUN3+S-FUN2/AS:C/AC:U"
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "ransomware",
+    "hospital",
+    "ambulance-diversion",
+    "anubis",
+    "massachusetts",
+    "brockton-hospital"
+  ],
+  "figures": {
+    "peopleAffected": 500
   },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "special",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "rated": "PB:U/PS:2/OB:L/OS:3/SB:L/SS:2/H:P-LIF2+P-FUN2+O-FUN3+S-FUN2",
   "victim": {
-    "id": "ORG-03086",
-    "name": "Signature Healthcare",
-    "slug": "signature-healthcare",
-    "sectors": [
-      "healthcare"
-    ],
-    "naics": [
-      "62"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "name": "Signature Healthcare"
   },
-  "actors": [
-    {
-      "id": "ACT-00228",
-      "name": "Anubis",
-      "slug": "anubis"
-    }
+  "actorNames": [
+    "Anubis"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": 500,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "parties": [
     {
-      "date": "2026-04-06",
-      "event": "Signature Healthcare detects a cybersecurity incident and takes electronic systems offline."
+      "role": "victim",
+      "ref": "ORG-03086",
+      "name": "Signature Healthcare"
     },
     {
-      "date": "2026-04-07",
-      "event": "Chemotherapy infusions are cancelled at the Greene Cancer Center."
-    },
-    {
-      "date": "2026-04-08",
-      "event": "Brockton Hospital's emergency department goes on divert and ambulances are redirected to other facilities."
-    },
-    {
-      "date": "2026-04-09",
-      "event": "The Anubis ransomware group claims the attack, alleging theft of 2TB of data and setting a payment deadline."
-    },
-    {
-      "date": "2026-04-15",
-      "event": "The hospital says downtime procedures will continue for another two weeks."
+      "role": "actor",
+      "ref": "ACT-00228",
+      "name": "Anubis"
     }
-  ],
-  "references": [
-    "https://www.hipaajournal.com/signature-healthcare-brockton-hospital-cyberattack/",
-    "https://databreaches.net/2026/04/11/brockton-hospital-still-dealing-with-aftermath-of-ransomware-attack/"
   ],
   "crosswalk": {
     "cyberbreaches": "signature-healthcare-brockton-hospital-2026-04-07"
   },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "references": [
+    "https://www.hipaajournal.com/signature-healthcare-brockton-hospital-cyberattack/",
+    "https://databreaches.net/2026/04/11/brockton-hospital-still-dealing-with-aftermath-of-ransomware-attack/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Ransomware attack on Signature Healthcare forces Brockton Hospital to divert ambulances",
+      "summary": "A cyberattack on Massachusetts provider Signature Healthcare took Brockton Hospital's electronic systems offline, forcing ambulance diversions, cancelled chemotherapy and weeks of paper-based downtime procedures; the Anubis ransomware group claimed to have stolen 2TB of data.",
+      "body": "On **6 April 2026**, **Signature Healthcare**, the health system that operates **Brockton Hospital** in Brockton, Massachusetts, detected a **cybersecurity incident** and took its electronic systems offline. The disruption quickly reached patient care: chemotherapy infusions at the hospital's Greene Cancer Center were cancelled on 7 April, and on 8 April the emergency department went on **divert**, sending ambulances to other hospitals.\n\nWith the electronic medical record system offline, staff switched to paper. The patient portal was unavailable, new prescriptions could not be filled, requests for medical records went unanswered, and lab work and testing continued with delays. On **15 April** the hospital said it expected to remain on downtime procedures for about two more weeks. Chief executive **Bob Haffey** said the priority was ensuring that all patients received high-quality care, particularly anyone with a medical emergency.\n\n## Anubis claim\n\nOn **9 April**, the **Anubis** ransomware group claimed responsibility, alleging it had stolen around **2TB of data**, including patient information, and encrypted files. The group used a double-extortion countdown on its leak site and gave Signature Healthcare about a week to pay; the listing was later removed from the site. Signature Healthcare did not confirm what data, if any, had been taken.\n\n## Why it matters\n\nThe attack is a typical example of how ransomware against a single community hospital causes direct clinical harm: diverted ambulances, delayed cancer treatment and pharmacy disruption for patients who often have no nearby alternative. Healthcare was the sector most targeted by publicly disclosed ransomware attacks in April 2026, and Anubis is one of the newer groups that both encrypts systems and threatens to publish stolen data.",
+      "timeline": [
+        {
+          "date": "2026-04-06",
+          "event": "Signature Healthcare detects a cybersecurity incident and takes electronic systems offline."
+        },
+        {
+          "date": "2026-04-07",
+          "event": "Chemotherapy infusions are cancelled at the Greene Cancer Center."
+        },
+        {
+          "date": "2026-04-08",
+          "event": "Brockton Hospital's emergency department goes on divert and ambulances are redirected to other facilities."
+        },
+        {
+          "date": "2026-04-09",
+          "event": "The Anubis ransomware group claims the attack, alleging theft of 2TB of data and setting a payment deadline."
+        },
+        {
+          "date": "2026-04-15",
+          "event": "The hospital says downtime procedures will continue for another two weeks."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Une attaque par rançongiciel contre Signature Healthcare contraint le Brockton Hospital à dérouter ses ambulances",
+      "summary": "Une cyberattaque contre l'établissement de santé du Massachusetts Signature Healthcare a mis hors ligne les systèmes informatiques du Brockton Hospital, entraînant le déroutement d'ambulances, l'annulation de chimiothérapies et plusieurs semaines de fonctionnement en mode dégradé sur papier ; le groupe de rançongiciel Anubis a affirmé avoir volé 2 To de données.",
+      "body": "Le **6 avril 2026**, **Signature Healthcare**, le système de santé qui exploite le **Brockton Hospital** à Brockton, dans le Massachusetts, a détecté un **incident de cybersécurité** et mis ses systèmes informatiques hors ligne. Les perturbations ont rapidement touché les soins : des perfusions de chimiothérapie ont été annulées le 7 avril au Greene Cancer Center de l'hôpital, et le 8 avril le service des urgences est passé en **déroutement**, envoyant les ambulances vers d'autres hôpitaux.\n\nLe dossier médical informatisé étant hors service, le personnel est passé au papier. Le portail patients était indisponible, les nouvelles ordonnances ne pouvaient pas être délivrées, les demandes de dossiers médicaux restaient sans réponse, et les analyses et examens se poursuivaient avec du retard. Le **15 avril**, l'hôpital a indiqué qu'il resterait en mode dégradé pendant environ deux semaines supplémentaires. Le directeur général, **Bob Haffey**, a déclaré que la priorité était de garantir des soins de qualité à tous les patients, en particulier aux urgences.\n\n## La revendication d'Anubis\n\nLe **9 avril**, le groupe de rançongiciel **Anubis** a revendiqué l'attaque, affirmant avoir dérobé environ **2 To de données**, dont des informations de patients, et chiffré des fichiers. Le groupe a affiché un compte à rebours de double extorsion sur son site de fuite et laissé environ une semaine à Signature Healthcare pour payer ; l'annonce a ensuite été retirée du site. Signature Healthcare n'a pas confirmé quelles données auraient été dérobées.\n\n## Pourquoi c'est important\n\nL'attaque illustre la manière dont un rançongiciel visant un seul hôpital de proximité cause des dommages cliniques directs : ambulances déroutées, traitements anticancéreux retardés et pharmacie perturbée pour des patients qui n'ont souvent pas d'alternative à proximité. La santé a été le secteur le plus visé par les attaques de rançongiciel rendues publiques en avril 2026, et Anubis fait partie des groupes récents qui à la fois chiffrent les systèmes et menacent de publier les données volées.",
+      "timeline": [
+        {
+          "date": "2026-04-06",
+          "event": "Signature Healthcare détecte un incident de cybersécurité et met ses systèmes informatiques hors ligne."
+        },
+        {
+          "date": "2026-04-07",
+          "event": "Des perfusions de chimiothérapie sont annulées au Greene Cancer Center."
+        },
+        {
+          "date": "2026-04-08",
+          "event": "Le service des urgences du Brockton Hospital passe en déroutement et les ambulances sont redirigées vers d'autres établissements."
+        },
+        {
+          "date": "2026-04-09",
+          "event": "Le groupe de rançongiciel Anubis revendique l'attaque, affirme avoir volé 2 To de données et fixe une échéance de paiement."
+        },
+        {
+          "date": "2026-04-15",
+          "event": "L'hôpital annonce que les procédures de fonctionnement dégradé se poursuivront encore deux semaines."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-04-07T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:14.253Z",
+  "updatedAt": "2026-11-28T20:29:57.913Z"
 }

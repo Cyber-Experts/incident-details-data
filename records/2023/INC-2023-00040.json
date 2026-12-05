@@ -1,129 +1,52 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2023-00040",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2023-00040",
   "state": "published",
-  "lang": "en",
-  "title": "e-Devlet (e-Government Gateway) data breach",
-  "summary": "Turkey's central e-Government portal was harvested for the records of an estimated 85 million citizens and residents, with ID numbers, addresses, phone numbers, family links, health and financial data sold online and updated in near real time.",
-  "dates": {
-    "disclosed": "2023-06-09",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2023-06-09T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:14.834Z"
+  "source": {
+    "key": "cb:e-devlet-2023",
+    "hash": "22e881d7552df42e5c99da2b1f8f4113512bd87c232ba53e2fc4153a1d7fc2e8"
   },
-  "claim": null,
+  "disclosedOn": "2023-06-09",
   "classification": {
-    "vector": "unknown",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "impact": "data-theft",
     "responseStatus": "ongoing"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 5.6,
-    "base": 6.2,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 6,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:V/PS:3/OB:L/OS:U/SB:N/SS:0/H:P-PRI3/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "special",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00962",
-    "name": "e-Devlet",
-    "slug": "e-devlet",
-    "sectors": [
-      "public-administration"
-    ],
-    "naics": [
-      "92"
-    ],
-    "countries": [
-      "TR"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "TR"
+  ],
+  "tags": [
+    "data-breach",
+    "e-devlet",
+    "national-id",
+    "government-leak",
+    "data-brokering"
+  ],
+  "figures": {
     "recordsAffected": 85000000,
-    "peopleAffected": 85000000,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "peopleAffected": 85000000
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:V/PS:3/OB:L/OS:U/SB:N/SS:0/H:P-PRI3",
+  "victim": {
+    "name": "e-Devlet",
+    "hq": {
+      "lat": 39.9208,
+      "lng": 32.8541,
+      "city": "Ankara"
+    }
+  },
+  "parties": [
     {
-      "date": "2023-06-09",
-      "event": "Reports emerge that a website, sorgupaneli.org, is selling personal data harvested from Turkey's e-Devlet portal, claiming to cover citizens including President Erdoğan."
-    },
-    {
-      "date": "2023-06",
-      "event": "Digital-rights scholar Yaman Akdeniz calls for an immediate investigation; authorities initially stay silent or deny a breach."
-    },
-    {
-      "date": "2024-03-08",
-      "event": "Follow-up reporting confirms Turkish citizens' data is still being harvested and sold via panel sites and Telegram, updated in near real time."
-    },
-    {
-      "date": "2024-08-21",
-      "event": "Investigations document data being offered for as little as 100 Turkish lira, with the dataset estimated at 85 million people."
-    },
-    {
-      "date": "2024-09-12",
-      "event": "Transport and Infrastructure Minister Abdulkadir Uraloğlu becomes the first senior official to confirm citizens' data was stolen from e-Devlet during the pandemic."
+      "role": "victim",
+      "ref": "ORG-00962",
+      "name": "e-Devlet"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "e-devlet-2023"
+  },
   "references": [
     "https://balkaninsight.com/2023/06/09/turkish-citizens-personal-data-offered-online-after-govt-site-hacked/bi/",
     "https://balkaninsight.com/2024/09/12/turkish-minister-confirms-e-govt-system-was-hacked-in-pandemic/",
@@ -131,20 +54,63 @@
     "https://globalvoices.org/2024/08/21/100-tl-for-your-data-how-turkish-citizens-lost-all-expectations-of-data-security-and-privacy/",
     "https://one2call.net/blog/details-of-85-million-people-leaked-turkish-government-site-hacked"
   ],
-  "crosswalk": {
-    "cyberbreaches": "e-devlet-2023"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "e-Devlet (e-Government Gateway) data breach",
+      "summary": "Turkey's central e-Government portal was harvested for the records of an estimated 85 million citizens and residents, with ID numbers, addresses, phone numbers, family links, health and financial data sold online and updated in near real time.",
+      "body": "Beginning in **June 2023**, the personal records of an estimated **85 million** Turkish citizens and residents — effectively the country's entire population — were found being sold online after being harvested from **e-Devlet**, Turkey's central e-Government Gateway.\n\n## What happened\n\n**e-Devlet** is the single sign-on portal through which Turks access thousands of public services: tax records, health data, property and vehicle registration, education credentials, and judicial records. Reporting that surfaced on **9 June 2023** revealed that a site called **sorgupaneli.org** was offering Turkish citizens' private data in exchange for a free membership signup, with \"premium\" tiers promising more sensitive fields. The operators boasted they could supply the records of high-profile figures, including President **Recep Tayyip Erdoğan**, opposition leader **Kemal Kılıçdaroğlu**, and former president **Abdullah Gül**.\n\nThe exposed fields went far beyond static identity data. They included **national ID numbers, phone numbers, home addresses, family-member links, education and health records, banking credentials, tax status, and property details** — and, critically, the data was being **updated in near real time**, indicating ongoing unauthorized access to live government systems rather than a one-time dump.\n\n## Impact\n\n- An estimated **85 million** people exposed — described in reporting as the most extensive data breach in Turkish history.\n- Because the data was continuously refreshed, victims could not \"age out\" of the exposure; queries returned current addresses and phone numbers.\n- A thriving data-brokering ecosystem emerged, with records sold for as little as **100 Turkish lira** through panel websites and Telegram groups.\n\n## Official response\n\nFor more than a year, Turkish authorities **denied or stayed silent** on the breach. The turning point came on **12 September 2024**, when Transport and Infrastructure Minister **Abdulkadir Uraloğlu** became the first senior official to publicly confirm that citizens' data had been stolen from e-Devlet **during the COVID-19 pandemic**, contradicting earlier government reassurances.\n\n## Why it matters\n\nThe e-Devlet breach showed how a centralized digital-government platform becomes a single point of catastrophic failure. Unlike the 2016 [MERNIS leak](/en/turkish-citizenship-database-2016), which was a static snapshot, e-Devlet's data was **live and self-refreshing**, turning the breach into a persistent surveillance and fraud utility. The episode — official denial followed by belated confirmation, with no remediation for citizens — became a defining argument in Turkey's debate over data-protection enforcement and a 2025 cybersecurity law criticized as a censorship tool.",
+      "timeline": [
+        {
+          "date": "2023-06-09",
+          "event": "Reports emerge that a website, sorgupaneli.org, is selling personal data harvested from Turkey's e-Devlet portal, claiming to cover citizens including President Erdoğan."
+        },
+        {
+          "date": "2023-06",
+          "event": "Digital-rights scholar Yaman Akdeniz calls for an immediate investigation; authorities initially stay silent or deny a breach."
+        },
+        {
+          "date": "2024-03-08",
+          "event": "Follow-up reporting confirms Turkish citizens' data is still being harvested and sold via panel sites and Telegram, updated in near real time."
+        },
+        {
+          "date": "2024-08-21",
+          "event": "Investigations document data being offered for as little as 100 Turkish lira, with the dataset estimated at 85 million people."
+        },
+        {
+          "date": "2024-09-12",
+          "event": "Transport and Infrastructure Minister Abdulkadir Uraloğlu becomes the first senior official to confirm citizens' data was stolen from e-Devlet during the pandemic."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Fuite de données d'e-Devlet (portail e-gouvernement)",
+      "summary": "Le portail central e-gouvernement de la Turquie a été pillé pour les dossiers d'environ 85 millions de citoyens et résidents, avec numéros d'identité, adresses, téléphones, liens familiaux, données de santé et financières vendus en ligne et mis à jour quasiment en temps réel.",
+      "body": "À partir de **juin 2023**, les dossiers personnels d'environ **85 millions** de citoyens et résidents turcs — soit pratiquement toute la population du pays — ont été retrouvés en vente en ligne après avoir été pillés sur **e-Devlet**, le portail central e-gouvernement de la Turquie.\n\n## Ce qui s'est passé\n\n**e-Devlet** est le portail d'authentification unique par lequel les Turcs accèdent à des milliers de services publics : dossiers fiscaux, données de santé, immatriculation des biens et des véhicules, diplômes et dossiers judiciaires. Des reportages parus le **9 juin 2023** ont révélé qu'un site nommé **sorgupaneli.org** proposait les données privées des citoyens turcs en échange d'une inscription gratuite, avec des paliers « premium » promettant des champs plus sensibles. Les opérateurs se vantaient de pouvoir fournir les dossiers de personnalités, dont le président **Recep Tayyip Erdoğan**, le chef de l'opposition **Kemal Kılıçdaroğlu** et l'ancien président **Abdullah Gül**.\n\nLes champs exposés allaient bien au-delà des données d'identité statiques. Ils comprenaient **numéros d'identité nationaux, numéros de téléphone, adresses, liens familiaux, dossiers scolaires et de santé, identifiants bancaires, situation fiscale et détails de propriété** — et, fait crucial, les données étaient **mises à jour quasiment en temps réel**, indiquant un accès non autorisé continu à des systèmes gouvernementaux actifs plutôt qu'un dump ponctuel.\n\n## Conséquences\n\n- Environ **85 millions** de personnes exposées — décrite dans les reportages comme la fuite de données la plus vaste de l'histoire turque.\n- Les données étant continuellement actualisées, les victimes ne pouvaient pas « sortir » de l'exposition ; les requêtes renvoyaient adresses et numéros actuels.\n- Un écosystème florissant de courtage de données a émergé, avec des dossiers vendus pour aussi peu que **100 livres turques** via des sites « panel » et des groupes Telegram.\n\n## Réponse officielle\n\nPendant plus d'un an, les autorités turques ont **nié ou gardé le silence** sur la fuite. Le tournant est survenu le **12 septembre 2024**, lorsque le ministre des Transports et des Infrastructures **Abdulkadir Uraloğlu** est devenu le premier haut responsable à confirmer publiquement que les données des citoyens avaient été volées d'e-Devlet **durant la pandémie de COVID-19**, contredisant les assurances gouvernementales antérieures.\n\n## Pourquoi c'est important\n\nLa fuite e-Devlet a montré comment une plateforme de gouvernement numérique centralisée devient un point de défaillance unique et catastrophique. Contrairement à la [fuite MERNIS de 2016](/fr/turkish-citizenship-database-2016), un instantané statique, les données d'e-Devlet étaient **actives et auto-actualisées**, transformant la fuite en un outil persistant de surveillance et de fraude. L'épisode — déni officiel suivi d'une confirmation tardive, sans réparation pour les citoyens — est devenu un argument central du débat turc sur l'application de la protection des données et d'une loi de cybersécurité de 2025 critiquée comme outil de censure.",
+      "timeline": [
+        {
+          "date": "2023-06-09",
+          "event": "Des informations émergent indiquant qu'un site, sorgupaneli.org, vend des données personnelles pillées sur le portail e-Devlet, prétendant couvrir des citoyens dont le président Erdoğan."
+        },
+        {
+          "date": "2023-06",
+          "event": "Le juriste spécialiste des droits numériques Yaman Akdeniz réclame une enquête immédiate ; les autorités gardent d'abord le silence ou nient une fuite."
+        },
+        {
+          "date": "2024-03-08",
+          "event": "Des reportages de suivi confirment que les données des citoyens turcs sont toujours pillées et vendues via des sites « panel » et Telegram, mises à jour quasiment en temps réel."
+        },
+        {
+          "date": "2024-08-21",
+          "event": "Des enquêtes documentent des données proposées pour aussi peu que 100 livres turques, le jeu de données étant estimé à 85 millions de personnes."
+        },
+        {
+          "date": "2024-09-12",
+          "event": "Le ministre des Transports et des Infrastructures Abdulkadir Uraloğlu devient le premier haut responsable à confirmer que les données des citoyens ont été volées d'e-Devlet durant la pandémie."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2023-06-09T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:11.054Z",
+  "updatedAt": "2026-11-30T20:59:14.834Z"
 }

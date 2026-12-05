@@ -1,135 +1,64 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2022-00051",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2022-00051",
   "state": "published",
-  "lang": "en",
-  "title": "Albania HomeLand Justice destructive wiper (Iran MOIS, 2022)",
-  "summary": "Iran's Ministry of Intelligence and Security, operating as 'HomeLand Justice', spent 14 months dwelling in Albanian government networks before launching ransomware-style file encryption and disk-wiping malware. Albania suspended online public services and became the first country in history to sever diplomatic ties with another state over a cyberattack.",
-  "dates": {
-    "disclosed": "2022-07-15",
-    "occurred": "2021-05-01",
-    "confirmed": null,
-    "published": "2022-07-15T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:11.527Z"
+  "source": {
+    "key": "cb:albania-homelandjustice-2022",
+    "hash": "8a8f0286491d27efee8973cd9a5118306b939dc4c71af4badf03358c0e8369a5"
   },
-  "claim": null,
+  "disclosedOn": "2022-07-15",
+  "occurredOn": "2021-05-01",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "destruction",
     "motive": "sabotage",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "unknown",
     "responseStatus": "contained"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 5.9,
-    "base": 6.5,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 2.1,
-      "society": 5.6
-    },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 3
-      },
-      {
-        "party": "organisations",
-        "kind": "SEC",
-        "severity": 2
-      },
-      {
-        "party": "society",
-        "kind": "FUN",
-        "severity": 2
-      },
-      {
-        "party": "society",
-        "kind": "SEC",
-        "severity": 3
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:L/OS:3/SB:H/SS:3/H:O-FUN3+O-SEC2+S-FUN2+S-SEC3/AS:R/AC:U"
-  },
-  "harm": {
-    "data": null,
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": "destroyed",
-    "disrupted": true,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "AL"
+  ],
+  "tags": [
+    "wiper",
+    "state-sponsored",
+    "iran",
+    "mois",
+    "homeland-justice",
+    "diplomatic-rupture",
+    "albania",
+    "geopolitical"
+  ],
+  "rated": "PB:U/PS:U/OB:L/OS:3/SB:H/SS:3/H:O-FUN3+O-SEC2+S-FUN2+S-SEC3",
   "victim": {
-    "id": "ORG-00875",
     "name": "Government of Albania",
-    "slug": "government-of-albania",
-    "sectors": [
-      "public-administration"
-    ],
-    "naics": [
-      "92"
-    ],
-    "countries": [
-      "AL"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 41.3275,
+      "lng": 19.8189,
+      "city": "Tirana, Albania"
+    }
   },
-  "actors": [
+  "actorNames": [
+    "HomeLand Justice",
+    "Iran MOIS"
+  ],
+  "parties": [
     {
-      "id": "ACT-00132",
-      "name": "HomeLand Justice",
-      "slug": "homeland-justice",
-      "externalIds": {
-        "misp": "bfc538e1-9205-420a-8641-6292023ecd08",
-        "malpedia": "HomeLand Justice"
-      }
+      "role": "victim",
+      "ref": "ORG-00875",
+      "name": "Government of Albania"
     },
     {
-      "id": "ACT-00133",
-      "name": "Iran MOIS",
-      "slug": "iran-mois"
+      "role": "actor",
+      "ref": "ACT-00132",
+      "name": "HomeLand Justice"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00133",
+      "name": "Iran MOIS"
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
   "techniques": [
     "T1003.001",
     "T1021.001",
@@ -157,33 +86,10 @@
     "T1685",
     "T1685.001"
   ],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2021-05",
-      "event": "Iranian state cyber actors gain initial access to Albanian government networks (approximately 14 months before the destructive payload)."
-    },
-    {
-      "date": "2022-05",
-      "event": "Lateral movement, network reconnaissance, and credential harvesting across Albanian government networks."
-    },
-    {
-      "date": "2022-07-15",
-      "event": "HomeLand Justice launches ransomware-style file encryption and disk-wiping malware against Albanian government systems. Anti-MEK (Mojahedin-e-Khalq) messaging is left on desktops. Albania suspends online public services."
-    },
-    {
-      "date": "2022-09-06",
-      "event": "Albania severs diplomatic ties with Iran — the first time any country has cut diplomatic relations over a cyberattack — and gives Iranian embassy staff 24 hours to leave."
-    },
-    {
-      "date": "2022-09-08",
-      "event": "Microsoft publicly attributes the operation to Iran. The U.S. Treasury imposes sanctions on Iran's Ministry of Intelligence and Security (MOIS) and its Minister."
-    },
-    {
-      "date": "2022-09-21",
-      "event": "CISA, FBI publish joint cybersecurity advisory AA22-264A detailing Iranian state cyber actors' tactics."
-    }
-  ],
+  "crosswalk": {
+    "mitre-attack": "C0038",
+    "cyberbreaches": "albania-homelandjustice-2022"
+  },
   "references": [
     "https://www.cisa.gov/news-events/cybersecurity-advisories/aa22-264a",
     "https://www.microsoft.com/en-us/security/blog/2022/09/08/microsoft-investigates-iranian-attacks-against-the-albanian-government/",
@@ -191,22 +97,71 @@
     "https://thehackernews.com/2022/09/us-imposes-new-sanctions-on-iran-over.html",
     "https://cyberlaw.ccdcoe.org/wiki/Homeland_Justice_operations_against_Albania_(2022)"
   ],
-  "crosswalk": {
-    "mitre-attack": "C0038",
-    "cyberbreaches": "albania-homelandjustice-2022"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "integrity"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Grudge"
+  "texts": {
+    "en": {
+      "title": "Albania HomeLand Justice destructive wiper (Iran MOIS, 2022)",
+      "summary": "Iran's Ministry of Intelligence and Security, operating as 'HomeLand Justice', spent 14 months dwelling in Albanian government networks before launching ransomware-style file encryption and disk-wiping malware. Albania suspended online public services and became the first country in history to sever diplomatic ties with another state over a cyberattack.",
+      "body": "On **15 July 2022**, the government of **Albania** was hit by a destructive cyber operation that combined ransomware-style file encryption with disk-wiping malware. The attackers, identifying as **\"HomeLand Justice\"**, framed the operation as retaliation against Albania for hosting members of the Iranian opposition group **Mojahedin-e-Khalq (MEK)**. U.S. and Microsoft attribution traced the operation to **Iran's Ministry of Intelligence and Security (MOIS)**. Albania responded by **severing diplomatic ties with Iran** — the first time any country in history has done so over a cyberattack.\n\n## What happened\n\nThe intrusion began roughly **14 months before the destructive payload**. Iranian state cyber actors established access to Albanian government networks in **May 2021**, then spent the next year conducting lateral movement, reconnaissance, and credential harvesting — the patient, methodical posture of a state intelligence operation, not a criminal extortion crew.\n\nOn **15 July 2022**, the attackers launched the destructive phase: ransomware-style file encryption plus disk-wiping malware. Anti-MEK political messaging was left on compromised desktops, framing the attack as retaliation against Albania's policy of hosting MEK members. The Albanian government suspended online public services.\n\nThe diplomatic response was unprecedented. On **6 September 2022**, Albania **severed diplomatic relations with Iran** and ordered Iranian embassy staff to leave within 24 hours. **No country had ever previously cut off diplomatic relations because of a cyberattack.** Microsoft published its attribution analysis on 8 September. The U.S. Treasury imposed sanctions on Iran's MOIS and its Minister. **CISA and the FBI** published a detailed joint advisory (AA22-264A).\n\n## Impact\n\n- Albanian government services suspended.\n- Confirmed dual-mode attack: ransomware-style encryption + disk wipers.\n- First-ever **diplomatic rupture** in response to a cyberattack.\n- U.S. Treasury sanctions on Iran's MOIS and its Minister.\n- CISA/FBI joint advisory codifies Iranian state cyber TTPs for defenders worldwide.\n\n## Why it matters\n\nThe HomeLand Justice operation is the landmark **diplomatic-consequences precedent** in the public history of state cyber operations. Iran's masking of the operation as a hacktivist group was straightforward attribution evasion; the dwell time (~14 months) is the standard for nation-state intelligence operations; the destructive payload distinguishes the case from pure espionage. The Albanian government's decision to make the cyber operation a diplomatic-rupture casus belli set a precedent that every government has had to reckon with since.",
+      "timeline": [
+        {
+          "date": "2021-05",
+          "event": "Iranian state cyber actors gain initial access to Albanian government networks (approximately 14 months before the destructive payload)."
+        },
+        {
+          "date": "2022-05",
+          "event": "Lateral movement, network reconnaissance, and credential harvesting across Albanian government networks."
+        },
+        {
+          "date": "2022-07-15",
+          "event": "HomeLand Justice launches ransomware-style file encryption and disk-wiping malware against Albanian government systems. Anti-MEK (Mojahedin-e-Khalq) messaging is left on desktops. Albania suspends online public services."
+        },
+        {
+          "date": "2022-09-06",
+          "event": "Albania severs diplomatic ties with Iran — the first time any country has cut diplomatic relations over a cyberattack — and gives Iranian embassy staff 24 hours to leave."
+        },
+        {
+          "date": "2022-09-08",
+          "event": "Microsoft publicly attributes the operation to Iran. The U.S. Treasury imposes sanctions on Iran's Ministry of Intelligence and Security (MOIS) and its Minister."
+        },
+        {
+          "date": "2022-09-21",
+          "event": "CISA, FBI publish joint cybersecurity advisory AA22-264A detailing Iranian state cyber actors' tactics."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Effaceur destructeur HomeLand Justice contre l'Albanie (Iran MOIS, 2022)",
+      "summary": "Le ministère iranien du renseignement et de la sécurité, opérant sous le nom de « HomeLand Justice », a passé 14 mois à se maintenir dans les réseaux du gouvernement albanais avant de lancer un chiffrement de fichiers de type rançongiciel et un maliciel d'effacement de disque. L'Albanie a suspendu les services publics en ligne et est devenue le premier pays de l'histoire à rompre ses relations diplomatiques avec un État à la suite d'une cyberattaque.",
+      "body": "Le **15 juillet 2022**, le gouvernement d'**Albanie** a été frappé par une opération cyber destructrice qui combinait un chiffrement de fichiers de type rançongiciel et un maliciel d'effacement de disque. Les attaquants, se présentant comme **« HomeLand Justice »**, ont présenté l'opération comme une représaille contre l'Albanie pour avoir accueilli des membres du groupe d'opposition iranien **Mojahedin-e-Khalq (MEK)**. L'attribution américaine et celle de Microsoft ont relié l'opération au **ministère iranien du renseignement et de la sécurité (MOIS)**. L'Albanie a réagi en **rompant ses relations diplomatiques avec l'Iran** — première fois dans l'histoire qu'un pays a procédé ainsi en raison d'une cyberattaque.\n\n## Ce qui s'est passé\n\nL'intrusion a commencé environ **14 mois avant la charge utile destructrice**. Des acteurs cyber étatiques iraniens ont établi un accès aux réseaux du gouvernement albanais en **mai 2021**, puis ont passé l'année suivante à effectuer du déplacement latéral, de la reconnaissance et de la collecte d'identifiants — la posture patiente et méthodique d'une opération de renseignement étatique, et non celle d'une équipe d'extorsion criminelle.\n\nLe **15 juillet 2022**, les attaquants ont lancé la phase destructrice : chiffrement de fichiers de type rançongiciel et maliciel d'effacement de disque. Des messages politiques anti-MEK ont été laissés sur les bureaux compromis, présentant l'attaque comme une représaille contre la politique albanaise d'accueil des membres du MEK. Le gouvernement albanais a suspendu les services publics en ligne.\n\nLa réponse diplomatique a été sans précédent. Le **6 septembre 2022**, l'Albanie a **rompu ses relations diplomatiques avec l'Iran** et a ordonné au personnel de l'ambassade iranienne de quitter le pays sous 24 heures. **Aucun pays n'avait auparavant rompu ses relations diplomatiques en raison d'une cyberattaque.** Microsoft a publié son analyse d'attribution le 8 septembre. Le Trésor américain a imposé des sanctions au MOIS iranien et à son ministre. **La CISA et le FBI** ont publié un avis conjoint détaillé (AA22-264A).\n\n## Impact\n\n- Services du gouvernement albanais suspendus.\n- Attaque à double mode confirmée : chiffrement de type rançongiciel + effaceurs de disque.\n- Première **rupture diplomatique** en réponse à une cyberattaque.\n- Sanctions du Trésor américain contre le MOIS iranien et son ministre.\n- L'avis conjoint CISA/FBI codifie les TTP cyber étatiques iraniens pour les défenseurs du monde entier.\n\n## Pourquoi cela compte\n\nL'opération HomeLand Justice est le **précédent marquant en matière de conséquences diplomatiques** dans l'histoire publique des opérations cyber étatiques. La dissimulation par l'Iran de l'opération sous la forme d'un groupe hacktiviste relevait d'une évasion d'attribution classique ; le temps de présence (~14 mois) correspond à la norme pour les opérations de renseignement étatique ; la charge utile destructrice distingue le cas du pur espionnage. La décision du gouvernement albanais de faire de cette opération cyber un casus belli diplomatique a créé un précédent avec lequel chaque gouvernement a dû compter depuis.",
+      "timeline": [
+        {
+          "date": "2021-05",
+          "event": "Des acteurs cyber étatiques iraniens obtiennent un accès initial aux réseaux du gouvernement albanais (environ 14 mois avant la charge utile destructrice)."
+        },
+        {
+          "date": "2022-05",
+          "event": "Déplacement latéral, reconnaissance réseau et collecte d'identifiants à travers les réseaux du gouvernement albanais."
+        },
+        {
+          "date": "2022-07-15",
+          "event": "HomeLand Justice lance un chiffrement de fichiers de type rançongiciel et un maliciel d'effacement de disque contre les systèmes du gouvernement albanais. Des messages anti-MEK (Mojahedin-e-Khalq) sont laissés sur les bureaux. L'Albanie suspend les services publics en ligne."
+        },
+        {
+          "date": "2022-09-06",
+          "event": "L'Albanie rompt ses relations diplomatiques avec l'Iran — première fois qu'un pays met fin à ses relations diplomatiques en raison d'une cyberattaque — et donne 24 heures au personnel de l'ambassade iranienne pour partir."
+        },
+        {
+          "date": "2022-09-08",
+          "event": "Microsoft attribue publiquement l'opération à l'Iran. Le Trésor américain impose des sanctions au ministère iranien du renseignement et de la sécurité (MOIS) et à son ministre."
+        },
+        {
+          "date": "2022-09-21",
+          "event": "La CISA et le FBI publient l'avis conjoint de cybersécurité AA22-264A détaillant les tactiques des acteurs cyber étatiques iraniens."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2022-07-15T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:09.073Z",
+  "updatedAt": "2026-11-30T20:59:11.527Z"
 }

@@ -1,161 +1,106 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00700",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00700",
   "state": "published",
-  "lang": "en",
-  "title": "Nutex Health confirms data theft in August cyberattack (The Gentlemen)",
-  "summary": "U.S. hospital and healthcare-facilities operator Nutex Health confirmed in an SEC filing that patient, employee, provider and financial information was accessed and exfiltrated in an August cyberattack claimed by the ransomware-as-a-service group The Gentlemen.",
-  "dates": {
-    "disclosed": "2026-08-31",
-    "occurred": "2026-08-24",
-    "confirmed": null,
-    "published": "2026-08-31T12:00:00.000Z",
-    "updated": "2026-11-30T03:08:50.102Z"
+  "source": {
+    "key": "cb:nutex-health-2026-08-31",
+    "hash": "097c8a7e10f26f44c6b9fe01fce6bde705471e026b94793b3d78297029121288"
   },
-  "claim": null,
+  "disclosedOn": "2026-08-31",
+  "occurredOn": "2026-08-24",
   "classification": {
-    "vector": "unknown",
+    "confidence": "confirmed",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "confirmed",
-    "actorType": "criminal",
-    "responseStatus": "ongoing"
+    "responseStatus": "ongoing",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 3.2,
-    "base": 3.2,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 2.1,
-      "organisations": 1.4,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      },
-      {
-        "party": "organisations",
-        "kind": "PRI",
-        "severity": 2
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:3/OB:L/OS:2/SB:N/SS:0/H:P-PRI3+O-PRI2/AS:C/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "special",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "ransomware",
+    "healthcare",
+    "double-extortion",
+    "phi",
+    "the-gentlemen",
+    "nutex-health"
+  ],
+  "rated": "PB:U/PS:3/OB:L/OS:2/SB:N/SS:0/H:P-PRI3+O-PRI2",
   "victim": {
-    "id": "ORG-03433",
     "name": "Nutex Health Inc.",
-    "slug": "nutex-health-inc",
-    "sectors": [
-      "healthcare"
-    ],
-    "naics": [
-      "62"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00237",
-      "name": "The Gentlemen",
-      "slug": "the-gentlemen",
-      "aliases": [
-        "GOLD SHERWOOD",
-        "Storm-2697"
-      ],
-      "externalIds": {
-        "misp": "1c047671-227b-466f-9929-37df40abd485",
-        "mitre": "G1058",
-        "malpedia": "The Gentlemen"
-      }
+    "hq": {
+      "lat": 29.7604,
+      "lng": -95.3698,
+      "city": "Houston, Texas"
     }
+  },
+  "actorNames": [
+    "The Gentlemen"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "parties": [
     {
-      "date": "2026-08-24",
-      "event": "Nutex Health discloses unauthorized activity on its network in an Item 8.01 Form 8-K filing with the SEC."
+      "role": "victim",
+      "ref": "ORG-03433",
+      "name": "Nutex Health Inc."
     },
     {
-      "date": "2026-08-27",
-      "event": "A class-action complaint is filed against the company in the Southern District of Texas."
-    },
-    {
-      "date": "2026-08-31",
-      "event": "Nutex files an Item 1.05 Form 8-K confirming a material cybersecurity incident with data accessed and exfiltrated."
+      "role": "actor",
+      "ref": "ACT-00237",
+      "name": "The Gentlemen"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "nutex-health-2026-08-31"
+  },
   "references": [
     "https://www.sec.gov/Archives/edgar/data/0001479681/000162828026058606/nutx-20260824.htm",
     "https://therecord.media/nutex-health-data-breach",
     "https://www.hipaajournal.com/nutex-health-data-breach/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "nutex-health-2026-08-31"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "Nutex Health confirms data theft in August cyberattack (The Gentlemen)",
+      "summary": "U.S. hospital and healthcare-facilities operator Nutex Health confirmed in an SEC filing that patient, employee, provider and financial information was accessed and exfiltrated in an August cyberattack claimed by the ransomware-as-a-service group The Gentlemen.",
+      "body": "On **31 August 2026**, **Nutex Health Inc.** — a Houston-based operator of hospitals and healthcare facilities across the United States — filed an **Item 1.05 Form 8-K** with the U.S. Securities and Exchange Commission confirming that a **material cybersecurity incident** had occurred and that information stored on its servers had been **accessed and exfiltrated** by an unauthorized third party. The company had first disclosed unauthorized network activity a week earlier, in an Item 8.01 filing on 24 August.\n\nNutex said the compromised data included **patient and employee information, credentialed-provider records, and business and financial information** that is private and/or confidential. The **ransomware-as-a-service group known as The Gentlemen** added Nutex Health to its leak site and claimed responsibility — the hallmark of a **double-extortion** attack, in which criminals both steal data and threaten to publish it.\n\n## What happened\n\nUpon learning of the intrusion, Nutex activated its cybersecurity response plan, engaged an independent third-party response team and forensic experts, implemented containment measures, and notified law enforcement. A **class-action complaint** was filed against the company on 27 August in the U.S. District Court for the Southern District of Texas on behalf of individuals whose personal and protected health information may have been affected. As the data was published on the attackers' site, Nutex began the weeks-long process of downloading and analyzing it to determine its contents, scope and authenticity.\n\n## Why it matters\n\nHealthcare operators remain among the most heavily targeted victims of ransomware, and the Nutex case shows the compounding consequences: a material SEC disclosure, exposure of sensitive patient and provider data, and near-immediate class-action litigation. It also reflects the double-extortion model's staying power, where publication of stolen data continues to pressure victims well after initial containment.",
+      "timeline": [
+        {
+          "date": "2026-08-24",
+          "event": "Nutex Health discloses unauthorized activity on its network in an Item 8.01 Form 8-K filing with the SEC."
+        },
+        {
+          "date": "2026-08-27",
+          "event": "A class-action complaint is filed against the company in the Southern District of Texas."
+        },
+        {
+          "date": "2026-08-31",
+          "event": "Nutex files an Item 1.05 Form 8-K confirming a material cybersecurity incident with data accessed and exfiltrated."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Nutex Health confirme un vol de données lors d'une cyberattaque d'août (The Gentlemen)",
+      "summary": "L'exploitant américain d'hôpitaux et d'établissements de santé Nutex Health a confirmé dans un dépôt auprès de la SEC que des informations de patients, d'employés, de prestataires et financières avaient été consultées et exfiltrées lors d'une cyberattaque d'août revendiquée par le groupe de rançongiciel-service The Gentlemen.",
+      "body": "Le **31 août 2026**, **Nutex Health Inc.** — exploitant d'hôpitaux et d'établissements de santé basé à Houston et présent dans tous les États-Unis — a déposé un **formulaire 8-K (point 1.05)** auprès de la Securities and Exchange Commission américaine confirmant qu'un **incident de cybersécurité important** s'était produit et que des informations stockées sur ses serveurs avaient été **consultées et exfiltrées** par un tiers non autorisé. L'entreprise avait divulgué pour la première fois une activité réseau non autorisée une semaine plus tôt, dans un dépôt au titre du point 8.01 le 24 août.\n\nNutex a indiqué que les données compromises comprenaient des **informations de patients et d'employés, des dossiers de prestataires accrédités, ainsi que des informations commerciales et financières** privées et/ou confidentielles. Le **groupe de rançongiciel-service connu sous le nom de The Gentlemen** a ajouté Nutex Health à son site de fuite et revendiqué l'attaque — la signature d'une attaque par **double extorsion**, où les criminels volent des données et menacent de les publier.\n\n## Ce qui s'est passé\n\nEn apprenant l'intrusion, Nutex a activé son plan de réponse à la cybersécurité, mobilisé une équipe de réponse tierce indépendante et des experts en criminalistique, mis en place des mesures de confinement et prévenu les forces de l'ordre. Une **plainte en recours collectif** a été déposée contre l'entreprise le 27 août devant le tribunal fédéral du district sud du Texas, au nom des personnes dont les informations personnelles et de santé protégées pourraient avoir été affectées. À mesure que les données étaient publiées sur le site des attaquants, Nutex a entamé le processus de plusieurs semaines consistant à les télécharger et à les analyser pour en déterminer le contenu, l'ampleur et l'authenticité.\n\n## Pourquoi c'est important\n\nLes exploitants de santé demeurent parmi les victimes les plus visées par les rançongiciels, et le cas Nutex illustre les conséquences cumulées : une divulgation importante auprès de la SEC, l'exposition de données sensibles de patients et de prestataires, et un contentieux collectif quasi immédiat. Il reflète aussi la persistance du modèle de double extorsion, où la publication des données volées continue de faire pression sur les victimes bien après le confinement initial.",
+      "timeline": [
+        {
+          "date": "2026-08-24",
+          "event": "Nutex Health divulgue une activité non autorisée sur son réseau dans un dépôt de formulaire 8-K (point 8.01) auprès de la SEC."
+        },
+        {
+          "date": "2026-08-27",
+          "event": "Une plainte en recours collectif est déposée contre l'entreprise dans le district sud du Texas."
+        },
+        {
+          "date": "2026-08-31",
+          "event": "Nutex dépose un formulaire 8-K (point 1.05) confirmant un incident de cybersécurité important avec des données consultées et exfiltrées."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-08-31T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:22.593Z",
+  "updatedAt": "2026-11-30T03:08:50.102Z"
 }

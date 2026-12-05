@@ -1,131 +1,65 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00586",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00586",
   "state": "published",
-  "lang": "en",
-  "title": "University of Nottingham student-records breach claimed by ShinyHunters (2026)",
-  "summary": "The University of Nottingham confirmed a cyber incident after the ShinyHunters extortion group claimed to have stolen around 40 GB of data from its student-records system, exposing roughly 455,000 email addresses along with names, passport numbers, and fee-payment details.",
-  "dates": {
-    "disclosed": "2026-06-11",
-    "occurred": "2026-06-09",
-    "confirmed": null,
-    "published": "2026-06-11T12:00:00.000Z",
-    "updated": "2026-11-30T01:29:28.549Z"
+  "source": {
+    "key": "cb:university-of-nottingham-2026-06-11",
+    "hash": "3300a925bc752e5539a237273d699d2970273612abdde183d99983a07d0f04b8"
   },
-  "claim": null,
+  "disclosedOn": "2026-06-11",
+  "occurredOn": "2026-06-09",
   "classification": {
-    "vector": "unknown",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "impact": "data-theft",
     "responseStatus": "ongoing"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 4.7,
-    "base": 5.2,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 4.9,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U",
-      "CN": "H"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:H/PS:3/OB:L/OS:U/SB:N/SS:0/H:P-PRI3/AS:R/AC:U/CN:H"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "financial",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-03322",
-    "name": "University of Nottingham",
-    "slug": "university-of-nottingham",
-    "sectors": [
-      "education"
-    ],
-    "naics": [
-      "61"
-    ],
-    "countries": [
-      "GB",
-      "MY",
-      "CN"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00173",
-      "name": "ShinyHunters",
-      "slug": "shinyhunters",
-      "externalIds": {
-        "misp": "d4fd0a30-15d4-4dfd-bf98-beff5fe34c33",
-        "mitre": "G1057",
-        "malpedia": "ShinyHunters"
-      }
-    }
+  "sectors": [
+    "education"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "countries": [
+    "GB",
+    "MY",
+    "CN"
+  ],
+  "tags": [
+    "data-breach",
+    "extortion",
+    "shinyhunters",
+    "education",
+    "university",
+    "united-kingdom"
+  ],
+  "figures": {
     "recordsAffected": 455000,
-    "peopleAffected": null,
-    "countBasis": "claimed",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "basis": "claimed"
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:H/PS:3/OB:L/OS:U/SB:N/SS:0/H:P-PRI3",
+  "victim": {
+    "name": "University of Nottingham",
+    "hq": {
+      "lat": 52.9386,
+      "lng": -1.1967,
+      "city": "Nottingham, United Kingdom"
+    }
+  },
+  "actorNames": [
+    "ShinyHunters"
+  ],
+  "parties": [
     {
-      "date": "2026-06-09",
-      "event": "ShinyHunters announces the attack on the University of Nottingham and claims to have stolen around 40 GB of data."
+      "role": "victim",
+      "ref": "ORG-03322",
+      "name": "University of Nottingham"
     },
     {
-      "date": "2026-06-11",
-      "event": "The university confirms a cyber incident affecting its student-records system; Have I Been Pwned indexes roughly 454,600 affected email addresses."
+      "role": "actor",
+      "ref": "ACT-00173",
+      "name": "ShinyHunters"
     }
   ],
+  "crosswalk": {
+    "hibp": "UniversityOfNottingham",
+    "cyberbreaches": "university-of-nottingham-2026-06-11"
+  },
   "references": [
     "https://therecord.media/university-of-nottingham-cyber-incident-shiny-hunters",
     "https://www.theregister.com/cyber-crime/2026/06/11/shinyhunters-raids-nottingham-uni-for-student-alumni-data/5253961",
@@ -134,21 +68,39 @@
     "https://www.freemalaysiatoday.com/category/nation/2026/06/11/university-of-nottingham-malaysia-still-assessing-impact-of-cyberattack",
     "https://haveibeenpwned.com/PwnedWebsites#UniversityOfNottingham"
   ],
-  "crosswalk": {
-    "hibp": "UniversityOfNottingham",
-    "cyberbreaches": "university-of-nottingham-2026-06-11"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "University of Nottingham student-records breach claimed by ShinyHunters (2026)",
+      "summary": "The University of Nottingham confirmed a cyber incident after the ShinyHunters extortion group claimed to have stolen around 40 GB of data from its student-records system, exposing roughly 455,000 email addresses along with names, passport numbers, and fee-payment details.",
+      "body": "On **11 June 2026**, the **University of Nottingham** — a Russell Group university in the United Kingdom — confirmed it had suffered a cyber incident after the data-extortion group **ShinyHunters** claimed to have raided its student-records system. The group says it stole around **40 GB** of data covering current students and alumni, and that it also compromised the university's **Malaysia and China campuses**.\n\n## What happened\n\nShinyHunters announced the attack on **9 June 2026**, and the breach-notification service Have I Been Pwned subsequently indexed roughly **454,600 unique email addresses** drawn from the leaked dataset. According to reporting on the published data, the exposed records included **names, postal addresses, phone numbers, ethnicities, disability information, passport numbers**, and details relating to **academic enrolment and fee payments** — an unusually sensitive combination for an education-sector breach.\n\nThe university confirmed that \"a significant amount\" of data in its student-records system had been accessed by a well-known cybercriminal group, and said it had reported the incident to **Action Fraud** and the UK's **Information Commissioner's Office**. The University of Nottingham Malaysia campus said separately that it was still assessing the impact on its own community.\n\n## Impact\n\n- Roughly **455,000 unique email addresses** exposed; HIBP indexes about 454,600 affected accounts.\n- ShinyHunters claims to have exfiltrated around **40 GB** of student and alumni data.\n- Exposed fields reportedly include names, addresses, phone numbers, ethnicities, disability data, passport numbers, and fee-payment records.\n- The group claims the university's **Malaysia and China campuses** were also affected.\n- Reported to Action Fraud and the Information Commissioner's Office; no ransom is known to have been paid.\n\n## Why it matters\n\nUniversities have become a favourite target for data-extortion crews because they hold dense, structured personal data on hundreds of thousands of people — and the Nottingham dataset, mixing passport numbers and disability information with contact details, is the kind of record that fuels identity fraud for years. The breach lands amid a broader **ShinyHunters campaign against the higher-education sector** in mid-2026, underscoring how attractive student-information systems have become to groups that monetise stolen data through direct extortion rather than encryption.",
+      "timeline": [
+        {
+          "date": "2026-06-09",
+          "event": "ShinyHunters announces the attack on the University of Nottingham and claims to have stolen around 40 GB of data."
+        },
+        {
+          "date": "2026-06-11",
+          "event": "The university confirms a cyber incident affecting its student-records system; Have I Been Pwned indexes roughly 454,600 affected email addresses."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Fuite des dossiers étudiants de l'Université de Nottingham revendiquée par ShinyHunters (2026)",
+      "summary": "L'Université de Nottingham a confirmé un incident informatique après que le groupe d'extorsion ShinyHunters a affirmé avoir volé environ 40 Go de données de son système de dossiers étudiants, exposant quelque 455 000 adresses e-mail ainsi que des noms, numéros de passeport et informations de paiement des frais.",
+      "body": "Le **11 juin 2026**, l'**Université de Nottingham** — une université britannique du Russell Group — a confirmé avoir subi un incident informatique après que le groupe d'extorsion de données **ShinyHunters** a affirmé avoir pillé son système de dossiers étudiants. Le groupe dit avoir volé environ **40 Go** de données concernant des étudiants actuels et d'anciens élèves, et avoir également compromis les **campus de Malaisie et de Chine** de l'université.\n\n## Ce qui s'est passé\n\nShinyHunters a annoncé l'attaque le **9 juin 2026**, et le service de notification de fuites Have I Been Pwned a ensuite référencé environ **454 600 adresses e-mail uniques** issues du jeu de données divulgué. Selon les comptes rendus sur les données publiées, les enregistrements exposés comprenaient des **noms, adresses postales, numéros de téléphone, origines ethniques, informations sur le handicap, numéros de passeport**, ainsi que des détails relatifs à l'**inscription académique et au paiement des frais** — une combinaison particulièrement sensible pour une fuite dans le secteur éducatif.\n\nL'université a confirmé qu'« une quantité importante » de données de son système de dossiers étudiants avait été consultée par un groupe cybercriminel bien connu, et a indiqué avoir signalé l'incident à **Action Fraud** et à l'**Information Commissioner's Office** britannique. Le campus malaisien de l'Université de Nottingham a déclaré de son côté qu'il évaluait encore l'impact sur sa propre communauté.\n\n## Impact\n\n- Environ **455 000 adresses e-mail uniques** exposées ; HIBP référence quelque 454 600 comptes touchés.\n- ShinyHunters affirme avoir exfiltré environ **40 Go** de données d'étudiants et d'anciens élèves.\n- Les champs exposés comprendraient noms, adresses, numéros de téléphone, origines ethniques, données sur le handicap, numéros de passeport et enregistrements de paiement des frais.\n- Le groupe affirme que les **campus de Malaisie et de Chine** de l'université ont également été touchés.\n- Signalé à Action Fraud et à l'Information Commissioner's Office ; aucune rançon connue n'a été payée.\n\n## Pourquoi c'est important\n\nLes universités sont devenues une cible de choix pour les groupes d'extorsion de données, car elles détiennent des données personnelles denses et structurées sur des centaines de milliers de personnes — et le jeu de données de Nottingham, mêlant numéros de passeport et informations sur le handicap à des coordonnées de contact, est précisément le type d'enregistrement qui alimente la fraude à l'identité pendant des années. Cette fuite survient dans le cadre d'une **campagne plus large de ShinyHunters contre l'enseignement supérieur** à la mi-2026, soulignant à quel point les systèmes d'information étudiants sont devenus attractifs pour les groupes qui monétisent les données volées par extorsion directe plutôt que par chiffrement.",
+      "timeline": [
+        {
+          "date": "2026-06-09",
+          "event": "ShinyHunters annonce l'attaque contre l'Université de Nottingham et affirme avoir volé environ 40 Go de données."
+        },
+        {
+          "date": "2026-06-11",
+          "event": "L'université confirme un incident informatique touchant son système de dossiers étudiants ; Have I Been Pwned référence environ 454 600 adresses e-mail concernées."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-06-11T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:20.629Z",
+  "updatedAt": "2026-11-30T01:29:28.549Z"
 }

@@ -1,153 +1,106 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00693",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00693",
   "state": "published",
-  "lang": "en",
-  "title": "ATF surveillance system breach declared a major incident (Qilin claim)",
-  "summary": "The U.S. Bureau of Alcohol, Tobacco, Firearms and Explosives confirmed a cyberattack on a standalone system holding information on investigation targets after the Qilin ransomware group claimed the breach and later leaked about 6.3 GB of files.",
-  "dates": {
-    "disclosed": "2026-08-26",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2026-08-26T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:59.516Z"
+  "source": {
+    "key": "cb:bureau-of-alcohol-tobacco-firearms-and-explosives-2026-08-26",
+    "hash": "5280e2517cd38b2eb891deada9b01c55bc1f211d30e589c937023fce4eef2429"
   },
-  "claim": null,
+  "disclosedOn": "2026-08-26",
   "classification": {
-    "vector": "unknown",
+    "confidence": "confirmed",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "confirmed",
-    "actorType": "criminal",
-    "responseStatus": "contained"
+    "responseStatus": "contained",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 3.2,
-    "base": 3.2,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 2.1,
-      "organisations": 1.4,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      },
-      {
-        "party": "organisations",
-        "kind": "PRI",
-        "severity": 2
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:3/OB:L/OS:2/SB:U/SS:U/H:P-PRI3+O-PRI2/AS:C/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "ransomware",
+    "government",
+    "law-enforcement",
+    "calea",
+    "qilin",
+    "atf"
+  ],
+  "rated": "PB:U/PS:3/OB:L/OS:2/SB:U/SS:U/H:P-PRI3+O-PRI2",
   "victim": {
-    "id": "ORG-03426",
     "name": "Bureau of Alcohol, Tobacco, Firearms and Explosives",
-    "slug": "bureau-of-alcohol-tobacco-firearms-and-explosives",
-    "sectors": [
-      "public-administration"
-    ],
-    "naics": [
-      "92"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00222",
-      "name": "Qilin",
-      "slug": "qilin"
+    "hq": {
+      "lat": 38.9067,
+      "lng": -77.0036,
+      "city": "Washington, D.C."
     }
+  },
+  "actorNames": [
+    "Qilin"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "parties": [
     {
-      "date": "2026-08-26",
-      "event": "Qilin adds the ATF to its data-leak site alongside several industrial victims."
+      "role": "victim",
+      "ref": "ORG-03426",
+      "name": "Bureau of Alcohol, Tobacco, Firearms and Explosives"
     },
     {
-      "date": "2026-08-28",
-      "event": "The ATF publicly confirms a cyber incident affecting a standalone system and says Justice Department officials have designated it a major incident."
-    },
-    {
-      "date": "2026-08-31",
-      "event": "After a ransom countdown expires, Qilin publishes about 6.3 GB of alleged ATF files, including investigative case material and phone extractions."
+      "role": "actor",
+      "ref": "ACT-00222",
+      "name": "Qilin"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "bureau-of-alcohol-tobacco-firearms-and-explosives-2026-08-26"
+  },
   "references": [
     "https://www.securityweek.com/atf-confirms-cyber-incident-after-ransomware-group-claims-attack/",
     "https://cyberscoop.com/atf-doj-cyberattack-qilin-ransomware/",
     "https://hackread.com/qilin-leaks-atf-files-then-pulls-download-links/",
     "https://cybernews.com/cybercrime/atf-qilin-ransomware-cyberattack-data-leak-investigations/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "bureau-of-alcohol-tobacco-firearms-and-explosives-2026-08-26"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "ATF surveillance system breach declared a major incident (Qilin claim)",
+      "summary": "The U.S. Bureau of Alcohol, Tobacco, Firearms and Explosives confirmed a cyberattack on a standalone system holding information on investigation targets after the Qilin ransomware group claimed the breach and later leaked about 6.3 GB of files.",
+      "body": "On **26 August 2026**, the ransomware group **Qilin** listed the U.S. **Bureau of Alcohol, Tobacco, Firearms and Explosives (ATF)** on its data-leak site. Within days the agency confirmed a cybersecurity incident involving a **standalone computer system containing information about targets of ATF investigations**, and said senior Department of Justice officials had designated the event a **\"major incident\"** under federal guidelines.\n\nThe ATF said the affected machine was isolated as soon as the intrusion was discovered and that it operated separately from the enterprise network. According to the agency, it was not connected to case management, laboratory or eForms systems, and the incident had not affected its ability to perform its missions. The compromised machine was later identified as a legacy system used for **CALEA** (Communications Assistance for Law Enforcement Act) work, which supports court-authorized electronic surveillance.\n\n## The leak\n\nThe ATF did not confirm Qilin's involvement or say whether ransomware was deployed. On **31 August**, after a 72-hour countdown expired, Qilin published roughly **6.3 GB** of material it attributed to the ATF, including directories tied to investigations, mobile phone extractions and digital forensic records linked to field offices. The download links were later pulled from the leak site, but the material had already been exposed.\n\n## Why it matters\n\nQilin, a Russian-speaking extortion operation active since 2022, is one of the most prolific ransomware groups and has repeatedly hit public bodies. A breach of a federal law enforcement system linked to lawful interception is unusually sensitive: even a \"standalone\" legacy server can hold details on suspects and ongoing cases. The incident shows how older, isolated systems that fall outside the main security perimeter can become the weakest point in an otherwise segmented network.",
+      "timeline": [
+        {
+          "date": "2026-08-26",
+          "event": "Qilin adds the ATF to its data-leak site alongside several industrial victims."
+        },
+        {
+          "date": "2026-08-28",
+          "event": "The ATF publicly confirms a cyber incident affecting a standalone system and says Justice Department officials have designated it a major incident."
+        },
+        {
+          "date": "2026-08-31",
+          "event": "After a ransom countdown expires, Qilin publishes about 6.3 GB of alleged ATF files, including investigative case material and phone extractions."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Violation d'un système de surveillance de l'ATF qualifiée d'incident majeur (revendication Qilin)",
+      "summary": "Le Bureau américain de l'alcool, du tabac, des armes à feu et des explosifs a confirmé une cyberattaque visant un système isolé contenant des informations sur les cibles de ses enquêtes, après la revendication du groupe de rançongiciel Qilin, qui a ensuite divulgué environ 6,3 Go de fichiers.",
+      "body": "Le **26 août 2026**, le groupe de rançongiciel **Qilin** a inscrit le **Bureau of Alcohol, Tobacco, Firearms and Explosives (ATF)** américain sur son site de fuite de données. Dans les jours qui ont suivi, l'agence a confirmé un incident de cybersécurité touchant un **système informatique isolé contenant des informations sur les cibles de ses enquêtes**, et indiqué que de hauts responsables du ministère de la Justice avaient qualifié l'événement d'**« incident majeur »** au sens des règles fédérales.\n\nL'ATF a précisé que la machine concernée avait été isolée dès la découverte de l'intrusion et qu'elle fonctionnait séparément du réseau de l'agence. Selon l'ATF, elle n'était reliée ni aux systèmes de gestion des dossiers, ni aux systèmes de laboratoire, ni aux formulaires électroniques eForms, et l'incident n'a pas affecté sa capacité à remplir ses missions. La machine compromise a ensuite été identifiée comme un ancien système dédié à la **CALEA** (Communications Assistance for Law Enforcement Act), qui sert aux interceptions électroniques autorisées par la justice.\n\n## La fuite\n\nL'ATF n'a ni confirmé l'implication de Qilin ni précisé si un rançongiciel avait été déployé. Le **31 août**, à l'expiration d'un compte à rebours de 72 heures, Qilin a publié environ **6,3 Go** de documents qu'il attribue à l'ATF, dont des répertoires liés à des enquêtes, des extractions de téléphones mobiles et des éléments de criminalistique numérique rattachés à des bureaux régionaux. Les liens de téléchargement ont ensuite été retirés du site de fuite, mais les données avaient déjà été exposées.\n\n## Pourquoi c'est important\n\nQilin, opération d'extorsion russophone active depuis 2022, figure parmi les groupes de rançongiciel les plus prolifiques et a frappé à plusieurs reprises des organismes publics. La compromission d'un système fédéral des forces de l'ordre lié aux interceptions légales est particulièrement sensible : même un ancien serveur « isolé » peut contenir des informations sur des suspects et des enquêtes en cours. L'incident montre que les systèmes anciens et isolés, restés hors du périmètre de sécurité principal, peuvent devenir le maillon faible d'un réseau par ailleurs segmenté.",
+      "timeline": [
+        {
+          "date": "2026-08-26",
+          "event": "Qilin ajoute l'ATF à son site de fuite de données aux côtés de plusieurs victimes industrielles."
+        },
+        {
+          "date": "2026-08-28",
+          "event": "L'ATF confirme publiquement un cyberincident touchant un système isolé et indique que des responsables du ministère de la Justice l'ont qualifié d'incident majeur."
+        },
+        {
+          "date": "2026-08-31",
+          "event": "À l'expiration d'un compte à rebours de rançon, Qilin publie environ 6,3 Go de fichiers attribués à l'ATF, dont des éléments de dossiers d'enquête et des extractions de téléphones."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-08-26T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:22.324Z",
+  "updatedAt": "2026-11-30T21:00:59.516Z"
 }

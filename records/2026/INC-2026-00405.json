@@ -1,136 +1,72 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00405",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00405",
   "state": "published",
-  "lang": "en",
-  "title": "Vercel: security incident confirmed after a leak claim",
-  "summary": "On 19 April 2026, cloud platform Vercel (creator of Next.js) confirmed a security incident traced to a compromised third-party AI tool, exposing non-sensitive environment variables and a limited subset of customer accounts.",
-  "dates": {
-    "disclosed": "2026-04-19",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2026-04-19T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:48.753Z"
+  "source": {
+    "key": "cb:vercel-incident-de-securite-confirme-apres-une-revendication-de-fuite",
+    "hash": "5d1623b8c0a73d78c58a73249b9d074595102deb470a87bdff3f40286e09b7b3"
   },
-  "claim": null,
+  "disclosedOn": "2026-04-19",
   "classification": {
-    "vector": "supply-chain",
+    "confidence": "reported",
     "impact": "data-theft",
-    "motive": "unknown",
+    "vector": "supply-chain",
+    "responseStatus": "contained",
     "causes": [
       "ICE-401"
-    ],
-    "confidence": "reported",
-    "actorType": "unknown",
-    "responseStatus": "contained"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 0.8,
-    "base": 0.9,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 0.9,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "O"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:M/OS:1/SB:N/SS:0/H:O-PRI1/AS:R/AC:O"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "tags": [
+    "dev",
+    "vercel"
+  ],
+  "rated": "PB:U/PS:U/OB:M/OS:1/SB:N/SS:0/H:O-PRI1",
   "victim": {
-    "id": "ORG-03146",
     "name": "Vercel",
-    "slug": "vercel",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "FR"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 47.1799,
+      "lng": 6.4019,
+      "city": "Vercel, Vercel-Villedieu-le-Camp"
+    }
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [
+  "parties": [
     {
-      "id": "ORG-03777",
+      "role": "victim",
+      "ref": "ORG-03146",
+      "name": "Vercel"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-03777",
       "name": "Context.ai",
-      "slug": "context-ai"
+      "enriched": true
     }
   ],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "vercel-incident-de-securite-confirme-apres-une-revendication-de-fuite"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [],
   "references": [
     "https://www.cyberattaque.org/vercel-incident-de-securite-confirme-apres-une-revendication-de-fuite/",
     "https://vercel.com/kb/bulletin/vercel-april-2026-security-incident",
     "https://techcrunch.com/2026/04/23/vercel-says-some-of-its-customers-data-was-stolen-prior-to-its-recent-hack/",
     "https://www.bleepingcomputer.com/news/security/vercel-confirms-breach-as-hackers-claim-to-be-selling-stolen-data/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "vercel-incident-de-securite-confirme-apres-une-revendication-de-fuite"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Vercel: security incident confirmed after a leak claim",
+      "summary": "On 19 April 2026, cloud platform Vercel (creator of Next.js) confirmed a security incident traced to a compromised third-party AI tool, exposing non-sensitive environment variables and a limited subset of customer accounts."
+    },
+    "fr": {
+      "title": "Vercel : incident de sécurité confirmé après une revendication de fuite",
+      "summary": "Le 19 avril 2026, la plateforme cloud Vercel (créatrice de Next.js) a confirmé un incident de sécurité lié à la compromission d'un outil tiers, exposant des variables d'environnement non sensibles et un nombre limité de comptes clients."
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-04-19T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:16.043Z",
+  "updatedAt": "2026-11-30T21:00:48.753Z"
 }

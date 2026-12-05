@@ -1,146 +1,64 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2017-00014",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2017-00014",
   "state": "published",
-  "lang": "en",
-  "title": "Nile Phish phishing campaign against Egyptian civil society",
-  "summary": "A large-scale, highly targeted phishing campaign documented by Citizen Lab sent 90+ credential-stealing messages against Egyptian NGOs, activists, and lawyers tied to the government's 'Case 173' crackdown on civil society.",
-  "dates": {
-    "disclosed": "2017-02-02",
-    "occurred": "2016-11-24",
-    "confirmed": null,
-    "published": "2017-02-02T12:00:00.000Z",
-    "updated": "2026-11-30T21:15:47.588Z"
+  "source": {
+    "key": "cb:nile-phish-egypt-2017",
+    "hash": "1a862405767e8a21cc1284e6a323e9b1be13e1b28b11b9ad134fec2c4c2498ed"
   },
-  "claim": null,
+  "disclosedOn": "2017-02-02",
+  "occurredOn": "2016-11-24",
   "classification": {
-    "vector": "phishing",
-    "impact": "unknown",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "vector": "phishing",
     "responseStatus": "resolved"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.1,
-    "base": 1.2,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:1/OB:L/OS:U/SB:U/SS:U/H:P-PRI1/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "other-services"
+  ],
+  "countries": [
+    "EG"
+  ],
+  "stateAttributions": [
+    {
+      "country": "EG",
+      "certainty": "suspected"
+    }
+  ],
+  "tags": [
+    "phishing",
+    "civil-society",
+    "credential-theft",
+    "human-rights",
+    "egypt",
+    "case-173"
+  ],
   "victim": {
     "name": "Egyptian NGOs, human-rights activists, lawyers and journalists",
     "kind": "group",
-    "slug": null,
-    "sectors": [
-      "other-services"
-    ],
-    "naics": [
-      "81"
-    ],
-    "countries": [
-      "EG"
-    ],
-    "stateAttributions": [
-      {
-        "country": "EG",
-        "certainty": "suspected"
-      }
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 30.0444,
+      "lng": 31.2357,
+      "city": "Cairo, Egypt"
+    }
   },
-  "actors": [
+  "actorNames": [
+    "Nile Phish"
+  ],
+  "parties": [
     {
-      "id": "ACT-01293",
-      "name": "Nile Phish",
-      "slug": "nile-phish"
+      "role": "actor",
+      "ref": "ACT-01293",
+      "name": "Nile Phish"
+    },
+    {
+      "role": "campaign",
+      "ref": "campaign/nile-phish-civil-society-targeting",
+      "name": "nile-phish-civil-society-targeting"
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [
-    {
-      "name": "nile-phish-civil-society-targeting",
-      "slug": "nile-phish-civil-society-targeting"
-    }
-  ],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "nile-phish-egypt-2017"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2016-11-24",
-      "event": "Earliest documented Nile Phish message; the campaign's first phase uses hyper-personalized lures tied to current events."
-    },
-    {
-      "date": "2016-12-07",
-      "event": "Within hours of activist Azza Soliman's arrest, her colleagues receive phishing emails purporting to contain her 'arrest warrant.'"
-    },
-    {
-      "date": "2016-12-01",
-      "event": "Phase two begins, shifting to generic Gmail/Dropbox account-security and package-delivery lures across new domains."
-    },
-    {
-      "date": "2017-01-31",
-      "event": "The most recent message in Citizen Lab's dataset is sent; the campaign is still active at the time of analysis."
-    },
-    {
-      "date": "2017-02-02",
-      "event": "Citizen Lab publishes 'Nile Phish,' documenting 92+ messages against 7 NGOs and numerous individuals tied to Case 173."
-    }
-  ],
   "references": [
     "https://citizenlab.ca/2017/02/nilephish-report/",
     "https://theintercept.com/2017/02/02/egyptian-rights-activists-are-targeted-by-sophisticated-hacking-attacks/",
@@ -148,18 +66,63 @@
     "https://thehill.com/policy/cybersecurity/317528-egyptian-ngos-targeted-in-phishing-campaign/",
     "https://www.madamasr.com/en/2017/02/02/news/u/civil-society-organizations-activists-targeted-by-2-month-long-hacking-campaign/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "nile-phish-egypt-2017"
-  },
-  "veris": {
-    "action": [
-      "social"
-    ],
-    "attribute": [],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Nile Phish phishing campaign against Egyptian civil society",
+      "summary": "A large-scale, highly targeted phishing campaign documented by Citizen Lab sent 90+ credential-stealing messages against Egyptian NGOs, activists, and lawyers tied to the government's 'Case 173' crackdown on civil society.",
+      "body": "On **2 February 2017**, the University of Toronto's **Citizen Lab**, working with Egyptian NGOs, published *Nile Phish*, documenting a **large-scale, highly personalized phishing campaign** aimed at the heart of Egypt's human-rights community. The operators sent at least **92 credential-stealing messages**, almost all targeting people and organizations entangled in **\"Case 173\"** — the Egyptian government's sweeping legal crackdown on civil-society groups accused of receiving foreign funding.\n\n## What happened\n\nNile Phish unfolded in **two phases**. The first, beginning in late November 2016, used **hyper-personalized lures** that demonstrated an unsettling, real-time awareness of the targets' lives and of Egyptian state action. In the most striking example, within **hours of the arrest of women's-rights activist Azza Soliman on 7 December 2016**, her colleagues received emails purporting to share a copy of her **arrest warrant** — actually a credential-harvesting trap. Other lures impersonated event invitations, travel-ban notifications, and shared documents.\n\nThe second phase shifted to **more generic content** — fake Gmail and Dropbox \"account security\" warnings and package-delivery notices — spread across dozens of attacker-controlled domains. The operators relied on the open-source **Gophish** framework and roughly 33 domains hosted on European providers. Crucially, the attacks used **classic credential phishing** rather than malware, sidestepping antivirus detection and exploiting the targets' reliance on Gmail and Dropbox.\n\n## Impact\n\n- At least **92 phishing messages** documented against **7 named NGOs** plus numerous individual activists, lawyers, and journalists.\n- Targeted organizations included the **Egyptian Initiative for Personal Rights (EIPR)**, the **Cairo Institute for Human Rights Studies (CIHRS)**, the **Association for Freedom of Thought and Expression (AFTE)**, the **Egyptian Commission for Rights and Freedoms (ECRF)**, **Nazra for Feminist Studies**, and the **Nadeem Center**.\n- Nearly all victims were implicated in **Case 173**, which already subjected them to asset freezes, travel bans, and arrests.\n\n## Attribution\n\nCitizen Lab explicitly declined to **conclusively attribute** Nile Phish to a specific sponsor. However, it emphasized that the campaign showed **\"intimate familiarity\"** with the targeted NGOs' activities and an ability to phish **within hours of Egyptian government actions** — including arrests and prosecutorial moves in Case 173. The report noted this timing strongly suggested either coordination with, or close access to, Egyptian state operations.\n\n## Why it matters\n\nNile Phish became a landmark case in **digital repression of civil society**. It showed that effective, large-scale surveillance of dissidents does not require costly exploits or commercial spyware — **well-crafted, context-aware phishing** can be devastatingly effective against under-resourced NGOs. The campaign's tight synchronization with judicial and police actions in Case 173 illustrated how **legal persecution and cyber-operations can reinforce each other**, and it cemented Citizen Lab's methodology of pairing technical analysis with on-the-ground human-rights documentation.",
+      "timeline": [
+        {
+          "date": "2016-11-24",
+          "event": "Earliest documented Nile Phish message; the campaign's first phase uses hyper-personalized lures tied to current events."
+        },
+        {
+          "date": "2016-12-07",
+          "event": "Within hours of activist Azza Soliman's arrest, her colleagues receive phishing emails purporting to contain her 'arrest warrant.'"
+        },
+        {
+          "date": "2016-12-01",
+          "event": "Phase two begins, shifting to generic Gmail/Dropbox account-security and package-delivery lures across new domains."
+        },
+        {
+          "date": "2017-01-31",
+          "event": "The most recent message in Citizen Lab's dataset is sent; the campaign is still active at the time of analysis."
+        },
+        {
+          "date": "2017-02-02",
+          "event": "Citizen Lab publishes 'Nile Phish,' documenting 92+ messages against 7 NGOs and numerous individuals tied to Case 173."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Campagne d'hameçonnage Nile Phish contre la société civile égyptienne",
+      "summary": "Une campagne d'hameçonnage de grande ampleur et très ciblée, documentée par Citizen Lab, a envoyé plus de 90 messages de vol d'identifiants contre des ONG, des militants et des avocats égyptiens liés à la répression de la société civile menée par le gouvernement dans le cadre de l'« Affaire 173 ».",
+      "body": "Le **2 février 2017**, le **Citizen Lab** de l'Université de Toronto, en collaboration avec des ONG égyptiennes, a publié *Nile Phish*, documentant une **campagne d'hameçonnage de grande ampleur et hautement personnalisée** visant le cœur de la communauté égyptienne des droits humains. Les opérateurs ont envoyé au moins **92 messages de vol d'identifiants**, ciblant presque tous des personnes et des organisations empêtrées dans l'**« Affaire 173 »** — la vaste répression judiciaire du gouvernement égyptien contre les groupes de la société civile accusés de recevoir des financements étrangers.\n\n## Ce qui s'est passé\n\nNile Phish s'est déroulée en **deux phases**. La première, débutée fin novembre 2016, a utilisé des **appâts hyperpersonnalisés** qui démontraient une connaissance troublante, en temps réel, de la vie des cibles et de l'action de l'État égyptien. Dans l'exemple le plus frappant, quelques **heures après l'arrestation de la militante des droits des femmes Azza Soliman, le 7 décembre 2016**, ses collègues ont reçu des courriels prétendant partager une copie de son **mandat d'arrêt** — en réalité un piège de collecte d'identifiants. D'autres appâts imitaient des invitations à des événements, des notifications d'interdiction de voyager et des documents partagés.\n\nLa deuxième phase a basculé vers un **contenu plus générique** — fausses alertes de « sécurité de compte » Gmail et Dropbox et avis de livraison de colis — diffusé sur des dizaines de domaines contrôlés par l'attaquant. Les opérateurs se sont appuyés sur le cadriciel open source **Gophish** et sur environ 33 domaines hébergés chez des fournisseurs européens. Fait crucial, les attaques utilisaient de l'**hameçonnage d'identifiants classique** plutôt que des maliciels, contournant ainsi la détection antivirus et exploitant la dépendance des cibles à Gmail et Dropbox.\n\n## Impact\n\n- Au moins **92 messages d'hameçonnage** documentés contre **7 ONG nommées** ainsi que de nombreux militants, avocats et journalistes.\n- Les organisations ciblées comprenaient l'**Egyptian Initiative for Personal Rights (EIPR)**, le **Cairo Institute for Human Rights Studies (CIHRS)**, l'**Association for Freedom of Thought and Expression (AFTE)**, l'**Egyptian Commission for Rights and Freedoms (ECRF)**, **Nazra for Feminist Studies** et le **Nadeem Center**.\n- Presque toutes les victimes étaient impliquées dans l'**Affaire 173**, qui les soumettait déjà à des gels d'avoirs, des interdictions de voyager et des arrestations.\n\n## Attribution\n\nCitizen Lab a explicitement refusé d'**attribuer de manière concluante** Nile Phish à un commanditaire précis. Le rapport a toutefois souligné que la campagne révélait une **« familiarité intime »** avec les activités des ONG ciblées et une capacité à hameçonner **quelques heures après les actions du gouvernement égyptien** — y compris des arrestations et des décisions du parquet dans l'Affaire 173. Le rapport notait que cette synchronisation suggérait fortement soit une coordination avec, soit un accès étroit aux opérations de l'État égyptien.\n\n## Pourquoi c'est important\n\nNile Phish est devenue un cas emblématique de la **répression numérique de la société civile**. Elle a montré qu'une surveillance efficace et à grande échelle des dissidents ne nécessite ni failles coûteuses ni logiciels espions commerciaux — un **hameçonnage bien conçu et contextualisé** peut être dévastateur contre des ONG sous-dotées. La synchronisation étroite de la campagne avec les actions judiciaires et policières de l'Affaire 173 a illustré comment **persécution juridique et cyberopérations peuvent se renforcer mutuellement**, et elle a consolidé la méthodologie de Citizen Lab consistant à coupler l'analyse technique avec une documentation de terrain des droits humains.",
+      "timeline": [
+        {
+          "date": "2016-11-24",
+          "event": "Premier message Nile Phish documenté ; la première phase de la campagne emploie des appâts hyperpersonnalisés liés à l'actualité."
+        },
+        {
+          "date": "2016-12-07",
+          "event": "Quelques heures après l'arrestation de la militante Azza Soliman, ses collègues reçoivent des courriels d'hameçonnage prétendant contenir son « mandat d'arrêt »."
+        },
+        {
+          "date": "2016-12-01",
+          "event": "La deuxième phase débute, basculant vers des appâts génériques de sécurité de compte Gmail/Dropbox et de livraison de colis, sur de nouveaux domaines."
+        },
+        {
+          "date": "2017-01-31",
+          "event": "Le message le plus récent du jeu de données de Citizen Lab est envoyé ; la campagne est encore active au moment de l'analyse."
+        },
+        {
+          "date": "2017-02-02",
+          "event": "Citizen Lab publie « Nile Phish », documentant plus de 92 messages contre 7 ONG et de nombreuses personnes liées à l'Affaire 173."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2017-02-02T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:25:58.559Z",
+  "updatedAt": "2026-11-30T21:15:47.588Z"
 }

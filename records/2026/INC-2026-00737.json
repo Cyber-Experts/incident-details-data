@@ -1,147 +1,98 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00737",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00737",
   "state": "published",
-  "lang": "en",
-  "title": "FTAPI confirms ransomware breach of internal server claimed by The Gentlemen",
-  "summary": "German data-exchange provider FTAPI confirmed ransomware hit one internal server after The Gentlemen's leak-site claim; it says its platform and customer data were unaffected.",
-  "dates": {
-    "disclosed": "2026-09-29",
-    "occurred": "2026-09-14",
-    "confirmed": null,
-    "published": "2026-09-29T12:00:00.000Z",
-    "updated": "2026-11-30T21:01:01.698Z"
+  "source": {
+    "key": "cb:ftapi-2026-09-29",
+    "hash": "d0f9d8390ea65fe42cf9be418704c264a7e6650748c31c5a82d5aadc990eac51"
   },
-  "claim": null,
+  "disclosedOn": "2026-09-29",
+  "occurredOn": "2026-09-14",
   "classification": {
-    "vector": "unknown",
+    "confidence": "confirmed",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "confirmed",
-    "actorType": "criminal",
-    "responseStatus": "contained"
+    "responseStatus": "contained",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 0.6,
-    "base": 0.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:L/OS:U/SB:N/SS:0/AS:C/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "DE"
+  ],
+  "tags": [
+    "ransomware",
+    "the-gentlemen",
+    "data-exchange",
+    "germany",
+    "dark-web"
+  ],
+  "rated": "PB:U/PS:U/OB:L/OS:U/SB:N/SS:0",
   "victim": {
-    "id": "ORG-03469",
     "name": "FTAPI",
-    "slug": "ftapi",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "DE"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [
-    {
-      "id": "ACT-00237",
-      "name": "The Gentlemen",
-      "slug": "the-gentlemen",
-      "aliases": [
-        "GOLD SHERWOOD",
-        "Storm-2697"
-      ],
-      "externalIds": {
-        "misp": "1c047671-227b-466f-9929-37df40abd485",
-        "mitre": "G1058",
-        "malpedia": "The Gentlemen"
-      }
+    "hq": {
+      "lat": 48.1351,
+      "lng": 11.582,
+      "city": "Munich"
     }
+  },
+  "actorNames": [
+    "The Gentlemen"
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "parties": [
     {
-      "date": "2026-09-14",
-      "event": "FTAPI detects unauthorized access to a single, locally operated internal server on which ransomware is deployed; affected systems are isolated."
+      "role": "victim",
+      "ref": "ORG-03469",
+      "name": "FTAPI"
     },
     {
-      "date": "2026-09-29",
-      "event": "FTAPI publicly confirms the incident after The Gentlemen lists the company on its dark-web leak site."
+      "role": "actor",
+      "ref": "ACT-00237",
+      "name": "The Gentlemen"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "ftapi-2026-09-29"
+  },
   "references": [
     "https://www.heise.de/en/news/Cyber-attack-on-data-exchange-service-FTAPI-11469688.html",
     "https://www.heise.de/news/Cyberangriff-auf-Datenaustauschdienst-FTAPI-11469629.html",
     "https://cybernews.com/security/ftapi-eu-data-transfer-platform-data-breach/",
     "https://www.breachsense.com/breaches/ftapi-software-data-breach/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "ftapi-2026-09-29"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "FTAPI confirms ransomware breach of internal server claimed by The Gentlemen",
+      "summary": "German data-exchange provider FTAPI confirmed ransomware hit one internal server after The Gentlemen's leak-site claim; it says its platform and customer data were unaffected.",
+      "body": "On **29 September 2026**, **FTAPI** — a Munich-based provider of secure data-exchange software used by more than 2,000 companies and over a million users across public administration, healthcare and industry — confirmed that it had suffered a ransomware intrusion. The disclosure followed the ransomware group **The Gentlemen** listing FTAPI on its dark-web leak site and threatening to publish stolen data.\n\nAccording to the company, the IT security incident was **detected on 14 September 2026**, when unauthorized individuals gained access to **a single, locally operated internal server** and deployed ransomware on it. FTAPI said it isolated the affected systems immediately and brought in an external forensics team to investigate.\n\n## Scope and impact\n\nFTAPI emphasised that the breach was confined to one internal server and that its **core platform, customer systems, and the data exchanged by customers through the service were not affected**. The company said investigations of customer systems found no indication they had been compromised and that operations were not disrupted at any point. It has not disclosed how the attackers gained their initial foothold — whether through a software vulnerability or stolen employee credentials obtained via spearphishing.\n\n## Response\n\nThe company informed affected customers and partners once it had reliable initial findings, complied with its regulatory reporting obligations — including under data-protection law — and filed a criminal complaint. The Gentlemen's leak-site entry carried a countdown threatening release of the allegedly stolen data, but FTAPI maintained that the material exposed to the attackers did not include customer data processed through its platform.\n\n## Why it matters\n\nAs a secure file- and data-exchange provider serving sensitive sectors, FTAPI is precisely the kind of supplier whose compromise can cascade to its customers, which makes the company's assertion that the platform itself was untouched the central question of the incident. With the affected server isolated, forensics underway, regulators notified and no reported disruption to the service, the incident is recorded as **contained**, pending the outcome of the investigation and any data The Gentlemen may ultimately publish.",
+      "timeline": [
+        {
+          "date": "2026-09-14",
+          "event": "FTAPI detects unauthorized access to a single, locally operated internal server on which ransomware is deployed; affected systems are isolated."
+        },
+        {
+          "date": "2026-09-29",
+          "event": "FTAPI publicly confirms the incident after The Gentlemen lists the company on its dark-web leak site."
+        }
+      ]
+    },
+    "fr": {
+      "title": "FTAPI confirme une attaque par rançongiciel sur un serveur interne revendiquée par The Gentlemen",
+      "summary": "Le fournisseur allemand FTAPI a confirmé un rançongiciel sur un serveur interne après la revendication de The Gentlemen ; sa plateforme et les données clients seraient intactes.",
+      "body": "Le **29 septembre 2026**, **FTAPI** — fournisseur munichois de logiciels d'échange de données sécurisé utilisés par plus de 2 000 entreprises et plus d'un million d'utilisateurs dans l'administration publique, la santé et l'industrie — a confirmé avoir subi une intrusion par rançongiciel. La divulgation a fait suite à l'inscription de FTAPI par le groupe de rançongiciels **The Gentlemen** sur son site de fuite du dark web, assortie de la menace de publier des données volées.\n\nSelon l'entreprise, l'incident de sécurité informatique a été **détecté le 14 septembre 2026**, lorsque des individus non autorisés ont accédé à **un unique serveur interne exploité localement** et y ont déployé un rançongiciel. FTAPI indique avoir isolé immédiatement les systèmes affectés et fait appel à une équipe de criminalistique externe pour mener l'enquête.\n\n## Portée et impact\n\nFTAPI a souligné que la compromission se limitait à un seul serveur interne et que sa **plateforme principale, les systèmes des clients et les données échangées par les clients via le service n'ont pas été affectés**. L'entreprise affirme que l'examen des systèmes clients n'a révélé aucun indice de compromission et que les opérations n'ont été perturbées à aucun moment. Elle n'a pas précisé comment les attaquants ont obtenu leur point d'appui initial — que ce soit par une vulnérabilité logicielle ou par des identifiants d'employés dérobés via de l'hameçonnage ciblé.\n\n## Réponse\n\nL'entreprise a informé les clients et partenaires concernés une fois disposer de premiers constats fiables, s'est conformée à ses obligations de déclaration réglementaire — notamment au titre de la protection des données — et a déposé une plainte pénale. L'entrée sur le site de fuite de The Gentlemen affichait un compte à rebours menaçant de divulguer les données prétendument volées, mais FTAPI a maintenu que les éléments exposés aux attaquants ne comprenaient pas les données clients traitées via sa plateforme.\n\n## Pourquoi c'est important\n\nEn tant que fournisseur d'échange de fichiers et de données sécurisé desservant des secteurs sensibles, FTAPI est précisément le type de prestataire dont la compromission peut se propager à ses clients, ce qui fait de l'affirmation de l'entreprise — selon laquelle la plateforme elle-même n'a pas été touchée — la question centrale de l'incident. Avec le serveur affecté isolé, l'enquête en cours, les régulateurs notifiés et aucune perturbation signalée du service, l'incident est enregistré comme **contenu**, dans l'attente des résultats de l'enquête et des données que The Gentlemen pourrait finalement publier.",
+      "timeline": [
+        {
+          "date": "2026-09-14",
+          "event": "FTAPI détecte un accès non autorisé à un unique serveur interne exploité localement sur lequel un rançongiciel est déployé ; les systèmes affectés sont isolés."
+        },
+        {
+          "date": "2026-09-29",
+          "event": "FTAPI confirme publiquement l'incident après que The Gentlemen a inscrit l'entreprise sur son site de fuite du dark web."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-09-29T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:23.913Z",
+  "updatedAt": "2026-11-30T21:01:01.698Z"
 }

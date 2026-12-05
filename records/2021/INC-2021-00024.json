@@ -1,145 +1,108 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2021-00024",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2021-00024",
   "state": "published",
-  "lang": "en",
-  "title": "Yandex mail insider breach",
-  "summary": "Yandex disclosed that one of three administrators with privileged access to its email service had been selling unauthorized access to user mailboxes, compromising 4,887 inboxes before the company's internal security team detected the abuse during a routine review.",
-  "dates": {
-    "disclosed": "2021-02-12",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2021-02-12T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:05.894Z"
+  "source": {
+    "key": "cb:yandex-insider-2021",
+    "hash": "fc8be76260ce682732838d4555082b86b00be90d91ab90cd5c4619d3190fa5ff"
   },
-  "claim": null,
+  "disclosedOn": "2021-02-12",
   "classification": {
-    "vector": "insider",
-    "impact": "data-theft",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "confirmed",
-    "actorType": "insider",
-    "responseStatus": "resolved"
+    "impact": "data-theft",
+    "vector": "insider",
+    "responseStatus": "resolved",
+    "actorType": "insider"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.5,
-    "base": 1.5,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 1,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:M/PS:1/OB:L/OS:U/SB:U/SS:U/H:P-PRI1/AS:C/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "RU"
+  ],
+  "tags": [
+    "insider-threat",
+    "email",
+    "privileged-access",
+    "abuse-of-access",
+    "russia"
+  ],
+  "figures": {
+    "recordsAffected": 4887,
+    "peopleAffected": 4887
   },
   "victim": {
-    "id": "ORG-00733",
     "name": "Yandex",
-    "slug": "yandex",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "RU"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 55.7339,
+      "lng": 37.5887,
+      "city": "Moscow, Russia"
+    }
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": 4887,
-    "peopleAffected": 4887,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "parties": [
     {
-      "date": "2021-02-12",
-      "event": "Yandex publicly discloses that an employee enabled unauthorized access to user mailboxes for personal gain."
-    },
-    {
-      "date": "2021-02",
-      "event": "The company states the abuse was uncovered during a routine check by its internal security team."
-    },
-    {
-      "date": "2021-02",
-      "event": "Yandex blocks the unauthorized access, notifies the 4,887 affected mailbox owners and prompts password resets."
-    },
-    {
-      "date": "2021-02",
-      "event": "Yandex refers the matter to law enforcement and says it is reviewing administrative-access procedures."
+      "role": "victim",
+      "ref": "ORG-00733",
+      "name": "Yandex"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "yandex-insider-2021"
+  },
   "references": [
     "https://www.infosecurity-magazine.com/news/yandex-insider-breach-hits-nearly/",
     "https://www.bankinfosecurity.com/yandex-insider-causes-breach-involving-4887-customers-a-15990",
     "https://threatpost.com/yandex-data-breach-email-accounts/163960/",
     "https://securityaffairs.com/114524/data-breach/yandex-data-breach.html"
   ],
-  "crosswalk": {
-    "cyberbreaches": "yandex-insider-2021"
-  },
-  "veris": {
-    "action": [
-      "misuse"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "internal",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Yandex mail insider breach",
+      "summary": "Yandex disclosed that one of three administrators with privileged access to its email service had been selling unauthorized access to user mailboxes, compromising 4,887 inboxes before the company's internal security team detected the abuse during a routine review.",
+      "body": "On **12 February 2021**, Russian technology giant **Yandex** disclosed a breach of its email service caused not by an external attacker but by **one of its own administrators**. The insider had been **selling unauthorized access to user mailboxes**, exposing **4,887 inboxes** before being caught.\n\n## What happened\n\nThe employee was **one of only three system administrators** entrusted with the privileged access needed to provide technical support for Yandex Mail. Abusing that access, the administrator opened up **4,887 user mailboxes to third parties for personal gain** — effectively monetising legitimate support privileges.\n\nCrucially, the breach was uncovered **internally**, during what Yandex described as a **routine screening by its own security team**, rather than through an external report or a public data dump. That detection-by-audit detail is what distinguishes the incident from many insider cases that surface only after data appears for sale.\n\n## Impact\n\n- **4,887 mailboxes** were accessed without authorization.\n- Yandex said **no payment or financial details** held by the company were compromised, because mailbox content rather than billing systems was involved.\n- The affected users were **directly notified**, the unauthorized access was blocked, and Yandex prompted the owners to secure their accounts.\n\nThe number of victims is small compared with the headline mega-breaches at other Russian platforms, but the case is significant precisely because of **who** caused it: a trusted, vetted administrator inside the company's perimeter.\n\n## Response\n\nYandex **blocked the access**, contacted every affected mailbox owner, and **referred the incident to law enforcement**. The company said it would review and tighten the procedures governing administrative access to user data — the classic remediation for an insider-privilege abuse.\n\n## Why it matters\n\nThe Yandex insider case is a clean illustration of the **privileged-access insider threat**: the people who keep a service running often hold exactly the keys an attacker would most want. No vulnerability was exploited and no malware was deployed; the controls that failed were **access governance, least-privilege and monitoring of administrator actions**. It reinforced an industry lesson that detective controls — auditing what privileged users actually do — are as important as the preventive controls that decide who gets access in the first place.",
+      "timeline": [
+        {
+          "date": "2021-02-12",
+          "event": "Yandex publicly discloses that an employee enabled unauthorized access to user mailboxes for personal gain."
+        },
+        {
+          "date": "2021-02",
+          "event": "The company states the abuse was uncovered during a routine check by its internal security team."
+        },
+        {
+          "date": "2021-02",
+          "event": "Yandex blocks the unauthorized access, notifies the 4,887 affected mailbox owners and prompts password resets."
+        },
+        {
+          "date": "2021-02",
+          "event": "Yandex refers the matter to law enforcement and says it is reviewing administrative-access procedures."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Violation interne de la messagerie Yandex",
+      "summary": "Yandex a révélé que l'un des trois administrateurs disposant d'un accès privilégié à son service de messagerie vendait un accès non autorisé aux boîtes mail des utilisateurs, compromettant 4 887 boîtes avant que l'équipe de sécurité interne ne détecte l'abus lors d'un contrôle de routine.",
+      "body": "Le **12 février 2021**, le géant technologique russe **Yandex** a révélé une violation de son service de messagerie causée non par un attaquant externe, mais par **l'un de ses propres administrateurs**. L'initié **vendait un accès non autorisé aux boîtes mail des utilisateurs**, exposant **4 887 boîtes** avant d'être démasqué.\n\n## Ce qui s'est passé\n\nL'employé était **l'un des trois seuls administrateurs système** dotés de l'accès privilégié nécessaire pour assurer le support technique de Yandex Mail. Abusant de cet accès, l'administrateur a ouvert **4 887 boîtes mail d'utilisateurs à des tiers à des fins personnelles** — monétisant de fait des privilèges de support légitimes.\n\nÉlément crucial, la violation a été découverte **en interne**, lors de ce que Yandex a décrit comme un **contrôle de routine de sa propre équipe de sécurité**, plutôt que par un signalement externe ou une fuite publique de données. Ce détail de détection par audit distingue l'incident de nombreux cas d'initiés qui n'émergent qu'après l'apparition des données à la vente.\n\n## Impact\n\n- **4 887 boîtes mail** ont été consultées sans autorisation.\n- Yandex a indiqué qu'**aucune donnée de paiement ou financière** détenue par l'entreprise n'avait été compromise, l'incident concernant le contenu des boîtes mail et non les systèmes de facturation.\n- Les utilisateurs concernés ont été **directement notifiés**, l'accès non autorisé a été bloqué, et Yandex a invité les propriétaires à sécuriser leurs comptes.\n\nLe nombre de victimes est faible comparé aux méga-fuites d'autres plateformes russes, mais l'affaire est significative précisément par **qui** l'a causée : un administrateur de confiance, vérifié, situé à l'intérieur du périmètre de l'entreprise.\n\n## Réponse\n\nYandex a **bloqué l'accès**, contacté chaque propriétaire de boîte concerné et **transmis l'incident aux forces de l'ordre**. L'entreprise a déclaré qu'elle réexaminerait et renforcerait les procédures encadrant l'accès administratif aux données des utilisateurs — la remédiation classique d'un abus de privilège par un initié.\n\n## Pourquoi c'est important\n\nL'affaire de l'initié Yandex illustre clairement la **menace interne liée aux accès privilégiés** : les personnes qui font fonctionner un service détiennent souvent précisément les clés qu'un attaquant convoiterait le plus. Aucune vulnérabilité n'a été exploitée et aucun logiciel malveillant déployé ; les contrôles défaillants étaient la **gouvernance des accès, le moindre privilège et la surveillance des actions des administrateurs**. L'incident a renforcé une leçon de l'industrie : les contrôles de détection — auditer ce que font réellement les utilisateurs privilégiés — sont aussi importants que les contrôles préventifs qui décident qui obtient l'accès en premier lieu.",
+      "timeline": [
+        {
+          "date": "2021-02-12",
+          "event": "Yandex révèle publiquement qu'un employé a permis un accès non autorisé aux boîtes mail des utilisateurs à des fins personnelles."
+        },
+        {
+          "date": "2021-02",
+          "event": "L'entreprise déclare que l'abus a été découvert lors d'un contrôle de routine par son équipe de sécurité interne."
+        },
+        {
+          "date": "2021-02",
+          "event": "Yandex bloque l'accès non autorisé, notifie les 4 887 propriétaires de boîtes concernés et impose des réinitialisations de mots de passe."
+        },
+        {
+          "date": "2021-02",
+          "event": "Yandex transmet l'affaire aux forces de l'ordre et indique réexaminer les procédures d'accès administratif."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2021-02-12T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:05.808Z",
+  "updatedAt": "2026-11-30T20:59:05.894Z"
 }

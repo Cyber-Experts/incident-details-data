@@ -1,157 +1,57 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2021-00106",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2021-00106",
   "state": "published",
-  "lang": "en",
-  "title": "Iran nationwide fuel-distribution cyberattack",
-  "summary": "A cyberattack attributed to Predatory Sparrow disabled the system behind Iran's subsidized-fuel cards, knocking out payment at all 4,300 of the country's gas stations and hijacking highway billboards to taunt Supreme Leader Khamenei.",
-  "dates": {
-    "disclosed": "2021-10-26",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2021-10-26T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:08.899Z"
+  "source": {
+    "key": "cb:iran-fuel-stations-2021",
+    "hash": "9da838dddfa0ca666d63671903f588b0cc43cf591bb1bf71157331bf94e8ad18"
   },
-  "claim": null,
+  "disclosedOn": "2021-10-26",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "destruction",
     "motive": "sabotage",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "unknown",
     "responseStatus": "ongoing"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 7.5,
-    "base": 8.3,
-    "level": "high",
-    "unscored": null,
-    "parties": {
-      "people": 3.2,
-      "organisations": 4.5,
-      "society": 5.6
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "FUN",
-        "severity": 2
-      },
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 2
-      },
-      {
-        "party": "society",
-        "kind": "FUN",
-        "severity": 3
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:H/PS:2/OB:X/OS:2/SB:H/SS:3/H:P-FUN2+O-FUN2+S-FUN3/AS:R/AC:U"
-  },
-  "harm": {
-    "data": null,
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": "destroyed",
-    "disrupted": true,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "utilities"
+  ],
+  "countries": [
+    "IR"
+  ],
+  "tags": [
+    "sabotage",
+    "predatory-sparrow",
+    "critical-infrastructure",
+    "energy",
+    "iran"
+  ],
+  "rated": "PB:H/PS:2/OB:X/OS:2/SB:H/SS:3/H:P-FUN2+O-FUN2+S-FUN3",
   "victim": {
-    "id": "ORG-00811",
     "name": "National Iranian Oil Products Distribution Company (NIOPDC) — fuel-card network",
-    "slug": "national-iranian-oil-products-distribution-company-niopdc-fuel-card-network",
-    "sectors": [
-      "utilities"
-    ],
-    "naics": [
-      "22"
-    ],
-    "countries": [
-      "IR"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 35.6892,
+      "lng": 51.389,
+      "city": "Tehran"
+    }
   },
-  "actors": [
+  "actorNames": [
+    "Predatory Sparrow"
+  ],
+  "parties": [
     {
-      "id": "ACT-00118",
-      "name": "Predatory Sparrow",
-      "slug": "predatory-sparrow",
-      "aliases": [
-        "Indra",
-        "Gonjeshke Darande"
-      ],
-      "externalIds": {
-        "misp": "e665ac2f-87b4-4c2e-bef7-78bf0a8af87b",
-        "malpedia": "Predatory Sparrow"
-      }
+      "role": "victim",
+      "ref": "ORG-00811",
+      "name": "National Iranian Oil Products Distribution Company (NIOPDC) — fuel-card network"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00118",
+      "name": "Predatory Sparrow"
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "iran-fuel-stations-2021"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2021-10-26",
-      "event": "The subsidized-fuel-card system fails nationwide; all of Iran's ~4,300 gas stations are unable to process subsidized payments."
-    },
-    {
-      "date": "2021-10-26",
-      "event": "Affected pumps display 'cyberattack 64411' — a reference to Supreme Leader Khamenei's office — and hijacked highway billboards read 'Khamenei, where is our fuel?'"
-    },
-    {
-      "date": "2021-10-26",
-      "event": "The Ministry of Petroleum initially blames a technical fault before authorities confirm a cyberattack."
-    },
-    {
-      "date": "2021-10-27",
-      "event": "Predatory Sparrow claims responsibility, linking the operation to earlier 2021 attacks on Iranian rail assets."
-    },
-    {
-      "date": "2021-11-05",
-      "event": "Authorities allocate compensatory fuel quotas (10 liters for cars, 5 for motorcycles) as stations are gradually restored over the following days."
-    },
-    {
-      "date": "2021-11",
-      "event": "Iran's civil-defense head Gholamreza Jalali attributes the attack to the United States and Israel; U.S. officials anonymously point to Israel."
-    }
-  ],
   "references": [
     "https://en.wikipedia.org/wiki/2021_Iranian_fuel_cyberattack",
     "https://www.timesofisrael.com/israel-linked-group-claims-cyberattack-that-shuts-down-70-of-irans-gas-stations/",
@@ -159,21 +59,71 @@
     "https://feeds.bbci.co.uk/news/world-middle-east-59062907",
     "https://iranprimer.usip.org/blog/2021/nov/02/israel-iran-cyber-war-gas-station-attack"
   ],
-  "crosswalk": {
-    "cyberbreaches": "iran-fuel-stations-2021"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "integrity"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Grudge"
+  "texts": {
+    "en": {
+      "title": "Iran nationwide fuel-distribution cyberattack",
+      "summary": "A cyberattack attributed to Predatory Sparrow disabled the system behind Iran's subsidized-fuel cards, knocking out payment at all 4,300 of the country's gas stations and hijacking highway billboards to taunt Supreme Leader Khamenei.",
+      "body": "On **26 October 2021**, a cyberattack disabled the electronic system that lets millions of Iranians buy **government-subsidized fuel**, knocking out fuel payments at effectively **all 4,300 gas stations** in the country and forcing long queues nationwide.\n\n## What happened\n\nIran rations subsidized gasoline through **government-issued smart cards**; drivers swipe a card to buy fuel at the cheaper subsidized price. The attack targeted the central system behind those cards, causing pumps across the country to fail. Affected stations displayed the message **\"cyberattack 64411\"** — a pointed reference to the telephone hotline run by Supreme Leader **Ali Khamenei's** office. In parallel, attackers **hijacked digital highway billboards** in Tehran and elsewhere to display the message: *\"Khamenei, where is our fuel?\"*\n\nThe fuel network runs on Iran's isolated **National Information Network** rather than the public internet, making the breach especially alarming for Iranian authorities. The Ministry of Petroleum initially attributed the outage to a \"technical fault\" before officials confirmed a deliberate cyberattack.\n\n## Impact\n\n- The subsidized-fuel-payment system failed at all of Iran's roughly **4,300 stations**, with reporting citing about **70%** rendered inoperable for subsidized sales.\n- Long vehicle queues and public frustration spread across major cities; some stations reverted to selling at non-subsidized prices.\n- Recovery took **several days**; on **5 November** authorities issued compensatory fuel quotas of **10 liters** per car and **5 liters** per motorcycle while systems were restored.\n\n## Attribution\n\nThe group **Predatory Sparrow** (Gonjeshke Darande) claimed responsibility and tied the operation to **earlier 2021 attacks on Iranian rail assets**. Iranian officials, including civil-defense chief **Gholamreza Jalali**, blamed the **United States and Israel**; U.S. defense officials, speaking anonymously to the *New York Times*, attributed the attack to **Israel**. Predatory Sparrow's polished, disruption-with-messaging style closely mirrored the earlier railway incident.\n\n## Why it matters\n\nThe fuel-station attack showed how a strike on a single **back-end payment system** could create nationwide disruption to a daily necessity, weaponizing public inconvenience for political pressure. By breaching a network on Iran's supposedly isolated National Information Network and pairing it with **billboard psychological operations**, it set the pattern for Predatory Sparrow's later, more physically destructive operation against Iran's [steel plants](/en/iran-steel-plants-2022).",
+      "timeline": [
+        {
+          "date": "2021-10-26",
+          "event": "The subsidized-fuel-card system fails nationwide; all of Iran's ~4,300 gas stations are unable to process subsidized payments."
+        },
+        {
+          "date": "2021-10-26",
+          "event": "Affected pumps display 'cyberattack 64411' — a reference to Supreme Leader Khamenei's office — and hijacked highway billboards read 'Khamenei, where is our fuel?'"
+        },
+        {
+          "date": "2021-10-26",
+          "event": "The Ministry of Petroleum initially blames a technical fault before authorities confirm a cyberattack."
+        },
+        {
+          "date": "2021-10-27",
+          "event": "Predatory Sparrow claims responsibility, linking the operation to earlier 2021 attacks on Iranian rail assets."
+        },
+        {
+          "date": "2021-11-05",
+          "event": "Authorities allocate compensatory fuel quotas (10 liters for cars, 5 for motorcycles) as stations are gradually restored over the following days."
+        },
+        {
+          "date": "2021-11",
+          "event": "Iran's civil-defense head Gholamreza Jalali attributes the attack to the United States and Israel; U.S. officials anonymously point to Israel."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Cyberattaque contre la distribution de carburant en Iran",
+      "summary": "Une cyberattaque attribuée à Predatory Sparrow a désactivé le système des cartes de carburant subventionné de l'Iran, paralysant le paiement dans la totalité des 4 300 stations-service du pays et détournant des panneaux d'affichage autoroutiers pour railler le Guide suprême Khamenei.",
+      "body": "Le **26 octobre 2021**, une cyberattaque a désactivé le système électronique qui permet à des millions d'Iraniens d'acheter du **carburant subventionné par l'État**, paralysant les paiements dans la totalité des **4 300 stations-service** du pays et provoquant de longues files d'attente à l'échelle nationale.\n\n## Ce qui s'est passé\n\nL'Iran rationne l'essence subventionnée au moyen de **cartes à puce délivrées par l'État** ; les conducteurs passent une carte pour acheter du carburant au prix subventionné, moins cher. L'attaque a visé le système central derrière ces cartes, provoquant la panne des pompes dans tout le pays. Les stations touchées affichaient le message **« cyberattaque 64411 »** — une référence pointue à la ligne d'assistance du bureau du Guide suprême **Ali Khamenei**. En parallèle, les attaquants ont **détourné des panneaux d'affichage numériques** d'autoroute à Téhéran et ailleurs pour afficher le message : *« Khamenei, où est notre carburant ? »*\n\nLe réseau de carburant fonctionne sur le **Réseau national d'information** isolé de l'Iran plutôt que sur l'internet public, ce qui rendait la brèche particulièrement alarmante pour les autorités iraniennes. Le ministère du Pétrole a d'abord attribué la panne à un « défaut technique » avant que les responsables ne confirment une cyberattaque délibérée.\n\n## Conséquences\n\n- Le système de paiement du carburant subventionné est tombé en panne dans l'ensemble des quelque **4 300 stations** d'Iran, les reportages évoquant environ **70 %** rendues inopérantes pour les ventes subventionnées.\n- De longues files de véhicules et une frustration publique se sont répandues dans les grandes villes ; certaines stations sont revenues à la vente au prix non subventionné.\n- Le rétablissement a pris **plusieurs jours** ; le **5 novembre**, les autorités ont émis des quotas compensatoires de **10 litres** par voiture et **5 litres** par moto pendant la restauration des systèmes.\n\n## Attribution\n\nLe groupe **Predatory Sparrow** (Gonjeshke Darande) a revendiqué la responsabilité et rattaché l'opération à de **précédentes attaques de 2021 contre les actifs ferroviaires iraniens**. Les responsables iraniens, dont le chef de la défense civile **Gholamreza Jalali**, ont accusé les **États-Unis et Israël** ; des responsables américains, s'exprimant anonymement auprès du *New York Times*, ont attribué l'attaque à **Israël**. Le style soigné de Predatory Sparrow, mêlant perturbation et message, reflétait étroitement l'incident ferroviaire antérieur.\n\n## Pourquoi c'est important\n\nL'attaque des stations-service a montré comment une frappe sur un unique **système de paiement en arrière-plan** pouvait créer une perturbation nationale d'une nécessité quotidienne, instrumentalisant le désagrément public à des fins de pression politique. En pénétrant un réseau du Réseau national d'information iranien supposé isolé et en l'associant à des **opérations psychologiques par panneaux d'affichage**, elle a établi le schéma de l'opération ultérieure, plus physiquement destructrice, de Predatory Sparrow contre les [aciéries](/fr/iran-steel-plants-2022) de l'Iran.",
+      "timeline": [
+        {
+          "date": "2021-10-26",
+          "event": "Le système des cartes de carburant subventionné tombe en panne à l'échelle nationale ; la totalité des ~4 300 stations-service d'Iran ne peuvent plus traiter les paiements subventionnés."
+        },
+        {
+          "date": "2021-10-26",
+          "event": "Les pompes touchées affichent « cyberattaque 64411 » — une référence au bureau du Guide suprême Khamenei — et des panneaux autoroutiers détournés affichent « Khamenei, où est notre carburant ? »"
+        },
+        {
+          "date": "2021-10-26",
+          "event": "Le ministère du Pétrole impute d'abord la panne à un défaut technique avant que les autorités ne confirment une cyberattaque."
+        },
+        {
+          "date": "2021-10-27",
+          "event": "Predatory Sparrow revendique la responsabilité, reliant l'opération à de précédentes attaques de 2021 contre les actifs ferroviaires iraniens."
+        },
+        {
+          "date": "2021-11-05",
+          "event": "Les autorités allouent des quotas de carburant compensatoires (10 litres pour les voitures, 5 pour les motos) tandis que les stations sont progressivement rétablies les jours suivants."
+        },
+        {
+          "date": "2021-11",
+          "event": "Le chef de la défense civile iranienne Gholamreza Jalali attribue l'attaque aux États-Unis et à Israël ; des responsables américains désignent anonymement Israël."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2021-10-26T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:07.894Z",
+  "updatedAt": "2026-11-30T20:59:08.899Z"
 }

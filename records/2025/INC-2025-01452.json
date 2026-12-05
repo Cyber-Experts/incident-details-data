@@ -1,163 +1,125 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2025-01452",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2025-01452",
   "state": "published",
-  "lang": "en",
-  "title": "Morocco ANCFCC land registry data leak",
-  "summary": "Weeks after the CNSS breach, the hacktivist Jabaroot leaked roughly 4 terabytes of data — millions of property certificates, title deeds, ID cards, passports, and banking documents — from Morocco's national land conservation agency ANCFCC.",
-  "dates": {
-    "disclosed": "2025-06-02",
-    "occurred": "2025-04-08",
-    "confirmed": null,
-    "published": "2025-06-02T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:26.459Z"
+  "source": {
+    "key": "cb:ancfcc-morocco-2025",
+    "hash": "927c668ae6b2a9bd909497552094e4e6dad44f9ce13235af0cf1981bef95c907"
   },
-  "claim": null,
+  "disclosedOn": "2025-06-02",
+  "occurredOn": "2025-04-08",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "data-theft",
     "motive": "hacktivism",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "hacktivist",
-    "responseStatus": "ongoing"
+    "responseStatus": "ongoing",
+    "actorType": "hacktivist"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2.3,
-    "base": 2.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 2.1,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U",
-      "CN": "H"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:3/OB:L/OS:U/SB:U/SS:U/H:P-PRI3/AS:R/AC:U/CN:H"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "financial",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "MA"
+  ],
+  "tags": [
+    "data-breach",
+    "hacktivism",
+    "land-registry",
+    "north-africa",
+    "geopolitical"
+  ],
+  "figures": {
+    "recordsAffected": 4000000,
+    "basis": "claimed"
   },
   "victim": {
-    "id": "ORG-02585",
     "name": "Agence Nationale de la Conservation Foncière, du Cadastre et de la Cartographie",
-    "slug": "agence-nationale-de-la-conservation-fonciere-du-cadastre-et-de-la-cartographie",
-    "sectors": [
-      "public-administration"
-    ],
-    "naics": [
-      "92"
-    ],
-    "countries": [
-      "MA"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 33.9716,
+      "lng": -6.8498,
+      "city": "Rabat, Morocco"
+    }
   },
-  "actors": [
+  "actorNames": [
+    "Jabaroot"
+  ],
+  "parties": [
     {
-      "id": "ACT-00670",
-      "name": "Jabaroot",
-      "slug": "jabaroot",
-      "aliases": [
-        "Jabaroot DZ"
-      ],
-      "externalIds": {
-        "misp": "7f657494-2948-41c2-b4be-0a344197495f",
-        "malpedia": "Jabaroot"
-      }
+      "role": "victim",
+      "ref": "ORG-02585",
+      "name": "Agence Nationale de la Conservation Foncière, du Cadastre et de la Cartographie"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00670",
+      "name": "Jabaroot"
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "ancfcc-morocco-2025"
   },
-  "impact": {
-    "recordsAffected": 4000000,
-    "peopleAffected": null,
-    "countBasis": "claimed",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2025-04-08",
-      "event": "Jabaroot's campaign against Morocco opens with the leak of CNSS social-security data."
-    },
-    {
-      "date": "2025-06-02",
-      "event": "Jabaroot claims responsibility on a dark-web forum for a breach of ANCFCC, Morocco's national land conservation agency, posting samples of property certificates."
-    },
-    {
-      "date": "2025-06-02",
-      "event": "The actor claims access to over 10 million property certificates and more than 4 million documents totalling over 4 terabytes, including VIP records."
-    },
-    {
-      "date": "2025-06-03",
-      "event": "Researchers at CybelAngel and others verify the samples; forum users question whether the full dataset originated directly from ANCFCC."
-    },
-    {
-      "date": "2025-06-15",
-      "event": "CybelAngel reports a 312% surge in leaked Moroccan data over the 10 weeks since the CNSS breach, exceeding 5 terabytes published across the clear and dark web."
-    }
-  ],
   "references": [
     "https://cybelangel.com/blog/ancfcc-data-leak-flash-report/",
     "https://cybelangel.com/blog/a-cnss-breach-update/",
     "https://www.biometricupdate.com/202504/sensitive-pii-of-millions-leaked-in-historic-moroccan-data-breach",
     "https://www.resecurity.com/blog/article/cybercriminals-attacked-national-social-security-fund-of-morocco-millions-of-digital-identities-at-risk-of-data-breach"
   ],
-  "crosswalk": {
-    "cyberbreaches": "ancfcc-morocco-2025"
-  },
-  "veris": {
-    "action": [
-      "unknown"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Ideology"
+  "texts": {
+    "en": {
+      "title": "Morocco ANCFCC land registry data leak",
+      "summary": "Weeks after the CNSS breach, the hacktivist Jabaroot leaked roughly 4 terabytes of data — millions of property certificates, title deeds, ID cards, passports, and banking documents — from Morocco's national land conservation agency ANCFCC.",
+      "body": "On **2 June 2025**, the hacktivist **Jabaroot** — already responsible for the April leak of Morocco's social-security fund — claimed a second major breach against the Moroccan state: the **Agence Nationale de la Conservation Foncière, du Cadastre et de la Cartographie (ANCFCC)**, the national agency that maintains the kingdom's land titles, cadastre, and mapping records.\n\n## What happened\n\nPosting on a dark-web forum, Jabaroot claimed access to over **10 million property certificates** and more than **4 million documents** totalling in excess of **4 terabytes** of data. Samples published to substantiate the claim included **title deeds, deeds of sale and purchase, civil-status documents, copies of national ID cards, passports, and banking documents**, along with what the actor described as sensitive \"VIP\" records.\n\nBecause ANCFCC's registry underpins property ownership, mortgages, and inheritance across Morocco, the exposed documents carried acute risk for **real-estate fraud, forged conveyancing, and identity theft**. Researchers at CybelAngel verified the authenticity of sampled documents, though some forum participants questioned whether the entire trove originated directly from ANCFCC systems or aggregated data from multiple sources. Moderators ultimately removed the thread after download links broke.\n\n## Attribution and motive\n\nAs with the CNSS leak, Jabaroot framed the ANCFCC attack as **retaliation against perceived \"anti-Algerian propaganda\" by Moroccan media**, situating it within the broader **Algeria–Morocco** geopolitical confrontation and the Western Sahara dispute. The actor — variously described as \"Jabaroot DZ\" and as Algeria-linked — again **did not seek ransom**, reinforcing the assessment that the campaign was hacktivist and politically driven rather than financially motivated.\n\n## Impact\n\nThe ANCFCC leak marked an escalation in a sustained campaign. In the **10 weeks** following the CNSS breach, CybelAngel observed a **312% increase** in leaked data attributed to Moroccan entities, with more than **5 terabytes** of stolen material published across clear- and dark-web platforms between April and mid-June 2025. The back-to-back compromise of two pillars of the Moroccan state — social security and land ownership — exposed systemic weaknesses in the cybersecurity of the country's most sensitive public registries.\n\n## Why it matters\n\nLand-registry data is among the most consequential a government holds: it establishes who owns what. The ANCFCC breach demonstrated that **geopolitically motivated hacktivism** could reach beyond personal identity data into the legal foundations of property itself, and that Morocco's public institutions faced a coordinated, multi-target adversary capable of repeatedly exfiltrating data at terabyte scale. It cemented 2025 as a watershed year for Moroccan public-sector cyber risk.",
+      "timeline": [
+        {
+          "date": "2025-04-08",
+          "event": "Jabaroot's campaign against Morocco opens with the leak of CNSS social-security data."
+        },
+        {
+          "date": "2025-06-02",
+          "event": "Jabaroot claims responsibility on a dark-web forum for a breach of ANCFCC, Morocco's national land conservation agency, posting samples of property certificates."
+        },
+        {
+          "date": "2025-06-02",
+          "event": "The actor claims access to over 10 million property certificates and more than 4 million documents totalling over 4 terabytes, including VIP records."
+        },
+        {
+          "date": "2025-06-03",
+          "event": "Researchers at CybelAngel and others verify the samples; forum users question whether the full dataset originated directly from ANCFCC."
+        },
+        {
+          "date": "2025-06-15",
+          "event": "CybelAngel reports a 312% surge in leaked Moroccan data over the 10 weeks since the CNSS breach, exceeding 5 terabytes published across the clear and dark web."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Fuite de données du registre foncier marocain (ANCFCC)",
+      "summary": "Quelques semaines après la fuite de la CNSS, le hacktiviste Jabaroot a divulgué environ 4 téraoctets de données — des millions de certificats de propriété, titres fonciers, cartes d'identité, passeports et documents bancaires — de l'agence nationale marocaine de la conservation foncière, l'ANCFCC.",
+      "body": "Le **2 juin 2025**, le hacktiviste **Jabaroot** — déjà responsable de la fuite d'avril du fonds de sécurité sociale du Maroc — a revendiqué une seconde intrusion majeure contre l'État marocain : l'**Agence Nationale de la Conservation Foncière, du Cadastre et de la Cartographie (ANCFCC)**, l'organisme national qui tient les titres fonciers, le cadastre et les relevés cartographiques du royaume.\n\n## Ce qui s'est passé\n\nSur un forum du dark web, Jabaroot a affirmé avoir eu accès à plus de **10 millions de certificats de propriété** et à plus de **4 millions de documents** totalisant plus de **4 téraoctets** de données. Les échantillons publiés pour étayer la revendication comprenaient des **titres fonciers, actes de vente et d'achat, documents d'état civil, copies de cartes d'identité nationales, passeports et documents bancaires**, ainsi que ce que l'acteur décrivait comme des dossiers « VIP » sensibles.\n\nLe registre de l'ANCFCC étant le fondement de la propriété immobilière, des hypothèques et des successions au Maroc, les documents exposés présentaient un risque aigu de **fraude immobilière, de falsification d'actes et d'usurpation d'identité**. Les chercheurs de CybelAngel ont vérifié l'authenticité des documents échantillonnés, même si certains participants au forum se sont demandé si l'ensemble du corpus provenait directement des systèmes de l'ANCFCC ou agrégeait des données de plusieurs sources. Les modérateurs ont finalement supprimé le fil après la rupture des liens de téléchargement.\n\n## Attribution et mobile\n\nComme pour la fuite de la CNSS, Jabaroot a présenté l'attaque contre l'ANCFCC comme une **représaille contre une prétendue « propagande anti-algérienne » des médias marocains**, l'inscrivant dans la confrontation géopolitique plus large entre l'**Algérie et le Maroc** et le différend sur le Sahara occidental. L'acteur — décrit tantôt comme « Jabaroot DZ », tantôt comme lié à l'Algérie — **n'a, là encore, réclamé aucune rançon**, renforçant l'hypothèse d'une campagne hacktiviste à motivation politique plutôt que financière.\n\n## Impact\n\nLa fuite de l'ANCFCC a marqué une escalade dans une campagne soutenue. Au cours des **10 semaines** suivant la fuite de la CNSS, CybelAngel a observé une **augmentation de 312 %** des données divulguées attribuées à des entités marocaines, avec plus de **5 téraoctets** de matériel dérobé publiés sur les plateformes du web clair et du dark web entre avril et mi-juin 2025. La compromission consécutive de deux piliers de l'État marocain — la sécurité sociale et la propriété foncière — a révélé des faiblesses systémiques dans la cybersécurité des registres publics les plus sensibles du pays.\n\n## Pourquoi c'est important\n\nLes données du registre foncier comptent parmi les plus lourdes de conséquences qu'un gouvernement détienne : elles établissent qui possède quoi. La fuite de l'ANCFCC a démontré qu'un **hacktivisme à motivation géopolitique** pouvait dépasser les données d'identité personnelle pour atteindre les fondements juridiques de la propriété elle-même, et que les institutions publiques marocaines faisaient face à un adversaire coordonné et multi-cibles, capable d'exfiltrer à répétition des données à l'échelle du téraoctet. Elle a consacré 2025 comme une année charnière pour le risque cyber du secteur public marocain.",
+      "timeline": [
+        {
+          "date": "2025-04-08",
+          "event": "La campagne de Jabaroot contre le Maroc débute par la fuite des données de sécurité sociale de la CNSS."
+        },
+        {
+          "date": "2025-06-02",
+          "event": "Jabaroot revendique sur un forum du dark web une intrusion contre l'ANCFCC, l'agence nationale marocaine de la conservation foncière, en publiant des échantillons de certificats de propriété."
+        },
+        {
+          "date": "2025-06-02",
+          "event": "L'acteur affirme avoir eu accès à plus de 10 millions de certificats de propriété et à plus de 4 millions de documents totalisant plus de 4 téraoctets, y compris des dossiers VIP."
+        },
+        {
+          "date": "2025-06-03",
+          "event": "Les chercheurs de CybelAngel et d'autres vérifient les échantillons ; des utilisateurs du forum se demandent si l'ensemble du jeu de données provient directement de l'ANCFCC."
+        },
+        {
+          "date": "2025-06-15",
+          "event": "CybelAngel signale une hausse de 312 % des données marocaines divulguées sur les 10 semaines suivant la fuite de la CNSS, dépassant 5 téraoctets publiés sur le web clair et le dark web."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2025-06-02T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:56.211Z",
+  "updatedAt": "2026-11-30T21:00:26.459Z"
 }

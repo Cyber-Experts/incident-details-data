@@ -1,155 +1,116 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2021-00099",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2021-00099",
   "state": "published",
-  "lang": "en",
-  "title": "Banco Pichincha ransomware attack",
-  "summary": "A ransomware intrusion using a Cobalt Strike beacon forced Ecuador's largest private bank, Banco Pichincha, to take ATMs, online banking, and its mobile app offline for several days.",
-  "dates": {
-    "disclosed": "2021-10-10",
-    "occurred": "2021-02-01",
-    "confirmed": null,
-    "published": "2021-10-10T12:00:00.000Z",
-    "updated": "2026-11-28T01:36:35.897Z"
+  "source": {
+    "key": "cb:banco-pichincha-2021",
+    "hash": "0bb6f0404fa69f7109c02f35e180c06ef21a0ceda838aaf316a94bd8219b64e9"
   },
-  "claim": null,
+  "disclosedOn": "2021-10-10",
+  "occurredOn": "2021-02-01",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "criminal",
-    "responseStatus": "resolved"
+    "responseStatus": "resolved",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.7,
-    "base": 1.9,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 1.4,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      },
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 2
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:1/OB:L/OS:2/SB:U/SS:U/H:P-PRI1+O-FUN2/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00804",
-    "name": "Banco Pichincha",
-    "slug": "banco-pichincha",
-    "sectors": [
-      "finance"
-    ],
-    "naics": [
-      "52"
-    ],
-    "countries": [
-      "EC"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "EC"
+  ],
+  "tags": [
+    "ransomware",
+    "cobalt-strike",
+    "banking",
+    "service-outage",
+    "latin-america"
+  ],
+  "figures": {
     "downtimeHours": 72
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "victim": {
+    "name": "Banco Pichincha",
+    "hq": {
+      "lat": -0.2046,
+      "lng": -78.4901,
+      "city": "Quito, Ecuador"
+    }
+  },
+  "parties": [
     {
-      "date": "2021-02-01",
-      "event": "An earlier incident: the group Hotarus Corp claims to have breached Banco Pichincha and Ecuador's Ministry of Finance, stealing internal data."
-    },
-    {
-      "date": "2021-10-10",
-      "event": "Over the weekend, attackers deploy a Cobalt Strike beacon on Banco Pichincha's network in what sources describe as a ransomware attack."
-    },
-    {
-      "date": "2021-10-11",
-      "event": "The bank isolates affected systems, taking ATMs, online banking, and the mobile app offline; branches show maintenance notices."
-    },
-    {
-      "date": "2021-10-12",
-      "event": "Disruption continues for multiple days; customers cannot access accounts or withdraw cash."
-    },
-    {
-      "date": "2021-10-14",
-      "event": "Banco Pichincha confirms a 'cybersecurity incident' and works to restore services progressively."
+      "role": "victim",
+      "ref": "ORG-00804",
+      "name": "Banco Pichincha"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "banco-pichincha-2021"
+  },
   "references": [
     "https://www.bleepingcomputer.com/news/security/cyberattack-shuts-down-ecuadors-largest-bank-banco-pichincha/",
     "https://heimdalsecurity.com/blog/banco-pichincha-impacted-by-a-cyberattack/",
     "https://www.welivesecurity.com/la-es/2021/10/14/banco-pichincha-sufrio-ataque-informatico/",
     "https://www.eluniverso.com/noticias/ecuador/ataque-ransomware-que-utiliza-una-baliza-cobal-strike-habria-provocado-caida-de-servicios-en-banco-pichincha-afirma-portal-de-ciberseguridad-nota/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "banco-pichincha-2021"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "Banco Pichincha ransomware attack",
+      "summary": "A ransomware intrusion using a Cobalt Strike beacon forced Ecuador's largest private bank, Banco Pichincha, to take ATMs, online banking, and its mobile app offline for several days.",
+      "body": "On the weekend of **10 October 2021**, **Banco Pichincha** — Ecuador's largest private bank — suffered a **ransomware attack** that knocked out ATMs, online banking, and its mobile application for several days, leaving millions of customers unable to access their money.\n\n## What happened\n\nAccording to cybersecurity industry sources cited by **BleepingComputer**, attackers had deployed a **Cobalt Strike beacon** on the bank's network — a hallmark of ransomware operators who use the commercial penetration-testing tool to maintain persistence, move laterally, and stage encryption payloads. To contain the spread, Banco Pichincha **shut down portions of its own network**, which in turn took customer-facing systems offline.\n\nThe bank did not publicly confirm the ransomware nature of the attack at the time, characterizing it instead as a \"cybersecurity incident.\" It did not disclose whether a ransom was demanded or paid.\n\n## Impact\n\n- **ATMs stopped dispensing cash** and displayed error or maintenance messages.\n- The **online banking portal and mobile app** were unavailable, with the website showing maintenance notices for days.\n- Customers reported being unable to check balances, transfer funds, or complete card transactions during the outage.\n- As Ecuador's largest private bank, the disruption had a **systemic effect** on retail payments across the country.\n\n## Context: a year of attacks\n\nThe October ransomware attack was not Banco Pichincha's first incident of 2021. In **February 2021**, a group calling itself **Hotarus Corp** claimed to have breached both Banco Pichincha and **Ecuador's Ministry of Finance**, stealing internal information and leaking samples. The two incidents together made Banco Pichincha one of the most visibly targeted financial institutions in Latin America that year.\n\n## Why it matters\n\nThe Banco Pichincha attack demonstrated how a **single ransomware intrusion can paralyze a national payments system**. Because the bank chose to isolate its network defensively, the operational impact — days of unavailable ATMs and digital banking — flowed directly from the incident response, not just the malware itself. The episode, coming two years after the Novaestrat data leak, underscored the **fragility of Ecuador's financial and digital infrastructure** and accelerated regulatory attention to operational resilience and incident reporting in the country's banking sector.",
+      "timeline": [
+        {
+          "date": "2021-02-01",
+          "event": "An earlier incident: the group Hotarus Corp claims to have breached Banco Pichincha and Ecuador's Ministry of Finance, stealing internal data."
+        },
+        {
+          "date": "2021-10-10",
+          "event": "Over the weekend, attackers deploy a Cobalt Strike beacon on Banco Pichincha's network in what sources describe as a ransomware attack."
+        },
+        {
+          "date": "2021-10-11",
+          "event": "The bank isolates affected systems, taking ATMs, online banking, and the mobile app offline; branches show maintenance notices."
+        },
+        {
+          "date": "2021-10-12",
+          "event": "Disruption continues for multiple days; customers cannot access accounts or withdraw cash."
+        },
+        {
+          "date": "2021-10-14",
+          "event": "Banco Pichincha confirms a 'cybersecurity incident' and works to restore services progressively."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Banco Pichincha",
+      "summary": "Une intrusion par rançongiciel utilisant une balise Cobalt Strike a contraint la plus grande banque privée de l'Équateur, Banco Pichincha, à mettre hors ligne ses distributeurs, sa banque en ligne et son application mobile pendant plusieurs jours.",
+      "body": "Le week-end du **10 octobre 2021**, **Banco Pichincha** — la plus grande banque privée de l'Équateur — a subi une **attaque par rançongiciel** qui a mis hors service distributeurs, banque en ligne et application mobile pendant plusieurs jours, privant des millions de clients d'accès à leur argent.\n\n## Ce qui s'est passé\n\nSelon des sources du secteur de la cybersécurité citées par **BleepingComputer**, les attaquants avaient déployé une **balise Cobalt Strike** sur le réseau de la banque — une signature des opérateurs de rançongiciels qui utilisent cet outil commercial de test d'intrusion pour maintenir leur présence, se déplacer latéralement et préparer le chiffrement. Pour limiter la propagation, Banco Pichincha a **coupé une partie de son propre réseau**, ce qui a entraîné la mise hors ligne des systèmes destinés aux clients.\n\nLa banque n'a pas confirmé publiquement la nature « rançongiciel » de l'attaque à l'époque, la qualifiant plutôt d'« incident de cybersécurité ». Elle n'a pas indiqué si une rançon avait été exigée ou payée.\n\n## Conséquences\n\n- Les **distributeurs ont cessé de délivrer des espèces** et affichaient des messages d'erreur ou de maintenance.\n- Le **portail de banque en ligne et l'application mobile** étaient indisponibles, le site affichant des avis de maintenance pendant plusieurs jours.\n- Les clients ont signalé l'impossibilité de consulter leurs soldes, d'effectuer des virements ou de réaliser des transactions par carte durant la panne.\n- En tant que plus grande banque privée de l'Équateur, cette perturbation a eu un **effet systémique** sur les paiements de détail dans tout le pays.\n\n## Contexte : une année d'attaques\n\nL'attaque par rançongiciel d'octobre n'était pas le premier incident de Banco Pichincha en 2021. En **février 2021**, un groupe se faisant appeler **Hotarus Corp** avait affirmé avoir piraté à la fois Banco Pichincha et le **ministère des Finances de l'Équateur**, dérobant des informations internes et en divulguant des échantillons. Ces deux incidents combinés ont fait de Banco Pichincha l'une des institutions financières les plus visiblement ciblées d'Amérique latine cette année-là.\n\n## Pourquoi c'est important\n\nL'attaque contre Banco Pichincha a montré comment une **seule intrusion par rançongiciel peut paralyser un système national de paiements**. Parce que la banque a choisi d'isoler son réseau par mesure défensive, l'impact opérationnel — des jours de distributeurs et de banque numérique indisponibles — a découlé directement de la réponse à l'incident, et non du seul logiciel malveillant. Survenu deux ans après la fuite de données Novaestrat, cet épisode a souligné la **fragilité de l'infrastructure financière et numérique de l'Équateur** et accéléré l'attention des régulateurs sur la résilience opérationnelle et la notification des incidents dans le secteur bancaire du pays.",
+      "timeline": [
+        {
+          "date": "2021-02-01",
+          "event": "Incident antérieur : le groupe Hotarus Corp affirme avoir piraté Banco Pichincha et le ministère des Finances de l'Équateur, dérobant des données internes."
+        },
+        {
+          "date": "2021-10-10",
+          "event": "Durant le week-end, les attaquants déploient une balise Cobalt Strike sur le réseau de Banco Pichincha, dans ce que des sources décrivent comme une attaque par rançongiciel."
+        },
+        {
+          "date": "2021-10-11",
+          "event": "La banque isole les systèmes affectés, mettant hors ligne distributeurs, banque en ligne et application mobile ; les agences affichent des messages de maintenance."
+        },
+        {
+          "date": "2021-10-12",
+          "event": "La perturbation se poursuit pendant plusieurs jours ; les clients ne peuvent ni accéder à leurs comptes ni retirer d'espèces."
+        },
+        {
+          "date": "2021-10-14",
+          "event": "Banco Pichincha confirme un « incident de cybersécurité » et travaille à rétablir progressivement ses services."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2021-10-10T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:07.807Z",
+  "updatedAt": "2026-11-28T01:36:35.897Z"
 }

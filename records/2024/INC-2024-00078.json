@@ -1,157 +1,115 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2024-00078",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2024-00078",
   "state": "published",
-  "lang": "en",
-  "title": "Halliburton RansomHub attack (2024)",
-  "summary": "RansomHub gained access to Halliburton's systems, prompting the oil-services giant to take infrastructure offline. The incident delayed invoicing and purchase orders, and Halliburton booked a $35 million loss in its SEC filings.",
-  "dates": {
-    "disclosed": "2024-08-21",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2024-08-21T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:19.903Z"
+  "source": {
+    "key": "cb:halliburton-ransomhub-2024",
+    "hash": "34d1e29ea21621b0d2c6472b156b3c594d556b6727db5207ebf137ff60a06534"
   },
-  "claim": null,
+  "disclosedOn": "2024-08-21",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "criminal",
-    "responseStatus": "contained"
+    "responseStatus": "contained",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.1,
-    "base": 1.2,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0.6,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U",
-      "CO": "7"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:1/OB:L/OS:U/SB:U/SS:U/H:P-PRI1/AS:R/AC:U/CO:7"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
+  "sectors": [
+    "utilities"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "ransomware",
+    "energy",
+    "oil-gas",
+    "ransomhub",
+    "sec-disclosure"
+  ],
+  "figures": {
+    "lossUsd": 35000000
   },
   "victim": {
-    "id": "ORG-01077",
     "name": "Halliburton",
-    "slug": "halliburton",
-    "sectors": [
-      "utilities"
-    ],
-    "naics": [
-      "22"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 29.7372,
+      "lng": -95.4625,
+      "city": "Houston, Texas"
+    }
   },
-  "actors": [
+  "actorNames": [
+    "RansomHub"
+  ],
+  "parties": [
     {
-      "id": "ACT-00167",
-      "name": "RansomHub",
-      "slug": "ransomhub",
-      "externalIds": {
-        "misp": "9d218bb3-fc59-43e0-a273-a0a0fb5c463e",
-        "malpedia": "RansomHub"
-      }
+      "role": "victim",
+      "ref": "ORG-01077",
+      "name": "Halliburton"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00167",
+      "name": "RansomHub"
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "halliburton-ransomhub-2024"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": 35000000,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2024-08-21",
-      "event": "Halliburton detects unauthorized third-party access to certain of its systems; activates incident-response plan and takes selected systems offline as a precaution."
-    },
-    {
-      "date": "2024-08-23",
-      "event": "Halliburton publicly acknowledges the IT-infrastructure breach in regulatory filings."
-    },
-    {
-      "date": "2024-08",
-      "event": "Cybersecurity researchers attribute the attack to RansomHub, the same operation behind the Change Healthcare extortion campaign earlier in 2024."
-    },
-    {
-      "date": "2024-09-30",
-      "event": "Halliburton 10-Q discloses approximately $35M of impact: lost or delayed revenue from the August cyber event, with a $0.02 per-share hit to adjusted earnings."
-    }
-  ],
   "references": [
     "https://www.bleepingcomputer.com/news/security/halliburton-cyberattack-linked-to-ransomhub-ransomware-gang/",
     "https://www.sec.gov/Archives/edgar/data/0000045012/000004501224000052/hal-20240830.htm",
     "https://www.cpomagazine.com/cyber-security/oil-giant-halliburton-lost-35-million-due-to-the-august-2024-ransomhub-ransomware-data-breach/",
     "https://www.grcreport.com/post/halliburtons-35-million-loss-the-aftermath-of-the-august-2024-ransomhub-ransomware-attack"
   ],
-  "crosswalk": {
-    "cyberbreaches": "halliburton-ransomhub-2024"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "Halliburton RansomHub attack (2024)",
+      "summary": "RansomHub gained access to Halliburton's systems, prompting the oil-services giant to take infrastructure offline. The incident delayed invoicing and purchase orders, and Halliburton booked a $35 million loss in its SEC filings.",
+      "body": "In late August 2024, **Halliburton** — one of the world's largest oil-services companies — disclosed a cyberattack on its IT environment that disrupted invoicing, purchase orders, and other day-to-day business processes. The intrusion was linked to **RansomHub**, the same Ransomware-as-a-Service operation that had also extracted a ransom from Change Healthcare earlier in the year.\n\n## What happened\n\nOn **21 August 2024**, Halliburton became aware that an **unauthorized third party** had gained access to certain of its systems. The company activated its cybersecurity incident-response plan, engaged external advisors, and notified law enforcement. As a containment measure, Halliburton **proactively took selected systems offline** — a defensive choice that itself caused operational disruption.\n\nThe downstream effects included **delays generating invoices and purchase orders** and interruptions to Halliburton's ability to conduct ordinary business. The company disclosed the breach in an SEC filing on **23 August 2024**.\n\nHalliburton did not publicly name the perpetrator, but security researchers quickly identified the operation as **RansomHub** — the high-volume RaaS that had been linked to the Change Healthcare extortion earlier in 2024.\n\n## Impact\n\n- Approximately **$35 million** of impact reported in Halliburton's September 30, 2024 10-Q.\n- **$0.02 per share** hit to adjusted earnings from lost or delayed revenue.\n- Operational disruption to invoicing, purchasing, and business workflows.\n- No safety-critical control systems publicly reported affected.\n\n## Why it matters\n\nHalliburton is one of the largest documented public-company cyber incidents in the U.S. **energy services** sector. The case demonstrates a now-standard playbook: an upstream RaaS hits the corporate IT estate of a critical-infrastructure adjacent operator, the operator goes defensive by yanking selected systems offline, and the cost shows up not as a ransom in the 10-Q but as **$35 million of \"lost or delayed revenue\"** — a category that auditors are now increasingly probing.",
+      "timeline": [
+        {
+          "date": "2024-08-21",
+          "event": "Halliburton detects unauthorized third-party access to certain of its systems; activates incident-response plan and takes selected systems offline as a precaution."
+        },
+        {
+          "date": "2024-08-23",
+          "event": "Halliburton publicly acknowledges the IT-infrastructure breach in regulatory filings."
+        },
+        {
+          "date": "2024-08",
+          "event": "Cybersecurity researchers attribute the attack to RansomHub, the same operation behind the Change Healthcare extortion campaign earlier in 2024."
+        },
+        {
+          "date": "2024-09-30",
+          "event": "Halliburton 10-Q discloses approximately $35M of impact: lost or delayed revenue from the August cyber event, with a $0.02 per-share hit to adjusted earnings."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Attaque RansomHub contre Halliburton (2024)",
+      "summary": "RansomHub a obtenu l'accès aux systèmes de Halliburton, conduisant le géant des services pétroliers à mettre des infrastructures hors ligne. L'incident a retardé la facturation et les bons de commande, et Halliburton a comptabilisé une perte de 35 millions de dollars dans ses dépôts SEC.",
+      "body": "Fin août 2024, **Halliburton** — l'une des plus grandes entreprises mondiales de services pétroliers — a divulgué une cyberattaque sur son environnement informatique qui a perturbé la facturation, les bons de commande et d'autres processus quotidiens. L'intrusion a été reliée à **RansomHub**, la même opération Ransomware-as-a-Service qui avait également soutiré une rançon à Change Healthcare plus tôt dans l'année.\n\n## Ce qui s'est passé\n\nLe **21 août 2024**, Halliburton a pris conscience qu'un **tiers non autorisé** avait accédé à certains de ses systèmes. L'entreprise a activé son plan de réponse à incident, mandaté des conseillers externes et averti les autorités. Comme mesure de confinement, Halliburton **a mis certains systèmes hors ligne de manière proactive** — un choix défensif qui a lui-même causé une perturbation opérationnelle.\n\nLes effets en aval ont inclus des **retards dans la génération de factures et de bons de commande** et des interruptions de la capacité d'Halliburton à mener ses activités normales. L'entreprise a divulgué la brèche dans un dépôt SEC le **23 août 2024**.\n\nHalliburton n'a pas nommé publiquement les auteurs, mais les chercheurs en sécurité ont rapidement identifié l'opération comme **RansomHub** — le RaaS à haut volume relié à l'extorsion de Change Healthcare plus tôt en 2024.\n\n## Impact\n\n- Impact d'environ **35 millions de dollars** signalé dans le 10-Q d'Halliburton au 30 septembre 2024.\n- Impact de **0,02 $ par action** sur le résultat ajusté en raison de revenus perdus ou retardés.\n- Perturbation opérationnelle de la facturation, des achats et des flux métiers.\n- Aucun système de contrôle critique pour la sécurité publiquement signalé comme touché.\n\n## Pourquoi cela compte\n\nHalliburton est l'un des plus grands incidents cyber documentés d'une entreprise cotée aux États-Unis dans le secteur des **services énergétiques**. Le cas illustre un schéma désormais standard : un RaaS en amont frappe le parc informatique d'entreprise d'un opérateur proche des infrastructures critiques, l'opérateur passe en mode défensif en débranchant certains systèmes, et le coût apparaît dans le 10-Q non comme une rançon mais comme **35 millions de dollars de « revenus perdus ou retardés »** — une catégorie que les auditeurs scrutent de plus en plus.",
+      "timeline": [
+        {
+          "date": "2024-08-21",
+          "event": "Halliburton détecte un accès tiers non autorisé sur certains de ses systèmes ; active son plan de réponse à incident et met certains systèmes hors ligne par précaution."
+        },
+        {
+          "date": "2024-08-23",
+          "event": "Halliburton reconnaît publiquement la brèche d'infrastructure informatique dans des dépôts réglementaires."
+        },
+        {
+          "date": "2024-08",
+          "event": "Les chercheurs en cybersécurité attribuent l'attaque à RansomHub, le même groupe à l'origine de la campagne d'extorsion contre Change Healthcare plus tôt en 2024."
+        },
+        {
+          "date": "2024-09-30",
+          "event": "Le 10-Q de Halliburton révèle un impact d'environ 35 M$ : revenus perdus ou retardés en raison de l'incident cyber d'août, avec un impact de 0,02 $ par action sur le résultat ajusté."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2024-08-21T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:14.063Z",
+  "updatedAt": "2026-11-30T20:59:19.903Z"
 }

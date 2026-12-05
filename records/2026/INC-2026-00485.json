@@ -1,147 +1,82 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00485",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00485",
   "state": "published",
-  "lang": "en",
-  "title": "DAEMON Tools official installers trojanized in month-long supply-chain attack",
-  "summary": "Kaspersky revealed that signed installers downloaded from the official DAEMON Tools website had carried a backdoor since 8 April 2026, infecting thousands of machines in more than 100 countries and delivering follow-on implants, including QUIC RAT, to about a dozen selected targets.",
-  "dates": {
-    "disclosed": "2026-05-05",
-    "occurred": "2026-04-08",
-    "confirmed": null,
-    "published": "2026-05-05T12:00:00.000Z",
-    "updated": "2026-11-30T21:00:51.583Z"
+  "source": {
+    "key": "cb:daemon-tools-2026-05-05",
+    "hash": "bc799a434452d7d85497c6bbbde74da910fbcfb027e8c0bb5a1a2fe3d2fbd103"
   },
-  "claim": null,
+  "disclosedOn": "2026-05-05",
+  "occurredOn": "2026-04-08",
   "classification": {
-    "vector": "supply-chain",
-    "impact": "unknown",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "vector": "supply-chain",
     "responseStatus": "contained"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2,
-    "base": 2.2,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 1,
-      "organisations": 1.4,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      },
-      {
-        "party": "organisations",
-        "kind": "SEC",
-        "severity": 2
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:M/PS:1/OB:L/OS:2/SB:U/SS:U/H:P-PRI1+O-SEC2/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "information",
+    "public-administration",
+    "manufacturing",
+    "retail"
+  ],
+  "countries": [
+    "RU",
+    "BY",
+    "TH"
+  ],
+  "tags": [
+    "supply-chain",
+    "trojanized-installer",
+    "backdoor",
+    "code-signing",
+    "quic-rat",
+    "kaspersky"
+  ],
+  "rated": "PB:M/PS:1/OB:L/OS:2/SB:U/SS:U/H:P-PRI1+O-SEC2",
   "victim": {
     "name": "DAEMON Tools (AVB Disc Soft) users",
-    "kind": "group",
-    "slug": null,
-    "sectors": [
-      "information",
-      "public-administration",
-      "manufacturing",
-      "retail"
-    ],
-    "naics": [
-      "51",
-      "92",
-      "31-33",
-      "44-45"
-    ],
-    "countries": [
-      "RU",
-      "BY",
-      "TH"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "kind": "group"
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "daemon-tools-2026-05-05"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2026-04-08",
-      "event": "Trojanized DAEMON Tools installers, signed with valid AVB Disc Soft certificates, begin to be distributed from the official website."
-    },
-    {
-      "date": "2026-05-05",
-      "event": "Kaspersky publicly discloses the supply-chain compromise affecting versions 12.5.0.2421 to 12.5.0.2434."
-    }
-  ],
   "references": [
     "https://www.bleepingcomputer.com/news/security/daemon-tools-trojanized-in-supply-chain-attack-to-deploy-backdoor/",
     "https://thehackernews.com/2026/05/daemon-tools-supply-chain-attack.html",
     "https://www.helpnetsecurity.com/2026/05/06/daemon-tools-compromised-backdoors-supply-chain-attack/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "daemon-tools-2026-05-05"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "DAEMON Tools official installers trojanized in month-long supply-chain attack",
+      "summary": "Kaspersky revealed that signed installers downloaded from the official DAEMON Tools website had carried a backdoor since 8 April 2026, infecting thousands of machines in more than 100 countries and delivering follow-on implants, including QUIC RAT, to about a dozen selected targets.",
+      "body": "On **5 May 2026**, **Kaspersky** disclosed that installers for **DAEMON Tools**, the long-running Windows disc-imaging utility, had been **trojanized at the source**. Since **8 April 2026**, copies downloaded from the legitimate DAEMON Tools website carried malicious code, and the files were **signed with valid AVB Disc Soft certificates**, so they looked legitimate to users and to many security controls.\n\n## How the attack worked\n\nVersions **12.5.0.2421 through 12.5.0.2434** of the Windows edition were affected. The attackers injected code into three legitimate binaries shipped with the product (`DTHelper.exe`, `DiscSoftBusServiceLite.exe` and `DTShellHlp.exe`), which are set to run at Windows startup.\n\nThe first stage profiled each infected machine, collecting the hostname, MAC address, running processes, installed software and locale. Based on that profile, the operators chose which victims received a **lightweight backdoor** able to run commands and fetch more payloads. In at least one case they deployed **QUIC RAT**, a more capable implant that supports several protocols and process injection.\n\n## Scale and targets\n\nThe compromised installers led to **thousands of infections in more than 100 countries**, but second-stage payloads reached only **about a dozen machines**, belonging to retail, scientific, government and manufacturing organizations in **Russia, Belarus and Thailand**. That pattern points to a broad net cast to find a small number of high-value targets. Kaspersky described the operator as **Chinese-speaking**, based on strings in the malware, without attributing it to a known group.\n\nThe vendor later released version **12.6.0.2445**, which no longer contains the malicious code.\n\n## Why it matters\n\nThe attack is a textbook software supply-chain compromise: users who did everything right, downloading from the official site and receiving a properly signed binary, were still infected. A valid code signature shows who built a file, not whether the build pipeline was compromised.",
+      "timeline": [
+        {
+          "date": "2026-04-08",
+          "event": "Trojanized DAEMON Tools installers, signed with valid AVB Disc Soft certificates, begin to be distributed from the official website."
+        },
+        {
+          "date": "2026-05-05",
+          "event": "Kaspersky publicly discloses the supply-chain compromise affecting versions 12.5.0.2421 to 12.5.0.2434."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Les installateurs officiels de DAEMON Tools piégés pendant un mois dans une attaque de la chaîne d'approvisionnement",
+      "summary": "Kaspersky a révélé que des installateurs signés téléchargés depuis le site officiel de DAEMON Tools contenaient une porte dérobée depuis le 8 avril 2026, infectant des milliers de machines dans plus de 100 pays et livrant des implants supplémentaires, dont QUIC RAT, à une douzaine de cibles choisies.",
+      "body": "Le **5 mai 2026**, **Kaspersky** a révélé que les installateurs de **DAEMON Tools**, l'utilitaire Windows d'émulation de disques bien connu, avaient été **piégés à la source**. Depuis le **8 avril 2026**, les copies téléchargées sur le site légitime de DAEMON Tools contenaient du code malveillant, et les fichiers étaient **signés avec des certificats AVB Disc Soft valides**, ce qui leur donnait une apparence légitime aux yeux des utilisateurs comme de nombreux contrôles de sécurité.\n\n## Fonctionnement de l'attaque\n\nLes versions **12.5.0.2421 à 12.5.0.2434** de l'édition Windows étaient concernées. Les attaquants ont injecté du code dans trois binaires légitimes livrés avec le produit (`DTHelper.exe`, `DiscSoftBusServiceLite.exe` et `DTShellHlp.exe`), configurés pour se lancer au démarrage de Windows.\n\nLe premier étage dressait le profil de chaque machine infectée en collectant le nom d'hôte, l'adresse MAC, les processus actifs, les logiciels installés et les paramètres régionaux. À partir de ce profil, les opérateurs choisissaient quelles victimes recevaient une **porte dérobée légère** capable d'exécuter des commandes et de télécharger d'autres charges. Dans au moins un cas, ils ont déployé **QUIC RAT**, un implant plus élaboré prenant en charge plusieurs protocoles et l'injection de processus.\n\n## Ampleur et cibles\n\nLes installateurs compromis ont provoqué **des milliers d'infections dans plus de 100 pays**, mais les charges de second niveau n'ont atteint qu'**une douzaine de machines**, appartenant à des organisations du commerce, de la recherche scientifique, de l'administration et de l'industrie en **Russie, en Biélorussie et en Thaïlande**. Ce schéma indique un large filet tendu pour repérer un petit nombre de cibles de grande valeur. Kaspersky décrit l'opérateur comme **sinophone**, d'après des chaînes de caractères présentes dans le malware, sans l'attribuer à un groupe connu.\n\nL'éditeur a ensuite publié la version **12.6.0.2445**, qui ne contient plus le code malveillant.\n\n## Pourquoi c'est important\n\nIl s'agit d'un cas d'école de compromission de la chaîne d'approvisionnement logicielle : des utilisateurs qui avaient tout fait correctement, en téléchargeant depuis le site officiel un binaire dûment signé, ont malgré tout été infectés. Une signature de code valide indique qui a produit un fichier, pas si sa chaîne de compilation a été compromise.",
+      "timeline": [
+        {
+          "date": "2026-04-08",
+          "event": "Des installateurs DAEMON Tools piégés, signés avec des certificats AVB Disc Soft valides, commencent à être distribués depuis le site officiel."
+        },
+        {
+          "date": "2026-05-05",
+          "event": "Kaspersky divulgue publiquement la compromission de la chaîne d'approvisionnement touchant les versions 12.5.0.2421 à 12.5.0.2434."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-05-05T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:19.008Z",
+  "updatedAt": "2026-11-30T21:00:51.583Z"
 }

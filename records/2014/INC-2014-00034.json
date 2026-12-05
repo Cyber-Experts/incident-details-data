@@ -1,163 +1,128 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2014-00034",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2014-00034",
   "state": "published",
-  "lang": "en",
-  "title": "Benesse insider data breach",
-  "summary": "A contractor's system engineer copied 35 million customer records from Japanese education giant Benesse onto a personal device and sold them to data brokers — the largest insider data theft in Japanese history, triggering a ¥20 billion compensation programme.",
-  "dates": {
-    "disclosed": "2014-07-09",
-    "occurred": "2014-06-27",
-    "confirmed": null,
-    "published": "2014-07-09T12:00:00.000Z",
-    "updated": "2026-11-28T10:30:29.272Z"
+  "source": {
+    "key": "cb:benesse-2014",
+    "hash": "a58e7111e8ace3dcbc36c7a02bea2caf701545f719a31d6a8f6708f9b0013141"
   },
-  "claim": null,
+  "disclosedOn": "2014-07-09",
+  "occurredOn": "2014-06-27",
   "classification": {
-    "vector": "insider",
+    "confidence": "reported",
     "impact": "data-theft",
-    "motive": "unknown",
+    "vector": "insider",
+    "responseStatus": "resolved",
+    "actorType": "insider",
     "causes": [
       "ICE-401"
-    ],
-    "confidence": "reported",
-    "actorType": "insider",
-    "responseStatus": "resolved"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 5.9,
-    "base": 6.5,
-    "level": "medium",
-    "unscored": null,
-    "parties": {
-      "people": 6,
-      "organisations": 1.4,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      },
-      {
-        "party": "organisations",
-        "kind": "PRO",
-        "severity": 2
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "O",
-      "CO": "8"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:V/PS:3/OB:L/OS:2/SB:N/SS:0/H:P-PRI3+O-PRO2/AS:R/AC:O/CO:8"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-00123",
-    "name": "Benesse Holdings",
-    "slug": "benesse-holdings",
-    "sectors": [
-      "education"
-    ],
-    "naics": [
-      "61"
-    ],
-    "countries": [
-      "JP"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [
-    {
-      "id": "ORG-03824",
-      "name": "Synform",
-      "slug": "synform"
-    }
+  "sectors": [
+    "education"
   ],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
+  "countries": [
+    "JP"
+  ],
+  "tags": [
+    "insider-threat",
+    "data-theft",
+    "education",
+    "japan",
+    "data-brokers"
+  ],
+  "figures": {
     "recordsAffected": 35040000,
     "peopleAffected": 35040000,
-    "countBasis": "stated",
-    "lossUsd": 190000000,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
+    "lossUsd": 190000000
   },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "rated": "PB:V/PS:3/OB:L/OS:2/SB:N/SS:0/H:P-PRI3+O-PRO2",
+  "victim": {
+    "name": "Benesse Holdings",
+    "hq": {
+      "lat": 34.6617,
+      "lng": 133.935,
+      "city": "Okayama, Japan"
+    }
+  },
+  "parties": [
     {
-      "date": "2014-06-27",
-      "event": "Benesse begins receiving complaints from customers whose data appears to have leaked to other education companies."
+      "role": "victim",
+      "ref": "ORG-00123",
+      "name": "Benesse Holdings"
     },
     {
-      "date": "2014-07-09",
-      "event": "Benesse publicly announces that customer personal information has been compromised."
-    },
-    {
-      "date": "2014-07-17",
-      "event": "Police arrest Masaomi Matsuzaki, a system engineer at a group subcontractor, on suspicion of stealing the data."
-    },
-    {
-      "date": "2014-09-10",
-      "event": "Benesse confirms the leak totals 35.04 million records and announces a ¥20 billion compensation fund."
-    },
-    {
-      "date": "2014-11-30",
-      "event": "Japan's privacy authority revokes Benesse's Privacy Mark certification over the incident."
+      "role": "third-party",
+      "ref": "ORG-03824",
+      "name": "Synform",
+      "enriched": true
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "benesse-2014"
+  },
   "references": [
     "https://asia.nikkei.com/Business/Customer-data-leak-deals-blow-to-Benesse",
     "https://news.softpedia.com/news/Engineer-Arrested-Over-Massive-Benesse-Holdings-Data-Leak-451166.shtml",
     "https://www.scmp.com/news/asia/article/1557139/226m-customer-files-leaked-benesse-data-theft",
     "https://www.bakermckenzie.com/-/media/files/insight/publications/2014/10/benesse-compensates-customers-for-data-leak/files/read-publication/fileattachment/al_ip_benessedataleak_oct14.pdf"
   ],
-  "crosswalk": {
-    "cyberbreaches": "benesse-2014"
-  },
-  "veris": {
-    "action": [
-      "misuse"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "internal",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Benesse insider data breach",
+      "summary": "A contractor's system engineer copied 35 million customer records from Japanese education giant Benesse onto a personal device and sold them to data brokers — the largest insider data theft in Japanese history, triggering a ¥20 billion compensation programme.",
+      "body": "On **9 July 2014**, **Benesse Holdings**, Japan's largest correspondence-education provider, disclosed that the personal data of millions of its customers had leaked. The eventual tally — **35.04 million records** — made it the **largest insider data theft in Japanese history** and a defining moment for the country's data-protection regime.\n\n## What happened\n\nThe breach was not an external hack. **Masaomi Matsuzaki**, a **system engineer employed by a Benesse group subcontractor (Synform)**, had legitimate database access through his work. Using his credentials, he **copied customer records onto a personal smartphone and removable storage**, then sold the data to multiple data brokers. Investigators later found roughly **22.6 million customer files on his smartphone** alone.\n\nMatsuzaki admitted selling the stolen information to about **15 data brokers** for around **¥2.5 million**, motivated by personal debts from gambling and living expenses. The leaked records — drawn from families who subscribed to Benesse's \"Shinken Seminar\" and \"Kodomo Challenge\" educational products — included **names, dates of birth, home addresses, telephone numbers, and parent/child relationships**, much of it data about children.\n\n## Impact\n\n- **35.04 million records** confirmed leaked.\n- Benesse established a **¥20 billion (roughly $190 million) compensation fund**, offering each affected household a **500-yen gift voucher** or an equivalent donation to a newly created children's foundation.\n- The company suffered a sharp customer exodus: enrolment in its flagship correspondence courses fell by roughly **940,000 members** year-on-year by April 2015.\n- In **November 2014**, Japan's privacy authority **revoked Benesse's Privacy Mark** certification.\n- Victims filed class-action lawsuits, producing some of the largest multi-plaintiff data-breach litigation Japan had seen.\n\n## Why it matters\n\nBenesse crystallised the **insider threat** for corporate Japan and exposed weaknesses in **third-party / subcontractor access controls** — the engineer was a vendor employee, not a Benesse staffer. The scale and the involvement of children's data drove public outrage and directly influenced the **2015 amendment of Japan's Act on the Protection of Personal Information (APPI)**, which tightened rules on the handling and onward sale of personal data and the supervision of contractors. It remains the textbook Japanese case for why technical controls must extend to privileged insiders and outsourced staff, not just external attackers.",
+      "timeline": [
+        {
+          "date": "2014-06-27",
+          "event": "Benesse begins receiving complaints from customers whose data appears to have leaked to other education companies."
+        },
+        {
+          "date": "2014-07-09",
+          "event": "Benesse publicly announces that customer personal information has been compromised."
+        },
+        {
+          "date": "2014-07-17",
+          "event": "Police arrest Masaomi Matsuzaki, a system engineer at a group subcontractor, on suspicion of stealing the data."
+        },
+        {
+          "date": "2014-09-10",
+          "event": "Benesse confirms the leak totals 35.04 million records and announces a ¥20 billion compensation fund."
+        },
+        {
+          "date": "2014-11-30",
+          "event": "Japan's privacy authority revokes Benesse's Privacy Mark certification over the incident."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Violation de données interne chez Benesse",
+      "summary": "Un ingénieur système d'un sous-traitant a copié 35 millions d'enregistrements clients du géant japonais de l'éducation Benesse sur un appareil personnel et les a vendus à des courtiers en données — le plus grand vol de données interne de l'histoire du Japon, déclenchant un programme d'indemnisation de 20 milliards de yens.",
+      "body": "Le **9 juillet 2014**, **Benesse Holdings**, le plus grand prestataire japonais d'enseignement par correspondance, a révélé que les données personnelles de millions de ses clients avaient fuité. Le bilan final — **35,04 millions d'enregistrements** — en a fait le **plus grand vol de données interne de l'histoire du Japon** et un moment décisif pour le régime de protection des données du pays.\n\n## Ce qui s'est passé\n\nLa violation n'était pas un piratage externe. **Masaomi Matsuzaki**, un **ingénieur système employé par un sous-traitant du groupe Benesse (Synform)**, disposait d'un accès légitime à la base de données dans le cadre de son travail. À l'aide de ses identifiants, il a **copié des enregistrements clients sur un smartphone personnel et un support de stockage amovible**, puis a vendu les données à plusieurs courtiers. Les enquêteurs ont retrouvé par la suite environ **22,6 millions de fichiers clients sur son seul smartphone**.\n\nMatsuzaki a admis avoir vendu les informations dérobées à environ **15 courtiers en données** pour environ **2,5 millions de yens**, motivé par des dettes personnelles liées au jeu et aux dépenses courantes. Les enregistrements divulgués — provenant de familles abonnées aux produits éducatifs « Shinken Seminar » et « Kodomo Challenge » de Benesse — comprenaient **noms, dates de naissance, adresses, numéros de téléphone et liens parent/enfant**, dont une grande partie concernait des enfants.\n\n## Impact\n\n- **35,04 millions d'enregistrements** confirmés divulgués.\n- Benesse a établi un **fonds d'indemnisation de 20 milliards de yens (environ 190 millions de dollars)**, offrant à chaque foyer affecté un **bon-cadeau de 500 yens** ou un don équivalent à une fondation pour l'enfance nouvellement créée.\n- L'entreprise a subi un fort exode de clients : les inscriptions à ses cours phares par correspondance ont chuté d'environ **940 000 membres** sur un an d'ici avril 2015.\n- En **novembre 2014**, l'autorité japonaise de protection de la vie privée a **révoqué le Privacy Mark de Benesse**.\n- Les victimes ont déposé des recours collectifs, donnant lieu à certaines des plus importantes actions multi-plaignants en matière de violation de données qu'ait connues le Japon.\n\n## Pourquoi c'est important\n\nBenesse a cristallisé la **menace interne** pour les entreprises japonaises et exposé les faiblesses des **contrôles d'accès des tiers / sous-traitants** — l'ingénieur était un employé d'un prestataire, et non un salarié de Benesse. L'ampleur et l'implication de données d'enfants ont provoqué l'indignation publique et influencé directement l'**amendement de 2015 à la loi japonaise sur la protection des informations personnelles (APPI)**, qui a renforcé les règles sur le traitement et la revente de données personnelles ainsi que sur la supervision des sous-traitants. Il demeure le cas japonais de référence pour montrer que les contrôles techniques doivent s'étendre aux initiés privilégiés et au personnel externalisé, et pas seulement aux attaquants externes.",
+      "timeline": [
+        {
+          "date": "2014-06-27",
+          "event": "Benesse commence à recevoir des plaintes de clients dont les données semblent avoir fuité vers d'autres entreprises d'éducation."
+        },
+        {
+          "date": "2014-07-09",
+          "event": "Benesse annonce publiquement que des informations personnelles de clients ont été compromises."
+        },
+        {
+          "date": "2014-07-17",
+          "event": "La police arrête Masaomi Matsuzaki, ingénieur système chez un sous-traitant du groupe, soupçonné d'avoir dérobé les données."
+        },
+        {
+          "date": "2014-09-10",
+          "event": "Benesse confirme que la fuite totalise 35,04 millions d'enregistrements et annonce un fonds d'indemnisation de 20 milliards de yens."
+        },
+        {
+          "date": "2014-11-30",
+          "event": "L'autorité japonaise de protection de la vie privée révoque la certification Privacy Mark de Benesse à la suite de l'incident."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2014-07-09T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:25:55.529Z",
+  "updatedAt": "2026-11-28T10:30:29.272Z"
 }

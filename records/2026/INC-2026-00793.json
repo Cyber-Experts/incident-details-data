@@ -1,160 +1,118 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00793",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00793",
   "state": "published",
-  "lang": "en",
-  "title": "Cathay Pacific says Amadeus breach exposed data from 53,000 bookings",
-  "summary": "Cathay Pacific disclosed that an intruder used a system account at reservations provider Amadeus to access passenger data from about 53,000 of the airline's flight bookings.",
-  "dates": {
-    "disclosed": "2026-10-30",
-    "occurred": "2026-10-28",
-    "confirmed": null,
-    "published": "2026-10-30T12:00:00.000Z",
-    "updated": "2026-11-30T21:01:03.809Z"
+  "source": {
+    "key": "cb:cathay-pacific-2026-10-30",
+    "hash": "f792414e1b661a35d0d4dabf9f09fa950fb8ccd3b5be1711ceabb1401272f35d"
   },
-  "claim": null,
+  "eventKey": "chain:origin-amadeus",
+  "disclosedOn": "2026-10-30",
+  "occurredOn": "2026-10-28",
   "classification": {
-    "vector": "supply-chain",
+    "confidence": "confirmed",
     "impact": "data-theft",
-    "motive": "unknown",
+    "vector": "supply-chain",
+    "responseStatus": "contained",
     "causes": [
       "ICE-401"
-    ],
-    "confidence": "confirmed",
-    "actorType": "unknown",
-    "responseStatus": "contained"
+    ]
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.5,
-    "base": 1.5,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 1,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 1
-      },
-      {
-        "party": "organisations",
-        "kind": "TRU",
-        "severity": 1
-      }
-    ],
-    "assurance": "C",
-    "supplemental": {
-      "AC": "O",
-      "SP": "C"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:M/PS:1/OB:L/OS:1/SB:N/SS:0/H:P-PRI1+O-TRU1/AS:C/AC:O/SP:C"
+  "sectors": [
+    "transportation"
+  ],
+  "countries": [
+    "HK"
+  ],
+  "tags": [
+    "transport",
+    "aviation",
+    "supply-chain",
+    "third-party-breach",
+    "cathay-pacific",
+    "amadeus",
+    "hong-kong"
+  ],
+  "figures": {
+    "recordsAffected": 53000
   },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "rated": "PB:M/PS:1/OB:L/OS:1/SB:N/SS:0/H:P-PRI1+O-TRU1",
   "victim": {
-    "id": "ORG-03524",
     "name": "Cathay Pacific",
-    "slug": "cathay-pacific",
-    "sectors": [
-      "transportation"
-    ],
-    "naics": [
-      "48-49"
-    ],
-    "countries": [
-      "HK"
-    ],
-    "sameEvent": [
-      "INC-2026-00788",
-      "INC-2026-00863"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 22.3157,
+      "lng": 113.9365,
+      "city": "Hong Kong"
+    }
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [
+  "parties": [
     {
-      "id": "ORG-03674",
+      "role": "victim",
+      "ref": "ORG-03524",
+      "name": "Cathay Pacific"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-03674",
       "name": "Amadeus",
-      "slug": "amadeus"
+      "enriched": true
     }
   ],
-  "supplyChain": {
-    "role": "second-order",
-    "origins": [
-      "INC-2026-00863"
-    ],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": 53000,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "links": [
     {
-      "date": "2026-10-28",
-      "event": "Amadeus notifies Cathay Pacific of a security incident affecting reservation data."
-    },
-    {
-      "date": "2026-10-29",
-      "event": "Amadeus provides Cathay with further details of the compromise."
-    },
-    {
-      "date": "2026-10-30",
-      "event": "Cathay Pacific discloses that about 53,000 bookings were exposed."
+      "type": "downstream-of",
+      "to": "INC-2026-00863",
+      "createdAt": "2026-11-28T09:47:20.398Z"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "cathay-pacific-2026-10-30"
+  },
   "references": [
     "https://www.esecurityplanet.com/news/news-cathay-pacific-amadeus-data-breach-apac-hongkong/",
     "https://www.scmp.com/news/hong-kong/transport/article/3372722/cathay-pacific-says-data-53000-bookings-compromised-amadeus-cyberattack",
     "https://www.bloomberg.com/news/articles/2026-10-30/cathay-pacific-joins-growing-list-of-airlines-hit-by-data-breach"
   ],
-  "crosswalk": {
-    "cyberbreaches": "cathay-pacific-2026-10-30"
-  },
-  "veris": {
-    "action": [
-      "hacking"
-    ],
-    "attribute": [
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Cathay Pacific says Amadeus breach exposed data from 53,000 bookings",
+      "summary": "Cathay Pacific disclosed that an intruder used a system account at reservations provider Amadeus to access passenger data from about 53,000 of the airline's flight bookings.",
+      "body": "On **30 October 2026**, **Cathay Pacific** — Hong Kong's flag carrier, based at Cathay City on Hong Kong International Airport — disclosed that passenger information from approximately 53,000 of its flight bookings had been exposed through a breach at its reservations technology provider, Amadeus. The airline said the intrusion did not affect its own systems and stemmed entirely from unauthorised access at the third party.\n\n## What happened\n\nAccording to Cathay, an attacker used an Amadeus system-account login to reach reservation records spanning August 2023 to September 2026. Amadeus notified Cathay of the incident on **28 October 2026** and supplied further details the following day. How the credentials were obtained, and when the intrusion was first detected, were not disclosed. Cathay stressed that its own IT environment was unaffected, underscoring that the exposure originated in the shared third-party platform rather than in the airline's infrastructure.\n\n## What was exposed\n\nMost of the affected records contained booking references, passenger names and flight details. A smaller subset may also have included email addresses, phone numbers, travel document information or frequent-flyer numbers. Cathay said it had found no evidence that payment or financial information was accessed. The company noted that the figure of roughly 53,000 counts bookings rather than individuals, and that it had not yet established how many distinct travellers were affected.\n\n## A sector-wide incident\n\nThe Amadeus compromise was not limited to Cathay. Several other carriers that rely on the same reservations system reported exposed passenger data in the same window, including Japan Airlines — which said data on about 92,000 of its and subsidiary Japan Transocean Air's customers was leaked — All Nippon Airways, Korean Air, Asiana Airlines and others. Amadeus said it had contained the incident, reset the affected password and strengthened its security monitoring. Cathay said it had notified the relevant authorities and would contact affected customers individually once their details were confirmed.",
+      "timeline": [
+        {
+          "date": "2026-10-28",
+          "event": "Amadeus notifies Cathay Pacific of a security incident affecting reservation data."
+        },
+        {
+          "date": "2026-10-29",
+          "event": "Amadeus provides Cathay with further details of the compromise."
+        },
+        {
+          "date": "2026-10-30",
+          "event": "Cathay Pacific discloses that about 53,000 bookings were exposed."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Cathay Pacific annonce qu'une fuite chez Amadeus a exposé les données de 53 000 réservations",
+      "summary": "Cathay Pacific a révélé qu'un intrus avait utilisé un compte système du prestataire de réservations Amadeus pour accéder aux données des passagers d'environ 53 000 réservations de la compagnie.",
+      "body": "Le **30 octobre 2026**, **Cathay Pacific** — la compagnie porte-drapeau de Hong Kong, dont le siège se trouve à Cathay City, sur l'aéroport international de Hong Kong — a révélé que les informations de passagers issues d'environ 53 000 de ses réservations de vols avaient été exposées à la suite d'une fuite chez son prestataire de technologie de réservation, Amadeus. La compagnie a indiqué que l'intrusion n'avait pas touché ses propres systèmes et provenait entièrement d'un accès non autorisé chez le tiers.\n\n## Ce qui s'est passé\n\nSelon Cathay, un attaquant a utilisé un identifiant de compte système d'Amadeus pour accéder à des enregistrements de réservation couvrant la période d'août 2023 à septembre 2026. Amadeus a informé Cathay de l'incident le **28 octobre 2026** et a fourni de nouveaux détails le lendemain. La manière dont les identifiants ont été obtenus, ainsi que la date à laquelle l'intrusion a été détectée pour la première fois, n'ont pas été divulguées. Cathay a souligné que son propre environnement informatique n'avait pas été affecté, insistant sur le fait que l'exposition provenait de la plateforme tierce partagée et non de l'infrastructure de la compagnie.\n\n## Ce qui a été exposé\n\nLa plupart des enregistrements concernés contenaient des références de réservation, des noms de passagers et des détails de vol. Un sous-ensemble plus restreint a pu également inclure des adresses e-mail, des numéros de téléphone, des informations de documents de voyage ou des numéros de fidélité. Cathay a déclaré n'avoir trouvé aucune preuve que des informations de paiement ou financières aient été consultées. L'entreprise a précisé que le chiffre d'environ 53 000 correspondait à des réservations et non à des individus, et qu'elle n'avait pas encore établi combien de voyageurs distincts étaient concernés.\n\n## Un incident à l'échelle du secteur\n\nLa compromission d'Amadeus ne s'est pas limitée à Cathay. Plusieurs autres compagnies qui s'appuient sur le même système de réservation ont signalé l'exposition de données de passagers au cours de la même période, parmi lesquelles Japan Airlines — qui a indiqué que les données d'environ 92 000 de ses clients et de ceux de sa filiale Japan Transocean Air avaient fuité — All Nippon Airways, Korean Air, Asiana Airlines et d'autres. Amadeus a déclaré avoir maîtrisé l'incident, réinitialisé le mot de passe concerné et renforcé sa surveillance de sécurité. Cathay a indiqué avoir averti les autorités compétentes et contacter individuellement les clients concernés une fois leurs informations confirmées.",
+      "timeline": [
+        {
+          "date": "2026-10-28",
+          "event": "Amadeus informe Cathay Pacific d'un incident de sécurité touchant les données de réservation."
+        },
+        {
+          "date": "2026-10-29",
+          "event": "Amadeus fournit à Cathay de nouveaux détails sur la compromission."
+        },
+        {
+          "date": "2026-10-30",
+          "event": "Cathay Pacific révèle qu'environ 53 000 réservations ont été exposées."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-10-30T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:25.867Z",
+  "updatedAt": "2026-11-30T21:01:03.809Z"
 }

@@ -1,138 +1,89 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2026-00749",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2026-00749",
   "state": "published",
-  "lang": "en",
-  "title": "Ransomware attack on IDC Frontier disrupts IDCF Cloud and Japanese government sites",
-  "summary": "A ransomware attack on SoftBank subsidiary IDC Frontier triggered an automatic shutdown of its IDCF Cloud platform in eastern Japan, knocking out websites for local governments and companies.",
-  "dates": {
-    "disclosed": "2026-10-07",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2026-10-07T12:00:00.000Z",
-    "updated": "2026-11-30T21:01:02.078Z"
+  "source": {
+    "key": "cb:idc-frontier-2026-10-07",
+    "hash": "00d367a11bab24830e4e31e9d5a7e867b77f07b863ff92eae5eb5ed6d3f5254a"
   },
-  "claim": null,
+  "disclosedOn": "2026-10-07",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "criminal",
-    "responseStatus": "ongoing"
+    "responseStatus": "ongoing",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 1.4,
-    "base": 1.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 1.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "organisations",
-        "kind": "FUN",
-        "severity": 1
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": true,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:V/OS:1/SB:N/SS:0/H:O-FUN1/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
-  "victim": {
-    "id": "ORG-03481",
-    "name": "IDC Frontier",
-    "slug": "idc-frontier",
-    "sectors": [
-      "information",
-      "public-administration"
-    ],
-    "naics": [
-      "51",
-      "92"
-    ],
-    "countries": [
-      "JP"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
-  },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2026-10-07",
-      "event": "At around 3:40 AM local time, an automatic shutdown system activates following a ransomware attack, disrupting IDCF Cloud's East Japan Region 1."
-    },
-    {
-      "date": "2026-10-07",
-      "event": "IDC Frontier discloses unauthorized access from a third party and disables customer access to management consoles across all regions."
-    }
+  "sectors": [
+    "information",
+    "public-administration"
   ],
-  "references": [
-    "https://www.bleepingcomputer.com/news/security/ransomware-attack-disrupts-japans-idcf-cloud-used-by-govt-clients/",
-    "https://www.nippon.com/en/news/yjj2026100700867/"
+  "countries": [
+    "JP"
+  ],
+  "tags": [
+    "ransomware",
+    "cloud",
+    "outage",
+    "government",
+    "japan",
+    "softbank"
+  ],
+  "rated": "PB:U/PS:U/OB:V/OS:1/SB:N/SS:0/H:O-FUN1",
+  "victim": {
+    "name": "IDC Frontier",
+    "hq": {
+      "lat": 35.6812,
+      "lng": 139.7671,
+      "city": "Tokyo"
+    }
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-03481",
+      "name": "IDC Frontier"
+    }
   ],
   "crosswalk": {
     "cyberbreaches": "idc-frontier-2026-10-07"
   },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "references": [
+    "https://www.bleepingcomputer.com/news/security/ransomware-attack-disrupts-japans-idcf-cloud-used-by-govt-clients/",
+    "https://www.nippon.com/en/news/yjj2026100700867/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Ransomware attack on IDC Frontier disrupts IDCF Cloud and Japanese government sites",
+      "summary": "A ransomware attack on SoftBank subsidiary IDC Frontier triggered an automatic shutdown of its IDCF Cloud platform in eastern Japan, knocking out websites for local governments and companies.",
+      "body": "On **7 October 2026**, **IDC Frontier** — the SoftBank Group subsidiary that operates the IDCF Cloud infrastructure-as-a-service platform from Japanese data centers — suffered a ransomware attack that forced an emergency shutdown of part of its cloud service. The company said the failure began at around **3:40 AM local time**, when an automatic protection system activated following the attack and blocked the service network to prevent secondary damage and data leaks.\n\nThe disruption hit the platform's **East Japan Region 1**, one of three cloud regions the company operates in eastern Japan, and caused an outage across a data-center cluster serving the region. IDC Frontier rents virtual servers, storage, and networking to roughly **495 companies and local governments**, and the shutdown left many of their websites and systems unavailable.\n\n## Impact\n\nJiji Press reported that websites belonging to **Ibaraki Prefecture, the Tokyo city of Kodaira, Tobu Zoo in Saitama Prefecture, and Jiji Press itself** could not be viewed or updated during the outage. Because IDC Frontier does not publicly disclose its client list, that roster is illustrative rather than complete. According to unverified claims attributed to the attacker and circulated in screenshots shared by customers, the intruder said it had encrypted databases and sealed thousands of virtual-machine disks across the region — figures the company has not confirmed.\n\nIDC Frontier has not confirmed whether any customer data was exfiltrated, and recovery timing remains unclear. A related system outage at Nissui Logistics, tied to suspected unauthorized access at a third-party data center, was reported around the same time, though it is not confirmed to be connected to the IDCF incident.\n\n## Response\n\nThe company isolated and shut down the affected systems in East Japan Region 1, disabled customer access to the management consoles for **all** of its regions as a precaution, and began working to identify and block the intrusion route. IDC Frontier said it is developing an alternative environment for affected customers while it investigates the precise cause and scope of the attack, and that access will be restored once systems are confirmed safe.",
+      "timeline": [
+        {
+          "date": "2026-10-07",
+          "event": "At around 3:40 AM local time, an automatic shutdown system activates following a ransomware attack, disrupting IDCF Cloud's East Japan Region 1."
+        },
+        {
+          "date": "2026-10-07",
+          "event": "IDC Frontier discloses unauthorized access from a third party and disables customer access to management consoles across all regions."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Une attaque par rançongiciel contre IDC Frontier perturbe IDCF Cloud et des sites gouvernementaux japonais",
+      "summary": "Une attaque par rançongiciel contre la filiale de SoftBank IDC Frontier a déclenché l'arrêt automatique de sa plateforme IDCF Cloud dans l'est du Japon, mettant hors ligne des sites de collectivités locales et d'entreprises.",
+      "body": "Le **7 octobre 2026**, **IDC Frontier** — la filiale de SoftBank Group qui exploite la plateforme d'infrastructure en tant que service IDCF Cloud depuis des centres de données japonais — a subi une attaque par rançongiciel ayant contraint à l'arrêt d'urgence d'une partie de son service cloud. L'entreprise a indiqué que la défaillance avait débuté vers **3h40 heure locale**, lorsqu'un système de protection automatique s'est activé à la suite de l'attaque et a bloqué le réseau du service afin de prévenir tout dommage secondaire et toute fuite de données.\n\nLa perturbation a touché la région **East Japan Region 1** de la plateforme, l'une des trois régions cloud que l'entreprise exploite dans l'est du Japon, et a provoqué une panne sur un ensemble de centres de données desservant la région. IDC Frontier loue des serveurs virtuels, du stockage et des services réseau à environ **495 entreprises et collectivités locales**, et l'arrêt a rendu indisponibles de nombreux sites et systèmes de ces clients.\n\n## Impact\n\nJiji Press a rapporté que les sites web de la **préfecture d'Ibaraki, de la ville de Kodaira (Tokyo), du zoo de Tobu dans la préfecture de Saitama et de Jiji Press elle-même** ne pouvaient plus être consultés ni mis à jour pendant la panne. IDC Frontier ne divulguant pas publiquement sa liste de clients, cet inventaire est illustratif et non exhaustif. Selon des affirmations non vérifiées attribuées à l'attaquant et diffusées via des captures d'écran partagées par des clients, l'intrus aurait chiffré des bases de données et scellé des milliers de disques de machines virtuelles dans la région — des chiffres que l'entreprise n'a pas confirmés.\n\nIDC Frontier n'a pas confirmé si des données de clients avaient été exfiltrées, et le calendrier de rétablissement reste incertain. Une panne de système connexe chez Nissui Logistics, liée à un accès non autorisé présumé dans un centre de données tiers, a été signalée à peu près au même moment, sans qu'un lien avec l'incident IDCF soit confirmé.\n\n## Réponse\n\nL'entreprise a isolé et arrêté les systèmes affectés dans East Japan Region 1, désactivé par précaution l'accès client aux consoles d'administration de **toutes** ses régions, et entrepris d'identifier et de bloquer la voie d'intrusion. IDC Frontier a déclaré développer un environnement de substitution pour les clients concernés tout en enquêtant sur la cause précise et l'ampleur de l'attaque, et que l'accès serait rétabli une fois les systèmes jugés sûrs.",
+      "timeline": [
+        {
+          "date": "2026-10-07",
+          "event": "Vers 3h40 heure locale, un système d'arrêt automatique s'active à la suite d'une attaque par rançongiciel, perturbant la région East Japan Region 1 d'IDCF Cloud."
+        },
+        {
+          "date": "2026-10-07",
+          "event": "IDC Frontier signale un accès non autorisé par un tiers et désactive l'accès client aux consoles d'administration dans toutes les régions."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2026-10-07T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:27:24.333Z",
+  "updatedAt": "2026-11-30T21:01:02.078Z"
 }

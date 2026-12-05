@@ -1,154 +1,139 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2020-00065",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2020-00065",
   "state": "published",
-  "lang": "en",
-  "title": "Twitter Bitcoin scam and admin-tool compromise",
-  "summary": "Attackers used phone spear-phishing against Twitter employees to reach an internal admin 'agent' tool, hijacked 130 high-profile accounts including Obama, Musk, Bezos, and Apple, and posted a Bitcoin-doubling scam that netted roughly $118,000.",
-  "dates": {
-    "disclosed": "2020-07-15",
-    "occurred": "2020-07-14",
-    "confirmed": null,
-    "published": "2020-07-15T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:03.108Z"
+  "source": {
+    "key": "cb:twitter-bitcoin-2020",
+    "hash": "06c2f6271428720b332b76689cc99740018667482afbe23d091678a6dbcb33fc"
   },
-  "claim": null,
+  "disclosedOn": "2020-07-15",
+  "occurredOn": "2020-07-14",
   "classification": {
-    "vector": "social-engineering",
-    "impact": "unknown",
-    "motive": "unknown",
-    "causes": [],
     "confidence": "reported",
-    "actorType": "unknown",
+    "vector": "social-engineering",
     "responseStatus": "resolved"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 0.5,
-    "base": 0.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 0,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U",
-      "CO": "5"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:U/OB:L/OS:U/SB:U/SS:U/AS:R/AC:U/CO:5"
-  },
-  "harm": {
-    "data": null,
-    "sensitivity": null,
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "social-engineering",
+    "phone-spear-phishing",
+    "account-takeover",
+    "cryptocurrency-scam",
+    "insider-tool-abuse"
+  ],
+  "figures": {
+    "peopleAffected": 130,
+    "lossUsd": 118000
   },
   "victim": {
-    "id": "ORG-00711",
     "name": "Twitter",
-    "slug": "twitter",
-    "sectors": [
-      "information"
-    ],
-    "naics": [
-      "51"
-    ],
-    "countries": [
-      "US"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 37.7765,
+      "lng": -122.4172,
+      "city": "San Francisco, California"
+    }
   },
-  "actors": [],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
-  },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": 130,
-    "countBasis": "stated",
-    "lossUsd": 118000,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
+  "parties": [
     {
-      "date": "2020-07-14",
-      "event": "Attackers begin phone spear-phishing Twitter employees, impersonating IT help-desk staff and directing them to a fake VPN/SSO portal to harvest credentials and MFA codes."
-    },
-    {
-      "date": "2020-07-15",
-      "event": "Using stolen employee credentials, attackers reach Twitter's internal 'agent' admin tool and begin taking over high-profile accounts."
-    },
-    {
-      "date": "2020-07-15",
-      "event": "Between roughly 20:00 and 22:00 UTC, 45 hijacked accounts tweet a Bitcoin-doubling scam; victims send ~$118,000 in bitcoin to the scam wallets."
-    },
-    {
-      "date": "2020-07-15",
-      "event": "Twitter responds by locking all verified accounts from tweeting and disabling parts of the admin tool while it investigates."
-    },
-    {
-      "date": "2020-07-30",
-      "event": "Twitter discloses that 130 accounts were targeted, 45 were used to tweet, and DM inboxes of 36 accounts were accessed (8 fully downloaded)."
-    },
-    {
-      "date": "2020-07-31",
-      "event": "U.S. DOJ and Florida prosecutors charge Graham Ivan Clark (17), Mason Sheppard (22), and Nima Fazeli (19)."
-    },
-    {
-      "date": "2020-10",
-      "event": "The New York Department of Financial Services publishes a detailed investigation report criticising Twitter's internal access controls."
-    },
-    {
-      "date": "2021-03-16",
-      "event": "Graham Clark pleads guilty as a youthful offender and is sentenced to three years in prison."
+      "role": "victim",
+      "ref": "ORG-00711",
+      "name": "Twitter"
     }
   ],
+  "crosswalk": {
+    "cyberbreaches": "twitter-bitcoin-2020"
+  },
   "references": [
     "https://en.wikipedia.org/wiki/2020_Twitter_account_hijacking",
     "https://www.dfs.ny.gov/Twitter_Report",
     "https://www.justice.gov/usao-ndca/pr/three-individuals-charged-alleged-roles-twitter-hack",
     "https://blog.twitter.com/en_us/topics/company/2020/an-update-on-our-security-incident"
   ],
-  "crosswalk": {
-    "cyberbreaches": "twitter-bitcoin-2020"
-  },
-  "veris": {
-    "action": [
-      "social"
-    ],
-    "attribute": [],
-    "actor": {
-      "variety": "external",
-      "motive": "Unknown"
+  "texts": {
+    "en": {
+      "title": "Twitter Bitcoin scam and admin-tool compromise",
+      "summary": "Attackers used phone spear-phishing against Twitter employees to reach an internal admin 'agent' tool, hijacked 130 high-profile accounts including Obama, Musk, Bezos, and Apple, and posted a Bitcoin-doubling scam that netted roughly $118,000.",
+      "body": "On **15 July 2020**, attackers seized control of **130 high-profile Twitter accounts** — including those of **Barack Obama, Joe Biden, Elon Musk, Jeff Bezos, Bill Gates, Apple, and Uber** — and used them to post a **Bitcoin-doubling scam**. The compromise did not come through a software vulnerability. It came through **people**: a targeted social-engineering campaign that gave a small group of young attackers access to Twitter's most sensitive internal tool.\n\n## What happened\n\nBeginning **14 July 2020**, the attackers ran a **phone spear-phishing** campaign. They scraped LinkedIn and used recruiter tools to identify Twitter employees with administrative access and obtain their phone numbers, then called them impersonating Twitter IT help-desk staff. Victims were directed to a **convincing fake VPN/single-sign-on portal**, where the attackers harvested their credentials and **captured multi-factor-authentication codes in real time**.\n\nWith valid employee access, the attackers reached Twitter's internal **\"agent\" admin tool** — software that let support staff change account-level settings, including the email address tied to an account. By swapping the registered email and disabling protections, they could take over any account and reset access.\n\n## The scam\n\nBetween roughly **20:00 and 22:00 UTC** on 15 July, **45 of the 130 targeted accounts** tweeted variations of a message promising to **double any bitcoin** sent to a given wallet, often framed as COVID-19 charity. Victims sent approximately **$118,000 worth of bitcoin** before the wallets were widely flagged; the exchange **Coinbase blocked a further ~$280,000** in attempted transfers.\n\nBeyond the tweets, the intrusion exposed private data: the attackers **accessed the direct-message inboxes of 36 accounts** and **downloaded the full Twitter data archive for 8 accounts**, including the account of a member of the Dutch parliament.\n\n## Response and consequences\n\nTwitter took the drastic step of **temporarily blocking all verified accounts from tweeting** while it locked down the admin tool and investigated. On **31 July 2020**, U.S. and Florida prosecutors charged three individuals: **Graham Ivan Clark (17)**, who orchestrated the attack and was treated as the mastermind; **Mason Sheppard (\"Chaewon,\" 22)**; and **Nima Fazeli (\"Rolex,\" 19)**. Clark **pleaded guilty as a youthful offender in March 2021** and was sentenced to three years in prison.\n\nThe **New York Department of Financial Services** published a detailed report concluding that Twitter lacked adequate **access controls, monitoring, and a dedicated CISO**, and that the company's internal tooling granted broad, loosely-governed power over the platform.\n\n## Why it matters\n\nThe Twitter hack is the **canonical example of insider-tool abuse via social engineering** at one of the world's most influential platforms. It proved that **the human layer and privileged internal tooling are the real attack surface** — strong account security meant nothing once support tooling was reachable. The incident drove broad adoption of **phishing-resistant MFA (FIDO2/hardware keys)**, tighter **just-in-time and least-privilege access** to admin consoles, and far greater scrutiny of who can wield god-mode controls over user accounts.",
+      "timeline": [
+        {
+          "date": "2020-07-14",
+          "event": "Attackers begin phone spear-phishing Twitter employees, impersonating IT help-desk staff and directing them to a fake VPN/SSO portal to harvest credentials and MFA codes."
+        },
+        {
+          "date": "2020-07-15",
+          "event": "Using stolen employee credentials, attackers reach Twitter's internal 'agent' admin tool and begin taking over high-profile accounts."
+        },
+        {
+          "date": "2020-07-15",
+          "event": "Between roughly 20:00 and 22:00 UTC, 45 hijacked accounts tweet a Bitcoin-doubling scam; victims send ~$118,000 in bitcoin to the scam wallets."
+        },
+        {
+          "date": "2020-07-15",
+          "event": "Twitter responds by locking all verified accounts from tweeting and disabling parts of the admin tool while it investigates."
+        },
+        {
+          "date": "2020-07-30",
+          "event": "Twitter discloses that 130 accounts were targeted, 45 were used to tweet, and DM inboxes of 36 accounts were accessed (8 fully downloaded)."
+        },
+        {
+          "date": "2020-07-31",
+          "event": "U.S. DOJ and Florida prosecutors charge Graham Ivan Clark (17), Mason Sheppard (22), and Nima Fazeli (19)."
+        },
+        {
+          "date": "2020-10",
+          "event": "The New York Department of Financial Services publishes a detailed investigation report criticising Twitter's internal access controls."
+        },
+        {
+          "date": "2021-03-16",
+          "event": "Graham Clark pleads guilty as a youthful offender and is sentenced to three years in prison."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Arnaque au Bitcoin et compromission de l'outil d'administration de Twitter",
+      "summary": "Des attaquants ont utilisé le spear-phishing téléphonique contre des employés de Twitter pour atteindre un outil d'administration interne « agent », détournant 130 comptes de premier plan dont ceux d'Obama, Musk, Bezos et Apple, et publiant une arnaque de doublement de Bitcoin qui a rapporté environ 118 000 $.",
+      "body": "Le **15 juillet 2020**, des attaquants ont pris le contrôle de **130 comptes Twitter de premier plan** — dont ceux de **Barack Obama, Joe Biden, Elon Musk, Jeff Bezos, Bill Gates, Apple et Uber** — et les ont utilisés pour publier une **arnaque de doublement de Bitcoin**. La compromission n'est pas venue d'une vulnérabilité logicielle. Elle est venue des **personnes** : une campagne ciblée d'ingénierie sociale qui a donné à un petit groupe de jeunes attaquants l'accès à l'outil interne le plus sensible de Twitter.\n\n## Ce qui s'est passé\n\nÀ partir du **14 juillet 2020**, les attaquants ont mené une campagne de **spear-phishing téléphonique**. Ils ont moissonné LinkedIn et utilisé des outils de recrutement pour identifier les employés de Twitter disposant d'un accès administratif et obtenir leurs numéros de téléphone, puis les ont appelés en se faisant passer pour le support informatique de Twitter. Les victimes étaient dirigées vers un **faux portail VPN/authentification unique convaincant**, où les attaquants récupéraient leurs identifiants et **captaient les codes d'authentification multifacteur en temps réel**.\n\nAvec un accès employé valide, les attaquants ont atteint l'outil d'administration interne **« agent »** de Twitter — un logiciel permettant au support de modifier les paramètres au niveau du compte, y compris l'adresse e-mail associée. En remplaçant l'e-mail enregistré et en désactivant les protections, ils pouvaient prendre le contrôle de n'importe quel compte et réinitialiser l'accès.\n\n## L'arnaque\n\nEntre environ **20h00 et 22h00 UTC** le 15 juillet, **45 des 130 comptes ciblés** ont publié des variantes d'un message promettant de **doubler tout bitcoin** envoyé vers un portefeuille donné, souvent présenté comme une œuvre de charité liée à la COVID-19. Les victimes ont envoyé environ **118 000 $ en bitcoin** avant que les portefeuilles ne soient largement signalés ; la plateforme d'échange **Coinbase a bloqué environ 280 000 $** supplémentaires de transferts tentés.\n\nAu-delà des tweets, l'intrusion a exposé des données privées : les attaquants ont **accédé aux messageries privées de 36 comptes** et **téléchargé l'intégralité de l'archive de données Twitter de 8 comptes**, dont celui d'un membre du parlement néerlandais.\n\n## Réponse et conséquences\n\nTwitter a pris la mesure drastique de **bloquer temporairement la publication de tous les comptes vérifiés** pendant qu'il verrouillait l'outil d'administration et enquêtait. Le **31 juillet 2020**, les procureurs américains et de Floride ont inculpé trois individus : **Graham Ivan Clark (17 ans)**, qui a orchestré l'attaque et a été considéré comme le cerveau ; **Mason Sheppard (« Chaewon », 22 ans)** ; et **Nima Fazeli (« Rolex », 19 ans)**. Clark a **plaidé coupable en tant que jeune délinquant en mars 2021** et a été condamné à trois ans de prison.\n\nLe **Département des services financiers de New York** a publié un rapport détaillé concluant que Twitter manquait de **contrôles d'accès, de surveillance et d'un RSSI dédié** adéquats, et que l'outillage interne de l'entreprise conférait un pouvoir étendu et faiblement encadré sur la plateforme.\n\n## Pourquoi c'est important\n\nLe piratage de Twitter est l'**exemple canonique de l'abus d'outils internes par ingénierie sociale** sur l'une des plateformes les plus influentes au monde. Il a prouvé que **la couche humaine et l'outillage interne privilégié constituent la véritable surface d'attaque** — une solide sécurité des comptes n'a servi à rien une fois l'outil de support accessible. L'incident a poussé à l'adoption large de l'**authentification multifacteur résistante au hameçonnage (FIDO2/clés matérielles)**, d'un accès **juste-à-temps et au moindre privilège** plus strict aux consoles d'administration, et d'un examen bien plus poussé de qui peut exercer des pouvoirs absolus sur les comptes des utilisateurs.",
+      "timeline": [
+        {
+          "date": "2020-07-14",
+          "event": "Les attaquants commencent le spear-phishing téléphonique d'employés de Twitter, se faisant passer pour le support informatique et les dirigeant vers un faux portail VPN/SSO pour récupérer identifiants et codes MFA."
+        },
+        {
+          "date": "2020-07-15",
+          "event": "À l'aide d'identifiants d'employés volés, les attaquants atteignent l'outil d'administration interne « agent » de Twitter et commencent à prendre le contrôle de comptes de premier plan."
+        },
+        {
+          "date": "2020-07-15",
+          "event": "Entre environ 20h00 et 22h00 UTC, 45 comptes détournés publient une arnaque de doublement de Bitcoin ; les victimes envoient environ 118 000 $ en bitcoin vers les portefeuilles frauduleux."
+        },
+        {
+          "date": "2020-07-15",
+          "event": "Twitter réagit en bloquant la publication de tous les comptes vérifiés et en désactivant des parties de l'outil d'administration pendant son enquête."
+        },
+        {
+          "date": "2020-07-30",
+          "event": "Twitter révèle que 130 comptes ont été ciblés, 45 ont servi à publier, et les messages privés de 36 comptes ont été consultés (8 entièrement téléchargés)."
+        },
+        {
+          "date": "2020-07-31",
+          "event": "Le DOJ américain et les procureurs de Floride inculpent Graham Ivan Clark (17 ans), Mason Sheppard (22 ans) et Nima Fazeli (19 ans)."
+        },
+        {
+          "date": "2020-10",
+          "event": "Le Département des services financiers de New York publie un rapport d'enquête détaillé critiquant les contrôles d'accès internes de Twitter."
+        },
+        {
+          "date": "2021-03-16",
+          "event": "Graham Clark plaide coupable en tant que jeune délinquant et est condamné à trois ans de prison."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2020-07-15T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:03.262Z",
+  "updatedAt": "2026-11-30T20:59:03.108Z"
 }

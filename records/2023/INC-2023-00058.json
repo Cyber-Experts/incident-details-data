@@ -1,144 +1,59 @@
 {
-  "irf": "1.0",
-  "marking": "TLP:CLEAR",
   "id": "INC-2023-00058",
-  "url": "https://www.incidentdetails.com/en/incident/inc-2023-00058",
   "state": "published",
-  "lang": "en",
-  "title": "IFX Networks supply-chain ransomware attack",
-  "summary": "A ransomware attack on regional cloud provider IFX Networks cascaded into more than 50 Colombian state and private entities — including the Ministry of Health, the Judiciary, and the Superintendency of Industry and Commerce — and affected 762 organisations across Latin America.",
-  "dates": {
-    "disclosed": "2023-09-12",
-    "occurred": null,
-    "confirmed": null,
-    "published": "2023-09-12T12:00:00.000Z",
-    "updated": "2026-11-30T20:59:15.601Z"
+  "source": {
+    "key": "cb:ifx-networks-2023",
+    "hash": "547858754122cf72214e956965c5b2219f0d059893c702bf97de16f065dd261f"
   },
-  "claim": null,
+  "disclosedOn": "2023-09-12",
   "classification": {
-    "vector": "unknown",
+    "confidence": "reported",
     "impact": "extortion",
     "motive": "financial",
-    "causes": [],
-    "confidence": "reported",
-    "actorType": "criminal",
-    "responseStatus": "resolved"
+    "responseStatus": "resolved",
+    "actorType": "criminal"
   },
-  "severity": {
-    "system": "ISS",
-    "version": "1.0",
-    "score": 2.3,
-    "base": 2.6,
-    "level": "low",
-    "unscored": null,
-    "parties": {
-      "people": 2.1,
-      "organisations": 0.6,
-      "society": 0
-    },
-    "harms": [
-      {
-        "party": "people",
-        "kind": "PRI",
-        "severity": 3
-      }
-    ],
-    "assurance": "R",
-    "supplemental": {
-      "AC": "U"
-    },
-    "rated": false,
-    "vector": "ISS:1.0/PB:U/PS:3/OB:L/OS:U/SB:U/SS:U/H:P-PRI3/AS:R/AC:U"
-  },
-  "harm": {
-    "data": "stolen",
-    "sensitivity": "special",
-    "secrets": null,
-    "integrity": null,
-    "disrupted": null,
-    "safety": null,
-    "service": null,
-    "reach": null,
-    "downstreamOrgs": null
-  },
+  "sectors": [
+    "public-administration",
+    "information"
+  ],
+  "countries": [
+    "CO"
+  ],
+  "tags": [
+    "ransomware",
+    "supply-chain",
+    "ransomhouse",
+    "government",
+    "managed-service-provider"
+  ],
   "victim": {
-    "id": "ORG-00980",
     "name": "IFX Networks",
-    "slug": "ifx-networks",
-    "sectors": [
-      "public-administration",
-      "information"
-    ],
-    "naics": [
-      "92",
-      "51"
-    ],
-    "countries": [
-      "CO"
-    ],
-    "annualRevenueUsd": null,
-    "employees": null
+    "hq": {
+      "lat": 4.6824,
+      "lng": -74.0455,
+      "city": "Bogotá, D.C."
+    }
   },
-  "actors": [
+  "actorNames": [
+    "RansomHouse"
+  ],
+  "parties": [
     {
-      "id": "ACT-00143",
+      "role": "victim",
+      "ref": "ORG-00980",
+      "name": "IFX Networks"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00143",
       "name": "RansomHouse",
-      "slug": "ransomhouse",
-      "externalIds": {
-        "misp": "4d522fad-452c-46be-94ea-5803aec9b709",
-        "malpedia": "RansomHouse"
-      },
-      "attribution": {
-        "certainty": "suspected"
-      }
+      "certainty": "suspected"
     }
   ],
-  "individuals": [],
-  "malware": [],
-  "products": [],
-  "campaigns": [],
-  "thirdParties": [],
-  "supplyChain": {
-    "role": null,
-    "origins": [],
-    "downstream": [],
-    "downstreamTotal": 0,
-    "affected": []
+  "crosswalk": {
+    "cyberbreaches": "ifx-networks-2023"
   },
-  "impact": {
-    "recordsAffected": null,
-    "peopleAffected": null,
-    "countBasis": "stated",
-    "lossUsd": null,
-    "ransomDemandedUsd": null,
-    "ransomPaidUsd": null,
-    "downtimeHours": null
-  },
-  "vulnerabilities": [],
-  "techniques": [],
-  "indicators": [],
-  "timeline": [
-    {
-      "date": "2023-09-12",
-      "event": "A ransomware attack hits regional cloud and hosting provider IFX Networks, encrypting infrastructure used by hundreds of customers."
-    },
-    {
-      "date": "2023-09-13",
-      "event": "Colombian government agencies including the Ministry of Health, the Judiciary Branch, and the Superintendency of Industry and Commerce report service disruptions."
-    },
-    {
-      "date": "2023-09-14",
-      "event": "President Gustavo Petro states that more than 50 Colombian state and private entities have been affected."
-    },
-    {
-      "date": "2023-09-15",
-      "event": "Colombia's ICT Minister Mauricio Lizcano announces administrative actions and a possible civil and criminal case against IFX Networks; the government says 762 organisations across 17 Latin American countries were affected."
-    },
-    {
-      "date": "2023-09-19",
-      "event": "Courts suspend judicial deadlines nationwide as the Judiciary works to restore systems and recover access to case data."
-    }
-  ],
   "references": [
     "https://therecord.media/colombia-government-ministries-cyberattack",
     "https://www.cyberdaily.au/government/9583-colombian-government-seeks-legal-action-after-cyber-attack-affects-762-organisations",
@@ -146,21 +61,63 @@
     "https://www.financecolombia.com/colombian-governmental-websites-hit-by-cyberattack-on-third-party-service-provider-ifx-networks/",
     "https://thedefensepost.com/2023/09/15/colombia-cyberattack-latin-america/"
   ],
-  "crosswalk": {
-    "cyberbreaches": "ifx-networks-2023"
-  },
-  "veris": {
-    "action": [
-      "malware"
-    ],
-    "attribute": [
-      "availability",
-      "confidentiality"
-    ],
-    "actor": {
-      "variety": "external",
-      "motive": "Financial"
+  "texts": {
+    "en": {
+      "title": "IFX Networks supply-chain ransomware attack",
+      "summary": "A ransomware attack on regional cloud provider IFX Networks cascaded into more than 50 Colombian state and private entities — including the Ministry of Health, the Judiciary, and the Superintendency of Industry and Commerce — and affected 762 organisations across Latin America.",
+      "body": "In **September 2023**, a ransomware attack on **IFX Networks** — a regional cloud, hosting, and connectivity provider — turned into one of the most disruptive **supply-chain incidents** in Latin American history, cascading from a single technology vendor into the heart of the Colombian state.\n\n## What happened\n\nOn **12 September 2023**, threat actors deployed ransomware inside IFX Networks' infrastructure, encrypting systems that hundreds of customers relied on for hosting and data storage. Because so many Colombian institutions outsourced services to IFX, the impact rippled outward almost immediately.\n\nThe **Ministry of Health and Social Protection**, the **Judiciary Branch**, and the **Superintendency of Industry and Commerce** all reported that they could no longer function normally. One affected database reportedly held **over 50 million records** belonging to the Ministry of Health. The Judiciary was forced to **suspend procedural deadlines nationwide** as courts lost access to case-management systems.\n\n## Scale\n\nPresident **Gustavo Petro** stated that **more than 50** Colombian state and private entities were hit. The Office of the President later said the attack affected **762 companies across Latin America**, with IFX supplying services to organisations in **17 countries** on the sub-continent. The breadth made it a textbook demonstration of concentration risk: compromising one managed-service provider yielded simultaneous access to dozens of downstream victims.\n\n## Attribution\n\nNo ransomware group publicly claimed the attack at the time. However, researchers at elHacker.net circulated material suggesting the **RansomHouse** extortion group — already linked to the 2022 Keralty health-network breach in Colombia — may have been responsible. IFX Networks itself confirmed it had suffered a ransomware incident affecting a subset of its hosting platform.\n\n## Government response\n\nThe Colombian government took an unusually combative posture toward its own vendor. ICT Minister **Mauricio Lizcano** said he had ordered **administrative actions** against IFX Networks and was coordinating a **civil lawsuit and a possible criminal case**, alleging that the breach resulted from the company's negligence and that IFX's communication with affected clients was inadequate. The Attorney General's office opened an investigation.\n\n## Why it matters\n\nIFX Networks crystallised the danger of **state dependence on third-party cloud providers** without enforceable security and incident-response guarantees. A single compromised vendor degraded health services, halted court proceedings, and disrupted regulators across an entire nation — and beyond its borders. The incident accelerated debate in Colombia and the wider region over supply-chain due diligence, mandatory breach notification for critical suppliers, and the resilience of outsourced public-sector IT.",
+      "timeline": [
+        {
+          "date": "2023-09-12",
+          "event": "A ransomware attack hits regional cloud and hosting provider IFX Networks, encrypting infrastructure used by hundreds of customers."
+        },
+        {
+          "date": "2023-09-13",
+          "event": "Colombian government agencies including the Ministry of Health, the Judiciary Branch, and the Superintendency of Industry and Commerce report service disruptions."
+        },
+        {
+          "date": "2023-09-14",
+          "event": "President Gustavo Petro states that more than 50 Colombian state and private entities have been affected."
+        },
+        {
+          "date": "2023-09-15",
+          "event": "Colombia's ICT Minister Mauricio Lizcano announces administrative actions and a possible civil and criminal case against IFX Networks; the government says 762 organisations across 17 Latin American countries were affected."
+        },
+        {
+          "date": "2023-09-19",
+          "event": "Courts suspend judicial deadlines nationwide as the Judiciary works to restore systems and recover access to case data."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel sur la chaîne d'approvisionnement IFX Networks",
+      "summary": "Une attaque par rançongiciel contre le fournisseur cloud régional IFX Networks s'est propagée à plus de 50 entités publiques et privées colombiennes — dont le ministère de la Santé, le pouvoir judiciaire et la Surintendance de l'industrie et du commerce — et a touché 762 organisations en Amérique latine.",
+      "body": "En **septembre 2023**, une attaque par rançongiciel contre **IFX Networks** — un fournisseur régional de cloud, d'hébergement et de connectivité — s'est transformée en l'un des incidents de **chaîne d'approvisionnement** les plus perturbateurs de l'histoire de l'Amérique latine, se propageant d'un seul prestataire technologique jusqu'au cœur de l'État colombien.\n\n## Ce qui s'est passé\n\nLe **12 septembre 2023**, des acteurs malveillants ont déployé un rançongiciel au sein de l'infrastructure d'IFX Networks, chiffrant des systèmes sur lesquels des centaines de clients s'appuyaient pour l'hébergement et le stockage de données. Comme tant d'institutions colombiennes externalisaient leurs services auprès d'IFX, l'impact s'est répercuté presque immédiatement.\n\nLe **ministère de la Santé et de la Protection sociale**, le **pouvoir judiciaire** et la **Surintendance de l'industrie et du commerce** ont tous signalé qu'ils ne pouvaient plus fonctionner normalement. Une base de données touchée contenait, selon les rapports, **plus de 50 millions d'enregistrements** appartenant au ministère de la Santé. Le pouvoir judiciaire a été contraint de **suspendre les délais procéduraux à l'échelle nationale**, les tribunaux ayant perdu l'accès aux systèmes de gestion des dossiers.\n\n## Ampleur\n\nLe président **Gustavo Petro** a déclaré que **plus de 50** entités publiques et privées colombiennes avaient été touchées. La présidence a indiqué par la suite que l'attaque avait touché **762 entreprises à travers l'Amérique latine**, IFX fournissant des services à des organisations dans **17 pays** du sous-continent. Cette ampleur en a fait une démonstration manuelle du risque de concentration : compromettre un seul prestataire de services gérés a donné un accès simultané à des dizaines de victimes en aval.\n\n## Attribution\n\nAucun groupe de rançongiciel n'a publiquement revendiqué l'attaque à l'époque. Cependant, les chercheurs d'elHacker.net ont fait circuler des éléments suggérant que le groupe d'extorsion **RansomHouse** — déjà lié à la violation du réseau de santé Keralty en 2022 en Colombie — pouvait en être responsable. IFX Networks a confirmé avoir subi un incident de rançongiciel touchant un sous-ensemble de sa plateforme d'hébergement.\n\n## Réponse du gouvernement\n\nLe gouvernement colombien a adopté une posture inhabituellement combative envers son propre prestataire. Le ministre des TIC **Mauricio Lizcano** a déclaré avoir ordonné des **actions administratives** contre IFX Networks et coordonner une **poursuite civile et une possible action pénale**, alléguant que la violation résultait de la négligence de l'entreprise et que la communication d'IFX avec les clients touchés avait été insuffisante. Le parquet a ouvert une enquête.\n\n## Pourquoi c'est important\n\nIFX Networks a cristallisé le danger de la **dépendance de l'État envers des fournisseurs cloud tiers** sans garanties contraignantes de sécurité et de réponse aux incidents. Un seul prestataire compromis a dégradé les services de santé, interrompu les procédures judiciaires et perturbé les régulateurs à l'échelle d'une nation entière — et au-delà de ses frontières. L'incident a accéléré le débat en Colombie et dans l'ensemble de la région sur la diligence raisonnable en matière de chaîne d'approvisionnement, la notification obligatoire des violations pour les fournisseurs critiques et la résilience de l'informatique externalisée du secteur public.",
+      "timeline": [
+        {
+          "date": "2023-09-12",
+          "event": "Une attaque par rançongiciel frappe le fournisseur régional de cloud et d'hébergement IFX Networks, chiffrant l'infrastructure utilisée par des centaines de clients."
+        },
+        {
+          "date": "2023-09-13",
+          "event": "Des agences gouvernementales colombiennes, dont le ministère de la Santé, le pouvoir judiciaire et la Surintendance de l'industrie et du commerce, signalent des perturbations de services."
+        },
+        {
+          "date": "2023-09-14",
+          "event": "Le président Gustavo Petro déclare que plus de 50 entités publiques et privées colombiennes ont été touchées."
+        },
+        {
+          "date": "2023-09-15",
+          "event": "Le ministre des TIC colombien Mauricio Lizcano annonce des actions administratives et d'éventuelles poursuites civiles et pénales contre IFX Networks ; le gouvernement indique que 762 organisations dans 17 pays d'Amérique latine ont été touchées."
+        },
+        {
+          "date": "2023-09-19",
+          "event": "Les tribunaux suspendent les délais judiciaires à l'échelle nationale, le pouvoir judiciaire s'efforçant de restaurer ses systèmes et de récupérer l'accès aux données des dossiers."
+        }
+      ]
     }
   },
-  "license": "CC-BY-4.0"
+  "publishedAt": "2023-09-12T12:00:00.000Z",
+  "createdAt": "2026-11-27T23:26:11.690Z",
+  "updatedAt": "2026-11-30T20:59:15.601Z"
 }
