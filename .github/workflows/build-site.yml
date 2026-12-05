@@ -1,5 +1,8 @@
 # A push to main is a new version of the site: ask Vercel to build it. The build compiles these files into the
 # site's database first and stops if they do not compile, so a broken push never replaces the live version.
+#
+# The run waits three minutes first, and a newer push cancels the waiting run: a burst of pushes costs one build.
+# This workflow holds no access to the site's code, on purpose: the compile runs on Vercel.
 name: Build the site
 on:
   push:
@@ -12,6 +15,9 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
+      - name: Wait for more pushes
+        if: github.event_name == 'push'
+        run: sleep 180
       - name: Ask Vercel for a new build
         env:
           HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK }}
