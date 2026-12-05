@@ -62,8 +62,8 @@ Cite the record's INC ID and its URL, for example:
 The standards the data follows (INC ID, ISS, ICE, IRF) are public domain, in
 [incident-details-standards](https://github.com/Incident-Details/incident-details-standards).
 
-## Corrections
+## Something wrong or missing
 
-Found something wrong or missing? Open an issue, or a pull request that edits the record's file. Bring a source: a
-statement by the organisation, a regulator's filing, a court document or a law-enforcement notice weigh most. See
-[CONTRIBUTING.md](CONTRIBUTING.md).
+Open an [issue](https://github.com/Incident-Details/incident-details-data/issues/new/choose), or use **Report a
+problem** on the record's page: one record per issue, with a source. A statement by the organisation, a regulator's
+filing, a court document or a law-enforcement notice weigh most.
